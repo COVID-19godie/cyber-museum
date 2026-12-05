@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "bencao-gangmu-1603",
+  "branch": "bioscience",
+  "zone": "botany-natural-history",
+  "provenanceType": "authoritative",
+  "year": 1603,
+  "yearLabel": "1603（明万历三十一年，江西张鼎思重刻本；原书首刻于万历年间金陵）",
+  "title": {
+    "zh": "《本草纲目》（万历江西重刻本）",
+    "en": "Bencao Gangmu (Wanli-era Jiangxi Reprint)"
+  },
+  "subtitle": {
+    "zh": "十六部六十类：一部把草木虫石重新排序的博物学总集",
+    "en": "Sixteen Sections, Sixty Classes: a Natural History That Reordered Plants, Creatures and Minerals"
+  },
+  "institution": {
+    "name": "Library of Congress (World Digital Library)",
+    "accessionNumber": "2021666452",
+    "country": "USA"
+  },
+  "wikidataQid": "Q816658",
+  "license": "Public Domain (Library of Congress / World Digital Library)",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://www.loc.gov/item/2021666452/",
+    "iiifManifest": "https://www.loc.gov/item/2021666452/manifest.json"
+  },
+  "specs": [
+    {
+      "label": "编著者",
+      "value": "李时珍（1518–1593），字东璧，湖北蕲州人；其子李建中参与校订与绘图"
+    },
+    {
+      "label": "编撰历程",
+      "value": "1552 年起稿，三易其稿，1578 年定稿；李时珍 1593 年去世时书未及刊行"
+    },
+    {
+      "label": "首刻",
+      "value": "金陵（南京）胡承龙刻本——据美国国会图书馆著录为万历二十一年（1593）；亦有 1596 年印行之说"
+    },
+    {
+      "label": "本件版本",
+      "value": "万历三十一年（1603）江西张鼎思重刻本；此后诸本多以此为祖本"
+    },
+    {
+      "label": "体例",
+      "value": "正文 52 卷 + 附图 2 卷；16 部 60 类，按「从微至巨、从贱至贵」排列"
+    },
+    {
+      "label": "内容规模",
+      "value": "著录药物 1,892 条（新增 374 条），附方约 11,000 首，木刻插图 1,109 幅"
+    },
+    {
+      "label": "数字化范围",
+      "value": "本件仅数字化 1590 年王世贞序、1603 年张鼎思重刻序、凡例与卷一（World Digital Library 项目），非全帙"
+    },
+    {
+      "label": "名录",
+      "value": "2011 年入选 UNESCO《世界记忆名录》"
+    }
+  ],
+  "summary": {
+    "zh": "李时珍用二十七年写成、却未能亲眼看到刊行的本草总集。它取消了沿用千年的「上中下三品」药效分级，改用十六部六十类的自然序列——水、火、土、金石在前，草、谷、菜、果、木居中，虫、鳞、介、禽、兽、人殿后。每味药按释名、集解、正误、修治、气味、主治、发明、附方八段展开，既是药典，也是一部以形态与生境为依据的博物志。馆藏这一件是 1603 年江西重刻本，也是后来绝大多数版本的祖本。",
+    "en": "Li Shizhen spent twenty-seven years on this compendium and died before it was printed. It discarded the millennium-old ranking of drugs by potency and reorganised the natural world into sixteen sections and sixty classes, running from water, fire, earth and minerals through plants to insects, fish, birds, beasts — and humans. Every entry follows eight fixed headings, from name and habitat to corrections, processing, indications, discussion and prescriptions. This copy is the 1603 Jiangxi reprint, the ancestor of most later editions."
+  },
+  "tags": [
+    "Botany",
+    "Natural History",
+    "Materia Medica",
+    "Li Shizhen",
+    "Ming Dynasty",
+    "Library of Congress",
+    "UNESCO Memory of the World"
+  ],
+  "contributors": [
+    "Antigravity",
+    "COVID-19godie"
+  ]
+}
