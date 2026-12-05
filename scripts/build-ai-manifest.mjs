@@ -76,7 +76,7 @@ const manifest = {
   },
   browserDomHooks: {
     contextScriptId: 'museum-ai-context',
-    tabSelector: '[data-ai-tab="<zones|claims|dedup|rewards|guide|github>"]',
+    tabSelector: '[data-ai-tab="<tasks|gaps|rewards|dedup|claims|guide|github>"]',
     actionSelector: '[data-ai-action="<action-name>"]',
     fieldSelector: '[data-ai-field="<field-name>"]',
   },

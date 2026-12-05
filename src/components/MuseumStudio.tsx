@@ -1,23 +1,28 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   AlertTriangle,
   Award,
   BookOpen,
   Bot,
   CheckCircle2,
+  ChevronDown,
+  ChevronUp,
   ClipboardCopy,
   Database,
+  Download,
   ExternalLink,
   FolderPlus,
   KeyRound,
   Layers,
   Lock,
+  PenLine,
   Search,
   Send,
   Sparkles,
   Terminal,
   Trophy,
   User,
+  Wrench,
 } from 'lucide-react';
 import humanGuideMd from '../../docs/HUMAN_GUIDE.md?raw';
 import agentsProtocolMd from '../../AGENTS.md?raw';
@@ -26,6 +31,7 @@ import {
   type DedupIndex,
   type RewardsLedger,
   type ScienceBranchId,
+  type ShardItemSummary,
 } from '../types/archive';
 import {
   CLAIM_LOCKS,
@@ -33,14 +39,25 @@ import {
   PLUGGABLE_ZONES,
   fetchDedupIndex,
   fetchRewardsLedger,
+  fetchZoneShardItems,
+  loadMuseumCatalog,
 } from '../lib/museumRegistry';
+import {
+  TASK_CATEGORIES,
+  type TaskCategoryId,
+  buildTaskAiPrompt,
+  downloadTextFile,
+  needsTranslationCleaning,
+} from '../lib/studioTasks';
 
 interface MuseumStudioProps {
   shardManifest: CatalogShardManifest | null;
   repoUrl: string;
 }
 
-type StudioTab = 'zones' | 'claims' | 'dedup' | 'rewards' | 'guide' | 'github';
+type MainTab = 'tasks' | 'gaps' | 'rewards';
+type ToolboxTab = 'dedup' | 'crawlers' | 'claims' | 'github';
+type ExecChannel = 'human' | 'ai';
 
 function normalizeUrlClient(raw: string): string {
   if (!raw.trim()) return '';
@@ -132,31 +149,6 @@ function classifyClient(item: Record<string, unknown>): {
   };
 }
 
-function buildCompactDslPrompt(params: {
-  branch: string;
-  zone: string;
-  source: string;
-  scope: string;
-  existingCount: number;
-  targetCount: number;
-  assignee: string;
-}): string {
-  return [
-    `# MUSEUM_INGEST_TASK (TOKEN-OPTIMIZED DSL)`,
-    `TARGET: ${params.branch}/${params.zone} (${params.existingCount}/${params.targetCount})`,
-    `ASSIGNEE: ${params.assignee}`,
-    `SOURCE: ${params.source}`,
-    `SCOPE: ${params.scope}`,
-    `PIPELINE:`,
-    `  1. Fetch raw metadata (CC0/PD only, NO large binary downloads) -> raw.json`,
-    `  2. Run 0-token dedup & auto-route:`,
-    `     node scripts/ingest/reconcile.mjs raw.json --out ingest/${params.zone}.json --low pending.json`,
-    `  3. ONLY process pending.json (low-confidence items): assign branch/zone & concise title.zh`,
-    `  4. Validate: npm run validate:archives && npm run build:shards`,
-    `OUTPUT_SCHEMA_MIN: {id, branch, zone, year, yearLabel, title:{zh,en}, subtitle:{zh,en}, institutionName, officialPage, license}`,
-  ].join('\n');
-}
-
 const SAMPLE_BATCH_JSON = JSON.stringify(
   [
     {
@@ -190,7 +182,7 @@ const CRAWLER_PRESETS = [
     id: 'smithsonian',
     label: 'Smithsonian Open Access (CC0)',
     script: 'scripts/ingest/smithsonian.mjs',
-    defaultBranch: 'aerospace',
+    defaultBranch: 'aerospace' as ScienceBranchId,
     defaultZone: 'rocketry-apollo',
     defaultQuery: 'unit_code:NASM AND (Apollo OR Saturn OR Rocket) AND online_media_type:Images',
     envHint: '可选环境变量 SMITHSONIAN_API_KEY（默认使用 DEMO_KEY）',
@@ -199,7 +191,7 @@ const CRAWLER_PRESETS = [
     id: 'smg-uk',
     label: 'Science Museum Group UK',
     script: 'scripts/ingest/smg-uk.mjs',
-    defaultBranch: 'computing',
+    defaultBranch: 'computing' as ScienceBranchId,
     defaultZone: 'ancient-mechanical-calc',
     defaultQuery: 'calculator,abacus,slide rule,astrolabe',
     envHint: '无需 API Key；支持 --mode computing / --mode medical',
@@ -208,7 +200,7 @@ const CRAWLER_PRESETS = [
     id: 'wellcome',
     label: 'Wellcome Collection (开放医学档案)',
     script: 'scripts/ingest/wellcome.mjs',
-    defaultBranch: 'bioscience',
+    defaultBranch: 'bioscience' as ScienceBranchId,
     defaultZone: 'medical-genetics',
     defaultQuery: 'microscope,x-ray,vaccine,genetics',
     envHint: '无需 API Key；自动过滤 CC0 / PDM / CC-BY',
@@ -217,7 +209,7 @@ const CRAWLER_PRESETS = [
     id: 'met-cleveland',
     label: 'The Met + Cleveland Museum (CC0)',
     script: 'scripts/ingest/met-cleveland.mjs',
-    defaultBranch: 'industrial',
+    defaultBranch: 'industrial' as ScienceBranchId,
     defaultZone: 'materials-metallurgy',
     defaultQuery: 'bronze,porcelain,ceramic,iron,astrolabe',
     envHint: '无需 API Key；双馆 CC0 并发采样',
@@ -226,26 +218,69 @@ const CRAWLER_PRESETS = [
     id: 'wikidata',
     label: 'Wikidata SPARQL 跨库知识图谱',
     script: 'scripts/ingest/wikidata.mjs',
-    defaultBranch: 'computing',
+    defaultBranch: 'computing' as ScienceBranchId,
     defaultZone: 'ancient-mechanical-calc',
     defaultQuery: '',
     envHint: '无需 API Key；自动携带 wikidataQid 与中英文标签',
   },
 ];
 
+interface TranslationDraft {
+  id: string;
+  enTitle: string;
+  enSubtitle: string;
+  officialPage: string;
+  zhTitle: string;
+  zhSubtitle: string;
+  summaryZh: string;
+  tagsText: string;
+}
+
 export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
-  const [tab, setTab] = useState<StudioTab>('zones');
+  const [mainTab, setMainTab] = useState<MainTab>('tasks');
   const [branchFilter, setBranchFilter] = useState<'all' | ScienceBranchId>('all');
   const [dedupIndex, setDedupIndex] = useState<DedupIndex | null>(null);
   const [rewards, setRewards] = useState<RewardsLedger | null>(null);
-  const [guideMode, setGuideMode] = useState<'human' | 'ai' | 'crawlers'>('human');
+  const [copiedId, setCopiedId] = useState<string | null>(null);
+
+  // Selected task & dual-channel execution panel state
+  const [activeTaskType, setActiveTaskType] = useState<TaskCategoryId>('ingest');
+  const [execPanelOpen, setExecPanelOpen] = useState<boolean>(false);
+  const [execChannel, setExecChannel] = useState<ExecChannel>('human');
+  const [taskBranch, setTaskBranch] = useState<ScienceBranchId>('bioscience');
+  const [taskZone, setTaskZone] = useState<string>('earth-paleontology');
+  const execPanelRef = useRef<HTMLDivElement | null>(null);
+
+  // Real shard items for translation cleaning
+  const [zoneItems, setZoneItems] = useState<ShardItemSummary[]>([]);
+  const [loadingZoneItems, setLoadingZoneItems] = useState(false);
+  const [translationDrafts, setTranslationDrafts] = useState<TranslationDraft[]>([]);
+
+  // Human ingest form state
+  const [ingestTitleZh, setIngestTitleZh] = useState('');
+  const [ingestTitleEn, setIngestTitleEn] = useState('');
+  const [ingestYear, setIngestYear] = useState('1969');
+  const [ingestInstitution, setIngestInstitution] = useState('Smithsonian');
+  const [ingestOfficialPage, setIngestOfficialPage] = useState('');
+  const [ingestSummaryZh, setIngestSummaryZh] = useState('');
+
+  // Human curation (essay.md) form state
+  const catalogArchives = useMemo(() => loadMuseumCatalog().archives, []);
+  const [curateArchiveId, setCurateArchiveId] = useState<string>('');
+  const [essayDraft, setEssayDraft] = useState<string>('');
+
+  // Collapsible Developer / AI Toolbox state (collapsed by default)
+  const [toolboxOpen, setToolboxOpen] = useState<boolean>(false);
+  const [toolboxTab, setToolboxTab] = useState<ToolboxTab>('dedup');
+  const [guideMode, setGuideMode] = useState<'crawlers' | 'ai' | 'human'>('crawlers');
+
+  // Crawler wizard state
   const [crawlerId, setCrawlerId] = useState<string>('smithsonian');
   const [crawlerBranch, setCrawlerBranch] = useState<ScienceBranchId>('aerospace');
   const [crawlerZone, setCrawlerZone] = useState<string>('rocketry-apollo');
   const [crawlerQuery, setCrawlerQuery] = useState<string>(CRAWLER_PRESETS[0].defaultQuery);
   const [crawlerLimit, setCrawlerLimit] = useState<number>(500);
   const [crawlerDryRun, setCrawlerDryRun] = useState<boolean>(false);
-  const [copiedId, setCopiedId] = useState<string | null>(null);
 
   // Dedup checker inputs
   const [chkId, setChkId] = useState('');
@@ -265,7 +300,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
   } | null>(null);
   const [batchError, setBatchError] = useState<string | null>(null);
 
-  // Claim builder inputs
+  // Claim builder inputs (for Lv.3+ in toolbox)
   const [claimBranch, setClaimBranch] = useState<ScienceBranchId>('aerospace');
   const [claimZone, setClaimZone] = useState('rocketry-apollo');
   const [claimSource, setClaimSource] = useState('Smithsonian Open Access API');
@@ -277,7 +312,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
   // Curator identity & Lv.3 permission gate
   const [activeCuratorId, setActiveCuratorId] = useState<string>('COVID-19godie');
 
-  // New pluggable branch builder inputs (Lv.3+)
+  // New pluggable branch/zone builders (Lv.3+ in toolbox)
   const [showNewBranch, setShowNewBranch] = useState(false);
   const [nbId, setNbId] = useState('');
   const [nbCode, setNbCode] = useState('ARCH');
@@ -286,7 +321,6 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
   const [nbAccent, setNbAccent] = useState('#0369a1');
   const [nbTaglineZh, setNbTaglineZh] = useState('');
 
-  // New pluggable zone builder inputs (Lv.3+)
   const [showNewZone, setShowNewZone] = useState(false);
   const [nzBranch, setNzBranch] = useState<ScienceBranchId>('computing');
   const [nzId, setNzId] = useState('');
@@ -348,6 +382,129 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
     []
   );
 
+  // Sorted zones by gap descending
+  const zonesWithGap = useMemo(() => {
+    return [...PLUGGABLE_ZONES]
+      .map((z) => {
+        const current = zoneCounts.get(`${z.branch}/${z.id}`) ?? 0;
+        const target = z.targetCount ?? 1000;
+        const gap = Math.max(0, target - current);
+        const pct = Math.min(100, Math.round((current / target) * 100));
+        return { ...z, current, target, gap, pct };
+      })
+      .sort((a, b) => b.gap - a.gap);
+  }, [zoneCounts]);
+
+  // Default to largest gap zone on initial manifest load
+  useEffect(() => {
+    if (zonesWithGap.length > 0 && shardManifest) {
+      const top = zonesWithGap[0];
+      setTaskBranch((prev) => prev || top.branch);
+      setTaskZone((prev) => prev || top.id);
+    }
+  }, [shardManifest]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const zonesForTaskBranch = useMemo(
+    () => PLUGGABLE_ZONES.filter((z) => z.branch === taskBranch),
+    [taskBranch]
+  );
+
+  useEffect(() => {
+    if (zonesForTaskBranch.length > 0 && !zonesForTaskBranch.some((z) => z.id === taskZone)) {
+      setTaskZone(zonesForTaskBranch[0].id);
+    }
+  }, [taskBranch, zonesForTaskBranch, taskZone]);
+
+  const selectedZoneMeta = useMemo(
+    () => zonesWithGap.find((z) => z.branch === taskBranch && z.id === taskZone) ?? zonesWithGap[0],
+    [zonesWithGap, taskBranch, taskZone]
+  );
+
+  // Load real shard items whenever taskZone changes and panel is open (or translate selected)
+  useEffect(() => {
+    let cancelled = false;
+    setLoadingZoneItems(true);
+    fetchZoneShardItems(taskBranch, taskZone).then((items) => {
+      if (cancelled) return;
+      setLoadingZoneItems(false);
+      const candidates = items.filter(needsTranslationCleaning);
+      const picked = (candidates.length > 0 ? candidates : items).slice(0, 4);
+      setZoneItems(picked);
+      setTranslationDrafts(
+        picked.map((item) => ({
+          id: item.id,
+          enTitle: item.title?.en ?? '',
+          enSubtitle: item.subtitle?.en ?? '',
+          officialPage: item.officialPage ?? '',
+          zhTitle: item.title?.zh ?? '',
+          zhSubtitle: item.subtitle?.zh ?? '',
+          summaryZh: item.summaryZh ?? '',
+          tagsText: (item.tags ?? []).join(', '),
+        }))
+      );
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [taskBranch, taskZone]);
+
+  // Flagship archives needing essay.md or widget.tsx
+  const curateCandidates = useMemo(() => {
+    const inZone = catalogArchives.filter((a) => a.branch === taskBranch && a.zone === taskZone);
+    const inBranch = catalogArchives.filter((a) => a.branch === taskBranch);
+    const pool = inZone.length > 0 ? inZone : inBranch.length > 0 ? inBranch : catalogArchives;
+    return [...pool].sort((a, b) => {
+      const scoreA = (a.essayMarkdown ? 0 : 2) + (a.WidgetComponent ? 0 : 1);
+      const scoreB = (b.essayMarkdown ? 0 : 2) + (b.WidgetComponent ? 0 : 1);
+      return scoreB - scoreA;
+    });
+  }, [catalogArchives, taskBranch, taskZone]);
+
+  useEffect(() => {
+    if (curateCandidates.length > 0 && !curateCandidates.some((a) => a.id === curateArchiveId)) {
+      const first = curateCandidates[0];
+      setCurateArchiveId(first.id);
+      setEssayDraft(
+        first.essayMarkdown ||
+          `# ${first.title.zh}（${first.yearLabel || first.year}）\n\n## 历史背景\n\n## 核心原理与技术突破\n\n## 为何改变世界\n\n## 馆藏出处\n- 收藏机构：${first.institution?.name || ''}\n- 官方档案：${first.links?.officialPage || ''}\n`
+      );
+    }
+  }, [curateCandidates, curateArchiveId]);
+
+  const selectedCurateArchive = useMemo(
+    () => curateCandidates.find((a) => a.id === curateArchiveId) ?? curateCandidates[0] ?? null,
+    [curateCandidates, curateArchiveId]
+  );
+
+  // Split rewards into Human vs AI leaderboards
+  const humanCurators = useMemo(
+    () => (rewards?.curators ?? []).filter((c) => c.kind !== 'agent'),
+    [rewards]
+  );
+  const aiCurators = useMemo(
+    () => (rewards?.curators ?? []).filter((c) => c.kind === 'agent'),
+    [rewards]
+  );
+
+  // Live AI prompt assembled from shared base + current task & real data
+  const activeAiPrompt = useMemo(() => {
+    if (!selectedZoneMeta) return '';
+    return buildTaskAiPrompt({
+      repoUrl,
+      taskType: activeTaskType,
+      branch: selectedZoneMeta.branch,
+      zone: selectedZoneMeta.id,
+      zoneNameZh: selectedZoneMeta.name.zh,
+      zoneNameEn: selectedZoneMeta.name.en,
+      currentCount: selectedZoneMeta.current,
+      targetCount: selectedZoneMeta.target,
+      recommendedSources: selectedZoneMeta.recommendedSources ?? [],
+      contributorId: activeCuratorId,
+      sampleItems: zoneItems,
+      targetArchive: selectedCurateArchive,
+    });
+  }, [repoUrl, activeTaskType, selectedZoneMeta, activeCuratorId, zoneItems, selectedCurateArchive]);
+
   const aiContextPayload = useMemo(() => {
     const openClaims = CLAIM_LOCKS.filter((c) => c.status === 'open').map((c) => ({
       id: c.id,
@@ -356,61 +513,101 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
       source: c.source,
       targetItems: c.targetItems,
     }));
-    const topNeededZones = [...PLUGGABLE_ZONES]
-      .map((z) => {
-        const current = zoneCounts.get(`${z.branch}/${z.id}`) ?? 0;
-        const target = z.targetCount ?? 1000;
-        return { branch: z.branch, zone: z.id, current, target, gap: Math.max(0, target - current) };
-      })
-      .sort((a, b) => b.gap - a.gap)
-      .slice(0, 5);
     return {
       studioRoute: '#/studio',
-      activeTab: tab,
+      activeTab: mainTab,
+      activeTaskType,
+      selectedZone: `${taskBranch}/${taskZone}`,
       totalZones: PLUGGABLE_ZONES.length,
       totalIndexed: shardManifest?.totalCount ?? 0,
       openClaims,
-      topNeededZones,
+      topNeededZones: zonesWithGap.slice(0, 5).map((z) => ({
+        branch: z.branch,
+        zone: z.id,
+        current: z.current,
+        target: z.target,
+        gap: z.gap,
+      })),
       manifestUrl: './data/ai-agent-manifest.json',
       dedupIndexUrl: './data/dedup-index.json',
     };
-  }, [tab, zoneCounts, shardManifest]);
-
-  const aiTakeoverPack = useMemo(
-    () =>
-      [
-        `# AI AGENT TAKEOVER PACK (COVID-19godie/cyber-museum)`,
-        `1. Read AGENTS.md & public/data/ai-agent-manifest.json first (do NOT scan whole repo).`,
-        `2. Open claims available: ${aiContextPayload.openClaims.map((c) => c.id).join(', ') || 'none'}`,
-        `3. Top needed zone: ${aiContextPayload.topNeededZones[0]?.branch}/${aiContextPayload.topNeededZones[0]?.zone} (gap: ${aiContextPayload.topNeededZones[0]?.gap})`,
-        `4. Zero-token dedup + auto-route command:`,
-        `   node scripts/ingest/reconcile.mjs raw.json --out ingest/batch.json --low pending.json`,
-        `5. Gate before PR: npm run validate:archives && npm run build`,
-      ].join('\n'),
-    [aiContextPayload]
-  );
-
-  const filteredZones = useMemo(
-    () => PLUGGABLE_ZONES.filter((z) => branchFilter === 'all' || z.branch === branchFilter),
-    [branchFilter]
-  );
-
-  const zonesForClaimBranch = useMemo(
-    () => PLUGGABLE_ZONES.filter((z) => z.branch === claimBranch),
-    [claimBranch]
-  );
-
-  useEffect(() => {
-    if (zonesForClaimBranch.length > 0 && !zonesForClaimBranch.some((z) => z.id === claimZone)) {
-      setClaimZone(zonesForClaimBranch[0].id);
-    }
-  }, [claimBranch, zonesForClaimBranch, claimZone]);
+  }, [mainTab, activeTaskType, taskBranch, taskZone, shardManifest, zonesWithGap]);
 
   const copyText = (key: string, text: string) => {
     navigator.clipboard.writeText(text);
     setCopiedId(key);
     setTimeout(() => setCopiedId(null), 1800);
   };
+
+  const openTaskPanel = (type: TaskCategoryId, branch?: ScienceBranchId, zone?: string) => {
+    setActiveTaskType(type);
+    if (branch) setTaskBranch(branch);
+    if (zone) setTaskZone(zone);
+    setMainTab('tasks');
+    setExecPanelOpen(true);
+    setTimeout(() => {
+      execPanelRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 60);
+  };
+
+  const openToolboxTool = (tool: ToolboxTab) => {
+    setToolboxOpen(true);
+    setToolboxTab(tool);
+  };
+
+  // Human ingest JSON payload
+  const humanIngestJson = useMemo(() => {
+    const slug = (ingestTitleEn || ingestTitleZh || 'new-exhibit')
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-|-$/g, '') || 'new-exhibit';
+    return JSON.stringify(
+      [
+        {
+          id: `${taskZone}-${slug}`,
+          branch: taskBranch,
+          zone: taskZone,
+          year: Number(ingestYear) || 1970,
+          yearLabel: ingestYear || '1970',
+          title: {
+            zh: ingestTitleZh || '请填写中文展品名称',
+            en: ingestTitleEn || 'English Exhibit Title',
+          },
+          subtitle: {
+            zh: ingestSummaryZh.slice(0, 36) || '一句话中文副标题',
+            en: ingestTitleEn || 'Exhibit subtitle',
+          },
+          institutionName: ingestInstitution || 'Smithsonian',
+          officialPage: ingestOfficialPage || 'https://...',
+          license: 'CC0',
+          summaryZh: ingestSummaryZh || '请填写简明中文介绍。',
+          contributors: [activeCuratorId || 'human-contributor'],
+        },
+      ],
+      null,
+      2
+    );
+  }, [taskBranch, taskZone, ingestTitleZh, ingestTitleEn, ingestYear, ingestInstitution, ingestOfficialPage, ingestSummaryZh, activeCuratorId]);
+
+  const cleanedTranslationsJson = useMemo(() => {
+    return JSON.stringify(
+      translationDrafts.map((d) => ({
+        id: d.id,
+        branch: taskBranch,
+        zone: taskZone,
+        title: { zh: d.zhTitle.trim(), en: d.enTitle },
+        subtitle: { zh: d.zhSubtitle.trim(), en: d.enSubtitle },
+        summaryZh: d.summaryZh.trim(),
+        tags: d.tagsText
+          .split(/[,，]/)
+          .map((t) => t.trim())
+          .filter(Boolean),
+        cleanedBy: activeCuratorId || 'human-contributor',
+      })),
+      null,
+      2
+    );
+  }, [translationDrafts, taskBranch, taskZone, activeCuratorId]);
 
   // Single-item live dedup evaluation
   const dedupHits = useMemo(() => {
@@ -494,6 +691,17 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
     }
   };
 
+  const zonesForClaimBranch = useMemo(
+    () => PLUGGABLE_ZONES.filter((z) => z.branch === claimBranch),
+    [claimBranch]
+  );
+
+  useEffect(() => {
+    if (zonesForClaimBranch.length > 0 && !zonesForClaimBranch.some((z) => z.id === claimZone)) {
+      setClaimZone(zonesForClaimBranch[0].id);
+    }
+  }, [claimBranch, zonesForClaimBranch, claimZone]);
+
   const claimIdSlug = `${claimBranch}-${claimZone}-${claimSource
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
@@ -529,20 +737,6 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
       2
     );
   }, [claimIdSlug, claimBranch, claimZone, claimSource, claimScope, claimAssignee, claimAssigneeType, claimTarget]);
-
-  const claimDslPrompt = useMemo(
-    () =>
-      buildCompactDslPrompt({
-        branch: claimBranch,
-        zone: claimZone,
-        source: claimSource,
-        scope: claimScope,
-        existingCount: zoneCounts.get(`${claimBranch}/${claimZone}`) ?? 0,
-        targetCount: Number(claimTarget) || 500,
-        assignee: claimAssignee,
-      }),
-    [claimBranch, claimZone, claimSource, claimScope, zoneCounts, claimTarget, claimAssignee]
-  );
 
   const newZonePayload = useMemo(
     () =>
@@ -585,7 +779,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
 
   const commitViaGitHubApi = async (repoPath: string, content: string, message: string) => {
     if (!ghToken.trim()) {
-      setGhStatus('请先在「GitHub 直连」标签页填入 Personal Access Token，或使用右侧「在 GitHub 创建 PR」按钮。');
+      setGhStatus('请先展开底部「开发者 / AI 工具箱 → GitHub 直连」填入 Token，或使用「在 GitHub 提交 PR」按钮。');
       return;
     }
     setGhStatus(`正在提交 ${repoPath} 到 ${ghBranch}...`);
@@ -635,10 +829,10 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
     const qFlag = crawlerQuery.trim() ? ` --query "${crawlerQuery.trim().replace(/"/g, '\\"')}"` : '';
     const dryFlag = crawlerDryRun ? ' --dry-run' : '';
     return [
-      `# 1. 创建独立采集分支（Phase B 仅写 ingest/ 与 claims/，与 Phase C 策展零冲突）`,
+      `# 1. 创建独立采集分支（仅写 ingest/ 与 claims/，与精品策展零冲突）`,
       `git checkout -b ingest/${sliceId}`,
       ``,
-      `# 2. 运行开源博物馆采集器（自动拉取线上 dedup-index.json 预去重 + 礼貌限速）`,
+      `# 2. 运行开源博物馆采集器（自动预去重 + 礼貌限速）`,
       `node ${selectedCrawler.script} --branch ${crawlerBranch} --zone ${crawlerZone} --limit ${crawlerLimit}${qFlag} --out ${rawFile}${dryFlag}`,
       ``,
       ...(crawlerDryRun
@@ -648,12 +842,17 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
             `node scripts/ingest/reconcile.mjs ${rawFile} --slice-id ${sliceId}`,
             `rm -f ${rawFile}`,
             ``,
-            `# 4. 全库校验并提交 PR（只提交 ingest/，不要修改 archives/ 或 curations/）`,
+            `# 4. 全库校验并提交 PR`,
             `npm run validate:archives`,
             `git add ingest/${sliceId}.json && git commit -m "ingest: add ${sliceId} batch"`,
           ]),
     ].join('\n');
   }, [selectedCrawler, crawlerBranch, crawlerZone, crawlerQuery, crawlerLimit, crawlerDryRun]);
+
+  const filteredZones = useMemo(
+    () => zonesWithGap.filter((z) => branchFilter === 'all' || z.branch === branchFilter),
+    [zonesWithGap, branchFilter]
+  );
 
   return (
     <main className="editorial-shell">
@@ -662,110 +861,124 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
         type="application/json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(aiContextPayload) }}
       />
+
       <header className="pavilion-header">
         <div>
-          <span className="kicker">MUSEUM STUDIO · GITHUB-BACKED CMS &amp; COLLABORATION WORKBENCH</span>
-          <h2 className="pavilion-title">策展管理后台与多人/多 Agent 协同中心</h2>
+          <span className="kicker">MUSEUM STUDIO · 共建工作台</span>
+          <h2 className="pavilion-title">一起建设人类科技与算法博物馆</h2>
           <p className="pavilion-tagline">
-            0-Token 算法预筛 + 紧凑结构化 Agent 提示词 + Git 自动核算 Rewards 升级体系（纯静态架构，不消耗家用宽带）。
+            选一个你感兴趣的任务：可以自己在网页里填表提交，也可以一键复制指令让你的 AI 帮你干活。
           </p>
         </div>
         <div className="studio-actions">
           <button
             className="btn-primary"
             data-ai-action="copy-takeover-pack"
-            onClick={() => copyText('ai-takeover', aiTakeoverPack)}
+            onClick={() => copyText('ai-takeover', activeAiPrompt)}
           >
             <Bot size={14} />
-            {copiedId === 'ai-takeover' ? '已复制 AI 接管指令包' : '复制 AI 接管指令包'}
+            {copiedId === 'ai-takeover' ? '已复制完整 AI 指令' : '一键复制 AI 接管指令'}
           </button>
         </div>
       </header>
 
-      {/* 策展人身份与等级权限条 */}
+      {/* 贡献者身份条 */}
       <section className="studio-identity-bar">
         <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
-          <span className="pill" style={{ borderColor: isAdvancedUnlocked ? '#16a34a' : '#d97706', color: isAdvancedUnlocked ? '#16a34a' : '#d97706' }}>
+          <span
+            className="pill"
+            style={{
+              borderColor: isAdvancedUnlocked ? '#16a34a' : '#d97706',
+              color: isAdvancedUnlocked ? '#16a34a' : '#d97706',
+            }}
+          >
             Lv.{currentCurator.level} {currentCurator.rankTitle} · {currentCurator.totalXp} XP
           </span>
           <span style={{ fontSize: 13 }}>
             {isAdvancedUnlocked
-              ? '已解锁全部高级策展权限：可提议新增分馆 / 展区、发布新任务切片及参与 PR 审核。'
-              : `当前为 Lv.1–2 基础权限（可认领现有任务与提交展品）；距 Lv.3 解锁高级权限还差 ${xpToLv3} XP。`}
+              ? '已解锁全部策展权限：可直接领任务、精修馆藏、并在工具箱发布新分馆/展区。'
+              : `可自由认领任务并提交成果；再积累 ${xpToLv3} XP 升至 Lv.3 解锁新建展区权限。`}
           </span>
         </div>
         <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
           <label style={{ fontSize: 12, color: 'var(--ink-muted)', display: 'flex', alignItems: 'center', gap: 6 }}>
-            切换策展人视角:
+            当前身份:
             <select
               data-ai-field="curator-identity"
               value={activeCuratorId}
               onChange={(e) => setActiveCuratorId(e.target.value)}
-              style={{ padding: '5px 8px', borderRadius: 8, border: '1px solid var(--border)', background: 'var(--bg)', color: 'var(--ink)' }}
+              style={{
+                padding: '5px 8px',
+                borderRadius: 8,
+                border: '1px solid var(--border)',
+                background: 'var(--bg)',
+                color: 'var(--ink)',
+              }}
             >
               {(rewards?.curators ?? []).map((c) => (
                 <option key={c.id} value={c.id}>
                   {c.id} (Lv.{c.level} · {c.totalXp} XP)
                 </option>
               ))}
-              <option value="guest">guest (Lv.1 · 0 XP 访客)</option>
+              <option value="guest">新访客 (Lv.1 · 0 XP)</option>
             </select>
           </label>
-          {isAdvancedUnlocked && (
-            <a className="icon-btn" href={`${repoUrl}/pulls`} target="_blank" rel="noreferrer">
-              <ExternalLink size={13} /> PR 审核队列
-            </a>
-          )}
         </div>
       </section>
 
-      {/* KPI 概览条 */}
+      {/* 精简 KPI 概览 */}
       <section className="studio-kpi-grid">
         <div className="studio-kpi-card">
-          <span className="studio-kpi-label">可插拔标准展区</span>
-          <strong className="studio-kpi-value">{PLUGGABLE_ZONES.length}</strong>
-          <span className="studio-kpi-sub">目标总容量 {totalTarget.toLocaleString()}</span>
+          <span className="studio-kpi-label">馆藏总目标</span>
+          <strong className="studio-kpi-value">{totalTarget.toLocaleString()}</strong>
+          <span className="studio-kpi-sub">覆盖 {PLUGGABLE_ZONES.length} 个主题展区</span>
         </div>
         <div className="studio-kpi-card">
-          <span className="studio-kpi-label">当前已分片入库</span>
-          <strong className="studio-kpi-value">{shardManifest?.totalCount ?? 0}</strong>
-          <span className="studio-kpi-sub">指纹库 {dedupIndex?.totalRecords ?? 0} 条</span>
-        </div>
-        <div className="studio-kpi-card">
-          <span className="studio-kpi-label">活跃认领切片</span>
-          <strong className="studio-kpi-value">{CLAIM_LOCKS.length}</strong>
+          <span className="studio-kpi-label">已收录展品</span>
+          <strong className="studio-kpi-value">{(shardManifest?.totalCount ?? 0).toLocaleString()}</strong>
           <span className="studio-kpi-sub">
-            完成 {CLAIM_LOCKS.filter((c) => c.status === 'completed').length} · 待认领{' '}
-            {CLAIM_LOCKS.filter((c) => c.status === 'open').length}
+            还需补充 {Math.max(0, totalTarget - (shardManifest?.totalCount ?? 0)).toLocaleString()} 件
           </span>
         </div>
         <div className="studio-kpi-card">
-          <span className="studio-kpi-label">在榜策展人 / Agent</span>
+          <span className="studio-kpi-label">待精修旗舰藏品</span>
+          <strong className="studio-kpi-value">
+            {catalogArchives.filter((a) => !a.essayMarkdown || !a.WidgetComponent).length}
+          </strong>
+          <span className="studio-kpi-sub">缺深度导览或交互演示</span>
+        </div>
+        <div className="studio-kpi-card">
+          <span className="studio-kpi-label">共建贡献者</span>
           <strong className="studio-kpi-value">{rewards?.totalCurators ?? 0}</strong>
-          <span className="studio-kpi-sub">Git 账本自动核算 XP</span>
+          <span className="studio-kpi-sub">
+            人类 {humanCurators.length} 位 · AI {aiCurators.length} 个
+          </span>
         </div>
       </section>
 
-      {/* Studio Tabs */}
+      {/* 3 个大白话主标签 */}
       <div className="pavilion-toolbar" style={{ marginBottom: 16 }}>
         <div className="mode-switch">
-          <button data-ai-tab="zones" className={tab === 'zones' ? 'active' : ''} onClick={() => setTab('zones')}>
-            <Layers size={14} /> 展区蓝图 ({PLUGGABLE_ZONES.length})
+          <button
+            data-ai-tab="tasks"
+            className={mainTab === 'tasks' ? 'active' : ''}
+            onClick={() => setMainTab('tasks')}
+          >
+            <Sparkles size={14} /> 领任务
           </button>
-          <button data-ai-tab="claims" className={tab === 'claims' ? 'active' : ''} onClick={() => setTab('claims')}>
-            <Lock size={14} /> 认领锁 &amp; 提示词 ({CLAIM_LOCKS.length})
+          <button
+            data-ai-tab="gaps"
+            className={mainTab === 'gaps' ? 'active' : ''}
+            onClick={() => setMainTab('gaps')}
+          >
+            <Layers size={14} /> 展区缺口 ({PLUGGABLE_ZONES.length})
           </button>
-          <button data-ai-tab="dedup" className={tab === 'dedup' ? 'active' : ''} onClick={() => setTab('dedup')}>
-            <Database size={14} /> 查重与自动归类
-          </button>
-          <button data-ai-tab="rewards" className={tab === 'rewards' ? 'active' : ''} onClick={() => setTab('rewards')}>
-            <Trophy size={14} /> 策展荣誉榜
-          </button>
-          <button data-ai-tab="guide" className={tab === 'guide' ? 'active' : ''} onClick={() => setTab('guide')}>
-            <BookOpen size={14} /> 使用说明 (人类/AI)
-          </button>
-          <button data-ai-tab="github" className={tab === 'github' ? 'active' : ''} onClick={() => setTab('github')}>
-            <KeyRound size={14} /> GitHub 直连
+          <button
+            data-ai-tab="rewards"
+            className={mainTab === 'rewards' ? 'active' : ''}
+            onClick={() => setMainTab('rewards')}
+          >
+            <Trophy size={14} /> 贡献榜 ({rewards?.totalCurators ?? 0})
           </button>
         </div>
       </div>
@@ -773,12 +986,402 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
       {ghStatus && (
         <div className="studio-status-banner">
           <span>{ghStatus}</span>
-          <button className="icon-btn" onClick={() => setGhStatus(null)}>关闭</button>
+          <button className="icon-btn" onClick={() => setGhStatus(null)}>
+            关闭
+          </button>
         </div>
       )}
 
-      {/* TAB 1: 可插拔展区蓝图 */}
-      {tab === 'zones' && (
+      {/* TAB 1: 领任务（默认首页） */}
+      {mainTab === 'tasks' && (
+        <section style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
+          <div className="studio-task-grid">
+            {TASK_CATEGORIES.map((task) => {
+              const isSelected = execPanelOpen && activeTaskType === task.id;
+              return (
+                <article
+                  key={task.id}
+                  className={`studio-task-card ${isSelected ? 'is-selected' : ''}`}
+                >
+                  <div className="studio-zone-head">
+                    <span className="pill">{task.badge}</span>
+                    <span className="studio-zone-ratio">{task.timeAndXp.split('·')[1]?.trim()}</span>
+                  </div>
+                  <h3>{task.title}</h3>
+                  <div className="studio-task-meta">
+                    <div>
+                      <strong>这个任务是什么：</strong>
+                      <span>{task.whatIsIt}</span>
+                    </div>
+                    <div>
+                      <strong>完成后博物馆会多出什么：</strong>
+                      <span>{task.museumImpact}</span>
+                    </div>
+                    <div>
+                      <strong>预计耗时 / 奖励：</strong>
+                      <span>{task.timeAndXp}</span>
+                    </div>
+                  </div>
+                  <button
+                    className={isSelected ? 'btn-primary' : 'icon-btn'}
+                    style={{ marginTop: 'auto', justifyContent: 'center' }}
+                    data-ai-action={`claim-task-${task.id}`}
+                    onClick={() => openTaskPanel(task.id)}
+                  >
+                    {isSelected ? '正在执行此任务 ↓' : '领这个任务'}
+                  </button>
+                </article>
+              );
+            })}
+          </div>
+
+          {/* 双通道执行面板 */}
+          {execPanelOpen && selectedZoneMeta && (
+            <div ref={execPanelRef} className="studio-panel studio-exec-panel">
+              <div className="studio-zone-head" style={{ flexWrap: 'wrap', marginBottom: 12 }}>
+                <div>
+                  <span className="kicker">任务执行工作区</span>
+                  <h3 style={{ margin: '2px 0 0' }}>
+                    {TASK_CATEGORIES.find((t) => t.id === activeTaskType)?.title} · {selectedZoneMeta.name.zh}
+                  </h3>
+                </div>
+                <div className="mode-switch">
+                  <button
+                    data-ai-action="channel-human"
+                    className={execChannel === 'human' ? 'active' : ''}
+                    onClick={() => setExecChannel('human')}
+                  >
+                    <PenLine size={14} /> ① 自己动手（网页内完成）
+                  </button>
+                  <button
+                    data-ai-action="channel-ai"
+                    className={execChannel === 'ai' ? 'active' : ''}
+                    onClick={() => setExecChannel('ai')}
+                  >
+                    <Bot size={14} /> ② 交给我的 AI 干（一键复制）
+                  </button>
+                </div>
+              </div>
+
+              {/* 目标分馆与展区选择器 */}
+              <div className="studio-form-grid" style={{ marginBottom: 14 }}>
+                <label>
+                  选择分馆
+                  <select
+                    value={taskBranch}
+                    onChange={(e) => setTaskBranch(e.target.value as ScienceBranchId)}
+                  >
+                    {PLUGGABLE_BRANCHES.map((b) => (
+                      <option key={b.id} value={b.id}>
+                        {b.name.zh}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <label>
+                  选择展区（当前 {selectedZoneMeta.current} / {selectedZoneMeta.target} · 缺 {selectedZoneMeta.gap}）
+                  <select value={taskZone} onChange={(e) => setTaskZone(e.target.value)}>
+                    {zonesForTaskBranch.map((z) => {
+                      const cnt = zoneCounts.get(`${z.branch}/${z.id}`) ?? 0;
+                      const gap = Math.max(0, (z.targetCount ?? 1000) - cnt);
+                      return (
+                        <option key={z.id} value={z.id}>
+                          {z.name.zh}（缺 {gap} 件）
+                        </option>
+                      );
+                    })}
+                  </select>
+                </label>
+              </div>
+
+              {/* 通道 ①：自己动手 */}
+              {execChannel === 'human' && (
+                <div className="studio-channel-box">
+                  {activeTaskType === 'ingest' && (
+                    <>
+                      <p className="pavilion-tagline" style={{ marginBottom: 12 }}>
+                        推荐从{' '}
+                        <strong>{(selectedZoneMeta.recommendedSources ?? ['Smithsonian', 'Wikidata']).join('、')}</strong>{' '}
+                        找一件公开版权展品，填好下面信息即可下载规范文件或去 GitHub 提交：
+                      </p>
+                      <div className="studio-form-grid">
+                        <label>
+                          展品中文名
+                          <input
+                            value={ingestTitleZh}
+                            onChange={(e) => setIngestTitleZh(e.target.value)}
+                            placeholder="例如：阿波罗11号指令舱"
+                          />
+                        </label>
+                        <label>
+                          英文原名
+                          <input
+                            value={ingestTitleEn}
+                            onChange={(e) => setIngestTitleEn(e.target.value)}
+                            placeholder="e.g. Apollo 11 Command Module"
+                          />
+                        </label>
+                        <label>
+                          年份
+                          <input
+                            value={ingestYear}
+                            onChange={(e) => setIngestYear(e.target.value)}
+                            placeholder="1969"
+                          />
+                        </label>
+                        <label>
+                          收藏机构
+                          <input
+                            value={ingestInstitution}
+                            onChange={(e) => setIngestInstitution(e.target.value)}
+                            placeholder="Smithsonian"
+                          />
+                        </label>
+                        <label style={{ gridColumn: '1 / -1' }}>
+                          官方页面链接（必填，用于核验版权与出处）
+                          <input
+                            value={ingestOfficialPage}
+                            onChange={(e) => setIngestOfficialPage(e.target.value)}
+                            placeholder="https://airandspace.si.edu/..."
+                          />
+                        </label>
+                        <label style={{ gridColumn: '1 / -1' }}>
+                          一句话中文介绍
+                          <input
+                            value={ingestSummaryZh}
+                            onChange={(e) => setIngestSummaryZh(e.target.value)}
+                            placeholder="简述这件展品的科学原理或历史意义"
+                          />
+                        </label>
+                      </div>
+                      <div className="studio-actions" style={{ marginTop: 14 }}>
+                        <button
+                          className="btn-primary"
+                          onClick={() => downloadTextFile(`ingest-${taskZone}.json`, humanIngestJson)}
+                        >
+                          <Download size={14} /> 下载规范 JSON
+                        </button>
+                        <a
+                          className="icon-btn"
+                          href={`${repoUrl}/new/main?filename=${encodeURIComponent(`ingest/human-${taskZone}.json`)}&value=${encodeURIComponent(humanIngestJson)}`}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          <ExternalLink size={14} /> 一键去 GitHub 提交 PR
+                        </a>
+                        <a
+                          className="icon-btn"
+                          href={`${repoUrl}/issues/new?title=${encodeURIComponent(`[扩库认领] ${selectedZoneMeta.name.zh}`)}&body=${encodeURIComponent(`认领展区：${taskBranch}/${taskZone}\n\n\`\`\`json\n${humanIngestJson}\n\`\`\``)}`}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          <ExternalLink size={14} /> 提 GitHub Issue 提交
+                        </a>
+                      </div>
+                    </>
+                  )}
+
+                  {activeTaskType === 'translate' && (
+                    <>
+                      <p className="pavilion-tagline" style={{ marginBottom: 12 }}>
+                        已为你从「{selectedZoneMeta.name.zh}」挑出{' '}
+                        {loadingZoneItems ? '加载中...' : `${translationDrafts.length} 条`} 待清洗展品，直接修改中文标题和简介即可：
+                      </p>
+                      {translationDrafts.length === 0 ? (
+                        <div className="dedup-ok">
+                          <CheckCircle2 size={16} /> 该展区暂无待加载分片，请切换其他展区或使用 AI 通道。
+                        </div>
+                      ) : (
+                        <div className="studio-claim-list">
+                          {translationDrafts.map((item, idx) => (
+                            <div key={item.id} className="studio-claim-item">
+                              <div className="studio-zone-head" style={{ marginBottom: 8 }}>
+                                <strong>
+                                  #{idx + 1} {item.enTitle || item.id}
+                                </strong>
+                                {item.officialPage && (
+                                  <a
+                                    className="studio-zone-ratio"
+                                    href={item.officialPage}
+                                    target="_blank"
+                                    rel="noreferrer"
+                                  >
+                                    查看官方原件 <ExternalLink size={11} />
+                                  </a>
+                                )}
+                              </div>
+                              <div className="studio-form-grid">
+                                <label>
+                                  中文标题（简洁准确）
+                                  <input
+                                    value={item.zhTitle}
+                                    onChange={(e) => {
+                                      const val = e.target.value;
+                                      setTranslationDrafts((prev) =>
+                                        prev.map((d, i) => (i === idx ? { ...d, zhTitle: val } : d))
+                                      );
+                                    }}
+                                  />
+                                </label>
+                                <label>
+                                  一句话中文副标题
+                                  <input
+                                    value={item.zhSubtitle}
+                                    onChange={(e) => {
+                                      const val = e.target.value;
+                                      setTranslationDrafts((prev) =>
+                                        prev.map((d, i) => (i === idx ? { ...d, zhSubtitle: val } : d))
+                                      );
+                                    }}
+                                  />
+                                </label>
+                                <label>
+                                  标签（逗号分隔）
+                                  <input
+                                    value={item.tagsText}
+                                    onChange={(e) => {
+                                      const val = e.target.value;
+                                      setTranslationDrafts((prev) =>
+                                        prev.map((d, i) => (i === idx ? { ...d, tagsText: val } : d))
+                                      );
+                                    }}
+                                  />
+                                </label>
+                                <label style={{ gridColumn: '1 / -1' }}>
+                                  中文导览简介（80~160 字）
+                                  <textarea
+                                    className="studio-textarea"
+                                    rows={2}
+                                    value={item.summaryZh}
+                                    onChange={(e) => {
+                                      const val = e.target.value;
+                                      setTranslationDrafts((prev) =>
+                                        prev.map((d, i) => (i === idx ? { ...d, summaryZh: val } : d))
+                                      );
+                                    }}
+                                  />
+                                </label>
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      )}
+                      <div className="studio-actions" style={{ marginTop: 14 }}>
+                        <button
+                          className="btn-primary"
+                          onClick={() => downloadTextFile(`cleaned-${taskZone}.json`, cleanedTranslationsJson)}
+                        >
+                          <Download size={14} /> 下载清洗后 JSON
+                        </button>
+                        <a
+                          className="icon-btn"
+                          href={`${repoUrl}/new/main?filename=${encodeURIComponent(`ingest/cleaned-${taskZone}.json`)}&value=${encodeURIComponent(cleanedTranslationsJson)}`}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          <ExternalLink size={14} /> 一键去 GitHub 提交 PR
+                        </a>
+                      </div>
+                    </>
+                  )}
+
+                  {activeTaskType === 'curate' && (
+                    <>
+                      <p className="pavilion-tagline" style={{ marginBottom: 12 }}>
+                        选一件镇馆之宝，在下面直接编写中文深度导览（<code>essay.md</code>），完成后可下载或直接去 GitHub 提交：
+                      </p>
+                      <label style={{ marginBottom: 12 }}>
+                        选择待精修旗舰藏品
+                        <select
+                          value={curateArchiveId}
+                          onChange={(e) => {
+                            const id = e.target.value;
+                            setCurateArchiveId(id);
+                            const found = curateCandidates.find((a) => a.id === id);
+                            if (found) {
+                              setEssayDraft(
+                                found.essayMarkdown ||
+                                  `# ${found.title.zh}（${found.yearLabel || found.year}）\n\n## 历史背景\n\n## 核心原理与技术突破\n\n## 为何改变世界\n\n## 馆藏出处\n- 收藏机构：${found.institution?.name || ''}\n- 官方档案：${found.links?.officialPage || ''}\n`
+                              );
+                            }
+                          }}
+                        >
+                          {curateCandidates.slice(0, 25).map((a) => (
+                            <option key={a.id} value={a.id}>
+                              {a.title.zh} ({a.branch}/{a.zone}) —{' '}
+                              {!a.essayMarkdown ? '缺导览' : '已有导览'} ·{' '}
+                              {!a.WidgetComponent ? '缺交互组件' : '已有组件'}
+                            </option>
+                          ))}
+                        </select>
+                      </label>
+                      <label>
+                        深度导览文稿（Markdown · <code>archives/{selectedCurateArchive?.branch}/{selectedCurateArchive?.id}/essay.md</code>）
+                        <textarea
+                          className="studio-textarea"
+                          rows={10}
+                          value={essayDraft}
+                          onChange={(e) => setEssayDraft(e.target.value)}
+                        />
+                      </label>
+                      <div className="studio-actions" style={{ marginTop: 14 }}>
+                        <button
+                          className="btn-primary"
+                          onClick={() =>
+                            downloadTextFile(
+                              `${selectedCurateArchive?.id || 'exhibit'}-essay.md`,
+                              essayDraft,
+                              'text/markdown;charset=utf-8'
+                            )
+                          }
+                        >
+                          <Download size={14} /> 下载 essay.md
+                        </button>
+                        {selectedCurateArchive && (
+                          <a
+                            className="icon-btn"
+                            href={`${repoUrl}/new/main?filename=${encodeURIComponent(`archives/${selectedCurateArchive.branch}/${selectedCurateArchive.id}/essay.md`)}&value=${encodeURIComponent(essayDraft)}`}
+                            target="_blank"
+                            rel="noreferrer"
+                          >
+                            <ExternalLink size={14} /> 一键去 GitHub 提交 PR
+                          </a>
+                        )}
+                      </div>
+                    </>
+                  )}
+                </div>
+              )}
+
+              {/* 通道 ②：交给我的 AI 干 */}
+              {execChannel === 'ai' && (
+                <div className="studio-channel-box">
+                  <div className="studio-zone-head" style={{ marginBottom: 8 }}>
+                    <p className="pavilion-tagline" style={{ margin: 0 }}>
+                      已为你拼好完整提示词（含仓库地址、通用规范、当前展区目标与真实待处理数据包），复制后直接发给 DeepSeek / Claude / Antigravity 即可：
+                    </p>
+                    <button
+                      className="btn-primary"
+                      style={{ flexShrink: 0, whiteSpace: 'nowrap' }}
+                      data-ai-action="copy-ai-prompt"
+                      onClick={() => copyText('exec-ai-prompt', activeAiPrompt)}
+                    >
+                      <ClipboardCopy size={14} />
+                      {copiedId === 'exec-ai-prompt' ? '已复制完整指令！' : '一键复制给 AI'}
+                    </button>
+                  </div>
+                  <pre className="studio-code" style={{ maxHeight: 340 }}>
+                    {activeAiPrompt}
+                  </pre>
+                </div>
+              )}
+            </div>
+          )}
+        </section>
+      )}
+
+      {/* TAB 2: 展区缺口 */}
+      {mainTab === 'gaps' && (
         <section>
           <div className="pavilion-toolbar">
             <div className="provenance-pills">
@@ -798,216 +1401,54 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                 </button>
               ))}
             </div>
-            <div className="studio-actions">
-              <button
-                className="icon-btn"
-                data-ai-action="toggle-new-branch"
-                disabled={!isAdvancedUnlocked}
-                title={isAdvancedUnlocked ? '提议新增一级分馆（通过审核后生效）' : `需 Lv.3 解锁（还差 ${xpToLv3} XP）`}
-                onClick={() => {
-                  setShowNewBranch((v) => !v);
-                  setShowNewZone(false);
-                }}
-              >
-                <FolderPlus size={14} /> {isAdvancedUnlocked ? (showNewBranch ? '收起新建分馆' : '新增可插拔分馆') : '新增分馆 (Lv.3 解锁)'}
-              </button>
-              <button
-                className="btn-primary"
-                data-ai-action="toggle-new-zone"
-                disabled={!isAdvancedUnlocked}
-                title={isAdvancedUnlocked ? '提议新增展区' : `需 Lv.3 解锁（还差 ${xpToLv3} XP）`}
-                onClick={() => {
-                  setShowNewZone((v) => !v);
-                  setShowNewBranch(false);
-                }}
-              >
-                <FolderPlus size={14} /> {isAdvancedUnlocked ? (showNewZone ? '收起新建展区' : '新增可插拔展区') : '新增展区 (Lv.3 解锁)'}
-              </button>
-            </div>
           </div>
-
-          {showNewBranch && isAdvancedUnlocked && (
-            <div className="studio-panel" style={{ marginBottom: 18 }}>
-              <h3>新增可插拔一级分馆 (`branches/&lt;id&gt;/branch.json` · 经 PR 审核合并后生效)</h3>
-              <div className="studio-form-grid">
-                <label>
-                  分馆 ID (小写连字符)
-                  <input value={nbId} onChange={(e) => setNbId(e.target.value)} placeholder="e.g. architecture" />
-                </label>
-                <label>
-                  分馆代号 (2~6 大写字母)
-                  <input value={nbCode} onChange={(e) => setNbCode(e.target.value)} placeholder="ARCH" />
-                </label>
-                <label>
-                  中文名称
-                  <input value={nbZh} onChange={(e) => setNbZh(e.target.value)} placeholder="建筑工程与城市结构" />
-                </label>
-                <label>
-                  英文名称
-                  <input value={nbEn} onChange={(e) => setNbEn(e.target.value)} placeholder="Architecture & Civil" />
-                </label>
-                <label>
-                  主题色 (Hex)
-                  <input value={nbAccent} onChange={(e) => setNbAccent(e.target.value)} placeholder="#0369a1" />
-                </label>
-              </div>
-              <label style={{ display: 'block', marginTop: 10 }}>
-                分馆导语
-                <input
-                  style={{ width: '100%', marginTop: 4 }}
-                  value={nbTaglineZh}
-                  onChange={(e) => setNbTaglineZh(e.target.value)}
-                  placeholder="从斗拱木构、罗马穹顶到现代大跨度悬索桥与参数化建筑"
-                />
-              </label>
-              <pre className="studio-code">{newBranchPayload}</pre>
-              <div className="studio-actions">
-                <button className="icon-btn" onClick={() => copyText('nb', newBranchPayload)}>
-                  <ClipboardCopy size={14} /> {copiedId === 'nb' ? '已复制 JSON' : '复制 branch.json'}
-                </button>
-                <a
-                  className="icon-btn"
-                  href={`${repoUrl}/new/main?filename=${encodeURIComponent(`branches/${nbId || 'new-branch'}/branch.json`)}&value=${encodeURIComponent(newBranchPayload)}`}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  <ExternalLink size={14} /> 提交新分馆审核 PR
-                </a>
-                <button
-                  className="btn-primary"
-                  onClick={() =>
-                    commitViaGitHubApi(
-                      `branches/${nbId || 'new-branch'}/branch.json`,
-                      newBranchPayload,
-                      `feat(branch): propose new pavilion ${nbId || 'new-branch'}`
-                    )
-                  }
-                >
-                  <Send size={14} /> GitHub API 直接提交
-                </button>
-              </div>
-            </div>
-          )}
-
-          {showNewZone && isAdvancedUnlocked && (
-            <div className="studio-panel" style={{ marginBottom: 18 }}>
-              <h3>新增可插拔展区 (`zones/&lt;branch&gt;/&lt;id&gt;/zone.json`)</h3>
-              <div className="studio-form-grid">
-                <label>
-                  所属分馆
-                  <select value={nzBranch} onChange={(e) => setNzBranch(e.target.value as ScienceBranchId)}>
-                    {PLUGGABLE_BRANCHES.map((b) => (
-                      <option key={b.id} value={b.id}>{b.name.zh}</option>
-                    ))}
-                  </select>
-                </label>
-                <label>
-                  展区 ID (小写连字符)
-                  <input value={nzId} onChange={(e) => setNzId(e.target.value)} placeholder="e.g. ancient-hydraulics" />
-                </label>
-                <label>
-                  中文名称
-                  <input value={nzZh} onChange={(e) => setNzZh(e.target.value)} placeholder="古代水利与灌溉机械" />
-                </label>
-                <label>
-                  英文名称
-                  <input value={nzEn} onChange={(e) => setNzEn(e.target.value)} placeholder="Ancient Hydraulics" />
-                </label>
-                <label>
-                  年代跨度
-                  <input value={nzEra} onChange={(e) => setNzEra(e.target.value)} />
-                </label>
-                <label>
-                  目标容量
-                  <input type="number" value={nzTarget} onChange={(e) => setNzTarget(Number(e.target.value))} />
-                </label>
-              </div>
-              <label style={{ display: 'block', marginTop: 10 }}>
-                策展说明
-                <input
-                  style={{ width: '100%', marginTop: 4 }}
-                  value={nzDesc}
-                  onChange={(e) => setNzDesc(e.target.value)}
-                  placeholder="都江堰、阿基米德螺旋泵、翻车与水力机械演进"
-                />
-              </label>
-              <pre className="studio-code">{newZonePayload}</pre>
-              <div className="studio-actions">
-                <button className="icon-btn" onClick={() => copyText('nz', newZonePayload)}>
-                  <ClipboardCopy size={14} /> {copiedId === 'nz' ? '已复制 JSON' : '复制 zone.json'}
-                </button>
-                <a
-                  className="icon-btn"
-                  href={`${repoUrl}/new/main?filename=${encodeURIComponent(`zones/${nzBranch}/${nzId || 'new-zone'}/zone.json`)}&value=${encodeURIComponent(newZonePayload)}`}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  <ExternalLink size={14} /> 在 GitHub 创建 PR
-                </a>
-                <button
-                  className="btn-primary"
-                  onClick={() =>
-                    commitViaGitHubApi(
-                      `zones/${nzBranch}/${nzId || 'new-zone'}/zone.json`,
-                      newZonePayload,
-                      `feat(zone): add pluggable zone ${nzBranch}/${nzId || 'new-zone'}`
-                    )
-                  }
-                >
-                  <Send size={14} /> GitHub API 直接提交
-                </button>
-              </div>
-            </div>
-          )}
 
           <div className="studio-zone-grid">
             {filteredZones.map((z) => {
-              const count = zoneCounts.get(`${z.branch}/${z.id}`) ?? 0;
-              const target = z.targetCount ?? 1000;
-              const pct = Math.min(100, Math.round((count / target) * 100));
               const branchMeta = PLUGGABLE_BRANCHES.find((b) => b.id === z.branch);
-              const dslPrompt = buildCompactDslPrompt({
-                branch: z.branch,
-                zone: z.id,
-                source: (z.recommendedSources ?? ['Smithsonian', 'Wikidata']).join(', '),
-                scope: `${z.eraSpan} | ${z.name.en}`,
-                existingCount: count,
-                targetCount: target,
-                assignee: 'flash-agent',
-              });
               return (
                 <article key={`${z.branch}/${z.id}`} className="studio-zone-card">
                   <div className="studio-zone-head">
-                    <span className="pill" style={{ borderColor: branchMeta?.accent, color: branchMeta?.accent }}>
+                    <span
+                      className="pill"
+                      style={{ borderColor: branchMeta?.accent, color: branchMeta?.accent }}
+                    >
                       {branchMeta?.code} · {z.eraSpan}
                     </span>
                     <span className="studio-zone-ratio">
-                      {count} / {target.toLocaleString()} ({pct}%)
+                      {z.current} / {z.target.toLocaleString()} ({z.pct}%)
                     </span>
                   </div>
                   <h4>{z.name.zh}</h4>
-                  <p className="studio-zone-en">{z.name.en} · <code>{z.id}</code></p>
+                  <p className="studio-zone-en">
+                    缺口 <strong>{z.gap.toLocaleString()}</strong> 件 · <code>{z.id}</code>
+                  </p>
                   <p className="studio-zone-desc">{z.description}</p>
                   <div className="studio-progress-track">
                     <div
                       className="studio-progress-fill"
-                      style={{ width: `${Math.max(pct, count > 0 ? 3 : 0)}%`, background: branchMeta?.accent }}
+                      style={{
+                        width: `${Math.max(z.pct, z.current > 0 ? 3 : 0)}%`,
+                        background: branchMeta?.accent,
+                      }}
                     />
                   </div>
                   {z.recommendedSources && z.recommendedSources.length > 0 && (
                     <div className="card-tags" style={{ marginTop: 10 }}>
                       {z.recommendedSources.map((s) => (
-                        <span key={s} className="tag-badge">{s}</span>
+                        <span key={s} className="tag-badge">
+                          {s}
+                        </span>
                       ))}
                     </div>
                   )}
-                  <div className="studio-actions" style={{ marginTop: 10 }}>
+                  <div className="studio-actions" style={{ marginTop: 12 }}>
                     <button
-                      className="icon-btn"
-                      onClick={() => copyText(`dsl-${z.id}`, dslPrompt)}
+                      className="btn-primary"
+                      style={{ width: '100%', justifyContent: 'center' }}
+                      onClick={() => openTaskPanel('ingest', z.branch, z.id)}
                     >
-                      <Sparkles size={13} />
-                      {copiedId === `dsl-${z.id}` ? '已复制省Token提示词' : '复制省Token提示词'}
+                      去领这个展区的任务 →
                     </button>
                   </div>
                 </article>
@@ -1017,302 +1458,19 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
         </section>
       )}
 
-      {/* TAB 2: 认领锁 & 结构化提示词 */}
-      {tab === 'claims' && (
-        <section className="studio-two-col">
-          <div className="studio-panel">
-            <h3>当前采集切片认领锁 (`claims/*.json`)</h3>
-            <p className="pavilion-tagline" style={{ marginBottom: 12 }}>
-              每个切片锁定「分馆 + 展区 + 数据源 + 范围」，可一键复制对应 Flash Agent 省 Token 提示词。
-            </p>
-            <div className="studio-claim-list">
-              {CLAIM_LOCKS.map((c) => {
-                const cPrompt = buildCompactDslPrompt({
-                  branch: c.branch,
-                  zone: c.zone,
-                  source: c.source,
-                  scope: c.scope,
-                  existingCount: c.ingestedItems ?? 0,
-                  targetCount: c.targetItems ?? 500,
-                  assignee: c.assignee,
-                });
-                return (
-                  <div key={c.id} className="studio-claim-item">
-                    <div className="studio-zone-head">
-                      <span className={`pill claim-status-${c.status}`}>{c.status.toUpperCase()}</span>
-                      <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                        {c.rewardXpEstimate && (
-                          <span className="tag-badge" style={{ color: '#16a34a', fontWeight: 600 }}>
-                            +{c.rewardXpEstimate} XP
-                          </span>
-                        )}
-                        <span className="studio-zone-ratio">
-                          {c.assigneeType === 'agent' ? <Bot size={13} /> : <User size={13} />} {c.assignee}
-                        </span>
-                      </div>
-                    </div>
-                    <strong>{c.branch} / {c.zone} — {c.source}</strong>
-                    <p className="studio-zone-desc">{c.scope}</p>
-                    {c.acceptanceCriteria && c.acceptanceCriteria.length > 0 && (
-                      <div className="studio-zone-ratio" style={{ marginBottom: 6 }}>
-                        验收：{c.acceptanceCriteria.join(' · ')}
-                      </div>
-                    )}
-                    <div className="studio-zone-head">
-                      <span className="studio-zone-ratio">
-                        进度：{c.ingestedItems ?? 0} / {c.targetItems ?? '?'}
-                        {c.expiresAt ? ` · TTL ${c.expiresAt}` : ''}
-                      </span>
-                      <button className="icon-btn" onClick={() => copyText(`cp-${c.id}`, cPrompt)}>
-                        <Sparkles size={12} /> {copiedId === `cp-${c.id}` ? '已复制 DSL' : '复制提示词'}
-                      </button>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-
-          <div className="studio-panel">
-            <h3>{isAdvancedUnlocked ? '发布新任务 / 生成认领锁 + Flash Agent 提示词' : '发布新任务（需 Lv.3 解锁）'}</h3>
-            {!isAdvancedUnlocked ? (
-              <div className="dedup-warn" style={{ borderColor: '#d97706', color: '#d97706' }}>
-                <Lock size={18} />
+      {/* TAB 3: 贡献榜（人类手搓榜 vs AI 协作者榜） */}
+      {mainTab === 'rewards' && (
+        <section style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+          {rewards && (
+            <div className="studio-panel">
+              <div className="studio-zone-head" style={{ marginBottom: 10 }}>
                 <div>
-                  <strong>当前身份为 Lv.{currentCurator.level} {currentCurator.rankTitle}（{currentCurator.totalXp} XP）</strong>
-                  <p style={{ margin: '4px 0 0', fontSize: 13 }}>
-                    Lv.1–2 可在左侧直接认领现有 <code>OPEN</code> 任务或提交展品；达到 <strong>Lv.3 展区策展人（350 XP）</strong> 后自动解锁「发布新采集任务」与「新增分馆/展区」权限（还差 {xpToLv3} XP）。
+                  <h3 style={{ margin: 0 }}>馆员等级阶梯</h3>
+                  <p className="pavilion-tagline" style={{ margin: '4px 0 0' }}>
+                    手搓精品加权：旗舰藏品 +50 · 深度导览 +20 · 交互组件 +40 · 专题策展 +100；AI 批量采集单切片封顶防刷榜。
                   </p>
                 </div>
               </div>
-            ) : (
-            <>
-            <div className="studio-form-grid">
-              <label>
-                分馆
-                <select value={claimBranch} onChange={(e) => setClaimBranch(e.target.value as ScienceBranchId)}>
-                  {PLUGGABLE_BRANCHES.map((b) => (
-                    <option key={b.id} value={b.id}>{b.name.zh}</option>
-                  ))}
-                </select>
-              </label>
-              <label>
-                展区
-                <select value={claimZone} onChange={(e) => setClaimZone(e.target.value)}>
-                  {zonesForClaimBranch.map((z) => (
-                    <option key={z.id} value={z.id}>{z.name.zh}</option>
-                  ))}
-                </select>
-              </label>
-              <label>
-                数据源
-                <input value={claimSource} onChange={(e) => setClaimSource(e.target.value)} />
-              </label>
-              <label>
-                认领者（GitHub ID 或 Agent 名）
-                <input value={claimAssignee} onChange={(e) => setClaimAssignee(e.target.value)} />
-              </label>
-              <label>
-                执行者类型
-                <select
-                  value={claimAssigneeType}
-                  onChange={(e) => setClaimAssigneeType(e.target.value as 'human' | 'agent')}
-                >
-                  <option value="agent">AI Agent / Flash 节点</option>
-                  <option value="human">人类策展协作者</option>
-                </select>
-              </label>
-              <label>
-                预计条数
-                <input type="number" value={claimTarget} onChange={(e) => setClaimTarget(Number(e.target.value))} />
-              </label>
-            </div>
-            <label style={{ display: 'block', marginTop: 10 }}>
-              切片范围（API Query / 年代 / 分类边界）
-              <input
-                style={{ width: '100%', marginTop: 4 }}
-                value={claimScope}
-                onChange={(e) => setClaimScope(e.target.value)}
-              />
-            </label>
-            <h4 style={{ margin: '12px 0 4px', fontSize: 13 }}>认领锁 JSON (`claims/{claimIdSlug}.json`)</h4>
-            <pre className="studio-code">{claimPayload}</pre>
-            <h4 style={{ margin: '12px 0 4px', fontSize: 13 }}>紧凑结构化提示词（~140 Tokens · 配合 0-Token 预筛脚本）</h4>
-            <pre className="studio-code">{claimDslPrompt}</pre>
-            <div className="studio-actions">
-              <button className="icon-btn" onClick={() => copyText('claim-dsl', claimDslPrompt)}>
-                <Sparkles size={14} /> {copiedId === 'claim-dsl' ? '已复制 DSL 提示词' : '复制 Agent 提示词'}
-              </button>
-              <button className="icon-btn" onClick={() => copyText('claim', claimPayload)}>
-                <ClipboardCopy size={14} /> {copiedId === 'claim' ? '已复制锁' : '复制认领锁'}
-              </button>
-              <a
-                className="icon-btn"
-                href={`${repoUrl}/new/main?filename=${encodeURIComponent(`claims/${claimIdSlug}.json`)}&value=${encodeURIComponent(claimPayload)}`}
-                target="_blank"
-                rel="noreferrer"
-              >
-                <ExternalLink size={14} /> 在 GitHub 创建认领 PR
-              </a>
-              <button
-                className="btn-primary"
-                onClick={() =>
-                  commitViaGitHubApi(
-                    `claims/${claimIdSlug}.json`,
-                    claimPayload,
-                    `chore(claim): lock ${claimBranch}/${claimZone} for ${claimAssignee}`
-                  )
-                }
-              >
-                <Send size={14} /> 直接写入认领锁
-              </button>
-            </div>
-            </>
-            )}
-          </div>
-        </section>
-      )}
-
-      {/* TAB 3: 提交前查重与自动归类 */}
-      {tab === 'dedup' && (
-        <section style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
-          <div className="studio-panel">
-            <h3>单条指纹预检 (`public/data/dedup-index.json`)</h3>
-            <p className="pavilion-tagline" style={{ marginBottom: 14 }}>
-              即时比对当前库内 {dedupIndex?.totalRecords ?? 0} 条指纹。
-            </p>
-            <div className="studio-form-grid">
-              <label>
-                展品 ID
-                <input value={chkId} onChange={(e) => setChkId(e.target.value)} placeholder="e.g. apollo-11-lunar-module" />
-              </label>
-              <label>
-                官方页面 URL
-                <input value={chkUrl} onChange={(e) => setChkUrl(e.target.value)} placeholder="https://airandspace.si.edu/..." />
-              </label>
-              <label>
-                机构名称
-                <input value={chkInst} onChange={(e) => setChkInst(e.target.value)} />
-              </label>
-              <label>
-                机构馆藏号
-                <input value={chkAcc} onChange={(e) => setChkAcc(e.target.value)} placeholder="e.g. A19700102000" />
-              </label>
-              <label>
-                Wikidata QID
-                <input value={chkQid} onChange={(e) => setChkQid(e.target.value)} placeholder="e.g. Q42837" />
-              </label>
-              <label>
-                标题 + 年份
-                <div style={{ display: 'flex', gap: 6 }}>
-                  <input style={{ flex: 2 }} value={chkTitle} onChange={(e) => setChkTitle(e.target.value)} placeholder="Voyager" />
-                  <input style={{ flex: 1 }} value={chkYear} onChange={(e) => setChkYear(e.target.value)} placeholder="1977" />
-                </div>
-              </label>
-            </div>
-
-            <div className="studio-dedup-result" style={{ marginTop: 16 }}>
-              {dedupHits.length === 0 ? (
-                <div className="dedup-ok">
-                  <CheckCircle2 size={18} />
-                  <span>
-                    <Search size={14} style={{ verticalAlign: 'middle', marginRight: 4 }} />
-                    未检测到重复指纹，可以安全采集或提交！
-                  </span>
-                </div>
-              ) : (
-                <div className="dedup-warn">
-                  <AlertTriangle size={18} />
-                  <div>
-                    <strong>检测到 {dedupHits.length} 处指纹冲突（将触发 CI 拦截）：</strong>
-                    <ul>
-                      {dedupHits.map((h) => (
-                        <li key={h.field + h.value}>
-                          [{h.field}] <code>{h.value}</code> 已被现有展品 <code>{h.existingId}</code> 占用
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </div>
-              )}
-            </div>
-          </div>
-
-          <div className="studio-panel">
-            <div className="studio-zone-head" style={{ marginBottom: 8 }}>
-              <h3 style={{ margin: 0 }}>批量 JSON 冲突剥离 &amp; 0-Token 两段式自动归类</h3>
-              <button className="icon-btn" onClick={() => setBatchRaw(SAMPLE_BATCH_JSON)}>
-                加载 3 条混合示例（含 1 冲突 + 1 高置信 + 1 低置信）
-              </button>
-            </div>
-            <p className="pavilion-tagline" style={{ marginBottom: 10 }}>
-              粘贴采集原始 JSON 数组（或命令行运行 <code>npm run reconcile -- raw.json</code>）：自动剔除冲突项，高/中置信度直接路由至对应展区，低置信度单独剥离给 Flash Agent。
-            </p>
-            <textarea
-              data-ai-field="batch-raw"
-              className="studio-textarea"
-              rows={7}
-              value={batchRaw}
-              onChange={(e) => setBatchRaw(e.target.value)}
-              placeholder='[{"id":"...","title":{"en":"..."},"year":1969,"officialPage":"https://..."}]'
-            />
-            <div className="studio-actions" style={{ marginTop: 10 }}>
-              <button data-ai-action="run-batch-triage" className="btn-primary" onClick={runBatchTriage}>
-                运行查重剥离与自动归类
-              </button>
-            </div>
-            {batchError && <p style={{ color: '#dc2626', fontSize: 13 }}>{batchError}</p>}
-
-            {batchResult && (
-              <div className="studio-triage-grid" style={{ marginTop: 14 }}>
-                <div className="studio-triage-box">
-                  <strong style={{ color: '#dc2626' }}>1. 已自动剔除冲突 ({batchResult.conflicts.length})</strong>
-                  <pre className="studio-code">{JSON.stringify(batchResult.conflicts, null, 2)}</pre>
-                </div>
-                <div className="studio-triage-box">
-                  <div className="studio-zone-head">
-                    <strong style={{ color: '#16a34a' }}>2. 0-Token 自动归类直入 (`ingest/`) ({batchResult.routed.length})</strong>
-                    <button
-                      className="icon-btn"
-                      onClick={() => copyText('routed', JSON.stringify(batchResult.routed, null, 2))}
-                    >
-                      <ClipboardCopy size={12} /> {copiedId === 'routed' ? '已复制' : '复制干净包'}
-                    </button>
-                  </div>
-                  <pre className="studio-code">{JSON.stringify(batchResult.routed, null, 2)}</pre>
-                </div>
-                <div className="studio-triage-box">
-                  <div className="studio-zone-head">
-                    <strong style={{ color: '#d97706' }}>3. 低置信度待 Flash Agent 裁定 ({batchResult.lowConfidence.length})</strong>
-                    <button
-                      className="icon-btn"
-                      onClick={() => copyText('low', JSON.stringify(batchResult.lowConfidence, null, 2))}
-                    >
-                      <ClipboardCopy size={12} /> {copiedId === 'low' ? '已复制' : '复制待裁定'}
-                    </button>
-                  </div>
-                  <pre className="studio-code">{JSON.stringify(batchResult.lowConfidence, null, 2)}</pre>
-                </div>
-              </div>
-            )}
-          </div>
-        </section>
-      )}
-
-      {/* TAB 4: Rewards 策展荣誉榜 */}
-      {tab === 'rewards' && (
-        <section className="studio-panel">
-          <div className="studio-zone-head" style={{ marginBottom: 10 }}>
-            <div>
-              <h3 style={{ margin: 0 }}>策展人贡献积分与等级账本 (`public/data/rewards-ledger.json`)</h3>
-              <p className="pavilion-tagline" style={{ margin: '4px 0 0' }}>
-                双轨防刷核算：策展精修分（旗舰 +50 / 长文 +20 / 交互组件 +40 / Scrollytelling +100）+ 算力采集分（单切片封顶 + 对数衰减），由 CI 自动统计。
-              </p>
-            </div>
-          </div>
-
-          {rewards && (
-            <>
               <div className="studio-rank-strip">
                 {rewards.levels.map((lv) => (
                   <div key={lv.level} className="studio-rank-pill">
@@ -1322,9 +1480,25 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                   </div>
                 ))}
               </div>
+            </div>
+          )}
 
-              <div className="studio-rewards-list" style={{ marginTop: 14 }}>
-                {rewards.curators.map((c, idx) => {
+          <div className="studio-two-col">
+            {/* 人类手搓榜 */}
+            <div className="studio-panel">
+              <div className="studio-zone-head" style={{ marginBottom: 10 }}>
+                <h3 style={{ margin: 0, display: 'flex', alignItems: 'center', gap: 6 }}>
+                  <User size={16} /> 人类手搓榜 ({humanCurators.length})
+                </h3>
+                <span className="pill" style={{ borderColor: '#16a34a', color: '#16a34a' }}>
+                  精品策展优先
+                </span>
+              </div>
+              <p className="pavilion-tagline" style={{ marginBottom: 12 }}>
+                鼓励专业人士与爱好者手搓深度导览、交互组件与精品藏品，不被批量自动化数据淹没。
+              </p>
+              <div className="studio-rewards-list">
+                {humanCurators.map((c, idx) => {
                   const pct = c.nextLevelXp
                     ? Math.min(100, Math.round((c.totalXp / c.nextLevelXp) * 100))
                     : 100;
@@ -1334,28 +1508,28 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                         <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
                           <span className="reward-rank-num">#{idx + 1}</span>
                           <div>
-                            <strong style={{ fontSize: 15 }}>
-                              {c.kind === 'agent' ? <Bot size={14} style={{ verticalAlign: 'middle', marginRight: 4 }} /> : <User size={14} style={{ verticalAlign: 'middle', marginRight: 4 }} />}
-                              {c.id}
-                            </strong>
+                            <strong style={{ fontSize: 15 }}>{c.id}</strong>
                             <div className="studio-zone-ratio">
-                              Lv.{c.level} {c.rankTitle} · 精修 {c.curationXp} XP + 采集 {c.ingestXp} XP
+                              Lv.{c.level} {c.rankTitle} · 精修 {c.curationXp} XP
                             </div>
                           </div>
                         </div>
                         <div style={{ textAlign: 'right' }}>
-                          <strong style={{ fontSize: 18, fontFamily: 'var(--font-mono)' }}>{c.totalXp} XP</strong>
-                          <div className="studio-zone-ratio">
-                            {c.nextLevelXp ? `距下一级 ${c.nextLevelXp - c.totalXp} XP` : '已达最高荣誉'}
-                          </div>
+                          <strong style={{ fontSize: 17, fontFamily: 'var(--font-mono)' }}>
+                            {c.totalXp} XP
+                          </strong>
                         </div>
                       </div>
                       <div className="studio-progress-track" style={{ margin: '8px 0' }}>
-                        <div className="studio-progress-fill" style={{ width: `${pct}%`, background: 'var(--accent)' }} />
+                        <div
+                          className="studio-progress-fill"
+                          style={{ width: `${pct}%`, background: '#16a34a' }}
+                        />
                       </div>
-                      <div className="studio-zone-head">
+                      <div className="studio-zone-head" style={{ flexWrap: 'wrap' }}>
                         <span className="studio-zone-ratio">
-                          旗舰 {c.archivesCount} · 长文 {c.essaysCount} · 组件 {c.widgetsCount} · 专题 {c.curationsCount} · 批量入库 {c.ingestedItemsCount}
+                          旗舰 {c.archivesCount} · 导览 {c.essaysCount} · 组件 {c.widgetsCount} · 专题{' '}
+                          {c.curationsCount}
                         </span>
                         <div className="card-tags">
                           {c.badges.map((b) => (
@@ -1370,211 +1544,554 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                   );
                 })}
               </div>
-            </>
-          )}
+            </div>
+
+            {/* AI 协作者榜 */}
+            <div className="studio-panel">
+              <div className="studio-zone-head" style={{ marginBottom: 10 }}>
+                <h3 style={{ margin: 0, display: 'flex', alignItems: 'center', gap: 6 }}>
+                  <Bot size={16} /> AI 协作者榜 ({aiCurators.length})
+                </h3>
+                <span className="pill">自动化扩库节点</span>
+              </div>
+              <p className="pavilion-tagline" style={{ marginBottom: 12 }}>
+                记录各 AI Agent 与开源采集脚本对空缺展区的批量扩库与清洗贡献。
+              </p>
+              <div className="studio-rewards-list">
+                {aiCurators.map((c, idx) => {
+                  const pct = c.nextLevelXp
+                    ? Math.min(100, Math.round((c.totalXp / c.nextLevelXp) * 100))
+                    : 100;
+                  return (
+                    <article key={c.id} className="studio-reward-card">
+                      <div className="studio-zone-head">
+                        <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+                          <span className="reward-rank-num">#{idx + 1}</span>
+                          <div>
+                            <strong style={{ fontSize: 15 }}>{c.id}</strong>
+                            <div className="studio-zone-ratio">
+                              Lv.{c.level} {c.rankTitle} · 采集 {c.ingestXp} XP
+                            </div>
+                          </div>
+                        </div>
+                        <div style={{ textAlign: 'right' }}>
+                          <strong style={{ fontSize: 17, fontFamily: 'var(--font-mono)' }}>
+                            {c.totalXp} XP
+                          </strong>
+                        </div>
+                      </div>
+                      <div className="studio-progress-track" style={{ margin: '8px 0' }}>
+                        <div
+                          className="studio-progress-fill"
+                          style={{ width: `${pct}%`, background: 'var(--accent)' }}
+                        />
+                      </div>
+                      <div className="studio-zone-head" style={{ flexWrap: 'wrap' }}>
+                        <span className="studio-zone-ratio">
+                          批量入库 {c.ingestedItemsCount} 件 · 完成切片 {c.claimsCompleted}
+                        </span>
+                        <div className="card-tags">
+                          {c.badges.map((b) => (
+                            <span key={b} className="tag-badge">
+                              <Award size={11} style={{ verticalAlign: 'middle', marginRight: 3 }} />
+                              {b}
+                            </span>
+                          ))}
+                        </div>
+                      </div>
+                    </article>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
         </section>
       )}
 
-      {/* TAB 5: 使用说明 (人类 / AI / 开源采集器) */}
-      {tab === 'guide' && (
-        <section className="studio-panel">
-          <div className="studio-zone-head" style={{ marginBottom: 14 }}>
-            <div className="provenance-pills">
+      {/* 开发者 / AI 工具箱（默认折叠） */}
+      <section className="studio-toolbox-wrap">
+        <button
+          className="studio-toolbox-toggle"
+          data-ai-action="toggle-toolbox"
+          aria-expanded={toolboxOpen}
+          onClick={() => setToolboxOpen((v) => !v)}
+        >
+          <span style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
+            <Wrench size={15} />
+            <strong>开发者 / AI 工具箱</strong>
+            <span className="studio-zone-ratio">
+              去重检测 · 开源爬虫 CLI · AI 协议与认领锁 · GitHub 直连
+            </span>
+          </span>
+          {toolboxOpen ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
+        </button>
+
+        {toolboxOpen && (
+          <div className="studio-toolbox-body">
+            <div className="provenance-pills" style={{ marginBottom: 14 }}>
               <button
-                data-ai-action="guide-human"
-                className={`prov-pill ${guideMode === 'human' ? 'active' : ''}`}
-                onClick={() => setGuideMode('human')}
+                data-ai-tab="dedup"
+                className={`prov-pill ${toolboxTab === 'dedup' ? 'active' : ''}`}
+                onClick={() => openToolboxTool('dedup')}
               >
-                <User size={13} style={{ verticalAlign: 'middle', marginRight: 4 }} />
-                人类策展与协作手册 (`docs/HUMAN_GUIDE.md`)
+                <Database size={13} /> 去重检测 ({dedupIndex?.totalRecords ?? 0})
               </button>
               <button
-                data-ai-action="guide-ai"
-                className={`prov-pill ${guideMode === 'ai' ? 'active' : ''}`}
-                onClick={() => setGuideMode('ai')}
+                data-ai-tab="guide"
+                className={`prov-pill ${toolboxTab === 'crawlers' ? 'active' : ''}`}
+                onClick={() => openToolboxTool('crawlers')}
               >
-                <Bot size={13} style={{ verticalAlign: 'middle', marginRight: 4 }} />
-                AI Agent 零冗余接管协议 (`AGENTS.md`)
+                <Terminal size={13} /> 开源爬虫 CLI 与协议
               </button>
               <button
-                data-ai-action="guide-crawlers"
-                className={`prov-pill ${guideMode === 'crawlers' ? 'active' : ''}`}
-                onClick={() => setGuideMode('crawlers')}
+                data-ai-tab="claims"
+                className={`prov-pill ${toolboxTab === 'claims' ? 'active' : ''}`}
+                onClick={() => openToolboxTool('claims')}
               >
-                <Terminal size={13} style={{ verticalAlign: 'middle', marginRight: 4 }} />
-                开源采集器向导 (`scripts/ingest/`)
+                <Lock size={13} /> 认领锁与扩展结构 ({CLAIM_LOCKS.length})
+              </button>
+              <button
+                data-ai-tab="github"
+                className={`prov-pill ${toolboxTab === 'github' ? 'active' : ''}`}
+                onClick={() => openToolboxTool('github')}
+              >
+                <KeyRound size={13} /> GitHub 直连
               </button>
             </div>
-            <button
-              className="icon-btn"
-              data-ai-action="copy-active-guide"
-              onClick={() =>
-                copyText(
-                  'active-guide',
-                  guideMode === 'human'
-                    ? humanGuideMd
-                    : guideMode === 'ai'
-                    ? agentsProtocolMd
-                    : crawlerCommandText
-                )
-              }
-            >
-              <ClipboardCopy size={13} />
-              {copiedId === 'active-guide'
-                ? '已复制'
-                : guideMode === 'human'
-                ? '复制人类手册'
-                : guideMode === 'ai'
-                ? '复制 AI 接管协议'
-                : '复制采集命令'}
-            </button>
-          </div>
 
-          {guideMode === 'crawlers' ? (
-            <div className="studio-crawler-wizard">
-              <div className="dedup-ok" style={{ marginBottom: 14 }}>
-                <CheckCircle2 size={16} />
-                <div>
-                  <strong>Phase B + Phase C 并行目录隔离规范：</strong>
-                  Phase B（开源采集器）仅写入 <code>ingest/</code> 与 <code>claims/</code>；Phase C（双语精编与策展）仅写入{' '}
-                  <code>archives/</code> 与 <code>curations/</code>。两者可同时并行提 PR，合并入 <code>main</code> 时由 CI 自动汇总全馆分片，零 Git 冲突。
+            {toolboxTab === 'dedup' && (
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+                <div className="studio-panel">
+                  <h3>单条指纹预检 (`public/data/dedup-index.json`)</h3>
+                  <div className="studio-form-grid">
+                    <label>
+                      展品 ID
+                      <input value={chkId} onChange={(e) => setChkId(e.target.value)} placeholder="e.g. apollo-11-lunar-module" />
+                    </label>
+                    <label>
+                      官方页面 URL
+                      <input value={chkUrl} onChange={(e) => setChkUrl(e.target.value)} placeholder="https://airandspace.si.edu/..." />
+                    </label>
+                    <label>
+                      机构名称
+                      <input value={chkInst} onChange={(e) => setChkInst(e.target.value)} />
+                    </label>
+                    <label>
+                      机构馆藏号
+                      <input value={chkAcc} onChange={(e) => setChkAcc(e.target.value)} placeholder="e.g. A19700102000" />
+                    </label>
+                    <label>
+                      Wikidata QID
+                      <input value={chkQid} onChange={(e) => setChkQid(e.target.value)} placeholder="e.g. Q42837" />
+                    </label>
+                    <label>
+                      标题 + 年份
+                      <div style={{ display: 'flex', gap: 6 }}>
+                        <input style={{ flex: 2 }} value={chkTitle} onChange={(e) => setChkTitle(e.target.value)} placeholder="Voyager" />
+                        <input style={{ flex: 1 }} value={chkYear} onChange={(e) => setChkYear(e.target.value)} placeholder="1977" />
+                      </div>
+                    </label>
+                  </div>
+                  <div style={{ marginTop: 12 }}>
+                    {dedupHits.length === 0 ? (
+                      <div className="dedup-ok">
+                        <CheckCircle2 size={16} />
+                        <span>
+                          <Search size={13} style={{ verticalAlign: 'middle', marginRight: 4 }} />
+                          未检测到重复指纹，可以安全采集或提交！
+                        </span>
+                      </div>
+                    ) : (
+                      <div className="dedup-warn">
+                        <AlertTriangle size={16} />
+                        <div>
+                          <strong>检测到 {dedupHits.length} 处指纹冲突：</strong>
+                          <ul>
+                            {dedupHits.map((h) => (
+                              <li key={h.field + h.value}>
+                                [{h.field}] <code>{h.value}</code> 已被 <code>{h.existingId}</code> 占用
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                </div>
+
+                <div className="studio-panel">
+                  <div className="studio-zone-head" style={{ marginBottom: 8 }}>
+                    <h3 style={{ margin: 0 }}>批量 JSON 冲突剥离 &amp; 自动归类</h3>
+                    <button className="icon-btn" onClick={() => setBatchRaw(SAMPLE_BATCH_JSON)}>
+                      加载 3 条示例
+                    </button>
+                  </div>
+                  <textarea
+                    data-ai-field="batch-raw"
+                    className="studio-textarea"
+                    rows={6}
+                    value={batchRaw}
+                    onChange={(e) => setBatchRaw(e.target.value)}
+                    placeholder='[{"id":"...","title":{"en":"..."},"year":1969,"officialPage":"https://..."}]'
+                  />
+                  <div className="studio-actions" style={{ marginTop: 10 }}>
+                    <button data-ai-action="run-batch-triage" className="btn-primary" onClick={runBatchTriage}>
+                      运行查重剥离与自动归类
+                    </button>
+                  </div>
+                  {batchError && <p style={{ color: '#dc2626', fontSize: 13 }}>{batchError}</p>}
+                  {batchResult && (
+                    <div className="studio-triage-grid" style={{ marginTop: 12 }}>
+                      <div className="studio-triage-box">
+                        <strong style={{ color: '#dc2626' }}>1. 冲突 ({batchResult.conflicts.length})</strong>
+                        <pre className="studio-code">{JSON.stringify(batchResult.conflicts, null, 2)}</pre>
+                      </div>
+                      <div className="studio-triage-box">
+                        <strong style={{ color: '#16a34a' }}>2. 自动归类 ({batchResult.routed.length})</strong>
+                        <pre className="studio-code">{JSON.stringify(batchResult.routed, null, 2)}</pre>
+                      </div>
+                      <div className="studio-triage-box">
+                        <strong style={{ color: '#d97706' }}>3. 待人工/AI 裁定 ({batchResult.lowConfidence.length})</strong>
+                        <pre className="studio-code">{JSON.stringify(batchResult.lowConfidence, null, 2)}</pre>
+                      </div>
+                    </div>
+                  )}
                 </div>
               </div>
+            )}
 
-              <div className="studio-form-grid">
-                <label>
-                  开源博物馆采集器
-                  <select
-                    value={crawlerId}
-                    onChange={(e) => {
-                      const next = CRAWLER_PRESETS.find((c) => c.id === e.target.value) ?? CRAWLER_PRESETS[0];
-                      setCrawlerId(next.id);
-                      setCrawlerBranch(next.defaultBranch);
-                      setCrawlerZone(next.defaultZone);
-                      setCrawlerQuery(next.defaultQuery);
-                    }}
+            {toolboxTab === 'crawlers' && (
+              <div className="studio-panel">
+                <div className="studio-zone-head" style={{ marginBottom: 12 }}>
+                  <div className="provenance-pills">
+                    <button
+                      data-ai-action="guide-crawlers"
+                      className={`prov-pill ${guideMode === 'crawlers' ? 'active' : ''}`}
+                      onClick={() => setGuideMode('crawlers')}
+                    >
+                      <Terminal size={13} /> 开源爬虫 CLI
+                    </button>
+                    <button
+                      data-ai-action="guide-ai"
+                      className={`prov-pill ${guideMode === 'ai' ? 'active' : ''}`}
+                      onClick={() => setGuideMode('ai')}
+                    >
+                      <Bot size={13} /> AGENTS.md 协议
+                    </button>
+                    <button
+                      data-ai-action="guide-human"
+                      className={`prov-pill ${guideMode === 'human' ? 'active' : ''}`}
+                      onClick={() => setGuideMode('human')}
+                    >
+                      <BookOpen size={13} /> HUMAN_GUIDE.md
+                    </button>
+                  </div>
+                  <button
+                    className="icon-btn"
+                    data-ai-action="copy-active-guide"
+                    onClick={() =>
+                      copyText(
+                        'active-guide',
+                        guideMode === 'human'
+                          ? humanGuideMd
+                          : guideMode === 'ai'
+                          ? agentsProtocolMd
+                          : crawlerCommandText
+                      )
+                    }
                   >
-                    {CRAWLER_PRESETS.map((c) => (
-                      <option key={c.id} value={c.id}>
-                        {c.label}
-                      </option>
-                    ))}
-                  </select>
-                </label>
+                    <ClipboardCopy size={13} />
+                    {copiedId === 'active-guide' ? '已复制' : '复制内容'}
+                  </button>
+                </div>
 
-                <label>
-                  目标分馆（Branch）
-                  <select
-                    value={crawlerBranch}
-                    onChange={(e) => {
-                      const nextBranch = e.target.value as ScienceBranchId;
-                      setCrawlerBranch(nextBranch);
-                      const firstZone = PLUGGABLE_ZONES.find((z) => z.branch === nextBranch);
-                      if (firstZone) setCrawlerZone(firstZone.id);
-                    }}
-                  >
-                    {PLUGGABLE_BRANCHES.map((b) => (
-                      <option key={b.id} value={b.id}>
-                        {b.name.zh} ({b.id})
-                      </option>
-                    ))}
-                  </select>
-                </label>
-
-                <label>
-                  目标展区（Zone）
-                  <select value={crawlerZone} onChange={(e) => setCrawlerZone(e.target.value)}>
-                    {crawlerZones.map((z) => (
-                      <option key={z.id} value={z.id}>
-                        {z.name.zh} ({z.id})
-                      </option>
-                    ))}
-                  </select>
-                </label>
-
-                <label>
-                  抓取上限（--limit）
-                  <input
-                    type="number"
-                    min={10}
-                    max={5000}
-                    step={50}
-                    value={crawlerLimit}
-                    onChange={(e) => setCrawlerLimit(Math.max(10, Number(e.target.value) || 500))}
-                  />
-                </label>
-
-                <label style={{ gridColumn: '1 / -1' }}>
-                  检索关键词（--query，逗号分隔或 API 语法；留空则使用脚本默认主题）
-                  <input
-                    value={crawlerQuery}
-                    onChange={(e) => setCrawlerQuery(e.target.value)}
-                    placeholder="例如：telescope,microscope,spectrometer"
-                  />
-                </label>
+                {guideMode === 'crawlers' ? (
+                  <>
+                    <div className="studio-form-grid">
+                      <label>
+                        采集器脚本
+                        <select
+                          value={crawlerId}
+                          onChange={(e) => {
+                            const next = CRAWLER_PRESETS.find((c) => c.id === e.target.value) ?? CRAWLER_PRESETS[0];
+                            setCrawlerId(next.id);
+                            setCrawlerBranch(next.defaultBranch);
+                            setCrawlerZone(next.defaultZone);
+                            setCrawlerQuery(next.defaultQuery);
+                          }}
+                        >
+                          {CRAWLER_PRESETS.map((c) => (
+                            <option key={c.id} value={c.id}>{c.label}</option>
+                          ))}
+                        </select>
+                      </label>
+                      <label>
+                        目标分馆
+                        <select
+                          value={crawlerBranch}
+                          onChange={(e) => {
+                            const nextBranch = e.target.value as ScienceBranchId;
+                            setCrawlerBranch(nextBranch);
+                            const firstZone = PLUGGABLE_ZONES.find((z) => z.branch === nextBranch);
+                            if (firstZone) setCrawlerZone(firstZone.id);
+                          }}
+                        >
+                          {PLUGGABLE_BRANCHES.map((b) => (
+                            <option key={b.id} value={b.id}>{b.name.zh}</option>
+                          ))}
+                        </select>
+                      </label>
+                      <label>
+                        目标展区
+                        <select value={crawlerZone} onChange={(e) => setCrawlerZone(e.target.value)}>
+                          {crawlerZones.map((z) => (
+                            <option key={z.id} value={z.id}>{z.name.zh}</option>
+                          ))}
+                        </select>
+                      </label>
+                      <label>
+                        抓取上限
+                        <input
+                          type="number"
+                          min={10}
+                          max={5000}
+                          step={50}
+                          value={crawlerLimit}
+                          onChange={(e) => setCrawlerLimit(Math.max(10, Number(e.target.value) || 500))}
+                        />
+                      </label>
+                      <label style={{ gridColumn: '1 / -1' }}>
+                        检索关键词 (--query)
+                        <input value={crawlerQuery} onChange={(e) => setCrawlerQuery(e.target.value)} />
+                      </label>
+                    </div>
+                    <div className="studio-actions" style={{ marginTop: 10, justifyContent: 'space-between' }}>
+                      <label style={{ display: 'inline-flex', alignItems: 'center', gap: 8, fontSize: 13 }}>
+                        <input
+                          type="checkbox"
+                          checked={crawlerDryRun}
+                          onChange={(e) => setCrawlerDryRun(e.target.checked)}
+                        />
+                        仅演练（--dry-run）
+                      </label>
+                      <span className="studio-zone-ratio">{selectedCrawler.envHint}</span>
+                    </div>
+                    <pre className="studio-guide-doc" style={{ marginTop: 10 }}>{crawlerCommandText}</pre>
+                  </>
+                ) : (
+                  <pre className="studio-guide-doc">
+                    {guideMode === 'human' ? humanGuideMd : agentsProtocolMd}
+                  </pre>
+                )}
               </div>
+            )}
 
-              <div className="studio-actions" style={{ marginTop: 10, justifyContent: 'space-between' }}>
-                <label style={{ display: 'inline-flex', alignItems: 'center', gap: 8, fontSize: 13 }}>
-                  <input
-                    type="checkbox"
-                    checked={crawlerDryRun}
-                    onChange={(e) => setCrawlerDryRun(e.target.checked)}
-                  />
-                  启用 <code>--dry-run</code>（仅探测条数，不写入本地文件）
-                </label>
-                <span className="pavilion-tagline" style={{ fontSize: 12 }}>
-                  提示：{selectedCrawler.envHint}
-                </span>
+            {toolboxTab === 'claims' && (
+              <div className="studio-two-col">
+                <div className="studio-panel">
+                  <h3>当前认领锁 (`claims/*.json`)</h3>
+                  <div className="studio-claim-list">
+                    {CLAIM_LOCKS.map((c) => (
+                      <div key={c.id} className="studio-claim-item">
+                        <div className="studio-zone-head">
+                          <span className={`pill claim-status-${c.status}`}>{c.status.toUpperCase()}</span>
+                          <span className="studio-zone-ratio">
+                            {c.assigneeType === 'agent' ? <Bot size={13} /> : <User size={13} />} {c.assignee}
+                          </span>
+                        </div>
+                        <strong>{c.branch} / {c.zone} — {c.source}</strong>
+                        <p className="studio-zone-desc">{c.scope}</p>
+                        <div className="studio-zone-ratio">
+                          进度：{c.ingestedItems ?? 0} / {c.targetItems ?? '?'}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="studio-panel">
+                  <h3>高级扩展（需 Lv.3 解锁）</h3>
+                  <div className="studio-actions" style={{ marginBottom: 12 }}>
+                    <button
+                      className="icon-btn"
+                      data-ai-action="toggle-new-branch"
+                      disabled={!isAdvancedUnlocked}
+                      onClick={() => {
+                        setShowNewBranch((v) => !v);
+                        setShowNewZone(false);
+                      }}
+                    >
+                      <FolderPlus size={14} /> {isAdvancedUnlocked ? '新增分馆' : `新增分馆 (Lv.3 解锁)`}
+                    </button>
+                    <button
+                      className="icon-btn"
+                      data-ai-action="toggle-new-zone"
+                      disabled={!isAdvancedUnlocked}
+                      onClick={() => {
+                        setShowNewZone((v) => !v);
+                        setShowNewBranch(false);
+                      }}
+                    >
+                      <FolderPlus size={14} /> {isAdvancedUnlocked ? '新增展区' : `新增展区 (Lv.3 解锁)`}
+                    </button>
+                    <a className="icon-btn" href="./data/ai-agent-manifest.json" target="_blank" rel="noreferrer">
+                      <ExternalLink size={13} /> ai-agent-manifest.json
+                    </a>
+                  </div>
+
+                  {showNewBranch && isAdvancedUnlocked && (
+                    <div style={{ marginBottom: 14 }}>
+                      <div className="studio-form-grid">
+                        <label>分馆 ID<input value={nbId} onChange={(e) => setNbId(e.target.value)} placeholder="architecture" /></label>
+                        <label>代号<input value={nbCode} onChange={(e) => setNbCode(e.target.value)} /></label>
+                        <label>中文名<input value={nbZh} onChange={(e) => setNbZh(e.target.value)} /></label>
+                        <label>英文名<input value={nbEn} onChange={(e) => setNbEn(e.target.value)} /></label>
+                        <label>主题色<input value={nbAccent} onChange={(e) => setNbAccent(e.target.value)} /></label>
+                        <label>导语<input value={nbTaglineZh} onChange={(e) => setNbTaglineZh(e.target.value)} /></label>
+                      </div>
+                      <pre className="studio-code">{newBranchPayload}</pre>
+                      <div className="studio-actions">
+                        <button className="icon-btn" onClick={() => copyText('nb', newBranchPayload)}>
+                          <ClipboardCopy size={13} /> 复制 branch.json
+                        </button>
+                        <button
+                          className="btn-primary"
+                          onClick={() =>
+                            commitViaGitHubApi(
+                              `branches/${nbId || 'new-branch'}/branch.json`,
+                              newBranchPayload,
+                              `feat(branch): propose ${nbId || 'new-branch'}`
+                            )
+                          }
+                        >
+                          <Send size={13} /> 提交到 GitHub
+                        </button>
+                      </div>
+                    </div>
+                  )}
+
+                  {showNewZone && isAdvancedUnlocked && (
+                    <div style={{ marginBottom: 14 }}>
+                      <div className="studio-form-grid">
+                        <label>
+                          所属分馆
+                          <select value={nzBranch} onChange={(e) => setNzBranch(e.target.value as ScienceBranchId)}>
+                            {PLUGGABLE_BRANCHES.map((b) => <option key={b.id} value={b.id}>{b.name.zh}</option>)}
+                          </select>
+                        </label>
+                        <label>展区 ID<input value={nzId} onChange={(e) => setNzId(e.target.value)} placeholder="ancient-hydraulics" /></label>
+                        <label>中文名<input value={nzZh} onChange={(e) => setNzZh(e.target.value)} /></label>
+                        <label>英文名<input value={nzEn} onChange={(e) => setNzEn(e.target.value)} /></label>
+                        <label>年代<input value={nzEra} onChange={(e) => setNzEra(e.target.value)} /></label>
+                        <label>目标容量<input type="number" value={nzTarget} onChange={(e) => setNzTarget(Number(e.target.value))} /></label>
+                        <label style={{ gridColumn: '1 / -1' }}>策展说明<input value={nzDesc} onChange={(e) => setNzDesc(e.target.value)} /></label>
+                      </div>
+                      <pre className="studio-code">{newZonePayload}</pre>
+                      <div className="studio-actions">
+                        <button className="icon-btn" onClick={() => copyText('nz', newZonePayload)}>
+                          <ClipboardCopy size={13} /> 复制 zone.json
+                        </button>
+                        <button
+                          className="btn-primary"
+                          onClick={() =>
+                            commitViaGitHubApi(
+                              `zones/${nzBranch}/${nzId || 'new-zone'}/zone.json`,
+                              newZonePayload,
+                              `feat(zone): add ${nzBranch}/${nzId || 'new-zone'}`
+                            )
+                          }
+                        >
+                          <Send size={13} /> 提交到 GitHub
+                        </button>
+                      </div>
+                    </div>
+                  )}
+
+                  {isAdvancedUnlocked && (
+                    <>
+                      <h4 style={{ margin: '10px 0 6px', fontSize: 13 }}>生成新认领锁 (`claims/{claimIdSlug}.json`)</h4>
+                      <div className="studio-form-grid">
+                        <label>
+                          分馆
+                          <select value={claimBranch} onChange={(e) => setClaimBranch(e.target.value as ScienceBranchId)}>
+                            {PLUGGABLE_BRANCHES.map((b) => <option key={b.id} value={b.id}>{b.name.zh}</option>)}
+                          </select>
+                        </label>
+                        <label>
+                          展区
+                          <select value={claimZone} onChange={(e) => setClaimZone(e.target.value)}>
+                            {zonesForClaimBranch.map((z) => <option key={z.id} value={z.id}>{z.name.zh}</option>)}
+                          </select>
+                        </label>
+                        <label>数据源<input value={claimSource} onChange={(e) => setClaimSource(e.target.value)} /></label>
+                        <label>认领者<input value={claimAssignee} onChange={(e) => setClaimAssignee(e.target.value)} /></label>
+                        <label>
+                          类型
+                          <select value={claimAssigneeType} onChange={(e) => setClaimAssigneeType(e.target.value as 'human' | 'agent')}>
+                            <option value="agent">AI Agent</option>
+                            <option value="human">人类</option>
+                          </select>
+                        </label>
+                        <label>条数<input type="number" value={claimTarget} onChange={(e) => setClaimTarget(Number(e.target.value))} /></label>
+                        <label style={{ gridColumn: '1 / -1' }}>范围<input value={claimScope} onChange={(e) => setClaimScope(e.target.value)} /></label>
+                      </div>
+                      <div className="studio-actions" style={{ marginTop: 10 }}>
+                        <button className="icon-btn" onClick={() => copyText('claim', claimPayload)}>
+                          <ClipboardCopy size={13} /> {copiedId === 'claim' ? '已复制' : '复制认领锁 JSON'}
+                        </button>
+                        <button
+                          className="btn-primary"
+                          onClick={() =>
+                            commitViaGitHubApi(
+                              `claims/${claimIdSlug}.json`,
+                              claimPayload,
+                              `chore(claim): lock ${claimBranch}/${claimZone}`
+                            )
+                          }
+                        >
+                          <Send size={13} /> 写入 GitHub
+                        </button>
+                      </div>
+                    </>
+                  )}
+                </div>
               </div>
+            )}
 
-              <pre className="studio-guide-doc" style={{ marginTop: 12 }}>
-                {crawlerCommandText}
-              </pre>
-            </div>
-          ) : (
-            <pre className="studio-guide-doc">
-              {guideMode === 'human' ? humanGuideMd : agentsProtocolMd}
-            </pre>
-          )}
-        </section>
-      )}
-
-      {/* TAB 6: GitHub 直连办公 */}
-      {tab === 'github' && (
-        <section className="studio-panel">
-          <h3>GitHub 直连办公设置（零服务器、免穿透）</h3>
-          <p className="pavilion-tagline" style={{ marginBottom: 14 }}>
-            填入具有 <code>Contents: Read &amp; Write</code> 权限的 GitHub Personal Access Token 后，可直接在浏览器内把新展区、认领锁写入 GitHub 仓库。Token 仅保存在当前标签页 <code>sessionStorage</code>。
-          </p>
-          <div className="studio-form-grid">
-            <label>
-              GitHub Personal Access Token (Fine-grained PAT)
-              <input
-                type="password"
-                value={ghToken}
-                onChange={(e) => {
-                  setGhToken(e.target.value);
-                  sessionStorage.setItem('cm_gh_pat', e.target.value);
-                }}
-                placeholder="github_pat_..."
-              />
-            </label>
-            <label>
-              目标分支
-              <input value={ghBranch} onChange={(e) => setGhBranch(e.target.value)} />
-            </label>
+            {toolboxTab === 'github' && (
+              <div className="studio-panel">
+                <h3>GitHub 直连配置（可选，Token 仅存当前标签页）</h3>
+                <div className="studio-form-grid">
+                  <label>
+                    Fine-grained PAT (Contents: Read &amp; Write)
+                    <input
+                      type="password"
+                      value={ghToken}
+                      onChange={(e) => {
+                        setGhToken(e.target.value);
+                        sessionStorage.setItem('cm_gh_pat', e.target.value);
+                      }}
+                      placeholder="github_pat_..."
+                    />
+                  </label>
+                  <label>
+                    目标分支
+                    <input value={ghBranch} onChange={(e) => setGhBranch(e.target.value)} />
+                  </label>
+                </div>
+                <div className="studio-actions" style={{ marginTop: 12 }}>
+                  <a className="icon-btn" href={`${repoUrl}/pulls`} target="_blank" rel="noreferrer">
+                    <ExternalLink size={14} /> 查看 PR 审核队列
+                  </a>
+                  <a className="icon-btn" href={`${repoUrl}/actions`} target="_blank" rel="noreferrer">
+                    <ExternalLink size={14} /> 查看 CI 校验日志
+                  </a>
+                </div>
+              </div>
+            )}
           </div>
-          <div className="studio-actions" style={{ marginTop: 14 }}>
-            <a className="icon-btn" href={`${repoUrl}/pulls`} target="_blank" rel="noreferrer">
-              <ExternalLink size={14} /> 查看 PR 审核队列
-            </a>
-            <a className="icon-btn" href={`${repoUrl}/actions`} target="_blank" rel="noreferrer">
-              <ExternalLink size={14} /> 查看 CI 查重与构建日志
-            </a>
-          </div>
-        </section>
-      )}
+        )}
+      </section>
     </main>
   );
 }
