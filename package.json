@@ -15,6 +15,7 @@
     "ingest:nasa3d": "node scripts/ingest/nasa-3d.mjs",
     "validate:archives": "node scripts/validate-archives.mjs",
     "check:links": "node scripts/check-links.mjs",
+    "review:pr": "node scripts/review-pr.mjs",
     "new:archive": "node scripts/new-archive.mjs"
   },
   "dependencies": {
