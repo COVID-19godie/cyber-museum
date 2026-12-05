@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T10:18:48.073Z",
-  "totalCount": 13446,
+  "generatedAt": "2026-12-05T10:19:15.575Z",
+  "totalCount": 13846,
   "byBranch": {
     "aerospace": 2327,
     "computing": 2677,
     "instruments": 1172,
     "industrial": 3768,
-    "bioscience": 3502
+    "bioscience": 3902
   },
   "zones": [
     {
@@ -53,13 +53,15 @@
     {
       "branch": "bioscience",
       "zone": "earth-paleontology",
-      "count": 844,
+      "count": 1244,
       "chunks": [
         "./data/shards/bioscience/earth-paleontology/chunk-000.json",
         "./data/shards/bioscience/earth-paleontology/chunk-001.json",
         "./data/shards/bioscience/earth-paleontology/chunk-002.json",
         "./data/shards/bioscience/earth-paleontology/chunk-003.json",
-        "./data/shards/bioscience/earth-paleontology/chunk-004.json"
+        "./data/shards/bioscience/earth-paleontology/chunk-004.json",
+        "./data/shards/bioscience/earth-paleontology/chunk-005.json",
+        "./data/shards/bioscience/earth-paleontology/chunk-006.json"
       ]
     },
     {
