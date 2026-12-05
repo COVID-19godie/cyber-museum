@@ -1,0 +1,55 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "antikythera-mechanism",
+  "branch": "computing",
+  "year": -100,
+  "yearLabel": "c. 100 BCE",
+  "title": {
+    "zh": "安提凯希拉机械装置",
+    "en": "Antikythera Mechanism"
+  },
+  "subtitle": {
+    "zh": "古希腊青铜齿轮天文模拟计算机",
+    "en": "Ancient Greek Bronze Geared Astronomical Calculator"
+  },
+  "institution": {
+    "name": "National Archaeological Museum, Athens",
+    "accessionNumber": "NAMA-X-15087",
+    "country": "Greece"
+  },
+  "license": "CC BY 2.5 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg"
+  },
+  "specs": [
+    {
+      "label": "齿轮数",
+      "value": "至少 30 个精密青铜差动齿轮"
+    },
+    {
+      "label": "功能",
+      "value": "日月食周期、行星位置与奥林匹克纪年"
+    }
+  ],
+  "summary": {
+    "zh": "1901 年于希腊海底沉船发现，利用周转轮系与偏心销槽模拟月球椭圆轨道不等速运动，比欧洲同类机械钟表早一千余年。",
+    "en": "Recovered from a Roman-era shipwreck, this bronze epicyclic gear train predicted eclipses and lunar anomalies 1,000 years ahead of its time."
+  },
+  "lineage": {
+    "follows": [],
+    "precedes": [
+      "astrolabe-planispheric",
+      "pascaline-1642"
+    ]
+  },
+  "tags": [
+    "Analog Computer",
+    "Gears",
+    "Astronomy"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "$schema": "../../schemas/curation.schema.json",
+  "id": "history-of-computation",
+  "branch": "computing",
+  "title": {
+    "zh": "从算珠、青铜齿轮到电子大脑：人类计算史",
+    "en": "From Beads & Bronze Gears to Electronic Minds"
+  },
+  "subtitle": {
+    "zh": "跨越两千年的算法物理化与通用编程演进长卷",
+    "en": "A 2,000-Year Scrollytelling Chronicle of Computation"
+  },
+  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/6/66/NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg",
+  "leadCurator": "COVID-19godie",
+  "estimatedMinutes": 8,
+  "chapters": [
+    {
+      "era": "公元前 200 年 – 17 世纪 · 位置制算具与机械进位",
+      "headline": {
+        "zh": "把数位与进位规则刻进木珠、青铜与黄铜齿轮",
+        "en": "Encoding Arithmetic into Beads & Brass Gears"
+      },
+      "narrative": {
+        "zh": "人类最初通过算盘实现高速十进制心手运算，而古希腊人用差动齿轮预测星象，帕斯卡则用重力棘爪攻克了机械十进制连续进位。",
+        "en": "From the bi-quinary abacus and the epicyclic Antikythera gears to Pascal's gravity-assisted carry mechanism."
+      },
+      "exhibitIds": [
+        "chinese-suanpan-abacus",
+        "antikythera-mechanism",
+        "napier-bones",
+        "pascaline-1642"
+      ],
+      "highlightId": "antikythera-mechanism"
+    },
+    {
+      "era": "19 世纪 · 穿孔卡编程与有限差分制表",
+      "headline": {
+        "zh": "软件与硬件的第一次历史性分离",
+        "en": "The First Separation of Software and Hardware"
+      },
+      "narrative": {
+        "zh": "雅卡尔用穿孔纸卡序列控制织机，直接启发巴贝奇设计自动求解多项式的差分机，以及霍勒里斯在人口普查中引爆机电数据处理革命。",
+        "en": "Jacquard's binary punched cards inspired Babbage's Difference Engine and Hollerith's census tabulators."
+      },
+      "exhibitIds": [
+        "jacquard-loom",
+        "babbage-difference-engine",
+        "hollerith-tabulator"
+      ],
+      "highlightId": "babbage-difference-engine"
+    },
+    {
+      "era": "1939 – 1947 · 密码破译与电子真空管黎明",
+      "headline": {
+        "zh": "二战密码战催化图灵机走向全电子通用计算",
+        "en": "Wartime Cryptanalysis Ignites Electronic Computing"
+      },
+      "narrative": {
+        "zh": "为破译 Enigma 与 Lorenz 密码，布莱切利园建造了 Bombe 与全电子 Colossus，随后 ENIAC 与晶体管将人类带入存储程序通用计算机纪元。",
+        "en": "Breaking Enigma spurred Turing's Bombe and Colossus, leading straight to ENIAC and the Bell Labs transistor."
+      },
+      "exhibitIds": [
+        "enigma-m3-bletchley",
+        "turing-bombe",
+        "colossus-bletchley",
+        "eniac-1945",
+        "bell-transistor-1947"
+      ],
+      "highlightId": "eniac-1945"
+    },
+    {
+      "era": "1966 – 1976 · 实时容错软件与矢量超算",
+      "headline": {
+        "zh": "飞向月球的嵌入式系统与 C 形超算",
+        "en": "Flight-Critical Software & Vector Supercomputers"
+      },
+      "narrative": {
+        "zh": "阿波罗制导计算机证明集成电路与优先级调度软件的可靠性，而 Cray-1 以环形物理布局和矢量流水线奠定现代高性能计算基石。",
+        "en": "From Margaret Hamilton's fault-tolerant AGC software to Seymour Cray's pipelined vector supercomputer."
+      },
+      "exhibitIds": [
+        "apollo-guidance-computer",
+        "cray-1-supercomputer"
+      ],
+      "highlightId": "apollo-guidance-computer"
+    }
+  ]
+}

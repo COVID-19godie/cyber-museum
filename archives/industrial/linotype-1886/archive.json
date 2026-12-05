@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "linotype-1886",
+  "branch": "industrial",
+  "year": 1886,
+  "yearLabel": "1886",
+  "title": {
+    "zh": "莱诺铸排机（Linotype Machine）",
+    "en": "Linotype Hot-Metal Typesetting Machine"
+  },
+  "subtitle": {
+    "zh": "键盘输入直接自动铸造整行铅字的「世界第八大奇迹」",
+    "en": "Keyboard-Driven Automated Line-Casting Press"
+  },
+  "institution": {
+    "name": "Museum of Applied Arts & Sciences / Deutsches Museum",
+    "accessionNumber": "MAAS-LINO",
+    "country": "USA / Germany"
+  },
+  "license": "Public Domain (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Linotype_machines,_Anthony_Hordern_and_Sons_department_store,_c._1935.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Linotype_machines%2C_Anthony_Hordern_and_Sons_department_store%2C_c._1935.jpg/1280px-Linotype_machines%2C_Anthony_Hordern_and_Sons_department_store%2C_c._1935.jpg"
+  },
+  "specs": [
+    {
+      "label": "效率",
+      "value": "排版速度比手工检字提高 5 倍以上"
+    },
+    {
+      "label": "特点",
+      "value": "机械编码齿自动回字模库"
+    }
+  ],
+  "summary": {
+    "zh": "奥特马·默根塔勒发明，打字员敲击 90 键键盘即可调出铜字模、用楔形空格条自动两端对齐并浇铸一整行铅字，彻底革新报业与出版。",
+    "en": "Othmar Mergenthaler's mechanical marvel automated justification and hot-metal line casting from a 90-key keyboard."
+  },
+  "lineage": {
+    "follows": [
+      "gutenberg-press"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Typography",
+    "Automation",
+    "Publishing"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

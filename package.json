@@ -1,0 +1,30 @@
+{
+  "name": "cyber-museum",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Human Science, Technology & Algorithm Heritage Museum — Pluggable Editorial & Scrollytelling Archive",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "validate:archives": "node scripts/validate-archives.mjs",
+    "check:links": "node scripts/check-links.mjs",
+    "new:archive": "node scripts/new-archive.mjs"
+  },
+  "dependencies": {
+    "@google/model-viewer": "^4.0.0",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.3.4",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.3"
+  }
+}

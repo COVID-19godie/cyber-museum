@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "turing-bombe",
+  "branch": "computing",
+  "year": 1940,
+  "yearLabel": "1940",
+  "title": {
+    "zh": "图灵-韦尔奇曼「炸弹」破译机（Bombe）",
+    "en": "Turing–Welchman Bombe"
+  },
+  "subtitle": {
+    "zh": "并行穷举转子状态以排除矛盾假设的机电推理机",
+    "en": "Electromechanical Logic Machine for Enigma Cryptanalysis"
+  },
+  "institution": {
+    "name": "Bletchley Park / The National Museum of Computing",
+    "accessionNumber": "BP-BOMBE-REBUILD",
+    "country": "UK"
+  },
+  "license": "CC BY-SA 4.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:The_Bombe_in_Bletchley_Park_in_2022.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/The_Bombe_in_Bletchley_Park_in_2022.jpg/1280px-The_Bombe_in_Bletchley_Park_in_2022.jpg"
+  },
+  "specs": [
+    {
+      "label": "设计者",
+      "value": "Alan Turing & Gordon Welchman"
+    },
+    {
+      "label": "核心算法",
+      "value": "基于明文猜测（Crib）的逻辑归谬闭环"
+    }
+  ],
+  "summary": {
+    "zh": "艾伦·图灵将密码破译转化为高速布尔逻辑归谬电路，利用对角板加速排除不可能的转子位置，大幅缩短每日密钥破译时间。",
+    "en": "Alan Turing's logical contradiction engine that tested Enigma wheel settings in parallel using known-plaintext cribs."
+  },
+  "lineage": {
+    "follows": [
+      "enigma-m3-bletchley",
+      "babbage-difference-engine"
+    ],
+    "precedes": [
+      "colossus-bletchley"
+    ]
+  },
+  "legacyReplicaId": "turing_machine",
+  "tags": [
+    "Alan Turing",
+    "Bletchley Park",
+    "Algorithm"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

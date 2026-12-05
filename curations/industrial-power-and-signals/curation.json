@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/curation.schema.json",
+  "id": "industrial-power-and-signals",
+  "branch": "industrial",
+  "title": {
+    "zh": "动力与信号：工业机械、印刷与全球电信网",
+    "en": "Power & Signals: Mechanics, Print & Telecom"
+  },
+  "subtitle": {
+    "zh": "从活字印刷、蒸汽热机到跨大西洋无线电波",
+    "en": "From Movable Type & Steam Power to Wireless Waves"
+  },
+  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Maquina_vapor_Watt_ETSIIM.jpg",
+  "leadCurator": "COVID-19godie",
+  "estimatedMinutes": 6,
+  "chapters": [
+    {
+      "era": "1450 – 1777 · 印刷、齿轮与蒸汽心脏",
+      "headline": {
+        "zh": "知识复制与热能做功的双重跃迁",
+        "en": "Mass Knowledge & Mechanical Horsepower"
+      },
+      "narrative": {
+        "zh": "古腾堡印刷机让技术图纸广泛流传，达·芬奇梳理机械传动原理，哈里森与瓦特则把精密计时和热力学效率推向工业巅峰。",
+        "en": "Gutenberg spread technical knowledge while Da Vinci, Harrison, and Watt forged modern kinematics, horology, and steam power."
+      },
+      "exhibitIds": [
+        "gutenberg-press",
+        "da-vinci-mechanisms",
+        "marine-chronometer-h4",
+        "watt-steam-engine",
+        "linotype-1886"
+      ],
+      "highlightId": "watt-steam-engine"
+    },
+    {
+      "era": "1844 – 1901 · 光速传播的编码信号",
+      "headline": {
+        "zh": "电报、电话与无线电编织全球神经网络",
+        "en": "Telegraph, Telephone & Wireless Radio"
+      },
+      "narrative": {
+        "zh": "莫尔斯点划脉冲、贝尔模拟声波与马可尼电磁波依次打破地理距离，构建起现代互联网之前的全球通信骨架。",
+        "en": "Morse pulses, Bell's acoustic waves, and Marconi's wireless telegraphy shrank the globe to light-speed."
+      },
+      "exhibitIds": [
+        "morse-telegraph-key",
+        "bell-telephone-1876",
+        "marconi-wireless-1894"
+      ],
+      "highlightId": "morse-telegraph-key"
+    }
+  ]
+}

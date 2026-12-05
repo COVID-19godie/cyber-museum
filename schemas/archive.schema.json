@@ -1,0 +1,99 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Cyber Museum Pluggable Archive Schema",
+  "type": "object",
+  "required": [
+    "id",
+    "branch",
+    "year",
+    "yearLabel",
+    "title",
+    "subtitle",
+    "institution",
+    "license",
+    "mediaLayer",
+    "links",
+    "summary",
+    "contributors"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "branch": {
+      "type": "string",
+      "enum": ["aerospace", "computing", "instruments", "industrial", "bioscience"]
+    },
+    "year": { "type": "number" },
+    "yearLabel": { "type": "string" },
+    "title": {
+      "type": "object",
+      "required": ["zh", "en"],
+      "properties": {
+        "zh": { "type": "string", "minLength": 1 },
+        "en": { "type": "string", "minLength": 1 }
+      }
+    },
+    "subtitle": {
+      "type": "object",
+      "required": ["zh", "en"],
+      "properties": {
+        "zh": { "type": "string", "minLength": 1 },
+        "en": { "type": "string", "minLength": 1 }
+      }
+    },
+    "institution": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "accessionNumber": { "type": "string" },
+        "country": { "type": "string" }
+      }
+    },
+    "license": { "type": "string", "minLength": 1 },
+    "mediaLayer": {
+      "type": "string",
+      "enum": ["native-3d", "native-image", "embed-interactive", "external-dossier"]
+    },
+    "links": {
+      "type": "object",
+      "required": ["officialPage"],
+      "properties": {
+        "officialPage": { "type": "string", "format": "uri" },
+        "image": { "type": ["string", "null"], "format": "uri" },
+        "model3d": { "type": ["string", "null"], "format": "uri" },
+        "embedUrl": { "type": ["string", "null"], "format": "uri" },
+        "iiifManifest": { "type": ["string", "null"], "format": "uri" }
+      }
+    },
+    "specs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["label", "value"],
+        "properties": {
+          "label": { "type": "string" },
+          "value": { "type": "string" }
+        }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "required": ["zh", "en"],
+      "properties": {
+        "zh": { "type": "string", "minLength": 10 },
+        "en": { "type": "string", "minLength": 10 }
+      }
+    },
+    "lineage": {
+      "type": "object",
+      "properties": {
+        "follows": { "type": "array", "items": { "type": "string" } },
+        "precedes": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "legacyReplicaId": { "type": ["string", "null"] },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "contributors": { "type": "array", "minItems": 1, "items": { "type": "string" } }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "zhang-heng-seismoscope",
+  "branch": "bioscience",
+  "year": 132,
+  "yearLabel": "132 CE",
+  "title": {
+    "zh": "张衡候风地动仪（复原模型）",
+    "en": "Zhang Heng's Seismoscope"
+  },
+  "subtitle": {
+    "zh": "人类史上首台利用惯性摆感知远方地震方位的仪器",
+    "en": "World's First Inertia-Based Earthquake Direction Detector"
+  },
+  "institution": {
+    "name": "中国国家博物馆 / 东汉科学史档案",
+    "accessionNumber": "NMC-ZH-132",
+    "country": "China"
+  },
+  "license": "CC0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Zhang_Heng%27s_seismoscope.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Zhang_Heng%27s_seismoscope.jpg"
+  },
+  "specs": [
+    {
+      "label": "年代",
+      "value": "东汉阳嘉元年 (公元 132 年)"
+    },
+    {
+      "label": "原理",
+      "value": "都柱惯性悬摆 + 八方杠杆触发"
+    }
+  ],
+  "summary": {
+    "zh": "天文学家张衡利用内部悬垂都柱的惯性响应地面横波振动，配合八方位机械杠杆锁定震源方向，比西方同类地震仪早 1,700 余年。",
+    "en": "Built in 132 CE by polymath Zhang Heng, an internal inverted pendulum triggered one of eight dragons to indicate distant quake direction."
+  },
+  "lineage": {
+    "follows": [],
+    "precedes": []
+  },
+  "tags": [
+    "CC0",
+    "Earth Science",
+    "Ancient China"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

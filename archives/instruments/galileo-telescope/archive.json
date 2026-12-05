@@ -1,0 +1,57 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "galileo-telescope",
+  "branch": "instruments",
+  "year": 1609,
+  "yearLabel": "1609",
+  "title": {
+    "zh": "伽利略折射天文望远镜",
+    "en": "Galileo's Astronomical Telescope"
+  },
+  "subtitle": {
+    "zh": "首次将光学透镜指向星空并发现木星卫星的仪器",
+    "en": "Refracting Telescope That Revealed Jupiter's Moons"
+  },
+  "institution": {
+    "name": "Museo Galileo, Florence / Royal Museums Greenwich",
+    "accessionNumber": "MG-2428",
+    "country": "Italy"
+  },
+  "license": "Public Domain (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Galileo_Galilei_(1564-1642)_RMG_BHC2700.tiff",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Galileo_Galilei_%281564-1642%29_RMG_BHC2700.tiff/lossy-page1-1280px-Galileo_Galilei_%281564-1642%29_RMG_BHC2700.tiff.jpg"
+  },
+  "specs": [
+    {
+      "label": "倍率",
+      "value": "约 20× 凸物镜 + 凹目镜"
+    },
+    {
+      "label": "发现",
+      "value": "月球环形山、木星四颗卫星、金星相位"
+    }
+  ],
+  "summary": {
+    "zh": "1609 年伽利略自行磨制镜片将倍率提升至 20 倍以上，以实证观测击碎地心说天球水晶模型，开启现代观测天文学。",
+    "en": "Galileo ground lenses to reach 20x magnification in 1609, observing lunar craters and Jupiter's moons to overturn geocentrism."
+  },
+  "lineage": {
+    "follows": [
+      "astrolabe-planispheric"
+    ],
+    "precedes": [
+      "hooke-microscope-1665",
+      "hubble-telescope"
+    ]
+  },
+  "tags": [
+    "Optics",
+    "Astronomy",
+    "Scientific Revolution"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

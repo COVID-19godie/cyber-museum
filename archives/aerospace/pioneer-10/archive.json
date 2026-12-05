@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "pioneer-10",
+  "branch": "aerospace",
+  "year": 1972,
+  "yearLabel": "1972",
+  "title": {
+    "zh": "先驱者 10 号深空探测器",
+    "en": "Pioneer 10 Interstellar Probe"
+  },
+  "subtitle": {
+    "zh": "首艘穿越小行星带并飞掠木星的探测器",
+    "en": "First Spacecraft to Cross Asteroid Belt & Fly Past Jupiter"
+  },
+  "institution": {
+    "name": "NASA Ames Research Center",
+    "accessionNumber": "ARC-PN10",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://science.nasa.gov/mission/pioneer-10/",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Pioneer%2010/Pioneer%2010.glb"
+  },
+  "specs": [
+    {
+      "label": "电源",
+      "value": "4 组 SNAP-19 放射性同位素热电偶"
+    },
+    {
+      "label": "星际铭牌",
+      "value": "镀金铝制先驱者镀金铝板"
+    }
+  ],
+  "summary": {
+    "zh": "携带著名的镀金星际信息牌飞向金牛座方向，首次证实深空放射性同位素电源与深空高增益天线通信的可行性。",
+    "en": "Carrying the iconic Pioneer Plaque, it proved RTG power and deep-space dish telemetry beyond Mars."
+  },
+  "lineage": {
+    "follows": [
+      "sputnik-1"
+    ],
+    "precedes": [
+      "voyager-spacecraft"
+    ]
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "Deep Space"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "apollo-guidance-computer",
+  "branch": "computing",
+  "year": 1966,
+  "yearLabel": "1966–1969",
+  "title": {
+    "zh": "阿波罗制导计算机与实时容错软件",
+    "en": "Apollo Guidance Computer (AGC) & Software"
+  },
+  "subtitle": {
+    "zh": "最早采用集成电路的实时嵌入式航空计算机",
+    "en": "Early IC Real-Time Flight Computer & Priority-Scheduled Software"
+  },
+  "institution": {
+    "name": "MIT Instrumentation Lab / NASA",
+    "accessionNumber": "NASA-AGC-BLK2",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA / Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_-_restoration.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Margaret_Hamilton_-_restoration.jpg/1280px-Margaret_Hamilton_-_restoration.jpg"
+  },
+  "specs": [
+    {
+      "label": "逻辑芯片",
+      "value": "2,800 块双输入 NOR 门集成电路"
+    },
+    {
+      "label": "内存",
+      "value": "2K 字磁芯 RAM / 36K 字绳芯 ROM"
+    }
+  ],
+  "summary": {
+    "zh": "玛格丽特·汉密尔顿领导编写的异步抢占式实时操作系统在阿波罗 11 号着陆前成功丢弃低优先级雷达溢出任务（1202 报警），挽救了人类首次登月。",
+    "en": "Margaret Hamilton's asynchronous priority-scheduled software gracefully shed non-critical tasks during the 1202 alarm, saving Apollo 11's landing."
+  },
+  "lineage": {
+    "follows": [
+      "bell-transistor-1947",
+      "eniac-1945"
+    ],
+    "precedes": [
+      "apollo-11-lunar-module",
+      "cray-1-supercomputer"
+    ]
+  },
+  "tags": [
+    "MIT",
+    "Software Engineering",
+    "Real-Time OS"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

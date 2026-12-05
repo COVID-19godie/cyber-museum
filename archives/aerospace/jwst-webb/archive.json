@@ -1,0 +1,57 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "jwst-webb",
+  "branch": "aerospace",
+  "year": 2021,
+  "yearLabel": "2021",
+  "title": {
+    "zh": "詹姆斯·韦伯空间望远镜（JWST）",
+    "en": "James Webb Space Telescope"
+  },
+  "subtitle": {
+    "zh": "驻留日地 L2 点的 6.5 米镀金蜂窝红外巨眼",
+    "en": "6.5m Segmented Gold-Coated Infrared Observatory at L2"
+  },
+  "institution": {
+    "name": "NASA / ESA / CSA",
+    "accessionNumber": "JWST-L2",
+    "country": "USA / Europe / Canada"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://science.nasa.gov/mission/webb/",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/James%20Webb%20Space%20Telescope%20(A)/James%20Webb%20Space%20Telescope%20(A).glb",
+    "embedUrl": "https://eyes.nasa.gov/apps/exo/",
+    "image": "https://images-assets.nasa.gov/image/by-the-dozen-nasas-james-webb-space-telescope-mirrors_23938941370_o/by-the-dozen-nasas-james-webb-space-telescope-mirrors_23938941370_o~small.jpg"
+  },
+  "specs": [
+    {
+      "label": "主镜",
+      "value": "18 块镀金铍六边形子镜 (6.5 m)"
+    },
+    {
+      "label": "遮阳罩",
+      "value": "5 层聚酰亚胺低温屏蔽"
+    }
+  ],
+  "summary": {
+    "zh": "在太空自主完成 344 个单点展开动作，借助波前传感与主动光学控制算法，窥见大爆炸后数亿年的首批星系与系外行星大气光谱。",
+    "en": "Unfolded 18 gold-coated beryllium segments at Sun-Earth L2, peering into cosmic dawn and exoplanet atmospheres."
+  },
+  "lineage": {
+    "follows": [
+      "hubble-telescope"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "Infrared",
+    "L2"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

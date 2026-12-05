@@ -1,0 +1,55 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "cray-1-supercomputer",
+  "branch": "computing",
+  "year": 1976,
+  "yearLabel": "1976",
+  "title": {
+    "zh": "Cray-1 矢量超级计算机",
+    "en": "Cray-1 Vector Supercomputer"
+  },
+  "subtitle": {
+    "zh": "标志性 C 形机柜与流水线矢量处理架构",
+    "en": "Iconic C-Shaped Vector Pipeline Supercomputer"
+  },
+  "institution": {
+    "name": "Deutsches Museum / Computer History Museum",
+    "accessionNumber": "DM-CRAY1",
+    "country": "USA / Germany"
+  },
+  "license": "CC BY 2.5 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Cray-1-deutsches-museum.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Cray-1-deutsches-museum.jpg"
+  },
+  "specs": [
+    {
+      "label": "峰值算力",
+      "value": "160 MFLOPS (80 MHz)"
+    },
+    {
+      "label": "建筑学设计",
+      "value": "270° 环形机柜以缩短信号线长"
+    }
+  ],
+  "summary": {
+    "zh": "西摩·克雷为缩短高速信号传输延迟将机柜弯成 C 形，并首次将「矢量流水线寄存器」商用化，奠定现代 GPU 与科学计算加速架构。",
+    "en": "Seymour Cray curved the chassis into a C-shape to minimize wire propagation delay and pioneered pipelined vector registers."
+  },
+  "lineage": {
+    "follows": [
+      "bell-transistor-1947",
+      "apollo-guidance-computer"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Deutsches Museum",
+    "Supercomputer",
+    "Vector"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "marine-chronometer-h4",
+  "branch": "industrial",
+  "year": 1759,
+  "yearLabel": "1759",
+  "title": {
+    "zh": "约翰·哈里森航海精密时计",
+    "en": "John Harrison Marine Chronometer"
+  },
+  "subtitle": {
+    "zh": "通过高精度机械计时破解远洋经度测量难题",
+    "en": "Precision Sea Watch That Solved the Longitude Problem"
+  },
+  "institution": {
+    "name": "Royal Observatory Greenwich / National Maritime Museum",
+    "accessionNumber": "RMG-ZAA0037",
+    "country": "UK"
+  },
+  "license": "CC BY-SA 3.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Chronometer_01.JPG",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Chronometer_01.JPG/1280px-Chronometer_01.JPG"
+  },
+  "specs": [
+    {
+      "label": "补偿机制",
+      "value": "双金属片温度补偿 + 恒力发条"
+    },
+    {
+      "label": "精度",
+      "value": "航行 81 天误差仅 5.1 秒"
+    }
+  ],
+  "summary": {
+    "zh": "木匠出身的约翰·哈里森克服颠簸与温差挑战，以精准守时让航海家通过时差换算经度，彻底改变全球海洋测绘与贸易。",
+    "en": "Solved the centuries-old longitude problem with temperature-compensated escapements, losing just 5.1 seconds on an 81-day Atlantic voyage."
+  },
+  "lineage": {
+    "follows": [
+      "astrolabe-planispheric"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Horology",
+    "Navigation",
+    "Precision"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

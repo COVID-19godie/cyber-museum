@@ -1,0 +1,55 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "iss-orbital-station",
+  "branch": "aerospace",
+  "year": 1998,
+  "yearLabel": "1998–Present",
+  "title": {
+    "zh": "国际空间站（ISS）",
+    "en": "International Space Station"
+  },
+  "subtitle": {
+    "zh": "近地轨道多国共建微重力科学实验室",
+    "en": "Multinational Orbital Microgravity Research Laboratory"
+  },
+  "institution": {
+    "name": "NASA / Roscosmos / ESA / JAXA / CSA",
+    "accessionNumber": "ISS-1998",
+    "country": "International"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://www.nasa.gov/international-space-station/",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/International%20Space%20Station%20(ISS)%20(A)/International%20Space%20Station%20(ISS)%20(A).glb"
+  },
+  "specs": [
+    {
+      "label": "桁架翼展",
+      "value": "109 m"
+    },
+    {
+      "label": "轨道速度",
+      "value": "7.66 km/s (每日绕地 15.5 圈)"
+    }
+  ],
+  "summary": {
+    "zh": "人类在太空建造的最大模块化结构，自 2000 年起保持连续二十余年载人驻留，验证生命保障与在轨组装算法。",
+    "en": "Humanity's largest modular orbital structure, continuously crewed since 2000 for microgravity and life-support research."
+  },
+  "lineage": {
+    "follows": [
+      "apollo-11-lunar-module",
+      "space-shuttle"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "Orbital Lab"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

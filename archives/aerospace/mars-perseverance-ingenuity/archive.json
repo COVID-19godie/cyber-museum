@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "mars-perseverance-ingenuity",
+  "branch": "aerospace",
+  "year": 2020,
+  "yearLabel": "2020–2021",
+  "title": {
+    "zh": "毅力号火星车与机智号直升机",
+    "en": "Mars 2020 Perseverance & Ingenuity"
+  },
+  "subtitle": {
+    "zh": "实现地外天体首次动力飞行的自主巡视器",
+    "en": "Autonomous Mars Rover & First Extraterrestrial Rotorcraft"
+  },
+  "institution": {
+    "name": "NASA Jet Propulsion Laboratory (JPL)",
+    "accessionNumber": "MARS-2020",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Mars%202020%20Perseverance%20Rover/Mars%202020%20Perseverance%20Rover.glb",
+    "embedUrl": "https://eyes.nasa.gov/apps/mars2020/",
+    "image": "https://images-assets.nasa.gov/image/PIA22327/PIA22327~small.jpg"
+  },
+  "specs": [
+    {
+      "label": "自主导航",
+      "value": "AutoNav 地形视觉避障"
+    },
+    {
+      "label": "机智号飞行",
+      "value": "72 次火星大气动力飞行"
+    }
+  ],
+  "summary": {
+    "zh": "搭载地形相对导航视觉算法在杰泽罗陨石坑精准着陆，其伴飞的机智号在仅地球 1% 大气密度下完成了人类首次地外动力飞行。",
+    "en": "Landed in Jezero Crater using Terrain-Relative Navigation; companion helicopter Ingenuity achieved 72 powered flights in thin Martian air."
+  },
+  "lineage": {
+    "follows": [
+      "wright-flyer-1903",
+      "voyager-spacecraft"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "Mars",
+    "Autonomous Robotics"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

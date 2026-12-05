@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "colossus-bletchley",
+  "branch": "computing",
+  "year": 1943,
+  "yearLabel": "1943",
+  "title": {
+    "zh": "巨人计算机（Colossus Mark 1/2）",
+    "en": "Colossus Electronic Digital Computer"
+  },
+  "subtitle": {
+    "zh": "世界首批可编程全电子数字计算机",
+    "en": "World's First Programmable Electronic Digital Computer"
+  },
+  "institution": {
+    "name": "The National Museum of Computing, Bletchley Park",
+    "accessionNumber": "TNMOC-COLOSSUS",
+    "country": "UK"
+  },
+  "license": "CC BY-SA 2.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Colossus_Computer,_Bletchley_Park_-_geograph.org.uk_-_1590878.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Colossus_Computer%2C_Bletchley_Park_-_geograph.org.uk_-_1590878.jpg"
+  },
+  "specs": [
+    {
+      "label": "电子管",
+      "value": "1,600–2,400 支热电子真空管"
+    },
+    {
+      "label": "输入速度",
+      "value": "每秒 5,000 字符光电读带"
+    }
+  ],
+  "summary": {
+    "zh": "由汤米·弗劳尔斯设计用于破译洛伦茨（Lorenz）加密机，首次大规模证明数千支真空管可稳定协同执行高速布尔统计运算。",
+    "en": "Engineered by Tommy Flowers with 2,400 vacuum tubes to break Lorenz ciphers via high-speed optical paper-tape reading."
+  },
+  "lineage": {
+    "follows": [
+      "turing-bombe"
+    ],
+    "precedes": [
+      "eniac-1945"
+    ]
+  },
+  "tags": [
+    "Vacuum Tube",
+    "Bletchley Park",
+    "Electronic Computing"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

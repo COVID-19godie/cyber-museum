@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "cambrian-trilobite-smithsonian",
+  "branch": "bioscience",
+  "year": 1916,
+  "yearLabel": "508 Ma / 1916",
+  "title": {
+    "zh": "史密森尼寒武纪伯吉斯页岩三叶虫图版",
+    "en": "Smithsonian Cambrian Burgess Shale Trilobite"
+  },
+  "subtitle": {
+    "zh": "记录寒武纪生命大爆发的地球生命档案",
+    "en": "Cambrian Explosion Fossil Record from Smithsonian Collections"
+  },
+  "institution": {
+    "name": "Smithsonian National Museum of Natural History",
+    "accessionNumber": "NMNH-PAL-1916",
+    "country": "USA"
+  },
+  "license": "Public Domain (No restrictions / Smithsonian)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Cambrian_Trilobites_from_Smithsonian_miscellaneous_collections_(1916)_(14595518799).jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Cambrian_Trilobites_from_Smithsonian_miscellaneous_collections_%281916%29_%2814595518799%29.jpg/1280px-Cambrian_Trilobites_from_Smithsonian_miscellaneous_collections_%281916%29_%2814595518799%29.jpg"
+  },
+  "specs": [
+    {
+      "label": "地质时代",
+      "value": "约 5.08 亿年前寒武纪"
+    },
+    {
+      "label": "收藏者",
+      "value": "Charles Doolittle Walcott"
+    }
+  ],
+  "summary": {
+    "zh": "史密森尼自然史博物馆珍藏的早期三叶虫系统图录，见证节肢动物复眼与硬壳演化起源，是古生物分类学的核心标本档案。",
+    "en": "From Charles Walcott's Smithsonian collections, documenting early arthropod compound eyes and Cambrian biodiversity."
+  },
+  "lineage": {
+    "follows": [
+      "archaeopteryx-berlin"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Smithsonian",
+    "Paleontology",
+    "Public Domain"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

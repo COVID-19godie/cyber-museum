@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "pasteur-swan-flask",
+  "branch": "bioscience",
+  "year": 1859,
+  "yearLabel": "1859",
+  "title": {
+    "zh": "巴斯德鹅颈瓶（微生物无菌实验）",
+    "en": "Pasteur's Swan-Neck Flask"
+  },
+  "subtitle": {
+    "zh": "以优雅流体力学结构推翻「自然发生说」的经典实验器皿",
+    "en": "Glassware That Disproved Spontaneous Generation & Founded Germ Theory"
+  },
+  "institution": {
+    "name": "Institut Pasteur / Museum Meiji-Mura",
+    "accessionNumber": "IP-PASTEUR-1859",
+    "country": "France"
+  },
+  "license": "CC BY-SA 4.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Swan_neck_Flask_replica_in_the_Museum_Meiji_Mura.png",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Swan_neck_Flask_replica_in_the_Museum_Meiji_Mura.png/1280px-Swan_neck_Flask_replica_in_the_Museum_Meiji_Mura.png"
+  },
+  "specs": [
+    {
+      "label": "设计巧妙处",
+      "value": "S 形弯曲玻璃管阻隔尘埃孢子同时允许空气流通"
+    },
+    {
+      "label": "意义",
+      "value": "奠定现代微生物学与外科消毒法"
+    }
+  ],
+  "summary": {
+    "zh": "路易·巴斯德利用 S 形长颈捕获空气中的悬浮微生物，证明肉汤腐败源于空气携带的微生物而非「自然生发」，彻底重塑现代医学。",
+    "en": "Pasteur's S-curved neck trapped airborne microbes while admitting air, proving germ theory and revolutionizing sterile medicine."
+  },
+  "lineage": {
+    "follows": [
+      "hooke-microscope-1665"
+    ],
+    "precedes": [
+      "roentgen-xray-1895"
+    ]
+  },
+  "tags": [
+    "Microbiology",
+    "Medicine",
+    "Experiment"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

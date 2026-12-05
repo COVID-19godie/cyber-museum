@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "franklin-dna-photo51",
+  "branch": "bioscience",
+  "year": 1952,
+  "yearLabel": "1952",
+  "title": {
+    "zh": "DNA X 射线晶体衍射「51 号照片」原理与双螺旋",
+    "en": "DNA X-Ray Diffraction & Double Helix Structure"
+  },
+  "subtitle": {
+    "zh": "揭示生命遗传密码几何对称性的 X 形衍射图样",
+    "en": "X-Shaped Diffraction Signature Unlocking the Double Helix"
+  },
+  "institution": {
+    "name": "King's College London / MRC Laboratory of Molecular Biology",
+    "accessionNumber": "KCL-PHOTO51",
+    "country": "UK"
+  },
+  "license": "CC BY-SA 3.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:X-ray-diffraction-pattern-and-DNA-molecule.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/X-ray-diffraction-pattern-and-DNA-molecule.jpg"
+  },
+  "specs": [
+    {
+      "label": "实验方法",
+      "value": "B 型水合 DNA 纤维 X 射线衍射"
+    },
+    {
+      "label": "数学推论",
+      "value": "X 形交叉条纹直接对应螺旋周期 3.4 nm"
+    }
+  ],
+  "summary": {
+    "zh": "罗莎琳德·富兰克林与雷蒙德·高斯林拍摄的 X 射线衍射图以清晰的交叉 X 形条纹给出双螺旋螺距与半径的关键定量证据，开启分子生物学纪元。",
+    "en": "Rosalind Franklin's X-ray fiber diffraction revealed the iconic X-pattern proving DNA's helical pitch and diameter."
+  },
+  "lineage": {
+    "follows": [
+      "roentgen-xray-1895"
+    ],
+    "precedes": [
+      "mri-scanner-1977"
+    ]
+  },
+  "tags": [
+    "Molecular Biology",
+    "X-Ray Diffraction",
+    "Genetics"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

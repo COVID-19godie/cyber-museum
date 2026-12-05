@@ -1,0 +1,57 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "bell-telephone-1876",
+  "branch": "industrial",
+  "year": 1876,
+  "yearLabel": "1876",
+  "title": {
+    "zh": "贝尔电磁语音电话装置",
+    "en": "Bell Acoustic Telephone Apparatus"
+  },
+  "subtitle": {
+    "zh": "将声波振动转换为连续模拟电流的跨时代发明",
+    "en": "Transducer Converting Acoustic Waves into Analog Electrical Signals"
+  },
+  "institution": {
+    "name": "Smithsonian / Canada Science and Technology Museum",
+    "accessionNumber": "CSTM-BELL-1876",
+    "country": "USA / Canada"
+  },
+  "license": "CC BY-SA 4.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Northern_Electric_N415H_02.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Northern_Electric_N415H_02.jpg/1280px-Northern_Electric_N415H_02.jpg"
+  },
+  "specs": [
+    {
+      "label": "换能原理",
+      "value": "振膜带动电磁线圈产生连续感应电流"
+    },
+    {
+      "label": "历史意义",
+      "value": "建立全球实时语音交换网"
+    }
+  ],
+  "summary": {
+    "zh": "从离散脉冲电报跨越到连续模拟语音传输，电话网络的发展催生了交换机、贝尔实验室以及之后的晶体管与信息论。",
+    "en": "Bridged discrete telegraphy and continuous analog speech, giving rise to Bell Labs, switching networks, and modern telecom."
+  },
+  "lineage": {
+    "follows": [
+      "morse-telegraph-key",
+      "faraday-induction-ring"
+    ],
+    "precedes": [
+      "bell-transistor-1947"
+    ]
+  },
+  "tags": [
+    "Telecom",
+    "Acoustics",
+    "Bell"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

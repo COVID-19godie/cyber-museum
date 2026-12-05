@@ -1,0 +1,55 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "voltaic-pile-1800",
+  "branch": "instruments",
+  "year": 1800,
+  "yearLabel": "1800",
+  "title": {
+    "zh": "伏打电堆（人类首个化学电池）",
+    "en": "Voltaic Pile (First Electrical Battery)"
+  },
+  "subtitle": {
+    "zh": "首次提供连续稳定直流电流的电化学装置",
+    "en": "First Device to Produce Steady Continuous Electric Current"
+  },
+  "institution": {
+    "name": "Museo Galileo / Science Museum Group",
+    "accessionNumber": "SMG-VOLTA-1800",
+    "country": "Italy"
+  },
+  "license": "CC BY-SA 3.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Voltaic_pile-tr.svg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Voltaic_pile-tr.svg/1280px-Voltaic_pile-tr.svg.png"
+  },
+  "specs": [
+    {
+      "label": "结构",
+      "value": "锌片与铜片交替叠放，间隔盐水浸润纸板"
+    },
+    {
+      "label": "意义",
+      "value": "催生电化学与电磁学实验"
+    }
+  ],
+  "summary": {
+    "zh": "亚历山德罗·伏打堆叠锌铜圆盘打破静电瞬间放电局限，让持续电流成为可能，直接推动了电报与法拉第电磁感应研究。",
+    "en": "Alessandro Volta's stack of zinc and copper discs delivered steady DC current, enabling electrochemistry and electromagnetism."
+  },
+  "lineage": {
+    "follows": [],
+    "precedes": [
+      "faraday-induction-ring",
+      "morse-telegraph-key"
+    ]
+  },
+  "tags": [
+    "Electrochemistry",
+    "Electricity",
+    "Italy"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

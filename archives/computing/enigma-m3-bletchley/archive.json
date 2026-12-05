@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "enigma-m3-bletchley",
+  "branch": "computing",
+  "year": 1939,
+  "yearLabel": "1939–1945",
+  "title": {
+    "zh": "恩尼格玛转子密码机（Enigma）",
+    "en": "Enigma Rotor Cipher Machine"
+  },
+  "subtitle": {
+    "zh": "驱动现代密码学与图灵可计算理论诞生的机电密码机",
+    "en": "Electro-Mechanical Rotor Cipher Machine"
+  },
+  "institution": {
+    "name": "Bletchley Park Trust / National Museum of Computing",
+    "accessionNumber": "BP-ENIGMA-M3",
+    "country": "UK / Germany"
+  },
+  "license": "CC BY-SA 2.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Enigma_Machine,_Bletchley_Park,_Milton_Keynes,_Buckinghamshire_-_geograph.org.uk_-_4407968.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Enigma_Machine%2C_Bletchley_Park%2C_Milton_Keynes%2C_Buckinghamshire_-_geograph.org.uk_-_4407968.jpg"
+  },
+  "specs": [
+    {
+      "label": "密钥空间",
+      "value": "约 1.59 × 10²⁰ 种接线与转子组合"
+    },
+    {
+      "label": "特性",
+      "value": "反射器对称加密（字母永不加密为自身）"
+    }
+  ],
+  "summary": {
+    "zh": "每次按键触发多级转子步进并经反射器折返，形成海量动态替换密码；对其破译直接催生了 Bombe 与 Colossus 电子计算机。",
+    "en": "Stepping rotors and a plugboard created ~10^20 configurations, whose cryptanalysis catalyzed modern computing at Bletchley Park."
+  },
+  "lineage": {
+    "follows": [],
+    "precedes": [
+      "turing-bombe",
+      "colossus-bletchley"
+    ]
+  },
+  "legacyReplicaId": "cryptii_enigma",
+  "tags": [
+    "Cryptography",
+    "Bletchley Park",
+    "Rotor"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

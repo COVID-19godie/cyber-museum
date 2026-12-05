@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "chinese-suanpan-abacus",
+  "branch": "computing",
+  "year": -200,
+  "yearLabel": "c. 200 BCE–1200 CE",
+  "title": {
+    "zh": "中国传统算盘与珠算体系",
+    "en": "Chinese Suanpan (Abacus)"
+  },
+  "subtitle": {
+    "zh": "人类历史上延续两千年的二五进制实体计算器",
+    "en": "Bi-quinary Mechanical Positional Calculator"
+  },
+  "institution": {
+    "name": "中国科学技术馆 / Science Museum Group",
+    "accessionNumber": "SUANPAN-CN",
+    "country": "China"
+  },
+  "license": "CC BY-SA 4.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Chinese_Suanpan_Abacus.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chinese_Suanpan_Abacus.jpg/1280px-Chinese_Suanpan_Abacus.jpg"
+  },
+  "specs": [
+    {
+      "label": "进制",
+      "value": "上二下五（二五进制混合编码）"
+    },
+    {
+      "label": "遗产",
+      "value": "UNESCO 人类非物质文化遗产"
+    }
+  ],
+  "summary": {
+    "zh": "上梁二珠（每珠当五）、下梁五珠（每珠当一），配合口诀表实现加减乘除与开方的高速心手协同运算。",
+    "en": "A bi-quinary positional frame with two upper beads (5) and five lower beads (1), enabling rapid arithmetic and root extraction."
+  },
+  "lineage": {
+    "follows": [],
+    "precedes": [
+      "napier-bones",
+      "pascaline-1642"
+    ]
+  },
+  "legacyReplicaId": "abacus",
+  "tags": [
+    "Arithmetic",
+    "Ancient China",
+    "Positional"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

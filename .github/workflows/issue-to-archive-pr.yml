@@ -1,0 +1,109 @@
+name: Issue to Pluggable Archive PR
+
+on:
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  create-archive-pr:
+    if: contains(github.event.issue.labels.*.name, 'archive-submission')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const path = require('path');
+            const body = context.payload.issue.body || '';
+            const author = context.payload.issue.user.login;
+
+            const extract = (heading) => {
+              const re = new RegExp(`### ${heading}\\s+([\\s\\S]*?)(?=\\n### |$)`);
+              const m = body.match(re);
+              if (!m) return '';
+              const val = m[1].trim();
+              return val === '_No response_' ? '' : val;
+            };
+
+            const id = extract('展品英文短标识 \\(kebab-case\\)').toLowerCase().replace(/[^a-z0-9-]/g, '-');
+            const branch = extract('所属科技分支 \\(Branch\\)');
+            const yearNum = Number(extract('年代数字 \\(Year, 公元前填负数\\)')) || 0;
+            const titleZh = extract('中文名称');
+            const titleEn = extract('英文原名');
+            const institution = extract('馆藏机构名称');
+            const license = extract('开放许可协议 \\(License\\)');
+            const mediaLayer = extract('媒体呈现层级 \\(Media Layer\\)') || 'native-image';
+            const officialPage = extract('博物馆/机构官方页面 URL');
+            const image = extract('高清图片直链 URL \\(推荐 Wikimedia / NASA / CC0\\)');
+            const model3d = extract('3D 模型 \\(\\.glb / \\.gltf\\) 直链 URL \\(可选\\)');
+            const summaryZh = extract('中文策展简介 \\(至少 10 字\\)');
+            const summaryEn = extract('English Curatorial Summary \\(at least 10 chars\\)');
+            const followsRaw = extract('前驱展品 ID \\(逗号分隔，可选\\)');
+            const follows = followsRaw ? followsRaw.split(',').map(s => s.trim()).filter(Boolean) : [];
+
+            if (!id || !branch || !officialPage) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: context.issue.number,
+                body: '⚠️ 缺少必填字段（ID / Branch / 官方 URL），请补充后重新提交。'
+              });
+              return;
+            }
+
+            const manifest = {
+              $schema: '../../../schemas/archive.schema.json',
+              id,
+              branch,
+              year: yearNum,
+              yearLabel: yearNum < 0 ? `${Math.abs(yearNum)} BCE` : String(yearNum),
+              title: { zh: titleZh, en: titleEn },
+              subtitle: { zh: titleZh, en: titleEn },
+              institution: { name: institution },
+              license,
+              mediaLayer,
+              links: {
+                officialPage,
+                image: image || null,
+                model3d: model3d || null
+              },
+              summary: { zh: summaryZh, en: summaryEn },
+              lineage: { follows, precedes: [] },
+              tags: ['community-submission'],
+              contributors: [author]
+            };
+
+            const dir = path.join('archives', branch, id);
+            fs.mkdirSync(dir, { recursive: true });
+            fs.writeFileSync(path.join(dir, 'archive.json'), JSON.stringify(manifest, null, 2));
+
+            const branchName = `archive/${id}-issue-${context.issue.number}`;
+            const { execSync } = require('child_process');
+            execSync('git config user.name "cyber-museum-bot"');
+            execSync('git config user.email "bot@users.noreply.github.com"');
+            execSync(`git checkout -b ${branchName}`);
+            execSync(`git add ${dir}`);
+            execSync(`git commit -m "feat(archive): add ${id} from issue #${context.issue.number}"`);
+            execSync(`git push origin ${branchName}`);
+
+            const pr = await github.rest.pulls.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `feat(archive): ${titleZh} (${id})`,
+              head: branchName,
+              base: 'main',
+              body: `自动生成自 Issue #${context.issue.number}，贡献者 @${author}。`
+            });
+
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: `✅ 已自动生成可插拔档案 PR：#${pr.data.number}，等待 CI 校验与审核合并！`
+            });

@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "eniac-1945",
+  "branch": "computing",
+  "year": 1945,
+  "yearLabel": "1945",
+  "title": {
+    "zh": "ENIAC 电子数值积分计算机",
+    "en": "ENIAC Electronic Computer"
+  },
+  "subtitle": {
+    "zh": "图灵完备的通用高速十进制电子计算机",
+    "en": "Turing-Complete General-Purpose Electronic Computer"
+  },
+  "institution": {
+    "name": "Smithsonian / University of Pennsylvania",
+    "accessionNumber": "US-ARMY-ENIAC",
+    "country": "USA"
+  },
+  "license": "Public Domain (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Two_women_operating_ENIAC.gif",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Two_women_operating_ENIAC.gif"
+  },
+  "specs": [
+    {
+      "label": "真空管",
+      "value": "17,468 支"
+    },
+    {
+      "label": "重量/功耗",
+      "value": "27 吨 / 150 kW"
+    }
+  ],
+  "summary": {
+    "zh": "每秒可执行 5,000 次加法，由六位传奇女性程序员通过插线板与开关完成弹道与核物理计算，直接孕育了冯·诺依曼存储程序架构。",
+    "en": "Executed 5,000 additions per second using 17,468 vacuum tubes; programmed by six pioneering women programmers."
+  },
+  "lineage": {
+    "follows": [
+      "babbage-difference-engine",
+      "hollerith-tabulator",
+      "colossus-bletchley"
+    ],
+    "precedes": [
+      "bell-transistor-1947",
+      "apollo-guidance-computer"
+    ]
+  },
+  "tags": [
+    "ENIAC",
+    "Von Neumann",
+    "Smithsonian"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

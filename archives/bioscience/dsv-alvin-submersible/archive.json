@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "dsv-alvin-submersible",
+  "branch": "bioscience",
+  "year": 1964,
+  "yearLabel": "1964–Present",
+  "title": {
+    "zh": "「阿尔文号」深海载人潜水器（DSV Alvin）",
+    "en": "DSV Alvin Deep-Sea Research Submersible"
+  },
+  "subtitle": {
+    "zh": "发现海底热液喷口与非光合化能合成生命系统的深潜器",
+    "en": "Submersible That Discovered Hydrothermal Vent Ecosystems"
+  },
+  "institution": {
+    "name": "Woods Hole Oceanographic Institution (WHOI)",
+    "accessionNumber": "WHOI-DSV-2",
+    "country": "USA"
+  },
+  "license": "Public Domain (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:ALVIN_submersible.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/ALVIN_submersible.jpg"
+  },
+  "specs": [
+    {
+      "label": "最大潜深",
+      "value": "6,500 m (升级后钛合金耐压球壳)"
+    },
+    {
+      "label": "重大发现",
+      "value": "1977 年加拉帕戈斯深海热液生态系统"
+    }
+  ],
+  "summary": {
+    "zh": "1977 年载着地质与生物学家下潜至深海黑烟囱旁，首次证实无需阳光的化能合成生态圈存在，改写地球生命起源与外星生命探索边界。",
+    "en": "Discovered deep-ocean hydrothermal vents in 1977, proving chemosynthetic life thrives without sunlight and reshaping astrobiology."
+  },
+  "lineage": {
+    "follows": [],
+    "precedes": []
+  },
+  "tags": [
+    "Oceanography",
+    "Astrobiology",
+    "WHOI"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

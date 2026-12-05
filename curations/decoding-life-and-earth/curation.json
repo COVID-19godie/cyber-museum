@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/curation.schema.json",
+  "id": "decoding-life-and-earth",
+  "branch": "bioscience",
+  "title": {
+    "zh": "生命密码与地球脉动：医学、演化与深海探索",
+    "en": "Decoding Life & Earth: Medicine, Evolution & Ocean"
+  },
+  "subtitle": {
+    "zh": "从东汉地动仪、X 射线透视到 DNA 双螺旋与 MRI",
+    "en": "From Zhang Heng's Seismoscope to DNA Photo 51 & MRI"
+  },
+  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/1/18/X-ray-diffraction-pattern-and-DNA-molecule.jpg",
+  "leadCurator": "COVID-19godie",
+  "estimatedMinutes": 6,
+  "chapters": [
+    {
+      "era": "132 – 1916 · 倾听地球与追溯演化化石",
+      "headline": {
+        "zh": "从地震波感知到寒武纪与始祖鸟化石实证",
+        "en": "Sensing Earth's Tremors & Reading Fossil Archives"
+      },
+      "narrative": {
+        "zh": "张衡以机械惯性捕捉远方地壳脉动，而三叶虫与始祖鸟化石为数十亿年的地球生命演化史立下铁证。",
+        "en": "Zhang Heng captured seismic waves while Burgess Shale trilobites and Archaeopteryx chronicled life's deep history."
+      },
+      "exhibitIds": [
+        "zhang-heng-seismoscope",
+        "archaeopteryx-berlin",
+        "cambrian-trilobite-smithsonian",
+        "dsv-alvin-submersible"
+      ],
+      "highlightId": "archaeopteryx-berlin"
+    },
+    {
+      "era": "1859 – 1977 · 微生物、无创透视与双螺旋",
+      "headline": {
+        "zh": "看清病原体、活体骨骼与遗传分子几何",
+        "en": "From Germ Theory & X-Rays to the Double Helix & MRI"
+      },
+      "narrative": {
+        "zh": "巴斯德鹅颈瓶开启无菌医学，伦琴 X 射线与富兰克林衍射图一路穿透人体与分子尺度，最终催生现代 MRI 成像。",
+        "en": "Pasteur, Röntgen, Franklin, and MRI pioneers turned invisible microbes, bones, and DNA structures into clear science."
+      },
+      "exhibitIds": [
+        "pasteur-swan-flask",
+        "roentgen-xray-1895",
+        "franklin-dna-photo51",
+        "mri-scanner-1977"
+      ],
+      "highlightId": "franklin-dna-photo51"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "sputnik-1",
+  "branch": "aerospace",
+  "year": 1957,
+  "yearLabel": "1957",
+  "title": {
+    "zh": "斯普特尼克 1 号人造卫星",
+    "en": "Sputnik 1 Artificial Satellite"
+  },
+  "subtitle": {
+    "zh": "开启人类太空纪元的首颗绕地人造卫星",
+    "en": "First Artificial Earth Satellite"
+  },
+  "institution": {
+    "name": "Smithsonian National Air and Space Museum / Roscosmos",
+    "accessionNumber": "PS-1",
+    "country": "USSR"
+  },
+  "license": "Public Domain",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://airandspace.si.edu/collection-objects/satellite-sputnik-1-model/nasm_A19650085000",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Sputnik_1_satellite_model.png"
+  },
+  "specs": [
+    {
+      "label": "直径",
+      "value": "58 cm 铝合金加压球体"
+    },
+    {
+      "label": "无线电频率",
+      "value": "20.005 & 40.002 MHz"
+    }
+  ],
+  "summary": {
+    "zh": "1957 年 10 月 4 日发射入轨，直径 58 厘米的抛光金属球体搭载四根鞭状天线，以清晰无线电脉冲宣告太空竞赛与轨道通信时代到来。",
+    "en": "Launched on October 4, 1957, this 58 cm pressurized metal sphere broadcast radio pulses from low Earth orbit, inaugurating the Space Age."
+  },
+  "lineage": {
+    "follows": [
+      "wright-flyer-1903",
+      "marconi-wireless-1894"
+    ],
+    "precedes": [
+      "saturn-v-rocket",
+      "pioneer-10"
+    ]
+  },
+  "tags": [
+    "Orbit",
+    "Space Age",
+    "Telemetry"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

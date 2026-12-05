@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "astrolabe-planispheric",
+  "branch": "instruments",
+  "year": 1050,
+  "yearLabel": "c. 1050",
+  "title": {
+    "zh": "黄铜平面星盘（Astrolabe）",
+    "en": "Brass Planispheric Astrolabe"
+  },
+  "subtitle": {
+    "zh": "口袋里的二维立体投影天球模拟计算机",
+    "en": "Handheld Stereographic Projection Celestial Computer"
+  },
+  "institution": {
+    "name": "Science Museum Group / History of Science Museum",
+    "accessionNumber": "SMG-ASTRO-PERSIAN",
+    "country": "Persia / Europe"
+  },
+  "license": "CC BY-SA 3.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Persian_astrolabe.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Persian_astrolabe.jpg/1280px-Persian_astrolabe.jpg"
+  },
+  "specs": [
+    {
+      "label": "数学基础",
+      "value": "球极平面投影 (保角投影)"
+    },
+    {
+      "label": "用途",
+      "value": "测时、纬度、日出日落与星体方位"
+    }
+  ],
+  "summary": {
+    "zh": "利用保角球极投影将三维天球压缩到可旋转黄铜星图盘（Rete）上，伊斯兰黄金时代与中世纪天文学家借此完成数百种天体几何求解。",
+    "en": "Mapped the 3D celestial sphere onto a rotating brass rete via stereographic projection for timekeeping and navigation."
+  },
+  "lineage": {
+    "follows": [
+      "antikythera-mechanism"
+    ],
+    "precedes": [
+      "galileo-telescope",
+      "marine-chronometer-h4"
+    ]
+  },
+  "legacyReplicaId": "iztro_astrolabe",
+  "tags": [
+    "Astronomy",
+    "Projection",
+    "Medieval Science"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

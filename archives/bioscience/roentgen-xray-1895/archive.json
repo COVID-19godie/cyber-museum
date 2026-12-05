@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "roentgen-xray-1895",
+  "branch": "bioscience",
+  "year": 1895,
+  "yearLabel": "1895",
+  "title": {
+    "zh": "伦琴首张人体 X 射线透视片",
+    "en": "Röntgen's First Medical X-Ray Photograph"
+  },
+  "subtitle": {
+    "zh": "人类首次无创透视活体骨骼的医学影像奇观",
+    "en": "First Non-Invasive Radiograph of Living Human Bones"
+  },
+  "institution": {
+    "name": "Deutsches Röntgen-Museum",
+    "accessionNumber": "DRM-1895-HAND",
+    "country": "Germany"
+  },
+  "license": "Public Domain (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg/1280px-First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg"
+  },
+  "specs": [
+    {
+      "label": "拍摄日期",
+      "value": "1895 年 12 月 22 日 (首届诺贝尔物理学奖)"
+    },
+    {
+      "label": "对象",
+      "value": "安娜·贝莎·伦琴的手掌与婚戒"
+    }
+  ],
+  "summary": {
+    "zh": "威廉·伦琴利用克鲁克斯阴极射线管意外发现穿透软组织的高能射线，让医学诊断与晶体结构衍射分析迈入透视时代。",
+    "en": "Wilhelm Röntgen's 1895 radiograph of his wife's hand launched diagnostic radiology and X-ray crystallography."
+  },
+  "lineage": {
+    "follows": [
+      "hooke-microscope-1665"
+    ],
+    "precedes": [
+      "curie-radium-apparatus",
+      "franklin-dna-photo51",
+      "mri-scanner-1977",
+      "chandra-xray"
+    ]
+  },
+  "tags": [
+    "Radiology",
+    "Nobel",
+    "Medical Imaging"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

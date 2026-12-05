@@ -1,0 +1,57 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "pascaline-1642",
+  "branch": "computing",
+  "year": 1642,
+  "yearLabel": "1642",
+  "title": {
+    "zh": "帕斯卡加法器（Pascaline）",
+    "en": "Pascal's Calculator (Pascaline)"
+  },
+  "subtitle": {
+    "zh": "人类首批带重力棘爪自动进位机构的机械计算器",
+    "en": "First Production Mechanical Calculator with Carry Mechanism"
+  },
+  "institution": {
+    "name": "Musée des Arts et Métiers, Paris",
+    "accessionNumber": "MAM-00823",
+    "country": "France"
+  },
+  "license": "CC BY-SA 3.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Arts_et_Metiers_Pascaline_dsc03869.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Arts_et_Metiers_Pascaline_dsc03869.jpg/1280px-Arts_et_Metiers_Pascaline_dsc03869.jpg"
+  },
+  "specs": [
+    {
+      "label": "发明人",
+      "value": "Blaise Pascal (19 岁)"
+    },
+    {
+      "label": "机构",
+      "value": "重力落锤式十进制进位机构 (Sautoir)"
+    }
+  ],
+  "summary": {
+    "zh": "布莱士·帕斯卡为协助税务官父亲计算而造，独创的重力棘爪（Sautoir）能克服连续九位进位（99999+1）时的巨大机械阻力。",
+    "en": "Designed by 19-year-old Blaise Pascal using a gravity-assisted sautoir carry mechanism capable of cascading carries across digits."
+  },
+  "lineage": {
+    "follows": [
+      "antikythera-mechanism",
+      "napier-bones"
+    ],
+    "precedes": [
+      "babbage-difference-engine"
+    ]
+  },
+  "tags": [
+    "Mechanical",
+    "Carry Mechanism",
+    "Paris"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

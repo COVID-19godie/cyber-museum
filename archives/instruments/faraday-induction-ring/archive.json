@@ -1,0 +1,57 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "faraday-induction-ring",
+  "branch": "instruments",
+  "year": 1831,
+  "yearLabel": "1831",
+  "title": {
+    "zh": "法拉第电磁感应铁环",
+    "en": "Faraday's Electromagnetic Induction Ring"
+  },
+  "subtitle": {
+    "zh": "人类首台变压器与电磁感应定律实证装置",
+    "en": "First Transformer & Proof of Electromagnetic Induction"
+  },
+  "institution": {
+    "name": "Royal Institution of Great Britain, London",
+    "accessionNumber": "RI-FARADAY-1831",
+    "country": "UK"
+  },
+  "license": "Public Domain (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Faraday_ring_transformer.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Faraday_ring_transformer.jpg"
+  },
+  "specs": [
+    {
+      "label": "结构",
+      "value": "软铁环绕两组绝缘铜线圈"
+    },
+    {
+      "label": "定律",
+      "value": "磁通量变化产生感应电动势"
+    }
+  ],
+  "summary": {
+    "zh": "1831 年 8 月迈克尔·法拉第在铁环两侧绕制初级与次级线圈，首次验证「磁生电」现象，奠定发电机、变压器与电网基础。",
+    "en": "Michael Faraday's 1831 wound iron ring proved magnetic flux change induces current, forming the basis of all generators and transformers."
+  },
+  "lineage": {
+    "follows": [
+      "voltaic-pile-1800"
+    ],
+    "precedes": [
+      "marconi-wireless-1894",
+      "bell-telephone-1876"
+    ]
+  },
+  "tags": [
+    "Electromagnetism",
+    "Royal Institution",
+    "Generator"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

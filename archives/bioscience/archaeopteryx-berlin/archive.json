@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "archaeopteryx-berlin",
+  "branch": "bioscience",
+  "year": 1861,
+  "yearLabel": "1861–1877",
+  "title": {
+    "zh": "始祖鸟柏林标本（恐龙向鸟类演化关键化石）",
+    "en": "Berlin Archaeopteryx Specimen"
+  },
+  "subtitle": {
+    "zh": "达尔文演化论发表后最震撼的过渡物种实证化石",
+    "en": "Iconic Transitional Fossil Linking Dinosaurs and Birds"
+  },
+  "institution": {
+    "name": "Museum für Naturkunde, Berlin",
+    "accessionNumber": "MB.Av.101",
+    "country": "Germany"
+  },
+  "license": "CC BY-SA 4.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Berlin_Archaeopteryx.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Berlin_Archaeopteryx.jpg/1280px-Berlin_Archaeopteryx.jpg"
+  },
+  "specs": [
+    {
+      "label": "地质年代",
+      "value": "晚侏罗世 (约 1.5 亿年前)"
+    },
+    {
+      "label": "特征",
+      "value": "兼备爬行动物牙齿长尾与不对称飞羽"
+    }
+  ],
+  "summary": {
+    "zh": "发现于德国索伦霍芬石灰岩层，清晰保存了羽翼印痕与带齿颌骨，在《物种起源》问世两年后成为演化生物学最有力的实体证据。",
+    "en": "Preserved in Bavarian limestone, it exhibits both reptilian teeth/tail and asymmetric flight feathers, confirming evolutionary transitions."
+  },
+  "lineage": {
+    "follows": [],
+    "precedes": [
+      "cambrian-trilobite-smithsonian"
+    ]
+  },
+  "tags": [
+    "Paleontology",
+    "Evolution",
+    "Berlin"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

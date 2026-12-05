@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "watt-steam-engine",
+  "branch": "industrial",
+  "year": 1777,
+  "yearLabel": "1765–1788",
+  "title": {
+    "zh": "詹姆斯·瓦特分离冷凝器蒸汽机",
+    "en": "James Watt Separate-Condenser Steam Engine"
+  },
+  "subtitle": {
+    "zh": "热效率提升四倍、点亮第一次工业革命的心脏",
+    "en": "Rotative Beam Engine That Powered the Industrial Revolution"
+  },
+  "institution": {
+    "name": "Science Museum Group / ETSIIM Madrid",
+    "accessionNumber": "SMG-1861-46",
+    "country": "UK"
+  },
+  "license": "CC BY-SA 3.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co50979/boulton-and-watt-rotative-beam-engine-the-lap-engine-1788",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Maquina_vapor_Watt_ETSIIM.jpg"
+  },
+  "specs": [
+    {
+      "label": "核心创新",
+      "value": "分离冷凝器 + 离心飞球调速器 (反馈控制)"
+    },
+    {
+      "label": "热效率",
+      "value": "较纽科门机节省 75% 煤炭"
+    }
+  ],
+  "summary": {
+    "zh": "瓦特不仅用分离冷凝器大幅减少热损失，更引入离心飞球调速器（Centrifugal Governor），成为自动控制论中负反馈机制的经典原型。",
+    "en": "Watt's separate condenser cut coal use by 75%, while his centrifugal governor became the archetype of negative-feedback control."
+  },
+  "lineage": {
+    "follows": [
+      "da-vinci-mechanisms"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Thermodynamics",
+    "Control Theory",
+    "Industrial Revolution"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "apollo-11-lunar-module",
+  "branch": "aerospace",
+  "year": 1969,
+  "yearLabel": "1969",
+  "title": {
+    "zh": "阿波罗 11 号登月舱「鹰」号",
+    "en": "Apollo 11 Lunar Module (Eagle)"
+  },
+  "subtitle": {
+    "zh": "人类史上首艘专门在真空中飞行的载人航天器",
+    "en": "First Crewed Spacecraft Built Solely for Vacuum Flight"
+  },
+  "institution": {
+    "name": "NASA / Smithsonian NASM",
+    "accessionNumber": "LM-5",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://airandspace.si.edu/collection-objects/command-module-apollo-11/nasm_A19700102000",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Apollo%20Lunar%20Module/Apollo%20Lunar%20Module.glb",
+    "image": "https://images-assets.nasa.gov/image/as11-37-5445/as11-37-5445~medium.jpg"
+  },
+  "specs": [
+    {
+      "label": "导航计算机",
+      "value": "Apollo Guidance Computer (AGC)"
+    },
+    {
+      "label": "着陆点",
+      "value": "月球静海基地"
+    }
+  ],
+  "summary": {
+    "zh": "格鲁曼公司研制的登月舱分下降级与上升级，依靠阿波罗制导计算机实时解算下降轨迹，于 1969 年 7 月 20 日首次实现人类踏足地外天体。",
+    "en": "Built by Grumman Aerospace and guided by the Apollo Guidance Computer, Eagle carried Armstrong and Aldrin to Tranquility Base."
+  },
+  "lineage": {
+    "follows": [
+      "saturn-v-rocket",
+      "apollo-guidance-computer"
+    ],
+    "precedes": [
+      "iss-orbital-station"
+    ]
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "Apollo 11",
+    "Moon"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

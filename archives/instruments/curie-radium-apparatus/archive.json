@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "curie-radium-apparatus",
+  "branch": "instruments",
+  "year": 1898,
+  "yearLabel": "1898–1903",
+  "title": {
+    "zh": "居里夫妇放射性测量实验室与压电静电计",
+    "en": "Curie Radioactivity Lab & Quartz Piezoelectric Electrometer"
+  },
+  "subtitle": {
+    "zh": "发现钋与镭元素的精密微弱电流测量仪器",
+    "en": "Precision Electrometer Behind Discovery of Polonium & Radium"
+  },
+  "institution": {
+    "name": "Musée Curie, Paris",
+    "accessionNumber": "MC-CURIE-1898",
+    "country": "France"
+  },
+  "license": "Public Domain (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Pierre_and_Marie_Curie.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Pierre_and_Marie_Curie.jpg/1280px-Pierre_and_Marie_Curie.jpg"
+  },
+  "specs": [
+    {
+      "label": "测量原理",
+      "value": "石英压电效应抵消电离室微电流"
+    },
+    {
+      "label": "突破",
+      "value": "揭示原子内部衰变能量"
+    }
+  ],
+  "summary": {
+    "zh": "玛丽·居里利用皮埃尔·居里发明的压电石英静电计定量测定沥青铀矿电离强度，从数吨矿渣中分离出镭，开启核物理纪元。",
+    "en": "Using Pierre Curie's piezoelectric quartz electrometer, Marie Curie quantified radiation and isolated radium, opening nuclear physics."
+  },
+  "lineage": {
+    "follows": [
+      "roentgen-xray-1895"
+    ],
+    "precedes": [
+      "cern-lhc"
+    ]
+  },
+  "tags": [
+    "Nuclear Physics",
+    "Nobel",
+    "Paris"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

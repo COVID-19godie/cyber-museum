@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "slide-rule-pickett",
+  "branch": "instruments",
+  "year": 1622,
+  "yearLabel": "1622–1969",
+  "title": {
+    "zh": "对数计算尺（阿波罗登月随行算尺）",
+    "en": "Logarithmic Slide Rule"
+  },
+  "subtitle": {
+    "zh": "统治工程界三百五十年的模拟乘法计算器",
+    "en": "Analog Logarithmic Calculator Used from 1622 to Apollo"
+  },
+  "institution": {
+    "name": "Smithsonian / National Museum of American History",
+    "accessionNumber": "NMAH-PICKETT-N600",
+    "country": "UK / USA"
+  },
+  "license": "CC BY-SA 4.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Pickett_N4ES_slide_rule.agr.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Pickett_N4ES_slide_rule.agr.jpg/1280px-Pickett_N4ES_slide_rule.agr.jpg"
+  },
+  "specs": [
+    {
+      "label": "数学原理",
+      "value": "log(a×b) = log(a) + log(b)"
+    },
+    {
+      "label": "精度",
+      "value": "3–4 位有效数字快速估读"
+    }
+  ],
+  "summary": {
+    "zh": "奥特雷德将纳皮尔对数化为滑动标尺，从蒸汽机设计到阿波罗登月宇航员的备份计算，在电子计算器普及前一直为工程师随身标配。",
+    "en": "Converted multiplication into physical addition of logarithmic scales; carried aboard Apollo missions as a zero-power backup."
+  },
+  "lineage": {
+    "follows": [
+      "napier-bones"
+    ],
+    "precedes": [
+      "apollo-11-lunar-module"
+    ]
+  },
+  "tags": [
+    "Logarithms",
+    "Engineering",
+    "Analog"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

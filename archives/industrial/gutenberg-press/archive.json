@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "gutenberg-press",
+  "branch": "industrial",
+  "year": 1450,
+  "yearLabel": "c. 1450",
+  "title": {
+    "zh": "古腾堡金属活字螺旋印刷机",
+    "en": "Gutenberg Movable-Type Printing Press"
+  },
+  "subtitle": {
+    "zh": "标准化铅锡锑合金活字与知识大规模复制起点",
+    "en": "Standardized Metal Movable Type & Mass Knowledge Reproduction"
+  },
+  "institution": {
+    "name": "Gutenberg-Museum, Mainz",
+    "accessionNumber": "GM-MAINZ-1450",
+    "country": "Germany"
+  },
+  "license": "CC0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Gutenberg_press.png",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Gutenberg_press.png/1280px-Gutenberg_press.png"
+  },
+  "specs": [
+    {
+      "label": "核心发明",
+      "value": "可调手铸字模 + 铅锡锑合金 + 油性油墨"
+    },
+    {
+      "label": "影响",
+      "value": "催化文艺复兴与科学革命"
+    }
+  ],
+  "summary": {
+    "zh": "约翰内斯·古腾堡将铸字模具、螺旋压榨机与油性墨水结合为可规模化复制的机械信息系统，使科学著作得以跨国界精准传播。",
+    "en": "Combined precision hand-cast alloy type, oil-based ink, and a screw press to ignite Europe's scientific and literary explosion."
+  },
+  "lineage": {
+    "follows": [],
+    "precedes": [
+      "linotype-1886"
+    ]
+  },
+  "tags": [
+    "CC0",
+    "Printing",
+    "Information History"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

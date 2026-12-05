@@ -1,0 +1,104 @@
+name: 提交博物馆馆藏档案 (Submit Archive)
+description: 零代码投稿新的科技/算法博物馆馆藏链接，提交后机器人将自动生成标准 PR
+title: "[Archive] "
+labels: ["archive-submission"]
+body:
+  - type: input
+    id: exhibit_id
+    attributes:
+      label: 展品英文短标识 (kebab-case)
+      placeholder: "e.g. voyager-golden-record"
+    validations:
+      required: true
+  - type: dropdown
+    id: branch
+    attributes:
+      label: 所属科技分支 (Branch)
+      options:
+        - aerospace
+        - computing
+        - instruments
+        - industrial
+        - bioscience
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: 年代数字 (Year, 公元前填负数)
+      placeholder: "1977"
+    validations:
+      required: true
+  - type: input
+    id: title_zh
+    attributes:
+      label: 中文名称
+      placeholder: "旅行者号金唱片"
+    validations:
+      required: true
+  - type: input
+    id: title_en
+    attributes:
+      label: 英文原名
+      placeholder: "Voyager Golden Record"
+    validations:
+      required: true
+  - type: input
+    id: institution
+    attributes:
+      label: 馆藏机构名称
+      placeholder: "NASA Jet Propulsion Laboratory"
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: 开放许可协议 (License)
+      placeholder: "Public Domain (NASA) / CC0"
+    validations:
+      required: true
+  - type: dropdown
+    id: media_layer
+    attributes:
+      label: 媒体呈现层级 (Media Layer)
+      options:
+        - native-image
+        - native-3d
+        - embed-interactive
+        - external-dossier
+    validations:
+      required: true
+  - type: input
+    id: official_page
+    attributes:
+      label: 博物馆/机构官方页面 URL
+      placeholder: "https://science.nasa.gov/..."
+    validations:
+      required: true
+  - type: input
+    id: image_url
+    attributes:
+      label: 高清图片直链 URL (推荐 Wikimedia / NASA / CC0)
+      placeholder: "https://images-assets.nasa.gov/..."
+  - type: input
+    id: model3d_url
+    attributes:
+      label: 3D 模型 (.glb / .gltf) 直链 URL (可选)
+      placeholder: "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/..."
+  - type: textarea
+    id: summary_zh
+    attributes:
+      label: 中文策展简介 (至少 10 字)
+    validations:
+      required: true
+  - type: textarea
+    id: summary_en
+    attributes:
+      label: English Curatorial Summary (at least 10 chars)
+    validations:
+      required: true
+  - type: input
+    id: follows
+    attributes:
+      label: 前驱展品 ID (逗号分隔，可选)
+      placeholder: "pioneer-10"

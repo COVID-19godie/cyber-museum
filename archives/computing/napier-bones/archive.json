@@ -1,0 +1,57 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "napier-bones",
+  "branch": "computing",
+  "year": 1617,
+  "yearLabel": "1617",
+  "title": {
+    "zh": "纳皮尔筹（算筹乘法骨棒）",
+    "en": "Napier's Bones"
+  },
+  "subtitle": {
+    "zh": "约翰·纳皮尔发明的格栅乘法与对数辅助工具",
+    "en": "Manual Lattice Multiplication & Division Rods"
+  },
+  "institution": {
+    "name": "Computer History Museum",
+    "accessionNumber": "CHM-102641512",
+    "country": "Scotland / USA"
+  },
+  "license": "CC BY-SA 4.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://www.computerhistory.org/collections/catalog/102641512",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Napier%27s_Bones_circa_1700%2C_Computer_History_Museum.jpg/1280px-Napier%27s_Bones_circa_1700%2C_Computer_History_Museum.jpg"
+  },
+  "specs": [
+    {
+      "label": "材质",
+      "value": "象牙或黄杨木刻尺"
+    },
+    {
+      "label": "原理",
+      "value": "对角线格栅乘法 (Lattice Multiplication)"
+    }
+  ],
+  "summary": {
+    "zh": "对数发明者约翰·纳皮尔设计，将多位数乘除法简化为查棒与斜向加法，直接启发了计算尺与早期机械计算器。",
+    "en": "Invented by John Napier to reduce multi-digit multiplication and division to simple rod alignment and diagonal addition."
+  },
+  "lineage": {
+    "follows": [
+      "chinese-suanpan-abacus"
+    ],
+    "precedes": [
+      "slide-rule-pickett",
+      "pascaline-1642"
+    ]
+  },
+  "tags": [
+    "CHM",
+    "Logarithms",
+    "Arithmetic"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

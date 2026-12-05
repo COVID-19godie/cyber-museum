@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Cyber Museum Scrollytelling Curation Schema",
+  "type": "object",
+  "required": ["id", "branch", "title", "subtitle", "coverImage", "leadCurator", "estimatedMinutes", "chapters"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "branch": {
+      "type": "string",
+      "enum": ["aerospace", "computing", "instruments", "industrial", "bioscience"]
+    },
+    "title": {
+      "type": "object",
+      "required": ["zh", "en"],
+      "properties": { "zh": { "type": "string" }, "en": { "type": "string" } }
+    },
+    "subtitle": {
+      "type": "object",
+      "required": ["zh", "en"],
+      "properties": { "zh": { "type": "string" }, "en": { "type": "string" } }
+    },
+    "coverImage": { "type": "string", "format": "uri" },
+    "leadCurator": { "type": "string" },
+    "estimatedMinutes": { "type": "number" },
+    "chapters": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["era", "headline", "narrative", "exhibitIds"],
+        "properties": {
+          "era": { "type": "string" },
+          "headline": {
+            "type": "object",
+            "required": ["zh", "en"],
+            "properties": { "zh": { "type": "string" }, "en": { "type": "string" } }
+          },
+          "narrative": {
+            "type": "object",
+            "required": ["zh", "en"],
+            "properties": { "zh": { "type": "string" }, "en": { "type": "string" } }
+          },
+          "exhibitIds": { "type": "array", "items": { "type": "string" } },
+          "highlightId": { "type": "string" }
+        }
+      }
+    }
+  }
+}

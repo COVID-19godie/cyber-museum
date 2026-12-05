@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "voyager-spacecraft",
+  "branch": "aerospace",
+  "year": 1977,
+  "yearLabel": "1977",
+  "title": {
+    "zh": "旅行者号星际探测器（NASA Eyes 实时追踪）",
+    "en": "Voyager 1 & 2 Interstellar Mission"
+  },
+  "subtitle": {
+    "zh": "携金唱片飞出日球层的人类最远信使",
+    "en": "Humanity's Farthest Spacecraft Carrying the Golden Record"
+  },
+  "institution": {
+    "name": "NASA Jet Propulsion Laboratory (JPL)",
+    "accessionNumber": "JPL-VGR-77",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://science.nasa.gov/mission/voyager/",
+    "embedUrl": "https://eyes.nasa.gov/apps/solar-system/#/sc_voyager_1",
+    "image": "https://images-assets.nasa.gov/image/PIA22915/PIA22915~small.jpg"
+  },
+  "specs": [
+    {
+      "label": "引力弹弓",
+      "value": "176 年一遇外行星大排布"
+    },
+    {
+      "label": "状态",
+      "value": "已进入星际介质空间"
+    }
+  ],
+  "summary": {
+    "zh": "利用百年难遇的行星几何排布完成木星、土星、天王星、海王星壮丽巡游，并在本舞台中接入 NASA Eyes 实时星际轨道。",
+    "en": "Exploited a rare 176-year planetary alignment to tour the outer giants; live trajectory embedded via NASA Eyes."
+  },
+  "lineage": {
+    "follows": [
+      "pioneer-10"
+    ],
+    "precedes": [
+      "cassini-huygens",
+      "juno-jupiter"
+    ]
+  },
+  "tags": [
+    "NASA Eyes",
+    "Interactive",
+    "Interstellar"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

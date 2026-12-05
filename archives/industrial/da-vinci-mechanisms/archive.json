@@ -1,0 +1,55 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "da-vinci-mechanisms",
+  "branch": "industrial",
+  "year": 1493,
+  "yearLabel": "c. 1493",
+  "title": {
+    "zh": "达·芬奇《马德里手稿 I》精密齿轮机构",
+    "en": "Leonardo da Vinci's Codex Madrid I Mechanisms"
+  },
+  "subtitle": {
+    "zh": "滚珠轴承、斜齿轮、凸轮与机械传动系统图谱",
+    "en": "Renaissance Treatise on Gears, Ball Bearings & Cam Mechanisms"
+  },
+  "institution": {
+    "name": "Biblioteca Nacional de España",
+    "accessionNumber": "BNE-MSS-8937",
+    "country": "Spain / Italy"
+  },
+  "license": "Public Domain (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Codex_Madrid_I,_folio_031_recto.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Codex_Madrid_I%2C_folio_031_recto.jpg"
+  },
+  "specs": [
+    {
+      "label": "年代",
+      "value": "1490–1499 年手稿"
+    },
+    {
+      "label": "内容",
+      "value": "传动比、摩擦学与可逆机械机构"
+    }
+  ],
+  "summary": {
+    "zh": "1967 年重现于马德里的达·芬奇工程手稿，系统分解了齿轮啮合、飞轮储能与低摩擦轴承，堪称现代机械工程学最早的理论蓝图。",
+    "en": "Rediscovered in 1967, Codex Madrid I systematically analyzed gear ratios, flywheels, and low-friction bearings."
+  },
+  "lineage": {
+    "follows": [],
+    "precedes": [
+      "wright-flyer-1903",
+      "watt-steam-engine"
+    ]
+  },
+  "tags": [
+    "Mechanics",
+    "Da Vinci",
+    "Kinematics"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

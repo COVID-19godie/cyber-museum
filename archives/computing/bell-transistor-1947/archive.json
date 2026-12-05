@@ -1,0 +1,57 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "bell-transistor-1947",
+  "branch": "computing",
+  "year": 1947,
+  "yearLabel": "1947",
+  "title": {
+    "zh": "贝尔实验室首枚点接触晶体管",
+    "en": "First Point-Contact Transistor"
+  },
+  "subtitle": {
+    "zh": "开启固态电子学与微处理器革命的半导体开关",
+    "en": "Semiconductor Amplifier That Replaced the Vacuum Tube"
+  },
+  "institution": {
+    "name": "Bell Labs / Computer History Museum",
+    "accessionNumber": "BELL-1947-TR1",
+    "country": "USA"
+  },
+  "license": "CC BY-SA 4.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:A_replica_of_the_first_working_transistor_02.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/A_replica_of_the_first_working_transistor_02.jpg/1280px-A_replica_of_the_first_working_transistor_02.jpg"
+  },
+  "specs": [
+    {
+      "label": "发明人",
+      "value": "Bardeen, Brattain & Shockley (诺贝尔奖)"
+    },
+    {
+      "label": "材料",
+      "value": "锗半导体晶体 + 金箔点接触"
+    }
+  ],
+  "summary": {
+    "zh": "1947 年 12 月在贝尔实验室点亮，以固态半导体取代高功耗易损真空管，使集成电路、阿波罗计算机与现代芯片成为可能。",
+    "en": "Demonstrated at Bell Labs in December 1947, replacing bulky vacuum tubes and launching the silicon information age."
+  },
+  "lineage": {
+    "follows": [
+      "eniac-1945"
+    ],
+    "precedes": [
+      "apollo-guidance-computer",
+      "cray-1-supercomputer"
+    ]
+  },
+  "tags": [
+    "Semiconductor",
+    "Bell Labs",
+    "Nobel"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

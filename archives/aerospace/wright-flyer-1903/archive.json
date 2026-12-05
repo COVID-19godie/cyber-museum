@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "wright-flyer-1903",
+  "branch": "aerospace",
+  "year": 1903,
+  "yearLabel": "1903",
+  "title": {
+    "zh": "莱特兄弟「飞行者一号」",
+    "en": "1903 Wright Flyer"
+  },
+  "subtitle": {
+    "zh": "人类首架实现持续可控动力飞行的重于空气飞行器",
+    "en": "First Sustained, Controlled, Powered Heavier-than-Air Aircraft"
+  },
+  "institution": {
+    "name": "Smithsonian National Air and Space Museum",
+    "accessionNumber": "NASM-A19610048000",
+    "country": "USA"
+  },
+  "license": "Public Domain (CC0 / Smithsonian)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/First_flight2.jpg/1280px-First_flight2.jpg"
+  },
+  "specs": [
+    {
+      "label": "翼展",
+      "value": "12.3 m"
+    },
+    {
+      "label": "动力",
+      "value": "12 马力四缸铝制水冷发动机"
+    }
+  ],
+  "summary": {
+    "zh": "1903 年 12 月 17 日在北卡罗来纳州基蒂霍克完成人类首次有动力可控飞行，首创三轴空气动力学控制（翘曲机翼、方向舵、升降舵），奠定现代航空工程基础。",
+    "en": "Completed the first powered, controlled flight at Kitty Hawk on December 17, 1903, pioneering three-axis aerodynamic control."
+  },
+  "lineage": {
+    "follows": [
+      "da-vinci-mechanisms"
+    ],
+    "precedes": [
+      "sputnik-1"
+    ]
+  },
+  "tags": [
+    "Smithsonian",
+    "Aviation",
+    "Three-Axis Control"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

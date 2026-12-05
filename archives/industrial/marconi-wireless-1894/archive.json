@@ -1,0 +1,57 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "marconi-wireless-1894",
+  "branch": "industrial",
+  "year": 1894,
+  "yearLabel": "1894–1901",
+  "title": {
+    "zh": "马可尼火花隙无线电发射机",
+    "en": "Marconi Spark-Gap Wireless Transmitter"
+  },
+  "subtitle": {
+    "zh": "首次实现跨大西洋无线电波通信的装置",
+    "en": "Wireless Telegraphy Apparatus for Transatlantic Radio"
+  },
+  "institution": {
+    "name": "Science Museum Group / Museo Storico della Comunicazione",
+    "accessionNumber": "SMG-MARCONI-1896",
+    "country": "Italy / UK"
+  },
+  "license": "Public Domain (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/people/cp36185/marconi-wireless-telegraph-company-limited",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Marconi%27s_early_transmitter_1894.png"
+  },
+  "specs": [
+    {
+      "label": "核心器件",
+      "value": "鲁姆科夫感应线圈 + 粉末检波器"
+    },
+    {
+      "label": "里程碑",
+      "value": "1901 年成功跨大西洋发送字母 'S'"
+    }
+  ],
+  "summary": {
+    "zh": "古列尔莫·马可尼将麦克斯韦方程与赫兹电磁波实验转化为实用无线电报系统，脱离有线铜缆束缚，为现代 Wi-Fi 与深空通信铺平道路。",
+    "en": "Turned Hertzian waves into practical long-range wireless telegraphy, bridging the Atlantic in 1901 without cables."
+  },
+  "lineage": {
+    "follows": [
+      "morse-telegraph-key",
+      "faraday-induction-ring"
+    ],
+    "precedes": [
+      "sputnik-1"
+    ]
+  },
+  "tags": [
+    "Radio",
+    "Wireless",
+    "Nobel"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

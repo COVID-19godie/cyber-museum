@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "cassini-huygens",
+  "branch": "aerospace",
+  "year": 1997,
+  "yearLabel": "1997–2017",
+  "title": {
+    "zh": "卡西尼-惠更斯号土星探测器",
+    "en": "Cassini–Huygens Saturn Orbiter & Titan Lander"
+  },
+  "subtitle": {
+    "zh": "环绕土星十三载并成功着陆土卫六的深空探测旗舰",
+    "en": "Flagship Saturn Orbiter & First Outer-Solar-System Moon Lander"
+  },
+  "institution": {
+    "name": "NASA / ESA / ASI",
+    "accessionNumber": "JPL-CASSINI-97",
+    "country": "USA / Europe"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://science.nasa.gov/mission/cassini/",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Cassini-Huygens%20(A)/Cassini-Huygens%20(A).glb",
+    "image": null
+  },
+  "specs": [
+    { "label": "任务时长", "value": "20 年 (1997 发射 – 2017 坠入土星)" },
+    { "label": "着陆器", "value": "ESA 惠更斯号着陆土卫六泰坦" }
+  ],
+  "summary": {
+    "zh": "由 NASA、ESA 与意大利航天局联合打造，环绕土星系统运行 13 年，揭示土卫二冰下海洋羽流与土卫六液态甲烷湖泊。",
+    "en": "Joint NASA/ESA/ASI flagship that orbited Saturn for 13 years, revealing Enceladus's subsurface ocean plumes and Titan's methane lakes."
+  },
+  "lineage": {
+    "follows": ["voyager-spacecraft"],
+    "precedes": []
+  },
+  "tags": ["NASA", "ESA", "3D-GLB", "Saturn"],
+  "contributors": ["COVID-19godie"]
+}

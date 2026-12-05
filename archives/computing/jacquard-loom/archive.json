@@ -1,0 +1,55 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "jacquard-loom",
+  "branch": "computing",
+  "year": 1804,
+  "yearLabel": "1804",
+  "title": {
+    "zh": "雅卡尔穿孔卡提花织机",
+    "en": "Jacquard Punched-Card Loom"
+  },
+  "subtitle": {
+    "zh": "以二进制穿孔纸卡编程控制机械动作的先驱",
+    "en": "Punched-Card Programmable Weaving Loom"
+  },
+  "institution": {
+    "name": "Science Museum Group / Bletchley-Manchester Textile Archive",
+    "accessionNumber": "SMG-1861-82",
+    "country": "France / UK"
+  },
+  "license": "CC BY-SA 2.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Jacquard_Loom_-_geograph.org.uk_-_2326269.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Jacquard_Loom_-_geograph.org.uk_-_2326269.jpg"
+  },
+  "specs": [
+    {
+      "label": "存储介质",
+      "value": "串联穿孔硬纸卡链"
+    },
+    {
+      "label": "影响",
+      "value": "直接启发巴贝奇分析机与 IBM 穿孔卡"
+    }
+  ],
+  "summary": {
+    "zh": "约瑟夫·玛丽·雅卡尔用穿孔与未穿孔（1/0）纸卡序列自动控制经纱升降，首次将「软件指令」从硬件机械本身分离。",
+    "en": "Separated the weaving pattern ('software') from the loom ('hardware') via chained binary punched cards, directly inspiring Babbage."
+  },
+  "lineage": {
+    "follows": [],
+    "precedes": [
+      "babbage-difference-engine",
+      "hollerith-tabulator"
+    ]
+  },
+  "tags": [
+    "Punched Card",
+    "Programmable",
+    "Binary"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "juno-jupiter",
+  "branch": "aerospace",
+  "year": 2011,
+  "yearLabel": "2011–Present",
+  "title": {
+    "zh": "朱诺号木星极轨探测器",
+    "en": "Juno Jupiter Polar Orbiter"
+  },
+  "subtitle": {
+    "zh": "人类首艘依靠巨大太阳能帆板在木星轨道运行并穿透云层探测内核的探测器",
+    "en": "Solar-Powered Polar Orbiter Probing Jupiter's Deep Interior"
+  },
+  "institution": {
+    "name": "NASA Jet Propulsion Laboratory (JPL)",
+    "accessionNumber": "JPL-JUNO-11",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://science.nasa.gov/mission/juno/",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Juno%20(A)/Juno%20(A).glb",
+    "image": null
+  },
+  "specs": [
+    { "label": "太阳能翼展", "value": "20 m (三叶放射状太阳能帆板)" },
+    { "label": "辐射防护", "value": "钛合金抗辐射电子舱 (Juno Radiation Vault)" }
+  ],
+  "summary": {
+    "zh": "突破以往外太阳系探测器只能依赖核电池的限制，以三片 9 米长高效率太阳能翼进入木星极轨道，利用微波辐射计与引力场测绘木星核心。",
+    "en": "First outer-planet mission powered by solar arrays, mapping Jupiter's gravitational field, magnetosphere, and deep water abundance."
+  },
+  "lineage": {
+    "follows": ["voyager-spacecraft"],
+    "precedes": []
+  },
+  "tags": ["NASA", "3D-GLB", "Jupiter", "Solar"],
+  "contributors": ["COVID-19godie"]
+}

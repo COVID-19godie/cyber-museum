@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/curation.schema.json",
+  "id": "measuring-the-universe",
+  "branch": "instruments",
+  "title": {
+    "zh": "延伸感官：人类科学仪器如何重塑物理世界观",
+    "en": "Extending the Senses: Scientific Instruments"
+  },
+  "subtitle": {
+    "zh": "从黄铜星盘、光学透镜到超导强子对撞机",
+    "en": "From Brass Astrolabes & Lenses to the 27-km LHC"
+  },
+  "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Views_of_the_LHC_tunnel_sector_3-4%2C_tirage_2.jpg/1280px-Views_of_the_LHC_tunnel_sector_3-4%2C_tirage_2.jpg",
+  "leadCurator": "COVID-19godie",
+  "estimatedMinutes": 6,
+  "chapters": [
+    {
+      "era": "1050 – 1665 · 几何天球与光学革命",
+      "headline": {
+        "zh": "望向宏观宇宙与微观细胞的双重视野",
+        "en": "Opening Both the Cosmos and the Cellular World"
+      },
+      "narrative": {
+        "zh": "星盘把天球投影到掌心，伽利略望远镜和胡克显微镜则在 17 世纪同时打开了宏大天体与微小细胞两个全新维度。",
+        "en": "Astrolabes projected the heavens, while Galileo and Hooke simultaneously unlocked macro and micro realms."
+      },
+      "exhibitIds": [
+        "astrolabe-planispheric",
+        "galileo-telescope",
+        "hooke-microscope-1665",
+        "slide-rule-pickett"
+      ],
+      "highlightId": "galileo-telescope"
+    },
+    {
+      "era": "1800 – 2008 · 电磁力、原子核与高能对撞",
+      "headline": {
+        "zh": "从桌面电池到地下 27 公里的粒子探针",
+        "en": "From Volta's Pile to Superconducting Particle Probes"
+      },
+      "narrative": {
+        "zh": "伏打电堆与法拉第铁环揭开电磁统一面纱，居里夫妇与 CERN 则把探测尺度一路推向亚原子基本粒子。",
+        "en": "Volta and Faraday unlocked electromagnetism, paving the way for Curie's radiochemistry and CERN's LHC."
+      },
+      "exhibitIds": [
+        "voltaic-pile-1800",
+        "faraday-induction-ring",
+        "curie-radium-apparatus",
+        "chandra-xray",
+        "cern-lhc"
+      ],
+      "highlightId": "cern-lhc"
+    }
+  ]
+}

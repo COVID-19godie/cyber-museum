@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "cern-lhc",
+  "branch": "instruments",
+  "year": 2008,
+  "yearLabel": "2008–Present",
+  "title": {
+    "zh": "CERN 大型强子对撞机（LHC）",
+    "en": "CERN Large Hadron Collider"
+  },
+  "subtitle": {
+    "zh": "27 公里周长超导环与希格斯玻色子发现装置",
+    "en": "27-km Superconducting Particle Accelerator"
+  },
+  "institution": {
+    "name": "CERN (European Organization for Nuclear Research)",
+    "accessionNumber": "CERN-LHC-2008",
+    "country": "Switzerland / France"
+  },
+  "license": "CC BY-SA 3.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://home.cern/science/accelerators/large-hadron-collider",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Views_of_the_LHC_tunnel_sector_3-4%2C_tirage_2.jpg/1280px-Views_of_the_LHC_tunnel_sector_3-4%2C_tirage_2.jpg"
+  },
+  "specs": [
+    {
+      "label": "周长",
+      "value": "26.659 km (地下 100 米)"
+    },
+    {
+      "label": "超导磁体",
+      "value": "1.9 K 液氦冷却 8.3 特斯拉铌钛磁体"
+    }
+  ],
+  "summary": {
+    "zh": "人类史上最庞大的科学实验装置，将质子加速至光速的 99.9999991% 对撞，2012 年证实希格斯玻色子存在，同时也是万维网诞生地的延续。",
+    "en": "Humanity's largest scientific instrument; collided protons at 1.9 K superconducting fields to confirm the Higgs boson in 2012."
+  },
+  "lineage": {
+    "follows": [
+      "curie-radium-apparatus"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "CERN",
+    "Particle Physics",
+    "Superconducting"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

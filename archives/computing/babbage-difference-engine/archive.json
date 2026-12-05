@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "babbage-difference-engine",
+  "branch": "computing",
+  "year": 1832,
+  "yearLabel": "1822–1832",
+  "title": {
+    "zh": "巴贝奇差分机（Difference Engine）",
+    "en": "Babbage Difference Engine"
+  },
+  "subtitle": {
+    "zh": "用有限差分法自动制表的多项式机械计算机",
+    "en": "Mechanical Polynomial Tabulator via Finite Differences"
+  },
+  "institution": {
+    "name": "Science Museum Group, London",
+    "accessionNumber": "SMG-1862-89",
+    "country": "UK"
+  },
+  "license": "Public Domain (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co62245/difference-engine-no-1",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Babbage_difference_engine_drawing.gif"
+  },
+  "specs": [
+    {
+      "label": "算法原理",
+      "value": "有限差分法 (只用加法求多项式)"
+    },
+    {
+      "label": "精度",
+      "value": "31 位十进制精度 (2 号机)"
+    }
+  ],
+  "summary": {
+    "zh": "查尔斯·巴贝奇与约瑟夫·克莱门特设计制造，将三角函数与对数制表转化为纯机械累加，后续更演化出图灵完备的分析机。",
+    "en": "Designed by Charles Babbage to automate mathematical table generation using the method of finite differences."
+  },
+  "lineage": {
+    "follows": [
+      "pascaline-1642",
+      "jacquard-loom"
+    ],
+    "precedes": [
+      "eniac-1945",
+      "turing-bombe"
+    ]
+  },
+  "tags": [
+    "Science Museum UK",
+    "Babbage",
+    "Algorithm"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

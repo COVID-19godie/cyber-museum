@@ -1,0 +1,57 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "hooke-microscope-1665",
+  "branch": "instruments",
+  "year": 1665,
+  "yearLabel": "1665",
+  "title": {
+    "zh": "罗伯特·胡克复式显微镜与《显微图谱》",
+    "en": "Robert Hooke's Compound Microscope"
+  },
+  "subtitle": {
+    "zh": "首次揭示软木塞「细胞 (Cell)」结构的光学显微镜",
+    "en": "Instrument Behind 'Micrographia' & Discovery of Cells"
+  },
+  "institution": {
+    "name": "Science Museum Group / National Museum of Health & Medicine",
+    "accessionNumber": "SMG-1925-11",
+    "country": "UK"
+  },
+  "license": "Public Domain (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Hooke_Microscope-03000276-FIG-4.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Hooke_Microscope-03000276-FIG-4.jpg/1280px-Hooke_Microscope-03000276-FIG-4.jpg"
+  },
+  "specs": [
+    {
+      "label": "照明",
+      "value": "油灯 + 球形水聚光透镜"
+    },
+    {
+      "label": "里程碑",
+      "value": "首次命名 Cell（细胞）"
+    }
+  ],
+  "summary": {
+    "zh": "胡克在皮革与镀金纸筒中组合三枚透镜并发明聚光球照明，在 1665 年出版的《显微图谱》中首次向人类展示微观世界与细胞概念。",
+    "en": "Hooke's compound microscope with water-sphere condenser illumination unveiled the microscopic world and coined the term 'cell'."
+  },
+  "lineage": {
+    "follows": [
+      "galileo-telescope"
+    ],
+    "precedes": [
+      "pasteur-swan-flask",
+      "roentgen-xray-1895"
+    ]
+  },
+  "tags": [
+    "Microscopy",
+    "Cell Biology",
+    "Optics"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

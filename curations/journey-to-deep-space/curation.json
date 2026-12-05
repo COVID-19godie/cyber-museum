@@ -1,0 +1,71 @@
+{
+  "$schema": "../../schemas/curation.schema.json",
+  "id": "journey-to-deep-space",
+  "branch": "aerospace",
+  "title": {
+    "zh": "苍穹之上：从基蒂霍克木翼到日地 L2 红外巨眼",
+    "en": "Beyond the Horizon: Kitty Hawk to Webb at L2"
+  },
+  "subtitle": {
+    "zh": "NASA 3D 航天器与深空探索百年演进长卷",
+    "en": "120 Years of Aerospace Engineering & Deep-Space Telemetry"
+  },
+  "coverImage": "https://images-assets.nasa.gov/image/as11-37-5445/as11-37-5445~medium.jpg",
+  "leadCurator": "COVID-19godie",
+  "estimatedMinutes": 7,
+  "chapters": [
+    {
+      "era": "1903 – 1957 · 冲破大气层",
+      "headline": {
+        "zh": "三轴控制飞行器与第一颗人造卫星",
+        "en": "Three-Axis Flight to Orbital Telemetry"
+      },
+      "narrative": {
+        "zh": "从 12 秒离地飞行到 58 厘米金属球体环绕地球，人类仅用半个世纪就掌握了空气动力学与第一宇宙速度。",
+        "en": "In just 54 years, humanity leaped from 12 seconds at Kitty Hawk to orbital radio telemetry with Sputnik 1."
+      },
+      "exhibitIds": [
+        "wright-flyer-1903",
+        "sputnik-1"
+      ],
+      "highlightId": "wright-flyer-1903"
+    },
+    {
+      "era": "1967 – 1981 · 登月工程与可复用轨道",
+      "headline": {
+        "zh": "土星五号、鹰号登月舱与航天飞机",
+        "en": "Saturn V, Eagle & Reusable Orbiters"
+      },
+      "narrative": {
+        "zh": "十余层楼高的液体火箭将人类送上静海基地，而带翼航天飞机开启了在轨建设国际空间站的工程序幕。",
+        "en": "Saturn V and the Lunar Module reached Tranquility Base, followed by reusable Space Shuttles."
+      },
+      "exhibitIds": [
+        "saturn-v-rocket",
+        "apollo-11-lunar-module",
+        "space-shuttle",
+        "iss-orbital-station"
+      ],
+      "highlightId": "apollo-11-lunar-module"
+    },
+    {
+      "era": "1972 – 2021 · 深空信使与宇宙之眼",
+      "headline": {
+        "zh": "飞越太阳系边缘，窥见宇宙黎明",
+        "en": "Crossing the Heliopause & Peering Into Cosmic Dawn"
+      },
+      "narrative": {
+        "zh": "旅行者号借引力弹弓奔向星际空间，哈勃与韦伯空间望远镜在光学与红外波段不断刷新人类对宇宙尺度的认知。",
+        "en": "Voyager entered interstellar space while Hubble, Mars Ingenuity, and JWST expanded our cosmic frontier."
+      },
+      "exhibitIds": [
+        "pioneer-10",
+        "voyager-spacecraft",
+        "hubble-telescope",
+        "mars-perseverance-ingenuity",
+        "jwst-webb"
+      ],
+      "highlightId": "jwst-webb"
+    }
+  ]
+}

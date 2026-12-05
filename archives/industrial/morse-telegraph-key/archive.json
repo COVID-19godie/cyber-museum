@@ -1,0 +1,57 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "morse-telegraph-key",
+  "branch": "industrial",
+  "year": 1844,
+  "yearLabel": "1844",
+  "title": {
+    "zh": "莫尔斯电报键（Smithsonian 3D 扫描）",
+    "en": "Morse Telegraph Key (Smithsonian CC0)"
+  },
+  "subtitle": {
+    "zh": "以点划变长编码开启全球实时电信纪元",
+    "en": "Variable-Length Binary Pulse Key for Global Telegraphy"
+  },
+  "institution": {
+    "name": "Smithsonian Institution",
+    "accessionNumber": "NMAH-EM-318",
+    "country": "USA"
+  },
+  "license": "CC0 (Smithsonian / Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Morse-telegraph-key-150k_(Smithsonian_Institution).stl",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Morse-telegraph-key-150k_%28Smithsonian_Institution%29.stl/1280px-Morse-telegraph-key-150k_%28Smithsonian_Institution%29.stl.png"
+  },
+  "specs": [
+    {
+      "label": "信息编码",
+      "value": "高频字母用短码 (霍夫曼编码先声)"
+    },
+    {
+      "label": "传输介质",
+      "value": "单线直流脉冲 + 大地回路"
+    }
+  ],
+  "summary": {
+    "zh": "莫尔斯电码按英语字母出现频率分配短点与长划，既是历史上最早的实用数字脉冲通信协议，也预示了现代信息论的数据压缩思想。",
+    "en": "Morse code assigned shorter pulses to frequent letters—an empirical precursor to Shannon's information theory and entropy coding."
+  },
+  "lineage": {
+    "follows": [
+      "voltaic-pile-1800"
+    ],
+    "precedes": [
+      "bell-telephone-1876",
+      "marconi-wireless-1894"
+    ]
+  },
+  "tags": [
+    "Smithsonian",
+    "CC0",
+    "Information Theory"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

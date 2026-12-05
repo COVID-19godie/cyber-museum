@@ -1,0 +1,55 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "mri-scanner-1977",
+  "branch": "bioscience",
+  "year": 1977,
+  "yearLabel": "1977",
+  "title": {
+    "zh": "早期核磁共振成像（MRI）技术文献与扫描仪",
+    "en": "Early Magnetic Resonance Imaging (MRI)"
+  },
+  "subtitle": {
+    "zh": "基于氢核自旋弛豫与傅里叶变换的无辐射医学成像",
+    "en": "Non-Ionizing Nuclear Magnetic Resonance Medical Imaging"
+  },
+  "institution": {
+    "name": "Science Museum Group / Internet Archive Medical Collection",
+    "accessionNumber": "SMG-MRI-1977",
+    "country": "UK / USA"
+  },
+  "license": "Public Domain (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Magnetic_resonance_imaging_(MRI)_(IA_magneticresonanc00feig).pdf",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Magnetic_resonance_imaging_%28MRI%29_%28IA_magneticresonanc00feig%29.pdf/page1-960px-Magnetic_resonance_imaging_%28MRI%29_%28IA_magneticresonanc00feig%29.pdf.jpg"
+  },
+  "specs": [
+    {
+      "label": "核心算法",
+      "value": "空间梯度磁场 + 二维傅里叶逆变换"
+    },
+    {
+      "label": "突破",
+      "value": "无电离辐射高对比度软组织成像"
+    }
+  ],
+  "summary": {
+    "zh": "保罗·劳特伯与彼得·曼斯菲尔德将核磁共振物理效应与快速傅里叶重建算法结合，使医生无需 X 射线即可清晰观察大脑与软组织。",
+    "en": "Lauterbur and Mansfield combined NMR physics with Fourier gradient reconstruction for radiation-free soft-tissue imaging."
+  },
+  "lineage": {
+    "follows": [
+      "roentgen-xray-1895",
+      "franklin-dna-photo51"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Medical Imaging",
+    "Fourier Transform",
+    "Nobel"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}
