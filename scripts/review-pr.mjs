@@ -271,11 +271,26 @@ console.log(`\n================ ${path.basename(modelId)} PR 审阅报告 ======
 console.log(report);
 console.log('\n======================================================\n');
 
+const DATA_ONLY_PREFIXES = [
+  'ingest/',
+  'claims/',
+  'archives/',
+  'curations/',
+  'branches/',
+  'zones/',
+  'museums/',
+  'public/data/',
+];
+const isDataOnlyPr =
+  files.length > 0 &&
+  files.every((f) => DATA_ONLY_PREFIXES.some((prefix) => (f.path || '').startsWith(prefix)));
+
 const isApprovedByQwen = report.includes('建议合并') && !report.includes('建议先修改') && ruleWarnings.length === 0;
 
 if (shouldComment && report) {
   const body = [
     `### 🤖 本地 Qwen (${path.basename(modelId)}) 自动把关报告`,
+    `- PR 类型：${isDataOnlyPr ? '纯数据 / 策展 PR（校验与审阅通过可自动合并）' : '含代码 / 配置改动（需人工确认合并）'}`,
     `- 抽样条目：${sampledExhibits.length} 条 | 预检告警：${ruleWarnings.length} 条`,
     ``,
     report,
@@ -285,8 +300,10 @@ if (shouldComment && report) {
 }
 
 if (shouldAutoMerge) {
-  if (isApprovedByQwen) {
-    console.log(`✅ 校验无告警且 Qwen 判定【建议合并】，正在自动合并 PR #${prNumber}...`);
+  if (!isDataOnlyPr) {
+    console.log(`🛡️ 该 PR 包含代码或配置改动，已跳过自动合并，请人工确认后 Merge。`);
+  } else if (isApprovedByQwen) {
+    console.log(`✅ 纯数据/策展 PR 校验无告警且 Qwen 判定【建议合并】，正在自动合并 PR #${prNumber}...`);
     runGh(['pr', 'merge', prNumber, '--merge', '--delete-branch']);
     console.log(`🎉 PR #${prNumber} 已自动合并到 main！`);
   } else {
