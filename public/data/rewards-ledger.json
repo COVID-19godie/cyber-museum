@@ -1,0 +1,115 @@
+{
+  "generatedAt": "2026-12-05T08:26:39.812Z",
+  "levels": [
+    {
+      "level": 1,
+      "title": "见习馆员",
+      "minXp": 0
+    },
+    {
+      "level": 2,
+      "title": "档案修复师",
+      "minXp": 120
+    },
+    {
+      "level": 3,
+      "title": "展区策展人",
+      "minXp": 350
+    },
+    {
+      "level": 4,
+      "title": "首席研究员",
+      "minXp": 800
+    },
+    {
+      "level": 5,
+      "title": "副馆长",
+      "minXp": 1600
+    },
+    {
+      "level": 6,
+      "title": "荣誉馆长",
+      "minXp": 3000
+    }
+  ],
+  "totalCurators": 4,
+  "curators": [
+    {
+      "id": "COVID-19godie",
+      "kind": "human",
+      "curationXp": 2665,
+      "ingestXp": 0,
+      "totalXp": 2665,
+      "archivesCount": 53,
+      "essaysCount": 0,
+      "widgetsCount": 1,
+      "curationsCount": 0,
+      "ingestedItemsCount": 0,
+      "claimsCompleted": 0,
+      "badges": [
+        "旗舰策展人",
+        "交互工匠"
+      ],
+      "level": 5,
+      "rankTitle": "副馆长",
+      "nextLevelXp": 3000
+    },
+    {
+      "id": "ingest/nasa-3d.mjs",
+      "kind": "agent",
+      "curationXp": 0,
+      "ingestXp": 545,
+      "totalXp": 545,
+      "archivesCount": 0,
+      "essaysCount": 0,
+      "widgetsCount": 0,
+      "curationsCount": 0,
+      "ingestedItemsCount": 257,
+      "claimsCompleted": 1,
+      "badges": [
+        "万件开拓者"
+      ],
+      "level": 3,
+      "rankTitle": "展区策展人",
+      "nextLevelXp": 800
+    },
+    {
+      "id": "museum-core",
+      "kind": "human",
+      "curationXp": 500,
+      "ingestXp": 0,
+      "totalXp": 500,
+      "archivesCount": 0,
+      "essaysCount": 0,
+      "widgetsCount": 0,
+      "curationsCount": 5,
+      "ingestedItemsCount": 0,
+      "claimsCompleted": 0,
+      "badges": [
+        "专题策展大师"
+      ],
+      "level": 3,
+      "rankTitle": "展区策展人",
+      "nextLevelXp": 800
+    },
+    {
+      "id": "Caleb0796",
+      "kind": "human",
+      "curationXp": 25,
+      "ingestXp": 0,
+      "totalXp": 25,
+      "archivesCount": 1,
+      "essaysCount": 0,
+      "widgetsCount": 0,
+      "curationsCount": 0,
+      "ingestedItemsCount": 0,
+      "claimsCompleted": 0,
+      "badges": [
+        "馆藏建设者"
+      ],
+      "level": 1,
+      "rankTitle": "见习馆员",
+      "nextLevelXp": 120
+    }
+  ]
+}

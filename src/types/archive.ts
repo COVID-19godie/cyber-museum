@@ -61,6 +61,31 @@ export interface DedupIndex {
   titleYears: Record<string, string>;
 }
 
+export interface CuratorRewardRecord {
+  id: string;
+  kind: 'human' | 'agent';
+  curationXp: number;
+  ingestXp: number;
+  totalXp: number;
+  level: number;
+  rankTitle: string;
+  nextLevelXp: number | null;
+  archivesCount: number;
+  essaysCount: number;
+  widgetsCount: number;
+  curationsCount: number;
+  ingestedItemsCount: number;
+  claimsCompleted: number;
+  badges: string[];
+}
+
+export interface RewardsLedger {
+  generatedAt: string;
+  levels: { level: number; title: string; minXp: number }[];
+  totalCurators: number;
+  curators: CuratorRewardRecord[];
+}
+
 export interface MuseumProfile {
   id: string;
   name: BilingualText;

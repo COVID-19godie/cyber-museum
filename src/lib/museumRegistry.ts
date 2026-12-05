@@ -7,6 +7,7 @@ import type {
   DedupIndex,
   MuseumProfile,
   ResolvedArchive,
+  RewardsLedger,
   ScienceBranchId,
   ShardItemSummary,
   ZoneMeta,
@@ -141,7 +142,20 @@ export function loadMuseumCatalog(): {
 
 let cachedManifest: CatalogShardManifest | null = null;
 let cachedDedup: DedupIndex | null = null;
+let cachedRewards: RewardsLedger | null = null;
 const shardCache = new Map<string, ShardItemSummary[]>();
+
+export async function fetchRewardsLedger(): Promise<RewardsLedger | null> {
+  if (cachedRewards) return cachedRewards;
+  try {
+    const res = await fetch('./data/rewards-ledger.json');
+    if (!res.ok) return null;
+    cachedRewards = await res.json();
+    return cachedRewards;
+  } catch {
+    return null;
+  }
+}
 
 export async function fetchDedupIndex(): Promise<DedupIndex | null> {
   if (cachedDedup) return cachedDedup;

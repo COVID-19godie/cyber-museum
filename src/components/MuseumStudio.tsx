@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import {
   AlertTriangle,
+  Award,
   Bot,
   CheckCircle2,
   ClipboardCopy,
@@ -12,22 +13,30 @@ import {
   Lock,
   Search,
   Send,
+  Sparkles,
+  Trophy,
   User,
 } from 'lucide-react';
 import {
   SCIENCE_BRANCHES,
   type CatalogShardManifest,
   type DedupIndex,
+  type RewardsLedger,
   type ScienceBranchId,
 } from '../types/archive';
-import { CLAIM_LOCKS, PLUGGABLE_ZONES, fetchDedupIndex } from '../lib/museumRegistry';
+import {
+  CLAIM_LOCKS,
+  PLUGGABLE_ZONES,
+  fetchDedupIndex,
+  fetchRewardsLedger,
+} from '../lib/museumRegistry';
 
 interface MuseumStudioProps {
   shardManifest: CatalogShardManifest | null;
   repoUrl: string;
 }
 
-type StudioTab = 'zones' | 'claims' | 'dedup' | 'github';
+type StudioTab = 'zones' | 'claims' | 'dedup' | 'rewards' | 'github';
 
 function normalizeUrlClient(raw: string): string {
   if (!raw.trim()) return '';
@@ -53,19 +62,130 @@ function normalizeAccessionClient(inst: string, acc: string): string {
   return `${i}:${a}`;
 }
 
-function normalizeTitleYearClient(title: string, year: string): string {
+function normalizeTitleYearClient(title: string, year: string | number | undefined): string {
   const t = title
     .toLowerCase()
     .replace(/[^a-z0-9\u4e00-\u9fa5]+/g, ' ')
     .trim();
   if (!t) return '';
-  return `${t}::${year.trim() || 'na'}`;
+  return `${t}::${year !== undefined && String(year).trim() ? String(year).trim() : 'na'}`;
 }
+
+const CLIENT_ZONE_RULES: { branch: ScienceBranchId; zone: string; keywords: string[] }[] = [
+  { branch: 'aerospace', zone: 'early-aviation', keywords: ['wright', 'biplane', 'glider', 'propeller', 'airship', '航空', '飞机'] },
+  { branch: 'aerospace', zone: 'rocketry-apollo', keywords: ['apollo', 'saturn', 'sputnik', 'lunar module', 'rocket', '火箭', '阿波罗'] },
+  { branch: 'aerospace', zone: 'deep-space-probes', keywords: ['voyager', 'pioneer', 'cassini', 'juno', 'rover', 'perseverance', 'probe', '探测器', '火星车'] },
+  { branch: 'aerospace', zone: 'orbital-observatories', keywords: ['hubble', 'jwst', 'james webb', 'space station', 'iss', 'space shuttle', '空间站', '望远镜'] },
+  { branch: 'computing', zone: 'ancient-mechanical-calc', keywords: ['abacus', 'antikythera', 'pascaline', 'difference engine', '算盘', '差分机', '安提凯希拉'] },
+  { branch: 'computing', zone: 'ciphers-turing', keywords: ['enigma', 'bombe', 'colossus', 'eniac', 'turing', 'cipher', '密码机'] },
+  { branch: 'computing', zone: 'silicon-supercomputing', keywords: ['transistor', 'cray', 'agc', 'mainframe', 'microprocessor', '晶体管', '超算'] },
+  { branch: 'computing', zone: 'personal-computing-retro', keywords: ['altair', 'apple ii', 'macintosh', 'xerox alto', 'game boy', '个人电脑'] },
+  { branch: 'instruments', zone: 'optics-astronomy', keywords: ['astrolabe', 'armillary', 'microscope', 'orrery', '星盘', '显微镜'] },
+  { branch: 'instruments', zone: 'electromagnetism-nuclear', keywords: ['faraday', 'cyclotron', 'lhc', 'cern', 'geiger', 'particle', '对撞机'] },
+  { branch: 'instruments', zone: 'horology-navigation', keywords: ['chronometer', 'sextant', 'sundial', 'theodolite', 'compass', '时计', '六分仪'] },
+  { branch: 'industrial', zone: 'print-mechanics-power', keywords: ['gutenberg', 'steam engine', 'watt', 'loom', '印刷', '蒸汽机', '织机'] },
+  { branch: 'industrial', zone: 'telegraph-wireless', keywords: ['telegraph', 'morse', 'telephone', 'marconi', 'radio', '电报', '无线电'] },
+  { branch: 'industrial', zone: 'materials-metallurgy', keywords: ['bronze', 'porcelain', 'ceramic', 'kiln', 'metallurgy', '青铜', '瓷器'] },
+  { branch: 'bioscience', zone: 'earth-paleontology', keywords: ['fossil', 'trilobite', 'seismoscope', 'submersible', '化石', '地动仪'] },
+  { branch: 'bioscience', zone: 'medical-genetics', keywords: ['pasteur', 'x-ray', 'dna', 'mri', 'vaccine', 'stethoscope', '基因'] },
+];
+
+function classifyClient(item: Record<string, unknown>): {
+  branch: ScienceBranchId;
+  zone: string;
+  confidence: 'high' | 'medium' | 'low';
+  matched: string[];
+} {
+  const titleObj = item.title as { en?: string; zh?: string } | undefined;
+  const subObj = item.subtitle as { en?: string; zh?: string } | undefined;
+  const text = [
+    titleObj?.en,
+    titleObj?.zh,
+    subObj?.en,
+    subObj?.zh,
+    item.summaryZh as string | undefined,
+    ...(Array.isArray(item.tags) ? (item.tags as string[]) : []),
+  ]
+    .filter(Boolean)
+    .join(' ')
+    .toLowerCase();
+
+  let best: { branch: ScienceBranchId; zone: string; score: number; matched: string[] } | null = null;
+  for (const r of CLIENT_ZONE_RULES) {
+    const matched = r.keywords.filter((k) => text.includes(k));
+    if (matched.length > 0 && (!best || matched.length > best.score)) {
+      best = { branch: r.branch, zone: r.zone, score: matched.length, matched };
+    }
+  }
+  if (!best) {
+    return { branch: 'instruments', zone: 'optics-astronomy', confidence: 'low', matched: [] };
+  }
+  return {
+    branch: best.branch,
+    zone: best.zone,
+    confidence: best.score >= 2 ? 'high' : 'medium',
+    matched: best.matched,
+  };
+}
+
+function buildCompactDslPrompt(params: {
+  branch: string;
+  zone: string;
+  source: string;
+  scope: string;
+  existingCount: number;
+  targetCount: number;
+  assignee: string;
+}): string {
+  return [
+    `# MUSEUM_INGEST_TASK (TOKEN-OPTIMIZED DSL)`,
+    `TARGET: ${params.branch}/${params.zone} (${params.existingCount}/${params.targetCount})`,
+    `ASSIGNEE: ${params.assignee}`,
+    `SOURCE: ${params.source}`,
+    `SCOPE: ${params.scope}`,
+    `PIPELINE:`,
+    `  1. Fetch raw metadata (CC0/PD only, NO large binary downloads) -> raw.json`,
+    `  2. Run 0-token dedup & auto-route:`,
+    `     node scripts/ingest/reconcile.mjs raw.json --out ingest/${params.zone}.json --low pending.json`,
+    `  3. ONLY process pending.json (low-confidence items): assign branch/zone & concise title.zh`,
+    `  4. Validate: npm run validate:archives && npm run build:shards`,
+    `OUTPUT_SCHEMA_MIN: {id, branch, zone, year, yearLabel, title:{zh,en}, subtitle:{zh,en}, institutionName, officialPage, license}`,
+  ].join('\n');
+}
+
+const SAMPLE_BATCH_JSON = JSON.stringify(
+  [
+    {
+      id: 'apollo-11-lunar-module',
+      title: { en: 'Apollo 11 Lunar Module Eagle', zh: '阿波罗11号登月舱' },
+      year: 1969,
+      officialPage: 'https://airandspace.si.edu/collection-objects/lunar-module-2-apollo/nasm_A19711598000',
+    },
+    {
+      id: 'jwst-gold-mirror-segment-demo',
+      title: { en: 'JWST Beryllium Gold Mirror Segment', zh: '韦伯望远镜镀金铍镜片' },
+      year: 2021,
+      officialPage: 'https://science.nasa.gov/mission/webb/mirror-demo-unique',
+      license: 'Public Domain',
+      tags: ['jwst', 'telescope', 'mirror'],
+    },
+    {
+      id: 'enigmatic-brass-cylinder-sample',
+      title: { en: 'Unlabeled Brass Cylinder', zh: '未标明用途的黄铜圆筒' },
+      year: 1880,
+      officialPage: 'https://example.org/museum/object/9991880',
+      license: 'CC0',
+    },
+  ],
+  null,
+  2
+);
 
 export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
   const [tab, setTab] = useState<StudioTab>('zones');
   const [branchFilter, setBranchFilter] = useState<'all' | ScienceBranchId>('all');
   const [dedupIndex, setDedupIndex] = useState<DedupIndex | null>(null);
+  const [rewards, setRewards] = useState<RewardsLedger | null>(null);
   const [copiedId, setCopiedId] = useState<string | null>(null);
 
   // Dedup checker inputs
@@ -77,12 +197,21 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
   const [chkTitle, setChkTitle] = useState('');
   const [chkYear, setChkYear] = useState('');
 
+  // Batch auto-triage state
+  const [batchRaw, setBatchRaw] = useState('');
+  const [batchResult, setBatchResult] = useState<{
+    conflicts: { id: string; reason: string }[];
+    routed: Record<string, unknown>[];
+    lowConfidence: Record<string, unknown>[];
+  } | null>(null);
+  const [batchError, setBatchError] = useState<string | null>(null);
+
   // Claim builder inputs
   const [claimBranch, setClaimBranch] = useState<ScienceBranchId>('aerospace');
   const [claimZone, setClaimZone] = useState('rocketry-apollo');
   const [claimSource, setClaimSource] = useState('Smithsonian Open Access API');
   const [claimScope, setClaimScope] = useState('unit_code:NASM AND Apollo (CC0)');
-  const [claimAssignee, setClaimAssignee] = useState('macmini-crawler');
+  const [claimAssignee, setClaimAssignee] = useState('flash-agent-01');
   const [claimAssigneeType, setClaimAssigneeType] = useState<'human' | 'agent'>('agent');
   const [claimTarget, setClaimTarget] = useState(1000);
 
@@ -105,6 +234,9 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
     fetchDedupIndex().then((idx) => {
       if (idx) setDedupIndex(idx);
     });
+    fetchRewardsLedger().then((r) => {
+      if (r) setRewards(r);
+    });
   }, []);
 
   const zoneCounts = useMemo(() => {
@@ -121,10 +253,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
   );
 
   const filteredZones = useMemo(
-    () =>
-      PLUGGABLE_ZONES.filter(
-        (z) => branchFilter === 'all' || z.branch === branchFilter
-      ),
+    () => PLUGGABLE_ZONES.filter((z) => branchFilter === 'all' || z.branch === branchFilter),
     [branchFilter]
   );
 
@@ -145,7 +274,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
     setTimeout(() => setCopiedId(null), 1800);
   };
 
-  // Live dedup evaluation
+  // Single-item live dedup evaluation
   const dedupHits = useMemo(() => {
     if (!dedupIndex) return [];
     const hits: { field: string; value: string; existingId: string }[] = [];
@@ -169,6 +298,63 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
     }
     return hits;
   }, [dedupIndex, chkId, chkUrl, chkInst, chkAcc, chkQid, chkTitle, chkYear]);
+
+  const runBatchTriage = () => {
+    setBatchError(null);
+    try {
+      const parsed = JSON.parse(batchRaw);
+      if (!Array.isArray(parsed)) {
+        setBatchError('请输入 JSON 数组（[...]）');
+        return;
+      }
+      const idx = dedupIndex ?? { generatedAt: '', totalRecords: 0, ids: {}, urls: {}, accessions: {}, qids: {}, titleYears: {} };
+      const conflicts: { id: string; reason: string }[] = [];
+      const routed: Record<string, unknown>[] = [];
+      const lowConfidence: Record<string, unknown>[] = [];
+      const seenIds = new Set<string>();
+
+      for (const rawItem of parsed) {
+        const item = rawItem as Record<string, unknown>;
+        const id = String(item.id || '');
+        const nu = normalizeUrlClient(String(item.officialPage || ''));
+        const na = normalizeAccessionClient(String(item.institutionName || ''), String(item.accessionNumber || ''));
+        const qid = String(item.wikidataQid || '');
+        const titleObj = item.title as { en?: string; zh?: string } | undefined;
+        const nty = normalizeTitleYearClient(titleObj?.en || titleObj?.zh || '', item.year as number | undefined);
+
+        let reason = '';
+        if (id && (idx.ids[id] || seenIds.has(id))) reason = `ID 冲突 (${idx.ids[id] || id})`;
+        else if (nu && idx.urls[nu]) reason = `URL 冲突 (${idx.urls[nu]})`;
+        else if (na && idx.accessions[na]) reason = `馆藏号冲突 (${idx.accessions[na]})`;
+        else if (qid && idx.qids[qid]) reason = `QID 冲突 (${idx.qids[qid]})`;
+        else if (nty && idx.titleYears[nty]) reason = `标题+年份冲突 (${idx.titleYears[nty]})`;
+
+        if (reason) {
+          conflicts.push({ id: id || '(无ID)', reason });
+          continue;
+        }
+        if (id) seenIds.add(id);
+
+        const cls = classifyClient(item);
+        const enriched = {
+          ...item,
+          branch: item.branch || cls.branch,
+          zone: item.zone || cls.zone,
+          _autoConfidence: cls.confidence,
+          _matchedKeywords: cls.matched,
+        };
+        if (cls.confidence === 'low' && !item.zone) {
+          lowConfidence.push(enriched);
+        } else {
+          routed.push(enriched);
+        }
+      }
+
+      setBatchResult({ conflicts, routed, lowConfidence });
+    } catch (e) {
+      setBatchError(`JSON 解析失败: ${e instanceof Error ? e.message : String(e)}`);
+    }
+  };
 
   const claimIdSlug = `${claimBranch}-${claimZone}-${claimSource
     .toLowerCase()
@@ -198,6 +384,20 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
     [claimIdSlug, claimBranch, claimZone, claimSource, claimScope, claimAssignee, claimAssigneeType, claimTarget]
   );
 
+  const claimDslPrompt = useMemo(
+    () =>
+      buildCompactDslPrompt({
+        branch: claimBranch,
+        zone: claimZone,
+        source: claimSource,
+        scope: claimScope,
+        existingCount: zoneCounts.get(`${claimBranch}/${claimZone}`) ?? 0,
+        targetCount: Number(claimTarget) || 500,
+        assignee: claimAssignee,
+      }),
+    [claimBranch, claimZone, claimSource, claimScope, zoneCounts, claimTarget, claimAssignee]
+  );
+
   const newZonePayload = useMemo(
     () =>
       JSON.stringify(
@@ -219,7 +419,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
 
   const commitViaGitHubApi = async (repoPath: string, content: string, message: string) => {
     if (!ghToken.trim()) {
-      setGhStatus('请先在「GitHub 直连」标签页填入 Personal Access Token，或使用右侧「在 GitHub 创建文件」按钮。');
+      setGhStatus('请先在「GitHub 直连」标签页填入 Personal Access Token，或使用右侧「在 GitHub 创建 PR」按钮。');
       return;
     }
     setGhStatus(`正在提交 ${repoPath} 到 ${ghBranch}...`);
@@ -249,7 +449,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
       });
       if (!putRes.ok) {
         const err = await putRes.json();
-        setGhStatus(`提交失败 (${putRes.status}): ${err.message || '请检查 Token 权限 (repo:contents)'}`);
+        setGhStatus(`提交失败 (${putRes.status}): ${err.message || '请检查 Token 权限'}`);
         return;
       }
       setGhStatus(`✓ 成功提交 ${repoPath} 到分支 ${ghBranch}！`);
@@ -265,7 +465,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
           <span className="kicker">MUSEUM STUDIO · GITHUB-BACKED CMS &amp; COLLABORATION WORKBENCH</span>
           <h2 className="pavilion-title">策展管理后台与多人/多 Agent 协同中心</h2>
           <p className="pavilion-tagline">
-            纯静态 GitHub-backed 架构（无需暴露家用宽带）：管理可插拔展区配额、认领采集任务锁、执行提交前毫秒级指纹查重，并导出 Agent 任务包。
+            0-Token 算法预筛 + 紧凑结构化 Agent 提示词 + Git 自动核算 Rewards 升级体系（纯静态架构，不消耗家用宽带）。
           </p>
         </div>
       </header>
@@ -275,25 +475,25 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
         <div className="studio-kpi-card">
           <span className="studio-kpi-label">可插拔标准展区</span>
           <strong className="studio-kpi-value">{PLUGGABLE_ZONES.length}</strong>
-          <span className="studio-kpi-sub">zones/&lt;branch&gt;/&lt;zone&gt;/zone.json</span>
-        </div>
-        <div className="studio-kpi-card">
-          <span className="studio-kpi-label">规划目标总容量</span>
-          <strong className="studio-kpi-value">{totalTarget.toLocaleString()}</strong>
-          <span className="studio-kpi-sub">支持继续新增展区至 100,000+</span>
+          <span className="studio-kpi-sub">目标总容量 {totalTarget.toLocaleString()}</span>
         </div>
         <div className="studio-kpi-card">
           <span className="studio-kpi-label">当前已分片入库</span>
           <strong className="studio-kpi-value">{shardManifest?.totalCount ?? 0}</strong>
-          <span className="studio-kpi-sub">含指纹防重索引 {dedupIndex?.totalRecords ?? 0} 条</span>
+          <span className="studio-kpi-sub">指纹库 {dedupIndex?.totalRecords ?? 0} 条</span>
         </div>
         <div className="studio-kpi-card">
           <span className="studio-kpi-label">活跃认领切片</span>
           <strong className="studio-kpi-value">{CLAIM_LOCKS.length}</strong>
           <span className="studio-kpi-sub">
-            已完成 {CLAIM_LOCKS.filter((c) => c.status === 'completed').length} · 待认领{' '}
+            完成 {CLAIM_LOCKS.filter((c) => c.status === 'completed').length} · 待认领{' '}
             {CLAIM_LOCKS.filter((c) => c.status === 'open').length}
           </span>
+        </div>
+        <div className="studio-kpi-card">
+          <span className="studio-kpi-label">在榜策展人 / Agent</span>
+          <strong className="studio-kpi-value">{rewards?.totalCurators ?? 0}</strong>
+          <span className="studio-kpi-sub">Git 账本自动核算 XP</span>
         </div>
       </section>
 
@@ -301,16 +501,19 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
       <div className="pavilion-toolbar" style={{ marginBottom: 16 }}>
         <div className="mode-switch">
           <button className={tab === 'zones' ? 'active' : ''} onClick={() => setTab('zones')}>
-            <Layers size={14} /> 展区蓝图与配额 ({PLUGGABLE_ZONES.length})
+            <Layers size={14} /> 展区蓝图 ({PLUGGABLE_ZONES.length})
           </button>
           <button className={tab === 'claims' ? 'active' : ''} onClick={() => setTab('claims')}>
-            <Lock size={14} /> 任务认领锁 ({CLAIM_LOCKS.length})
+            <Lock size={14} /> 认领锁 &amp; 提示词 ({CLAIM_LOCKS.length})
           </button>
           <button className={tab === 'dedup' ? 'active' : ''} onClick={() => setTab('dedup')}>
-            <Database size={14} /> 提交前查重器
+            <Database size={14} /> 查重与自动归类
+          </button>
+          <button className={tab === 'rewards' ? 'active' : ''} onClick={() => setTab('rewards')}>
+            <Trophy size={14} /> 策展荣誉榜
           </button>
           <button className={tab === 'github' ? 'active' : ''} onClick={() => setTab('github')}>
-            <KeyRound size={14} /> GitHub 直连办公
+            <KeyRound size={14} /> GitHub 直连
           </button>
         </div>
       </div>
@@ -425,20 +628,15 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
               const target = z.targetCount ?? 1000;
               const pct = Math.min(100, Math.round((count / target) * 100));
               const branchMeta = SCIENCE_BRANCHES.find((b) => b.id === z.branch);
-              const agentTask = JSON.stringify(
-                {
-                  taskType: 'museum-zone-ingest',
-                  branch: z.branch,
-                  zone: z.id,
-                  eraSpan: z.eraSpan,
-                  recommendedSources: z.recommendedSources ?? [],
-                  existingCount: count,
-                  targetCount: target,
-                  dedupIndexUrl: './data/dedup-index.json',
-                },
-                null,
-                2
-              );
+              const dslPrompt = buildCompactDslPrompt({
+                branch: z.branch,
+                zone: z.id,
+                source: (z.recommendedSources ?? ['Smithsonian', 'Wikidata']).join(', '),
+                scope: `${z.eraSpan} | ${z.name.en}`,
+                existingCount: count,
+                targetCount: target,
+                assignee: 'flash-agent',
+              });
               return (
                 <article key={`${z.branch}/${z.id}`} className="studio-zone-card">
                   <div className="studio-zone-head">
@@ -468,10 +666,10 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                   <div className="studio-actions" style={{ marginTop: 10 }}>
                     <button
                       className="icon-btn"
-                      onClick={() => copyText(`task-${z.id}`, agentTask)}
+                      onClick={() => copyText(`dsl-${z.id}`, dslPrompt)}
                     >
-                      <Bot size={13} />
-                      {copiedId === `task-${z.id}` ? '已复制 Agent 任务单' : '导出 Agent 任务单'}
+                      <Sparkles size={13} />
+                      {copiedId === `dsl-${z.id}` ? '已复制省Token提示词' : '复制省Token提示词'}
                     </button>
                   </div>
                 </article>
@@ -481,35 +679,51 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
         </section>
       )}
 
-      {/* TAB 2: 认领锁 */}
+      {/* TAB 2: 认领锁 & 结构化提示词 */}
       {tab === 'claims' && (
         <section className="studio-two-col">
           <div className="studio-panel">
             <h3>当前采集切片认领锁 (`claims/*.json`)</h3>
             <p className="pavilion-tagline" style={{ marginBottom: 12 }}>
-              每个切片锁定「分馆 + 展区 + 数据源 + 年代/检索范围」，防止多人或多 Agent 重复抓取同一批文物。
+              每个切片锁定「分馆 + 展区 + 数据源 + 范围」，可一键复制对应 Flash Agent 省 Token 提示词。
             </p>
             <div className="studio-claim-list">
-              {CLAIM_LOCKS.map((c) => (
-                <div key={c.id} className="studio-claim-item">
-                  <div className="studio-zone-head">
-                    <span className={`pill claim-status-${c.status}`}>{c.status.toUpperCase()}</span>
-                    <span className="studio-zone-ratio">
-                      {c.assigneeType === 'agent' ? <Bot size={13} /> : <User size={13} />} {c.assignee}
-                    </span>
+              {CLAIM_LOCKS.map((c) => {
+                const cPrompt = buildCompactDslPrompt({
+                  branch: c.branch,
+                  zone: c.zone,
+                  source: c.source,
+                  scope: c.scope,
+                  existingCount: c.ingestedItems ?? 0,
+                  targetCount: c.targetItems ?? 500,
+                  assignee: c.assignee,
+                });
+                return (
+                  <div key={c.id} className="studio-claim-item">
+                    <div className="studio-zone-head">
+                      <span className={`pill claim-status-${c.status}`}>{c.status.toUpperCase()}</span>
+                      <span className="studio-zone-ratio">
+                        {c.assigneeType === 'agent' ? <Bot size={13} /> : <User size={13} />} {c.assignee}
+                      </span>
+                    </div>
+                    <strong>{c.branch} / {c.zone} — {c.source}</strong>
+                    <p className="studio-zone-desc">{c.scope}</p>
+                    <div className="studio-zone-head">
+                      <span className="studio-zone-ratio">
+                        进度：{c.ingestedItems ?? 0} / {c.targetItems ?? '?'}
+                      </span>
+                      <button className="icon-btn" onClick={() => copyText(`cp-${c.id}`, cPrompt)}>
+                        <Sparkles size={12} /> {copiedId === `cp-${c.id}` ? '已复制 DSL' : '复制提示词'}
+                      </button>
+                    </div>
                   </div>
-                  <strong>{c.branch} / {c.zone} — {c.source}</strong>
-                  <p className="studio-zone-desc">{c.scope}</p>
-                  <div className="studio-zone-ratio">
-                    进度：{c.ingestedItems ?? 0} / {c.targetItems ?? '?'} · 更新：{c.updatedAt ?? '—'}
-                  </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
           </div>
 
           <div className="studio-panel">
-            <h3>认领新切片 / 生成认领锁</h3>
+            <h3>认领新切片 + 自动生成 Flash Agent 提示词</h3>
             <div className="studio-form-grid">
               <label>
                 分馆
@@ -541,7 +755,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                   value={claimAssigneeType}
                   onChange={(e) => setClaimAssigneeType(e.target.value as 'human' | 'agent')}
                 >
-                  <option value="agent">AI Agent / 爬虫节点</option>
+                  <option value="agent">AI Agent / Flash 节点</option>
                   <option value="human">人类策展协作者</option>
                 </select>
               </label>
@@ -558,10 +772,16 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                 onChange={(e) => setClaimScope(e.target.value)}
               />
             </label>
+            <h4 style={{ margin: '12px 0 4px', fontSize: 13 }}>认领锁 JSON (`claims/{claimIdSlug}.json`)</h4>
             <pre className="studio-code">{claimPayload}</pre>
+            <h4 style={{ margin: '12px 0 4px', fontSize: 13 }}>紧凑结构化提示词（~140 Tokens · 配合 0-Token 预筛脚本）</h4>
+            <pre className="studio-code">{claimDslPrompt}</pre>
             <div className="studio-actions">
+              <button className="icon-btn" onClick={() => copyText('claim-dsl', claimDslPrompt)}>
+                <Sparkles size={14} /> {copiedId === 'claim-dsl' ? '已复制 DSL 提示词' : '复制 Agent 提示词'}
+              </button>
               <button className="icon-btn" onClick={() => copyText('claim', claimPayload)}>
-                <ClipboardCopy size={14} /> {copiedId === 'claim' ? '已复制' : '复制认领锁 JSON'}
+                <ClipboardCopy size={14} /> {copiedId === 'claim' ? '已复制锁' : '复制认领锁'}
               </button>
               <a
                 className="icon-btn"
@@ -588,64 +808,124 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
         </section>
       )}
 
-      {/* TAB 3: 提交前查重器 */}
+      {/* TAB 3: 提交前查重与自动归类 */}
       {tab === 'dedup' && (
-        <section className="studio-panel">
-          <h3>提交前全局指纹查重 (`public/data/dedup-index.json`)</h3>
-          <p className="pavilion-tagline" style={{ marginBottom: 14 }}>
-            在采集或手工提交展品前，输入 URL、机构馆藏号、Wikidata QID 或标题+年份，即时比对当前库内 {dedupIndex?.totalRecords ?? 0} 条指纹。PR 提交后 GitHub Actions 也会自动跑同一套规则拦截。
-          </p>
-          <div className="studio-form-grid">
-            <label>
-              展品 ID
-              <input value={chkId} onChange={(e) => setChkId(e.target.value)} placeholder="e.g. apollo-11-command-module" />
-            </label>
-            <label>
-              官方页面 URL (自动归一化)
-              <input value={chkUrl} onChange={(e) => setChkUrl(e.target.value)} placeholder="https://airandspace.si.edu/..." />
-            </label>
-            <label>
-              机构名称
-              <input value={chkInst} onChange={(e) => setChkInst(e.target.value)} />
-            </label>
-            <label>
-              机构馆藏号 (Accession Number)
-              <input value={chkAcc} onChange={(e) => setChkAcc(e.target.value)} placeholder="e.g. A19700102000" />
-            </label>
-            <label>
-              Wikidata QID
-              <input value={chkQid} onChange={(e) => setChkQid(e.target.value)} placeholder="e.g. Q42837" />
-            </label>
-            <label>
-              标题 (英文或中文) + 年份
-              <div style={{ display: 'flex', gap: 6 }}>
-                <input style={{ flex: 2 }} value={chkTitle} onChange={(e) => setChkTitle(e.target.value)} placeholder="Voyager" />
-                <input style={{ flex: 1 }} value={chkYear} onChange={(e) => setChkYear(e.target.value)} placeholder="1977" />
-              </div>
-            </label>
+        <section style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
+          <div className="studio-panel">
+            <h3>单条指纹预检 (`public/data/dedup-index.json`)</h3>
+            <p className="pavilion-tagline" style={{ marginBottom: 14 }}>
+              即时比对当前库内 {dedupIndex?.totalRecords ?? 0} 条指纹。
+            </p>
+            <div className="studio-form-grid">
+              <label>
+                展品 ID
+                <input value={chkId} onChange={(e) => setChkId(e.target.value)} placeholder="e.g. apollo-11-lunar-module" />
+              </label>
+              <label>
+                官方页面 URL
+                <input value={chkUrl} onChange={(e) => setChkUrl(e.target.value)} placeholder="https://airandspace.si.edu/..." />
+              </label>
+              <label>
+                机构名称
+                <input value={chkInst} onChange={(e) => setChkInst(e.target.value)} />
+              </label>
+              <label>
+                机构馆藏号
+                <input value={chkAcc} onChange={(e) => setChkAcc(e.target.value)} placeholder="e.g. A19700102000" />
+              </label>
+              <label>
+                Wikidata QID
+                <input value={chkQid} onChange={(e) => setChkQid(e.target.value)} placeholder="e.g. Q42837" />
+              </label>
+              <label>
+                标题 + 年份
+                <div style={{ display: 'flex', gap: 6 }}>
+                  <input style={{ flex: 2 }} value={chkTitle} onChange={(e) => setChkTitle(e.target.value)} placeholder="Voyager" />
+                  <input style={{ flex: 1 }} value={chkYear} onChange={(e) => setChkYear(e.target.value)} placeholder="1977" />
+                </div>
+              </label>
+            </div>
+
+            <div className="studio-dedup-result" style={{ marginTop: 16 }}>
+              {dedupHits.length === 0 ? (
+                <div className="dedup-ok">
+                  <CheckCircle2 size={18} />
+                  <span>
+                    <Search size={14} style={{ verticalAlign: 'middle', marginRight: 4 }} />
+                    未检测到重复指纹，可以安全采集或提交！
+                  </span>
+                </div>
+              ) : (
+                <div className="dedup-warn">
+                  <AlertTriangle size={18} />
+                  <div>
+                    <strong>检测到 {dedupHits.length} 处指纹冲突（将触发 CI 拦截）：</strong>
+                    <ul>
+                      {dedupHits.map((h) => (
+                        <li key={h.field + h.value}>
+                          [{h.field}] <code>{h.value}</code> 已被现有展品 <code>{h.existingId}</code> 占用
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              )}
+            </div>
           </div>
 
-          <div className="studio-dedup-result" style={{ marginTop: 16 }}>
-            {dedupHits.length === 0 ? (
-              <div className="dedup-ok">
-                <CheckCircle2 size={18} />
-                <span>
-                  <Search size={14} style={{ verticalAlign: 'middle', marginRight: 4 }} />
-                  未检测到重复指纹，可以安全采集或提交！
-                </span>
-              </div>
-            ) : (
-              <div className="dedup-warn">
-                <AlertTriangle size={18} />
-                <div>
-                  <strong>检测到 {dedupHits.length} 处指纹冲突（将触发 CI 拦截）：</strong>
-                  <ul>
-                    {dedupHits.map((h) => (
-                      <li key={h.field + h.value}>
-                        [{h.field}] <code>{h.value}</code> 已被现有展品 <code>{h.existingId}</code> 占用
-                      </li>
-                    ))}
-                  </ul>
+          <div className="studio-panel">
+            <div className="studio-zone-head" style={{ marginBottom: 8 }}>
+              <h3 style={{ margin: 0 }}>批量 JSON 冲突剥离 &amp; 0-Token 两段式自动归类</h3>
+              <button className="icon-btn" onClick={() => setBatchRaw(SAMPLE_BATCH_JSON)}>
+                加载 3 条混合示例（含 1 冲突 + 1 高置信 + 1 低置信）
+              </button>
+            </div>
+            <p className="pavilion-tagline" style={{ marginBottom: 10 }}>
+              粘贴采集原始 JSON 数组（或命令行运行 <code>npm run reconcile -- raw.json</code>）：自动剔除冲突项，高/中置信度直接路由至对应展区，低置信度单独剥离给 Flash Agent。
+            </p>
+            <textarea
+              className="studio-textarea"
+              rows={7}
+              value={batchRaw}
+              onChange={(e) => setBatchRaw(e.target.value)}
+              placeholder='[{"id":"...","title":{"en":"..."},"year":1969,"officialPage":"https://..."}]'
+            />
+            <div className="studio-actions" style={{ marginTop: 10 }}>
+              <button className="btn-primary" onClick={runBatchTriage}>
+                运行查重剥离与自动归类
+              </button>
+            </div>
+            {batchError && <p style={{ color: '#dc2626', fontSize: 13 }}>{batchError}</p>}
+
+            {batchResult && (
+              <div className="studio-triage-grid" style={{ marginTop: 14 }}>
+                <div className="studio-triage-box">
+                  <strong style={{ color: '#dc2626' }}>1. 已自动剔除冲突 ({batchResult.conflicts.length})</strong>
+                  <pre className="studio-code">{JSON.stringify(batchResult.conflicts, null, 2)}</pre>
+                </div>
+                <div className="studio-triage-box">
+                  <div className="studio-zone-head">
+                    <strong style={{ color: '#16a34a' }}>2. 0-Token 自动归类直入 (`ingest/`) ({batchResult.routed.length})</strong>
+                    <button
+                      className="icon-btn"
+                      onClick={() => copyText('routed', JSON.stringify(batchResult.routed, null, 2))}
+                    >
+                      <ClipboardCopy size={12} /> {copiedId === 'routed' ? '已复制' : '复制干净包'}
+                    </button>
+                  </div>
+                  <pre className="studio-code">{JSON.stringify(batchResult.routed, null, 2)}</pre>
+                </div>
+                <div className="studio-triage-box">
+                  <div className="studio-zone-head">
+                    <strong style={{ color: '#d97706' }}>3. 低置信度待 Flash Agent 裁定 ({batchResult.lowConfidence.length})</strong>
+                    <button
+                      className="icon-btn"
+                      onClick={() => copyText('low', JSON.stringify(batchResult.lowConfidence, null, 2))}
+                    >
+                      <ClipboardCopy size={12} /> {copiedId === 'low' ? '已复制' : '复制待裁定'}
+                    </button>
+                  </div>
+                  <pre className="studio-code">{JSON.stringify(batchResult.lowConfidence, null, 2)}</pre>
                 </div>
               </div>
             )}
@@ -653,12 +933,88 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
         </section>
       )}
 
-      {/* TAB 4: GitHub 直连办公 */}
+      {/* TAB 4: Rewards 策展荣誉榜 */}
+      {tab === 'rewards' && (
+        <section className="studio-panel">
+          <div className="studio-zone-head" style={{ marginBottom: 10 }}>
+            <div>
+              <h3 style={{ margin: 0 }}>策展人贡献积分与等级账本 (`public/data/rewards-ledger.json`)</h3>
+              <p className="pavilion-tagline" style={{ margin: '4px 0 0' }}>
+                双轨防刷核算：策展精修分（旗舰 +50 / 长文 +20 / 交互组件 +40 / Scrollytelling +100）+ 算力采集分（单切片封顶 + 对数衰减），由 CI 自动统计。
+              </p>
+            </div>
+          </div>
+
+          {rewards && (
+            <>
+              <div className="studio-rank-strip">
+                {rewards.levels.map((lv) => (
+                  <div key={lv.level} className="studio-rank-pill">
+                    <span>Lv.{lv.level}</span>
+                    <strong>{lv.title}</strong>
+                    <small>{lv.minXp}+ XP</small>
+                  </div>
+                ))}
+              </div>
+
+              <div className="studio-rewards-list" style={{ marginTop: 14 }}>
+                {rewards.curators.map((c, idx) => {
+                  const pct = c.nextLevelXp
+                    ? Math.min(100, Math.round((c.totalXp / c.nextLevelXp) * 100))
+                    : 100;
+                  return (
+                    <article key={c.id} className="studio-reward-card">
+                      <div className="studio-zone-head">
+                        <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+                          <span className="reward-rank-num">#{idx + 1}</span>
+                          <div>
+                            <strong style={{ fontSize: 15 }}>
+                              {c.kind === 'agent' ? <Bot size={14} style={{ verticalAlign: 'middle', marginRight: 4 }} /> : <User size={14} style={{ verticalAlign: 'middle', marginRight: 4 }} />}
+                              {c.id}
+                            </strong>
+                            <div className="studio-zone-ratio">
+                              Lv.{c.level} {c.rankTitle} · 精修 {c.curationXp} XP + 采集 {c.ingestXp} XP
+                            </div>
+                          </div>
+                        </div>
+                        <div style={{ textAlign: 'right' }}>
+                          <strong style={{ fontSize: 18, fontFamily: 'var(--font-mono)' }}>{c.totalXp} XP</strong>
+                          <div className="studio-zone-ratio">
+                            {c.nextLevelXp ? `距下一级 ${c.nextLevelXp - c.totalXp} XP` : '已达最高荣誉'}
+                          </div>
+                        </div>
+                      </div>
+                      <div className="studio-progress-track" style={{ margin: '8px 0' }}>
+                        <div className="studio-progress-fill" style={{ width: `${pct}%`, background: 'var(--accent)' }} />
+                      </div>
+                      <div className="studio-zone-head">
+                        <span className="studio-zone-ratio">
+                          旗舰 {c.archivesCount} · 长文 {c.essaysCount} · 组件 {c.widgetsCount} · 专题 {c.curationsCount} · 批量入库 {c.ingestedItemsCount}
+                        </span>
+                        <div className="card-tags">
+                          {c.badges.map((b) => (
+                            <span key={b} className="tag-badge">
+                              <Award size={11} style={{ verticalAlign: 'middle', marginRight: 3 }} />
+                              {b}
+                            </span>
+                          ))}
+                        </div>
+                      </div>
+                    </article>
+                  );
+                })}
+              </div>
+            </>
+          )}
+        </section>
+      )}
+
+      {/* TAB 5: GitHub 直连办公 */}
       {tab === 'github' && (
         <section className="studio-panel">
           <h3>GitHub 直连办公设置（零服务器、免穿透）</h3>
           <p className="pavilion-tagline" style={{ marginBottom: 14 }}>
-            填入具有 <code>Contents: Read &amp; Write</code> 权限的 GitHub Personal Access Token 后，可直接在浏览器内把新展区、认领锁写入 GitHub 仓库，无需本地克隆全部资源。Token 仅保存在当前浏览器 <code>sessionStorage</code>，关闭标签页即销毁。
+            填入具有 <code>Contents: Read &amp; Write</code> 权限的 GitHub Personal Access Token 后，可直接在浏览器内把新展区、认领锁写入 GitHub 仓库。Token 仅保存在当前标签页 <code>sessionStorage</code>。
           </p>
           <div className="studio-form-grid">
             <label>
@@ -674,7 +1030,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
               />
             </label>
             <label>
-              目标分支 (建议新建协作分支或填 main)
+              目标分支
               <input value={ghBranch} onChange={(e) => setGhBranch(e.target.value)} />
             </label>
           </div>

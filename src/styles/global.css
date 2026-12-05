@@ -963,3 +963,77 @@ button {
   margin: 6px 0 0;
   padding-left: 18px;
 }
+
+.studio-textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  resize: vertical;
+}
+
+.studio-triage-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+}
+
+.studio-triage-box {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: var(--surface-alt);
+}
+
+.studio-rank-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.studio-rank-pill {
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  border-radius: 10px;
+  padding: 6px 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+}
+
+.studio-rank-pill span {
+  font-family: var(--font-mono);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.studio-rank-pill small {
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+}
+
+.studio-rewards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.studio-reward-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: var(--surface-alt);
+}
+
+.reward-rank-num {
+  font-family: var(--font-mono);
+  font-weight: 800;
+  font-size: 16px;
+  color: var(--accent);
+  min-width: 28px;
+}
