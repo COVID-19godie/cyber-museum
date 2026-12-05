@@ -139,9 +139,10 @@ const prompt = [
 ].join('\n');
 
 async function callOllama(baseUrl) {
-  const endpoint = `${baseUrl.replace(/\/+$/, '')}/api/chat`;
-  console.log(`🤖 正在调用 Ollama (${endpoint}) 模型 ${modelId} 进行审阅（抽样 ${sampledExhibits.length} 条）...`);
-  const res = await fetch(endpoint, {
+  const cleanBase = baseUrl.replace(/\/+$/, '');
+  const ollamaEndpoint = `${cleanBase}/api/chat`;
+  console.log(`🤖 正在调用本地推理服务 (${cleanBase}) 模型 ${modelId} 进行审阅（抽样 ${sampledExhibits.length} 条）...`);
+  const res = await fetch(ollamaEndpoint, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
@@ -155,6 +156,29 @@ async function callOllama(baseUrl) {
       ],
     }),
   });
+  if (res.status === 404) {
+    // 自动兼容 llama-server OpenAI /v1/chat/completions 接口
+    const oaiEndpoint = `${cleanBase}/v1/chat/completions`;
+    const oaiRes = await fetch(oaiEndpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        model: modelId,
+        temperature: 0.2,
+        max_tokens: 450,
+        chat_template_kwargs: { enable_thinking: false },
+        messages: [
+          { role: 'system', content: systemPrompt },
+          { role: 'user', content: prompt },
+        ],
+      }),
+    });
+    if (!oaiRes.ok) {
+      throw new Error(`OpenAI/llama-server API ${oaiRes.status}: ${await oaiRes.text()}`);
+    }
+    const oaiData = await oaiRes.json();
+    return String(oaiData.choices?.[0]?.message?.content || '').trim();
+  }
   if (!res.ok) {
     throw new Error(`Ollama API ${res.status}: ${await res.text()}`);
   }
