@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T09:42:41.187Z",
-  "totalCount": 7575,
+  "generatedAt": "2026-12-05T09:46:36.711Z",
+  "totalCount": 7986,
   "byBranch": {
     "aerospace": 1493,
     "computing": 764,
     "instruments": 466,
     "industrial": 2612,
-    "bioscience": 2240
+    "bioscience": 2651
   },
   "zones": [
     {
@@ -132,13 +132,15 @@
     {
       "branch": "bioscience",
       "zone": "botany-natural-history",
-      "count": 969,
+      "count": 1380,
       "chunks": [
         "./data/shards/bioscience/botany-natural-history/chunk-000.json",
         "./data/shards/bioscience/botany-natural-history/chunk-001.json",
         "./data/shards/bioscience/botany-natural-history/chunk-002.json",
         "./data/shards/bioscience/botany-natural-history/chunk-003.json",
-        "./data/shards/bioscience/botany-natural-history/chunk-004.json"
+        "./data/shards/bioscience/botany-natural-history/chunk-004.json",
+        "./data/shards/bioscience/botany-natural-history/chunk-005.json",
+        "./data/shards/bioscience/botany-natural-history/chunk-006.json"
       ]
     },
     {

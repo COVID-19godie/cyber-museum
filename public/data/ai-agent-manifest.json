@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T09:42:41.338Z",
+  "generatedAt": "2026-12-05T09:46:36.826Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
-  "totalIndexedExhibits": 7575,
+  "totalIndexedExhibits": 7986,
   "totalZones": 28,
   "openClaims": [],
   "topNeededZones": [
@@ -24,23 +24,6 @@
       ]
     },
     {
-      "branch": "bioscience",
-      "zone": "botany-natural-history",
-      "name": {
-        "zh": "本草图谱、植物标本与博物学",
-        "en": "Botany & Natural History"
-      },
-      "currentCount": 969,
-      "targetCount": 4000,
-      "gap": 3031,
-      "recommendedSources": [
-        "Smithsonian NMNH",
-        "Kew Gardens",
-        "Rijksmuseum",
-        "BHL"
-      ]
-    },
-    {
       "branch": "computing",
       "zone": "personal-computing-retro",
       "name": {
@@ -55,6 +38,23 @@
         "Living Computers",
         "Internet Archive",
         "GitHub"
+      ]
+    },
+    {
+      "branch": "bioscience",
+      "zone": "botany-natural-history",
+      "name": {
+        "zh": "本草图谱、植物标本与博物学",
+        "en": "Botany & Natural History"
+      },
+      "currentCount": 1380,
+      "targetCount": 4000,
+      "gap": 2620,
+      "recommendedSources": [
+        "Smithsonian NMNH",
+        "Kew Gardens",
+        "Rijksmuseum",
+        "BHL"
       ]
     },
     {

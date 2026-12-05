@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:42:41.269Z",
+  "generatedAt": "2026-12-05T09:46:36.780Z",
   "levels": [
     {
       "level": 1,
@@ -32,7 +32,7 @@
       "minXp": 3000
     }
   ],
-  "totalCurators": 5,
+  "totalCurators": 6,
   "curators": [
     {
       "id": "COVID-19godie",
@@ -72,6 +72,25 @@
       "level": 5,
       "rankTitle": "副馆长",
       "nextLevelXp": 3000
+    },
+    {
+      "id": "workbuddy-agent",
+      "kind": "agent",
+      "curationXp": 0,
+      "ingestXp": 557,
+      "totalXp": 557,
+      "archivesCount": 0,
+      "essaysCount": 0,
+      "widgetsCount": 0,
+      "curationsCount": 0,
+      "ingestedItemsCount": 411,
+      "claimsCompleted": 1,
+      "badges": [
+        "万件开拓者"
+      ],
+      "level": 3,
+      "rankTitle": "展区策展人",
+      "nextLevelXp": 800
     },
     {
       "id": "ingest/nasa-3d.mjs",
