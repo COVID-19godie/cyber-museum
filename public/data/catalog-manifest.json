@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-05T09:53:13.348Z",
-  "totalCount": 7986,
+  "generatedAt": "2026-12-05T10:02:12.780Z",
+  "totalCount": 10866,
   "byBranch": {
-    "aerospace": 1493,
-    "computing": 764,
-    "instruments": 466,
-    "industrial": 2612,
-    "bioscience": 2651
+    "aerospace": 1508,
+    "computing": 2288,
+    "instruments": 469,
+    "industrial": 3286,
+    "bioscience": 3315
   },
   "zones": [
     {
       "branch": "aerospace",
       "zone": "rocketry-apollo",
-      "count": 1243,
+      "count": 1258,
       "chunks": [
         "./data/shards/aerospace/rocketry-apollo/chunk-000.json",
         "./data/shards/aerospace/rocketry-apollo/chunk-001.json",
@@ -50,9 +50,13 @@
     {
       "branch": "bioscience",
       "zone": "earth-paleontology",
-      "count": 180,
+      "count": 844,
       "chunks": [
-        "./data/shards/bioscience/earth-paleontology/chunk-000.json"
+        "./data/shards/bioscience/earth-paleontology/chunk-000.json",
+        "./data/shards/bioscience/earth-paleontology/chunk-001.json",
+        "./data/shards/bioscience/earth-paleontology/chunk-002.json",
+        "./data/shards/bioscience/earth-paleontology/chunk-003.json",
+        "./data/shards/bioscience/earth-paleontology/chunk-004.json"
       ]
     },
     {
@@ -82,9 +86,11 @@
     {
       "branch": "computing",
       "zone": "silicon-supercomputing",
-      "count": 3,
+      "count": 577,
       "chunks": [
-        "./data/shards/computing/silicon-supercomputing/chunk-000.json"
+        "./data/shards/computing/silicon-supercomputing/chunk-000.json",
+        "./data/shards/computing/silicon-supercomputing/chunk-001.json",
+        "./data/shards/computing/silicon-supercomputing/chunk-002.json"
       ]
     },
     {
@@ -106,17 +112,20 @@
     {
       "branch": "industrial",
       "zone": "print-mechanics-power",
-      "count": 467,
+      "count": 1141,
       "chunks": [
         "./data/shards/industrial/print-mechanics-power/chunk-000.json",
         "./data/shards/industrial/print-mechanics-power/chunk-001.json",
-        "./data/shards/industrial/print-mechanics-power/chunk-002.json"
+        "./data/shards/industrial/print-mechanics-power/chunk-002.json",
+        "./data/shards/industrial/print-mechanics-power/chunk-003.json",
+        "./data/shards/industrial/print-mechanics-power/chunk-004.json",
+        "./data/shards/industrial/print-mechanics-power/chunk-005.json"
       ]
     },
     {
       "branch": "instruments",
       "zone": "optics-astronomy",
-      "count": 174,
+      "count": 177,
       "chunks": [
         "./data/shards/instruments/optics-astronomy/chunk-000.json"
       ]
@@ -169,9 +178,14 @@
     {
       "branch": "computing",
       "zone": "personal-computing-retro",
-      "count": 150,
+      "count": 1100,
       "chunks": [
-        "./data/shards/computing/personal-computing-retro/chunk-000.json"
+        "./data/shards/computing/personal-computing-retro/chunk-000.json",
+        "./data/shards/computing/personal-computing-retro/chunk-001.json",
+        "./data/shards/computing/personal-computing-retro/chunk-002.json",
+        "./data/shards/computing/personal-computing-retro/chunk-003.json",
+        "./data/shards/computing/personal-computing-retro/chunk-004.json",
+        "./data/shards/computing/personal-computing-retro/chunk-005.json"
       ]
     },
     {
