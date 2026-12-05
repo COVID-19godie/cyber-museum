@@ -1,0 +1,21 @@
+{
+  "id": "instruments-horology-navigation-smg-uk",
+  "branch": "instruments",
+  "zone": "horology-navigation",
+  "source": "Science Museum Group UK Open Collection API",
+  "scope": "Precision timekeeping, marine chronometers, sextants, astrolabes, theodolites and surveying instruments",
+  "status": "completed",
+  "assignee": "workbuddy-agent",
+  "assigneeType": "agent",
+  "targetItems": 350,
+  "ingestedItems": 372,
+  "updatedAt": "2026-12-05",
+  "expiresAt": "2026-12-12",
+  "rewardXpEstimate": 495,
+  "acceptanceCriteria": [
+    "CC0 / Public Domain / 开源协议",
+    "含有效 officialPage 与非空中文标题",
+    "通过 reconcile.mjs 0-Token 查重且 validate:archives 0 错误"
+  ],
+  "notes": "scripts/ingest/smg-uk.mjs 新增 horology 模式（按 object name / category / description 关键词做类目过滤，避免检索噪声），15 组检索词各取配额以分散品类；仅保留带馆藏影像与真实 accession number 的记录 → ingest/smg-horology.json，覆盖 1 世纪—1975 年的计时与导航仪器谱系。"
+}

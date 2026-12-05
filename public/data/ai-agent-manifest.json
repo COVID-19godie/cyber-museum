@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T10:27:50.697Z",
+  "generatedAt": "2026-12-05T10:28:20.160Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
-  "totalIndexedExhibits": 15142,
+  "totalIndexedExhibits": 15487,
   "totalZones": 28,
   "openClaims": [],
   "topNeededZones": [
@@ -74,23 +74,6 @@
       ]
     },
     {
-      "branch": "instruments",
-      "zone": "horology-navigation",
-      "name": {
-        "zh": "精密计时、六分仪与大地测绘",
-        "en": "Horology & Navigation"
-      },
-      "currentCount": 287,
-      "targetCount": 2500,
-      "gap": 2213,
-      "recommendedSources": [
-        "Royal Museums Greenwich",
-        "Science Museum Group UK",
-        "The Met",
-        "Rijksmuseum"
-      ]
-    },
-    {
       "branch": "industrial",
       "zone": "rail-maritime-transport",
       "name": {
@@ -104,6 +87,22 @@
         "Science Museum Group UK",
         "Smithsonian NMAH",
         "Europeana"
+      ]
+    },
+    {
+      "branch": "instruments",
+      "zone": "electromagnetism-nuclear",
+      "name": {
+        "zh": "电磁学、核物理与高能粒子",
+        "en": "Electromagnetism & Particle Physics"
+      },
+      "currentCount": 463,
+      "targetCount": 2500,
+      "gap": 2037,
+      "recommendedSources": [
+        "Science Museum Group UK",
+        "CERN Open Data",
+        "Smithsonian NMAH"
       ]
     }
   ],

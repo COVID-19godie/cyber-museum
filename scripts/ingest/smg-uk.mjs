@@ -13,29 +13,62 @@ const targetZone = cli.zone || (mode === 'medical' ? 'medical-genetics' : 'ancie
 
 const QUERIES = cli.query
   ? cli.query.split(',').map((s) => s.trim()).filter(Boolean)
-  : mode === 'medical'
+  : mode === 'horology'
     ? [
-        'microscope',
-        'x-ray',
-        'stethoscope',
-        'vaccine',
-        'surgical instrument',
-        'thermometer medical',
-        'genetics',
-        'pasteur',
-      ]
-    : [
-        'calculator',
-        'abacus',
-        'slide rule',
-        'arithmometer',
-        'difference engine',
-        'calculating machine',
+        'marine chronometer',
+        'chronometer',
+        'regulator clock',
+        'longcase clock',
+        'pendulum clock',
+        'watch movement',
+        'sextant',
+        'octant',
+        'quadrant instrument',
         'astrolabe',
+        'armillary sphere',
+        'theodolite',
+        'surveying instrument',
         'sundial',
-        'planimeter',
-        'sector mathematical',
-      ];
+        'deck watch',
+      ]
+    : mode === 'medical'
+      ? [
+          'microscope',
+          'x-ray',
+          'stethoscope',
+          'vaccine',
+          'surgical instrument',
+          'thermometer medical',
+          'genetics',
+          'pasteur',
+        ]
+      : [
+          'calculator',
+          'abacus',
+          'slide rule',
+          'arithmometer',
+          'difference engine',
+          'calculating machine',
+          'astrolabe',
+          'sundial',
+          'planimeter',
+          'sector mathematical',
+        ];
+
+async function fetchSearch(url, tries = 4) {
+  for (let i = 0; i < tries; i++) {
+    try {
+      return await fetchJson(url, { headers: HEADERS });
+    } catch (e) {
+      if (e.status === 429 || /HTTP 429/.test(e.message)) {
+        await new Promise((r) => setTimeout(r, 4000 * (i + 1)));
+        continue;
+      }
+      throw e;
+    }
+  }
+  throw new Error(`SMG rate limited: ${url}`);
+}
 
 const HEADERS = {
   Accept: 'application/json',
@@ -43,19 +76,32 @@ const HEADERS = {
     'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
 };
 
+const HOROLOGY_RE =
+  /(clock|watch|timepiece|timekeeper|chronomet|horolog|escapement|pendulum|regulator|sextant|octant|quadrant|astrolabe|armillar|theodolit|sundial|compass|meridian|surveying|plane table|spirit level)/i;
+
+function isHorologyObject(attr) {
+  const names = (attr.name || []).map((n) => n.value).join(' ');
+  const desc = (attr.description || []).map((x) => x.value).join(' ').slice(0, 600);
+  const cats = (attr.category || []).map((c) => c.name || c.value || '').join(' ');
+  return HOROLOGY_RE.test(`${names} ${cats} ${desc}`);
+}
+
 const { knownIds, knownPages } = await loadKnownDedupIds();
 const items = [];
 const seenIds = new Set();
 
 console.log(`Fetching Science Museum Group UK (mode=${mode}, target=${targetLimit})...`);
 
+const perQueryCap = mode === 'horology' ? Math.ceil(targetLimit / QUERIES.length) + 6 : Infinity;
+
 for (const q of QUERIES) {
   if (items.length >= targetLimit) break;
-  for (let page = 0; page < 5 && items.length < targetLimit; page++) {
+  let qCount = 0;
+  for (let page = 0; page < 5 && items.length < targetLimit && qCount < perQueryCap; page++) {
     const url = `https://collection.sciencemuseumgroup.org.uk/search/objects?q=${encodeURIComponent(q)}&page[size]=50&page[number]=${page}`;
     let data;
     try {
-      data = await fetchJson(url, { headers: HEADERS });
+      data = await fetchSearch(url);
     } catch (e) {
       console.warn(`SMG query "${q}" page=${page} error: ${e.message}`);
       break;
@@ -77,8 +123,14 @@ for (const q of QUERIES) {
       if (!enTitle) continue;
 
       const dateObj = attr.creation?.date?.[0] || {};
-      const year = parseYear(dateObj.from || dateObj.value, mode === 'medical' ? 1900 : 1880);
+      const year = parseYear(
+        dateObj.from || dateObj.value,
+        mode === 'medical' ? 1900 : mode === 'horology' ? 1880 : 1880
+      );
       if (mode === 'computing' && year > 1935) continue;
+      if (mode === 'horology' && year > 1975) continue;
+
+      if (mode === 'horology' && !isHorologyObject(attr)) continue;
 
       const officialPage = d.links?.self;
       if (!officialPage || knownIds.has(id) || knownPages.has(officialPage.toLowerCase())) continue;
@@ -102,7 +154,14 @@ for (const q of QUERIES) {
         year,
         yearLabel: dateObj.value || String(year),
         title: {
-          zh: toTitleZh(enTitle, mode === 'medical' ? '英国科学博物馆医学档案' : '英国科学博物馆计算器物'),
+          zh: toTitleZh(
+            enTitle,
+            mode === 'medical'
+              ? '英国科学博物馆医学档案'
+              : mode === 'horology'
+                ? '英国科学博物馆精密计时与导航仪器'
+                : '英国科学博物馆计算器物'
+          ),
           en: enTitle,
         },
         subtitle: {
@@ -117,14 +176,22 @@ for (const q of QUERIES) {
         embedUrl: null,
         officialPage,
         license: 'CC-BY-NC-SA / Open Data (SMG UK)',
-        summaryZh: `收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「${enTitle}」（${dateObj.value || year}），呈现近代科学与计算/医学仪器的关键演进。`,
-        tags: ['SMG-UK', mode === 'medical' ? 'Medical' : 'Computing', 'Batch-Ingest'],
+        summaryZh:
+          mode === 'horology'
+            ? `收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「${enTitle}」（${dateObj.value || year}），是精密计时、航海定位与大地测绘仪器谱系中的一手藏品。`
+            : `收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「${enTitle}」（${dateObj.value || year}），呈现近代科学与计算/医学仪器的关键演进。`,
+        tags: [
+          'SMG-UK',
+          mode === 'medical' ? 'Medical' : mode === 'horology' ? 'Horology' : 'Computing',
+          'Batch-Ingest',
+        ],
       });
 
-      if (items.length >= targetLimit) break;
+      qCount++;
+      if (items.length >= targetLimit || qCount >= perQueryCap) break;
     }
 
-    await new Promise((r) => setTimeout(r, 200));
+    await new Promise((r) => setTimeout(r, 600));
   }
 }
 
