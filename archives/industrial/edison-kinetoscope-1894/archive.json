@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "edison-kinetoscope-1894",
+  "branch": "industrial",
+  "zone": "photography-cinema",
+  "provenanceType": "authoritative",
+  "year": 1894,
+  "yearLabel": "1894（新泽西奥兰治，西奥兰治工场制）",
+  "title": {
+    "zh": "爱迪生电影窥视镜（Kinetoscope）",
+    "en": "Edison Kinetoscope"
+  },
+  "subtitle": {
+    "zh": "一次只给一个人看的电影，和它替全世界定下的 35 毫米",
+    "en": "A Cinema for One Viewer at a Time — and the 35 mm Standard It Left Behind"
+  },
+  "institution": {
+    "name": "Science Museum Group (National Science and Media Museum, Bradford)",
+    "accessionNumber": "1948-277",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co18643",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/425/650/large_1948_0277_0001__0008_.jpg"
+  },
+  "specs": [
+    {
+      "label": "发明者",
+      "value": "威廉·肯尼迪·劳里·迪克森（W. K. L. Dickson, 1860–1935），爱迪生实验室首席摄影师"
+    },
+    {
+      "label": "出品",
+      "value": "爱迪生制造公司（Edison Manufacturing Co.），美国新泽西州西奥兰治"
+    },
+    {
+      "label": "片规",
+      "value": "35 mm 宽胶片，每格四齿孔——日后国际电影胶片标准的起点"
+    },
+    {
+      "label": "片长与循环",
+      "value": "约 50 英尺，首尾相接成环，连续循环约 20 秒"
+    },
+    {
+      "label": "放映方式",
+      "value": "立柜式木箱，观众俯身从顶盖单目目镜观看；无投影、无银幕、无第二个观众"
+    },
+    {
+      "label": "传动",
+      "value": "电动机驱动，连续走片 + 转盘遮光片（shutter）与目镜同步"
+    },
+    {
+      "label": "商业史",
+      "value": "纽约首家窥视镜厅 1894 年 4 月 14 日开业，伦敦首家 1894 年 10 月 18 日开业"
+    }
+  ],
+  "summary": {
+    "zh": "迪克森为爱迪生造出的第一台实用活动影像观看机。胶片首尾相接、在电动机驱动下循环通过片门，观众俯身在目镜前看约二十秒的连续画面。它把「运动影像」从游乐玩具变成可以按次收费的商品，却也因为「一次只能一个人看」而在一年内被卢米埃尔的投影放映机淘汰。真正活得比它久的，是它顺手定下的 35 毫米片宽与四齿孔。",
+    "en": "The first practical moving-image viewing machine, built by Dickson for Edison: a loop of film driven past a gate, seen by a single stooped viewer through an eyepiece for about twenty seconds. It turned motion pictures into a ticketed commodity, yet its one-viewer-at-a-time design was swept away within a year by the Lumières' projection. What outlived it was the 35 mm gauge and four-perforation pitch it happened to establish."
+  },
+  "lineage": {
+    "follows": [
+      "reynaud-praxinoscope-1877"
+    ],
+    "precedes": [
+      "lumiere-cinematographe-1895"
+    ]
+  },
+  "tags": [
+    "Science Museum Group",
+    "Cinema",
+    "Edison",
+    "Dickson",
+    "35mm",
+    "1894",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

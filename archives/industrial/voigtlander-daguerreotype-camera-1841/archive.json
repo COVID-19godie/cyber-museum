@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "voigtlander-daguerreotype-camera-1841",
+  "branch": "industrial",
+  "zone": "photography-cinema",
+  "provenanceType": "authoritative",
+  "year": 1841,
+  "yearLabel": "1841（维也纳，机身编号 No. 81）",
+  "title": {
+    "zh": "福伦达银版相机",
+    "en": "Voigtländer Daguerreotype Camera"
+  },
+  "subtitle": {
+    "zh": "第一台全金属相机，与那支把曝光从半小时压到一分钟的镜头",
+    "en": "The First All-Metal Camera, and the Lens That Cut Exposure from Half an Hour to a Minute"
+  },
+  "institution": {
+    "name": "Science Museum Group (National Science and Media Museum, Bradford)",
+    "accessionNumber": "1990-5036/6956",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8078527",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/169/557/large_1990_5036_6956_1.jpg"
+  },
+  "specs": [
+    {
+      "label": "制造者",
+      "value": "福伦达父子（Voigtländer & Sohn），维也纳；由彼得·威廉·弗里德里希·福伦达（1812–1878）推出"
+    },
+    {
+      "label": "镜头",
+      "value": "佩兹瓦尔（Petzval）肖像镜头，约 f/3.8，焦距约 150 mm"
+    },
+    {
+      "label": "画幅",
+      "value": "直径 95 mm 的圆形银版（整圆铜板）"
+    },
+    {
+      "label": "机身",
+      "value": "全金属锥形筒体，两段锥筒对接；短锥内装放大镜辅助对焦"
+    },
+    {
+      "label": "对焦方式",
+      "value": "在锥筒最宽处放置对焦毛玻璃，合焦后进暗房换成银版片盒"
+    },
+    {
+      "label": "支撑",
+      "value": "可伸缩立柱 + 三枚调平螺钉的圆盘底座"
+    },
+    {
+      "label": "尺寸",
+      "value": "355 × 170 × 310 mm（含立柱）；镜盖直径 105 mm"
+    }
+  ],
+  "summary": {
+    "zh": "1841 年维也纳，福伦达把达盖尔的木箱换成一具全金属锥体，并装上数学家佩兹瓦尔设计的大口径镜头。f/3.8 的通光量把户外曝光从二三十分钟压到一分钟上下，人像摄影因此第一次成为能养活摄影师的生意。它同时暴露了银版路线的死结：一块铜板只有一幅正像，镜像左右相反，且无法复制。",
+    "en": "In 1841 Vienna, Voigtländer replaced Daguerre's wooden box with an all-metal cone and fitted the fast Petzval lens. At about f/3.8 it cut exposures from half an hour to roughly a minute, turning portrait photography into a viable trade — while exposing the dead end of the daguerreotype: one unique, mirror-reversed positive per copper plate, with no way to duplicate it."
+  },
+  "lineage": {
+    "follows": [],
+    "precedes": [
+      "kodak-no1-camera-1891"
+    ]
+  },
+  "tags": [
+    "Science Museum Group",
+    "Daguerreotype",
+    "Petzval",
+    "Voigtlander",
+    "1841",
+    "Portrait",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "technicolor-three-strip-camera-1932",
+  "branch": "industrial",
+  "zone": "photography-cinema",
+  "provenanceType": "authoritative",
+  "year": 1932,
+  "yearLabel": "约 1932（好莱坞，D 型机身第 17 号，编号 DE17）",
+  "title": {
+    "zh": "特艺七彩三色分光摄影机（D 型）",
+    "en": "Technicolor Three-Colour Camera (Model D)"
+  },
+  "subtitle": {
+    "zh": "一台机器、三卷黑白胶片：彩色电影如何用「分光」骗过眼睛",
+    "en": "One Camera, Three Black-and-White Films: How Colour Cinema Split Light to Fool the Eye"
+  },
+  "institution": {
+    "name": "Science Museum Group (National Science and Media Museum, Bradford)",
+    "accessionNumber": "1990-5036/8828",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8225572",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/150/560/a003966a.jpg"
+  },
+  "specs": [
+    {
+      "label": "制造者",
+      "value": "特艺彩色电影公司（Technicolor Motion Picture Corporation），美国"
+    },
+    {
+      "label": "型号",
+      "value": "D 型——对应「第四号工艺」（Process 4），特艺首个三色分光系统；机身编号 DE17"
+    },
+    {
+      "label": "分光",
+      "value": "镜头后置棱镜分光器：绿光直通后片门；红、蓝经品红滤镜进入互相背靠背的双片叠（bi-pack）"
+    },
+    {
+      "label": "胶片",
+      "value": "三卷 35 mm 黑白胶片：全色片两卷（绿、红），正色片一卷（只感蓝），片基染橙以滤掉蓝光"
+    },
+    {
+      "label": "印片",
+      "value": "三张负片各转印为双色胶明胶浮雕（matrix），分别染黄、品红、青，叠印成彩色拷贝"
+    },
+    {
+      "label": "稀有度",
+      "value": "1932 年后仅造 28 台：D1–D12、D14–D29（D13 因忌讳跳过）；其中 11 台后来改装为 Technirama / VistaVision"
+    },
+    {
+      "label": "尺寸",
+      "value": "650 × 410 × 765 mm（含三脚架）"
+    },
+    {
+      "label": "首作",
+      "value": "1932 年迪士尼动画《花与树》(Flowers and Trees)；首部三色长片为 1935 年《浮华世界》(Becky Sharp)"
+    }
+  ],
+  "summary": {
+    "zh": "特艺第四号工艺的核心机器。它不拍彩色胶片，而是用棱镜把进入镜头的光拆成红、绿、蓝三路，分别曝光在三卷黑白胶片上——色彩被换算成三条独立的灰度通道，再在印片阶段用染色的明胶浮雕重新合成。体积大、需要强光、造价惊人，却给出了当时最稳定、最饱和的色彩，并把「彩色」从手工涂染的噱头变成一套可复制的工业流程。",
+    "en": "The heart of Technicolor's Process 4. It did not shoot colour film: a prism behind the lens split light into red, green and blue, exposing three separate black-and-white negatives — colour reduced to three grey-scale channels and reassembled at the printing stage from dyed gelatin matrices. Bulky, light-hungry and expensive, it nonetheless delivered the most stable, saturated colour of its day and turned colour from a hand-tinted gimmick into a repeatable industrial process."
+  },
+  "lineage": {
+    "follows": [
+      "lumiere-cinematographe-1895"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Science Museum Group",
+    "Technicolor",
+    "Colour Cinema",
+    "Beam Splitter",
+    "Dye Transfer",
+    "1932",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

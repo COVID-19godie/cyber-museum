@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "reynaud-praxinoscope-1877",
+  "branch": "industrial",
+  "zone": "photography-cinema",
+  "provenanceType": "authoritative",
+  "year": 1877,
+  "yearLabel": "1877（法国专利 120484，8 月 30 日）",
+  "title": {
+    "zh": "雷诺活动视镜（普拉克辛镜）",
+    "en": "Reynaud's Praxinoscope"
+  },
+  "subtitle": {
+    "zh": "用镜鼓取代狭缝：活动影像第一次变亮、不再闪烁",
+    "en": "Replacing Slots with Mirrors: the First Bright, Flicker-Free Moving Image"
+  },
+  "institution": {
+    "name": "Science Museum Group (National Science and Media Museum, Bradford)",
+    "accessionNumber": "1990-5036/4952",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8210894",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/151/907/large_a006943b.jpg"
+  },
+  "specs": [
+    {
+      "label": "发明者",
+      "value": "夏尔-埃米尔·雷诺（Charles-Émile Reynaud, 1844–1918）"
+    },
+    {
+      "label": "专利",
+      "value": "法国专利 120484，1877 年 8 月 30 日：「借助活动镜面获得运动错觉的装置」"
+    },
+    {
+      "label": "光学结构",
+      "value": "镜鼓（十二面镜）居中，画面带绕鼓内壁一周，每镜对应一格"
+    },
+    {
+      "label": "尺寸",
+      "value": "鼓径 125 mm，通高 130 mm"
+    },
+    {
+      "label": "附件",
+      "value": "六条完整画面带及若干残片（馆藏著录）"
+    },
+    {
+      "label": "旧藏",
+      "value": "柯达收藏（The Kodak Collection），国家科学与媒体博物馆"
+    }
+  ],
+  "summary": {
+    "zh": "雷诺 1877 年获得专利的活动视镜，把走马盘的狭缝换成十二面镜鼓。观众不再透过窄缝偷看画面，而是在镜中看到连续的反射像——亮度更高、抖动更少，活动影像由此第一次具备可供多人同时观看的清晰度，成为电影放映机的直接前身。",
+    "en": "Reynaud's 1877 praxinoscope replaced the zoetrope's viewing slots with a ring of twelve mirrors, so successive drawings were seen as continuous reflections rather than through narrow slits — brighter and steadier, and the direct ancestor of the film projector."
+  },
+  "lineage": {
+    "follows": [],
+    "precedes": [
+      "lumiere-cinematographe-1895"
+    ]
+  },
+  "tags": [
+    "Science Museum Group",
+    "Pre-cinema",
+    "Optical Toy",
+    "Reynaud",
+    "1877",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}
