@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "culpeper-microscope-1730",
+  "branch": "instruments",
+  "zone": "optics-astronomy",
+  "provenanceType": "authoritative",
+  "year": 1730,
+  "yearLabel": "约 1731–1770（镜筒覆压花红皮，可能为荷兰制）",
+  "title": {
+    "zh": "卡尔佩珀型复式显微镜",
+    "en": "Culpeper-Type Compound Microscope"
+  },
+  "subtitle": {
+    "zh": "一件像家具的仪器：十八世纪的显微镜先是客厅里的摆设，然后才是工具",
+    "en": "An Instrument That Looked Like Furniture: the 18th-Century Microscope as Parlour Object"
+  },
+  "institution": {
+    "name": "Science Museum Group (Science Museum, London)",
+    "accessionNumber": "A56438",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co118482",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/318/822/large_smg00024673.jpg"
+  },
+  "specs": [
+    {
+      "label": "类型",
+      "value": "卡尔佩珀（Culpeper）型复式显微镜，以伦敦仪器商埃德蒙·卡尔佩珀命名"
+    },
+    {
+      "label": "年代产地",
+      "value": "约 1731–1770 年；镜筒与支架覆压花红皮，可能为荷兰制造"
+    },
+    {
+      "label": "结构",
+      "value": "圆形木底座 + 三条弯曲黄铜支腿 + 载物台（带切片夹与微调）+ 凹面反光镜 + 抽拉式镜筒"
+    },
+    {
+      "label": "光学",
+      "value": "物镜与目镜均为单片透镜——复式结构放大倍率高，但色差与球差严重，实际可用倍率有限"
+    },
+    {
+      "label": "旧藏",
+      "value": "韦尔科姆收藏（Wellcome Collection），后归科学博物馆"
+    }
+  ],
+  "summary": {
+    "zh": "十八世纪最流行的一种复式显微镜：圆形或三脚底座、弯曲黄铜支腿、带切片夹的载物台、下方一枚凹面反光镜，上面是两级抽拉镜筒。它被当作「绅士的仪器」出售——镜筒覆压花皮革，摆在书房里像件小家具。技术上它并不高明：两片单片透镜叠起来，色差与球差都很重，实际能看清的细节远不如列文虎克那种只有一颗小球的单透镜显微镜。",
+    "en": "The most popular compound microscope of the eighteenth century: a round or tripod base, curved brass supports, a stage with forceps and fine adjustment, a concave mirror below and a two-draw tube above. It was sold as a gentleman's instrument — leather-covered, at home on a library table. Optically it was modest: two simple lenses stacked together carry heavy chromatic and spherical aberration, resolving less than Leeuwenhoek's single bead of glass."
+  },
+  "lineage": {
+    "follows": [
+      "hooke-microscope-1665"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Science Museum Group",
+    "Microscope",
+    "Culpeper",
+    "Wellcome Collection",
+    "18th Century",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

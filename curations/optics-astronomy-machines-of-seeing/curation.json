@@ -1,0 +1,81 @@
+{
+  "$schema": "../../schemas/curation.schema.json",
+  "id": "optics-astronomy-machines-of-seeing",
+  "branch": "instruments",
+  "title": {
+    "zh": "看的机器：七件仪器如何把世界缩到可读的尺寸",
+    "en": "Machines for Seeing: Seven Instruments That Shrank the World to a Readable Size"
+  },
+  "subtitle": {
+    "zh": "从一圈可以转动的黄铜，到一台只为刻线而存在的铸铁机器",
+    "en": "From a Turnable Ring of Brass to a Machine Whose Only Job Is to Draw Lines"
+  },
+  "coverImage": "https://coimages.sciencemuseumgroup.org.uk/29/316/large_1878_0012__0011_.jpg",
+  "leadCurator": "COVID-19godie",
+  "estimatedMinutes": 10,
+  "chapters": [
+    {
+      "era": "1554 – 1603 · 模型：把宇宙缩到可以转动的尺寸",
+      "headline": {
+        "zh": "一圈黄铜里的三条主张，与一颗可以装船的星",
+        "en": "Three Claims Inside a Ring of Brass, and a Sky You Could Ship"
+      },
+      "narrative": {
+        "zh": "1554 年的佛罗伦萨，哥白尼的《天球运行论》已经出版十一年，而这台浑天仪的环系仍把地球钉在正中。这不是疏忽——仪器是可以上手转动的，它要能被演示、被理解、被贵族当成收藏，而当时的演示语言还是地心的。转一圈环，太阳的赤纬就出来了：模型同时是计算器和世界观。半个世纪后，阿姆斯特丹的布劳把第谷的星表刻上铜版、裱到纸球上，配黄铜子午圈与四腿木架成套出售。从「能推演的模型」到「能复制的数据」，中间隔的不是新理论，是印刷机。",
+        "en": "In 1554 Florence, eleven years after Copernicus published, this armillary sphere still pins the Earth at the centre. Not an oversight: an instrument must be demonstrable, and the demonstrable language of the day was still geocentric. Turn the rings and the Sun's declination falls out — a calculator and a cosmology in the same object. Fifty years on, Blaeu engraved Tycho's star catalogue, pasted it onto a paper sphere and sold it with a brass meridian ring and a four-legged stand. Between a model you can reason with and data you can copy, the missing ingredient was not theory but the printing press."
+      },
+      "exhibitIds": [
+        "armillary-sphere-della-volpaia-1554",
+        "blaeu-celestial-globe-1603"
+      ],
+      "highlightId": "armillary-sphere-della-volpaia-1554"
+    },
+    {
+      "era": "1668 – 1758 · 光：一场持续九十年的彩虹战争",
+      "headline": {
+        "zh": "换掉机制，或在机制里加一个自由度",
+        "en": "Replace the Mechanism, or Add a Degree of Freedom Inside It"
+      },
+      "narrative": {
+        "zh": "折射镜的像永远镶着一圈彩边：蓝光与红光聚在不同点上。牛顿的答案是换掉物理机制——用凹面镜代替物镜，再拿一面 45° 小平面镜把光引到筒侧，色差一次性消失；代价是视场窄、镜面要精密研磨、副镜挡住一部分光。九十年后，多朗德证明牛顿算错了一步：一片冕牌凸透镜加一片火石凹透镜，可以让两种色散互相抵消而净光焦度保留。他没有换机制，他给机制多加了一个可调量。两条路线此后并行至今：最大的望远镜是反射式，最好的小型观景镜仍是折射式——工程上很少有唯一正确，多半是「在什么尺度上最优」。",
+        "en": "A refractor's image always wears a coloured fringe: blue and red focus at different points. Newton's answer was to replace the mechanism — a concave mirror instead of an objective, a small 45° flat steering light out the side, chromatic aberration gone at a stroke; the price was a narrow field, hard grinding, and a secondary blocking part of the aperture. Ninety years later Dollond showed Newton had slipped a step: a crown convex and a flint concave can cancel each other's dispersion while keeping net power. He did not change the mechanism; he added an adjustable quantity inside it. Both routes run on today: the largest telescopes reflect, the best small spotting scopes still refract."
+      },
+      "exhibitIds": [
+        "newton-reflecting-telescope-1668",
+        "dollond-achromatic-telescope-1758"
+      ],
+      "highlightId": "newton-reflecting-telescope-1668"
+    },
+    {
+      "era": "1730 – 1800 · 眼：一台像家具的显微镜，与一只能成像的箱子",
+      "headline": {
+        "zh": "一个把小的放大，一个把大的压平",
+        "en": "One Magnifies the Small, One Flattens the Large"
+      },
+      "narrative": {
+        "zh": "十八世纪的复式显微镜被做成家具：深色木底座、三条弯曲黄铜腿、暗红压花皮革包着的抽拉镜筒，摆在书房里像一只首饰盒。技术上它并不高明——两片单片透镜叠起来，色差球差都翻倍，能看清的细节还不如六十年前列文虎克那一粒熔出来的玻璃小球。它卖的是使用体验：标本可以夹在台上、反光镜从下面打光、坐着慢慢看。同一时期另一只箱子走的是相反的路：暗箱不放大任何东西，它只把风景折成一张平面，让画师用铅笔去描。摄影史的第一章因此不是化学，是光学——先有「把世界投在平面上」，很久以后才有「把投影固定下来」。",
+        "en": "The eighteenth-century compound microscope was furniture: a dark wooden base, three curved brass legs, a draw-tube wrapped in red tooled leather, at home on a library table like a jewel box. Optically it was modest — two simple lenses stacked double the chromatic and spherical error, resolving less than Leeuwenhoek's melted bead of sixty years earlier. What it sold was the experience of use: clamp a specimen, catch window light with the mirror, sit down and look. The other box of the period went the opposite way: a camera obscura magnifies nothing, it folds a landscape onto a plane for a draughtsman to trace. The first chapter of photography is therefore optics, not chemistry."
+      },
+      "exhibitIds": [
+        "culpeper-microscope-1730",
+        "box-camera-obscura-1800"
+      ],
+      "highlightId": "culpeper-microscope-1730"
+    },
+    {
+      "era": "约 1800 · 刻度：把角度刻进金属",
+      "headline": {
+        "zh": "仪器的仪器：读数错了，看得再远也没用",
+        "en": "The Instrument Behind Instruments: A Wrong Scale Makes Any Optics Useless"
+      },
+      "narrative": {
+        "zh": "望远镜决定你能看多暗，分度机决定你的读数能信到第几位。这台 193 公斤、占地一米见方的机器只做一件事：把六分仪固定在盘面上，用精密丝杠与棘轮把它转过极小且精确已知的角度，再让刻刀沿半径划下刻度。盘缘半径 478 毫米，一分格之间只有 0.14 毫米；要读到的 10 角秒，在盘缘上只有 2.3 微米。拉姆斯登的解法不是造一根绝对精确的丝杠，而是造一根重复性好的丝杠，让误差在整圈被平均掉——先承认误差，再驯服它。1775 年，经度委员会用 615 英镑买断这台机器并强制他教会十个同行：海上定位的精度不能锁在一个人的作坊里。馆藏这一件是仿制品，一直服役到 1953 年，为商船队刻六分仪。",
+        "en": "A telescope decides how faint you can see; a dividing engine decides how many digits of your reading you can trust. This 193-kilogram machine does one thing: clamp a sextant to the plate, use a precision screw and ratchet to turn it through a tiny, exactly known angle, and let a graver cut a line along the radius. At a plate radius of 478 mm, one minute of arc is 0.14 mm of rim; the 10 arcseconds you read off corresponds to 2.3 micrometres. Ramsden's solution was not a perfect screw but a repeatable one, with error averaged around the whole circle — admit the error, then tame it. In 1775 the Board of Longitude bought the machine for £615 and obliged him to teach ten others: navigational accuracy could not stay locked inside one workshop."
+      },
+      "exhibitIds": [
+        "dividing-engine-ramsden-type-1800"
+      ],
+      "highlightId": "dividing-engine-ramsden-type-1800"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "blaeu-celestial-globe-1603",
+  "branch": "instruments",
+  "zone": "optics-astronomy",
+  "provenanceType": "authoritative",
+  "year": 1603,
+  "yearLabel": "1603（阿姆斯特丹，布劳工坊）",
+  "title": {
+    "zh": "布劳天球仪",
+    "en": "Celestial Globe by Willem Janszoon Blaeu"
+  },
+  "subtitle": {
+    "zh": "把第谷的星表印在球面上：天文知识第一次成为可以批量出售的商品",
+    "en": "Tycho's Star Catalogue Printed onto a Sphere: Astronomy Becomes a Product"
+  },
+  "institution": {
+    "name": "Science Museum Group (Science Museum, London)",
+    "accessionNumber": "1980-1913",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co57097",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/289/336/large_1980_1913__0001_.jpg"
+  },
+  "specs": [
+    {
+      "label": "制造者",
+      "value": "威廉·扬松·布劳（Willem Janszoon Blaeu, 1571–1638），阿姆斯特丹"
+    },
+    {
+      "label": "尺寸重量",
+      "value": "直径 490 mm，高 500 mm，重 4.84 kg"
+    },
+    {
+      "label": "结构",
+      "value": "纸质分瓣裱糊球面 + 黄铜子午圈 + 荷兰式四腿木支架"
+    },
+    {
+      "label": "内容",
+      "value": "星座图形、星等、黄道与赤道刻度；星位主要承自第谷·布拉赫的观测星表"
+    },
+    {
+      "label": "成对使用",
+      "value": "与地球仪配套出售：天球仪教天文，地球仪教地理"
+    },
+    {
+      "label": "产业意义",
+      "value": "荷兰人最早批量印制地球仪与天球仪，并推广了四腿支架这一形制"
+    }
+  ],
+  "summary": {
+    "zh": "布劳在阿姆斯特丹印制的天球仪，把星空翻到了球的外面：星座以铜版印刷裱在纸球上，配黄铜子午圈与四腿木架。它的星位大量来自第谷的观测——布劳本人曾在汶岛的第谷天文台学习。这类器物让「天上的位置」第一次可以被抄写、印刷、装船、成套出售，而不必依赖某一位观测者的记忆。",
+    "en": "Blaeu's celestial globe printed in Amsterdam turns the sky inside out: constellations engraved and pasted onto a paper sphere, fitted with a brass meridian ring and the Dutch four-legged stand. Its star positions derive largely from Tycho Brahe, under whom Blaeu had studied at Uraniborg. Objects like this made the positions of the heavens something that could be printed, shipped and sold in sets."
+  },
+  "lineage": {
+    "follows": [
+      "armillary-sphere-della-volpaia-1554"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Science Museum Group",
+    "Celestial Globe",
+    "Blaeu",
+    "Tycho Brahe",
+    "Amsterdam",
+    "1603",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

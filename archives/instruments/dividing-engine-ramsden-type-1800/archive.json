@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "dividing-engine-ramsden-type-1800",
+  "branch": "instruments",
+  "zone": "optics-astronomy",
+  "provenanceType": "authoritative",
+  "year": 1800,
+  "yearLabel": "约 1780–1800 年制，19 世纪改装；1883–1953 年仍在服役",
+  "title": {
+    "zh": "分度机（拉姆斯登型）",
+    "en": "Dividing Engine (Ramsden Type)"
+  },
+  "subtitle": {
+    "zh": "仪器的仪器：没有它，望远镜与六分仪上的刻度就不存在",
+    "en": "The Instrument Behind Instruments: Without It, the Scales on Sextants and Telescopes Don't Exist"
+  },
+  "institution": {
+    "name": "Science Museum Group (Science Museum, London)",
+    "accessionNumber": "1925-478",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co60272",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/122/728/large_1925_0478__0001_.jpg"
+  },
+  "specs": [
+    {
+      "label": "功能",
+      "value": "为六分仪、八分仪等小型仪器刻划精密角度刻度"
+    },
+    {
+      "label": "尺寸重量",
+      "value": "1160 × 1150 × 1150 mm，193 kg"
+    },
+    {
+      "label": "关键部件",
+      "value": "直径 37 5/8 英寸（约 955 mm）铸黄铜分度盘，架在三只滚轮上；精密丝杠 + 棘轮驱动"
+    },
+    {
+      "label": "型制来源",
+      "value": "总体设计沿袭杰西·拉姆斯登（Jesse Ramsden）1767 年在伦敦造出的第一台分度机"
+    },
+    {
+      "label": "存世状况",
+      "value": "当时伦敦约有「十到十二台」同类机器，多为拉姆斯登第二版设计的仿制品；本机早期加装了铸铁底座"
+    },
+    {
+      "label": "使用记录",
+      "value": "约 1883–1953 年由伦敦仪器商 A. J. Bennett & Co. 使用"
+    }
+  ],
+  "summary": {
+    "zh": "一台重 193 公斤、占地一米见方的机器，唯一的工作就是「刻线」：把六分仪或八分仪固定在上方，用精密丝杠与棘轮把它一格一格转过极小且精确已知的角度，再用刻刀划下刻度。它来自拉姆斯登 1767 年的发明，伦敦当时只有十来台。它是航海与天文精度的真正瓶颈——望远镜做得再好，刻度不准，读数就是错的。",
+    "en": "A 193-kilogram machine occupying a cubic metre whose only job is to draw lines: clamp a sextant on top, then use a precision screw and ratchet to rotate it through tiny, exactly known angles while a graver cuts the scale. It descends from Ramsden's 1767 invention; London had perhaps ten or twelve such engines. This is where navigational and astronomical accuracy was actually bottlenecked — a fine telescope is useless if its scale is wrong."
+  },
+  "lineage": {
+    "follows": [
+      "dollond-achromatic-telescope-1758"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Science Museum Group",
+    "Dividing Engine",
+    "Ramsden",
+    "Precision",
+    "Sextant",
+    "Metrology",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}
