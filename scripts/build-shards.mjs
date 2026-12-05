@@ -22,12 +22,23 @@ const dedupAccessions = {};
 const dedupQids = {};
 const dedupTitleYears = {};
 
+// 馆藏号裸键：忽略机构名写法差异（如 "Science Museum Group UK" 与
+// "Science Museum Group (National Science and Media Museum, Bradford)"），
+// 用于防止同一件馆藏在「精编档案」与「批量采集」中同时出现。
+const dedupBareAccessions = {};
+function normalizeBareAccession(raw) {
+  if (!raw || typeof raw !== 'string') return '';
+  return raw.trim().toUpperCase().replace(/\s+/g, '');
+}
+
 function indexDedup(id, { officialPage, institutionName, accessionNumber, wikidataQid, titleEn, titleZh, year }) {
   dedupIds[id] = id;
   const u = normalizeUrl(officialPage);
   if (u && !dedupUrls[u]) dedupUrls[u] = id;
   const a = normalizeAccession(institutionName, accessionNumber);
   if (a && !dedupAccessions[a]) dedupAccessions[a] = id;
+  const bare = normalizeBareAccession(accessionNumber);
+  if (bare && !dedupBareAccessions[bare]) dedupBareAccessions[bare] = id;
   if (wikidataQid && !dedupQids[wikidataQid]) dedupQids[wikidataQid] = id;
   const ty = normalizeTitleYear(titleEn || titleZh, year);
   if (ty && !dedupTitleYears[ty]) dedupTitleYears[ty] = id;
@@ -69,25 +80,41 @@ for (const file of walk('archives', 'archive.json')) {
   });
 }
 
-// 2. Merge batch-ingested JSONs from ingest/*.json (flagship archives take precedence on ID collision)
+// 2. Merge batch-ingested JSONs from ingest/*.json
+//    旗舰档案优先：同 ID 直接覆写；不同 ID 但同馆藏号/同页面同样让位给档案，
+//    否则同一件藏品会在前台出现「精编卡 + 采集卡」两张重复条目。
+const suppressedByArchive = [];
+// 只在「档案层」建快照：批量条目之间可能合法共享馆藏号（同一号下的多种部件），
+// 不能互相抑制，只有档案才有资格接管批量条目。
+const flagshipBareAccessions = { ...dedupBareAccessions };
+const flagshipUrls = { ...dedupUrls };
 if (fs.existsSync('ingest')) {
   for (const f of fs.readdirSync('ingest')) {
     if (!f.endsWith('.json')) continue;
     const list = JSON.parse(fs.readFileSync(path.join('ingest', f), 'utf-8'));
     for (const item of list) {
-      if (!byId.has(item.id)) {
-        byId.set(item.id, item);
-        indexDedup(item.id, {
-          officialPage: item.officialPage,
-          institutionName: item.institutionName,
-          accessionNumber: item.accessionNumber,
-          wikidataQid: item.wikidataQid,
-          titleEn: item.title?.en,
-          titleZh: item.title?.zh,
-          year: item.year,
-        });
+      if (byId.has(item.id)) continue;
+      const bare = normalizeBareAccession(item.accessionNumber);
+      const pageUrl = normalizeUrl(item.officialPage);
+      const owner = (bare && flagshipBareAccessions[bare]) || (pageUrl && flagshipUrls[pageUrl]);
+      if (owner) {
+        suppressedByArchive.push(`${item.id} => ${owner}`);
+        continue;
       }
+      byId.set(item.id, item);
+      indexDedup(item.id, {
+        officialPage: item.officialPage,
+        institutionName: item.institutionName,
+        accessionNumber: item.accessionNumber,
+        wikidataQid: item.wikidataQid,
+        titleEn: item.title?.en,
+        titleZh: item.title?.zh,
+        year: item.year,
+      });
     }
+  }
+  if (suppressedByArchive.length > 0) {
+    console.log(`  ↳ ${suppressedByArchive.length} 条批量条目已由精编档案接管（同馆藏号/同页面）`);
   }
 }
 
