@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T10:02:12.780Z",
-  "totalCount": 10866,
+  "generatedAt": "2026-12-05T10:08:43.026Z",
+  "totalCount": 12504,
   "byBranch": {
-    "aerospace": 1508,
-    "computing": 2288,
-    "instruments": 469,
-    "industrial": 3286,
+    "aerospace": 2076,
+    "computing": 2476,
+    "instruments": 927,
+    "industrial": 3710,
     "bioscience": 3315
   },
   "zones": [
@@ -34,17 +34,19 @@
     {
       "branch": "aerospace",
       "zone": "orbital-observatories",
-      "count": 46,
+      "count": 329,
       "chunks": [
-        "./data/shards/aerospace/orbital-observatories/chunk-000.json"
+        "./data/shards/aerospace/orbital-observatories/chunk-000.json",
+        "./data/shards/aerospace/orbital-observatories/chunk-001.json"
       ]
     },
     {
       "branch": "aerospace",
       "zone": "early-aviation",
-      "count": 7,
+      "count": 292,
       "chunks": [
-        "./data/shards/aerospace/early-aviation/chunk-000.json"
+        "./data/shards/aerospace/early-aviation/chunk-000.json",
+        "./data/shards/aerospace/early-aviation/chunk-001.json"
       ]
     },
     {
@@ -96,7 +98,7 @@
     {
       "branch": "computing",
       "zone": "ciphers-turing",
-      "count": 4,
+      "count": 192,
       "chunks": [
         "./data/shards/computing/ciphers-turing/chunk-000.json"
       ]
@@ -104,9 +106,11 @@
     {
       "branch": "industrial",
       "zone": "telegraph-wireless",
-      "count": 3,
+      "count": 427,
       "chunks": [
-        "./data/shards/industrial/telegraph-wireless/chunk-000.json"
+        "./data/shards/industrial/telegraph-wireless/chunk-000.json",
+        "./data/shards/industrial/telegraph-wireless/chunk-001.json",
+        "./data/shards/industrial/telegraph-wireless/chunk-002.json"
       ]
     },
     {
@@ -133,9 +137,11 @@
     {
       "branch": "instruments",
       "zone": "electromagnetism-nuclear",
-      "count": 5,
+      "count": 463,
       "chunks": [
-        "./data/shards/instruments/electromagnetism-nuclear/chunk-000.json"
+        "./data/shards/instruments/electromagnetism-nuclear/chunk-000.json",
+        "./data/shards/instruments/electromagnetism-nuclear/chunk-001.json",
+        "./data/shards/instruments/electromagnetism-nuclear/chunk-002.json"
       ]
     },
     {
