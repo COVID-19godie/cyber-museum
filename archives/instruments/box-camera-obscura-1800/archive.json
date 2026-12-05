@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "box-camera-obscura-1800",
+  "branch": "instruments",
+  "zone": "optics-astronomy",
+  "provenanceType": "authoritative",
+  "year": 1800,
+  "yearLabel": "约 1795–1805（英国，制作者不详）",
+  "title": {
+    "zh": "箱式暗箱",
+    "en": "Box-Type Camera Obscura"
+  },
+  "subtitle": {
+    "zh": "在能记录光之前两千年，人类先学会了把世界投在平面上",
+    "en": "Two Thousand Years Before Fixing Light, We Learned to Throw the World onto a Plane"
+  },
+  "institution": {
+    "name": "Science Museum Group (Science Museum, London)",
+    "accessionNumber": "1917-17",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co3790",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/205/532/large_1917_0017__0001_.jpg"
+  },
+  "specs": [
+    {
+      "label": "制造",
+      "value": "英国，约 1795–1805 年，制作者不详；对焦屏为现代替换件"
+    },
+    {
+      "label": "结构",
+      "value": "木箱 + 前端单凸透镜 + 箱内 45° 平面镜 + 顶部半透明对焦屏"
+    },
+    {
+      "label": "成像",
+      "value": "镜头把外界影像投在屏上，45° 镜把光路折向上方，供人俯视描绘"
+    },
+    {
+      "label": "用途",
+      "value": "便携绘图辅助器：把透视关系一次性交给光学，画者只负责描摹轮廓"
+    },
+    {
+      "label": "名称来源",
+      "value": "开普勒 1604 年首次使用「camera obscura」（暗室）一词；此前类似的描述可追溯到墨子与海什木"
+    }
+  ],
+  "summary": {
+    "zh": "一只桃花心木小箱，前端一枚透镜，箱内一片斜置的镜子，把外界的像折到顶部的半透明屏上。十八世纪末的绅士与画师把它带到风景前，铺一张纸在屏上，直接描下透视——这是照相机之前最接近照相机的东西。它提醒我们：摄影史的第一章不是化学，而是光学；先有「把世界投在平面上」，很久以后才有「把投影固定下来」。",
+    "en": "A small mahogany box: a lens at the front, a tilted mirror inside, an image thrown up onto a translucent screen on top. Late-eighteenth-century gentlemen and draughtsmen carried it to a view, laid paper on the screen and traced the perspective. It is the closest thing to a camera before cameras existed — and a reminder that photography's first chapter is optics, not chemistry: first project the world onto a plane, much later fix the projection."
+  },
+  "lineage": {
+    "follows": [],
+    "precedes": [
+      "talbot-mousetrap-camera-1835"
+    ]
+  },
+  "tags": [
+    "Science Museum Group",
+    "Camera Obscura",
+    "Optics",
+    "Drawing Aid",
+    "Pre-photography",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

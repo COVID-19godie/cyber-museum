@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "armillary-sphere-della-volpaia-1554",
+  "branch": "instruments",
+  "zone": "optics-astronomy",
+  "provenanceType": "authoritative",
+  "year": 1554,
+  "yearLabel": "1554（佛罗伦萨，铭文 F.1554）",
+  "title": {
+    "zh": "德拉·沃尔帕亚浑天仪",
+    "en": "Armillary Sphere by Girolamo Della Volpaia"
+  },
+  "subtitle": {
+    "zh": "哥白尼出版十一年后，佛罗伦萨仍在地心模型里转动宇宙",
+    "en": "Eleven Years After Copernicus, Florence Still Turned the Universe Around the Earth"
+  },
+  "institution": {
+    "name": "Science Museum Group (Science Museum, London)",
+    "accessionNumber": "1878-12",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co56284",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/29/316/large_1878_0012__0011_.jpg"
+  },
+  "specs": [
+    {
+      "label": "制造者",
+      "value": "吉罗拉莫·德拉·沃尔帕亚（Girolamo Della Volpaia, 约 1530–1614），佛罗伦萨"
+    },
+    {
+      "label": "铭文",
+      "value": "「Hieronymus Carmilli Vulpariae, Florentin, F.1554」"
+    },
+    {
+      "label": "结构",
+      "value": "黄铜环系互锁：赤道环、黄道带、子午环、地平环，中心悬一枚手绘地球仪"
+    },
+    {
+      "label": "宇宙模型",
+      "value": "托勒密式（地心）——地球静止于中心，日月星辰绕行"
+    },
+    {
+      "label": "用途",
+      "value": "演示与教学：推导太阳、月亮的赤纬与黄道位置，兼具收藏陈列价值"
+    },
+    {
+      "label": "家族",
+      "value": "德拉·沃尔帕亚是佛罗伦萨的仪器制造世家，其父贝努托曾为洛伦佐·德·美第奇造天文钟"
+    }
+  ],
+  "summary": {
+    "zh": "1554 年佛罗伦萨造的黄铜浑天仪，中心悬着一枚手绘地球，外面套着赤道、黄道与子午环。它是把「宇宙如何运转」做成可转动模型的那类器物——观众转动环系，就能推演太阳一年在黄道上的位置、月亮与行星的轨迹。这一件是地心模型：地球静止在正中。它造于哥白尼《天球运行论》出版十一年之后，却仍然把地球放在中心——仪器比理论慢得多。",
+    "en": "A brass armillary sphere made in Florence in 1554: a hand-drawn globe hangs at the centre, enclosed by equator, zodiac and meridian rings. Turning the rings lets a viewer work out the sun's annual path along the ecliptic and the motions of moon and planets. This one is Ptolemaic — the Earth stands still at the centre — eleven years after Copernicus published De revolutionibus. Instruments lag theory."
+  },
+  "lineage": {
+    "follows": [],
+    "precedes": [
+      "blaeu-celestial-globe-1603"
+    ]
+  },
+  "tags": [
+    "Science Museum Group",
+    "Armillary Sphere",
+    "Ptolemaic",
+    "Della Volpaia",
+    "Florence",
+    "1554",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

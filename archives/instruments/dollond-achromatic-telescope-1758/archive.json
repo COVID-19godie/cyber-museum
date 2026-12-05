@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "dollond-achromatic-telescope-1758",
+  "branch": "instruments",
+  "zone": "optics-astronomy",
+  "provenanceType": "authoritative",
+  "year": 1758,
+  "yearLabel": "专利 1758 年；本件 1760–1775 年伦敦制",
+  "title": {
+    "zh": "多朗德消色差折射望远镜",
+    "en": "Dollond Achromatic Refracting Telescope"
+  },
+  "subtitle": {
+    "zh": "两片玻璃抵消一道彩虹：牛顿说做不到的事，一个透镜工匠做到了",
+    "en": "Two Glasses Cancel a Rainbow: a Lens-Maker Did What Newton Said Couldn't Be Done"
+  },
+  "institution": {
+    "name": "Science Museum Group (Science Museum, London)",
+    "accessionNumber": "1908-168",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co3725",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/296/236/large_1908_0168__0001_.jpg"
+  },
+  "specs": [
+    {
+      "label": "制造者",
+      "value": "多朗德家族（Dollond family），伦敦；约翰·多朗德 1758 年取得消色差透镜专利"
+    },
+    {
+      "label": "年代",
+      "value": "1760–1775 年"
+    },
+    {
+      "label": "规格",
+      "value": "口径 1.4 英寸（约 36 mm），焦距 30 英寸（约 760 mm），地面观察用"
+    },
+    {
+      "label": "光学原理",
+      "value": "冕牌玻璃凸透镜 + 火石玻璃凹透镜胶合：色散相消，净光焦度保留"
+    },
+    {
+      "label": "外观",
+      "value": "木质镜筒外覆鲨鱼皮（shagreen），四节抽拉式，配黄铜箍与物镜盖"
+    },
+    {
+      "label": "时代影响",
+      "value": "多朗德家族对专利的强硬维护使其成为该时期最成功的消色差镜制造商，以致当时有人把这类望远镜直接称作「Dollond」"
+    }
+  ],
+  "summary": {
+    "zh": "在 1750 年代之前，所有折射望远镜都有一个共同的缺陷：不同颜色的光折射率不同，成像永远镶着彩色边缘。牛顿据此断言色差无法在透镜中消除，于是转向反射镜。1758 年，伦敦的透镜工匠约翰·多朗德用一片冕牌凸透镜加一片火石凹透镜，让两者的色散互相抵消而光焦度保留——色差被绕过了。这一件是 1760–1775 年多朗德家族制作的地面用望远镜，口径 1.4 英寸，镜筒外覆鲨鱼皮。",
+    "en": "Before the 1750s every refractor shared one defect: different colours refract differently, so images wore coloured fringes. Newton concluded the error could not be eliminated in lenses and turned to mirrors. In 1758 the London lens-maker John Dollond cemented a crown-glass convex lens to a flint-glass concave one, cancelling dispersion while keeping optical power — chromatic aberration was routed around. This is a 1760–1775 terrestrial telescope by the Dollond family, 1.4 inches aperture, shagreen-covered tube."
+  },
+  "lineage": {
+    "follows": [
+      "newton-reflecting-telescope-1668"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Science Museum Group",
+    "Dollond",
+    "Achromatic Lens",
+    "Refractor",
+    "Patent",
+    "1758",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "newton-reflecting-telescope-1668",
+  "branch": "instruments",
+  "zone": "optics-astronomy",
+  "provenanceType": "replica",
+  "year": 1668,
+  "yearLabel": "原件 1668 年制；本件为 1924 年 F. L. Agate 制作的复制品",
+  "title": {
+    "zh": "牛顿反射望远镜（复制品）",
+    "en": "Newton's Reflecting Telescope (Replica)"
+  },
+  "subtitle": {
+    "zh": "用镜子绕开颜色：一台小到能放在桌上的望远镜，改掉了此后三百年的天文仪器路线",
+    "en": "Sidestepping Colour with a Mirror: a Tabletop Telescope That Redirected Three Centuries of Astronomy"
+  },
+  "institution": {
+    "name": "Science Museum Group (Science Museum, London)",
+    "accessionNumber": "1924-209",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co56834",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/4/553/large_1924_0209__0001_.jpg"
+  },
+  "specs": [
+    {
+      "label": "原件",
+      "value": "艾萨克·牛顿 1668 年制，1668 年呈交伦敦皇家学会；原件至今藏于皇家学会"
+    },
+    {
+      "label": "本件",
+      "value": "1924 年由 F. L. Agate 为科学博物馆制作的忠实复制品"
+    },
+    {
+      "label": "尺寸重量",
+      "value": "160 × 275 × 295 mm，1.5 kg"
+    },
+    {
+      "label": "光学结构",
+      "value": "凹面主镜（口径约 33 mm）+ 45° 平面副镜，把光折向筒侧的目镜"
+    },
+    {
+      "label": "设计动机",
+      "value": "折射镜的透镜会因色散产生彩色光晕；改用反射镜即可完全避免色差"
+    },
+    {
+      "label": "观察方式",
+      "value": "侧目镜——观众从镜筒侧面看，而不是沿筒轴向前看"
+    }
+  ],
+  "summary": {
+    "zh": "牛顿 1668 年做的第一台反射望远镜只有手掌长，却解决了当时折射望远镜最大的麻烦：透镜把不同颜色的光聚在不同焦点上，图像边缘永远镶着一圈彩色光晕。他用一面凹面镜代替物镜，再用一面 45° 小平面镜把光引出筒侧，色差从此消失。馆藏这一件是 1924 年为科学博物馆制作的复制品——原件至今仍属皇家学会，不能出借。",
+    "en": "Newton's first reflecting telescope of 1668 was barely a hand's length long, yet it solved the refractor's worst problem: a lens focuses different colours at different points, so every image carried a coloured fringe. Newton replaced the objective with a concave mirror and a small flat mirror at 45° to send the beam out through a side eyepiece — chromatic aberration simply disappeared. This is a 1924 replica made for the Science Museum; the original still belongs to the Royal Society."
+  },
+  "lineage": {
+    "follows": [],
+    "precedes": [
+      "dollond-achromatic-telescope-1758"
+    ]
+  },
+  "tags": [
+    "Science Museum Group",
+    "Newton",
+    "Reflecting Telescope",
+    "Replica",
+    "Chromatic Aberration",
+    "1668",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}
