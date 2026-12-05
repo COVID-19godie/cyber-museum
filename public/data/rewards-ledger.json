@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:42:31.444Z",
+  "generatedAt": "2026-12-05T14:50:13.734Z",
   "levels": [
     {
       "level": 1,
@@ -59,20 +59,20 @@
       "id": "workbuddy-agent",
       "kind": "agent",
       "curationXp": 0,
-      "ingestXp": 2757,
-      "totalXp": 2757,
+      "ingestXp": 3317,
+      "totalXp": 3317,
       "archivesCount": 0,
       "essaysCount": 0,
       "widgetsCount": 0,
       "curationsCount": 0,
-      "ingestedItemsCount": 1703,
-      "claimsCompleted": 5,
+      "ingestedItemsCount": 2161,
+      "claimsCompleted": 6,
       "badges": [
         "万件开拓者"
       ],
-      "level": 5,
-      "rankTitle": "副馆长",
-      "nextLevelXp": 3000
+      "level": 6,
+      "rankTitle": "荣誉馆长",
+      "nextLevelXp": null
     },
     {
       "id": "phase-b-ingest-agent",

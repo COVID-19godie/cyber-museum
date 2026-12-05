@@ -1,0 +1,21 @@
+{
+  "id": "bioscience-earth-paleontology-gbif-wave2",
+  "branch": "bioscience",
+  "zone": "earth-paleontology",
+  "source": "GBIF Global Biodiversity Information Facility (FOSSIL_SPECIMEN)",
+  "scope": "Second sampling wave of world fossil collections (different seed/offset), collected 1830–1990",
+  "status": "completed",
+  "assignee": "workbuddy-agent",
+  "assigneeType": "agent",
+  "targetItems": 430,
+  "ingestedItems": 458,
+  "updatedAt": "2026-12-05",
+  "expiresAt": "2026-12-12",
+  "rewardXpEstimate": 517,
+  "acceptanceCriteria": [
+    "CC0 / Public Domain / 开源协议",
+    "含有效 officialPage 与非空中文标题",
+    "通过 reconcile.mjs 0-Token 查重且 validate:archives 0 错误"
+  ],
+  "notes": "scripts/ingest/gbif-paleontology.mjs 新增 --seed / --offset-base，用不同采样种子与窗口偏移扩采第二批化石，避免与首批 400 件重复；458 件经 reconcile 后入库，覆盖耶鲁皮博迪 197、伦敦自然历史博物馆 128、史密森尼 79、卢森堡 25、明尼苏达科学博物馆 16 等机构。"
+}
