@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Morse-telegraph-key-150k_(Smithsonian_Institution).stl",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Morse-telegraph-key-150k_%28Smithsonian_Institution%29.stl/1280px-Morse-telegraph-key-150k_%28Smithsonian_Institution%29.stl.png"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Morse-telegraph-key-150k_%28Smithsonian_Institution%29.stl/1280px-Morse-telegraph-key-150k_%28Smithsonian_Institution%29.stl.png",
+    "embedUrl": "https://genemecija.github.io/learn-morse-code/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "电报机和摩尔斯电码，人类第一次跨空间的光速通信！",
+        "url": "https://www.bilibili.com/video/BV1fbFYzrEPU/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1fbFYzrEPU&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "如何破译摩尔斯电码！原理你知道吗？",
+        "url": "https://www.bilibili.com/video/BV1BT41187c5/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1BT41187c5&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

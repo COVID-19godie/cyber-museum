@@ -1,0 +1,49 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "beer-lambert-concentration-assay",
+  "branch": "bioscience",
+  "zone": "surgical-pharmacology",
+  "provenanceType": "authoritative",
+  "year": 1852,
+  "yearLabel": "1852–1940",
+  "title": {
+    "zh": "溶液摩尔浓度标定与临床比色分析原理",
+    "en": "Solution Molarity, Saturation & Clinical Colorimetry"
+  },
+  "subtitle": {
+    "zh": "从溶质摩尔数配比到饱和结晶与临床生化检验浓度定量",
+    "en": "Quantitative Molarity, Solubility Limits & Biochemical Assays"
+  },
+  "institution": {
+    "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+    "accessionNumber": "PHET-CONCENTRATION",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://phet.colorado.edu/zh_CN/simulations/concentration",
+    "image": "https://phet.colorado.edu/sims/html/concentration/latest/concentration-600.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/concentration/latest/concentration_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【详见专栏】分光光度法测定碘酸铜的溶度积",
+        "url": "https://www.bilibili.com/video/BV17J411v7Mt",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV17J411v7Mt&autoplay=0"
+      }
+    ]
+  },
+  "summary": {
+    "zh": "从溶质摩尔数配比到饱和结晶与临床生化检验浓度定量。19 世纪后期随着定量分析化学与临床医学实验室兴起，精确配置标准摩尔浓度溶液、测定溶质饱和溶解度以及利用光学透射率反推微量溶质浓度，成为药理学与血液检验的日常基",
+    "en": "Quantitative Molarity, Solubility Limits & Biochemical Assays. Interactive HTML5 simulation by PhET Boulder."
+  },
+  "tags": [
+    "PhET",
+    "Interactive Simulation",
+    "surgical-pharmacology"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

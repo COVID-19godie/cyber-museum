@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co50979/boulton-and-watt-rotative-beam-engine-the-lap-engine-1788",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Maquina_vapor_Watt_ETSIIM.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Maquina_vapor_Watt_ETSIIM.jpg",
+    "embedUrl": "https://phet.colorado.edu/sims/html/energy-forms-and-changes/latest/energy-forms-and-changes_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "瓦特与“万能蒸汽机”：一个改良如何让世界转动起来 科学技术史·近代工业革命，第二集",
+        "url": "https://www.bilibili.com/video/BV1z1UjBiEBC/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1z1UjBiEBC&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "澎湃动力 | 机械动力的开山之作--瓦特蒸汽机",
+        "url": "https://www.bilibili.com/video/BV1uueqewEr6/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uueqewEr6&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

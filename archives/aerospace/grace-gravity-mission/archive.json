@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "grace-gravity-mission",
+  "branch": "aerospace",
+  "zone": "deep-space-probes",
+  "provenanceType": "authoritative",
+  "year": 2002,
+  "yearLabel": "2002–2017",
+  "title": {
+    "zh": "重力恢复与气候实验双星（GRACE）",
+    "en": "GRACE Twin Gravity Satellites"
+  },
+  "subtitle": {
+    "zh": "相距 220 公里编队飞行、靠测量两星间距微米变化「称量地球地下水」",
+    "en": "Twin Satellites Weighing Earth's Water & Ice via Microwave Ranging"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-GRAVITY-RECOVERY-AND-CLIMATE-EXPERIMENT-GRACE-A",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Gravity%20Recovery%20and%20Climate%20Experiment%20(GRACE)%20(A)",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Gravity%20Recovery%20and%20Climate%20Experiment%20(GRACE)%20(A)/Gravity%20Recovery%20and%20Climate%20Experiment%20(GRACE)%20(A).glb"
+  },
+  "summary": {
+    "zh": "相距 220 公里编队飞行、靠测量两星间距微米变化「称量地球地下水」。2002 年由 NASA 与德国航空航天中心联合发射的 GRACE 由两颗完全相同的卫星组成，一前一后相距约 220 公里在同一极轨道编队飞行逾 15 年，彻底",
+    "en": "Twin Satellites Weighing Earth's Water & Ice via Microwave Ranging. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "deep-space-probes"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

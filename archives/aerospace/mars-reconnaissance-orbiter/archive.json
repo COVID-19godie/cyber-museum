@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "mars-reconnaissance-orbiter",
+  "branch": "aerospace",
+  "zone": "orbital-observatories",
+  "provenanceType": "authoritative",
+  "year": 2005,
+  "yearLabel": "2005–至今",
+  "title": {
+    "zh": "火星勘测轨道飞行器（MRO）",
+    "en": "Mars Reconnaissance Orbiter (MRO)"
+  },
+  "subtitle": {
+    "zh": "拥有 0.3 米超高分辨率相机并兼任火星中继通信枢纽的轨道旗舰",
+    "en": "Sub-Meter Mars Imaging & Relay Orbiter"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-MARS-RECONNAISSANCE-ORBITER-MRO-A",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Mars%20Reconnaissance%20Orbiter%20(MRO)%20(A)",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Mars%20Reconnaissance%20Orbiter%20(MRO)%20(A)/Mars%20Reconnaissance%20Orbiter%20(MRO)%20(A).glb"
+  },
+  "summary": {
+    "zh": "拥有 0.3 米超高分辨率相机并兼任火星中继通信枢纽的轨道旗舰。2005 年 8 月发射的 MRO 于 2006 年进入火星低轨道。它以当时深空探测器罕见的 Ka/X 波段高带宽通信系统，成为好奇号、洞察号与毅力号火星车向地",
+    "en": "Sub-Meter Mars Imaging & Relay Orbiter. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "orbital-observatories"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

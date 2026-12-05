@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "insulin-structure-hodgkin-1969",
+  "branch": "bioscience",
+  "provenanceType": "authoritative",
+  "year": 1969,
+  "yearLabel": "1969",
+  "title": {
+    "zh": "多萝西·霍奇金胰岛素三维晶体结构解析",
+    "en": "Dorothy Hodgkin's 3D Crystal Structure of Insulin"
+  },
+  "subtitle": {
+    "zh": "历时三十四年以 X 射线衍射解出含锌胰岛素六聚体原子坐标",
+    "en": "Thirty-Four Years of X-Ray Crystallography Resolving 2Zn Insulin Hexamer"
+  },
+  "institution": {
+    "name": "University of Oxford / Science Museum Group / RCSB PDB (4INS)",
+    "accessionNumber": "OXF-INSULIN-1969",
+    "country": "UK"
+  },
+  "license": "CC BY-SA 2.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Dorothy_Crowfoot_Hodgkin_(29640285806).jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Dorothy_Crowfoot_Hodgkin_%2829640285806%29.jpg/1280px-Dorothy_Crowfoot_Hodgkin_%2829640285806%29.jpg",
+    "embedUrl": "https://molstar.org/viewer/?pdb=4ins",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【科学大师】70多年前，胰岛素的结构是如何被测定的？胰岛素与糖尿病｜1958年诺贝尔化学奖得主桑格",
+        "url": "https://www.bilibili.com/video/BV1jRpFe1Eiy",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jRpFe1Eiy&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "【生物化学与分子生物学】胰岛素3D结构展示",
+        "url": "https://www.bilibili.com/video/BV1Pu411y7x4",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Pu411y7x4&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "解析对象",
+      "value": "猪 2Zn-胰岛素六聚体（A 链 21 残基 + B 链 30 残基，二硫键交联）"
+    },
+    {
+      "label": "衍射分辨率",
+      "value": "1969 年 2.8 Å 首次破译，PDB 4INS 精修至 1.5 Å 原子分辨率"
+    }
+  ],
+  "summary": {
+    "zh": "诺贝尔化学奖得主多萝西·霍奇金自 1935 年拍下首张胰岛素晶体衍射照片，历时三十四年于 1969 年成功绘出 2Zn-胰岛素三维电子密度图，为精准改造速效与长效重组胰岛素奠定原子蓝图。",
+    "en": "Dorothy Hodgkin began photographing insulin crystals in 1935 and in 1969 solved the 3D atomic structure of 2Zn insulin, enabling rational engineering of modern recombinant insulins."
+  },
+  "lineage": {
+    "follows": [
+      "fleming-penicillin-1928",
+      "franklin-dna-photo51"
+    ],
+    "precedes": [
+      "mri-scanner-1977"
+    ]
+  },
+  "tags": [
+    "Structural Biology",
+    "X-Ray Crystallography",
+    "Insulin",
+    "Nobel"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london",
+  "zone": "surgical-pharmacology"
+}

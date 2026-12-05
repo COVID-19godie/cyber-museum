@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "soddy-isotopes-mass-spec-1913",
+  "branch": "instruments",
+  "zone": "chemistry-spectroscopy",
+  "provenanceType": "authoritative",
+  "year": 1913,
+  "yearLabel": "1913",
+  "title": {
+    "zh": "索迪同位素理论与汤姆逊/阿斯顿质谱仪",
+    "en": "Soddy's Isotopes & Mass Spectrometry"
+  },
+  "subtitle": {
+    "zh": "揭示同种元素原子核内中子数差异与平均原子量之谜",
+    "en": "Discovery of Nuclear Isotopes & Precision Atomic Mass"
+  },
+  "institution": {
+    "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+    "accessionNumber": "PHET-ISOTOPES-AND-ATOMIC-MASS",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://phet.colorado.edu/zh_CN/simulations/isotopes-and-atomic-mass",
+    "image": "https://phet.colorado.edu/sims/html/isotopes-and-atomic-mass/latest/isotopes-and-atomic-mass-600.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/isotopes-and-atomic-mass/latest/isotopes-and-atomic-mass_zh_CN.html"
+  },
+  "summary": {
+    "zh": "揭示同种元素原子核内中子数差异与平均原子量之谜。1913 年，英国化学家弗雷德里克·索迪提出在元素周期表同一位置上存在化学性质相同但原子量不同的变体，并将其命名为「同位素（Isotopes）」；同年 J.J.",
+    "en": "Discovery of Nuclear Isotopes & Precision Atomic Mass. Interactive HTML5 simulation by PhET Boulder."
+  },
+  "tags": [
+    "PhET",
+    "Interactive Simulation",
+    "chemistry-spectroscopy"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

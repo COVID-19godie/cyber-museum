@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "dawn-ceres-vesta",
+  "branch": "aerospace",
+  "zone": "deep-space-probes",
+  "provenanceType": "authoritative",
+  "year": 2007,
+  "yearLabel": "2007–2018",
+  "title": {
+    "zh": "黎明号小行星带双星探测器（Dawn）",
+    "en": "Dawn Mission to Vesta and Ceres"
+  },
+  "subtitle": {
+    "zh": "依靠氙离子电推进先后环绕灶神星与谷神星的深空使者",
+    "en": "Ion-Propelled Explorer Orbiting Both Vesta and Ceres"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-DAWN",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Dawn",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Dawn/Dawn.glb",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【使命召唤13】最高画质/灶神星行动/告别奥马尔，这两秒需要带其他人离开。主线剧情（三）",
+        "url": "https://www.bilibili.com/video/BV18W41137z6",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV18W41137z6&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "【枪神纪】灶神星 炎心（烈焰） 天梯实录",
+        "url": "https://www.bilibili.com/video/BV1is6jBrEQz",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1is6jBrEQz&autoplay=0"
+      }
+    ]
+  },
+  "summary": {
+    "zh": "依靠氙离子电推进先后环绕灶神星与谷神星的深空使者。2007 年发射的黎明号是人类首个先后进入两颗地外天体环绕轨道的深空探测器。它于 2011 年抵达小行星带第二大天体灶神星，2012 年启程飞往矮行星谷神星并一",
+    "en": "Ion-Propelled Explorer Orbiting Both Vesta and Ceres. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "deep-space-probes"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

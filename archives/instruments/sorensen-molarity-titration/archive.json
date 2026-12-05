@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "sorensen-molarity-titration",
+  "branch": "instruments",
+  "zone": "chemistry-spectroscopy",
+  "provenanceType": "authoritative",
+  "year": 1900,
+  "yearLabel": "1900",
+  "title": {
+    "zh": "标准摩尔溶液计量与容量分析技术",
+    "en": "Molarity Metrology & Volumetric Analysis"
+  },
+  "subtitle": {
+    "zh": "揭示溶质摩尔数、溶液体积与化学计量比关系的实验室基础基准",
+    "en": "Quantitative Relationship Between Moles, Volume & Molarity"
+  },
+  "institution": {
+    "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+    "accessionNumber": "PHET-MOLARITY",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://phet.colorado.edu/zh_CN/simulations/molarity",
+    "image": "https://phet.colorado.edu/sims/html/molarity/latest/molarity-600.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/molarity/latest/molarity_zh_CN.html"
+  },
+  "summary": {
+    "zh": "揭示溶质摩尔数、溶液体积与化学计量比关系的实验室基础基准。19 世纪末奥斯特瓦尔德与能斯特推动物理化学定量化，「摩尔（Mole）」概念逐渐确立为连接微观分子计数（阿伏伽德罗常数）与宏观实验室天平称量的桥梁。",
+    "en": "Quantitative Relationship Between Moles, Volume & Molarity. Interactive HTML5 simulation by PhET Boulder."
+  },
+  "tags": [
+    "PhET",
+    "Interactive Simulation",
+    "chemistry-spectroscopy"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

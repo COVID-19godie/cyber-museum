@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Voltaic_pile-tr.svg",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Voltaic_pile-tr.svg/1280px-Voltaic_pile-tr.svg.png"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Voltaic_pile-tr.svg/1280px-Voltaic_pile-tr.svg.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "伏打电池/原电池的化学发明史【动画】",
+        "url": "https://www.bilibili.com/video/BV14W4y1S73X/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV14W4y1S73X&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "一口气解读电池200年发展史：从青蛙腿到伏打电堆",
+        "url": "https://www.bilibili.com/video/BV1xEMuz6Ejo/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1xEMuz6Ejo&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

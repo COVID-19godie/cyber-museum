@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "curiosity-mars-rover",
+  "branch": "aerospace",
+  "year": 2012,
+  "yearLabel": "2011–",
+  "title": {
+    "zh": "好奇号火星科学实验室",
+    "en": "Mars Science Laboratory Curiosity Rover"
+  },
+  "subtitle": {
+    "zh": "首创天空吊车着陆并证实远古火星宜居环境的大型核动力火星车",
+    "en": "Nuclear-Powered Rover That Pioneered Sky Crane Landing and Proved Ancient Habitability"
+  },
+  "institution": {
+    "name": "NASA Jet Propulsion Laboratory (JPL)",
+    "accessionNumber": "JPL-MSL-2012",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://science.nasa.gov/mission/msl-curiosity/",
+    "model3d": "https://assets.science.nasa.gov/content/dam/science/psd/mars/resources/gltf_files/24584_Curiosity_static.glb",
+    "embedUrl": "https://eyes.nasa.gov/apps/solar-system/#/sc_mars_science_laboratory",
+    "image": "https://images-assets.nasa.gov/image/PIA23378/PIA23378~medium.jpg",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "好奇号火星车着陆火星的全过程CG演示",
+        "url": "https://www.bilibili.com/video/BV16i4y1u7zF",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV16i4y1u7zF&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "纪录片《火星：好奇号之旅》",
+        "url": "https://www.bilibili.com/video/BV1qD4y1j7bR",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1qD4y1j7bR&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "动力系统",
+      "value": "MMRTG 钚-238 放射性同位素热电机（约 110 W）"
+    },
+    {
+      "label": "着陆质量",
+      "value": "899 kg（搭载 10 台科学仪器，含 ChemCam 激光光谱仪）"
+    }
+  ],
+  "summary": {
+    "zh": "2012 年以史无前例的「天空吊车」自主悬停技术降落盖尔陨石坑，凭借核电池长期攀登夏普山，首次证实火星远古湖泊曾具备支撑微生物生存的化学条件。",
+    "en": "Landed in Gale Crater via autonomous Sky Crane in 2012, using MMRTG nuclear power to climb Mount Sharp and confirm ancient habitable lake environments."
+  },
+  "lineage": {
+    "follows": [
+      "voyager-spacecraft"
+    ],
+    "precedes": [
+      "mars-perseverance-ingenuity"
+    ]
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "Mars",
+    "Sky Crane",
+    "Astrobiology"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "deep-space-probes",
+  "museumId": "nasa-jpl",
+  "monthDay": "08-06",
+  "provenanceType": "authoritative"
+}

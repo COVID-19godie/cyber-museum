@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "perceptron-rosenblatt-1958",
+  "branch": "computing",
+  "provenanceType": "authoritative",
+  "year": 1958,
+  "yearLabel": "1958–1960",
+  "title": {
+    "zh": "弗兰克·罗森布拉特 Mark I 感知机（Perceptron）",
+    "en": "Frank Rosenblatt's Mark I Perceptron"
+  },
+  "subtitle": {
+    "zh": "首台以可调权重电位器实现图像分类学习的硬件神经网络",
+    "en": "First Hardware Artificial Neural Network Learning Visual Patterns via Adjustable Weights"
+  },
+  "institution": {
+    "name": "Cornell Aeronautical Laboratory / Smithsonian NMAH",
+    "accessionNumber": "CAL-PERCEPTRON-1960",
+    "country": "USA"
+  },
+  "license": "Public Domain (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Mark_I_Perceptron,_Figure_2_of_operator%27s_manual.png",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Mark_I_Perceptron%2C_Figure_2_of_operator%27s_manual.png",
+    "embedUrl": "https://jasonhand.github.io/perceptron/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "#13 联结学派的覆灭｜罗森布拉特与明斯基",
+        "url": "https://www.bilibili.com/video/BV15Ap1ztE4W",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV15Ap1ztE4W&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "罗森布拉特：他走的是正路，还是歧路？｜改变计算机的人 No.09",
+        "url": "https://www.bilibili.com/video/BV1b5pC6wEmM",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1b5pC6wEmM&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "传感与关联单元",
+      "value": "20×20（400 像素）硫化镉光敏传感器阵列 → 512 个关联单元"
+    },
+    {
+      "label": "权重存储器",
+      "value": "512 个直流电动机驱动旋转电位器（物理自适应权值）"
+    }
+  ],
+  "summary": {
+    "zh": "美国心理学家弗兰克·罗森布拉特于 1957 年提出感知机学习算法，并于 1958 至 1960 年在康奈尔航空实验室建成 Mark I 感知机硬件原型，首次让机器通过试错自动调整权重识别字母图形。",
+    "en": "Psychologist Frank Rosenblatt formulated the Perceptron algorithm in 1957 and built the Mark I hardware prototype (1958–1960), using motor-driven potentiometers to learn pattern classification."
+  },
+  "lineage": {
+    "follows": [
+      "hodgkin-huxley-neuron-1952",
+      "eniac-1945"
+    ],
+    "precedes": [
+      "tensorflow-neural-playground"
+    ]
+  },
+  "tags": [
+    "Artificial Intelligence",
+    "Neural Network",
+    "Perceptron",
+    "Machine Learning"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "smithsonian-nasm",
+  "zone": "internet-protocols-ai"
+}

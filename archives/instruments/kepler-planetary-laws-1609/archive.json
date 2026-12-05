@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "kepler-planetary-laws-1609",
+  "branch": "instruments",
+  "year": 1609,
+  "yearLabel": "1609 / 1619",
+  "title": {
+    "zh": "开普勒行星运动三大定律",
+    "en": "Kepler's Laws of Planetary Motion"
+  },
+  "subtitle": {
+    "zh": "以第谷高精度裸眼天文观测打破千年正圆教条的天体运动数学法则",
+    "en": "Breaking Two Millennia of Circular Orbits via Tycho Brahe's Precision Observations"
+  },
+  "institution": {
+    "name": "Rudolphine Court Archives / Museo Galileo",
+    "accessionNumber": "KEPLER-ASTRONOMIA-NOVA-1609",
+    "country": "Germany / Austria"
+  },
+  "license": "CC BY-SA 4.0 / CC BY 4.0 (Wikimedia Commons / PhET)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Kepler%27s_nested_Platonic_solids_from_Mysterium_Cosmographicum.png",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Kepler%27s_nested_Platonic_solids_from_Mysterium_Cosmographicum.png/1280px-Kepler%27s_nested_Platonic_solids_from_Mysterium_Cosmographicum.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/keplers-laws/latest/keplers-laws_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【高中物理必修2系统课】25.开普勒三定律|天体部分开始喽",
+        "url": "https://www.bilibili.com/video/BV1ob4y1H7W4/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1ob4y1H7W4&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "81.【高中物理必修二】【万有引力与航天】开普勒三大定律",
+        "url": "https://www.bilibili.com/video/BV1wb41147Gr/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1wb41147Gr&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "核心著作",
+      "value": "《新天文学》(1609) 与《世界的和谐》(1619)"
+    },
+    {
+      "label": "核心方程",
+      "value": "轨道半长轴立方与公转周期平方之比 a³/T² = k"
+    },
+    {
+      "label": "交互实验",
+      "value": "PhET《开普勒定律》：实测椭圆离心率、等面积扫掠与周期律"
+    }
+  ],
+  "summary": {
+    "zh": "1609 至 1619 年间，约翰内斯·开普勒凭第谷·布拉赫数十年火星观测数据发现行星轨道并非正圆而是椭圆，总结出椭圆定律、面积定律与周期定律，为牛顿万有引力定律奠定运动学基石。",
+    "en": "Between 1609 and 1619, Johannes Kepler used Tycho Brahe's Mars data to replace circular epicycles with elliptical orbits, formulating the three laws that paved the way for Newtonian gravitation."
+  },
+  "lineage": {
+    "follows": [
+      "astrolabe-planispheric"
+    ],
+    "precedes": [
+      "galileo-telescope",
+      "newton-universal-gravitation-1687"
+    ]
+  },
+  "tags": [
+    "Kepler",
+    "Orbital Mechanics",
+    "Astronomy",
+    "PhET"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "optics-astronomy",
+  "museumId": "museo-galileo",
+  "monthDay": "07-01",
+  "provenanceType": "authoritative"
+}

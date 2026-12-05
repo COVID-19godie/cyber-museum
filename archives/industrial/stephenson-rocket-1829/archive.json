@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "stephenson-rocket-1829",
+  "branch": "industrial",
+  "zone": "rail-maritime-transport",
+  "provenanceType": "authoritative",
+  "year": 1829,
+  "yearLabel": "1829",
+  "title": {
+    "zh": "斯蒂芬森「火箭号」蒸汽机车",
+    "en": "Stephenson's Rocket Steam Locomotive"
+  },
+  "subtitle": {
+    "zh": "确立多火管锅炉与乏汽鼓风架构的现代铁路机车鼻祖",
+    "en": "Rainhill Trials Winner That Defined Modern Steam Locomotive Architecture"
+  },
+  "institution": {
+    "name": "Science Museum Group / National Railway Museum York",
+    "accessionNumber": "SMG-1862-5",
+    "country": "UK"
+  },
+  "museumId": "science-museum-london",
+  "license": "CC BY-SA 3.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Stephenson%27s_Rocket.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Stephenson%27s_Rocket.jpg",
+    "embedUrl": "https://sketchfab.com/models/09d73611eeda4aa7a4f3643766b340da/embed",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "世界最早的火车 1829年史蒂芬森 火箭号",
+        "url": "https://www.bilibili.com/video/BV1Ps411g7KL/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Ps411g7KL&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "【火车迷】世界上第一列营运火车，史蒂芬逊的火箭号",
+        "url": "https://www.bilibili.com/video/BV1Rx411G7Vn/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Rx411G7Vn&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "核心结构",
+      "value": "25 根铜质多火管锅炉 + 烟箱乏汽喷管（Blastpipe）"
+    },
+    {
+      "label": "最高时速",
+      "value": "1829 年雨山竞赛空载极速约 47 km/h（29 mph）"
+    }
+  ],
+  "summary": {
+    "zh": "乔治与罗伯特·斯蒂芬森父子为 1829 年雨山竞赛打造的 0-2-2 型蒸汽机车，将多火管锅炉、水套火箱与直驱倾斜汽缸融为一体，奠定了此后百余年蒸汽机车的基本技术范式。",
+    "en": "Built by George and Robert Stephenson for the 1829 Rainhill Trials, Rocket united a multi-tubular boiler, blastpipe draft, and direct-coupled cylinders into the enduring steam locomotive archetype."
+  },
+  "lineage": {
+    "follows": [
+      "watt-steam-engine"
+    ],
+    "precedes": [
+      "diesel-engine-1897"
+    ]
+  },
+  "tags": [
+    "Steam Locomotive",
+    "Railway",
+    "Stephenson",
+    "Thermodynamics"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "insight-mars-lander",
+  "branch": "aerospace",
+  "year": 2018,
+  "yearLabel": "2018–2022",
+  "title": {
+    "zh": "洞察号火星着陆器",
+    "en": "NASA InSight Mars Lander"
+  },
+  "subtitle": {
+    "zh": "首次测绘火星深部震动与地壳结构的行星地球物理站",
+    "en": "First Planetary Geophysical Lander to Probe Mars' Interior"
+  },
+  "institution": {
+    "name": "NASA Jet Propulsion Laboratory (JPL)",
+    "accessionNumber": "JPL-INSIGHT-2018",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://science.nasa.gov/mission/insight/",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20(arm%20deployed).glb",
+    "embedUrl": "https://eyes.nasa.gov/apps/solar-system/#/sc_insight",
+    "image": "https://images-assets.nasa.gov/image/PIA22876/PIA22876~medium.jpg",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "洞察号在火星都干了点啥",
+        "url": "https://www.bilibili.com/video/BV1wi4y1d7ps",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1wi4y1d7ps&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "NASA洞察号登陆火星CG",
+        "url": "https://www.bilibili.com/video/BV1mp4y1v78K",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1mp4y1v78K&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "核心载荷",
+      "value": "SEIS 超高灵敏度地震仪 + RISE 无线电测地仪"
+    },
+    {
+      "label": "探测成果",
+      "value": "记录 1,319 次火星震，测出液态富硫铁镍地核半径"
+    }
+  ],
+  "summary": {
+    "zh": "2018 年着陆于火星埃律西昂平原的固定式地球物理探测站，首次借助机械臂将超灵敏地震仪直接放置于火星地表，听诊火星内部圈层结构。",
+    "en": "Stationary geophysical lander that deployed a French-built seismometer onto Elysium Planitia in 2018, detecting 1,319 marsquakes to map Mars' crust, mantle, and core."
+  },
+  "lineage": {
+    "follows": [
+      "zhang-heng-seismoscope"
+    ],
+    "precedes": [
+      "mars-perseverance-ingenuity"
+    ]
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "Mars",
+    "Seismology"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "deep-space-probes",
+  "museumId": "nasa-jpl",
+  "monthDay": "11-26",
+  "provenanceType": "authoritative"
+}

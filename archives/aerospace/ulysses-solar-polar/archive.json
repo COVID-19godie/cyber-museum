@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "ulysses-solar-polar",
+  "branch": "aerospace",
+  "zone": "deep-space-probes",
+  "provenanceType": "authoritative",
+  "year": 1990,
+  "yearLabel": "1990–2009",
+  "title": {
+    "zh": "尤利西斯号太阳极区探测器（Ulysses）",
+    "en": "Ulysses Solar Polar Explorer"
+  },
+  "subtitle": {
+    "zh": "借道木星引力弹弓跃出黄道面、人类首艘飞越太阳南北两极上空的探测器",
+    "en": "First Spacecraft to Survey the Sun's Polar Regions"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-ULYSSES",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Ulysses",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Ulysses/Ulysses.glb"
+  },
+  "summary": {
+    "zh": "借道木星引力弹弓跃出黄道面、人类首艘飞越太阳南北两极上空的探测器。由于地球绕日公转带给航天器极高的黄道面切向速度，单靠火箭几乎不可能直接将探测器送入太阳极区轨道。1990 年 ESA 与 NASA 联合发射的尤利西斯号另辟蹊径",
+    "en": "First Spacecraft to Survey the Sun's Polar Regions. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "deep-space-probes"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

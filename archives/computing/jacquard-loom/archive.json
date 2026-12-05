@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Jacquard_Loom_-_geograph.org.uk_-_2326269.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Jacquard_Loom_-_geograph.org.uk_-_2326269.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Jacquard_Loom_-_geograph.org.uk_-_2326269.jpg",
+    "embedUrl": "https://adacad.org/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "1801年人类第一架卡片提花机  法国雅卡尔机 计算机的前身 珍稀视频合集",
+        "url": "https://www.bilibili.com/video/BV1hp4y1Y7y5",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1hp4y1Y7y5&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "没有芯片的“计算机”，提花机的工作原理",
+        "url": "https://www.bilibili.com/video/BV1zMPszfE7n",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1zMPszfE7n&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "theremin-1920",
+  "branch": "computing",
+  "provenanceType": "authoritative",
+  "year": 1920,
+  "yearLabel": "1920–1928",
+  "title": {
+    "zh": "莱昂·特雷门电容感应非接触电子乐器「特雷门琴」",
+    "en": "Léon Theremin's Etherphone (Theremin)"
+  },
+  "subtitle": {
+    "zh": "基于外差高频振荡与人体电容场的世界上首批电子乐器",
+    "en": "Heterodyne Radio-Frequency Oscillator Instrument Played Without Physical Contact"
+  },
+  "institution": {
+    "name": "Smithsonian NMAH / Polytechnic Museum, Moscow",
+    "accessionNumber": "US-PATENT-1661058",
+    "country": "Russia / USA"
+  },
+  "license": "Public Domain (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Leon_Theremin_and_his_etherphone.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Leon_Theremin_and_his_etherphone.jpg/1280px-Leon_Theremin_and_his_etherphone.jpg",
+    "embedUrl": "https://theremin.app/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【SciShow科学秀】奇门乐器·特雷门琴的原理 @圆桌字幕组",
+        "url": "https://www.bilibili.com/video/BV1is411q7mU",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1is411q7mU&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "【中字】特雷门琴原理解析：用电场演奏音乐",
+        "url": "https://www.bilibili.com/video/BV1qRM6zjE7F",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1qRM6zjE7F&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "发声原理",
+      "value": "固定参考射频振荡器与可变 LC 振荡器混频差拍（外差原理）"
+    },
+    {
+      "label": "双天线控制",
+      "value": "垂直直杆天线控制音高（Pitch），水平环形天线控制音量（Volume）"
+    }
+  ],
+  "summary": {
+    "zh": "1920 年苏联物理学家莱昂·特雷门在研究高频电容传感器时发明特雷门琴，演奏者无需触碰琴体，仅凭双手在垂直与水平天线周围移动改变电容，即可凌空奏出连续滑音。",
+    "en": "Invented in 1920 by physicist Léon Theremin while researching proximity sensors, the theremin is played completely hands-free as hand capacitance shifts pitch and volume oscillators."
+  },
+  "lineage": {
+    "follows": [
+      "faraday-induction-ring"
+    ],
+    "precedes": [
+      "moog-synthesizer-1964"
+    ]
+  },
+  "tags": [
+    "Electronic Music",
+    "Synthesizer",
+    "Theremin",
+    "Radio Frequency"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "smithsonian-nasm",
+  "zone": "synthesizers-digital-media"
+}

@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "bragg-crystal-lattice-1913",
+  "branch": "industrial",
+  "zone": "materials-metallurgy",
+  "provenanceType": "authoritative",
+  "year": 1913,
+  "yearLabel": "1913",
+  "title": {
+    "zh": "布拉格 X 射线晶体衍射分光计",
+    "en": "Bragg X-Ray Crystal Spectrometer"
+  },
+  "subtitle": {
+    "zh": "以布拉格定律破译金属与矿物原子晶格三维秩序的科学之眼",
+    "en": "Precision Ionization Spectrometer That Unlocked Atomic Crystal Lattices"
+  },
+  "institution": {
+    "name": "Science Museum London / Royal Institution",
+    "accessionNumber": "SMG-WELLCOME-L0059139",
+    "country": "UK"
+  },
+  "museumId": "science-museum-london",
+  "license": "CC BY 4.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Bragg_X-ray_spectrometer,_England_Wellcome_L0059139.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Bragg_X-ray_spectrometer%2C_England_Wellcome_L0059139.jpg/1280px-Bragg_X-ray_spectrometer%2C_England_Wellcome_L0059139.jpg",
+    "embedUrl": "https://phet.colorado.edu/sims/html/atomic-interactions/latest/atomic-interactions_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【X射线衍射】1、晶体学相关知识及X射线衍射原理",
+        "url": "https://www.bilibili.com/video/BV1Qv411J7Qk/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Qv411J7Qk&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "X射线衍射物想定性和定量分析虚拟仿真实验过程",
+        "url": "https://www.bilibili.com/video/BV1Y64y1i7hN/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Y64y1i7hN&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "核心公式",
+      "value": "布拉格衍射定律 nλ = 2d sinθ"
+    },
+    {
+      "label": "测定精度",
+      "value": "埃米级（0.1 nm）原子面间距与晶体空间群解析"
+    }
+  ],
+  "summary": {
+    "zh": "威廉·亨利·布拉格与威廉·劳伦斯·布拉格父子于 1913 年发明 X 射线晶体分光计，首次以实验测出食盐、金刚石与金属晶体的原子排布间距，开创了现代材料结构表征学。",
+    "en": "In 1913, William Henry and William Lawrence Bragg built the X-ray spectrometer, determining atomic lattice spacings in salt, diamond, and metals and founding X-ray crystallography."
+  },
+  "lineage": {
+    "follows": [
+      "roentgen-xray-1895"
+    ],
+    "precedes": [
+      "franklin-dna-photo51"
+    ]
+  },
+  "tags": [
+    "Crystallography",
+    "X-Ray Diffraction",
+    "Materials Science",
+    "Bragg"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

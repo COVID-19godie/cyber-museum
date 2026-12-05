@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "planck-blackbody-1900",
+  "branch": "instruments",
+  "year": 1900,
+  "yearLabel": "1900",
+  "title": {
+    "zh": "普朗克黑体辐射定律与能量量子假说",
+    "en": "Planck's Blackbody Radiation Law & Energy Quantum"
+  },
+  "subtitle": {
+    "zh": "破解「紫外灾难」并开启量子物理纪元的辐射光谱基石",
+    "en": "Solving the Ultraviolet Catastrophe and Founding Quantum Physics"
+  },
+  "institution": {
+    "name": "Physikalisch-Technische Bundesanstalt (PTB) / Deutsches Museum",
+    "accessionNumber": "PTB-PLANCK-1900",
+    "country": "Germany"
+  },
+  "license": "CC0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Blackbody_radiation.svg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Blackbody_radiation.svg/1280px-Blackbody_radiation.svg.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/blackbody-spectrum/latest/blackbody-spectrum_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "普朗克是怎么凑出黑体辐射公式的？",
+        "url": "https://www.bilibili.com/video/BV1G14y1X7o4/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1G14y1X7o4&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "决战乌云之巅：量子论诞生的曲折之路【物理百年风云18 普朗克】",
+        "url": "https://www.bilibili.com/video/BV1pu4y1k7dM/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1pu4y1k7dM&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "核心常数",
+      "value": "普朗克常数 h ≈ 6.626×10⁻³⁴ J·s"
+    },
+    {
+      "label": "理论突破",
+      "value": "空腔谐振子能量量子化 E = nhν"
+    },
+    {
+      "label": "实验基准",
+      "value": "柏林帝国物理技术研究所黑体空腔光谱"
+    }
+  ],
+  "summary": {
+    "zh": "1900年马克斯·普朗克针对黑体辐射光谱与经典瑞利-金斯公式的「紫外灾难」矛盾，提出谐振子能量只能取最小单位整数倍的能量子假说，精准拟合全波段实验曲线并奠定量子论基石。",
+    "en": "In 1900 Max Planck resolved the ultraviolet catastrophe by proposing quantized oscillator energies E = nhν, fitting the full blackbody spectrum and launching quantum theory."
+  },
+  "lineage": {
+    "follows": [
+      "curie-radium-apparatus"
+    ],
+    "precedes": [
+      "einstein-photoelectric-1905"
+    ]
+  },
+  "tags": [
+    "Quantum Physics",
+    "Blackbody Radiation",
+    "Thermodynamics",
+    "Nobel"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "quantum-metrology",
+  "museumId": "deutsches-museum",
+  "monthDay": "12-14",
+  "provenanceType": "authoritative"
+}

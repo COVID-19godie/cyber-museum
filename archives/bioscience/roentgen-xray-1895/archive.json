@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg/1280px-First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg/1280px-First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg",
+    "embedUrl": "https://sketchfab.com/models/94ed632aa92b405e933578234cc2fe9c/embed",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "伦琴与X射线",
+        "url": "https://www.bilibili.com/video/BV1aM411h7X8",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1aM411h7X8&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "X射线的罗生门【物理百年风云1 伦琴】",
+        "url": "https://www.bilibili.com/video/BV1RG4y1p7m3",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1RG4y1p7m3&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

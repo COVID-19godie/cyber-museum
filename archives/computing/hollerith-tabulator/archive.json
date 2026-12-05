@@ -21,7 +21,16 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:The_Electrical_Tabulating_Machine,_by_Herman_Hollerith_(1894).pdf",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/The_Electrical_Tabulating_Machine%2C_by_Herman_Hollerith_%281894%29.pdf/page1-960px-The_Electrical_Tabulating_Machine%2C_by_Herman_Hollerith_%281894%29.pdf.jpg"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/The_Electrical_Tabulating_Machine%2C_by_Herman_Hollerith_%281894%29.pdf/page1-960px-The_Electrical_Tabulating_Machine%2C_by_Herman_Hollerith_%281894%29.pdf.jpg",
+    "embedUrl": "https://punch.ehrlich.dev/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "Early Computing： Crash Course Computer Science #1 [O5nskjZ_GoI]",
+        "url": "https://www.bilibili.com/video/BV1uN4y1U7ZN",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uN4y1U7ZN&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

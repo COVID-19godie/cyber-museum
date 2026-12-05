@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "aspirin-synthesis-1897",
+  "branch": "bioscience",
+  "provenanceType": "authoritative",
+  "year": 1897,
+  "yearLabel": "1897–1899",
+  "title": {
+    "zh": "乙酰水杨酸（阿司匹林）合成与环氧合酶靶点结构",
+    "en": "Acetylsalicylic Acid (Aspirin) Synthesis & COX-1 Structure"
+  },
+  "subtitle": {
+    "zh": "从天然柳树皮水杨酸到首个大规模人工合成小分子药物",
+    "en": "From Willow Bark Salicin to the First Mass-Produced Synthetic Drug"
+  },
+  "institution": {
+    "name": "Deutsches Apotheken-Museum / RCSB PDB (1PTH)",
+    "accessionNumber": "BAYER-ASP-1897",
+    "country": "Germany"
+  },
+  "license": "CC BY-SA 3.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Aspirin-Fl%C3%A4schchen.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Aspirin-Fl%C3%A4schchen.jpg/1280px-Aspirin-Fl%C3%A4schchen.jpg",
+    "embedUrl": "https://molstar.org/viewer/?pdb=1pth",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "阿司匹林#1：从柳树皮到水杨酸，阿司匹林的封神前传",
+        "url": "https://www.bilibili.com/video/BV1Mv411T7GP",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Mv411T7GP&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "如果流落荒岛只能带一种药，为什么是阿司匹林？【奇迹植物2】",
+        "url": "https://www.bilibili.com/video/BV1La8z6SE1e",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1La8z6SE1e&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "化学反应",
+      "value": "水杨酸酚羟基与乙酸酐酯化生成乙酰水杨酸（C9H8O4）"
+    },
+    {
+      "label": "靶点结构",
+      "value": "PDB 1PTH：阿司匹林乙酰化失活前列腺素 H2 合酶（COX-1 Ser530）"
+    }
+  ],
+  "summary": {
+    "zh": "1897 年拜耳实验室的费利克斯·霍夫曼与阿瑟·艾兴格林制得高纯度乙酰水杨酸「阿司匹林」，既保留解热镇痛抗炎功效又大幅减轻胃部刺激，开启现代化学制药工业时代。",
+    "en": "In 1897 Bayer chemists Felix Hoffmann and Arthur Eichengrün synthesized pure acetylsalicylic acid (Aspirin), reducing gastric irritation and launching modern synthetic pharmacology."
+  },
+  "lineage": {
+    "follows": [
+      "pasteur-swan-flask"
+    ],
+    "precedes": [
+      "fleming-penicillin-1928"
+    ]
+  },
+  "tags": [
+    "Pharmacology",
+    "Organic Synthesis",
+    "Aspirin",
+    "Structural Biology"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "surgical-pharmacology"
+}

@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "jacquard-feedback-governor",
+  "branch": "industrial",
+  "zone": "robotics-automation",
+  "provenanceType": "authoritative",
+  "year": 1788,
+  "yearLabel": "1788–1868",
+  "title": {
+    "zh": "离心飞球调速器与闭环反馈控制理论",
+    "en": "Centrifugal Flyball Governor & Closed-Loop Feedback Control"
+  },
+  "subtitle": {
+    "zh": "从机械负反馈稳速机构到麦克斯韦《论调速器》自动控制论先声",
+    "en": "Mechanical Negative Feedback Mechanism Analyzed by Maxwell's Control Theory"
+  },
+  "institution": {
+    "name": "Science Museum, London",
+    "accessionNumber": "SMG-GOVERNOR-1788",
+    "country": "UK"
+  },
+  "museumId": "science-museum-london",
+  "license": "CC BY 3.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Boulton_and_Watt_centrifugal_governor-MJ.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Boulton_and_Watt_centrifugal_governor-MJ.jpg",
+    "embedUrl": "https://phet.colorado.edu/sims/html/balancing-act/latest/balancing-act_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【中文字幕】离心调速器 蒸汽机的机械式调速器 基本原理动画解释",
+        "url": "https://www.bilibili.com/video/BV1VQ4y1D7ZV/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1VQ4y1D7ZV&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "【发展史005】萌芽时期-瓦特的蒸汽机与离心式调速器",
+        "url": "https://www.bilibili.com/video/BV1hg411f75k/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1hg411f75k&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "控制范式",
+      "value": "比例负反馈机械闭环（Centrifugal Proportional Feedback）"
+    },
+    {
+      "label": "理论奠基",
+      "value": "1868 年麦克斯韦《论调速器》提出线性微分方程稳定性判据"
+    }
+  ],
+  "summary": {
+    "zh": "博尔顿-瓦特于 1788 年普及的离心飞球调速器无需人工干预即可自动调节蒸汽阀门，1868 年麦克斯韦对其振荡稳定性进行微分方程求解，奠定了现代控制论的数学基石。",
+    "en": "Popularized by Boulton & Watt in 1788, the centrifugal flyball governor regulated engine speed automatically; James Clerk Maxwell's 1868 stability analysis founded mathematical control theory."
+  },
+  "lineage": {
+    "follows": [
+      "watt-steam-engine",
+      "jacquard-loom"
+    ],
+    "precedes": [
+      "unimate-industrial-robot-1961"
+    ]
+  },
+  "tags": [
+    "Control Theory",
+    "Cybernetics",
+    "Feedback",
+    "Automation"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

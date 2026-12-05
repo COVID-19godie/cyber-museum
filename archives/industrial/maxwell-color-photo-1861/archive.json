@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "maxwell-color-photo-1861",
+  "branch": "industrial",
+  "year": 1861,
+  "yearLabel": "1861",
+  "title": {
+    "zh": "麦克斯韦三原色摄影《苏格兰花格缎带》",
+    "en": "Maxwell & Sutton's First Color Photograph (Tartan Ribbon)"
+  },
+  "subtitle": {
+    "zh": "用红绿蓝分色滤光片验证色觉三原色原理的人类首张耐久彩色照片",
+    "en": "World's First Durable Color Photograph Demonstrating RGB Additive Color"
+  },
+  "institution": {
+    "name": "Royal Institution / Cavendish Laboratory / National Museums Scotland",
+    "accessionNumber": "RI-MAXWELL-1861",
+    "country": "UK"
+  },
+  "license": "Public Domain (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Tartan_Ribbon.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Tartan_Ribbon.jpg",
+    "embedUrl": "https://phet.colorado.edu/sims/html/color-vision/latest/color-vision_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "你知道第一张彩色照片是怎么来的？",
+        "url": "https://www.bilibili.com/video/BV1JZ421n7VL",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1JZ421n7VL&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "世界上最早的一些彩色照片 (1848 - 1915)",
+        "url": "https://www.bilibili.com/video/BV11F411h7a6",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV11F411h7a6&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "成像原理",
+      "value": "红・绿・蓝三色液体滤光分色拍摄与叠加投影"
+    },
+    {
+      "label": "拍摄工艺",
+      "value": "火棉胶湿版黑白正片（1861 年 5 月 17 日公开演示）"
+    }
+  ],
+  "summary": {
+    "zh": "1861 年物理学家麦克斯韦与摄影师萨顿合作，通过红绿蓝三色溶液滤镜拍摄同一条苏格兰花格缎带并叠加投影，完成了世界首张耐久彩色照片。",
+    "en": "In 1861 James Clerk Maxwell and Thomas Sutton captured a tartan ribbon through red, green, and blue filters and projected them together to create the first durable color photograph."
+  },
+  "lineage": {
+    "follows": [],
+    "precedes": []
+  },
+  "tags": [
+    "Maxwell",
+    "Color Photography",
+    "RGB",
+    "Optics"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "photography-cinema",
+  "museumId": "science-museum-london",
+  "monthDay": "05-17",
+  "provenanceType": "authoritative"
+}

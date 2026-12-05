@@ -23,7 +23,21 @@
     "officialPage": "https://science.nasa.gov/mission/mars-2020-perseverance/",
     "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Mars%202020%20Perseverance%20Rover/Mars%202020%20Perseverance%20Rover.glb",
     "embedUrl": "https://eyes.nasa.gov/apps/mars2020/",
-    "image": "https://images-assets.nasa.gov/image/PIA22327/PIA22327~small.jpg"
+    "image": "https://images-assets.nasa.gov/image/PIA22327/PIA22327~small.jpg",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "毅力号火星漫游车官方介绍",
+        "url": "https://www.bilibili.com/video/BV1WE411p7dV",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1WE411p7dV&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "【双语】告别机智号火星直升机：三年 72 次飞行",
+        "url": "https://www.bilibili.com/video/BV1Pe411J7v7",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Pe411J7v7&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

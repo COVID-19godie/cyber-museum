@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Cambrian_Trilobites_from_Smithsonian_miscellaneous_collections_(1916)_(14595518799).jpg",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Cambrian_Trilobites_from_Smithsonian_miscellaneous_collections_%281916%29_%2814595518799%29.jpg/1280px-Cambrian_Trilobites_from_Smithsonian_miscellaneous_collections_%281916%29_%2814595518799%29.jpg"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Cambrian_Trilobites_from_Smithsonian_miscellaneous_collections_%281916%29_%2814595518799%29.jpg/1280px-Cambrian_Trilobites_from_Smithsonian_miscellaneous_collections_%281916%29_%2814595518799%29.jpg",
+    "embedUrl": "https://sketchfab.com/models/dcdbf4c83dfa4002a0e1d70d0618b08d/embed",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【鬼谷说】三叶虫：一个平凡家族的不屈与彷徨",
+        "url": "https://www.bilibili.com/video/BV1jb411H7aa",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jb411H7aa&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "【古生物】布尔吉斯生物群",
+        "url": "https://www.bilibili.com/video/BV1QW411y722",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1QW411y722&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

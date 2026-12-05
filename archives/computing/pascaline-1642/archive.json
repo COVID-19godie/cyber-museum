@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Arts_et_Metiers_Pascaline_dsc03869.jpg",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Arts_et_Metiers_Pascaline_dsc03869.jpg/1280px-Arts_et_Metiers_Pascaline_dsc03869.jpg"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Arts_et_Metiers_Pascaline_dsc03869.jpg/1280px-Arts_et_Metiers_Pascaline_dsc03869.jpg",
+    "embedUrl": "https://www.coolcalculators.xyz/calculators/historic/pascaline",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "帕斯卡加法器原理",
+        "url": "https://www.bilibili.com/video/BV1B64y187jf",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1B64y187jf&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "帕斯卡计算器：机械时代的数学助手  科学技术史·近代科学革命，第四十九集",
+        "url": "https://www.bilibili.com/video/BV1Kq1RB1EGi",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Kq1RB1EGi&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

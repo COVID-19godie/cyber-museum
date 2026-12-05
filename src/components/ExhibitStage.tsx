@@ -47,7 +47,8 @@ export function ExhibitStage({
 }: ExhibitStageProps) {
   const [zoom, setZoom] = useState(1);
   const [autoRotate, setAutoRotate] = useState(true);
-  const [activeTab, setActiveTab] = useState<'media' | 'widget' | 'embed'>('media');
+  const [activeTab, setActiveTab] = useState<'media' | 'widget' | 'embed' | 'video'>('media');
+  const [videoIdx, setVideoIdx] = useState(0);
   const [compareId, setCompareId] = useState<string>('');
   const [liked, setLiked] = useState(false);
   const [essayText, setEssayText] = useState<string>(exhibit.essayMarkdown ?? '');
@@ -56,6 +57,7 @@ export function ExhibitStage({
     recordExhibitView(exhibit);
     setLiked(getInterestProfile().likedIds.includes(exhibit.id));
     setActiveTab('media');
+    setVideoIdx(0);
     setZoom(1);
     if (exhibit.mediaLayer === 'native-3d' && exhibit.links.model3d) {
       void ensureModelViewer();
@@ -80,8 +82,69 @@ export function ExhibitStage({
 
   const hasWidget = Boolean(exhibit.WidgetComponent);
   const hasEmbed = Boolean(exhibit.links.embedUrl);
+  const videos = exhibit.links.videos ?? [];
+  const hasVideos = videos.length > 0;
 
   const renderViewport = () => {
+    if (activeTab === 'video' && hasVideos) {
+      const current = videos[videoIdx] ?? videos[0];
+      const playerSrc = current.embedUrl ?? current.url;
+      return (
+        <>
+          <iframe
+            src={playerSrc}
+            title={current.title}
+            style={{ width: '100%', height: '100%', border: 'none' }}
+            allow="fullscreen; autoplay; encrypted-media; picture-in-picture"
+          />
+          <div
+            style={{
+              position: 'absolute',
+              bottom: 14,
+              left: 14,
+              right: 14,
+              display: 'flex',
+              justifyContent: 'space-between',
+              gap: 8,
+              flexWrap: 'wrap',
+              pointerEvents: 'none',
+            }}
+          >
+            <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', pointerEvents: 'auto' }}>
+              {videos.map((v, idx) => (
+                <button
+                  key={v.url}
+                  className="icon-btn"
+                  onClick={() => setVideoIdx(idx)}
+                  style={{
+                    background: idx === videoIdx ? 'var(--accent)' : 'rgba(15,23,42,0.85)',
+                    color: '#fff',
+                    borderColor: idx === videoIdx ? 'var(--accent)' : '#334155',
+                  }}
+                >
+                  {v.platform === 'bilibili' ? 'B站' : 'YouTube'} · {v.title}
+                </button>
+              ))}
+            </div>
+            <a
+              className="icon-btn"
+              href={current.url}
+              target="_blank"
+              rel="noreferrer"
+              style={{
+                background: 'rgba(15,23,42,0.85)',
+                color: '#fff',
+                borderColor: '#334155',
+                pointerEvents: 'auto',
+              }}
+            >
+              <ExternalLink size={13} /> 前往{current.platform === 'bilibili' ? 'B站' : 'YouTube'}观看
+            </a>
+          </div>
+        </>
+      );
+    }
+
     if (activeTab === 'widget' && exhibit.WidgetComponent) {
       const Widget = exhibit.WidgetComponent;
       return (
@@ -221,7 +284,7 @@ export function ExhibitStage({
         </div>
 
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
-          {(hasWidget || hasEmbed) && (
+          {(hasWidget || hasEmbed || hasVideos) && (
             <>
               <button
                 className={`filter-chip ${activeTab === 'media' ? 'active' : ''}`}
@@ -235,6 +298,14 @@ export function ExhibitStage({
                   onClick={() => setActiveTab('embed')}
                 >
                   互动仿真
+                </button>
+              )}
+              {hasVideos && (
+                <button
+                  className={`filter-chip ${activeTab === 'video' ? 'active' : ''}`}
+                  onClick={() => setActiveTab('video')}
+                >
+                  视频讲解{videos.length > 1 ? ` (${videos.length})` : ''}
                 </button>
               )}
               {hasWidget && (

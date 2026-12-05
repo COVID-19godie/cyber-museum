@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg",
+    "embedUrl": "https://millaceedee.github.io/Modernkythera/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【自制熟肉】古希腊黑科技之安提基特拉机械【fern】",
+        "url": "https://www.bilibili.com/video/BV1kSBWY3EB7",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kSBWY3EB7&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "古希腊没天文台遗迹，没天文学著作原本，关我复原跨时代的计算机“安提凯希拉装置”什么事",
+        "url": "https://www.bilibili.com/video/BV1914y1d7j7",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1914y1d7j7&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

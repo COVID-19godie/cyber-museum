@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "pitot-static-airspeed",
+  "branch": "aerospace",
+  "year": 1913,
+  "yearLabel": "1913–1930",
+  "title": {
+    "zh": "皮托管空速表与全静压大气数据系统",
+    "en": "Pitot-Static Tube & Airspeed Altimetry System"
+  },
+  "subtitle": {
+    "zh": "基于伯努利总压与静压差测量飞机指示空速、高度与升降率",
+    "en": "Differential Total-Static Pressure Instrumentation for Airspeed & Altitude"
+  },
+  "institution": {
+    "name": "Smithsonian National Air and Space Museum",
+    "accessionNumber": "NASM-PITOT-AN5816",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (Sketchfab / Wikimedia Commons)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Pitot_tube_(Kollsman_AN5816-2).jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Pitot_tube_%28Kollsman_AN5816-2%29.jpg/1280px-Pitot_tube_%28Kollsman_AN5816-2%29.jpg",
+    "embedUrl": "https://sketchfab.com/models/5c2f1431a65f43eeb5b37acaeea73d08/embed",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "飞机上的空速管",
+        "url": "https://www.bilibili.com/video/BV1jA411G7cm/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jA411G7cm&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "Josh正经学飞行L31：皮托管—静压系统原理",
+        "url": "https://www.bilibili.com/video/BV1npzWBAEyM/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1npzWBAEyM&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "物理定律",
+      "value": "伯努利方程：动压 q = p₀ − p = ½ρv²"
+    },
+    {
+      "label": "驱动仪表",
+      "value": "空速表（ASI）、气压高度表、垂直速度表（VSI）"
+    },
+    {
+      "label": "防护设计",
+      "value": "内置电热除冰丝防止高空过冷水滴冻结堵塞"
+    }
+  ],
+  "summary": {
+    "zh": "由法国工程师亨利·皮托发明测速原理、德国科学家普朗特完善为航空全静压探针，通过同步采集迎风驻点总压与侧面静压，实时解算飞行器空速与气压高度，至今仍是每架飞机不可或缺的“空气感官”。",
+    "en": "Combining Henri Pitot's stagnation probe with Ludwig Prandtl's static ports, the pitot-static system measures dynamic pressure via Bernoulli's principle to drive airspeed, altitude, and vertical-speed instruments."
+  },
+  "lineage": {
+    "follows": [
+      "wright-flyer-1903"
+    ],
+    "precedes": [
+      "bell-x1-supersonic-1947",
+      "fly-by-wire-f8"
+    ]
+  },
+  "tags": [
+    "Avionics",
+    "Pitot-Static",
+    "Fluid Mechanics",
+    "Flight Instruments"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "avionics-flight-systems",
+  "museumId": "smithsonian-nasm",
+  "monthDay": "11-08",
+  "provenanceType": "authoritative"
+}

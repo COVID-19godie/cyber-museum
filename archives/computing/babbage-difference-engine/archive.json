@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co62245/difference-engine-no-1",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Babbage_difference_engine_drawing.gif"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Babbage_difference_engine_drawing.gif",
+    "embedUrl": "https://digisim.io/museum/embed/difference-engine",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "硬核向丨差分机原理及其if线",
+        "url": "https://www.bilibili.com/video/BV1vGNXeVEsG",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1vGNXeVEsG&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "查尔斯·巴贝奇在枯燥的校对中找灵感，头脑风暴后设计差分机！",
+        "url": "https://www.bilibili.com/video/BV1TwE9z4E7R",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1TwE9z4E7R&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

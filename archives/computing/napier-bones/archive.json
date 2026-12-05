@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://www.computerhistory.org/collections/catalog/102641512",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Napier%27s_Bones_circa_1700%2C_Computer_History_Museum.jpg/1280px-Napier%27s_Bones_circa_1700%2C_Computer_History_Museum.jpg"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Napier%27s_Bones_circa_1700%2C_Computer_History_Museum.jpg/1280px-Napier%27s_Bones_circa_1700%2C_Computer_History_Museum.jpg",
+    "embedUrl": "https://www.mathematik.uni-marburg.de/~thormae/lectures/ti1/code/napierbones/napierbones.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【计算史】纳皮尔筹 一款风靡于17世纪的计算工具",
+        "url": "https://www.bilibili.com/video/BV18QssekEUu",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV18QssekEUu&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "对数表发明者的计算器：纳皮尔算筹 Napier's Bones",
+        "url": "https://www.bilibili.com/video/BV1o54y137ZN",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1o54y137ZN&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "harmonic-oscillator-springs",
+  "branch": "industrial",
+  "zone": "robotics-automation",
+  "provenanceType": "authoritative",
+  "year": 1673,
+  "yearLabel": "1673–1830",
+  "title": {
+    "zh": "简谐振子模型与受迫阻尼振动",
+    "en": "Simple Harmonic Oscillator & Damped Dynamics"
+  },
+  "subtitle": {
+    "zh": "贯穿机械隔振、钟摆计时与量子谐振子的通用动力学原型",
+    "en": "Universal Prototype for Mechanical Vibration & Resonance"
+  },
+  "institution": {
+    "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+    "accessionNumber": "PHET-MASSES-AND-SPRINGS",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://phet.colorado.edu/zh_CN/simulations/masses-and-springs",
+    "image": "https://phet.colorado.edu/sims/html/masses-and-springs/latest/masses-and-springs-600.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/masses-and-springs/latest/masses-and-springs_zh_CN.html"
+  },
+  "summary": {
+    "zh": "贯穿机械隔振、钟摆计时与量子谐振子的通用动力学原型。从惠更斯分析等时摆到 19 世纪拉格朗日建立小振动一般理论，质量-弹簧-阻尼系统成为物理学与机械工程中分析一切周期性往复运动的「标准实验室」。",
+    "en": "Universal Prototype for Mechanical Vibration & Resonance. Interactive HTML5 simulation by PhET Boulder."
+  },
+  "tags": [
+    "PhET",
+    "Interactive Simulation",
+    "robotics-automation"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "unimate-industrial-robot-1961",
+  "branch": "industrial",
+  "zone": "robotics-automation",
+  "provenanceType": "authoritative",
+  "year": 1961,
+  "yearLabel": "1961–1978",
+  "title": {
+    "zh": "尤尼梅特与 PUMA 工业机器人手臂",
+    "en": "Unimate & PUMA Industrial Robot Manipulator"
+  },
+  "subtitle": {
+    "zh": "由数字磁鼓记忆与多自由度伺服关节开启的现代无人制造纪元",
+    "en": "Programmable Hydraulic & Electric Multi-DOF Manipulators That Transformed Manufacturing"
+  },
+  "institution": {
+    "name": "National Museum of American History / Computer History Museum",
+    "accessionNumber": "CHM-PUMA-200",
+    "country": "USA"
+  },
+  "museumId": "computer-history-museum",
+  "license": "CC BY 2.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:UNIMATE_PUMA_200_Robot_Arm_(6202074072).jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/UNIMATE_PUMA_200_Robot_Arm_%286202074072%29.jpg",
+    "embedUrl": "https://manthrax.github.io/sbot/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "第一台工业机器人 Unimate Robot | 历史频道纪录片",
+        "url": "https://www.bilibili.com/video/BV1v7411L7XC/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1v7411L7XC&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "原来机械手臂50年前就有? 1968年工业机器人的原型-unimate彩色纪录片",
+        "url": "https://www.bilibili.com/video/BV1bx411V7Mw/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bx411V7Mw&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "原型突破",
+      "value": "1961 年 Unimate #001 通用汽车压铸产线服役（磁鼓示教再现）"
+    },
+    {
+      "label": "关节自由度",
+      "value": "PUMA 系列 6 自由度全电动伺服旋转关节与 VAL 编程语言"
+    }
+  ],
+  "summary": {
+    "zh": "1961 年尤尼梅特（Unimate）#001 在通用汽车工厂搬运炽热压铸件，首次把可编程数字记忆与液压伺服臂结合；随后的 Unimation PUMA 机械臂则确立了六轴电动关节与逆运动学标准。",
+    "en": "Deployed at GM in 1961, Unimate #001 combined digital magnetic drum memory with hydraulic servo actuation, later evolving into the electric 6-DOF Unimation PUMA arm."
+  },
+  "lineage": {
+    "follows": [
+      "jacquard-loom",
+      "jacquard-feedback-governor"
+    ],
+    "precedes": [
+      "boston-dynamics-kinematics"
+    ]
+  },
+  "tags": [
+    "Robotics",
+    "Industrial Arm",
+    "Unimate",
+    "Inverse Kinematics"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

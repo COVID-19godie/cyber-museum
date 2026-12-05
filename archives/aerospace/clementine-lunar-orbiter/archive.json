@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "clementine-lunar-orbiter",
+  "branch": "aerospace",
+  "zone": "deep-space-probes",
+  "provenanceType": "authoritative",
+  "year": 1994,
+  "yearLabel": "1994",
+  "title": {
+    "zh": "克莱门汀号月球探测卫星（Clementine）",
+    "en": "Clementine Lunar Orbiter"
+  },
+  "subtitle": {
+    "zh": "重启阿波罗之后月球探测热潮并首次揭示月球南极艾特肯盆地水冰线索",
+    "en": "Multispectral Lunar Mapping & South Pole-Aitken Discovery"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-CLEMENTINE",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Clementine",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Clementine/Clementine.glb"
+  },
+  "summary": {
+    "zh": "重启阿波罗之后月球探测热潮并首次揭示月球南极艾特肯盆地水冰线索。自 1976 年苏联月球 24 号之后，人类对月球的探测曾沉寂近二十年。1994 年 1 月发射的克莱门汀号以极轻量化的军民融合传感器设计重返月球极地轨道，在两",
+    "en": "Multispectral Lunar Mapping & South Pole-Aitken Discovery. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "deep-space-probes"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

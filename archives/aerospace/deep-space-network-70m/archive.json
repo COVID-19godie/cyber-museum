@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "deep-space-network-70m",
+  "branch": "aerospace",
+  "zone": "deep-space-probes",
+  "provenanceType": "authoritative",
+  "year": 1966,
+  "yearLabel": "1966–至今",
+  "title": {
+    "zh": "NASA 深空网络 70 米巨型抛物面天线",
+    "en": "NASA Deep Space Network 70-Meter Dish"
+  },
+  "subtitle": {
+    "zh": "相隔 120 度经度分布全球、倾听数十亿公里外微弱电波的地球之耳",
+    "en": "Global 70m Parabolic Antennas Listening to Interstellar Probes"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-DEEP-SPACE-NETWORK-70-METER",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Deep%20Space%20Network%2070-meter",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Deep%20Space%20Network%2070-meter/Deep%20Space%20Network%2070-meter.glb"
+  },
+  "summary": {
+    "zh": "相隔 120 度经度分布全球、倾听数十亿公里外微弱电波的地球之耳。为了在地球自转时仍能 24 小时不间断与月球及行星际探测器通信，NASA 于 1958 年起陆续在美国加州戈德斯通、西班牙马德里与澳大利亚堪培拉建成间距约 12",
+    "en": "Global 70m Parabolic Antennas Listening to Interstellar Probes. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "deep-space-probes"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

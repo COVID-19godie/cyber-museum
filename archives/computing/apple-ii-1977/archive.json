@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "apple-ii-1977",
+  "branch": "computing",
+  "year": 1977,
+  "yearLabel": "1977",
+  "title": {
+    "zh": "Apple II 个人计算机",
+    "en": "Apple II Personal Computer"
+  },
+  "subtitle": {
+    "zh": "以彩色图形与开放扩展槽引爆个人计算革命的 1977 三杰之首",
+    "en": "1977 Home Computer Pioneer with Color Graphics and Open Expansion Slots"
+  },
+  "institution": {
+    "name": "Computer History Museum",
+    "accessionNumber": "CHM-APPLE-II-1977",
+    "country": "USA"
+  },
+  "license": "CC BY-SA 4.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Apple_II,_1977,_Computer_History_Museum.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Apple_II%2C_1977%2C_Computer_History_Museum.jpg/1280px-Apple_II%2C_1977%2C_Computer_History_Museum.jpg",
+    "embedUrl": "https://www.scullinsteel.com/apple2/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "苹果王朝的起点——Apple II诞生记 - GeekLogic EP04",
+        "url": "https://www.bilibili.com/video/BV1mF411T7hT",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1mF411T7hT&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "Apple 1977年 第一个广告",
+        "url": "https://www.bilibili.com/video/BV1Ee4y1a7Le",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Ee4y1a7Le&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "处理器与内存",
+      "value": "MOS 6502 @ 1.023 MHz / 4 KB–48 KB DRAM"
+    },
+    {
+      "label": "显示与扩展",
+      "value": "NTSC 彩色图形（280×192）+ 8 条开放扩展插槽"
+    }
+  ],
+  "summary": {
+    "zh": "由史蒂夫·沃兹尼亚克主导设计、1977 年面世的消费级个人计算机，凭借极简电路、彩色电视输出与开放扩展槽彻底将计算机带入家庭与办公室。",
+    "en": "Designed by Steve Wozniak in 1977, bringing affordable color graphics, built-in BASIC, and eight open expansion slots to homes and classrooms."
+  },
+  "lineage": {
+    "follows": [
+      "bell-transistor-1947",
+      "pdp-1-spacewar"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Apple II",
+    "MOS 6502",
+    "Personal Computer",
+    "CHM"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "personal-computing-retro",
+  "museumId": "computer-history-museum",
+  "monthDay": "06-10",
+  "provenanceType": "authoritative"
+}

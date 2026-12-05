@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "tesla-ac-circuit-1888",
+  "branch": "industrial",
+  "zone": "telegraph-wireless",
+  "provenanceType": "authoritative",
+  "year": 1888,
+  "yearLabel": "1888",
+  "title": {
+    "zh": "特斯拉多相交流电与 RLC 交流电路",
+    "en": "Tesla Polyphase AC & RLC Impedance Circuits"
+  },
+  "subtitle": {
+    "zh": "凭借交变电流与变压器升压远距离输电胜出「电流战争」的电网基石",
+    "en": "Alternating Current, Inductive Reactance & Resonance"
+  },
+  "institution": {
+    "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+    "accessionNumber": "PHET-CIRCUIT-CONSTRUCTION-KIT-AC",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://phet.colorado.edu/zh_CN/simulations/circuit-construction-kit-ac",
+    "image": "https://phet.colorado.edu/sims/html/circuit-construction-kit-ac/latest/circuit-construction-kit-ac-600.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/circuit-construction-kit-ac/latest/circuit-construction-kit-ac_zh_CN.html"
+  },
+  "summary": {
+    "zh": "凭借交变电流与变压器升压远距离输电胜出「电流战争」的电网基石。19 世纪 80 年代末爱迪生的直流配电系统受限于低压线损，输电半径不足两公里。尼古拉·特斯拉与乔治·威斯汀豪斯力主采用多相交流电，并在 1893 年芝加哥世博",
+    "en": "Alternating Current, Inductive Reactance & Resonance. Interactive HTML5 simulation by PhET Boulder."
+  },
+  "tags": [
+    "PhET",
+    "Interactive Simulation",
+    "telegraph-wireless"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

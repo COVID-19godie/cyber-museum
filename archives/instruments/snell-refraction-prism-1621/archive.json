@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "snell-refraction-prism-1621",
+  "branch": "instruments",
+  "year": 1621,
+  "yearLabel": "1621 / 1666",
+  "title": {
+    "zh": "斯涅尔折射定律与三棱镜色散实验",
+    "en": "Snell's Law of Refraction & Prism Dispersion"
+  },
+  "subtitle": {
+    "zh": "定量刻画光波跨介质偏折与白光光谱分解的经典几何光学基石",
+    "en": "Quantitative Law of Optical Refraction and Newton's Spectral Dispersion of White Light"
+  },
+  "institution": {
+    "name": "Leiden University / Museo Galileo",
+    "accessionNumber": "LEIDEN-SNELL-OPTICS-1621",
+    "country": "Netherlands / United Kingdom"
+  },
+  "license": "CC0 / CC BY 4.0 (Wikimedia Commons / PhET)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Dispersive_prism.png",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Dispersive_prism.png/1280px-Dispersive_prism.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/bending-light/latest/bending-light_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【高中物理-光学系统课】1.光的反射与折射|妈妈再不担心我不会算折射率了",
+        "url": "https://www.bilibili.com/video/BV12c411W7rA/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV12c411W7rA&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "【光】3.折射定律",
+        "url": "https://www.bilibili.com/video/BV1UN4y1g7ag/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1UN4y1g7ag&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "核心方程",
+      "value": "折射定律 n₁·sin(θ₁) = n₂·sin(θ₂)"
+    },
+    {
+      "label": "关键发现",
+      "value": "1621 年斯涅尔发现正弦比守恒；1666 年牛顿揭示白光色散本质"
+    },
+    {
+      "label": "交互实验",
+      "value": "PhET《光的折射》：调节入射角、介质折射率与三棱镜色散光谱"
+    }
+  ],
+  "summary": {
+    "zh": "1621 年荷兰学者维勒布罗德·斯涅尔发现光在两种介质界面处的入射角与折射角正弦之比为常数；1666 年牛顿借助玻璃三棱镜证实白光由不同折射率的单色光复合而成，共同奠定现代几何光学与光谱学基础。",
+    "en": "Formulated in 1621 by Willebrord Snellius and expanded by Newton's 1666 prism dispersion experiments, the sine law of refraction underpins modern lens design, fiber optics, and spectroscopy."
+  },
+  "lineage": {
+    "follows": [
+      "galileo-telescope"
+    ],
+    "precedes": [
+      "young-double-slit-1801",
+      "beer-lambert-spectrophotometer"
+    ]
+  },
+  "tags": [
+    "Refraction",
+    "Snell's Law",
+    "Prism",
+    "PhET"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "optics-astronomy",
+  "museumId": "museo-galileo",
+  "monthDay": "10-30",
+  "provenanceType": "authoritative"
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:51:45.843Z",
+  "generatedAt": "2026-12-05T13:01:09.561Z",
   "levels": [
     {
       "level": 1,
@@ -37,11 +37,11 @@
     {
       "id": "COVID-19godie",
       "kind": "human",
-      "curationXp": 2765,
+      "curationXp": 10645,
       "ingestXp": 0,
-      "totalXp": 2765,
-      "archivesCount": 53,
-      "essaysCount": 5,
+      "totalXp": 10645,
+      "archivesCount": 152,
+      "essaysCount": 152,
       "widgetsCount": 1,
       "curationsCount": 0,
       "ingestedItemsCount": 0,
@@ -51,9 +51,9 @@
         "深度导览者",
         "交互工匠"
       ],
-      "level": 5,
-      "rankTitle": "副馆长",
-      "nextLevelXp": 3000
+      "level": 6,
+      "rankTitle": "荣誉馆长",
+      "nextLevelXp": null
     },
     {
       "id": "phase-b-ingest-agent",
@@ -134,11 +134,11 @@
     {
       "id": "Caleb0796",
       "kind": "human",
-      "curationXp": 25,
+      "curationXp": 35,
       "ingestXp": 0,
-      "totalXp": 25,
+      "totalXp": 35,
       "archivesCount": 1,
-      "essaysCount": 0,
+      "essaysCount": 1,
       "widgetsCount": 0,
       "curationsCount": 0,
       "ingestedItemsCount": 0,

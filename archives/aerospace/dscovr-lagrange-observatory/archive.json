@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "dscovr-lagrange-observatory",
+  "branch": "aerospace",
+  "zone": "orbital-observatories",
+  "provenanceType": "authoritative",
+  "year": 2015,
+  "yearLabel": "2015–至今",
+  "title": {
+    "zh": "深空气候天文台（DSCOVR）",
+    "en": "Deep Space Climate Observatory (DSCOVR)"
+  },
+  "subtitle": {
+    "zh": "悬停于日地 L1 点全天候凝视向阳面地球并提前一小时预警太阳风暴",
+    "en": "Sun-Earth L1 Space Weather & Full-Disk Earth Observatory"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-DEEP-SPACE-CLIMATE-OBSERVATORY-DSCOVR-TRIANA",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Deep%20Space%20Climate%20Observatory%20(DSCOVR)%20(Triana)",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Deep%20Space%20Climate%20Observatory%20(DSCOVR)%20(Triana)/Deep%20Space%20Climate%20Observatory%20(DSCOVR)%20(Triana).glb"
+  },
+  "summary": {
+    "zh": "悬停于日地 L1 点全天候凝视向阳面地球并提前一小时预警太阳风暴。DSCOVR 最初源于 1998 年提出的「Triana」实时地球影像计划，封存十余年后由 NOAA 与 NASA 重新激活并于 2015 年 2 月由猎鹰九号",
+    "en": "Sun-Earth L1 Space Weather & Full-Disk Earth Observatory. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "orbital-observatories"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

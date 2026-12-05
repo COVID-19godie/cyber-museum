@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Pierre_and_Marie_Curie.jpg",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Pierre_and_Marie_Curie.jpg/1280px-Pierre_and_Marie_Curie.jpg"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Pierre_and_Marie_Curie.jpg/1280px-Pierre_and_Marie_Curie.jpg",
+    "embedUrl": "https://phet.colorado.edu/sims/html/rutherford-scattering/latest/rutherford-scattering_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "居里夫妇与镭元素：放射性物质的悲歌",
+        "url": "https://www.bilibili.com/video/BV1RVnjzgEs8/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1RVnjzgEs8&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "诺奖官方称居里夫人笔记仍具放射性 还将持续1500年",
+        "url": "https://www.bilibili.com/video/BV1ni4y1L7dk/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1ni4y1L7dk&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

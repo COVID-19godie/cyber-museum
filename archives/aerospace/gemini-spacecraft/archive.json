@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "gemini-spacecraft",
+  "branch": "aerospace",
+  "zone": "rocketry-apollo",
+  "provenanceType": "authoritative",
+  "year": 1965,
+  "yearLabel": "1965–1966",
+  "title": {
+    "zh": "双子座双人载人飞船（Gemini）",
+    "en": "Gemini Two-Crew Spacecraft"
+  },
+  "subtitle": {
+    "zh": "阿波罗登月前打通轨道交会对接与太空行走全部关键技术的桥梁飞船",
+    "en": "Bridge to Apollo: Rendezvous, Docking & EVA"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-GEMINI",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Gemini",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Gemini/Gemini.glb"
+  },
+  "summary": {
+    "zh": "阿波罗登月前打通轨道交会对接与太空行走全部关键技术的桥梁飞船。水星计划只能实现单人短时绕地飞行，而阿波罗计划需要复杂的月球轨道交会与漫长深空往返。1965 至 1966 年间，NASA 密集实施了 10 次双子座载人飞行，",
+    "en": "Bridge to Apollo: Rendezvous, Docking & EVA. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "rocketry-apollo"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

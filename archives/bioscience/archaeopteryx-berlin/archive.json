@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Berlin_Archaeopteryx.jpg",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Berlin_Archaeopteryx.jpg/1280px-Berlin_Archaeopteryx.jpg"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Berlin_Archaeopteryx.jpg/1280px-Berlin_Archaeopteryx.jpg",
+    "embedUrl": "https://sketchfab.com/models/9a787372a63240e3a5a4216af15b2c0d/embed",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "鸡是恐龙的直系后裔？始祖鸟是最早的鸟吗？为什么说鸟类起源于恐龙？【恐龙时代】 #鸟翼类前篇",
+        "url": "https://www.bilibili.com/video/BV1WK411L7R3",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1WK411L7R3&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "蜥蜴般的始祖鸟——亿年飞羽引出鸟类进化之谜的答案",
+        "url": "https://www.bilibili.com/video/BV1fS421A7QP",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1fS421A7QP&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

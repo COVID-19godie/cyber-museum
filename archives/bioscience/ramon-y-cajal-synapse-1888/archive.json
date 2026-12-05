@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "ramon-y-cajal-synapse-1888",
+  "branch": "bioscience",
+  "provenanceType": "authoritative",
+  "year": 1888,
+  "yearLabel": "1888–1899",
+  "title": {
+    "zh": "卡哈尔浦肯野神经元染色绘图与神经元学说",
+    "en": "Ramón y Cajal's Purkinje Neuron Drawing & Neuron Doctrine"
+  },
+  "subtitle": {
+    "zh": "高尔基银染法揭示大脑由独立神经元与突触间隙构成",
+    "en": "Golgi Silver Staining Proving Discrete Neurons and Synaptic Connectivity"
+  },
+  "institution": {
+    "name": "Instituto Cajal (CSIC), Madrid / Wikimedia Commons",
+    "accessionNumber": "CAJAL-PURKINJE-1899",
+    "country": "Spain"
+  },
+  "license": "Public Domain (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Cajal_-_a_purkinje_neuron_from_the_human_cerebellum.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/Cajal_-_a_purkinje_neuron_from_the_human_cerebellum.jpg",
+    "embedUrl": "https://sketchfab.com/models/5d10d80150d34fe7b160302d0003092c/embed",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "脑科学史话 | 现代神经科学之父 卡哈尔",
+        "url": "https://www.bilibili.com/video/BV1kG4y1M7YL",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kG4y1M7YL&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "圣地亚哥·拉蒙-卡哈尔（1852-1934），西班牙神经组织学家，被誉为“现代神经科学之父”",
+        "url": "https://www.bilibili.com/video/BV1ti7X6gEMa",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1ti7X6gEMa&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "染色工艺",
+      "value": "改良高尔基重铬酸钾-硝酸银黑反应（Reazione Nera）"
+    },
+    {
+      "label": "核心发现",
+      "value": "独立神经元学说与动态极化定律（树突输入→胞体→轴突输出）"
+    }
+  ],
+  "summary": {
+    "zh": "圣地亚哥·拉蒙-卡哈尔改良高尔基银染法绘制小脑浦肯野细胞，以精密手绘证明神经系统并非连续合胞体，而是由彼此分离的神经元经突触传递信号。",
+    "en": "Santiago Ramón y Cajal refined Golgi's silver stain to draw cerebellar Purkinje cells, proving the brain consists of discrete neurons communicating across synaptic gaps."
+  },
+  "lineage": {
+    "follows": [
+      "hooke-microscope-1665"
+    ],
+    "precedes": [
+      "eeg-hans-berger-1924",
+      "hodgkin-huxley-neuron-1952"
+    ]
+  },
+  "tags": [
+    "Neuroscience",
+    "Histology",
+    "Neuron Doctrine",
+    "Nobel"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "neuroscience-imaging"
+}

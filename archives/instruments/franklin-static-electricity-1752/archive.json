@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "franklin-static-electricity-1752",
+  "branch": "instruments",
+  "zone": "electromagnetism-nuclear",
+  "provenanceType": "authoritative",
+  "year": 1752,
+  "yearLabel": "1747–1752",
+  "title": {
+    "zh": "富兰克林单流质电学与电荷守恒定律",
+    "en": "Franklin's Charge Conservation & Electrostatic Induction"
+  },
+  "subtitle": {
+    "zh": "确立「正负电荷」命名体系并证明摩擦起电本质是电荷转移",
+    "en": "Positive/Negative Charge Convention & Conservation of Charge"
+  },
+  "institution": {
+    "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+    "accessionNumber": "PHET-BALLOONS-AND-STATIC-ELECTRICITY",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://phet.colorado.edu/zh_CN/simulations/balloons-and-static-electricity",
+    "image": "https://phet.colorado.edu/sims/html/balloons-and-static-electricity/latest/balloons-and-static-electricity-600.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/balloons-and-static-electricity/latest/balloons-and-static-electricity_zh_CN.html"
+  },
+  "summary": {
+    "zh": "确立「正负电荷」命名体系并证明摩擦起电本质是电荷转移。18 世纪中期电学界曾争论存在「玻璃电」与「松香电」两种截然不同的电流体。本杰明·富兰克林于 1747 年提出「单流质理论」，认为一切电现象源于单一电流体的过剩",
+    "en": "Positive/Negative Charge Convention & Conservation of Charge. Interactive HTML5 simulation by PhET Boulder."
+  },
+  "tags": [
+    "PhET",
+    "Interactive Simulation",
+    "electromagnetism-nuclear"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

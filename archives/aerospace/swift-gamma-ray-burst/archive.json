@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "swift-gamma-ray-burst",
+  "branch": "aerospace",
+  "zone": "deep-space-probes",
+  "provenanceType": "authoritative",
+  "year": 2004,
+  "yearLabel": "2004–至今",
+  "title": {
+    "zh": "雨燕伽马射线暴快速反应天文台（Swift）",
+    "en": "Neil Gehrels Swift Observatory"
+  },
+  "subtitle": {
+    "zh": "数十秒内自动转向锁定瞬变伽马射线暴的多波段哨兵",
+    "en": "Rapid-Slewing Multi-Wavelength Gamma-Ray Burst Observatory"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-SWIFT",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Swift",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Swift/Swift.glb",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "极轴对准从未如此轻松过！国外天文大神如何评价Zenit Align Mini？",
+        "url": "https://www.bilibili.com/video/BV1jq16zuE5Z",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jq16zuE5Z&autoplay=0"
+      }
+    ]
+  },
+  "summary": {
+    "zh": "数十秒内自动转向锁定瞬变伽马射线暴的多波段哨兵。伽马射线暴（GRB）是宇宙中最剧烈的爆发之一，但许多爆发仅持续数秒至数分钟。2004 年发射的 Swift 天文台专为「抢时间」而生，能够在无需地面指令的情况下",
+    "en": "Rapid-Slewing Multi-Wavelength Gamma-Ray Burst Observatory. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "deep-space-probes"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

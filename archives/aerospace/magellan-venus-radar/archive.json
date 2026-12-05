@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "magellan-venus-radar",
+  "branch": "aerospace",
+  "zone": "deep-space-probes",
+  "provenanceType": "authoritative",
+  "year": 1989,
+  "yearLabel": "1989–1994",
+  "title": {
+    "zh": "麦哲伦号金星雷达测绘探测器（Magellan）",
+    "en": "Magellan Venus Radar Mapper"
+  },
+  "subtitle": {
+    "zh": "穿透浓密硫酸云层绘制 98% 金星表面地形的合成孔径雷达任务",
+    "en": "Synthetic Aperture Radar Mapping of 98% of Venus"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-MAGELLAN",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Magellan",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Magellan/Magellan.glb",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "金星之旅丨NASA STI 麦哲伦金星探测器",
+        "url": "https://www.bilibili.com/video/BV1HT4y1A7iK",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1HT4y1A7iK&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "【军迷热知识】驱逐舰上都有哪些雷达？这些球是干啥用的？（军事基础知识科普）",
+        "url": "https://www.bilibili.com/video/BV1cY411M76k",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cY411M76k&autoplay=0"
+      }
+    ]
+  },
+  "summary": {
+    "zh": "穿透浓密硫酸云层绘制 98% 金星表面地形的合成孔径雷达任务。金星终年被厚重不透明的硫酸云层包裹，光学望远镜无法窥见地表。1989 年发射的麦哲伦号于 1990 年进入极地椭圆轨道，利用航天飞机与旅行者号剩余备件低成本组装",
+    "en": "Synthetic Aperture Radar Mapping of 98% of Venus. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "deep-space-probes"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "spitzer-space-telescope",
+  "branch": "aerospace",
+  "zone": "orbital-observatories",
+  "provenanceType": "authoritative",
+  "year": 2003,
+  "yearLabel": "2003–2020",
+  "title": {
+    "zh": "斯皮策红外空间望远镜（Spitzer）",
+    "en": "Spitzer Space Telescope"
+  },
+  "subtitle": {
+    "zh": "NASA「大型轨道天文台」收官之作与早期红外宇宙透视眼",
+    "en": "Great Observatories Infrared Space Telescope"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-SPITZER-SPACE-TELESCOPE",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Spitzer%20Space%20Telescope",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Spitzer%20Space%20Telescope/Spitzer%20Space%20Telescope.glb"
+  },
+  "summary": {
+    "zh": "NASA「大型轨道天文台」收官之作与早期红外宇宙透视眼。2003 年发射的斯皮策空间望远镜与哈勃、康普顿、钱德拉并称 NASA 四大「大型轨道天文台」。它开创性地采用了日心尾随轨道，仅靠被动辐射散热与少量液氦便将主镜",
+    "en": "Great Observatories Infrared Space Telescope. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "orbital-observatories"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

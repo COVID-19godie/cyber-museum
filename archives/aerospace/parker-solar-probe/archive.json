@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "parker-solar-probe",
+  "branch": "aerospace",
+  "zone": "deep-space-probes",
+  "provenanceType": "authoritative",
+  "year": 2018,
+  "yearLabel": "2018",
+  "title": {
+    "zh": "帕克太阳探测器",
+    "en": "Parker Solar Probe"
+  },
+  "subtitle": {
+    "zh": "人类首个「触摸太阳」穿越日冕层的耐高温探测器",
+    "en": "First Spacecraft to Fly Through the Sun's Corona"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-PARKER-SOLAR-PROBE",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Parker%20Solar%20Probe",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Parker%20Solar%20Probe/Parker%20Solar%20Probe.glb",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "“夸父一号”逐日！这些航天器向着太阳，冲啊！",
+        "url": "https://www.bilibili.com/video/BV1PB4y177LB",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1PB4y177LB&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "两分钟带你了解NASA派克太阳探测器 Parker Solar Probe",
+        "url": "https://www.bilibili.com/video/BV1sx411e7RN",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1sx411e7RN&autoplay=0"
+      }
+    ]
+  },
+  "summary": {
+    "zh": "人类首个「触摸太阳」穿越日冕层的耐高温探测器。2018 年 8 月，NASA 发射了以太阳风理论奠基人尤金·帕克命名的帕克太阳探测器，这也是 NASA 首次以在世科学家命名的深空任务。探测器借助七次金星引力",
+    "en": "First Spacecraft to Fly Through the Sun's Corona. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "deep-space-probes"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

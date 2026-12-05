@@ -21,7 +21,21 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Linotype_machines,_Anthony_Hordern_and_Sons_department_store,_c._1935.jpg",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Linotype_machines%2C_Anthony_Hordern_and_Sons_department_store%2C_c._1935.jpg/1280px-Linotype_machines%2C_Anthony_Hordern_and_Sons_department_store%2C_c._1935.jpg"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Linotype_machines%2C_Anthony_Hordern_and_Sons_department_store%2C_c._1935.jpg/1280px-Linotype_machines%2C_Anthony_Hordern_and_Sons_department_store%2C_c._1935.jpg",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【纪录片】Linotype - The Film 排字机传奇【生肉】",
+        "url": "https://www.bilibili.com/video/BV19s41147eA/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV19s41147eA&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "Graphic Means[纪录片特别收录]冷排版界",
+        "url": "https://www.bilibili.com/video/BV1e4411w7tD/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1e4411w7tD&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

@@ -22,7 +22,21 @@
   "links": {
     "officialPage": "https://science.nasa.gov/mission/apollo/",
     "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Saturn%20V/Saturn%20V.glb",
-    "image": "https://images-assets.nasa.gov/image/as11-37-5445/as11-37-5445~medium.jpg"
+    "image": "https://images-assets.nasa.gov/image/as11-37-5445/as11-37-5445~medium.jpg",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "载人登月原理详解：土星五号火箭与阿波罗飞船 3D 动画",
+        "url": "https://www.bilibili.com/video/BV1nk4y1C76R",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1nk4y1C76R&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "人类太空史上的巅峰之作：土星五号",
+        "url": "https://www.bilibili.com/video/BV1St411n7e2",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1St411n7e2&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

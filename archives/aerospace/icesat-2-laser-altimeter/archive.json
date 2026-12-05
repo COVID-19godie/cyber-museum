@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "icesat-2-laser-altimeter",
+  "branch": "aerospace",
+  "zone": "deep-space-probes",
+  "provenanceType": "authoritative",
+  "year": 2018,
+  "yearLabel": "2018–至今",
+  "title": {
+    "zh": "冰云和陆地高程卫星 2 号（ICESat-2）",
+    "en": "ICESat-2 Photon-Counting Laser Altimeter"
+  },
+  "subtitle": {
+    "zh": "每秒发射 1 万次六束绿光激光脉冲监测全球冰盖消融的精密尺",
+    "en": "Six-Beam Photon-Counting Lidar Monitoring Earth's Cryosphere"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-ICE-CLOUDS-AND-LAND-ELEVATION-SATELLITE-2-ICESAT-2-A",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Ice%2C%20Clouds%2C%20and%20Land%20Elevation%20Satellite-2%20(ICESat-2)%20(A)",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Ice%2C%20Clouds%2C%20and%20Land%20Elevation%20Satellite-2%20(ICESat-2)%20(A)/Ice%2C%20Clouds%2C%20and%20Land%20Elevation%20Satellite-2%20(ICESat-2)%20(A).glb",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "ICESat-2 for Sea Ice（ICEsat-2数据处理）",
+        "url": "https://www.bilibili.com/video/BV1a34y1d7py",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1a34y1d7py&autoplay=0"
+      }
+    ]
+  },
+  "summary": {
+    "zh": "每秒发射 1 万次六束绿光激光脉冲监测全球冰盖消融的精密尺。2018 年 9 月发射的 ICESat-2 运行在 496 公里极地轨道，旨在以毫米级年度变化分辨率精确追踪格陵兰岛与南极冰盖厚度、海冰干舷高度以及全球森林冠",
+    "en": "Six-Beam Photon-Counting Lidar Monitoring Earth's Cryosphere. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "deep-space-probes"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

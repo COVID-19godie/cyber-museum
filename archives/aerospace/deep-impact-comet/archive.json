@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "deep-impact-comet",
+  "branch": "aerospace",
+  "zone": "deep-space-probes",
+  "provenanceType": "authoritative",
+  "year": 2005,
+  "yearLabel": "2005",
+  "title": {
+    "zh": "深度撞击号彗星探测器（Deep Impact）",
+    "en": "Deep Impact Comet Impactor"
+  },
+  "subtitle": {
+    "zh": "以 370 公斤铜质撞击器高速轰击坦普尔 1 号彗核揭示内部结构",
+    "en": "Kinetic Impact Excavation of Comet Tempel 1"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-DEEP-IMPACT",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Deep%20Impact%20(EPOXI)",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Deep%20Impact%20(EPOXI)/Deep%20Impact.glb",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "深度撞击号：NASA为什么要撞一颗彗星？",
+        "url": "https://www.bilibili.com/video/BV19h411B7mY",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV19h411B7mY&autoplay=0"
+      }
+    ]
+  },
+  "summary": {
+    "zh": "以 370 公斤铜质撞击器高速轰击坦普尔 1 号彗核揭示内部结构。为了窥探冰冻彗核壳层之下自太阳系诞生以来从未受过热改造的原始物质，2005 年 1 月发射的深度撞击号采用「飞越母船 + 自主撞击器」双体构型，于同年 7 月 ",
+    "en": "Kinetic Impact Excavation of Comet Tempel 1. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "deep-space-probes"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

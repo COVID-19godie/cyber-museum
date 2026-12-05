@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "mars-global-surveyor",
+  "branch": "aerospace",
+  "zone": "deep-space-probes",
+  "provenanceType": "authoritative",
+  "year": 1996,
+  "yearLabel": "1996–2006",
+  "title": {
+    "zh": "火星全球探勘者号（Mars Global Surveyor）",
+    "en": "Mars Global Surveyor (MGS)"
+  },
+  "subtitle": {
+    "zh": "首次利用激光测高绘制全球火星地形图并发现近代冲沟水蚀痕迹",
+    "en": "Global Laser Altimetry & Geomorphology of Mars"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-MARS-GLOBAL-SURVEYOR",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Mars%20Global%20Surveyor",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Mars%20Global%20Surveyor/Mars%20Global%20Surveyor.glb"
+  },
+  "summary": {
+    "zh": "首次利用激光测高绘制全球火星地形图并发现近代冲沟水蚀痕迹。1996 年发射的火星全球探勘者号是 NASA 在火星观察者号失联后重新启动的「更快、更好、更省」旗舰轨道器。1997 年至 2006 年间，它在近极地太阳同步",
+    "en": "Global Laser Altimetry & Geomorphology of Mars. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "deep-space-probes"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

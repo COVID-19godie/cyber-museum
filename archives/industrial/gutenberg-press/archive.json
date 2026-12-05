@@ -21,7 +21,21 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Gutenberg_press.png",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Gutenberg_press.png/1280px-Gutenberg_press.png"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Gutenberg_press.png/1280px-Gutenberg_press.png",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "影响人类历史进程的人物——约翰·古腾堡",
+        "url": "https://www.bilibili.com/video/BV1s84y1L7fG/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1s84y1L7fG&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "第十七集 古腾堡印刷机出世",
+        "url": "https://www.bilibili.com/video/BV17C4y1x77s/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV17C4y1x77s&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

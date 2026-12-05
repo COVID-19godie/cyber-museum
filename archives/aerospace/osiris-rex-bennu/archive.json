@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "osiris-rex-bennu",
+  "branch": "aerospace",
+  "zone": "deep-space-probes",
+  "provenanceType": "authoritative",
+  "year": 2016,
+  "yearLabel": "2016–2023",
+  "title": {
+    "zh": "冥王号小行星采样探测器（OSIRIS-REx）",
+    "en": "OSIRIS-REx Asteroid Sample Return Mission"
+  },
+  "subtitle": {
+    "zh": "接触即走（TAG）采集碳质小行星贝努样本并成功返回地球",
+    "en": "Touch-and-Go Sample Return from Asteroid Bennu"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-OSIRIS-REX",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Origins%2C%20Spectral%20Interpretation%2C%20Resource%20Identification%2C%20and%20Security%20-%20Regolith%20Explorer%20(OSIRIS-REx)",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Origins%2C%20Spectral%20Interpretation%2C%20Resource%20Identification%2C%20and%20Security%20-%20Regolith%20Explorer%20(OSIRIS-REx)/OSIRIS-REx.glb",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "天问二号探测器于2026年12月5日对小行星2016HO3实施首次采样，成功获取到小行星样品。当天探测器在距离小行星30米高度，通过自主导航与控制完成与小行星…",
+        "url": "https://www.bilibili.com/video/BV12okYzhEQP",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV12okYzhEQP&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "[给虫字幕没有组]OSIRIS-REx小行星探测器往返贝努[中英双语][720P]",
+        "url": "https://www.bilibili.com/video/BV1Ps411e7wQ",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Ps411e7wQ&autoplay=0"
+      }
+    ]
+  },
+  "summary": {
+    "zh": "接触即走（TAG）采集碳质小行星贝努样本并成功返回地球。OSIRIS-REx 于 2016 年发射，历时两年抵达近地碳质小行星「贝努（101955 Bennu）」。2020 年 10 月，探测器在低重力碎石堆表面完成",
+    "en": "Touch-and-Go Sample Return from Asteroid Bennu. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "deep-space-probes"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

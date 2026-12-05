@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "kepler-space-telescope",
+  "branch": "aerospace",
+  "zone": "orbital-observatories",
+  "provenanceType": "authoritative",
+  "year": 2009,
+  "yearLabel": "2009–2018",
+  "title": {
+    "zh": "开普勒空间望远镜（Kepler）",
+    "en": "Kepler Space Telescope"
+  },
+  "subtitle": {
+    "zh": "通过「凌星测光法」发现数千颗系外行星的宇宙人口普查官",
+    "en": "Transit Photometry Exoplanet Hunter"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-KEPLER-A",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Kepler%20(A)",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Kepler%20(A)/Kepler%20(A).glb"
+  },
+  "summary": {
+    "zh": "通过「凌星测光法」发现数千颗系外行星的宇宙人口普查官。2009 年发射的开普勒望远镜被送入尾随地球的日心轨道，以避开地球遮挡与杂散光。在最初四年主任务中，它始终凝视天鹅座与天琴座交界处的一片天区，同时连续监测超过 ",
+    "en": "Transit Photometry Exoplanet Hunter. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "orbital-observatories"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

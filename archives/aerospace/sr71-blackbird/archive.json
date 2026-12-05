@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "sr71-blackbird",
+  "branch": "aerospace",
+  "year": 1964,
+  "yearLabel": "1964",
+  "title": {
+    "zh": "洛克希德 SR-71「黑鸟」三倍音速侦察机",
+    "en": "Lockheed SR-71 Blackbird"
+  },
+  "subtitle": {
+    "zh": "保持吸气式载人飞机 3.3 马赫极速与 25,929 米平飞高度世界纪录的钛合金传奇",
+    "en": "Mach 3.2+ Titanium Reconnaissance Aircraft with Variable-Cycle Turboramjets"
+  },
+  "institution": {
+    "name": "Smithsonian National Air and Space Museum",
+    "accessionNumber": "NASM-SR71-1964",
+    "country": "USA"
+  },
+  "license": "Public Domain / Free Standard (Wikimedia Commons / Sketchfab)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Lockheed_SR-71_Blackbird.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Lockheed_SR-71_Blackbird.jpg/1280px-Lockheed_SR-71_Blackbird.jpg",
+    "embedUrl": "https://sketchfab.com/models/1850c7bb7ac54902bd9868381ff8b652/embed",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【SR-71】冷战奇迹！世界最快侦察机为何悄然退役？SR71黑鸟的前世今生",
+        "url": "https://www.bilibili.com/video/BV1LZ421z7zq/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1LZ421z7zq&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "[Mustard]三马赫传奇！A-12牛车到SR-71黑鸟的前世今生",
+        "url": "https://www.bilibili.com/video/BV12jkHzFEV1/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV12jkHzFEV1&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "巡航极速",
+      "value": "3.2–3.32 马赫（约 3,540 km/h）"
+    },
+    {
+      "label": "动力装置",
+      "value": "2 × 普惠 J58 变循环涡轮冲压喷气发动机"
+    },
+    {
+      "label": "结构材料",
+      "value": "约 85% 钛合金（承受 315°C 气动加热）"
+    }
+  ],
+  "summary": {
+    "zh": "由“臭鼬工厂”凯利·约翰逊团队于 1960 年代研制，SR-71「黑鸟」凭借钛合金波纹蒙皮与可调激波锥 J58 变循环引擎实现 3.2 马赫持续高空巡航，服役生涯发射数千枚防空导弹无一击落，并长期担任 NASA 高速空气动力学试验平台。",
+    "en": "Designed by Kelly Johnson's Skunk Works, the SR-71 Blackbird combined a titanium airframe and variable-geometry J58 turboramjets to cruise at Mach 3.2 and 85,000 feet, remaining undefeated by air defenses."
+  },
+  "lineage": {
+    "follows": [
+      "bell-x1-supersonic-1947"
+    ],
+    "precedes": [
+      "space-shuttle"
+    ]
+  },
+  "tags": [
+    "Supersonic",
+    "SR-71",
+    "Skunk Works",
+    "Aerospace"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "supersonic-reusable",
+  "museumId": "smithsonian-nasm",
+  "monthDay": "12-22",
+  "provenanceType": "authoritative"
+}

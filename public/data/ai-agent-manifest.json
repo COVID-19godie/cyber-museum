@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T11:51:45.912Z",
+  "generatedAt": "2026-12-05T13:01:09.631Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
-  "totalIndexedExhibits": 20896,
+  "totalIndexedExhibits": 20995,
   "totalZones": 28,
   "openClaims": [],
   "topNeededZones": [
@@ -30,9 +30,9 @@
         "zh": "本草图谱、植物标本与博物学",
         "en": "Botany & Natural History"
       },
-      "currentCount": 1605,
+      "currentCount": 1606,
       "targetCount": 4000,
-      "gap": 2395,
+      "gap": 2394,
       "recommendedSources": [
         "Smithsonian NMNH",
         "Kew Gardens",
@@ -47,9 +47,9 @@
         "zh": "行星际与深空探测器",
         "en": "Deep-Space Probes"
       },
-      "currentCount": 398,
+      "currentCount": 417,
       "targetCount": 2500,
-      "gap": 2102,
+      "gap": 2083,
       "recommendedSources": [
         "NASA 3D",
         "NASA Images API",
@@ -63,9 +63,9 @@
         "zh": "蒸汽机车、船舶与土木桥梁",
         "en": "Rail, Maritime & Civil"
       },
-      "currentCount": 522,
+      "currentCount": 526,
       "targetCount": 2500,
-      "gap": 1978,
+      "gap": 1974,
       "recommendedSources": [
         "Science Museum Group UK",
         "Smithsonian NMAH",
@@ -79,9 +79,9 @@
         "zh": "天文测绘与光学仪器",
         "en": "Optics & Astronomy"
       },
-      "currentCount": 571,
+      "currentCount": 579,
       "targetCount": 2500,
-      "gap": 1929,
+      "gap": 1921,
       "recommendedSources": [
         "Science Museum Group UK",
         "Museo Galileo",
@@ -96,9 +96,9 @@
         "zh": "个人微机与图形界面黎明",
         "en": "Personal Computing & GUI"
       },
-      "currentCount": 1100,
+      "currentCount": 1102,
       "targetCount": 3000,
-      "gap": 1900,
+      "gap": 1898,
       "recommendedSources": [
         "CHM",
         "Living Computers",

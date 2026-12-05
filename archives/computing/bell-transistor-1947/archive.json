@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:A_replica_of_the_first_working_transistor_02.jpg",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/A_replica_of_the_first_working_transistor_02.jpg/1280px-A_replica_of_the_first_working_transistor_02.jpg"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/A_replica_of_the_first_working_transistor_02.jpg/1280px-A_replica_of_the_first_working_transistor_02.jpg",
+    "embedUrl": "https://www.falstad.com/circuit/circuitjs.html?startCircuit=npn.txt",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【1953】【历史影像】贝尔实验室如何向世人介绍晶体管",
+        "url": "https://www.bilibili.com/video/BV1xtakeqE4x",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1xtakeqE4x&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "两夺诺贝尔物理学奖，他是晶体管的发明者和超导理论的奠基人",
+        "url": "https://www.bilibili.com/video/BV19qWszqERn",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV19qWszqERn&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

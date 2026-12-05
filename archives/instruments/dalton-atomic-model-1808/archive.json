@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "dalton-atomic-model-1808",
+  "branch": "instruments",
+  "year": 1808,
+  "yearLabel": "1808",
+  "title": {
+    "zh": "道尔顿原子论与元素符号表",
+    "en": "Dalton's Atomic Theory & Chemical Symbols"
+  },
+  "subtitle": {
+    "zh": "将古希腊原子哲学转化为可定量检验的近代化学计量基石",
+    "en": "Transforming Speculative Atomism into Quantitative Chemical Stoichiometry"
+  },
+  "institution": {
+    "name": "Science Museum, London / Wellcome Collection",
+    "accessionNumber": "WELLCOME-M0004592",
+    "country": "United Kingdom"
+  },
+  "license": "CC BY 4.0 (Wellcome / PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Dalton%27s_symbols_of_the_elements._1806_Wellcome_M0004592.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Dalton%27s_symbols_of_the_elements._1806_Wellcome_M0004592.jpg/1280px-Dalton%27s_symbols_of_the_elements._1806_Wellcome_M0004592.jpg",
+    "embedUrl": "https://phet.colorado.edu/sims/html/build-an-atom/latest/build-an-atom_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "道尔顿原子论",
+        "url": "https://www.bilibili.com/video/BV1Ka4y127SW/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Ka4y127SW&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "【天才简史-道尔顿】困扰人类两千年的问题被他轻松解决",
+        "url": "https://www.bilibili.com/video/BV1gC4y1576o/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1gC4y1576o&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "经典著作",
+      "value": "《化学哲学新体系》（1808 年出版，首列相对原子量表）"
+    },
+    {
+      "label": "核心定律",
+      "value": "定比定律、倍比定律与原子质量守恒"
+    },
+    {
+      "label": "交互实验",
+      "value": "PhET《组装一个原子》：自由增减质子、中子与电子"
+    }
+  ],
+  "summary": {
+    "zh": "1808 年约翰·道尔顿在《化学哲学新体系》中系统提出近代原子论，赋予每种化学元素以确定相对原子质量与图形符号，以倍比定律圆满解释化合反应，使化学正式脱离炼金术步入精密定量科学。",
+    "en": "In his 1808 A New System of Chemical Philosophy, John Dalton assigned characteristic relative weights and symbols to chemical atoms, grounding stoichiometry in the law of multiple proportions."
+  },
+  "lineage": {
+    "follows": [
+      "voltaic-pile-1800"
+    ],
+    "precedes": [
+      "planck-blackbody-1900",
+      "vsepr-molecular-geometry"
+    ]
+  },
+  "tags": [
+    "Atomic Theory",
+    "Dalton",
+    "PhET",
+    "Chemistry"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "chemistry-spectroscopy",
+  "museumId": "science-museum-london",
+  "monthDay": "09-06",
+  "provenanceType": "authoritative"
+}

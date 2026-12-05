@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Codex_Madrid_I,_folio_031_recto.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Codex_Madrid_I%2C_folio_031_recto.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Codex_Madrid_I%2C_folio_031_recto.jpg",
+    "embedUrl": "https://javalab.org/en/gear_en/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "达芬奇机械手稿欣赏2",
+        "url": "https://www.bilibili.com/video/BV1pz411e7oa/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1pz411e7oa&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "四位外国专家，复制达芬奇坦克手稿，就因为这一缺点，可惜了...",
+        "url": "https://www.bilibili.com/video/BV1Ff4y1o7SU/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Ff4y1o7SU&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

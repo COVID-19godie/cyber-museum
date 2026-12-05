@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "galileo-projectile-motion-1638",
+  "branch": "instruments",
+  "zone": "optics-astronomy",
+  "provenanceType": "authoritative",
+  "year": 1638,
+  "yearLabel": "1638",
+  "title": {
+    "zh": "伽利略抛体运动与抛物线弹道定律",
+    "en": "Galileo's Projectile Motion & Parabolic Trajectory"
+  },
+  "subtitle": {
+    "zh": "将水平匀速运动与垂直自由落体分解叠加的近代动力学起点",
+    "en": "Superposition of Horizontal Inertia & Vertical Free Fall"
+  },
+  "institution": {
+    "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+    "accessionNumber": "PHET-PROJECTILE-MOTION",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://phet.colorado.edu/zh_CN/simulations/projectile-motion",
+    "image": "https://phet.colorado.edu/sims/html/projectile-motion/latest/projectile-motion-600.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/projectile-motion/latest/projectile-motion_zh_CN.html"
+  },
+  "summary": {
+    "zh": "将水平匀速运动与垂直自由落体分解叠加的近代动力学起点。1638 年伽利略在《关于两门新科学的对话》中，推翻了亚里士多德「强迫运动结束后垂直下落」的传统弹道观，首次从几何上严格证明：忽略空气阻力时，斜抛物体的轨迹是一",
+    "en": "Superposition of Horizontal Inertia & Vertical Free Fall. Interactive HTML5 simulation by PhET Boulder."
+  },
+  "tags": [
+    "PhET",
+    "Interactive Simulation",
+    "optics-astronomy"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

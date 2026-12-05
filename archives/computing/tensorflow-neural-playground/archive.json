@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "tensorflow-neural-playground",
+  "branch": "computing",
+  "provenanceType": "authoritative",
+  "year": 2016,
+  "yearLabel": "2016",
+  "title": {
+    "zh": "TensorFlow 神经网络游乐场（Neural Network Playground）",
+    "en": "TensorFlow Neural Network Playground"
+  },
+  "subtitle": {
+    "zh": "浏览器端实时可调多层感知机与非线性决策边界可视化实验室",
+    "en": "Interactive Browser Laboratory for Backpropagation & Non-Linear Decision Boundaries"
+  },
+  "institution": {
+    "name": "Google Brain / TensorFlow Open Source Project",
+    "accessionNumber": "OSS-TF-PLAYGROUND-2016",
+    "country": "USA"
+  },
+  "license": "Apache-2.0 (GitHub) / CC BY 2.0 (Wikimedia Commons)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Artificial_Neural_Network_with_Chip.png",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Artificial_Neural_Network_with_Chip.png",
+    "embedUrl": "https://playground.tensorflow.org/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "超有趣的神经网络可视化工具Tensorflow-Playground",
+        "url": "https://www.bilibili.com/video/BV15J411u7Ly",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV15J411u7Ly&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "15分钟玩Tensorflow-Playground",
+        "url": "https://www.bilibili.com/video/BV1j54y197Xc",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1j54y197Xc&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "核心算法",
+      "value": "浏览器端纯 TypeScript 反向传播（Backpropagation）与梯度下降"
+    },
+    {
+      "label": "可调超参数",
+      "value": "隐藏层数（0–6）、神经元数、激活函数（ReLU/Tanh/Sigmoid）与 L1/L2 正则"
+    }
+  ],
+  "summary": {
+    "zh": "由 Google 工程师丹尼尔·斯米尔科夫与山姆·卡特于 2016 年开源，无需编写任何代码即可在浏览器中直观搭建多层神经网络，实时观察反向传播如何扭曲特征空间破解螺旋线等非线性难题。",
+    "en": "Created in 2016 by Daniel Smilkov and Shan Carter at Google, this open-source browser lab visualizes backpropagation, hidden-layer representations, and non-linear decision boundaries in real time."
+  },
+  "lineage": {
+    "follows": [
+      "perceptron-rosenblatt-1958",
+      "tcp-ip-arpanet-1974"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Deep Learning",
+    "Backpropagation",
+    "Visualization",
+    "Open Source"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "internet-protocols-ai"
+}

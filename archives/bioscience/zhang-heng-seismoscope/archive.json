@@ -22,7 +22,21 @@
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Zhang_Heng%27s_seismoscope.jpg",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Zhang_Heng%27s_seismoscope.jpg",
-    "embedUrl": "https://seismoscope.allshookup.org/"
+    "embedUrl": "https://seismoscope.allshookup.org/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "地动仪被移出教科书的背后：一场历时50多年的文化保卫战！",
+        "url": "https://www.bilibili.com/video/BV1GDcHeGEKz",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1GDcHeGEKz&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "不如房梁挂肉？是你不懂老祖宗！--我来复原地动仪",
+        "url": "https://www.bilibili.com/video/BV1H6vXBzEKn",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1H6vXBzEKn&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

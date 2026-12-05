@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "falcon-9-reusable-booster",
+  "branch": "aerospace",
+  "year": 2015,
+  "yearLabel": "2015",
+  "title": {
+    "zh": "SpaceX 猎鹰九号可回收一级助推器",
+    "en": "SpaceX Falcon 9 Reusable First-Stage Booster"
+  },
+  "subtitle": {
+    "zh": "人类首次实现轨道级运载火箭一级助推器动力垂直精准着陆与高频复用",
+    "en": "First Orbital-Class Rocket Booster to Achieve Propulsive Vertical Landing & Reuse"
+  },
+  "institution": {
+    "name": "NASA Kennedy Space Center / SpaceX",
+    "accessionNumber": "SPACEX-F9-B1019",
+    "country": "USA"
+  },
+  "license": "Public Domain / CC BY 4.0 (Wikimedia Commons / Sketchfab)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:ORBCOMM-2_First-Stage_Landing_(23271687254).jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/ORBCOMM-2_First-Stage_Landing_%2823271687254%29.jpg/1280px-ORBCOMM-2_First-Stage_Landing_%2823271687254%29.jpg",
+    "embedUrl": "https://sketchfab.com/models/58784d6b55ad47d2985f353459759f06/embed",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "猎鹰火箭的第一级，是怎么返回降落的？强悍的可回收火箭",
+        "url": "https://www.bilibili.com/video/BV1iz4y1k7eM/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1iz4y1k7eM&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "猎鹰9号回收一级视角（含速度高度信息）",
+        "url": "https://www.bilibili.com/video/BV1xE411d7UL/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1xE411d7UL&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "一级动力",
+      "value": "9 × Merlin 1D 液氧煤油发动机（支持多次高空重启）"
+    },
+    {
+      "label": "着陆里程碑",
+      "value": "2015 年 12 月 21 日 B1019 首次陆地着陆（LZ-1）"
+    },
+    {
+      "label": "气动控制",
+      "value": "4 具钛合金网格舵 + 冷氮气姿态推进器 + 碳纤维着陆腿"
+    }
+  ],
+  "summary": {
+    "zh": "2015 年 12 月 21 日，SpaceX 猎鹰九号 B1019 一级助推器在完成卫星入轨分离后，依次实施返航点火、超音速再入减速与「悬停自杀式」精准垂直着陆，终结了轨道运载火箭“一次性抛弃”长达半世纪的历史。",
+    "en": "On December 21, 2015, SpaceX's Falcon 9 booster B1019 achieved the first orbital-class propulsive vertical landing at Cape Canaveral, ushering in rapid rocket reusability."
+  },
+  "lineage": {
+    "follows": [
+      "saturn-v-rocket",
+      "space-shuttle"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Reusable Rocket",
+    "Falcon 9",
+    "Propulsive Landing",
+    "GNC"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "supersonic-reusable",
+  "museumId": "nasa-jpl",
+  "monthDay": "12-21",
+  "provenanceType": "authoritative"
+}

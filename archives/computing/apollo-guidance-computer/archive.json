@@ -22,7 +22,21 @@
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_-_restoration.jpg",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Margaret_Hamilton_-_restoration.jpg/1280px-Margaret_Hamilton_-_restoration.jpg",
-    "embedUrl": "https://svtsim.com/moonjs/agc.html"
+    "embedUrl": "https://svtsim.com/moonjs/agc.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【熟肉】34C3演讲：关于阿波罗导航计算机的一切",
+        "url": "https://www.bilibili.com/video/BV1rgxhzTEFJ",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1rgxhzTEFJ&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "回到1969-模拟阿波罗11登月导航计算机AGC",
+        "url": "https://www.bilibili.com/video/BV1rt411x7Tt",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1rt411x7Tt&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "diesel-engine-1897",
+  "branch": "industrial",
+  "zone": "rail-maritime-transport",
+  "provenanceType": "authoritative",
+  "year": 1897,
+  "yearLabel": "1897",
+  "title": {
+    "zh": "鲁道夫·狄塞尔首台实用压燃式柴油机",
+    "en": "Rudolf Diesel's 1897 Compression-Ignition Engine"
+  },
+  "subtitle": {
+    "zh": "无需火花塞、以高压缩比绝热升温突破热效率极限的动力心脏",
+    "en": "High-Compression Thermal Engine That Revolutionized Maritime & Rail Propulsion"
+  },
+  "institution": {
+    "name": "Deutsches Museum, Munich",
+    "accessionNumber": "DM-DIESEL-1897",
+    "country": "Germany"
+  },
+  "museumId": "deutsches-museum",
+  "license": "CC BY-SA 4.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Station%C3%A4rer_Dieselmotor,_Prototyp_1897,_Deutsches_Museum-L1001401.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Station%C3%A4rer_Dieselmotor%2C_Prototyp_1897%2C_Deutsches_Museum-L1001401.jpg/1280px-Station%C3%A4rer_Dieselmotor%2C_Prototyp_1897%2C_Deutsches_Museum-L1001401.jpg",
+    "embedUrl": "https://phet.colorado.edu/sims/html/gas-properties/latest/gas-properties_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "柴油机之父——鲁道夫·狄赛尔的一生",
+        "url": "https://www.bilibili.com/video/BV19u4y1k7jL/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV19u4y1k7jL&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "汽油发动机和柴油发动机有哪些有趣的区别，为什么柴油发动机不需要火花塞，汽油和柴油混加会发生什么呢",
+        "url": "https://www.bilibili.com/video/BV1mB4y1b7hb/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1mB4y1b7hb&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "实测热效率",
+      "value": "1897 年原型机达 26.2%（同期蒸汽机仅约 10%）"
+    },
+    {
+      "label": "做功冲程",
+      "value": "单缸 400 mm 缸径、600 mm 行程，额定 20 马力"
+    }
+  ],
+  "summary": {
+    "zh": "德国工程师鲁道夫·狄塞尔在奥格斯堡历经四年高压试验，于 1897 年造出首台实用压燃式内燃机，凭借高压缩比将热效率翻倍至 26.2%，成为全球海运货轮与重型内燃机车的绝对主力。",
+    "en": "Tested in Augsburg in 1897, Rudolf Diesel's compression-ignition prototype achieved 26.2% thermal efficiency without spark plugs, becoming the backbone of global shipping and heavy rail."
+  },
+  "lineage": {
+    "follows": [
+      "watt-steam-engine",
+      "stephenson-rocket-1829"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Internal Combustion",
+    "Thermodynamics",
+    "Diesel Engine",
+    "Maritime Propulsion"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

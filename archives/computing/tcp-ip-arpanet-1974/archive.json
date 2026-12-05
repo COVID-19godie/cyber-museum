@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "tcp-ip-arpanet-1974",
+  "branch": "computing",
+  "provenanceType": "authoritative",
+  "year": 1974,
+  "yearLabel": "1969–1974",
+  "title": {
+    "zh": "ARPANET 接口报文处理机（IMP）与 TCP/IP 协议",
+    "en": "ARPANET Interface Message Processor (IMP) & TCP/IP"
+  },
+  "subtitle": {
+    "zh": "分组交换路由器硬件与端到端异构网际互联协议",
+    "en": "Packet-Switched Hardware Router & End-to-End Internetworking Protocol"
+  },
+  "institution": {
+    "name": "BBN Technologies / Computer History Museum / IETF",
+    "accessionNumber": "CHM-ARPANET-IMP-1969",
+    "country": "USA"
+  },
+  "license": "Public Domain (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:1969_ARPANET_BBN_IMP.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/1969_ARPANET_BBN_IMP.jpg",
+    "embedUrl": "https://tcp.overshoot.ai/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【IT科普】互联网的鼻祖-ARPANET",
+        "url": "https://www.bilibili.com/video/BV1crfcBnEez",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1crfcBnEez&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "TCP三次握手动画演示",
+        "url": "https://www.bilibili.com/video/BV1FH3cz7EiG",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1FH3cz7EiG&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "路由器硬件",
+      "value": "Honeywell DDP-516 军用加固小型机（16-bit，12K 磁芯内存）"
+    },
+    {
+      "label": "核心协议演进",
+      "value": "1969 NCP 分组交换 → 1974 Cerf & Kahn 提出 TCP 互联网传输控制协议"
+    }
+  ],
+  "summary": {
+    "zh": "1969 年 BBN 公司研制的接口报文处理机（IMP）首次在 UCLA 与斯坦福间跑通 ARPANET 分组交换；1974 年文顿·瑟夫与鲍勃·卡恩提出 TCP/IP 协议架构，奠定了现代全球互联网的技术底座。",
+    "en": "BBN's 1969 Interface Message Processor inaugurated ARPANET packet switching, and Vint Cerf & Bob Kahn's 1974 TCP specification united heterogeneous networks into the modern Internet."
+  },
+  "lineage": {
+    "follows": [
+      "pdp-1-spacewar"
+    ],
+    "precedes": [
+      "apple-ii-1977",
+      "tensorflow-neural-playground"
+    ]
+  },
+  "tags": [
+    "Internet",
+    "TCP/IP",
+    "ARPANET",
+    "Packet Switching"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "computer-history-museum",
+  "zone": "internet-protocols-ai"
+}

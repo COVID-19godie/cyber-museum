@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "gene-expression-lac-operon",
+  "branch": "bioscience",
+  "year": 1961,
+  "yearLabel": "1961",
+  "title": {
+    "zh": "乳糖操纵子与原核基因表达调控模型",
+    "en": "Lac Operon & Genetic Regulatory Mechanisms"
+  },
+  "subtitle": {
+    "zh": "雅各布与莫诺揭示细胞按需开关基因转录的分子逻辑门",
+    "en": "Jacob & Monod's Molecular Switch for Inducible Gene Transcription"
+  },
+  "institution": {
+    "name": "Institut Pasteur, Paris",
+    "accessionNumber": "IP-OPERON-1961",
+    "country": "France"
+  },
+  "license": "CC BY-SA 3.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Lac_Operon.svg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Lac_Operon.svg/1280px-Lac_Operon.svg.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/gene-expression-essentials/latest/gene-expression-essentials_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "生物化学-28-大肠杆菌乳糖操纵子。",
+        "url": "https://www.bilibili.com/video/BV1Z34y1o7Sc/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Z34y1o7Sc&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "乳糖操纵子（lac operon）",
+        "url": "https://www.bilibili.com/video/BV1aG4y1374p/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1aG4y1374p&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "结构基因",
+      "value": "lacZ (β-半乳糖苷酶)、lacY、lacA"
+    },
+    {
+      "label": "调控元件",
+      "value": "启动子 P、操纵序列 O 与阻遏蛋白 LacI"
+    },
+    {
+      "label": "核心机制",
+      "value": "别乳糖诱导负调控解除与 cAMP-CAP 正激活"
+    }
+  ],
+  "summary": {
+    "zh": "1961年弗朗索瓦·雅各布与雅克·莫诺通过大肠杆菌酶诱导实验提出操纵子模型，首次阐明阻遏蛋白与信使 RNA 如何协同控制基因转录的开启与关闭。",
+    "en": "In 1961 François Jacob and Jacques Monod proposed the operon model in E. coli, revealing how repressor proteins and mRNA dynamically switch transcription on and off."
+  },
+  "lineage": {
+    "follows": [
+      "franklin-dna-photo51"
+    ],
+    "precedes": [
+      "mri-scanner-1977"
+    ]
+  },
+  "tags": [
+    "Molecular Biology",
+    "Gene Regulation",
+    "Genetics",
+    "Nobel"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "medical-genetics",
+  "museumId": "musee-arts-metiers",
+  "monthDay": "06-01",
+  "provenanceType": "authoritative"
+}

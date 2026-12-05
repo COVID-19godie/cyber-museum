@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "skylab-space-station",
+  "branch": "aerospace",
+  "zone": "rocketry-apollo",
+  "provenanceType": "authoritative",
+  "year": 1973,
+  "yearLabel": "1973–1979",
+  "title": {
+    "zh": "天空实验室空间站（Skylab）",
+    "en": "Skylab Space Station"
+  },
+  "subtitle": {
+    "zh": "由土星五号火箭末级改造而成的美国首座轨道空间站",
+    "en": "First United States Space Station"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-SKYLAB",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Skylab",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Skylab/Skylab.glb"
+  },
+  "summary": {
+    "zh": "由土星五号火箭末级改造而成的美国首座轨道空间站。1973 年 5 月，NASA 将最后一枚两级版土星五号火箭送入近地轨道，载荷正是由原定用于登月的 S-IVB 液氢燃料箱直接改装而成的「天空实验室」空间站。尽",
+    "en": "First United States Space Station. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "rocketry-apollo"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

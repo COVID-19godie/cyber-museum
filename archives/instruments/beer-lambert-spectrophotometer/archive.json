@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "beer-lambert-spectrophotometer",
+  "branch": "instruments",
+  "year": 1852,
+  "yearLabel": "1852 / 1941",
+  "title": {
+    "zh": "比尔-朗伯定律与紫外-可见分光光度计",
+    "en": "Beer–Lambert Law & UV-Vis Spectrophotometer"
+  },
+  "subtitle": {
+    "zh": "通过单色光吸光度与溶液浓度的线性关系实现无损精准定量分析",
+    "en": "Quantitative Optical Absorbance Spectroscopy Linking Light Attenuation to Concentration"
+  },
+  "institution": {
+    "name": "Science History Institute / Deutsches Museum",
+    "accessionNumber": "SHI-BECKMAN-DU-2004",
+    "country": "USA"
+  },
+  "license": "CC BY-SA 3.0 / Public Domain (Science History Institute / PhET)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:James_Feeman_using_Beckman_DU_spectrophotometer_2004.012.021.tif",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/James_Feeman_using_Beckman_DU_spectrophotometer_2004.012.021.tif/lossless-page1-1280px-James_Feeman_using_Beckman_DU_spectrophotometer_2004.012.021.tif.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/beers-law-lab/latest/beers-law-lab_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【仪器分析】紫外-可见分光光度法（朗伯-比尔定律）",
+        "url": "https://www.bilibili.com/video/BV12o4y1v7dc/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV12o4y1v7dc&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "紫外可见分光光度计的朗伯比尔定律",
+        "url": "https://www.bilibili.com/video/BV1Cs4y1379m/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Cs4y1379m&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "核心方程",
+      "value": "吸光度 A = lg(I₀/I) = ε·b·c"
+    },
+    {
+      "label": "里程碑仪器",
+      "value": "1941 年 Beckman DU 石英棱镜紫外-可见分光光度计"
+    },
+    {
+      "label": "交互实验",
+      "value": "PhET《比尔定律实验室》：调节波长、比色皿宽度与溶质浓度"
+    }
+  ],
+  "summary": {
+    "zh": "整合布格、朗伯的光程衰减律与奥古斯特·比尔的浓度吸收律，并经 1941 年贝克曼 DU 型分光光度计工程化，使化学家仅凭一束单色光穿过比色皿的透光衰减，即可秒级测出微量物质浓度。",
+    "en": "Uniting Bouguer–Lambert path attenuation with August Beer's concentration law, and mechanized by the 1941 Beckman DU spectrophotometer, absorbance spectroscopy turned light into a precision chemical ruler."
+  },
+  "lineage": {
+    "follows": [
+      "einstein-photoelectric-1905"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Spectroscopy",
+    "Beer-Lambert Law",
+    "Spectrophotometer",
+    "PhET"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "chemistry-spectroscopy",
+  "museumId": "deutsches-museum",
+  "monthDay": "07-01",
+  "provenanceType": "authoritative"
+}

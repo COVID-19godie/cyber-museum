@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "darwin-natural-selection-1859",
+  "branch": "bioscience",
+  "year": 1859,
+  "yearLabel": "1859",
+  "title": {
+    "zh": "达尔文《物种起源》与自然选择演化论",
+    "en": "Darwin's On the Origin of Species (1859)"
+  },
+  "subtitle": {
+    "zh": "奠定现代生命科学统一框架的自然选择与共同祖先学说",
+    "en": "First Edition Monograph Establishing Evolution by Natural Selection"
+  },
+  "institution": {
+    "name": "Natural History Museum, London",
+    "accessionNumber": "NHM-DARWIN-1859",
+    "country": "UK"
+  },
+  "license": "Public Domain (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Origin_of_Species_1859_title_page.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Origin_of_Species_1859_title_page.jpg/1280px-Origin_of_Species_1859_title_page.jpg",
+    "embedUrl": "https://phet.colorado.edu/sims/html/natural-selection/latest/natural-selection_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "《物种起源》：跨越三个世纪的科普巨著",
+        "url": "https://www.bilibili.com/video/BV1Te4y1D71E/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Te4y1D71E&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "第1期 周忠和院士导读《物种起源》“适者生存”是错误的进化论观点",
+        "url": "https://www.bilibili.com/video/BV1adNNeBEGz/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1adNNeBEGz&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "初版信息",
+      "value": "1859 年 11 月 24 日，伦敦约翰·默里出版社"
+    },
+    {
+      "label": "核心机制",
+      "value": "可遗传变异、生存竞争与自然选择"
+    },
+    {
+      "label": "实证基础",
+      "value": "小猎犬号环球考察标本与人工选育记录"
+    }
+  ],
+  "summary": {
+    "zh": "1859年查尔斯·达尔文出版《物种起源》，结合环球航行标本与人工育种证据，提出一切生物源自共同祖先并通过微小可遗传变异在自然选择下逐步演化。",
+    "en": "Published in 1859, Charles Darwin's On the Origin of Species synthesized Beagle voyage specimens and breeding evidence to establish common descent via natural selection."
+  },
+  "lineage": {
+    "follows": [
+      "hooke-microscope-1665"
+    ],
+    "precedes": [
+      "archaeopteryx-berlin",
+      "franklin-dna-photo51"
+    ]
+  },
+  "tags": [
+    "Evolution",
+    "Natural History",
+    "Darwin",
+    "Natural Selection"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "botany-natural-history",
+  "museumId": "science-museum-london",
+  "monthDay": "11-24",
+  "provenanceType": "authoritative"
+}

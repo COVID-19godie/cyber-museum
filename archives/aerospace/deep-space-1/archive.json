@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "deep-space-1",
+  "branch": "aerospace",
+  "zone": "deep-space-probes",
+  "provenanceType": "authoritative",
+  "year": 1998,
+  "yearLabel": "1998–2001",
+  "title": {
+    "zh": "深空一号技术验证探测器（Deep Space 1）",
+    "en": "Deep Space 1 Ion Propulsion Demonstrator"
+  },
+  "subtitle": {
+    "zh": "首次在深空任务中实用化氙离子电推进与星上自主 AI 导航",
+    "en": "First Deep-Space Ion Engine & Autonomous Navigation Testbed"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-DEEP-SPACE-1",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Deep%20Space%201",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Deep%20Space%201/Deep%20Space%201.glb"
+  },
+  "summary": {
+    "zh": "首次在深空任务中实用化氙离子电推进与星上自主 AI 导航。1998 年 10 月发射的深空一号是 NASA「新千年计划」的首个技术验证平台，一口气搭载了 12 项未经深空飞行检验的前沿高风险技术。在圆满完成技术考核后，",
+    "en": "First Deep-Space Ion Engine & Autonomous Navigation Testbed. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "deep-space-probes"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

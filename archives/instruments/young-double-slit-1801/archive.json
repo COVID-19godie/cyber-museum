@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "young-double-slit-1801",
+  "branch": "instruments",
+  "year": 1801,
+  "yearLabel": "1801 / 1807",
+  "title": {
+    "zh": "托马斯·杨双缝干涉与波动光学革命",
+    "en": "Thomas Young's Double-Slit Interference Experiment"
+  },
+  "subtitle": {
+    "zh": "以相干明暗条纹推翻微粒说垄断、确立光波动本质的里程碑实验",
+    "en": "Landmark Interference Experiment Establishing the Wave Nature of Light"
+  },
+  "institution": {
+    "name": "Royal Institution / Science Museum, London",
+    "accessionNumber": "RI-YOUNG-1807-PL30",
+    "country": "United Kingdom"
+  },
+  "license": "Public Domain / CC BY 4.0 (Wikimedia Commons / PhET)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Young-Thomas-Lectures1807-Plate_XXX-fig442-dbl_slit.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Young-Thomas-Lectures1807-Plate_XXX-fig442-dbl_slit.jpg",
+    "embedUrl": "https://phet.colorado.edu/sims/html/wave-on-a-string/latest/wave-on-a-string_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "恐怖程度不断升级！最完整的双缝干涉实验演变史",
+        "url": "https://www.bilibili.com/video/BV1dK4y1U7VH/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dK4y1U7VH&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "【天才简史-托马斯杨】最后一个什么都知道的人——托马斯杨！",
+        "url": "https://www.bilibili.com/video/BV1T54y1V7Qx/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1T54y1V7Qx&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "核心公式",
+      "value": "亮纹光程差 Δr = k·λ；条纹间距 Δx = L·λ / d"
+    },
+    {
+      "label": "历史文献",
+      "value": "1801 年皇家学会贝克讲座与 1807 年《自然哲学讲义》图版 XXX"
+    },
+    {
+      "label": "交互实验",
+      "value": "PhET《弦上的波》：演示振幅、频率、波长与驻波叠加干涉机制"
+    }
+  ],
+  "summary": {
+    "zh": "1801 年英国通才托马斯·杨在暗室中利用细窄纸片分割单束阳光，在屏上观察到明暗相间的干涉条纹，首次令人信服地证明光具有波动性并测算出可见光波长范围。",
+    "en": "In 1801 polymath Thomas Young split a narrow sunbeam with a thin card to produce alternating bright and dark interference fringes, proving light's wave nature and measuring optical wavelengths."
+  },
+  "lineage": {
+    "follows": [
+      "snell-refraction-prism-1621"
+    ],
+    "precedes": [
+      "einstein-photoelectric-1905"
+    ]
+  },
+  "tags": [
+    "Interference",
+    "Wave Optics",
+    "Thomas Young",
+    "PhET"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "optics-astronomy",
+  "museumId": "science-museum-london",
+  "monthDay": "11-24",
+  "provenanceType": "authoritative"
+}

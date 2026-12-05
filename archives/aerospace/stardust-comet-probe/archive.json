@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "stardust-comet-probe",
+  "branch": "aerospace",
+  "zone": "deep-space-probes",
+  "provenanceType": "authoritative",
+  "year": 1999,
+  "yearLabel": "1999–2006",
+  "title": {
+    "zh": "星尘号彗星尘埃采样探测器（Stardust）",
+    "en": "Stardust Comet Sample Return"
+  },
+  "subtitle": {
+    "zh": "利用超轻二氧化硅气凝胶捕获维尔德 2 号彗星尘埃",
+    "en": "Aerogel Capture of Cometary Dust from Wild 2"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-STARDUST",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Stardust",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Stardust/Stardust.glb",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "星尘号：人类首个带回彗星尘埃的探测器，揭秘太阳系诞生前的宇宙",
+        "url": "https://www.bilibili.com/video/BV1aB4y1K7b2",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1aB4y1K7b2&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "【实录】1997海尔波普彗星",
+        "url": "https://www.bilibili.com/video/BV1ZJ411m78T",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1ZJ411m78T&autoplay=0"
+      }
+    ]
+  },
+  "summary": {
+    "zh": "利用超轻二氧化硅气凝胶捕获维尔德 2 号彗星尘埃。星尘号于 1999 年发射，目标是在不摧毁高速粒子结构的前提下，采集彗星彗发中的原始尘埃并送回地球。2004 年 1 月它以 6.1 km/s 的相对速度穿越维",
+    "en": "Aerogel Capture of Cometary Dust from Wild 2. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "deep-space-probes"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

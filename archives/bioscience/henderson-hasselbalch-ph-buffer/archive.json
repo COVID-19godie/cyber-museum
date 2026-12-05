@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "henderson-hasselbalch-ph-buffer",
+  "branch": "bioscience",
+  "zone": "surgical-pharmacology",
+  "provenanceType": "authoritative",
+  "year": 1908,
+  "yearLabel": "1908–1917",
+  "title": {
+    "zh": "血液酸碱缓冲与亨德森-哈塞尔巴尔赫方程",
+    "en": "Physiological pH Scale & Blood Buffer Equilibrium"
+  },
+  "subtitle": {
+    "zh": "阐明人体血液如何通过碳酸氢盐缓冲对将 pH 精准锁定在 7.35–7.45",
+    "en": "Logarithmic pH Scale & Physiological Acid-Base Homeostasis"
+  },
+  "institution": {
+    "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+    "accessionNumber": "PHET-PH-SCALE",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://phet.colorado.edu/zh_CN/simulations/ph-scale",
+    "image": "https://phet.colorado.edu/sims/html/ph-scale/latest/ph-scale-600.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/ph-scale/latest/ph-scale_zh_CN.html"
+  },
+  "summary": {
+    "zh": "阐明人体血液如何通过碳酸氢盐缓冲对将 pH 精准锁定在 7.35–7.45。1908 年哈佛生理学家劳伦斯·亨德森推导出描述血液碳酸缓冲平衡的关系式，1917 年卡尔·哈塞尔巴尔赫将其改写为采用对数 pH 标度的经典形式，首次将化学酸碱",
+    "en": "Logarithmic pH Scale & Physiological Acid-Base Homeostasis. Interactive HTML5 simulation by PhET Boulder."
+  },
+  "tags": [
+    "PhET",
+    "Interactive Simulation",
+    "surgical-pharmacology"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

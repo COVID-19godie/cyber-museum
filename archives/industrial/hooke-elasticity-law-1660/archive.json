@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "hooke-elasticity-law-1660",
+  "branch": "industrial",
+  "zone": "materials-metallurgy",
+  "provenanceType": "authoritative",
+  "year": 1660,
+  "yearLabel": "1660 / 1676",
+  "title": {
+    "zh": "胡克弹性定律与机械弹簧储能",
+    "en": "Hooke's Law of Elasticity & Spring Mechanics"
+  },
+  "subtitle": {
+    "zh": "「力与伸长量成正比」——材料力学与机械钟表游丝的奠基法则",
+    "en": "Linear Proportionality Between Restoring Force & Displacement"
+  },
+  "institution": {
+    "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+    "accessionNumber": "PHET-HOOKES-LAW",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://phet.colorado.edu/zh_CN/simulations/hookes-law",
+    "image": "https://phet.colorado.edu/sims/html/hookes-law/latest/hookes-law-600.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/hookes-law/latest/hookes-law_zh_CN.html"
+  },
+  "summary": {
+    "zh": "「力与伸长量成正比」——材料力学与机械钟表游丝的奠基法则。1660 年罗伯特·胡克在研究怀表平衡游丝的等时性时发现了弹性形变规律；为了防止他人抢先发表，他先用拉丁文回文密码“ceiiinosssttuv”记录，直到 1",
+    "en": "Linear Proportionality Between Restoring Force & Displacement. Interactive HTML5 simulation by PhET Boulder."
+  },
+  "tags": [
+    "PhET",
+    "Interactive Simulation",
+    "materials-metallurgy"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

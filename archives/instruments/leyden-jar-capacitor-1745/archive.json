@@ -1,0 +1,49 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "leyden-jar-capacitor-1745",
+  "branch": "instruments",
+  "zone": "electromagnetism-nuclear",
+  "provenanceType": "authoritative",
+  "year": 1745,
+  "yearLabel": "1745",
+  "title": {
+    "zh": "莱顿瓶与平行板电容器储能原理",
+    "en": "Leyden Jar & Parallel-Plate Capacitor Energy Storage"
+  },
+  "subtitle": {
+    "zh": "人类史上首个可控存储电荷与静电势能的原始电容装置",
+    "en": "First Man-Made Device for Storing Electrostatic Charge"
+  },
+  "institution": {
+    "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+    "accessionNumber": "PHET-CAPACITOR-LAB-BASICS",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://phet.colorado.edu/zh_CN/simulations/capacitor-lab-basics",
+    "image": "https://phet.colorado.edu/sims/html/capacitor-lab-basics/latest/capacitor-lab-basics-600.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/capacitor-lab-basics/latest/capacitor-lab-basics_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "电容怎么放电，三个方法",
+        "url": "https://www.bilibili.com/video/BV1KcvAeYEjS",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1KcvAeYEjS&autoplay=0"
+      }
+    ]
+  },
+  "summary": {
+    "zh": "人类史上首个可控存储电荷与静电势能的原始电容装置。1745 年，德国学者克莱斯特与荷兰莱顿大学教授穆申布鲁克各自独立发现：用玻璃瓶内外贴附金属箔（或盛水插铜棒）可以「装住」摩擦起电机产生的电荷，并释放出令人震撼",
+    "en": "First Man-Made Device for Storing Electrostatic Charge. Interactive HTML5 simulation by PhET Boulder."
+  },
+  "tags": [
+    "PhET",
+    "Interactive Simulation",
+    "electromagnetism-nuclear"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

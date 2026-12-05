@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "graham-diffusion-osmosis-1849",
+  "branch": "bioscience",
+  "zone": "medical-genetics",
+  "museumId": "science-museum-london",
+  "provenanceType": "authoritative",
+  "year": 1849,
+  "yearLabel": "1849",
+  "title": {
+    "zh": "格雷厄姆气体扩散与胶体渗透定律",
+    "en": "Graham's Law of Diffusion, Dialysis & Osmosis"
+  },
+  "subtitle": {
+    "zh": "以分子质量反比律揭示气体扩散、半透膜透析与生命渗透平衡",
+    "en": "Quantitative Diffusion Law Bridging Gas Kinetics, Dialysis & Cellular Osmosis"
+  },
+  "institution": {
+    "name": "University College London / Royal Society of London",
+    "accessionNumber": "UCL-GRAHAM-1849",
+    "country": "UK"
+  },
+  "license": "CC BY 4.0 (Wikimedia Commons / PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Thomas_Graham_(chemist)_c1845.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Thomas_Graham_%28chemist%29_c1845.jpg",
+    "embedUrl": "https://phet.colorado.edu/sims/html/diffusion/latest/diffusion_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "扩散、渗透、透析",
+        "url": "https://www.bilibili.com/video/BV1aa4y1Z7Tz/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1aa4y1Z7Tz&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "《无机化学》--1.1.3-1.1.4 气体的扩散、速率、能量",
+        "url": "https://www.bilibili.com/video/BV1U42wBvEZx/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1U42wBvEZx&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "核心公式",
+      "value": "扩散速率比 r₁ / r₂ = √(M₂ / M₁)（同温同压下与摩尔质量平方根成反比）"
+    },
+    {
+      "label": "关键发现",
+      "value": "晶体物质与胶体物质分离（透析法 Dialysis）与半透膜渗透机制"
+    }
+  ],
+  "summary": {
+    "zh": "苏格兰化学家托马斯·格雷厄姆于 1829 至 1849 年系统测定气体与溶液扩散速率，确立格雷厄姆扩散定律并首创「胶体」与「透析」概念，为细胞跨膜运输与人工肾血液透析奠定物理化学基础。",
+    "en": "Between 1829 and 1849 Thomas Graham quantified gaseous and liquid diffusion rates, formulating Graham's law and founding colloid chemistry and dialysis—cornerstones of cellular transport and hemodialysis."
+  },
+  "lineage": {
+    "follows": [
+      "dalton-atomic-model-1808"
+    ],
+    "precedes": [
+      "pasteur-swan-flask"
+    ]
+  },
+  "tags": [
+    "Diffusion",
+    "Osmosis",
+    "Dialysis",
+    "Physical Chemistry",
+    "PhET"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

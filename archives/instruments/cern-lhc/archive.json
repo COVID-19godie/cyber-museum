@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://home.cern/science/accelerators/large-hadron-collider",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Views_of_the_LHC_tunnel_sector_3-4%2C_tirage_2.jpg/1280px-Views_of_the_LHC_tunnel_sector_3-4%2C_tirage_2.jpg"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Views_of_the_LHC_tunnel_sector_3-4%2C_tirage_2.jpg/1280px-Views_of_the_LHC_tunnel_sector_3-4%2C_tirage_2.jpg",
+    "embedUrl": "https://panoramas-outreach.cern.ch/index.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【CERN】LHC：从氢气到模拟宇宙开端",
+        "url": "https://www.bilibili.com/video/BV14Y4y1V7j4/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV14Y4y1V7j4&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "【Minutephysics】双语·希格斯玻色子 The Higgs Boson Explained",
+        "url": "https://www.bilibili.com/video/BV174411C7fC/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV174411C7fC&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

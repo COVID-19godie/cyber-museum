@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "tyndall-greenhouse-effect-1859",
+  "branch": "instruments",
+  "zone": "chemistry-spectroscopy",
+  "provenanceType": "authoritative",
+  "year": 1859,
+  "yearLabel": "1859",
+  "title": {
+    "zh": "廷德尔气体红外吸收与地球温室效应实验",
+    "en": "Tyndall's Infrared Absorption & Atmospheric Greenhouse Effect"
+  },
+  "subtitle": {
+    "zh": "首次用实验证明水蒸气与二氧化碳选择性吸收长波热辐射",
+    "en": "Experimental Discovery of Radiative Trapping by Trace Gases"
+  },
+  "institution": {
+    "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+    "accessionNumber": "PHET-GREENHOUSE-EFFECT",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://phet.colorado.edu/zh_CN/simulations/greenhouse-effect",
+    "image": "https://phet.colorado.edu/sims/html/greenhouse-effect/latest/greenhouse-effect-600.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/greenhouse-effect/latest/greenhouse-effect_zh_CN.html"
+  },
+  "summary": {
+    "zh": "首次用实验证明水蒸气与二氧化碳选择性吸收长波热辐射。1824 年傅里叶已推测地球大气如同温室玻璃般保温；1856 年尤妮斯·富特测出二氧化碳在阳光下升温更快；1859 年约翰·廷德尔在伦敦皇家研究所搭建精密长管分",
+    "en": "Experimental Discovery of Radiative Trapping by Trace Gases. Interactive HTML5 simulation by PhET Boulder."
+  },
+  "tags": [
+    "PhET",
+    "Interactive Simulation",
+    "chemistry-spectroscopy"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

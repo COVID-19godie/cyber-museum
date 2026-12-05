@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "bell-x1-supersonic-1947",
+  "branch": "aerospace",
+  "year": 1947,
+  "yearLabel": "1947",
+  "title": {
+    "zh": "贝尔 X-1 超音速试验机",
+    "en": "Bell X-1 Supersonic Research Aircraft"
+  },
+  "subtitle": {
+    "zh": "人类历史上首次在平飞状态下突破音障的火箭动力试验机",
+    "en": "First Crewed Aircraft to Exceed the Speed of Sound in Level Flight"
+  },
+  "institution": {
+    "name": "Smithsonian National Air and Space Museum",
+    "accessionNumber": "NASM-BELL-X1-1947",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (Sketchfab / Wikimedia Commons)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Bell_X-1_%22Glamorous_Glennis%22_(10437035424).jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Bell_X-1_%22Glamorous_Glennis%22_%2810437035424%29.jpg/1280px-Bell_X-1_%22Glamorous_Glennis%22_%2810437035424%29.jpg",
+    "embedUrl": "https://sketchfab.com/models/64bb42f3c35b48c3a051cc02573c7794/embed",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "贝尔X-1“迷人的格伦妮丝号”！首架超音速飞机靠什么突破音障",
+        "url": "https://www.bilibili.com/video/BV1p5to6MEqc/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1p5to6MEqc&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "贝尔x-1：世界上最早突破音障的超音速试验飞机",
+        "url": "https://www.bilibili.com/video/BV1d64y1m7Ex/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1d64y1m7Ex&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "最高速度",
+      "value": "1.06 马赫（约 1,127 km/h，13,100 m 高空）"
+    },
+    {
+      "label": "推进系统",
+      "value": "Reaction Motors XLR11 四室液氧酒精火箭发动机"
+    },
+    {
+      "label": "破障日期",
+      "value": "1947 年 10 月 14 日（试飞员查克·耶格尔）"
+    }
+  ],
+  "summary": {
+    "zh": "1947 年 10 月 14 日，试飞员查克·耶格尔驾驶橙色涂装的贝尔 X-1「迷人的格伦妮丝号」从 B-29 轰炸机腹下投放升空，凭借 .50 口径子弹仿生机身与全动水平尾翼，在平飞中达到 1.06 马赫，首次打破“音障”神话。",
+    "en": "On October 14, 1947, Chuck Yeager piloted the rocket-powered Bell X-1 'Glamorous Glennis' to Mach 1.06 in level flight using an all-moving horizontal stabilizer, shattering the sound barrier."
+  },
+  "lineage": {
+    "follows": [
+      "wright-flyer-1903",
+      "pitot-static-airspeed"
+    ],
+    "precedes": [
+      "sr71-blackbird"
+    ]
+  },
+  "tags": [
+    "Supersonic",
+    "Bell X-1",
+    "Aerodynamics",
+    "Smithsonian"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "supersonic-reusable",
+  "museumId": "smithsonian-nasm",
+  "monthDay": "10-14",
+  "provenanceType": "authoritative"
+}

@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "huygens-pendulum-clock-1656",
+  "branch": "instruments",
+  "year": 1656,
+  "yearLabel": "1656–1657",
+  "title": {
+    "zh": "惠更斯摆钟（等时性机械钟）",
+    "en": "Christiaan Huygens Pendulum Clock"
+  },
+  "subtitle": {
+    "zh": "以单摆共振与摆线颊板将计时日误差由刻钟压缩至秒级",
+    "en": "Isochronous Pendulum Regulator That Cut Daily Error from Minutes to Seconds"
+  },
+  "institution": {
+    "name": "Rijksmuseum Boerhaave / Science Museum London",
+    "accessionNumber": "BOERHAAVE-HUYGENS-1656",
+    "country": "Netherlands"
+  },
+  "license": "Public Domain (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Huygens_first_pendulum_clock.png",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Huygens_first_pendulum_clock.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/pendulum-lab/latest/pendulum-lab_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "惠更斯摆钟：时间测量的精准革命",
+        "url": "https://www.bilibili.com/video/BV1mE4m197Sm",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1mE4m197Sm&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "时间的奥秘：惠更斯摆钟，揭示宇宙和谐之谜",
+        "url": "https://www.bilibili.com/video/BV1FkgzzWEjo",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1FkgzzWEjo&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "调速机构",
+      "value": "冠轮水平摆轴擒纵 + 旋轮线（摆线）等时限位颊板"
+    },
+    {
+      "label": "计时精度",
+      "value": "每日误差由约 15 分钟骤降至 10–15 秒以内"
+    }
+  ],
+  "summary": {
+    "zh": "1656 年底荷兰科学家惠更斯将单摆周期稳定性引入冠轮擒纵机械钟，并发明摆线颊板消除大摆角误差，使人类第一次拥有日误差以秒计的精密钟表。",
+    "en": "Invented by Christiaan Huygens in late 1656 using a gravity pendulum and cycloidal cheeks, slashing daily clock drift from 15 minutes to under 15 seconds."
+  },
+  "lineage": {
+    "follows": [
+      "astrolabe-planispheric",
+      "galileo-telescope"
+    ],
+    "precedes": [
+      "marine-chronometer-h4"
+    ]
+  },
+  "tags": [
+    "Horology",
+    "Pendulum",
+    "Huygens",
+    "Scientific Revolution"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "horology-navigation",
+  "museumId": "royal-observatory-greenwich",
+  "monthDay": "12-25",
+  "provenanceType": "authoritative"
+}

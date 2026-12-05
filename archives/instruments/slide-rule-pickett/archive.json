@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Pickett_N4ES_slide_rule.agr.jpg",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Pickett_N4ES_slide_rule.agr.jpg/1280px-Pickett_N4ES_slide_rule.agr.jpg"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Pickett_N4ES_slide_rule.agr.jpg/1280px-Pickett_N4ES_slide_rule.agr.jpg",
+    "embedUrl": "https://bellissimogiorno.github.io/slide-rule-emulator/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "发明对数有什么用？对数与计算尺数学本质",
+        "url": "https://www.bilibili.com/video/BV14nkBYwEjF/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV14nkBYwEjF&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "于敏回忆用算盘与计算尺研算氢弹",
+        "url": "https://www.bilibili.com/video/BV1af4y1t7bz/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1af4y1t7bz&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

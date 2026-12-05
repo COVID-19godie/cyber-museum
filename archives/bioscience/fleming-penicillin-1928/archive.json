@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "fleming-penicillin-1928",
+  "branch": "bioscience",
+  "provenanceType": "authoritative",
+  "year": 1928,
+  "yearLabel": "1928–1945",
+  "title": {
+    "zh": "弗莱明青霉素原菌株标本与 β-内酰胺靶点复合物",
+    "en": "Fleming's Penicillin Mould Specimen & PBP Complex"
+  },
+  "subtitle": {
+    "zh": "点青霉培养皿中的抑菌圈开启人类抗生素纪元",
+    "en": "Penicillium Notatum Inhibition Zone Launching the Antibiotic Era"
+  },
+  "institution": {
+    "name": "Science Museum Group / St Mary's Hospital, London / RCSB PDB (1PWC)",
+    "accessionNumber": "SMG-PENICILLIN-1935",
+    "country": "UK"
+  },
+  "license": "CC BY-SA 4.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Sample_of_penicillin_mould_presented_by_Alexander_Fleming_to_Douglas_Macleod,_1935_(9672239344).jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Sample_of_penicillin_mould_presented_by_Alexander_Fleming_to_Douglas_Macleod%2C_1935_%289672239344%29.jpg/1280px-Sample_of_penicillin_mould_presented_by_Alexander_Fleming_to_Douglas_Macleod%2C_1935_%289672239344%29.jpg",
+    "embedUrl": "https://molstar.org/viewer/?pdb=1pwc",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "难产15年,200科学家合力接生,战火孕育的医学奇迹【抗生素的故事②-青霉素】",
+        "url": "https://www.bilibili.com/video/BV1aN4y1x7WJ",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1aN4y1x7WJ&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "亚历山大·弗莱明偶然发现青霉素",
+        "url": "https://www.bilibili.com/video/BV1hr4y1B7yj",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1hr4y1B7yj&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "产生菌株",
+      "value": "点青霉（Penicillium rubens / notatum）发酵代谢产物"
+    },
+    {
+      "label": "分子靶点",
+      "value": "PDB 1PWC：青霉素 G 共价酰化抑制细菌细胞壁 DD-肽酶（PBP）"
+    }
+  ],
+  "summary": {
+    "zh": "1928 年亚历山大·弗莱明在葡萄球菌培养皿中发现青霉菌周围的溶菌圈并命名青霉素，经弗洛里与钱恩攻克纯化与量产难题后，彻底改写了细菌感染与外科手术的死亡率。",
+    "en": "Alexander Fleming's 1928 discovery of Penicillium mould lysing Staphylococcus colonies, later purified by Florey and Chain, inaugurated modern antibiotics and transformed surgery."
+  },
+  "lineage": {
+    "follows": [
+      "pasteur-swan-flask",
+      "aspirin-synthesis-1897"
+    ],
+    "precedes": [
+      "insulin-structure-hodgkin-1969"
+    ]
+  },
+  "tags": [
+    "Antibiotics",
+    "Microbiology",
+    "Pharmacology",
+    "Nobel"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london",
+  "zone": "surgical-pharmacology"
+}

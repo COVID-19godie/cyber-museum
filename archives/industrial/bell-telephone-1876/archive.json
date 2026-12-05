@@ -22,7 +22,21 @@
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Northern_Electric_N415H_02.jpg",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Northern_Electric_N415H_02.jpg/1280px-Northern_Electric_N415H_02.jpg",
-    "embedUrl": "https://phet.colorado.edu/sims/html/wave-interference/latest/wave-interference_zh_CN.html"
+    "embedUrl": "https://phet.colorado.edu/sims/html/wave-interference/latest/wave-interference_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "历史上的今天丨贝尔发明世界上第一部电话",
+        "url": "https://www.bilibili.com/video/BV16L411C7pk/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV16L411C7pk&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "电话是谁发明的？改变世界的发明家，电话之父贝尔（上）",
+        "url": "https://www.bilibili.com/video/BV15B4y1F76L/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV15B4y1F76L&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Swan_neck_Flask_replica_in_the_Museum_Meiji_Mura.png",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Swan_neck_Flask_replica_in_the_Museum_Meiji_Mura.png/1280px-Swan_neck_Flask_replica_in_the_Museum_Meiji_Mura.png"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Swan_neck_Flask_replica_in_the_Museum_Meiji_Mura.png/1280px-Swan_neck_Flask_replica_in_the_Museum_Meiji_Mura.png",
+    "embedUrl": "https://sketchfab.com/models/16622cf7331b4e7395725006be3c7223/embed",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "当腐肉生蛆被大众认可，他们如何推翻“真理”？",
+        "url": "https://www.bilibili.com/video/BV1U7421d7gJ",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1U7421d7gJ&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "【生物】巴斯德鹅颈瓶实验探究",
+        "url": "https://www.bilibili.com/video/BV1R7411G77Q",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1R7411G77Q&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

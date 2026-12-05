@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "mars-odyssey-orbiter",
+  "branch": "aerospace",
+  "zone": "deep-space-probes",
+  "provenanceType": "authoritative",
+  "year": 2001,
+  "yearLabel": "2001–至今",
+  "title": {
+    "zh": "2001 火星奥德赛号轨道器（Mars Odyssey）",
+    "en": "2001 Mars Odyssey Orbiter"
+  },
+  "subtitle": {
+    "zh": "在火星轨道连续服役逾二十年、首次发现火星广泛地下冰层的长寿探测器",
+    "en": "Longest-Serving Mars Orbiter & Subsurface Ice Mapper"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-MARS-ODYSSEY",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Mars%20Odyssey",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Mars%20Odyssey/Mars%20Odyssey.glb"
+  },
+  "summary": {
+    "zh": "在火星轨道连续服役逾二十年、首次发现火星广泛地下冰层的长寿探测器。2001 年 4 月发射的奥德赛号以科幻名作《2001 太空漫游》命名，在经历 1999 年两起火星任务接连失利后重振了 NASA 火星探测信心。它至今仍是环绕",
+    "en": "Longest-Serving Mars Orbiter & Subsurface Ice Mapper. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "deep-space-probes"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

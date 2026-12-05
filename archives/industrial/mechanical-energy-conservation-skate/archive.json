@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "mechanical-energy-conservation-skate",
+  "branch": "industrial",
+  "zone": "robotics-automation",
+  "provenanceType": "authoritative",
+  "year": 1843,
+  "yearLabel": "1843",
+  "title": {
+    "zh": "机械能守恒与热功当量转换实验",
+    "en": "Conservation of Mechanical Energy & Thermal Dissipation"
+  },
+  "subtitle": {
+    "zh": "重力势能、平动动能与摩擦生热之间的定量转化基准",
+    "en": "Interconversion of Potential, Kinetic & Thermal Energy"
+  },
+  "institution": {
+    "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+    "accessionNumber": "PHET-ENERGY-SKATE-PARK",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://phet.colorado.edu/zh_CN/simulations/energy-skate-park",
+    "image": "https://phet.colorado.edu/sims/html/energy-skate-park/latest/energy-skate-park-600.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/energy-skate-park/latest/energy-skate-park_zh_CN.html"
+  },
+  "summary": {
+    "zh": "重力势能、平动动能与摩擦生热之间的定量转化基准。19 世纪 40 年代，迈尔、焦耳与亥姆霍兹各自独立确立了能量守恒与转化定律。焦耳著名的落重搅拌水桶实验首次精确测出 1 卡热量等价于约 4.18 焦耳机械功，",
+    "en": "Interconversion of Potential, Kinetic & Thermal Energy. Interactive HTML5 simulation by PhET Boulder."
+  },
+  "tags": [
+    "PhET",
+    "Interactive Simulation",
+    "robotics-automation"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Chinese_Suanpan_Abacus.jpg",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chinese_Suanpan_Abacus.jpg/1280px-Chinese_Suanpan_Abacus.jpg"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chinese_Suanpan_Abacus.jpg/1280px-Chinese_Suanpan_Abacus.jpg",
+    "embedUrl": "https://abacus9.com/#suanpan",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "珠心算的原理：加减法珠算合集",
+        "url": "https://www.bilibili.com/video/BV1NV4y1G7SE",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1NV4y1G7SE&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "一期视频讲清楚算盘减法 内含珠算口诀 建议收藏 新手学算盘 二年级算盘",
+        "url": "https://www.bilibili.com/video/BV1ND5kzJENh",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1ND5kzJENh&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

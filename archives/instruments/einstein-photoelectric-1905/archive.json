@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "einstein-photoelectric-1905",
+  "branch": "instruments",
+  "year": 1905,
+  "yearLabel": "1905",
+  "title": {
+    "zh": "爱因斯坦光电效应与光量子理论",
+    "en": "Einstein's Photoelectric Effect & Light Quanta"
+  },
+  "subtitle": {
+    "zh": "揭示光具有粒子性的奇迹年论文与金属光电发射原理",
+    "en": "Annus Mirabilis Paper Proving the Quantized Nature of Light"
+  },
+  "institution": {
+    "name": "Annalen der Physik / Deutsches Museum, Munich",
+    "accessionNumber": "ADP-EINSTEIN-1905",
+    "country": "Germany"
+  },
+  "license": "CC BY 3.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Photoelectric_effect_diagram.svg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Photoelectric_effect_diagram.svg/1280px-Photoelectric_effect_diagram.svg.png",
+    "embedUrl": "https://phet.colorado.edu/sims/cheerpj/photoelectric/latest/photoelectric.html?simulation=photoelectric",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【高中物理-近代物理系统课】2.光电效应",
+        "url": "https://www.bilibili.com/video/BV16c411A7xq/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV16c411A7xq&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "【高中物理】349光电效应实验III爱因斯坦的光子说",
+        "url": "https://www.bilibili.com/video/BV1C7411M7YF/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1C7411M7YF&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "核心方程",
+      "value": "光电子最大初动能 Ek,max = hν − W₀"
+    },
+    {
+      "label": "关键判据",
+      "value": "存在材料特征截止频率 ν₀，与光强无关"
+    },
+    {
+      "label": "历史荣誉",
+      "value": "1921 年诺贝尔物理学奖核心依据"
+    }
+  ],
+  "summary": {
+    "zh": "1905年阿尔伯特·爱因斯坦提出电磁辐射本身由能量为 hν 的离散光量子组成，圆满解释了金属光电发射中的截止频率与瞬时性之谜，确立了光的波粒二象性。",
+    "en": "In 1905 Albert Einstein proposed discrete light quanta of energy hν to explain threshold frequencies in photoelectric emission, establishing wave-particle duality."
+  },
+  "lineage": {
+    "follows": [
+      "planck-blackbody-1900"
+    ],
+    "precedes": [
+      "cern-lhc"
+    ]
+  },
+  "tags": [
+    "Quantum Physics",
+    "Photoelectric Effect",
+    "Photon",
+    "Nobel"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "quantum-metrology",
+  "museumId": "deutsches-museum",
+  "monthDay": "03-18",
+  "provenanceType": "authoritative"
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "messenger-mercury-orbiter",
+  "branch": "aerospace",
+  "zone": "rocketry-apollo",
+  "provenanceType": "authoritative",
+  "year": 2004,
+  "yearLabel": "2004–2015",
+  "title": {
+    "zh": "信使号水星轨道探测器（MESSENGER）",
+    "en": "MESSENGER Mercury Orbiter"
+  },
+  "subtitle": {
+    "zh": "人类首颗成功进入水星轨道并完成全球测绘的探测器",
+    "en": "First Spacecraft to Orbit Mercury"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-MERCURY-SURFACE-SPACE-ENVIRONMENT-GEOCHEMISTRY-AND-RANGING-MESSE",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/MErcury%20Surface%2C%20Space%20ENvironment%2C%20GEochemistry%2C%20and%20Ranging%20(MESSENGER)",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/MErcury%20Surface%2C%20Space%20ENvironment%2C%20GEochemistry%2C%20and%20Ranging%20(MESSENGER)/MErcury%20Surface%2C%20Space%20ENvironment%2C%20GEochemistry%2C%20and%20Ranging%20(MESSENGER).glb"
+  },
+  "summary": {
+    "zh": "人类首颗成功进入水星轨道并完成全球测绘的探测器。水星深居太阳引力井底部，从地球直接飞往水星比飞往冥王星更耗费制动能量。2004 年发射的信使号历时近 7 年、经历 1 次地球、2 次金星与 3 次水星共 6 ",
+    "en": "First Spacecraft to Orbit Mercury. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "rocketry-apollo"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

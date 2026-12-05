@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "archimedes-buoyancy-hull",
+  "branch": "industrial",
+  "zone": "rail-maritime-transport",
+  "provenanceType": "authoritative",
+  "year": 1843,
+  "yearLabel": "c. 250 BCE / 1843",
+  "title": {
+    "zh": "阿基米德浮力原理与「大不列颠号」铁壳船体",
+    "en": "Archimedes Buoyancy Principle & SS Great Britain Iron Hull"
+  },
+  "subtitle": {
+    "zh": "从古希腊静水力学定律到万吨级钢铁螺旋桨远洋轮船的工程跨越",
+    "en": "From Hydrostatic Displacement Theory to the First Iron Screw-Propelled Ocean Liner"
+  },
+  "institution": {
+    "name": "SS Great Britain Trust, Bristol",
+    "accessionNumber": "SSGB-HULL-1843",
+    "country": "UK"
+  },
+  "museumId": "science-museum-london",
+  "license": "CC BY-SA 4.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:SS_Great_Britain_hull.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/SS_Great_Britain_hull.jpg/1280px-SS_Great_Britain_hull.jpg",
+    "embedUrl": "https://phet.colorado.edu/sims/html/density/latest/density_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "上百吨的大船是怎么浮在水面上的？【斑马百科全知道】",
+        "url": "https://www.bilibili.com/video/BV1Hc411B7tz/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Hc411B7tz&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "【初中物理】一节课学透浮力，阿基米德原理！",
+        "url": "https://www.bilibili.com/video/BV1mFoQBYEVA/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1mFoQBYEVA&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "核心定律",
+      "value": "阿基米德浮力定律 F_b = ρ_f · g · V_disp 与稳心高度（GM）"
+    },
+    {
+      "label": "船体创新",
+      "value": "熟铁铆接水密隔舱船壳 + 水下螺旋桨推进（全长 98 米）"
+    }
+  ],
+  "summary": {
+    "zh": "伊桑巴德·金德姆·布鲁内尔于 1843 年下水的「大不列颠号」是世界首艘铁壳螺旋桨远洋客轮，以水密空心船型将阿基米德排水体积原理推向钢铁巨轮时代。",
+    "en": "Isambard Kingdom Brunel's 1843 SS Great Britain, the first iron-hulled screw-propelled ocean liner, proved that dense iron ships float and endure transoceanic swells via displaced volume and watertight hulls."
+  },
+  "lineage": {
+    "follows": [
+      "da-vinci-mechanisms"
+    ],
+    "precedes": [
+      "dsv-alvin-submersible"
+    ]
+  },
+  "tags": [
+    "Naval Architecture",
+    "Buoyancy",
+    "Archimedes",
+    "Iron Hull"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

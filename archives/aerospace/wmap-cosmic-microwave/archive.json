@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "wmap-cosmic-microwave",
+  "branch": "aerospace",
+  "zone": "deep-space-probes",
+  "provenanceType": "authoritative",
+  "year": 2001,
+  "yearLabel": "2001–2010",
+  "title": {
+    "zh": "威尔金森微波各向异性探测器（WMAP）",
+    "en": "Wilkinson Microwave Anisotropy Probe (WMAP)"
+  },
+  "subtitle": {
+    "zh": "以毫开尔文级精度测绘宇宙微波背景辐射并锁定宇宙年龄为 137.7 亿年",
+    "en": "Precision Mapping of the Cosmic Microwave Background"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-WILKINSON-MICROWAVE-ANISOTROPY-PROBE-WMAP",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Wilkinson%20Microwave%20Anisotropy%20Probe%20(WMAP)",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Wilkinson%20Microwave%20Anisotropy%20Probe%20(WMAP)/Wilkinson%20Microwave%20Anisotropy%20Probe%20(WMAP).glb",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "LCDE导入角色，背景图片，音频教程",
+        "url": "https://www.bilibili.com/video/BV1yKkszeE9P",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1yKkszeE9P&autoplay=0"
+      }
+    ]
+  },
+  "summary": {
+    "zh": "以毫开尔文级精度测绘宇宙微波背景辐射并锁定宇宙年龄为 137.7 亿年。2001 年 6 月发射的 WMAP 运行在距离地球 150 万公里的日地拉格朗日 L2 点，背对太阳、地球与月球以避免热噪声干扰，历时九年绘制出人类历史上首张",
+    "en": "Precision Mapping of the Cosmic Microwave Background. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "deep-space-probes"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

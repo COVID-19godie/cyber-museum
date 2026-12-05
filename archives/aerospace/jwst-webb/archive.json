@@ -23,7 +23,21 @@
     "officialPage": "https://science.nasa.gov/mission/webb/",
     "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/James%20Webb%20Space%20Telescope%20(A)/James%20Webb%20Space%20Telescope%20(A).glb",
     "embedUrl": "https://eyes.nasa.gov/apps/exo/",
-    "image": "https://images-assets.nasa.gov/image/by-the-dozen-nasas-james-webb-space-telescope-mirrors_23938941370_o/by-the-dozen-nasas-james-webb-space-telescope-mirrors_23938941370_o~small.jpg"
+    "image": "https://images-assets.nasa.gov/image/by-the-dozen-nasas-james-webb-space-telescope-mirrors_23938941370_o/by-the-dozen-nasas-james-webb-space-telescope-mirrors_23938941370_o~small.jpg",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "韦伯望远镜官方工程介绍（4K 画质）",
+        "url": "https://www.bilibili.com/video/BV1fi4y197CP",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1fi4y197CP&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "韦伯望远镜如何颠覆早期宇宙认知",
+        "url": "https://www.bilibili.com/video/BV1Ut9NYqE9y",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Ut9NYqE9y&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

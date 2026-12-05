@@ -23,7 +23,21 @@
   "links": {
     "officialPage": "https://github.com/Caleb0796/mechanica",
     "embedUrl": "https://mechanica-museum.vercel.app",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Zhang_Heng%27s_seismoscope.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Zhang_Heng%27s_seismoscope.jpg",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "大型张衡地动演示仪，由著名老科学家胡宁生成功复原",
+        "url": "https://www.bilibili.com/video/BV1kh4y1F7N2/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kh4y1F7N2&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "开封博物馆 开封府题名记碑 水运仪象台复原",
+        "url": "https://www.bilibili.com/video/BV1z6y6BWE5T/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1z6y6BWE5T&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "newton-universal-gravitation-1687",
+  "branch": "instruments",
+  "year": 1687,
+  "yearLabel": "1687",
+  "title": {
+    "zh": "牛顿《自然哲学的数学原理》与万有引力定律",
+    "en": "Newton's Principia & Universal Gravitation"
+  },
+  "subtitle": {
+    "zh": "将地面落体力学与天体轨道运动统一于平方反比引力方程的科学革命巅峰",
+    "en": "Unifying Terrestrial Mechanics and Celestial Orbits Under the Inverse-Square Law"
+  },
+  "institution": {
+    "name": "Royal Society / Trinity College Library, Cambridge",
+    "accessionNumber": "RS-PRINCIPIA-1687",
+    "country": "United Kingdom"
+  },
+  "license": "CC0 / CC BY 4.0 (Wikimedia Commons / PhET)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Principia_Mathematica._Newton.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Principia_Mathematica._Newton.jpg",
+    "embedUrl": "https://phet.colorado.edu/sims/html/gravity-force-lab/latest/gravity-force-lab_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【高中物理必修2系统课】26.万有引力定律",
+        "url": "https://www.bilibili.com/video/BV1M44y1T7WM/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1M44y1T7WM&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "[高中物理]轻松搞定万有引力！天才牛顿再次回归！保姆级教学，拯救你的必修二",
+        "url": "https://www.bilibili.com/video/BV1qSXhYsE6c/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1qSXhYsE6c&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "核心方程",
+      "value": "万有引力定律 F = G·m₁·m₂ / r²"
+    },
+    {
+      "label": "奠基文献",
+      "value": "1687 年《自然哲学的数学原理》（Philosophiæ Naturalis Principia Mathematica）"
+    },
+    {
+      "label": "交互实验",
+      "value": "PhET《引力实验室》：动态改变两球质量与间距测算引力大小"
+    }
+  ],
+  "summary": {
+    "zh": "1687 年艾萨克·牛顿出版《自然哲学的数学原理》，建立三大运动定律与万有引力定律，证明维系月球绕地与促使苹果坠地的是同一种平方反比引力，奠定经典物理学的统一基石。",
+    "en": "Published in 1687, Isaac Newton's Principia united terrestrial falling bodies and planetary orbits under three laws of motion and the inverse-square law of universal gravitation."
+  },
+  "lineage": {
+    "follows": [
+      "kepler-planetary-laws-1609",
+      "galileo-telescope"
+    ],
+    "precedes": [
+      "lagrange-three-body-orbits",
+      "coulomb-torsion-balance-1785"
+    ]
+  },
+  "tags": [
+    "Newton",
+    "Principia",
+    "Gravitation",
+    "PhET"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "optics-astronomy",
+  "museumId": "science-museum-london",
+  "monthDay": "07-05",
+  "provenanceType": "authoritative"
+}

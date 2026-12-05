@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "lunar-reconnaissance-orbiter",
+  "branch": "aerospace",
+  "zone": "rocketry-apollo",
+  "provenanceType": "authoritative",
+  "year": 2009,
+  "yearLabel": "2009–至今",
+  "title": {
+    "zh": "月球勘测轨道飞行器（LRO）",
+    "en": "Lunar Reconnaissance Orbiter (LRO)"
+  },
+  "subtitle": {
+    "zh": "绘制亚米级高精度全月三维地形图并拍下阿波罗遗迹的轨道哨兵",
+    "en": "High-Resolution Lunar Mapping & Resource Reconnaissance"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-LUNAR-RECONNAISSANCE-ORBITER-A",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Lunar%20Reconnaissance%20Orbiter%20(A)",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Lunar%20Reconnaissance%20Orbiter%20(A)/Lunar%20Reconnaissance%20Orbiter%20(A).glb"
+  },
+  "summary": {
+    "zh": "绘制亚米级高精度全月三维地形图并拍下阿波罗遗迹的轨道哨兵。2009 年 6 月发射的 LRO 原本作为重返月球的先导勘测任务设计，却凭借卓越的轨道稳定性持续服役超过 15 年，成为人类在绕月轨道上运行时间最久、成果最丰",
+    "en": "High-Resolution Lunar Mapping & Resource Reconnaissance. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "rocketry-apollo"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

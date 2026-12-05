@@ -22,7 +22,22 @@
   "links": {
     "officialPage": "https://science.nasa.gov/mission/cassini/",
     "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Cassini-Huygens%20(A)/Cassini-Huygens%20(A).glb",
-    "image": null
+    "image": null,
+    "embedUrl": "https://eyes.nasa.gov/apps/solar-system/#/sc_cassini",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "卡西尼号坠入土星（华丽谢幕）",
+        "url": "https://www.bilibili.com/video/BV1i4411J7gF",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1i4411J7gF&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "卡西尼号十年土星实拍影像精选",
+        "url": "https://www.bilibili.com/video/BV1JT4y1w7f8",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1JT4y1w7f8&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

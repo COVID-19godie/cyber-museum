@@ -21,7 +21,21 @@
   "mediaLayer": "native-3d",
   "links": {
     "officialPage": "https://airandspace.si.edu/collection-objects/orbiter-space-shuttle-ov-103-discovery/nasm_A20120325000",
-    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Space%20Shuttle%20(A)/Space%20Shuttle%20(A).glb"
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Space%20Shuttle%20(A)/Space%20Shuttle%20(A).glb",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "揭秘航天飞机轨道器内部构造与工作原理",
+        "url": "https://www.bilibili.com/video/BV1Ue4y1F7NB",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Ue4y1F7NB&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "【纪录片/中字】美国太空工程英雄：航天飞机",
+        "url": "https://www.bilibili.com/video/BV15u411F75w",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV15u411F75w&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

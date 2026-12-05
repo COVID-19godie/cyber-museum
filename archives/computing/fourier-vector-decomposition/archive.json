@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "fourier-vector-decomposition",
+  "branch": "computing",
+  "zone": "ancient-mechanical-calc",
+  "provenanceType": "authoritative",
+  "year": 1844,
+  "yearLabel": "1844–1888",
+  "title": {
+    "zh": "格拉斯曼线性空间与矢量分解运算",
+    "en": "Grassmann Vector Space & Linear Superposition"
+  },
+  "subtitle": {
+    "zh": "将物理力、速度与多维数据抽象为正交基底与矢量合成的代数语言",
+    "en": "Algebraic Framework for Vector Addition & Orthogonal Components"
+  },
+  "institution": {
+    "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+    "accessionNumber": "PHET-VECTOR-ADDITION",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://phet.colorado.edu/zh_CN/simulations/vector-addition",
+    "image": "https://phet.colorado.edu/sims/html/vector-addition/latest/vector-addition-600.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/vector-addition/latest/vector-addition_zh_CN.html"
+  },
+  "summary": {
+    "zh": "将物理力、速度与多维数据抽象为正交基底与矢量合成的代数语言。1844 年德国数学家赫尔曼·格拉斯曼发表《线性扩张论》，与哈密顿四元数几乎同时创立了现代矢量分析与线性代数框架，最终经吉布斯与亥维赛整理成为物理学与计算机科学",
+    "en": "Algebraic Framework for Vector Addition & Orthogonal Components. Interactive HTML5 simulation by PhET Boulder."
+  },
+  "tags": [
+    "PhET",
+    "Interactive Simulation",
+    "ancient-mechanical-calc"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

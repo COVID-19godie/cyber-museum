@@ -22,7 +22,21 @@
   "links": {
     "officialPage": "https://airandspace.si.edu/collection-objects/command-module-apollo-11/nasm_A19700102000",
     "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Apollo%20Lunar%20Module/Apollo%20Lunar%20Module.glb",
-    "image": "https://images-assets.nasa.gov/image/as11-37-5445/as11-37-5445~medium.jpg"
+    "image": "https://images-assets.nasa.gov/image/as11-37-5445/as11-37-5445~medium.jpg",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "登月舱工作原理：两级构型与月球轨道交会",
+        "url": "https://www.bilibili.com/video/BV1M4421Q7gS",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1M4421Q7gS&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "纪录片《阿波罗11号》",
+        "url": "https://www.bilibili.com/video/BV1Dc411h7FC",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Dc411h7FC&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

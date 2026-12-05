@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "haber-bosch-ammonia-1909",
+  "branch": "industrial",
+  "zone": "materials-metallurgy",
+  "provenanceType": "authoritative",
+  "year": 1909,
+  "yearLabel": "1909–1913",
+  "title": {
+    "zh": "哈伯-博施高压催化合成氨反应器",
+    "en": "Haber-Bosch High-Pressure Ammonia Synthesis Reactor"
+  },
+  "subtitle": {
+    "zh": "在 200 个大气压与铁催化剂下「从空气中制造面包」的化工基石",
+    "en": "Catalytic High-Pressure Nitrogen Fixation That Fed Half the Modern World"
+  },
+  "institution": {
+    "name": "BASF Corporate Archive / Deutsches Museum",
+    "accessionNumber": "BASF-OPPAU-1913",
+    "country": "Germany"
+  },
+  "museumId": "deutsches-museum",
+  "license": "CC BY-SA 3.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Ammoniak-Reaktor_1913_Oppau.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Ammoniak-Reaktor_1913_Oppau.jpg/1280px-Ammoniak-Reaktor_1913_Oppau.jpg",
+    "embedUrl": "https://phet.colorado.edu/sims/html/states-of-matter-basics/latest/states-of-matter-basics_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "化工史话 合成氨工业1-合成氨工业的起源和发展",
+        "url": "https://www.bilibili.com/video/BV1Z34y1e7pA/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Z34y1e7pA&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "一战时争议最大的化学家，曾用空气合成肥料，也用毒气害死数万人",
+        "url": "https://www.bilibili.com/video/BV1DG4y1f7DL/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1DG4y1f7DL&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "反应条件",
+      "value": "400–500 °C、15–25 MPa、多组份助催化铁基催化剂"
+    },
+    {
+      "label": "核心突破",
+      "value": "双层套筒抗氢脆高压合成塔与闭路循环工艺"
+    }
+  ],
+  "summary": {
+    "zh": "弗里茨·哈伯与卡尔·博施联手攻克氮气三键活化与高压氢脆冶金难题，于 1913 年在奥帕建成首座年产 9000 吨合成氨工厂，彻底打破地球生物圈天然固氮极限。",
+    "en": "Fritz Haber and Carl Bosch solved nitrogen triple-bond catalysis and high-pressure hydrogen embrittlement, launching the 1913 Oppau plant and sustaining global agriculture."
+  },
+  "lineage": {
+    "follows": [
+      "bessemer-steel-converter-1856"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Catalysis",
+    "Chemical Engineering",
+    "Metallurgy",
+    "Haber-Bosch"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "bernoulli-hydrodynamics-1738",
+  "branch": "industrial",
+  "zone": "rail-maritime-transport",
+  "provenanceType": "authoritative",
+  "year": 1738,
+  "yearLabel": "1738",
+  "title": {
+    "zh": "伯努利《流体动力学》与静水压强原理",
+    "en": "Bernoulli's Hydrodynamics & Fluid Pressure"
+  },
+  "subtitle": {
+    "zh": "将机械能守恒引入流体力学并揭示压强、深度与流速的内在统一",
+    "en": "Conservation of Energy in Fluids & Hydrostatic Pressure"
+  },
+  "institution": {
+    "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+    "accessionNumber": "PHET-UNDER-PRESSURE",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://phet.colorado.edu/zh_CN/simulations/under-pressure",
+    "image": "https://phet.colorado.edu/sims/html/under-pressure/latest/under-pressure-600.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/under-pressure/latest/under-pressure_zh_CN.html"
+  },
+  "summary": {
+    "zh": "将机械能守恒引入流体力学并揭示压强、深度与流速的内在统一。1738 年，瑞士数学家丹尼尔·伯努利在圣彼得堡出版里程碑著作《流体动力学（Hydrodynamica）》，首次将能量守恒思想与分子碰撞模型系统应用于液体流动与",
+    "en": "Conservation of Energy in Fluids & Hydrostatic Pressure. Interactive HTML5 simulation by PhET Boulder."
+  },
+  "tags": [
+    "PhET",
+    "Interactive Simulation",
+    "rail-maritime-transport"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:The_Bombe_in_Bletchley_Park_in_2022.jpg",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/The_Bombe_in_Bletchley_Park_in_2022.jpg/1280px-The_Bombe_in_Bletchley_Park_in_2022.jpg"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/The_Bombe_in_Bletchley_Park_in_2022.jpg/1280px-The_Bombe_in_Bletchley_Park_in_2022.jpg",
+    "embedUrl": "https://bombe.virtualcolossus.co.uk/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "图灵呕心沥血改良\"炸弹机\"，挑战恩尼格码扭转战局！",
+        "url": "https://www.bilibili.com/video/BV1pJvhBCEwN",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1pJvhBCEwN&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "BBC纪录片  Alan Turing-  Man Who Cracked The Nazi Code",
+        "url": "https://www.bilibili.com/video/BV1npAQzgESE",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1npAQzgESE&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Two_women_operating_ENIAC.gif",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Two_women_operating_ENIAC.gif"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Two_women_operating_ENIAC.gif",
+    "embedUrl": "https://kinnla.github.io/eniac/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【纪录片】第一台通用电子计算机的诞生-ENIAC的历史",
+        "url": "https://www.bilibili.com/video/BV1Rb4y197SM",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Rb4y197SM&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "计算机的历史02-世界上第一台计算机-ENIAC的传奇故事",
+        "url": "https://www.bilibili.com/video/BV1tS4y1w7oB",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1tS4y1w7oB&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

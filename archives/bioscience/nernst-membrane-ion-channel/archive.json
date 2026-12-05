@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "nernst-membrane-ion-channel",
+  "branch": "bioscience",
+  "zone": "neuroscience-imaging",
+  "provenanceType": "authoritative",
+  "year": 1889,
+  "yearLabel": "1889 / 1998",
+  "title": {
+    "zh": "能斯特膜电位方程与细胞离子通道",
+    "en": "Nernst Membrane Potential & Transmembrane Ion Channels"
+  },
+  "subtitle": {
+    "zh": "连接电化学浓度梯度与神经细胞选择性跨膜门控蛋白的物理法则",
+    "en": "Electrochemical Equilibrium Law & Selective Ion Channel Gating in Living Membranes"
+  },
+  "institution": {
+    "name": "University of Göttingen / Rockefeller University (PDB 4TWK)",
+    "accessionNumber": "GOT-NERNST-1889",
+    "country": "Germany / USA"
+  },
+  "license": "CC0 (Wikimedia Commons / PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Two-pore_domain_potassium_channel_K2P2_PDB-4twk.png",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Two-pore_domain_potassium_channel_K2P2_PDB-4twk.png",
+    "embedUrl": "https://phet.colorado.edu/sims/cheerpj/membrane-channels/latest/membrane-channels.html?simulation=membrane-channels",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【高中生物易混点】离子通道谁开谁闭？静息动作电位动画！-选择性必修一稳态与平衡",
+        "url": "https://www.bilibili.com/video/BV1hQyDYjEKr/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1hQyDYjEKr&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "兴奋在神经纤维上的传导难点～膜电位的测定及分析～附带一道经典题",
+        "url": "https://www.bilibili.com/video/BV11v4y1179h/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV11v4y1179h&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "核心方程",
+      "value": "能斯特平衡电位 E = (RT / zF) · ln([Ion]out / [Ion]in)"
+    },
+    {
+      "label": "生理基准",
+      "value": "哺乳动物神经元典型静息钾平衡电位约 −70 mV 至 −90 mV"
+    }
+  ],
+  "summary": {
+    "zh": "瓦尔特·能斯特于 1889 年提出离子浓度梯度与电动势之间的能斯特方程，随后朱利叶斯·伯恩斯坦将其引入细胞膜静息电位解释，而罗德里克·麦金农于 1998 年解析钾离子通道晶体结构，最终揭示细胞膜上纳米级选择性滤器的奥秘。",
+    "en": "Walther Nernst's 1889 electrochemical equation explained how transmembrane ion gradients generate resting bioelectricity—later realized structurally by Roderick MacKinnon's 1998 potassium channel crystallography."
+  },
+  "lineage": {
+    "follows": [
+      "voltaic-pile-1800",
+      "graham-diffusion-osmosis-1849"
+    ],
+    "precedes": [
+      "hodgkin-huxley-neuron-1952"
+    ]
+  },
+  "tags": [
+    "Neuroscience",
+    "Ion Channel",
+    "Nernst Equation",
+    "Biophysics",
+    "PhET"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

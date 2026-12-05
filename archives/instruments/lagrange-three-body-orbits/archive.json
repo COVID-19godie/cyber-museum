@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "lagrange-three-body-orbits",
+  "branch": "instruments",
+  "zone": "optics-astronomy",
+  "provenanceType": "authoritative",
+  "year": 1772,
+  "yearLabel": "1772",
+  "title": {
+    "zh": "拉格朗日三体轨道与平动点动力学",
+    "en": "Lagrange Three-Body Problem & Libration Points"
+  },
+  "subtitle": {
+    "zh": "从牛顿二体问题跨越到限制性三体系统五个平衡点（L1–L5）",
+    "en": "Five Equilibrium Points in the Restricted Three-Body System"
+  },
+  "institution": {
+    "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+    "accessionNumber": "PHET-MY-SOLAR-SYSTEM",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://phet.colorado.edu/zh_CN/simulations/my-solar-system",
+    "image": "https://phet.colorado.edu/sims/html/my-solar-system/latest/my-solar-system-600.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/my-solar-system/latest/my-solar-system_zh_CN.html"
+  },
+  "summary": {
+    "zh": "从牛顿二体问题跨越到限制性三体系统五个平衡点（L1–L5）。1772 年，数学家约瑟夫·拉格朗日在研究太阳、地球与月球相互作用的「三体问题」时，证明在两大天体共转平面内存在五个特殊引力平衡点（L1 至 L5）。在旋转参考",
+    "en": "Five Equilibrium Points in the Restricted Three-Body System. Interactive HTML5 simulation by PhET Boulder."
+  },
+  "tags": [
+    "PhET",
+    "Interactive Simulation",
+    "optics-astronomy"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

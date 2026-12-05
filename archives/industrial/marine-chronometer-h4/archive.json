@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Chronometer_01.JPG",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Chronometer_01.JPG/1280px-Chronometer_01.JPG"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Chronometer_01.JPG/1280px-Chronometer_01.JPG",
+    "embedUrl": "https://localhuman.industries/gears/escapement/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "航海钟",
+        "url": "https://www.bilibili.com/video/BV1cJ411b7bQ/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cJ411b7bQ&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "瑞士雅典航海钟",
+        "url": "https://www.bilibili.com/video/BV1SCU5YSEce/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1SCU5YSEce&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

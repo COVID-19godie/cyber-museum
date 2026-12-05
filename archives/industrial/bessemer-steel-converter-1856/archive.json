@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "bessemer-steel-converter-1856",
+  "branch": "industrial",
+  "zone": "materials-metallurgy",
+  "provenanceType": "authoritative",
+  "year": 1856,
+  "yearLabel": "1856",
+  "title": {
+    "zh": "贝塞麦底吹炼钢转炉",
+    "en": "Bessemer Steel Converter"
+  },
+  "subtitle": {
+    "zh": "无需额外燃料、以高压空气氧化脱碳开启廉价钢铁时代的冶金奇迹",
+    "en": "Pneumatic Decarburization Furnace That Ushered in the Age of Mass-Produced Steel"
+  },
+  "institution": {
+    "name": "Kelham Island Museum / Sheffield Industrial Museums Trust",
+    "accessionNumber": "KIM-BESSEMER-1856",
+    "country": "UK"
+  },
+  "museumId": "science-museum-london",
+  "license": "CC BY 2.5 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Bessemer_Converter_Sheffield.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Bessemer_Converter_Sheffield.jpg",
+    "embedUrl": "https://phet.colorado.edu/sims/html/states-of-matter/latest/states-of-matter_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "贝塞麦转炉：廉价钢铁的诞生与现代世界的建造",
+        "url": "https://www.bilibili.com/video/BV1u7hk6SEZA/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1u7hk6SEZA&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "《炼钢的全流程》",
+        "url": "https://www.bilibili.com/video/BV11ZGu6BEkq/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV11ZGu6BEkq&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "冶炼原理",
+      "value": "高压空气底吹氧化生铁中的硅、锰与过量碳（放热自持）"
+    },
+    {
+      "label": "产能突破",
+      "value": "单炉 20 分钟炼钢，成本降至坩埚钢的五分之一以下"
+    }
+  ],
+  "summary": {
+    "zh": "亨利·贝塞麦于 1856 年发明的梨形可倾转炉，利用熔融生铁内硅和碳氧化放出的热量完成无燃料脱碳，使钢价暴跌八成，直接支撑了铁路网、摩天大楼与远洋铁甲舰的崛起。",
+    "en": "Henry Bessemer's tilting converter blew cold air through molten pig iron to oxidize silicon and carbon exothermically, slashing steel prices and enabling modern railways and skyscrapers."
+  },
+  "lineage": {
+    "follows": [
+      "watt-steam-engine"
+    ],
+    "precedes": [
+      "haber-bosch-ammonia-1909"
+    ]
+  },
+  "tags": [
+    "Metallurgy",
+    "Steelmaking",
+    "Bessemer",
+    "Industrial Revolution"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

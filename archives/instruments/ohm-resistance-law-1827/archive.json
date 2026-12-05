@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "ohm-resistance-law-1827",
+  "branch": "instruments",
+  "zone": "electromagnetism-nuclear",
+  "provenanceType": "authoritative",
+  "year": 1827,
+  "yearLabel": "1827",
+  "title": {
+    "zh": "欧姆定律与金属导体电阻规律",
+    "en": "Ohm's Law & Electrical Resistance"
+  },
+  "subtitle": {
+    "zh": "建立电压、电流与电阻三者线性关系的电路分析第一定律",
+    "en": "Fundamental Linear Relation Between Voltage, Current & Resistance"
+  },
+  "institution": {
+    "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+    "accessionNumber": "PHET-OHMS-LAW",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://phet.colorado.edu/zh_CN/simulations/ohms-law",
+    "image": "https://phet.colorado.edu/sims/html/ohms-law/latest/ohms-law-600.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/ohms-law/latest/ohms-law_zh_CN.html"
+  },
+  "summary": {
+    "zh": "建立电压、电流与电阻三者线性关系的电路分析第一定律。1827 年，德国物理学家格奥尔格·西蒙·欧姆在《用数学方法研究的伽伐尼电路》中，凭借自制热电偶稳压源与磁针电流计，顶住当时学术界质疑发表了著名的欧姆定律，直至",
+    "en": "Fundamental Linear Relation Between Voltage, Current & Resistance. Interactive HTML5 simulation by PhET Boulder."
+  },
+  "tags": [
+    "PhET",
+    "Interactive Simulation",
+    "electromagnetism-nuclear"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

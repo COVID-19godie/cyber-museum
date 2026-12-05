@@ -67,7 +67,20 @@
         "image": { "type": ["string", "null"], "format": "uri" },
         "model3d": { "type": ["string", "null"], "format": "uri" },
         "embedUrl": { "type": ["string", "null"], "format": "uri" },
-        "iiifManifest": { "type": ["string", "null"], "format": "uri" }
+        "iiifManifest": { "type": ["string", "null"], "format": "uri" },
+        "videos": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["platform", "title", "url"],
+            "properties": {
+              "platform": { "type": "string", "enum": ["youtube", "bilibili"] },
+              "title": { "type": "string", "minLength": 1 },
+              "url": { "type": "string", "format": "uri" },
+              "embedUrl": { "type": ["string", "null"], "format": "uri" }
+            }
+          }
+        }
       }
     },
     "specs": {

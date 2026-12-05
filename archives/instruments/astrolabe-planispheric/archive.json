@@ -22,7 +22,21 @@
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Persian_astrolabe.jpg",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Persian_astrolabe.jpg/1280px-Persian_astrolabe.jpg",
-    "embedUrl": "https://alexboxer.com/astrolabe/"
+    "embedUrl": "https://alexboxer.com/astrolabe/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "制作星盘 Making the Astrolabe",
+        "url": "https://www.bilibili.com/video/BV1gt411t7mg/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1gt411t7mg&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "星盘原理与天球投影讲解",
+        "url": "https://www.bilibili.com/video/BV1B741187M7/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1B741187M7&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

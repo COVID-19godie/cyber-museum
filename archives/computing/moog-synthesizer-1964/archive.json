@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "moog-synthesizer-1964",
+  "branch": "computing",
+  "provenanceType": "authoritative",
+  "year": 1964,
+  "yearLabel": "1964–1970",
+  "title": {
+    "zh": "罗伯特·穆格压控模块化模拟合成器（Moog Synthesizer）",
+    "en": "Robert Moog Voltage-Controlled Modular Synthesizer"
+  },
+  "subtitle": {
+    "zh": "以 1V/Oct 压控振荡器、梯形低通滤波器与 ADSR 包络重塑现代电子音乐",
+    "en": "1V/Octave Voltage Control, Transistor Ladder Filter & ADSR Envelopes"
+  },
+  "institution": {
+    "name": "Stearns Collection, University of Michigan / Smithsonian NMAH",
+    "accessionNumber": "STEARNS-2035-MOOG",
+    "country": "USA"
+  },
+  "license": "CC BY-SA 2.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:1st_commercial_Moog_synthesizer_(1964,_commissioned_by_the_Alwin_Nikolai_Dance_Theater_of_NY)_@_Stearns_Collection_(Stearns_2035),_University_of_Michigan.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/1st_commercial_Moog_synthesizer_%281964%2C_commissioned_by_the_Alwin_Nikolai_Dance_Theater_of_NY%29_%40_Stearns_Collection_%28Stearns_2035%29%2C_University_of_Michigan.jpg",
+    "embedUrl": "https://g200kg.github.io/webmodular/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "1970年的穆格电音合成器 温迪·卡洛斯介绍",
+        "url": "https://www.bilibili.com/video/BV19K4y1w74T",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV19K4y1w74T&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "【合成器】Moog Sub Phatty VS Moog Little Phatty",
+        "url": "https://www.bilibili.com/video/BV1kh41187Yh",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kh41187Yh&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "核心控制标准",
+      "value": "每八度 1 伏特（1V/Octave）指数压控标准 + 跳线矩阵"
+    },
+    {
+      "label": "标志性电路",
+      "value": "24 dB/oct 晶体管梯形压控低通滤波器（VCF）与 ADSR 包络发生器"
+    }
+  ],
+  "summary": {
+    "zh": "1964 年物理学家罗伯特·穆格推出商用模块化电压控制合成器，首创 1V/Oct 音高控制与标志性 24dB 晶体管梯形滤波器，彻底摆脱繁琐磁带剪接，让电子合成音色登上舞台与唱片工业。",
+    "en": "Introduced in 1964, Robert Moog's modular synthesizer standardized 1V/octave voltage control and the signature 24 dB/oct transistor ladder filter, turning electronic synthesis into a playable musical instrument."
+  },
+  "lineage": {
+    "follows": [
+      "theremin-1920",
+      "bell-transistor-1947"
+    ],
+    "precedes": [
+      "roland-tr808-1980"
+    ]
+  },
+  "tags": [
+    "Moog",
+    "Modular Synthesizer",
+    "Analog Synthesis",
+    "WebAudio"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "smithsonian-nasm",
+  "zone": "synthesizers-digital-media"
+}

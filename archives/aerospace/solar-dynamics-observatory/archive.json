@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "solar-dynamics-observatory",
+  "branch": "aerospace",
+  "zone": "orbital-observatories",
+  "provenanceType": "authoritative",
+  "year": 2010,
+  "yearLabel": "2010–至今",
+  "title": {
+    "zh": "太阳动力学天文台（SDO）",
+    "en": "Solar Dynamics Observatory (SDO)"
+  },
+  "subtitle": {
+    "zh": "以 4K 级超高分辨率全天候监测太阳磁场与耀斑的「太阳高清摄像机」",
+    "en": "Continuous Ultra-HD Solar Magnetic & Corona Observatory"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-SOLAR-DYNAMICS-OBSERVATORY",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Solar%20Dynamics%20Observatory",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Solar%20Dynamics%20Observatory/Solar%20Dynamics%20Observatory.glb"
+  },
+  "summary": {
+    "zh": "以 4K 级超高分辨率全天候监测太阳磁场与耀斑的「太阳高清摄像机」。2010 年发射的 SDO 是 NASA「与星共存」计划的旗舰卫星，运行在 28.5° 倾角的地球同步轨道上，每天 24 小时不间断对准太阳并向新墨西哥州白沙地",
+    "en": "Continuous Ultra-HD Solar Magnetic & Corona Observatory. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "orbital-observatories"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

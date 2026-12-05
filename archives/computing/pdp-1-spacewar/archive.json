@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "pdp-1-spacewar",
+  "branch": "computing",
+  "year": 1962,
+  "yearLabel": "1962",
+  "title": {
+    "zh": "DEC PDP-1 小型机与《太空大战！》",
+    "en": "DEC PDP-1 Minicomputer & Spacewar!"
+  },
+  "subtitle": {
+    "zh": "开启实时交互图形计算与电子游戏历史的先驱",
+    "en": "Interactive Minicomputer That Birthed Video Games and Hacker Culture"
+  },
+  "institution": {
+    "name": "Computer History Museum",
+    "accessionNumber": "CHM-102652460-PDP1",
+    "country": "USA"
+  },
+  "license": "CC BY 2.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:DEC_PDP-1_Minicomputer_(1959)_in_Computer_History_Museum.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/DEC_PDP-1_Minicomputer_%281959%29_in_Computer_History_Museum.jpg/1280px-DEC_PDP-1_Minicomputer_%281959%29_in_Computer_History_Museum.jpg",
+    "embedUrl": "https://spacewar1962.github.io/spacewar/play.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "用1959年的超级计算机 DEC PDP-1玩《空间大战》",
+        "url": "https://www.bilibili.com/video/BV13J411j7Qo",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV13J411j7Qo&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "复古计算机编程：如何驾驭 PDP-1？",
+        "url": "https://www.bilibili.com/video/BV128Vd6TEms",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV128Vd6TEms&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "处理器与字长",
+      "value": "18-bit 字长，5 微秒磁芯存储周期（约 100 KIPS）"
+    },
+    {
+      "label": "图形与内存",
+      "value": "4,096 字磁芯内存 + Type 30 点阵矢量 CRT 显示器"
+    }
+  ],
+  "summary": {
+    "zh": "数字设备公司首款商用交互式小型机，1962 年 MIT 程序员在其上编写出《太空大战！》，首次将冷战大型机的批处理算力转化为双人实时矢量对决。",
+    "en": "DEC's pioneering 18-bit interactive computer on which MIT programmers created Spacewar! in 1962, inaugurating real-time CRT graphics and video games."
+  },
+  "lineage": {
+    "follows": [
+      "eniac-1945",
+      "bell-transistor-1947"
+    ],
+    "precedes": [
+      "apple-ii-1977"
+    ]
+  },
+  "tags": [
+    "PDP-1",
+    "Spacewar!",
+    "Interactive Computing",
+    "CHM"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "personal-computing-retro",
+  "museumId": "computer-history-museum",
+  "monthDay": "04-27",
+  "provenanceType": "authoritative"
+}

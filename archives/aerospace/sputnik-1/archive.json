@@ -18,10 +18,25 @@
     "country": "USSR"
   },
   "license": "Public Domain",
-  "mediaLayer": "native-image",
+  "mediaLayer": "native-3d",
   "links": {
     "officialPage": "https://airandspace.si.edu/collection-objects/satellite-sputnik-1-model/nasm_A19650085000",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Sputnik_1_satellite_model.png"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Sputnik_1_satellite_model.png",
+    "model3d": "https://files.innerscene.com/library/sputnik-style-first-satellite-on-a-stand-approximate-model-6e60b77f/fc12f44fef59ab0883a0/sputnik-style-first-satellite-on-a-stand-approximate-model.glb",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【纪录片】第一颗人造卫星——斯普特尼克一号",
+        "url": "https://www.bilibili.com/video/BV1Xa411C7hz",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Xa411C7hz&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "苏联斯普特尼克 1 号进入地轨历史回顾",
+        "url": "https://www.bilibili.com/video/BV15R4y1c7vf",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV15R4y1c7vf&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

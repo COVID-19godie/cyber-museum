@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "fermi-gamma-ray-telescope",
+  "branch": "aerospace",
+  "zone": "orbital-observatories",
+  "provenanceType": "authoritative",
+  "year": 2008,
+  "yearLabel": "2008–至今",
+  "title": {
+    "zh": "费米伽马射线空间望远镜（Fermi）",
+    "en": "Fermi Gamma-ray Space Telescope"
+  },
+  "subtitle": {
+    "zh": "捕捉脉冲星、活动星系核与伽马暴的高能宇宙观测台",
+    "en": "High-Energy Gamma-Ray Space Observatory"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-FERMI-GAMMA-RAY-LARGE-AREA-SPACE-TELESCOPE",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Fermi%20Gamma-ray%20Large%20Area%20Space%20Telescope",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Fermi%20Gamma-ray%20Large%20Area%20Space%20Telescope/Fermi%20Gamma-ray%20Large%20Area%20Space%20Telescope.glb",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "伽马射线效应-1972_蓝光英语中字",
+        "url": "https://www.bilibili.com/video/BV1m9ReB1EHU",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1m9ReB1EHU&autoplay=0"
+      }
+    ]
+  },
+  "summary": {
+    "zh": "捕捉脉冲星、活动星系核与伽马暴的高能宇宙观测台。2008 年发射的费米望远镜（原名 GLAST）以高能物理学家恩里科·费米命名，在 550 公里近地轨道每 3 小时完成一次全天扫描，监测能量跨越 8 keV ",
+    "en": "High-Energy Gamma-Ray Space Observatory. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "orbital-observatories"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

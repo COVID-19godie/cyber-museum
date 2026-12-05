@@ -21,7 +21,21 @@
   "mediaLayer": "native-3d",
   "links": {
     "officialPage": "https://science.nasa.gov/mission/hubble/",
-    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Hubble%20Space%20Telescope%20(A)/Hubble%20Space%20Telescope%20(A).glb"
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Hubble%20Space%20Telescope%20(A)/Hubble%20Space%20Telescope%20(A).glb",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【央视译制】哈勃的宇宙探秘之旅",
+        "url": "https://www.bilibili.com/video/BV1ex411M7iH",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1ex411M7iH&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "《哈勃望远镜 3D》片段精选：哈勃带给我们什么",
+        "url": "https://www.bilibili.com/video/BV1J64y1T7cy",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1J64y1T7cy&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

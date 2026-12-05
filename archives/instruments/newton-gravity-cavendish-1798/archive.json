@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "newton-gravity-cavendish-1798",
+  "branch": "instruments",
+  "zone": "optics-astronomy",
+  "provenanceType": "authoritative",
+  "year": 1798,
+  "yearLabel": "1798",
+  "title": {
+    "zh": "卡文迪许扭秤「称量地球」与引力常数 G",
+    "en": "Cavendish Experiment & Gravitational Constant G"
+  },
+  "subtitle": {
+    "zh": "在实验室首次直接测出两颗铅球间的微弱万有引力并算出地球平均密度",
+    "en": "First Laboratory Measurement of Gravitational Constant G"
+  },
+  "institution": {
+    "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+    "accessionNumber": "PHET-GRAVITY-FORCE-LAB",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://phet.colorado.edu/zh_CN/simulations/gravity-force-lab",
+    "image": "https://phet.colorado.edu/sims/html/gravity-force-lab/latest/gravity-force-lab-600.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/gravity-force-lab/latest/gravity-force-lab_zh_CN.html"
+  },
+  "summary": {
+    "zh": "在实验室首次直接测出两颗铅球间的微弱万有引力并算出地球平均密度。牛顿虽然早在 1687 年就写出了万有引力公式，但引力常数 G 的精确数值在此后一个多世纪始终未知。1797–1798 年，英国科学家亨利·卡文迪许在密封木屋中",
+    "en": "First Laboratory Measurement of Gravitational Constant G. Interactive HTML5 simulation by PhET Boulder."
+  },
+  "tags": [
+    "PhET",
+    "Interactive Simulation",
+    "optics-astronomy"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

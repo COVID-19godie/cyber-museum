@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "ladee-lunar-explorer",
+  "branch": "aerospace",
+  "zone": "rocketry-apollo",
+  "provenanceType": "authoritative",
+  "year": 2013,
+  "yearLabel": "2013–2014",
+  "title": {
+    "zh": "月球大气与尘埃环境探测器（LADEE）",
+    "en": "Lunar Atmosphere and Dust Environment Explorer (LADEE)"
+  },
+  "subtitle": {
+    "zh": "模块化卫星总线与首套深空激光高速通信演示平台",
+    "en": "Modular Spacecraft & First Lunar Laser Communications Demo"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-LUNAR-ATMOSPHERE-AND-DUST-ENVIRONMENT-EXPLORER-LADEE",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Lunar%20Atmosphere%20and%20Dust%20Environment%20Explorer%20(LADEE)",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Lunar%20Atmosphere%20and%20Dust%20Environment%20Explorer%20(LADEE)/Lunar%20Atmosphere%20and%20Dust%20Environment%20Explorer%20(LADEE).glb"
+  },
+  "summary": {
+    "zh": "模块化卫星总线与首套深空激光高速通信演示平台。LADEE 于 2013 年 9 月由弥诺陶洛斯五号火箭发射升空，是 NASA 埃姆斯研究中心主导的低成本模块化通用卫星总线（MCSB）首次深空验证任务，在绕月",
+    "en": "Modular Spacecraft & First Lunar Laser Communications Demo. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "rocketry-apollo"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

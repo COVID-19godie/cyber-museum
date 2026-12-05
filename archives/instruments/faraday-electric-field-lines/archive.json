@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "faraday-electric-field-lines",
+  "branch": "instruments",
+  "zone": "electromagnetism-nuclear",
+  "provenanceType": "authoritative",
+  "year": 1831,
+  "yearLabel": "1831–1855",
+  "title": {
+    "zh": "法拉第力线概念与静电场等势面可视化",
+    "en": "Faraday's Lines of Force & Electrostatic Equipotentials"
+  },
+  "subtitle": {
+    "zh": "将「超距作用」转化为空间充满连续矢量场与等势面的科学范式跃迁",
+    "en": "From Action-at-a-Distance to Continuous Field & Potential Geometry"
+  },
+  "institution": {
+    "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+    "accessionNumber": "PHET-CHARGES-AND-FIELDS",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://phet.colorado.edu/zh_CN/simulations/charges-and-fields",
+    "image": "https://phet.colorado.edu/sims/html/charges-and-fields/latest/charges-and-fields-600.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/charges-and-fields/latest/charges-and-fields_zh_CN.html"
+  },
+  "summary": {
+    "zh": "将「超距作用」转化为空间充满连续矢量场与等势面的科学范式跃迁。19 世纪初主流物理学界普遍将电与磁视为牛顿引力式的「超距瞬时作用」。缺乏高等数学训练却极具几何直觉的迈克尔·法拉第创造性地提出了「力线（Lines of Fo",
+    "en": "From Action-at-a-Distance to Continuous Field & Potential Geometry. Interactive HTML5 simulation by PhET Boulder."
+  },
+  "tags": [
+    "PhET",
+    "Interactive Simulation",
+    "electromagnetism-nuclear"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

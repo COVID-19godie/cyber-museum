@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "hodgkin-huxley-neuron-1952",
+  "branch": "bioscience",
+  "provenanceType": "authoritative",
+  "year": 1952,
+  "yearLabel": "1952",
+  "title": {
+    "zh": "霍奇金-赫胥黎动作电位等效电路与微分方程模型",
+    "en": "Hodgkin-Huxley Action Potential Circuit & Equations"
+  },
+  "subtitle": {
+    "zh": "枪乌贼巨轴突电压钳实验破译离子通道电导动力学",
+    "en": "Voltage-Clamp Recordings in Squid Giant Axon Explaining Action Potential Spikes"
+  },
+  "institution": {
+    "name": "Marine Biological Association, Plymouth / University of Cambridge",
+    "accessionNumber": "MBA-HH-1952",
+    "country": "UK"
+  },
+  "license": "Public Domain (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Hodgkin-huxley-circuit.svg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Hodgkin-huxley-circuit.svg/1280px-Hodgkin-huxley-circuit.svg.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/neuron/latest/neuron_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【中配】神经科学的核心方程：霍奇金-赫胥黎模型 - Artem Kirsanov",
+        "url": "https://www.bilibili.com/video/BV1HknjzHEQL",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1HknjzHEQL&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "神经科学简史13：霍奇金-赫胥黎：用负反馈锁住膜电位",
+        "url": "https://www.bilibili.com/video/BV1L54h6EETa",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1L54h6EETa&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "实验标本",
+      "value": "枪乌贼（Loligo）巨轴突（直径约 0.5–1 mm）"
+    },
+    {
+      "label": "数学模型",
+      "value": "四维非线性常微分方程组（膜电位 V 与门控变量 m、h、n）"
+    }
+  ],
+  "summary": {
+    "zh": "艾伦·霍奇金与安德鲁·赫胥黎利用电压钳技术测量枪乌贼巨轴突离子电流，于 1952 年提出四维非线性微分方程组，定量重现了神经动作电位的全或无脉冲波形。",
+    "en": "Alan Hodgkin and Andrew Huxley used voltage-clamp recordings of squid giant axons in 1952 to formulate the four-dimensional differential equations governing action potentials."
+  },
+  "lineage": {
+    "follows": [
+      "ramon-y-cajal-synapse-1888",
+      "eeg-hans-berger-1924"
+    ],
+    "precedes": [
+      "perceptron-rosenblatt-1958"
+    ]
+  },
+  "tags": [
+    "Neuroscience",
+    "Biophysics",
+    "Differential Equations",
+    "Nobel"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "neuroscience-imaging"
+}

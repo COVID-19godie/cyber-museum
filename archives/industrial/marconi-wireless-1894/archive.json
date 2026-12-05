@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/people/cp36185/marconi-wireless-telegraph-company-limited",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Marconi%27s_early_transmitter_1894.png"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Marconi%27s_early_transmitter_1894.png",
+    "embedUrl": "https://phet.colorado.edu/sims/cheerpj/radio-waves/latest/radio-waves.html?simulation=radio-waves&locale=zh_CN",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "19世纪末--马可尼的早期无线电发报机复原",
+        "url": "https://www.bilibili.com/video/BV14f4y167Zr/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV14f4y167Zr&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "谁是无线电之父？特斯拉与马可尼的世纪之争",
+        "url": "https://www.bilibili.com/video/BV18M4m1274r/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV18M4m1274r&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:ALVIN_submersible.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/ALVIN_submersible.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/ALVIN_submersible.jpg",
+    "embedUrl": "https://kuula.co/share/7qp3n",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "深潜器传奇：的里雅斯特号与阿尔文号，如何刷新我们对海洋的认知",
+        "url": "https://www.bilibili.com/video/BV19K411w7pn",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV19K411w7pn&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "7种深海热液喷口真实画面：黑烟囱、帽贝蜂巢、螃蟹军团、长腿虾…最深3275米｜深海档案08",
+        "url": "https://www.bilibili.com/video/BV1MrJ268EKM",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1MrJ268EKM&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "galileo-jupiter-orbiter",
+  "branch": "aerospace",
+  "zone": "deep-space-probes",
+  "provenanceType": "authoritative",
+  "year": 1989,
+  "yearLabel": "1989–2003",
+  "title": {
+    "zh": "伽利略号木星轨道器与大气探测器",
+    "en": "Galileo Jupiter Orbiter & Atmospheric Probe"
+  },
+  "subtitle": {
+    "zh": "首次环绕木星并释放大气探测舱的深空旗舰",
+    "en": "First Spacecraft to Orbit Jupiter and Sample Its Atmosphere"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-GALILEO",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Galileo",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Galileo/Galileo.glb"
+  },
+  "summary": {
+    "zh": "首次环绕木星并释放大气探测舱的深空旗舰。1989 年由亚特兰蒂斯号航天飞机释放升空的伽利略号，经金星与地球多次引力助推于 1995 年抵达木星系统。任务期间其高增益伞状天线未能完全展开，工程师通过星上",
+    "en": "First Spacecraft to Orbit Jupiter and Sample Its Atmosphere. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "deep-space-probes"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

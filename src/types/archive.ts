@@ -97,6 +97,13 @@ export interface MuseumProfile {
   highlights: string;
 }
 
+export interface ArchiveVideo {
+  platform: 'youtube' | 'bilibili';
+  title: string;
+  url: string;
+  embedUrl?: string | null;
+}
+
 export interface ArchiveManifest {
   id: string;
   branch: ScienceBranchId;
@@ -121,6 +128,7 @@ export interface ArchiveManifest {
     model3d?: string | null;
     embedUrl?: string | null;
     iiifManifest?: string | null;
+    videos?: ArchiveVideo[];
   };
   specs?: ArchiveSpec[];
   summary: BilingualText;

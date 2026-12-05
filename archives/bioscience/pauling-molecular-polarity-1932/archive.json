@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "pauling-molecular-polarity-1932",
+  "branch": "bioscience",
+  "zone": "medical-genetics",
+  "provenanceType": "authoritative",
+  "year": 1932,
+  "yearLabel": "1932",
+  "title": {
+    "zh": "鲍林电负性标度与分子极性模型",
+    "en": "Pauling Electronegativity Scale & Molecular Polarity"
+  },
+  "subtitle": {
+    "zh": "量化原子吸引成键电子能力并解释氢键、水分子极性与生物大分子折叠",
+    "en": "Quantifying Bond Ionization Asymmetry, Dipole Moments & Biomolecular Folding"
+  },
+  "institution": {
+    "name": "California Institute of Technology / Oregon State University Libraries",
+    "accessionNumber": "CIT-PAULING-1932",
+    "country": "USA"
+  },
+  "license": "CC BY-SA 4.0 (Wikimedia Commons / PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Valores_de_electronegatividad_en_escala_de_Pauling.svg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Valores_de_electronegatividad_en_escala_de_Pauling.svg/1280px-Valores_de_electronegatividad_en_escala_de_Pauling.svg.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/molecule-polarity/latest/molecule-polarity_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【物质结构与性质】共价键的极性与分子的极性|0基础学起",
+        "url": "https://www.bilibili.com/video/BV1AN411F7U5/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1AN411F7U5&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "无机化学——电负性，极性，键角电负性，极性，键角",
+        "url": "https://www.bilibili.com/video/BV1cc411U7Zs/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cc411U7Zs&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "核心标度",
+      "value": "鲍林电负性标度 χ（氟 F = 3.98，氧 O = 3.44，氮 N = 3.04，氢 H = 2.20）"
+    },
+    {
+      "label": "能量公式",
+      "value": "|χₐ − χᵦ| = 0.102 √(ΔE)，ΔE 为异核键能超出均值部分（kJ/mol）"
+    }
+  ],
+  "summary": {
+    "zh": "莱纳斯·鲍林于 1932 年基于化学键能数据提出电负性定量标度，揭示极性共价键偶极矩与分子几何对称性的协同关系，成为阐明水分子氢键、DNA 碱基配对与蛋白质折叠的物理基石。",
+    "en": "In 1932 Linus Pauling formulated the quantitative electronegativity scale from thermochemical bond energies, explaining bond dipoles, molecular polarity, hydrogen bonding, and biomolecular folding."
+  },
+  "lineage": {
+    "follows": [
+      "dalton-atomic-model-1808",
+      "bragg-crystal-lattice-1913"
+    ],
+    "precedes": [
+      "franklin-dna-photo51",
+      "vsepr-molecular-geometry"
+    ]
+  },
+  "tags": [
+    "Electronegativity",
+    "Molecular Polarity",
+    "Pauling",
+    "Nobel",
+    "PhET"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

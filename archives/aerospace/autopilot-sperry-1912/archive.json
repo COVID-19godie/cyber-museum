@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "autopilot-sperry-1912",
+  "branch": "aerospace",
+  "year": 1914,
+  "yearLabel": "1914",
+  "title": {
+    "zh": "斯佩里陀螺自动驾驶仪与人工地平仪",
+    "en": "Sperry Gyroscopic Autopilot & Artificial Horizon"
+  },
+  "subtitle": {
+    "zh": "航空史首次实现三轴陀螺自动稳态飞行与盲飞姿态基准",
+    "en": "First Gyro-Stabilized Aircraft Autopilot & Attitude Reference"
+  },
+  "institution": {
+    "name": "Smithsonian National Air and Space Museum",
+    "accessionNumber": "NASM-SPERRY-1914",
+    "country": "USA"
+  },
+  "license": "Public Domain (Wikimedia Commons / Sketchfab Embed)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:LawrenceSperry.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/LawrenceSperry.jpg/1280px-LawrenceSperry.jpg",
+    "embedUrl": "https://sketchfab.com/models/157f1890621f4001bde00c1376a0302a/embed",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "陀螺仪的工作原理",
+        "url": "https://www.bilibili.com/video/BV19C4y1Z77B/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV19C4y1Z77B&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "加速度计与陀螺仪，惯性导航工作原理",
+        "url": "https://www.bilibili.com/video/BV1JHoRYiEDN/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1JHoRYiEDN&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "核心传感",
+      "value": "四联高速旋转陀螺仪（约 7,000–10,000 RPM）"
+    },
+    {
+      "label": "作动方式",
+      "value": "气动伺服作动器联动副翼与升降舵"
+    },
+    {
+      "label": "历史首秀",
+      "value": "1914 年 6 月 18 日巴黎航空安全竞赛脱手飞行夺冠"
+    }
+  ],
+  "summary": {
+    "zh": "1912 至 1914 年间，劳伦斯·斯佩里与埃尔默·斯佩里将高速旋转陀螺仪接入飞机舵面伺服机构，在巴黎竞赛中当众实现“双手离杆”稳定飞行，由此奠定了现代自动驾驶仪与人工地平仪的工程基石。",
+    "en": "Between 1912 and 1914, Lawrence and Elmer Sperry coupled spinning gyroscopes to pneumatic control servos, demonstrating hands-off stabilized flight in Paris and founding modern aircraft autopilots and attitude indicators."
+  },
+  "lineage": {
+    "follows": [
+      "wright-flyer-1903"
+    ],
+    "precedes": [
+      "fly-by-wire-f8"
+    ]
+  },
+  "tags": [
+    "Avionics",
+    "Autopilot",
+    "Gyroscope",
+    "Artificial Horizon"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "avionics-flight-systems",
+  "museumId": "smithsonian-nasm",
+  "monthDay": "06-18",
+  "provenanceType": "authoritative"
+}

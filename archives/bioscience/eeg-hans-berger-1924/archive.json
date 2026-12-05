@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "eeg-hans-berger-1924",
+  "branch": "bioscience",
+  "provenanceType": "authoritative",
+  "year": 1924,
+  "yearLabel": "1924–1929",
+  "title": {
+    "zh": "汉斯·伯格人类首台脑电图仪（EEG）与 α 节律",
+    "en": "Hans Berger's First Human Electroencephalogram (EEG)"
+  },
+  "subtitle": {
+    "zh": "无创记录活体人脑自发节律电位并开启临床脑波观测",
+    "en": "Non-Invasive Recording of Human Alpha Brainwaves and Clinical Electrophysiology"
+  },
+  "institution": {
+    "name": "University Hospital Jena / Wikimedia Commons",
+    "accessionNumber": "JENA-EEG-1929",
+    "country": "Germany"
+  },
+  "license": "CC BY 3.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Hans_Berger_1938.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Hans_Berger_1938.jpg",
+    "embedUrl": "https://dbrang.github.io/EEG-Dipole-Demo/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【Credamo见数】什么是EEG（脑电图）？【Credamo见数大讲堂】",
+        "url": "https://www.bilibili.com/video/BV1YZ4y1B7WA",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YZ4y1B7WA&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "【脑电图】基础课程",
+        "url": "https://www.bilibili.com/video/BV1TA411H7SE",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1TA411H7SE&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "信号幅值与频段",
+      "value": "微伏级头皮电位（10–100 μV），首次标定 α 波（8–12 Hz）与 β 波"
+    },
+    {
+      "label": "记录装置",
+      "value": "锡箔/银箔头皮电极 + 双线圈西门子镜式弦线电流计"
+    }
+  ],
+  "summary": {
+    "zh": "德国精神病学家汉斯·伯格于 1924 年首次无创记录到人类大脑头皮电位波动，并于 1929 年发表首篇脑电图论文，命名了标志性的 α 节律与 β 节律。",
+    "en": "German psychiatrist Hans Berger recorded the first non-invasive human electroencephalogram in 1924, publishing his landmark paper in 1929 defining alpha and beta brain rhythms."
+  },
+  "lineage": {
+    "follows": [
+      "ramon-y-cajal-synapse-1888"
+    ],
+    "precedes": [
+      "hodgkin-huxley-neuron-1952",
+      "mri-scanner-1977"
+    ]
+  },
+  "tags": [
+    "Neuroscience",
+    "EEG",
+    "Electrophysiology",
+    "Brain Imaging"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "neuroscience-imaging"
+}

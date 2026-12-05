@@ -18,10 +18,25 @@
     "country": "USA"
   },
   "license": "Public Domain (CC0 / Smithsonian)",
-  "mediaLayer": "native-image",
+  "mediaLayer": "native-3d",
   "links": {
     "officialPage": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/First_flight2.jpg/1280px-First_flight2.jpg"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/First_flight2.jpg/1280px-First_flight2.jpg",
+    "model3d": "https://files.innerscene.com/library/1903-wright-flyer-8a6fc0b0/eda61ab9806190caef17/smithsonian-1903-wright-flyer.glb",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "莱特兄弟的飞机：三轴控制与飞行原理",
+        "url": "https://www.bilibili.com/video/BV1Sh4y1k7HN",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Sh4y1k7HN&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "飞机之父——莱特兄弟与飞行者一号",
+        "url": "https://www.bilibili.com/video/BV1734y187mJ",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1734y187mJ&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "roland-tr808-1980",
+  "branch": "computing",
+  "provenanceType": "authoritative",
+  "year": 1980,
+  "yearLabel": "1980–1983",
+  "title": {
+    "zh": "罗兰 TR-808 晶体管节奏作曲机（Roland TR-808）",
+    "en": "Roland TR-808 Rhythm Composer"
+  },
+  "subtitle": {
+    "zh": "16 步进可编程音序器与定义嘻哈电子乐的标志性低音鼓电路",
+    "en": "16-Step Programmable Analog Drum Machine Defining Hip-Hop and Electronic Music"
+  },
+  "institution": {
+    "name": "Roland Corporation / Science Museum Group / Museum of Modern Art",
+    "accessionNumber": "ROLAND-TR808-1980",
+    "country": "Japan"
+  },
+  "license": "CC BY 2.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Roland_TR-808_Rhythm_Composer.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Roland_TR-808_Rhythm_Composer.jpg",
+    "embedUrl": "https://io808.com/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "合成器历史9：Roland TR-808、鼓机、经典的808贝斯音色",
+        "url": "https://www.bilibili.com/video/BV1W41yzaE4v",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1W41yzaE4v&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "一个你听过但是叫不出名字的鼓机（TR-808）",
+        "url": "https://www.bilibili.com/video/BV1hx2LBCEaC",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1hx2LBCEaC&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "音序架构",
+      "value": "红/橙/黄/白四色 16 步进 XOX 矩阵按键 + 4-bit 微处理器控制"
+    },
+    {
+      "label": "模拟声源",
+      "value": "16 路纯分立晶体管模拟鼓声电路（808 Sub-Bass、牛铃与沙锤噪声）"
+    }
+  ],
+  "summary": {
+    "zh": "1980 年日本罗兰公司推出的全模拟可编程鼓机 TR-808，虽最初因音色「不够仿真」在商业上早早停产，却凭借深沉浑厚的 808 底鼓与直观 16 步进音序器逆袭为嘻哈、电音与流行音乐的灵魂基石。",
+    "en": "Released in 1980 by Roland, the TR-808 combined a 16-step microprocessor sequencer with discrete analog drum circuits, evolving from an early commercial misfire into the sonic backbone of hip-hop and electronic music."
+  },
+  "lineage": {
+    "follows": [
+      "moog-synthesizer-1964"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "TR-808",
+    "Drum Machine",
+    "Step Sequencer",
+    "Electronic Music"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london",
+  "zone": "synthesizers-digital-media"
+}

@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "sorensen-ph-scale-1909",
+  "branch": "instruments",
+  "year": 1909,
+  "yearLabel": "1909",
+  "title": {
+    "zh": "索伦森 pH 标度与酸碱电离平衡",
+    "en": "Sørensen's pH Scale & Acid–Base Equilibrium"
+  },
+  "subtitle": {
+    "zh": "诞生于嘉士伯酿酒实验室、统一生物化学与工业质控的对数酸碱度标尺",
+    "en": "Logarithmic Hydrogen-Ion Scale Born at Carlsberg Laboratory"
+  },
+  "institution": {
+    "name": "Carlsberg Laboratory / Science Museum, London",
+    "accessionNumber": "CARLSBERG-PH-1909",
+    "country": "Denmark"
+  },
+  "license": "Public Domain / CC BY 4.0 (Wikimedia Commons / PhET)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Soeren_Peter_Lauritz_Soerensen_1868-1939_by_Laurberg_1918.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Soeren_Peter_Lauritz_Soerensen_1868-1939_by_Laurberg_1918.jpg",
+    "embedUrl": "https://phet.colorado.edu/sims/html/acid-base-solutions/latest/acid-base-solutions_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "索伦森在嘉士伯啤酒厂发明 pH 值",
+        "url": "https://www.bilibili.com/video/BV1SJQhBhEjK/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1SJQhBhEjK&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "【Google Doodle】纪念pH值的提出者——瑟伦·索伦森",
+        "url": "https://www.bilibili.com/video/BV1qW411P7Vu/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1qW411P7Vu&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "定义公式",
+      "value": "pH = −lg[H⁺]（以氢离子活度负对数压缩 14 个数量级）"
+    },
+    {
+      "label": "提出文献",
+      "value": "1909 年《酶研究 II：论氢离子浓度测定及其意义》"
+    },
+    {
+      "label": "交互实验",
+      "value": "PhET《酸碱溶液》：微观粒子计数与 pH 试纸/电极实测"
+    }
+  ],
+  "summary": {
+    "zh": "1909 年丹麦化学家瑟伦·索伦森在哥本哈根嘉士伯实验室研究麦芽酶催化与啤酒发酵稳定性时，首创以氢离子浓度的负十进制对数定义 pH 标度，将跨越十余个数量级的酸碱变化浓缩为 0–14 简洁标尺。",
+    "en": "In 1909 Danish chemist S. P. L. Sørensen introduced the logarithmic pH scale while studying enzyme catalysis at Copenhagen's Carlsberg Laboratory, compressing fourteen orders of magnitude into a 0–14 scale."
+  },
+  "lineage": {
+    "follows": [
+      "voltaic-pile-1800"
+    ],
+    "precedes": [
+      "franklin-dna-photo51"
+    ]
+  },
+  "tags": [
+    "pH Scale",
+    "Acid-Base",
+    "Electrochemistry",
+    "PhET"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "chemistry-spectroscopy",
+  "museumId": "science-museum-london",
+  "monthDay": "05-29",
+  "provenanceType": "authoritative"
+}

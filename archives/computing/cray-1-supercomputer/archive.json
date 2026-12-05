@@ -21,7 +21,16 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Cray-1-deutsches-museum.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Cray-1-deutsches-museum.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Cray-1-deutsches-museum.jpg",
+    "embedUrl": "https://ncar.github.io/psif2020ar/pages/Cray1.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "克雷超级计算机的兴衰【Asianometry】",
+        "url": "https://www.bilibili.com/video/BV1nf421z7j2",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1nf421z7j2&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

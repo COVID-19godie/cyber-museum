@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "viking-mars-lander",
+  "branch": "aerospace",
+  "zone": "rocketry-apollo",
+  "provenanceType": "authoritative",
+  "year": 1976,
+  "yearLabel": "1976–1982",
+  "title": {
+    "zh": "海盗号火星着陆器（Viking Lander）",
+    "en": "Viking Mars Lander"
+  },
+  "subtitle": {
+    "zh": "人类首次成功在火星表面软着陆并传回全景图像的探测器",
+    "en": "First Successful Soft Landing and Long-Term Surface Science on Mars"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-VIKING-LANDER",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Viking%20Lander",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Viking%20Lander/Viking%20Lander.glb",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "1976年海盗号火星探测器着陆",
+        "url": "https://www.bilibili.com/video/BV1eb411i7WF",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1eb411i7WF&autoplay=0"
+      }
+    ]
+  },
+  "summary": {
+    "zh": "人类首次成功在火星表面软着陆并传回全景图像的探测器。1975 年发射的维京 1 号与 2 号各由轨道器与着陆器组成。1976 年 7 月 20 日，维京 1 号着陆器在火星克律塞平原成功软着陆，开启了人类对火星地",
+    "en": "First Successful Soft Landing and Long-Term Surface Science on Mars. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "rocketry-apollo"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

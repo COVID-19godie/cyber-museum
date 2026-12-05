@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Galileo_Galilei_(1564-1642)_RMG_BHC2700.tiff",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Galileo_Galilei_%281564-1642%29_RMG_BHC2700.tiff/lossy-page1-1280px-Galileo_Galilei_%281564-1642%29_RMG_BHC2700.tiff.jpg"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Galileo_Galilei_%281564-1642%29_RMG_BHC2700.tiff/lossy-page1-1280px-Galileo_Galilei_%281564-1642%29_RMG_BHC2700.tiff.jpg",
+    "embedUrl": "https://phet.colorado.edu/sims/html/geometric-optics/latest/geometric-optics_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "重现经典-伽利略望远镜的故事",
+        "url": "https://www.bilibili.com/video/BV1w4UbBMEEM/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1w4UbBMEEM&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "伽利略改良望远镜：20倍观星原理",
+        "url": "https://www.bilibili.com/video/BV1ju4y1F7uB/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1ju4y1F7uB&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

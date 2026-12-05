@@ -22,7 +22,22 @@
   "links": {
     "officialPage": "https://science.nasa.gov/mission/juno/",
     "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Juno%20(A)/Juno%20(A).glb",
-    "image": null
+    "image": null,
+    "embedUrl": "https://eyes.nasa.gov/apps/solar-system/#/sc_juno",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "朱诺号木星近距离实拍影像合集",
+        "url": "https://www.bilibili.com/video/BV1tTQ2YjEY4",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1tTQ2YjEY4&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "木星之旅：朱诺号的核心科学发现",
+        "url": "https://www.bilibili.com/video/BV11n9gYmEZV",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV11n9gYmEZV&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

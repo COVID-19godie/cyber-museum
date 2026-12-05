@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Magnetic_resonance_imaging_(MRI)_(IA_magneticresonanc00feig).pdf",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Magnetic_resonance_imaging_%28MRI%29_%28IA_magneticresonanc00feig%29.pdf/page1-960px-Magnetic_resonance_imaging_%28MRI%29_%28IA_magneticresonanc00feig%29.pdf.jpg"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Magnetic_resonance_imaging_%28MRI%29_%28IA_magneticresonanc00feig%29.pdf/page1-960px-Magnetic_resonance_imaging_%28MRI%29_%28IA_magneticresonanc00feig%29.pdf.jpg",
+    "embedUrl": "https://phet.colorado.edu/sims/cheerpj/mri/latest/mri.html?simulation=mri",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "三维演示磁共振成像（MRI）原理！关于核磁共振成像的若干疑问，答案就在这里",
+        "url": "https://www.bilibili.com/video/BV1JN4y1T7Cj",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1JN4y1T7Cj&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "核磁共振成像MRI工作原理动画演示",
+        "url": "https://www.bilibili.com/video/BV1nz4y1u76G",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1nz4y1u76G&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

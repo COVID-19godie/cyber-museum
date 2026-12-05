@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "vsepr-molecular-geometry",
+  "branch": "instruments",
+  "year": 1957,
+  "yearLabel": "1957",
+  "title": {
+    "zh": "价层电子对互斥理论与分子立体构型",
+    "en": "VSEPR Theory & Three-Dimensional Molecular Geometry"
+  },
+  "subtitle": {
+    "zh": "吉莱斯皮与尼霍尔姆基于电子对静电排斥预测三维分子空间几何的经典模型",
+    "en": "Gillespie & Nyholm's Electron-Pair Repulsion Rules Predicting 3D Molecular Shapes"
+  },
+  "institution": {
+    "name": "University College London / McMaster University",
+    "accessionNumber": "MCM-VSEPR-1957",
+    "country": "United Kingdom / Canada"
+  },
+  "license": "CC BY-SA 3.0 (Wikimedia Commons / PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Common_molecular_geometries.png",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Common_molecular_geometries.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/molecule-shapes/latest/molecule-shapes_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "VSEPR模型与分子空间结构：价层电子对互斥模型",
+        "url": "https://www.bilibili.com/video/BV1HD4y1F7wa/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1HD4y1F7wa&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "VSEPR模型动画纯享版",
+        "url": "https://www.bilibili.com/video/BV1zU1TzQEh1/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1zU1TzQEh1&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "奠基论文",
+      "value": "Gillespie & Nyholm (1957), Quarterly Reviews"
+    },
+    {
+      "label": "经典几何",
+      "value": "直线形 (180°)、平面三角形 (120°)、正四面体 (109.5°)、八面体 (90°)"
+    },
+    {
+      "label": "交互实验",
+      "value": "PhET《分子形状》：自由添加单双三键与孤对电子观察键角形变"
+    }
+  ],
+  "summary": {
+    "zh": "1957 年罗纳德·吉莱斯皮与罗纳德·尼霍尔姆在前人基础上系统建立价层电子对互斥理论（VSEPR），仅需统计中心原子的成键电子对与孤对电子数，即可精准预测绝大多数无机与有机分子的三维立体构型与键角压缩规律。",
+    "en": "Formalized in 1957 by Ronald Gillespie and Ronald Nyholm, VSEPR theory predicts 3D molecular shapes and bond angles from simple valence electron-pair counts and lone-pair repulsion hierarchies."
+  },
+  "lineage": {
+    "follows": [
+      "dalton-atomic-model-1808"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "VSEPR",
+    "Molecular Geometry",
+    "Chemical Bonding",
+    "PhET"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "chemistry-spectroscopy",
+  "museumId": "science-museum-london",
+  "monthDay": "01-01",
+  "provenanceType": "authoritative"
+}

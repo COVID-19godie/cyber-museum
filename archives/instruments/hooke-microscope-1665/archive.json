@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Hooke_Microscope-03000276-FIG-4.jpg",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Hooke_Microscope-03000276-FIG-4.jpg/1280px-Hooke_Microscope-03000276-FIG-4.jpg"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Hooke_Microscope-03000276-FIG-4.jpg/1280px-Hooke_Microscope-03000276-FIG-4.jpg",
+    "embedUrl": "https://www.ncbionetwork.org/iet/microscope/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "关于显微镜的那些事：胡克与列文虎克",
+        "url": "https://www.bilibili.com/video/BV1kQ4y1C7MW/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kQ4y1C7MW&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "什么是细胞学说？建立的过程是怎样的？",
+        "url": "https://www.bilibili.com/video/BV1we4y1q76K/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1we4y1q76K&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

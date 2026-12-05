@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "fly-by-wire-f8",
+  "branch": "aerospace",
+  "year": 1972,
+  "yearLabel": "1972",
+  "title": {
+    "zh": "NASA F-8C 数字电传飞控验证机",
+    "en": "NASA F-8C Digital Fly-By-Wire Aircraft"
+  },
+  "subtitle": {
+    "zh": "人类首架完全取消机械备份、搭载阿波罗制导计算机的数字电传飞行器",
+    "en": "First Aircraft Flown Solely by Digital Fly-By-Wire Using an Apollo Computer"
+  },
+  "institution": {
+    "name": "NASA Armstrong Flight Research Center",
+    "accessionNumber": "NASA-DFRC-EC73-3478",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://images.nasa.gov/details/EC73-3478",
+    "image": "https://images-assets.nasa.gov/image/EC73-3478/EC73-3478~medium.jpg",
+    "embedUrl": "https://sketchfab.com/models/194c0968482645c683e1b856c5a8bfad/embed",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "【Captain Joe】电传飞行控制系统是如何工作的？（双语字幕）",
+        "url": "https://www.bilibili.com/video/BV1HZ4y1F7JW/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1HZ4y1F7JW&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "飞行控制的革命【电传系统第一集】",
+        "url": "https://www.bilibili.com/video/BV11gQ2YVEV1/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV11gQ2YVEV1&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "核心飞控机",
+      "value": "阿波罗登月指令舱制导计算机（AGC Block II）"
+    },
+    {
+      "label": "首飞日期",
+      "value": "1972 年 5 月 25 日（加州爱德华兹空军基地）"
+    },
+    {
+      "label": "冗余架构",
+      "value": "数字主控 + 三重模拟电传备份（无机械连杆）"
+    }
+  ],
+  "summary": {
+    "zh": "1972 年 5 月 25 日，NASA 德莱顿飞行研究中心将拆解自阿波罗计划的制导计算机装入一架 F-8C 战斗机，彻底拆除传统钢索与推杆，完成人类首次纯数字电传飞控首飞，直接塑造了航天飞机与现代民航客机的飞控架构。",
+    "en": "On May 25, 1972, NASA Dryden flew a modified F-8C Crusader with all mechanical linkages removed and replaced by an Apollo Guidance Computer, proving digital fly-by-wire flight control."
+  },
+  "lineage": {
+    "follows": [
+      "autopilot-sperry-1912",
+      "apollo-guidance-computer"
+    ],
+    "precedes": [
+      "space-shuttle"
+    ]
+  },
+  "tags": [
+    "NASA",
+    "Fly-By-Wire",
+    "Avionics",
+    "Apollo Computer"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "avionics-flight-systems",
+  "museumId": "nasa-jpl",
+  "monthDay": "05-25",
+  "provenanceType": "authoritative"
+}

@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "michaelis-menten-enzyme-1913",
+  "branch": "bioscience",
+  "zone": "surgical-pharmacology",
+  "provenanceType": "authoritative",
+  "year": 1913,
+  "yearLabel": "1913",
+  "title": {
+    "zh": "米氏方程与酶促反应动力学模型",
+    "en": "Michaelis-Menten Enzyme Kinetics & Lysozyme Active Site"
+  },
+  "subtitle": {
+    "zh": "建立酶-底物可逆复合物假说，开启定量药理学与酶抑制剂设计时代",
+    "en": "Reversible Enzyme-Substrate Complex Kinetics Powering Pharmacology & Drug Design"
+  },
+  "institution": {
+    "name": "Urban Hospital Berlin / RCSB Protein Data Bank (1LYZ)",
+    "accessionNumber": "RCSB-PDB-1LYZ-1913",
+    "country": "Germany / UK"
+  },
+  "license": "Public Domain (Wikimedia Commons / RCSB PDB / Mol*)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://commons.wikimedia.org/wiki/File:Michaelis-Menten-Enzymkinetik.svg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Michaelis-Menten-Enzymkinetik.svg/1280px-Michaelis-Menten-Enzymkinetik.svg.png",
+    "embedUrl": "https://molstar.org/viewer/?pdb=1lyz",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "生物化学-01-酶-米氏方程的推导。",
+        "url": "https://www.bilibili.com/video/BV1jv411k7YT/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jv411k7YT&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "[生物化学]米氏方程的推导，忘了一百遍也要推第101遍的米氏方程！",
+        "url": "https://www.bilibili.com/video/BV1LS4y197rZ/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1LS4y197rZ&autoplay=0"
+      }
+    ]
+  },
+  "specs": [
+    {
+      "label": "动力学方程",
+      "value": "v = Vmax · [S] / (Km + [S])（米氏常数 Km 表征酶对底物表观亲和力）"
+    },
+    {
+      "label": "三维展品",
+      "value": "鸡蛋白溶菌酶晶体结构（PDB: 1LYZ，1965 年人类解析的首个酶原子结构）"
+    }
+  ],
+  "summary": {
+    "zh": "1913 年莱昂诺尔·米夏埃利斯与莫德·门滕通过蔗糖酶动力学实验提出酶-底物可逆结合模型并导出米氏方程，与半世纪后大卫·菲利普斯解析的首个酶三维结构（溶菌酶 1LYZ）共同奠定现代定量酶学与靶向药物设计。",
+    "en": "In 1913 Leonor Michaelis and Maud Menten derived the hyperbolic rate equation for enzyme-substrate complexes—later illuminated at atomic resolution by the 1965 crystal structure of lysozyme (PDB 1LYZ)."
+  },
+  "lineage": {
+    "follows": [
+      "pasteur-swan-flask",
+      "sorensen-ph-scale-1909"
+    ],
+    "precedes": [
+      "fleming-penicillin-1928",
+      "insulin-structure-hodgkin-1969"
+    ]
+  },
+  "tags": [
+    "Enzymology",
+    "Biochemistry",
+    "Pharmacology",
+    "MolStar",
+    "PDB"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Enigma_Machine,_Bletchley_Park,_Milton_Keynes,_Buckinghamshire_-_geograph.org.uk_-_4407968.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Enigma_Machine%2C_Bletchley_Park%2C_Milton_Keynes%2C_Buckinghamshire_-_geograph.org.uk_-_4407968.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Enigma_Machine%2C_Bletchley_Park%2C_Milton_Keynes%2C_Buckinghamshire_-_geograph.org.uk_-_4407968.jpg",
+    "embedUrl": "https://cryptii.com/pipes/enigma-machine/",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "[中配]恩尼格玛机详解：二战加密 - Jared Owen",
+        "url": "https://www.bilibili.com/video/BV1Mmq3B6Euk",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Mmq3B6Euk&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "Enigma 恩尼格玛机模拟教程",
+        "url": "https://www.bilibili.com/video/BV1ecHxzPEin",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1ecHxzPEin&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {

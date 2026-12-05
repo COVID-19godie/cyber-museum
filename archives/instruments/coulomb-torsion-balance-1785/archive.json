@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "coulomb-torsion-balance-1785",
+  "branch": "instruments",
+  "zone": "electromagnetism-nuclear",
+  "provenanceType": "authoritative",
+  "year": 1785,
+  "yearLabel": "1785",
+  "title": {
+    "zh": "库仑扭秤与静电力平方反比定律",
+    "en": "Coulomb's Torsion Balance & Inverse-Square Law"
+  },
+  "subtitle": {
+    "zh": "以银丝扭转力矩精确定量静电相互作用的物理基石",
+    "en": "Precision Measurement of Electrostatic Force with a Torsion Balance"
+  },
+  "institution": {
+    "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+    "accessionNumber": "PHET-COULOMBS-LAW",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://phet.colorado.edu/zh_CN/simulations/coulombs-law",
+    "image": "https://phet.colorado.edu/sims/html/coulombs-law/latest/coulombs-law-600.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/coulombs-law/latest/coulombs-law_zh_CN.html"
+  },
+  "summary": {
+    "zh": "以银丝扭转力矩精确定量静电相互作用的物理基石。1785 年，法国物理学家夏尔-奥古斯丁·库仑利用自己发明的高灵敏度金属丝扭秤，首次精确测定了两个带电金属小球之间的排斥与吸引力大小，标志着静电学从定性观察正式",
+    "en": "Precision Measurement of Electrostatic Force with a Torsion Balance. Interactive HTML5 simulation by PhET Boulder."
+  },
+  "tags": [
+    "PhET",
+    "Interactive Simulation",
+    "electromagnetism-nuclear"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "tess-exoplanet-satellite",
+  "branch": "aerospace",
+  "zone": "orbital-observatories",
+  "provenanceType": "authoritative",
+  "year": 2018,
+  "yearLabel": "2018–至今",
+  "title": {
+    "zh": "凌日系外行星巡天卫星（TESS）",
+    "en": "Transiting Exoplanet Survey Satellite (TESS)"
+  },
+  "subtitle": {
+    "zh": "扫描全天区近邻亮星、为韦伯望远镜筛选目标的行星猎手",
+    "en": "All-Sky Survey for Nearby Transiting Exoplanets"
+  },
+  "institution": {
+    "name": "NASA 3D Resources",
+    "accessionNumber": "NASA3D-TRANSITING-EXOPLANET-SURVEY-SATELLITE-TESS-A",
+    "country": "USA"
+  },
+  "license": "Public Domain (NASA 3D Resources)",
+  "mediaLayer": "native-3d",
+  "links": {
+    "officialPage": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Transiting%20Exoplanet%20Survey%20Satellite%20(TESS)%20(A)",
+    "model3d": "https://cdn.jsdelivr.net/gh/nasa/NASA-3D-Resources@master/3D%20Models/Transiting%20Exoplanet%20Survey%20Satellite%20(TESS)%20(A)/Transiting%20Exoplanet%20Survey%20Satellite%20(TESS)%20(A).glb"
+  },
+  "summary": {
+    "zh": "扫描全天区近邻亮星、为韦伯望远镜筛选目标的行星猎手。作为开普勒望远镜的继任者，TESS 于 2018 年 4 月由猎鹰九号发射并进入与月球 2:1 共振的独特高椭圆轨道，视野覆盖几乎整个南北天球，专注搜寻距离太阳",
+    "en": "All-Sky Survey for Nearby Transiting Exoplanets. Official 3D model from NASA 3D Resources."
+  },
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "orbital-observatories"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

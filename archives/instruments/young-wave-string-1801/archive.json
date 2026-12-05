@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "young-wave-string-1801",
+  "branch": "instruments",
+  "zone": "optics-astronomy",
+  "provenanceType": "authoritative",
+  "year": 1801,
+  "yearLabel": "1801",
+  "title": {
+    "zh": "机械横波传播、驻波与共振实验",
+    "en": "Transverse Wave Propagation, Standing Waves & Resonance"
+  },
+  "subtitle": {
+    "zh": "揭示波速、张力、阻尼与固定/自由端反射相位的经典物理模型",
+    "en": "Wave Speed, Tension, Damping & Boundary Phase Reflection"
+  },
+  "institution": {
+    "name": "PhET Interactive Simulations (University of Colorado Boulder)",
+    "accessionNumber": "PHET-WAVE-ON-A-STRING",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (PhET Interactive Simulations)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://phet.colorado.edu/zh_CN/simulations/wave-on-a-string",
+    "image": "https://phet.colorado.edu/sims/html/wave-on-a-string/latest/wave-on-a-string-600.png",
+    "embedUrl": "https://phet.colorado.edu/sims/html/wave-on-a-string/latest/wave-on-a-string_zh_CN.html"
+  },
+  "summary": {
+    "zh": "揭示波速、张力、阻尼与固定/自由端反射相位的经典物理模型。从毕达哥拉斯研究琴弦谐音比例，到 18 世纪达朗贝尔与欧拉导出弦振动偏微分方程，再到托马斯·杨用波动叠加解释光的干涉，弹性弦上的横波始终是人类理解一切波动现象（",
+    "en": "Wave Speed, Tension, Damping & Boundary Phase Reflection. Interactive HTML5 simulation by PhET Boulder."
+  },
+  "tags": [
+    "PhET",
+    "Interactive Simulation",
+    "optics-astronomy"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

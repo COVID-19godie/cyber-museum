@@ -21,7 +21,22 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:Faraday_ring_transformer.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Faraday_ring_transformer.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Faraday_ring_transformer.jpg",
+    "embedUrl": "https://phet.colorado.edu/sims/html/faradays-law/latest/faradays-law_zh_CN.html",
+    "videos": [
+      {
+        "platform": "bilibili",
+        "title": "转动线圈为什么能发电？电磁感应3D揭秘",
+        "url": "https://www.bilibili.com/video/BV1eTcFzrEKk/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1eTcFzrEKk&autoplay=0"
+      },
+      {
+        "platform": "bilibili",
+        "title": "有趣的物理：法拉第电磁感应实验",
+        "url": "https://www.bilibili.com/video/BV1Ng4y1j79i/",
+        "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Ng4y1j79i&autoplay=0"
+      }
+    ]
   },
   "specs": [
     {
