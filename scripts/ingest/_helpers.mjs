@@ -1,0 +1,86 @@
+import fs from 'node:fs';
+import path from 'node:path';
+
+export function slugify(str, maxLen = 56) {
+  return String(str || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '')
+    .slice(0, maxLen);
+}
+
+export function parseYear(val, fallback = 1900) {
+  if (typeof val === 'number' && Number.isFinite(val)) return Math.round(val);
+  const s = String(val || '');
+  const m = s.match(/\b(1[0-9]{3}|20[0-2][0-9]|[5-9][0-9]{2})\b/);
+  if (m) return parseInt(m[1], 10);
+  const bc = s.match(/(\d{1,4})\s*(?:BCE|BC|B\.C\.)/i);
+  if (bc) return -parseInt(bc[1], 10);
+  return fallback;
+}
+
+const TERM_ZH = [
+  [/apollo/i, '阿波罗计划'],
+  [/saturn\s*v|saturn/i, '土星火箭'],
+  [/lunar\s*module|lander/i, '登月舱'],
+  [/command\s*(?:and\s*service)?\s*module/i, '指令服务舱'],
+  [/rocket|booster|thruster|engine/i, '火箭推进器'],
+  [/spacesuit|helmet|glove/i, '航天服装备'],
+  [/spacecraft|capsule|probe|satellite/i, '航天器'],
+  [/abacus/i, '算盘'],
+  [/slide\s*rule/i, '计算尺'],
+  [/calculat(?:or|ing)|arithmometer|comptometer/i, '机械计算器'],
+  [/difference\s*engine|analytical\s*engine/i, '差分机/分析机'],
+  [/computer|mainframe|microprocessor/i, '早期计算机'],
+  [/astrolabe|armillary/i, '星盘/浑仪'],
+  [/sundial|chronometer|clock/i, '计时仪器'],
+  [/microscope/i, '显微镜'],
+  [/x-?ray|radiograph|roentgen/i, 'X射线影像'],
+  [/stethoscope/i, '听诊器'],
+  [/syringe|scalpel|forceps|surgical/i, '外科医疗器械'],
+  [/dna|genetics|chromosome/i, '遗传学档案'],
+  [/vaccine|bacteria|microb|penicillin/i, '微生物与疫苗'],
+  [/bronze/i, '青铜冶金器物'],
+  [/porcelain|ceramic|pottery|stoneware|earthenware|vase|jar|bowl/i, '陶瓷工艺器物'],
+  [/iron|steel|brass|copper|gold|silver|metalwork|alloy/i, '古代金属工艺'],
+  [/telescope/i, '望远镜'],
+  [/steam\s*engine|locomotive/i, '蒸汽动力机械'],
+];
+
+export function toTitleZh(enTitle, fallbackPrefix = '数字馆藏') {
+  const clean = String(enTitle || '').trim();
+  if (!clean) return fallbackPrefix;
+  for (const [re, label] of TERM_ZH) {
+    if (re.test(clean)) {
+      return `${label}：${clean}`;
+    }
+  }
+  return `${fallbackPrefix}：${clean}`;
+}
+
+export async function fetchJson(url, options = {}, retries = 2) {
+  for (let i = 0; i <= retries; i++) {
+    try {
+      const res = await fetch(url, {
+        ...options,
+        signal: AbortSignal.timeout(15000),
+      });
+      if (!res.ok) {
+        const err = new Error(`HTTP ${res.status} for ${url}`);
+        err.status = res.status;
+        throw err;
+      }
+      return await res.json();
+    } catch (e) {
+      if (i === retries || e.status === 403 || e.status === 404 || e.status === 410 || e.status === 429) {
+        throw e;
+      }
+      await new Promise((r) => setTimeout(r, 800 * (i + 1)));
+    }
+  }
+}
+
+export function writeOutput(outPath, items) {
+  fs.mkdirSync(path.dirname(outPath), { recursive: true });
+  fs.writeFileSync(outPath, JSON.stringify(items, null, 2));
+}
