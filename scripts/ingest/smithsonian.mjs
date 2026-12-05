@@ -1,20 +1,23 @@
-import { fetchJson, parseYear, slugify, toTitleZh, writeOutput } from './_helpers.mjs';
+import { fetchJson, loadKnownDedupIds, parseCliArgs, parseYear, slugify, toTitleZh, writeOutput } from './_helpers.mjs';
 
-const args = process.argv.slice(2);
-const outIdx = args.indexOf('--out');
-const limitIdx = args.indexOf('--limit');
-const queryIdx = args.indexOf('--query');
+const cli = parseCliArgs(process.argv.slice(2), {
+  out: 'ingest/raw-smithsonian-nasm.json',
+  limit: 1500,
+  query: 'unit_code:NASM AND (Apollo OR Saturn OR Rocket OR Gemini OR Mercury OR Spacecraft) AND online_media_type:Images',
+  branch: 'aerospace',
+  zone: 'rocketry-apollo',
+});
 
-const outPath = outIdx !== -1 ? args[outIdx + 1] : 'ingest/raw-smithsonian-nasm.json';
-const targetLimit = limitIdx !== -1 ? parseInt(args[limitIdx + 1], 10) : 1500;
-const baseQuery =
-  queryIdx !== -1
-    ? args[queryIdx + 1]
-    : 'unit_code:NASM AND (Apollo OR Saturn OR Rocket OR Gemini OR Mercury OR Spacecraft) AND online_media_type:Images';
+const outPath = cli.out;
+const targetLimit = cli.limit;
+const baseQuery = cli.query;
+const targetBranch = cli.branch;
+const targetZone = cli.zone;
 
 const apiKey = process.env.SMITHSONIAN_API_KEY || 'DEMO_KEY';
 const rowsPerPage = 100;
 
+const { knownIds, knownPages } = await loadKnownDedupIds();
 const items = [];
 const seenIds = new Set();
 let start = 0;
@@ -47,7 +50,7 @@ while (items.length < targetLimit) {
     seenIds.add(id);
 
     const officialPage = dnr.record_link || (dnr.guid?.startsWith('http') ? dnr.guid : null);
-    if (!officialPage) continue;
+    if (!officialPage || knownIds.has(id) || knownPages.has(officialPage.toLowerCase())) continue;
 
     const enTitle = String(row.title || dnr.title?.content || '').trim();
     if (!enTitle) continue;
@@ -59,8 +62,8 @@ while (items.length < targetLimit) {
 
     items.push({
       id,
-      branch: 'aerospace',
-      zone: 'rocketry-apollo',
+      branch: targetBranch,
+      zone: targetZone,
       museumId: 'smithsonian-nasm',
       provenanceType: 'authoritative',
       year,
@@ -95,5 +98,5 @@ while (items.length < targetLimit) {
   await new Promise((r) => setTimeout(r, 250));
 }
 
-writeOutput(outPath, items);
+writeOutput(outPath, items, cli.dryRun);
 console.log(`✓ Fetched ${items.length} Smithsonian items -> ${outPath}`);

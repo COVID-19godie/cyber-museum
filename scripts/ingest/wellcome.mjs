@@ -1,13 +1,20 @@
-import { fetchJson, parseYear, slugify, toTitleZh, writeOutput } from './_helpers.mjs';
+import { fetchJson, loadKnownDedupIds, parseCliArgs, parseYear, slugify, toTitleZh, writeOutput } from './_helpers.mjs';
 
-const args = process.argv.slice(2);
-const outIdx = args.indexOf('--out');
-const limitIdx = args.indexOf('--limit');
+const cli = parseCliArgs(process.argv.slice(2), {
+  out: 'ingest/raw-wellcome-medical.json',
+  limit: 700,
+  branch: 'bioscience',
+  zone: 'medical-genetics',
+});
 
-const outPath = outIdx !== -1 ? args[outIdx + 1] : 'ingest/raw-wellcome-medical.json';
-const targetLimit = limitIdx !== -1 ? parseInt(args[limitIdx + 1], 10) : 700;
+const outPath = cli.out;
+const targetLimit = cli.limit;
+const targetBranch = cli.branch;
+const targetZone = cli.zone;
 
-const QUERIES = [
+const QUERIES = cli.query
+  ? cli.query.split(',').map((s) => s.trim()).filter(Boolean)
+  : [
   'microscope',
   'x-ray',
   'bacteria',
@@ -20,6 +27,7 @@ const QUERIES = [
   'cell biology',
 ];
 
+const { knownIds, knownPages } = await loadKnownDedupIds();
 const items = [];
 const seenIds = new Set();
 
@@ -57,13 +65,14 @@ for (const q of QUERIES) {
         ? iiifUrl.replace(/\/info\.json$/i, '/full/800,/0/default.jpg')
         : null;
       const officialPage = `https://wellcomecollection.org/works/${workId}`;
+      if (knownIds.has(id) || knownPages.has(officialPage.toLowerCase())) continue;
       const year = parseYear(enTitle, 1900);
 
       seenIds.add(id);
       items.push({
         id,
-        branch: 'bioscience',
-        zone: 'medical-genetics',
+        branch: targetBranch,
+        zone: targetZone,
         museumId: 'wellcome-collection',
         provenanceType: 'authoritative',
         year,
@@ -95,5 +104,5 @@ for (const q of QUERIES) {
   }
 }
 
-writeOutput(outPath, items);
+writeOutput(outPath, items, cli.dryRun);
 console.log(`✓ Fetched ${items.length} Wellcome Collection items -> ${outPath}`);

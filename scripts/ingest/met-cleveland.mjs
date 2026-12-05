@@ -1,17 +1,25 @@
-import { fetchJson, parseYear, slugify, toTitleZh, writeOutput } from './_helpers.mjs';
+import { fetchJson, loadKnownDedupIds, parseCliArgs, parseYear, slugify, toTitleZh, writeOutput } from './_helpers.mjs';
 
-const args = process.argv.slice(2);
-const outIdx = args.indexOf('--out');
-const limitIdx = args.indexOf('--limit');
+const cli = parseCliArgs(process.argv.slice(2), {
+  out: 'ingest/raw-met-cleveland.json',
+  limit: 1400,
+  branch: 'industrial',
+  zone: 'materials-metallurgy',
+});
 
-const outPath = outIdx !== -1 ? args[outIdx + 1] : 'ingest/raw-met-cleveland.json';
-const targetLimit = limitIdx !== -1 ? parseInt(args[limitIdx + 1], 10) : 1400;
+const outPath = cli.out;
+const targetLimit = cli.limit;
+const targetBranch = cli.branch;
+const targetZone = cli.zone;
 
+const { knownIds, knownPages } = await loadKnownDedupIds();
 const items = [];
 const seenIds = new Set();
 
 // 1. Cleveland Museum of Art Open Access API (CC0, fast paginated)
-const cmaQueries = ['bronze', 'porcelain', 'ceramic', 'iron', 'brass', 'astrolabe', 'gold', 'silver', 'copper', 'vessel'];
+const cmaQueries = cli.query
+  ? cli.query.split(',').map((s) => s.trim()).filter(Boolean)
+  : ['bronze', 'porcelain', 'ceramic', 'iron', 'brass', 'astrolabe', 'gold', 'silver', 'copper', 'vessel'];
 const cmaTarget = Math.min(1000, Math.floor(targetLimit * 0.75));
 
 console.log(`Fetching Cleveland Museum of Art CC0 (target=${cmaTarget})...`);
@@ -38,14 +46,14 @@ for (const q of cmaQueries) {
       const enTitle = String(row.title || '').trim();
       const officialPage = row.url;
       const image = row.images?.web?.url || null;
-      if (!enTitle || !officialPage) continue;
+      if (!enTitle || !officialPage || knownIds.has(id) || knownPages.has(officialPage.toLowerCase())) continue;
 
       const year = parseYear(row.creation_date_earliest ?? row.creation_date, 1500);
       seenIds.add(id);
       items.push({
         id,
-        branch: 'industrial',
-        zone: 'materials-metallurgy',
+        branch: targetBranch,
+        zone: targetZone,
         museumId: 'cleveland-art',
         provenanceType: 'authoritative',
         year,
@@ -111,7 +119,7 @@ try {
       if (!enTitle) continue;
 
       const id = `met-${obj.objectID}`;
-      if (seenIds.has(id)) continue;
+      if (seenIds.has(id) || knownIds.has(id) || knownPages.has(obj.objectURL.toLowerCase())) continue;
 
       const year = parseYear(obj.objectBeginDate ?? obj.objectDate, 1600);
       const image = obj.primaryImageSmall || obj.primaryImage || null;
@@ -119,8 +127,8 @@ try {
       seenIds.add(id);
       items.push({
         id,
-        branch: 'industrial',
-        zone: 'materials-metallurgy',
+        branch: targetBranch,
+        zone: targetZone,
         museumId: 'met-museum',
         provenanceType: 'authoritative',
         year,
@@ -153,5 +161,5 @@ try {
   console.warn(`The Met fetch warning: ${e.message}`);
 }
 
-writeOutput(outPath, items);
+writeOutput(outPath, items, cli.dryRun);
 console.log(`✓ Fetched ${items.length} Met + Cleveland items -> ${outPath}`);

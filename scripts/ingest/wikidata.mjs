@@ -1,8 +1,10 @@
-import { fetchJson, parseYear, toTitleZh, writeOutput } from './_helpers.mjs';
+import { fetchJson, loadKnownDedupIds, parseCliArgs, parseYear, toTitleZh, writeOutput } from './_helpers.mjs';
 
-const args = process.argv.slice(2);
-const outIdx = args.indexOf('--out');
-const outPath = outIdx !== -1 ? args[outIdx + 1] : 'ingest/raw-wikidata-heritage.json';
+const cli = parseCliArgs(process.argv.slice(2), {
+  out: 'ingest/raw-wikidata-heritage.json',
+});
+const outPath = cli.out;
+const { knownIds } = await loadKnownDedupIds();
 
 const SPARQL_QUERIES = [
   {
@@ -88,7 +90,7 @@ for (const q of SPARQL_QUERIES) {
   for (const b of data?.results?.bindings || []) {
     const uri = b.item?.value || '';
     const qid = uri.split('/').pop();
-    if (!qid || !/^Q\d+$/.test(qid) || seenQids.has(qid)) continue;
+    if (!qid || !/^Q\d+$/.test(qid) || seenQids.has(qid) || knownIds.has(`wd-${qid.toLowerCase()}`)) continue;
     seenQids.add(qid);
 
     const enTitle = b.itemLabelEn?.value?.trim();
@@ -128,5 +130,5 @@ for (const q of SPARQL_QUERIES) {
   await new Promise((r) => setTimeout(r, 300));
 }
 
-writeOutput(outPath, items);
+writeOutput(outPath, items, cli.dryRun);
 console.log(`✓ Fetched ${items.length} Wikidata items -> ${outPath}`);

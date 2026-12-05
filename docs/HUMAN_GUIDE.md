@@ -29,7 +29,21 @@
 
 ---
 
-## 4. Rewards 贡献积分与馆员升级体系
+## 4. Phase B 与 Phase C 并行协作 & 开源采集器用法
+本馆支持 **Phase B（批量 API 采集）** 与 **Phase C（人工/AI 策展精编）** 同时并行推进，靠 **目录严格隔离** 实现零 Git 冲突：
+- **Phase B（批量采集分支）**：只写入 `ingest/` 与 `claims/`，**不要修改** `archives/` 或 `curations/`。
+- **Phase C（策展精编分支）**：只写入 `archives/`（`archive.json` / `essay.md` / `widget.tsx`）与 `curations/`，**不要修改** `ingest/`。
+- **合并汇聚**：两边各自独立提 PR，合并入 `main` 时由 GitHub Actions 自动运行 `validate:archives`、`build:shards`、`build:rewards` 并发布网页。
+
+### 如何使用开源采集套件（`scripts/ingest/`）？
+仓库已开源 5 个博物馆 API 采集脚本，均支持 `--branch`、`--zone`、`--query`、`--limit`、`--out` 与 `--dry-run`，且内置礼貌限速与线上 `dedup-index.json` 预去重：
+1. 打开 `#/studio` → **「使用说明 (人类/AI)」** → 点击 **「开源采集器向导 (`scripts/ingest/`)」**。
+2. 选择博物馆数据源（Smithsonian / SMG UK / Wellcome / The Met & Cleveland / Wikidata）、目标分馆与展区、关键词和条数上限。
+3. 复制向导生成的命令在本地终端运行，再用 `node scripts/ingest/reconcile.mjs` 去重入库后提 PR 即可。
+
+---
+
+## 5. Rewards 贡献积分与馆员升级体系
 每次合并 PR 后，CI 会自动运行 `build-rewards.mjs` 扫描仓库真实产出并更新 **「策展荣誉榜」**（绝不接受手工改分）：
 - **策展精修分（鼓励高质量人工/精修）**：
   - 提交旗舰展品 `archive.json`：`+50 XP`

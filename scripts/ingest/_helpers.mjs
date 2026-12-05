@@ -80,7 +80,54 @@ export async function fetchJson(url, options = {}, retries = 2) {
   }
 }
 
-export function writeOutput(outPath, items) {
+export function writeOutput(outPath, items, dryRun = false) {
+  if (dryRun) {
+    console.log(`[dry-run] Would write ${items.length} items -> ${outPath}`);
+    return;
+  }
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
   fs.writeFileSync(outPath, JSON.stringify(items, null, 2));
+}
+
+export function parseCliArgs(argv, defaults = {}) {
+  const getFlag = (name) => {
+    const idx = argv.indexOf(name);
+    return idx !== -1 && idx + 1 < argv.length && !argv[idx + 1].startsWith('--') ? argv[idx + 1] : undefined;
+  };
+  const limitRaw = getFlag('--limit');
+  return {
+    out: getFlag('--out') ?? defaults.out,
+    limit: limitRaw !== undefined ? parseInt(limitRaw, 10) : defaults.limit,
+    query: getFlag('--query') ?? defaults.query,
+    mode: getFlag('--mode') ?? defaults.mode,
+    branch: getFlag('--branch') ?? defaults.branch,
+    zone: getFlag('--zone') ?? defaults.zone,
+    dryRun: argv.includes('--dry-run'),
+  };
+}
+
+export async function loadKnownDedupIds(
+  remoteUrl = 'https://covid-19godie.github.io/cyber-museum/data/dedup-index.json'
+) {
+  const knownIds = new Set();
+  const knownPages = new Set();
+  const ingest = (idx) => {
+    for (const id of idx?.ids || []) knownIds.add(id);
+    for (const url of idx?.officialPages || []) knownPages.add(String(url).toLowerCase());
+  };
+  try {
+    if (fs.existsSync('public/data/dedup-index.json')) {
+      ingest(JSON.parse(fs.readFileSync('public/data/dedup-index.json', 'utf8')));
+      return { knownIds, knownPages };
+    }
+  } catch {
+    // Fallback to remote dedup index
+  }
+  try {
+    const remote = await fetchJson(remoteUrl, { headers: { 'User-Agent': 'CyberMuseumIngest/1.0' } }, 0);
+    ingest(remote);
+  } catch {
+    // Offline or first run: proceed without pre-filter
+  }
+  return { knownIds, knownPages };
 }

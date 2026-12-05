@@ -15,6 +15,7 @@ import {
   Search,
   Send,
   Sparkles,
+  Terminal,
   Trophy,
   User,
 } from 'lucide-react';
@@ -184,12 +185,66 @@ const SAMPLE_BATCH_JSON = JSON.stringify(
   2
 );
 
+const CRAWLER_PRESETS = [
+  {
+    id: 'smithsonian',
+    label: 'Smithsonian Open Access (CC0)',
+    script: 'scripts/ingest/smithsonian.mjs',
+    defaultBranch: 'aerospace',
+    defaultZone: 'rocketry-apollo',
+    defaultQuery: 'unit_code:NASM AND (Apollo OR Saturn OR Rocket) AND online_media_type:Images',
+    envHint: '可选环境变量 SMITHSONIAN_API_KEY（默认使用 DEMO_KEY）',
+  },
+  {
+    id: 'smg-uk',
+    label: 'Science Museum Group UK',
+    script: 'scripts/ingest/smg-uk.mjs',
+    defaultBranch: 'computing',
+    defaultZone: 'ancient-mechanical-calc',
+    defaultQuery: 'calculator,abacus,slide rule,astrolabe',
+    envHint: '无需 API Key；支持 --mode computing / --mode medical',
+  },
+  {
+    id: 'wellcome',
+    label: 'Wellcome Collection (开放医学档案)',
+    script: 'scripts/ingest/wellcome.mjs',
+    defaultBranch: 'bioscience',
+    defaultZone: 'medical-genetics',
+    defaultQuery: 'microscope,x-ray,vaccine,genetics',
+    envHint: '无需 API Key；自动过滤 CC0 / PDM / CC-BY',
+  },
+  {
+    id: 'met-cleveland',
+    label: 'The Met + Cleveland Museum (CC0)',
+    script: 'scripts/ingest/met-cleveland.mjs',
+    defaultBranch: 'industrial',
+    defaultZone: 'materials-metallurgy',
+    defaultQuery: 'bronze,porcelain,ceramic,iron,astrolabe',
+    envHint: '无需 API Key；双馆 CC0 并发采样',
+  },
+  {
+    id: 'wikidata',
+    label: 'Wikidata SPARQL 跨库知识图谱',
+    script: 'scripts/ingest/wikidata.mjs',
+    defaultBranch: 'computing',
+    defaultZone: 'ancient-mechanical-calc',
+    defaultQuery: '',
+    envHint: '无需 API Key；自动携带 wikidataQid 与中英文标签',
+  },
+];
+
 export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
   const [tab, setTab] = useState<StudioTab>('zones');
   const [branchFilter, setBranchFilter] = useState<'all' | ScienceBranchId>('all');
   const [dedupIndex, setDedupIndex] = useState<DedupIndex | null>(null);
   const [rewards, setRewards] = useState<RewardsLedger | null>(null);
-  const [guideMode, setGuideMode] = useState<'human' | 'ai'>('human');
+  const [guideMode, setGuideMode] = useState<'human' | 'ai' | 'crawlers'>('human');
+  const [crawlerId, setCrawlerId] = useState<string>('smithsonian');
+  const [crawlerBranch, setCrawlerBranch] = useState<ScienceBranchId>('aerospace');
+  const [crawlerZone, setCrawlerZone] = useState<string>('rocketry-apollo');
+  const [crawlerQuery, setCrawlerQuery] = useState<string>(CRAWLER_PRESETS[0].defaultQuery);
+  const [crawlerLimit, setCrawlerLimit] = useState<number>(500);
+  const [crawlerDryRun, setCrawlerDryRun] = useState<boolean>(false);
   const [copiedId, setCopiedId] = useState<string | null>(null);
 
   // Dedup checker inputs
@@ -568,6 +623,37 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
       setGhStatus(`网络错误: ${e instanceof Error ? e.message : String(e)}`);
     }
   };
+
+  const selectedCrawler = CRAWLER_PRESETS.find((c) => c.id === crawlerId) ?? CRAWLER_PRESETS[0];
+  const crawlerZones = useMemo(
+    () => PLUGGABLE_ZONES.filter((z) => z.branch === crawlerBranch),
+    [crawlerBranch]
+  );
+  const crawlerCommandText = useMemo(() => {
+    const rawFile = `ingest/raw-${selectedCrawler.id}-${crawlerZone}.json`;
+    const sliceId = `${selectedCrawler.id}-${crawlerZone}`;
+    const qFlag = crawlerQuery.trim() ? ` --query "${crawlerQuery.trim().replace(/"/g, '\\"')}"` : '';
+    const dryFlag = crawlerDryRun ? ' --dry-run' : '';
+    return [
+      `# 1. 创建独立采集分支（Phase B 仅写 ingest/ 与 claims/，与 Phase C 策展零冲突）`,
+      `git checkout -b ingest/${sliceId}`,
+      ``,
+      `# 2. 运行开源博物馆采集器（自动拉取线上 dedup-index.json 预去重 + 礼貌限速）`,
+      `node ${selectedCrawler.script} --branch ${crawlerBranch} --zone ${crawlerZone} --limit ${crawlerLimit}${qFlag} --out ${rawFile}${dryFlag}`,
+      ``,
+      ...(crawlerDryRun
+        ? [`# 当前为 --dry-run 演练模式，确认条数后去掉 --dry-run 再执行下方入库命令：`]
+        : [
+            `# 3. 零 Token 查重与自动归类入库`,
+            `node scripts/ingest/reconcile.mjs ${rawFile} --slice-id ${sliceId}`,
+            `rm -f ${rawFile}`,
+            ``,
+            `# 4. 全库校验并提交 PR（只提交 ingest/，不要修改 archives/ 或 curations/）`,
+            `npm run validate:archives`,
+            `git add ingest/${sliceId}.json && git commit -m "ingest: add ${sliceId} batch"`,
+          ]),
+    ].join('\n');
+  }, [selectedCrawler, crawlerBranch, crawlerZone, crawlerQuery, crawlerLimit, crawlerDryRun]);
 
   return (
     <main className="editorial-shell">
@@ -1289,7 +1375,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
         </section>
       )}
 
-      {/* TAB 5: 使用说明 (人类 / AI) */}
+      {/* TAB 5: 使用说明 (人类 / AI / 开源采集器) */}
       {tab === 'guide' && (
         <section className="studio-panel">
           <div className="studio-zone-head" style={{ marginBottom: 14 }}>
@@ -1310,25 +1396,147 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                 <Bot size={13} style={{ verticalAlign: 'middle', marginRight: 4 }} />
                 AI Agent 零冗余接管协议 (`AGENTS.md`)
               </button>
+              <button
+                data-ai-action="guide-crawlers"
+                className={`prov-pill ${guideMode === 'crawlers' ? 'active' : ''}`}
+                onClick={() => setGuideMode('crawlers')}
+              >
+                <Terminal size={13} style={{ verticalAlign: 'middle', marginRight: 4 }} />
+                开源采集器向导 (`scripts/ingest/`)
+              </button>
             </div>
             <button
               className="icon-btn"
               data-ai-action="copy-active-guide"
               onClick={() =>
-                copyText('active-guide', guideMode === 'human' ? humanGuideMd : agentsProtocolMd)
+                copyText(
+                  'active-guide',
+                  guideMode === 'human'
+                    ? humanGuideMd
+                    : guideMode === 'ai'
+                    ? agentsProtocolMd
+                    : crawlerCommandText
+                )
               }
             >
               <ClipboardCopy size={13} />
               {copiedId === 'active-guide'
-                ? '已复制全文'
+                ? '已复制'
                 : guideMode === 'human'
                 ? '复制人类手册'
-                : '复制 AI 接管协议'}
+                : guideMode === 'ai'
+                ? '复制 AI 接管协议'
+                : '复制采集命令'}
             </button>
           </div>
-          <pre className="studio-guide-doc">
-            {guideMode === 'human' ? humanGuideMd : agentsProtocolMd}
-          </pre>
+
+          {guideMode === 'crawlers' ? (
+            <div className="studio-crawler-wizard">
+              <div className="dedup-ok" style={{ marginBottom: 14 }}>
+                <CheckCircle2 size={16} />
+                <div>
+                  <strong>Phase B + Phase C 并行目录隔离规范：</strong>
+                  Phase B（开源采集器）仅写入 <code>ingest/</code> 与 <code>claims/</code>；Phase C（双语精编与策展）仅写入{' '}
+                  <code>archives/</code> 与 <code>curations/</code>。两者可同时并行提 PR，合并入 <code>main</code> 时由 CI 自动汇总全馆分片，零 Git 冲突。
+                </div>
+              </div>
+
+              <div className="studio-form-grid">
+                <label>
+                  开源博物馆采集器
+                  <select
+                    value={crawlerId}
+                    onChange={(e) => {
+                      const next = CRAWLER_PRESETS.find((c) => c.id === e.target.value) ?? CRAWLER_PRESETS[0];
+                      setCrawlerId(next.id);
+                      setCrawlerBranch(next.defaultBranch);
+                      setCrawlerZone(next.defaultZone);
+                      setCrawlerQuery(next.defaultQuery);
+                    }}
+                  >
+                    {CRAWLER_PRESETS.map((c) => (
+                      <option key={c.id} value={c.id}>
+                        {c.label}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+
+                <label>
+                  目标分馆（Branch）
+                  <select
+                    value={crawlerBranch}
+                    onChange={(e) => {
+                      const nextBranch = e.target.value as ScienceBranchId;
+                      setCrawlerBranch(nextBranch);
+                      const firstZone = PLUGGABLE_ZONES.find((z) => z.branch === nextBranch);
+                      if (firstZone) setCrawlerZone(firstZone.id);
+                    }}
+                  >
+                    {PLUGGABLE_BRANCHES.map((b) => (
+                      <option key={b.id} value={b.id}>
+                        {b.name.zh} ({b.id})
+                      </option>
+                    ))}
+                  </select>
+                </label>
+
+                <label>
+                  目标展区（Zone）
+                  <select value={crawlerZone} onChange={(e) => setCrawlerZone(e.target.value)}>
+                    {crawlerZones.map((z) => (
+                      <option key={z.id} value={z.id}>
+                        {z.name.zh} ({z.id})
+                      </option>
+                    ))}
+                  </select>
+                </label>
+
+                <label>
+                  抓取上限（--limit）
+                  <input
+                    type="number"
+                    min={10}
+                    max={5000}
+                    step={50}
+                    value={crawlerLimit}
+                    onChange={(e) => setCrawlerLimit(Math.max(10, Number(e.target.value) || 500))}
+                  />
+                </label>
+
+                <label style={{ gridColumn: '1 / -1' }}>
+                  检索关键词（--query，逗号分隔或 API 语法；留空则使用脚本默认主题）
+                  <input
+                    value={crawlerQuery}
+                    onChange={(e) => setCrawlerQuery(e.target.value)}
+                    placeholder="例如：telescope,microscope,spectrometer"
+                  />
+                </label>
+              </div>
+
+              <div className="studio-actions" style={{ marginTop: 10, justifyContent: 'space-between' }}>
+                <label style={{ display: 'inline-flex', alignItems: 'center', gap: 8, fontSize: 13 }}>
+                  <input
+                    type="checkbox"
+                    checked={crawlerDryRun}
+                    onChange={(e) => setCrawlerDryRun(e.target.checked)}
+                  />
+                  启用 <code>--dry-run</code>（仅探测条数，不写入本地文件）
+                </label>
+                <span className="pavilion-tagline" style={{ fontSize: 12 }}>
+                  提示：{selectedCrawler.envHint}
+                </span>
+              </div>
+
+              <pre className="studio-guide-doc" style={{ marginTop: 12 }}>
+                {crawlerCommandText}
+              </pre>
+            </div>
+          ) : (
+            <pre className="studio-guide-doc">
+              {guideMode === 'human' ? humanGuideMd : agentsProtocolMd}
+            </pre>
+          )}
         </section>
       )}
 

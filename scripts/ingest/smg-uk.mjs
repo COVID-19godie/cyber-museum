@@ -1,21 +1,19 @@
-import { fetchJson, parseYear, slugify, toTitleZh, writeOutput } from './_helpers.mjs';
+import { fetchJson, loadKnownDedupIds, parseCliArgs, parseYear, slugify, toTitleZh, writeOutput } from './_helpers.mjs';
 
-const args = process.argv.slice(2);
-const outIdx = args.indexOf('--out');
-const limitIdx = args.indexOf('--limit');
-const modeIdx = args.indexOf('--mode');
+const cli = parseCliArgs(process.argv.slice(2), {
+  mode: 'computing',
+  limit: 600,
+});
 
-const mode = modeIdx !== -1 ? args[modeIdx + 1] : 'computing';
-const outPath =
-  outIdx !== -1
-    ? args[outIdx + 1]
-    : mode === 'medical'
-      ? 'ingest/raw-smg-medical.json'
-      : 'ingest/raw-smg-computing.json';
-const targetLimit = limitIdx !== -1 ? parseInt(args[limitIdx + 1], 10) : mode === 'medical' ? 600 : 600;
+const mode = cli.mode;
+const outPath = cli.out || (mode === 'medical' ? 'ingest/raw-smg-medical.json' : 'ingest/raw-smg-computing.json');
+const targetLimit = cli.limit;
+const targetBranch = cli.branch || (mode === 'medical' ? 'bioscience' : 'computing');
+const targetZone = cli.zone || (mode === 'medical' ? 'medical-genetics' : 'ancient-mechanical-calc');
 
-const QUERIES =
-  mode === 'medical'
+const QUERIES = cli.query
+  ? cli.query.split(',').map((s) => s.trim()).filter(Boolean)
+  : mode === 'medical'
     ? [
         'microscope',
         'x-ray',
@@ -45,6 +43,7 @@ const HEADERS = {
     'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
 };
 
+const { knownIds, knownPages } = await loadKnownDedupIds();
 const items = [];
 const seenIds = new Set();
 
@@ -82,7 +81,7 @@ for (const q of QUERIES) {
       if (mode === 'computing' && year > 1935) continue;
 
       const officialPage = d.links?.self;
-      if (!officialPage) continue;
+      if (!officialPage || knownIds.has(id) || knownPages.has(officialPage.toLowerCase())) continue;
 
       const mm = attr.multimedia?.[0]?.['@processed'];
       let image = mm?.large_thumbnail?.location || mm?.medium?.location || null;
@@ -96,8 +95,8 @@ for (const q of QUERIES) {
       seenIds.add(id);
       items.push({
         id,
-        branch: mode === 'medical' ? 'bioscience' : 'computing',
-        zone: mode === 'medical' ? 'medical-genetics' : 'ancient-mechanical-calc',
+        branch: targetBranch,
+        zone: targetZone,
         museumId: 'smg-uk',
         provenanceType: 'authoritative',
         year,
@@ -129,5 +128,5 @@ for (const q of QUERIES) {
   }
 }
 
-writeOutput(outPath, items);
+writeOutput(outPath, items, cli.dryRun);
 console.log(`✓ Fetched ${items.length} SMG UK items -> ${outPath}`);
