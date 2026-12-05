@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T10:11:53.488Z",
+  "generatedAt": "2026-12-05T10:16:40.379Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
-  "totalIndexedExhibits": 12504,
+  "totalIndexedExhibits": 13446,
   "totalZones": 28,
   "openClaims": [],
   "topNeededZones": [
@@ -47,9 +47,9 @@
         "zh": "天文测绘与光学仪器",
         "en": "Optics & Astronomy"
       },
-      "currentCount": 177,
+      "currentCount": 257,
       "targetCount": 2500,
-      "gap": 2323,
+      "gap": 2243,
       "recommendedSources": [
         "Science Museum Group UK",
         "Museo Galileo",
@@ -64,9 +64,9 @@
         "zh": "行星际与深空探测器",
         "en": "Deep-Space Probes"
       },
-      "currentCount": 197,
+      "currentCount": 261,
       "targetCount": 2500,
-      "gap": 2303,
+      "gap": 2239,
       "recommendedSources": [
         "NASA 3D",
         "NASA Images API",

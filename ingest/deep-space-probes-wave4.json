@@ -1,0 +1,2433 @@
+[
+  {
+    "id": "smg-co40353",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1975,
+    "yearLabel": "1975 (original)",
+    "title": {
+      "zh": "航天器：Model of Viking 1 orbiter space probe, c. 1975",
+      "en": "Model of Viking 1 orbiter space probe, c. 1975"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1977-620",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/492/813/large_thumbnail_smg00155213.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co40353/model-of-viking-1-orbiter-space-probe-c-1975",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of Viking 1 orbiter space probe, c. 1975」（1975 (original)），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "viking",
+        "probe"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8419097",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1992,
+    "yearLabel": "1992",
+    "title": {
+      "zh": "航天器：Full-size model of Luna 9 space probe",
+      "en": "Full-size model of Luna 9 space probe"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "YA&S5",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8419097/full-size-model-of-luna-9-space-probe",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Full-size model of Luna 9 space probe」（1992），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "probe"
+      ]
+    }
+  },
+  {
+    "id": "smg-co40032",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1976,
+    "yearLabel": "1976",
+    "title": {
+      "zh": "登月舱：Viking Lander biology experiment",
+      "en": "Viking Lander biology experiment"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1986-988",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/59/504/large_thumbnail_1986_0988__0002_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co40032/viking-lander-biology-experiment",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Viking Lander biology experiment」（1976），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "viking",
+        "lander"
+      ]
+    }
+  },
+  {
+    "id": "smg-co39980",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1976,
+    "yearLabel": "1976 (original)",
+    "title": {
+      "zh": "登月舱：Model of Mars Expedition Viking Lander, 1976",
+      "en": "Model of Mars Expedition Viking Lander, 1976"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1977-454",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/389/262/large_thumbnail_1977_0454__0023_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co39980/model-of-mars-expedition-viking-lander-1976",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of Mars Expedition Viking Lander, 1976」（1976 (original)），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "viking",
+        "lander"
+      ]
+    }
+  },
+  {
+    "id": "smg-co39986",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1973,
+    "yearLabel": "1973",
+    "title": {
+      "zh": "航天器：Model of Mariner 10 spacecraft, 1973.",
+      "en": "Model of Mariner 10 spacecraft, 1973."
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1986-851",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/492/817/large_thumbnail_smg00155217.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co39986/model-of-mariner-10-spacecraft-1973",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of Mariner 10 spacecraft, 1973.」（1973），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "mariner"
+      ]
+    }
+  },
+  {
+    "id": "smg-co40369",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1978,
+    "yearLabel": "1978 (original)",
+    "title": {
+      "zh": "航天器：Model of Pioneer's Venus expedition spacecraft, 1978",
+      "en": "Model of Pioneer's Venus expedition spacecraft, 1978"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1978-143",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/492/815/large_thumbnail_smg00155215.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co40369/model-of-pioneers-venus-expedition-spacecraft-1978",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of Pioneer's Venus expedition spacecraft, 1978」（1978 (original)），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "pioneer"
+      ]
+    }
+  },
+  {
+    "id": "smg-co39989",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1971,
+    "yearLabel": "1971 (original)",
+    "title": {
+      "zh": "航天器：Model of Mars 3 spacecraft, 1971",
+      "en": "Model of Mars 3 spacecraft, 1971"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1986-854",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/492/812/large_thumbnail_smg00155212.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co39989/model-of-mars-3-spacecraft-1971",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of Mars 3 spacecraft, 1971」（1971 (original)），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co8729416",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1997,
+    "yearLabel": "1997-2000",
+    "title": {
+      "zh": "航天器：Pin badge of the Huygens probe",
+      "en": "Pin badge of the Huygens probe"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2022-1197",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/466/763/large_thumbnail_smg00126002.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8729416/pin-badge-of-the-huygens-probe",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Pin badge of the Huygens probe」（1997-2000），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "probe"
+      ]
+    }
+  },
+  {
+    "id": "smg-co39987",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1972,
+    "yearLabel": "1972 (original)",
+    "title": {
+      "zh": "航天器：Model of Pioneer 10/11 Spacecraft, c. 1972",
+      "en": "Model of Pioneer 10/11 Spacecraft, c. 1972"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1986-852",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/492/814/large_thumbnail_smg00155214.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co39987/model-of-pioneer-10-11-spacecraft-c-1972",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of Pioneer 10/11 Spacecraft, c. 1972」（1972 (original)），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "pioneer"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8406873",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1954,
+    "yearLabel": "1954-1964",
+    "title": {
+      "zh": "英国科学博物馆计算器物：D-700 photographic facsimile receiver",
+      "en": "D-700 photographic facsimile receiver"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "Y1988.151",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/528/231/large_thumbnail_smg00217574.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8406873/d-700-photographic-facsimile-receiver",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「D-700 photographic facsimile receiver」（1954-1964），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co8863385",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 2003,
+    "yearLabel": "2003-2006",
+    "title": {
+      "zh": "航天器：Octagonal card with information about New Horizons probe to Pluto",
+      "en": "Octagonal card with information about New Horizons probe to Pluto"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2021-561/703",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/645/524/large_thumbnail_smg00256284__0001_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8863385/octagonal-card-with-information-about-new-horizons-probe-to-pluto",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Octagonal card with information about New Horizons probe to Pluto」（2003-2006），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "high",
+      "score": 3,
+      "matched": [
+        "new horizons",
+        "probe"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8457473",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 2014,
+    "yearLabel": "2014",
+    "title": {
+      "zh": "航天器：envelope with Rosetta Probe mission commemorative postmark, 2014",
+      "en": "envelope with Rosetta Probe mission commemorative postmark, 2014"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2015-289",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/650/262/large_thumbnail_smg00004043__0001_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8457473/envelope-with-rosetta-probe-mission-commemorative-postmark-2014",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「envelope with Rosetta Probe mission commemorative postmark, 2014」（2014），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "probe"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8457472",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 2014,
+    "yearLabel": "2014",
+    "title": {
+      "zh": "航天器：envelope with Rosetta Probe mission commemorative postmark, 2014",
+      "en": "envelope with Rosetta Probe mission commemorative postmark, 2014"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2015-295",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/650/260/large_thumbnail_smg00004042__0001_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8457472/envelope-with-rosetta-probe-mission-commemorative-postmark-2014",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「envelope with Rosetta Probe mission commemorative postmark, 2014」（2014），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "probe"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8457471",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 2014,
+    "yearLabel": "2014",
+    "title": {
+      "zh": "航天器：envelope with Rosetta Probe mission commemorative postmark, 2014",
+      "en": "envelope with Rosetta Probe mission commemorative postmark, 2014"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2015-300",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/650/264/large_thumbnail_smg00004044__0001_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8457471/envelope-with-rosetta-probe-mission-commemorative-postmark-2014",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「envelope with Rosetta Probe mission commemorative postmark, 2014」（2014），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "probe"
+      ]
+    }
+  },
+  {
+    "id": "smg-co39988",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1977,
+    "yearLabel": "1977 (original)",
+    "title": {
+      "zh": "航天器：Model of Voyager 1 spacecraft, 1977",
+      "en": "Model of Voyager 1 spacecraft, 1977"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1986-853",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co39988/model-of-voyager-1-spacecraft-1977",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of Voyager 1 spacecraft, 1977」（1977 (original)），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "voyager"
+      ]
+    }
+  },
+  {
+    "id": "smg-co55918",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1880,
+    "yearLabel": "1880",
+    "title": {
+      "zh": "古代金属工艺：Space reference unit for \"Blue Steel\" type no.305027",
+      "en": "Space reference unit for \"Blue Steel\" type no.305027"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1993-31",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co55918/space-reference-unit-for-blue-steel-type-no-305027",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Space reference unit for \"Blue Steel\" type no.305027」（1880），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co8060751",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1992,
+    "yearLabel": "1992-1995",
+    "title": {
+      "zh": "航天器：Gravity Probe B gyroscope rotor and housing",
+      "en": "Gravity Probe B gyroscope rotor and housing"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2005-75",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/6/741/large_thumbnail_2005_0075__0007_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8060751/gravity-probe-b-gyroscope-rotor-and-housing",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Gravity Probe B gyroscope rotor and housing」（1992-1995），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "probe"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8084309",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1990,
+    "yearLabel": "circa 1995",
+    "title": {
+      "zh": "航天器：Fluxgate Magnetometer probe from Cassini mission (prototype)",
+      "en": "Fluxgate Magnetometer probe from Cassini mission (prototype)"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2025-931",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/751/237/large_thumbnail_2025_0931__0003_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8084309/fluxgate-magnetometer-probe-from-cassini-mission-prototype",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fluxgate Magnetometer probe from Cassini mission (prototype)」（circa 1995），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "cassini",
+        "probe"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8863808",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 2009,
+    "yearLabel": "2009",
+    "title": {
+      "zh": "航天器：Astrophysical Journal issue showing results of five years of observations of the cosmic microwave background by the WMAP probe",
+      "en": "Astrophysical Journal issue showing results of five years of observations of the cosmic microwave background by the WMAP probe"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2021-561/233",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/662/172/large_thumbnail_smg00256330__0002_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8863808/astrophysical-journal-issue-showing-results-of-five-years-of-observations-of-the-cosmic-microwave-background-by-the-wmap-probe",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Astrophysical Journal issue showing results of five years of observations of the cosmic microwave background by the WMAP probe」（2009），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "probe"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8863807",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1880,
+    "yearLabel": "1880",
+    "title": {
+      "zh": "航天器：Astrophysical Journal issue showing results of seven years of observations of the cosmic microwave background by the WMAP probe",
+      "en": "Astrophysical Journal issue showing results of seven years of observations of the cosmic microwave background by the WMAP probe"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2021-561/232",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/645/537/large_thumbnail_smg00256329__0001_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8863807/astrophysical-journal-issue-showing-results-of-seven-years-of-observations-of-the-cosmic-microwave-background-by-the-wmap-probe",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Astrophysical Journal issue showing results of seven years of observations of the cosmic microwave background by the WMAP probe」（1880），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "probe"
+      ]
+    }
+  },
+  {
+    "id": "smg-co5751",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1955,
+    "yearLabel": "1955-1970",
+    "title": {
+      "zh": "航天器：probe",
+      "en": "probe"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1994-1154",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/375/216/large_thumbnail_smg00092300.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co5751/probe",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「probe」（1955-1970），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "probe"
+      ]
+    }
+  },
+  {
+    "id": "smg-co126370",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1880,
+    "yearLabel": "1880",
+    "title": {
+      "zh": "航天器：Probe",
+      "en": "Probe"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "A624037",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/398/522/large_thumbnail_smg00193572.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co126370/probe",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Probe」（1880），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "probe"
+      ]
+    }
+  },
+  {
+    "id": "smg-co124357",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1880,
+    "yearLabel": "1880",
+    "title": {
+      "zh": "航天器：Probe",
+      "en": "Probe"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "A121411",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/393/874/large_thumbnail_smg00164207.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co124357/probe",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Probe」（1880），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "probe"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8713835",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1880,
+    "yearLabel": "1880",
+    "title": {
+      "zh": "航天器：Probe",
+      "en": "Probe"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "A43220",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/457/427/large_thumbnail_smg00280911.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8713835/probe",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Probe」（1880），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "probe"
+      ]
+    }
+  },
+  {
+    "id": "smg-co124612",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1880,
+    "yearLabel": "1880",
+    "title": {
+      "zh": "航天器：Probe",
+      "en": "Probe"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "A623949",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/398/424/large_thumbnail_smg00193029.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co124612/probe",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Probe」（1880），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "probe"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8407535",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1965,
+    "yearLabel": "1965",
+    "title": {
+      "zh": "英国科学博物馆计算器物：NASA Space Station Toy",
+      "en": "NASA Space Station Toy"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "Y1990.57.2.2",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/220/274/large_thumbnail_cd0271_009_070209_1990_57_2_space_station_model.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8407535/nasa-space-station-toy",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「NASA Space Station Toy」（1965），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "space station"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8454486",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 2014,
+    "yearLabel": "2014",
+    "title": {
+      "zh": "航天器：Toy duck used in preparation for the Rosetta probe mission, 2014",
+      "en": "Toy duck used in preparation for the Rosetta probe mission, 2014"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2015-211",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/504/835/large_thumbnail_2015_0211__0001_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8454486/toy-duck-used-in-preparation-for-the-rosetta-probe-mission-2014",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Toy duck used in preparation for the Rosetta probe mission, 2014」（2014），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "probe"
+      ]
+    }
+  },
+  {
+    "id": "smg-co9020276",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 2012,
+    "yearLabel": "2012",
+    "title": {
+      "zh": "英国科学博物馆计算器物：Early emobssed hologram (digital) by Frank Fan image by Martin Richardson of rosetta",
+      "en": "Early emobssed hologram (digital) by Frank Fan image by Martin Richardson of rosetta"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2025-686",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co9020276/early-emobssed-hologram-digital-by-frank-fan-image-by-martin-richardson-of-rosetta",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Early emobssed hologram (digital) by Frank Fan image by Martin Richardson of rosetta」（2012），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co8407785",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1980,
+    "yearLabel": "1980-1989",
+    "title": {
+      "zh": "航天器：Vostok Spacecraft Model",
+      "en": "Vostok Spacecraft Model"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "Y1990.253.1",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/236/402/large_thumbnail_cd0189_055_051118_1990_253_vostok_space_capsule_model.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8407785/vostok-spacecraft-model",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Vostok Spacecraft Model」（1980-1989），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "vostok"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8407788",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1880,
+    "yearLabel": "1880",
+    "title": {
+      "zh": "航天器：Box for Mercury Spacecraft Model",
+      "en": "Box for Mercury Spacecraft Model"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "Y1990.254.2",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/479/0/large_thumbnail_smg00248749.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8407788/box-for-mercury-spacecraft-model",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Box for Mercury Spacecraft Model」（1880），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co8407814",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1988,
+    "yearLabel": "1988",
+    "title": {
+      "zh": "航天器：\"Orient Express\" Spacecraft Model Kit",
+      "en": "\"Orient Express\" Spacecraft Model Kit"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "Y1990.459",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/477/84/large_thumbnail_smg00246293.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8407814/orient-express-spacecraft-model-kit",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「\"Orient Express\" Spacecraft Model Kit」（1988），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co8407789",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1984,
+    "yearLabel": "1984",
+    "title": {
+      "zh": "阿波罗计划：Box for Apollo Spacecraft Command Module Model",
+      "en": "Box for Apollo Spacecraft Command Module Model"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "Y1990.255.1",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/126/141/large_thumbnail_cd0707_053_130528_1990_157_1_apollo_spacecraft_model_kit.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8407789/box-for-apollo-spacecraft-command-module-model",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Box for Apollo Spacecraft Command Module Model」（1984），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "apollo",
+        "阿波罗"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8407806",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1985,
+    "yearLabel": "1985",
+    "title": {
+      "zh": "航天器：Spacecraft model",
+      "en": "Spacecraft model"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "Y1990.358",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8407806/spacecraft-model",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Spacecraft model」（1985），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co39978",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1880,
+    "yearLabel": "1880",
+    "title": {
+      "zh": "航天器：Mariner 10 spacecraft model",
+      "en": "Mariner 10 spacecraft model"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1978-141",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co39978/mariner-10-spacecraft-model",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Mariner 10 spacecraft model」（1880），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "mariner"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8407787",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1880,
+    "yearLabel": "1880",
+    "title": {
+      "zh": "航天器：Mercury Spacecraft Scale Model",
+      "en": "Mercury Spacecraft Scale Model"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "Y1990.254.1",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8407787/mercury-spacecraft-scale-model",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Mercury Spacecraft Scale Model」（1880），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co523650",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1969,
+    "yearLabel": "1969",
+    "title": {
+      "zh": "航天器：Airfix model, Orion spacecraft",
+      "en": "Airfix model, Orion spacecraft"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "L2000-4426",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co523650/airfix-model-orion-spacecraft",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Airfix model, Orion spacecraft」（1969），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ai"
+      ]
+    }
+  },
+  {
+    "id": "smg-co40368",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1970,
+    "yearLabel": "1970-1978",
+    "title": {
+      "zh": "航天器：Pioneer 11 spacecraft (launched 1973) model",
+      "en": "Pioneer 11 spacecraft (launched 1973) model"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1978-142",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co40368/pioneer-11-spacecraft-launched-1973-model",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Pioneer 11 spacecraft (launched 1973) model」（1970-1978），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "pioneer"
+      ]
+    }
+  },
+  {
+    "id": "smg-co40297",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1972,
+    "yearLabel": "1972-1974",
+    "title": {
+      "zh": "航天器：X4 (Miranda) satellite integration model spacecraft",
+      "en": "X4 (Miranda) satellite integration model spacecraft"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1975-208",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co40297/x4-miranda-satellite-integration-model-spacecraft",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「X4 (Miranda) satellite integration model spacecraft」（1972-1974），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co39985",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1985,
+    "yearLabel": "1985",
+    "title": {
+      "zh": "航天器：Scale model of the Hipparcos (High Precision Parallax Collecting Satellite) Astrometry Spacecraft, 1:6",
+      "en": "Scale model of the Hipparcos (High Precision Parallax Collecting Satellite) Astrometry Spacecraft, 1:6"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1986-850",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/6/331/large_thumbnail_1986_0850__0001_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co39985/scale-model-of-the-hipparcos-high-precision-parallax-collecting-satellite-astrometry-spacecraft-1-6",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Scale model of the Hipparcos (High Precision Parallax Collecting Satellite) Astrometry Spacecraft, 1:6」（1985），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co8407786",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1980,
+    "yearLabel": "1980-1989",
+    "title": {
+      "zh": "航天器：Box for Vostok Spacecraft Kit",
+      "en": "Box for Vostok Spacecraft Kit"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "Y1990.253.2",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/477/825/large_thumbnail_smg00247173.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8407786/box-for-vostok-spacecraft-kit",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Box for Vostok Spacecraft Kit」（1980-1989），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "vostok"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8407792",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1984,
+    "yearLabel": "1984",
+    "title": {
+      "zh": "阿波罗计划：Apollo Lunar Module Model Kit",
+      "en": "Apollo Lunar Module Model Kit"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "Y1990.256.2",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/126/139/large_thumbnail_cd0707_050_130528_1990_256_2_box_for_apollo_lunar_module_model_kit.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8407792/apollo-lunar-module-model-kit",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Apollo Lunar Module Model Kit」（1984），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "high",
+      "score": 3,
+      "matched": [
+        "apollo",
+        "lunar module",
+        "阿波罗"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8082636",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1995,
+    "yearLabel": "1995",
+    "title": {
+      "zh": "英国科学博物馆计算器物：SOHO Coronal Diagnostic Spectrometer (CDS)",
+      "en": "SOHO Coronal Diagnostic Spectrometer (CDS)"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "L2007-4020",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8082636/soho-coronal-diagnostic-spectrometer-cds",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「SOHO Coronal Diagnostic Spectrometer (CDS)」（1995），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "spectrometer"
+      ]
+    }
+  },
+  {
+    "id": "smg-co39892",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1982,
+    "yearLabel": "c.1982",
+    "title": {
+      "zh": "英国科学博物馆计算器物：Model of Russian Salyut 6 space station with Soyuz Ferry",
+      "en": "Model of Russian Salyut 6 space station with Soyuz Ferry"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1985-1332",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co39892/model-of-russian-salyut-6-space-station-with-soyuz-ferry",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of Russian Salyut 6 space station with Soyuz Ferry」（c.1982），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "space station"
+      ]
+    }
+  },
+  {
+    "id": "smg-co524452",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1880,
+    "yearLabel": "1880",
+    "title": {
+      "zh": "阿波罗计划：Scale model of Apollo lunar excursion module, 1:48",
+      "en": "Scale model of Apollo lunar excursion module, 1:48"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1974-609/1",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/469/823/large_thumbnail_smg00155166.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co524452/scale-model-of-apollo-lunar-excursion-module-1-48",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Scale model of Apollo lunar excursion module, 1:48」（1880），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "apollo",
+        "阿波罗"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8408211",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1880,
+    "yearLabel": "1880",
+    "title": {
+      "zh": "英国科学博物馆计算器物：Box for toy",
+      "en": "Box for toy"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "Y1992.56.2",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8408211/box-for-toy",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Box for toy」（1880），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co8863693",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 2010,
+    "yearLabel": "2010-2014",
+    "title": {
+      "zh": "航天器：Model of Virgin Galactic spacecraft",
+      "en": "Model of Virgin Galactic spacecraft"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2021-561/393",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/644/910/large_thumbnail_smg00255970__0001_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8863693/model-of-virgin-galactic-spacecraft",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of Virgin Galactic spacecraft」（2010-2014），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co8656833",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1945,
+    "yearLabel": "1945-1975",
+    "title": {
+      "zh": "航天器：Model of a Gemini spacecraft",
+      "en": "Model of a Gemini spacecraft"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2008-18/57",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/363/649/large_thumbnail_smg00089126.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8656833/model-of-a-gemini-spacecraft",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of a Gemini spacecraft」（1945-1975），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "gemini"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8407815",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1976,
+    "yearLabel": "1976",
+    "title": {
+      "zh": "阿波罗计划：Scale Model of Apollo Saturn 5 Spacecraft",
+      "en": "Scale Model of Apollo Saturn 5 Spacecraft"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "Y1990.550",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/477/90/large_thumbnail_smg00246300.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8407815/scale-model-of-apollo-saturn-5-spacecraft",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Scale Model of Apollo Saturn 5 Spacecraft」（1976），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "apollo",
+        "阿波罗"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8656835",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1945,
+    "yearLabel": "1945-1975",
+    "title": {
+      "zh": "航天器：Model of a re-entry hemisphere spacecraft",
+      "en": "Model of a re-entry hemisphere spacecraft"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2008-18/58",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/363/651/large_thumbnail_smg00089128.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8656835/model-of-a-re-entry-hemisphere-spacecraft",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of a re-entry hemisphere spacecraft」（1945-1975），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co8448702",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 2006,
+    "yearLabel": "2006",
+    "title": {
+      "zh": "航天器：1:15 scale model of the Philae spacecraft",
+      "en": "1:15 scale model of the Philae spacecraft"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2015-509",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/487/599/large_thumbnail_smg00154554.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8448702/1-15-scale-model-of-the-philae-spacecraft",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「1:15 scale model of the Philae spacecraft」（2006），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co8656834",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1945,
+    "yearLabel": "1945-1975",
+    "title": {
+      "zh": "航天器：Model of an entry cone from a spacecraft",
+      "en": "Model of an entry cone from a spacecraft"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2008-18/61",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/363/650/large_thumbnail_smg00089127.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8656834/model-of-an-entry-cone-from-a-spacecraft",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of an entry cone from a spacecraft」（1945-1975），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co8934952",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 2018,
+    "yearLabel": "2018",
+    "title": {
+      "zh": "航天器：Model of JAXA's Hayabusa2 spacecraft, 1:20 scale",
+      "en": "Model of JAXA's Hayabusa2 spacecraft, 1:20 scale"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "L2023-27",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/711/23/large_thumbnail_l2023_0027__0005_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8934952/model-of-jaxas-hayabusa2-spacecraft-1-20-scale",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of JAXA's Hayabusa2 spacecraft, 1:20 scale」（2018），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co8656832",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1945,
+    "yearLabel": "1945-1975",
+    "title": {
+      "zh": "航天器：Model of a lifting re-entry shape spacecraft",
+      "en": "Model of a lifting re-entry shape spacecraft"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2008-18/60",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/363/648/large_thumbnail_smg00089125.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8656832/model-of-a-lifting-re-entry-shape-spacecraft",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of a lifting re-entry shape spacecraft」（1945-1975），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co8082633",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1995,
+    "yearLabel": "1995",
+    "title": {
+      "zh": "英国科学博物馆计算器物：FONEMA, Mars 96",
+      "en": "FONEMA, Mars 96"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "L2007-4018",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8082633/fonema-mars-96",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「FONEMA, Mars 96」（1995），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co8656830",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1945,
+    "yearLabel": "1945-1975",
+    "title": {
+      "zh": "航天器：Model of a re-entry body from a spacecraft",
+      "en": "Model of a re-entry body from a spacecraft"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2008-18/62",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/363/646/large_thumbnail_smg00089123.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8656830/model-of-a-re-entry-body-from-a-spacecraft",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of a re-entry body from a spacecraft」（1945-1975），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co8407812",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1980,
+    "yearLabel": "1980-1989",
+    "title": {
+      "zh": "航天器：Soyuz Spacecraft Module",
+      "en": "Soyuz Spacecraft Module"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "Y1990.457",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/126/140/large_thumbnail_cd0707_051_130528_1990_457_box_for_spacecraft_replica.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8407812/soyuz-spacecraft-module",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Soyuz Spacecraft Module」（1980-1989），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "soyuz"
+      ]
+    }
+  },
+  {
+    "id": "smg-co40080",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1980,
+    "yearLabel": "1980 (original)",
+    "title": {
+      "zh": "航天器：Model of Solar Maximum mission satellite, United States, c. 1980",
+      "en": "Model of Solar Maximum mission satellite, United States, c. 1980"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1986-1332",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co40080/model-of-solar-maximum-mission-satellite-united-states-c-1980",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of Solar Maximum mission satellite, United States, c. 1980」（1980 (original)），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "iss"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8863709",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 2010,
+    "yearLabel": "2010-2015",
+    "title": {
+      "zh": "航天器：Framed poster of Virgin VSS Unity spacecraft with Hawking's iris",
+      "en": "Framed poster of Virgin VSS Unity spacecraft with Hawking's iris"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2021-561/418",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/644/887/large_thumbnail_smg00255960__0001_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8863709/framed-poster-of-virgin-vss-unity-spacecraft-with-hawkings-iris",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Framed poster of Virgin VSS Unity spacecraft with Hawking's iris」（2010-2015），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co8729413",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1990,
+    "yearLabel": "1990-1997",
+    "title": {
+      "zh": "英国科学博物馆计算器物：Pin badge of Ulyssess",
+      "en": "Pin badge of Ulyssess"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2022-1194",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/466/759/large_thumbnail_smg00125998.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8729413/pin-badge-of-ulyssess",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Pin badge of Ulyssess」（1990-1997），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co8617189",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1880,
+    "yearLabel": "1880",
+    "title": {
+      "zh": "英国科学博物馆计算器物：Multi-layer insulation blanket sample",
+      "en": "Multi-layer insulation blanket sample"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "L2018-24/4",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8617189/multi-layer-insulation-blanket-sample",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Multi-layer insulation blanket sample」（1880），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co8863716",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 2006,
+    "yearLabel": "2006",
+    "title": {
+      "zh": "航天器：Framed present from NASA (2006) featuring spacecraft images and U.K. flag flown to space",
+      "en": "Framed present from NASA (2006) featuring spacecraft images and U.K. flag flown to space"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2021-561/423",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/644/881/large_thumbnail_smg00255954__0001_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8863716/framed-present-from-nasa-2006-featuring-spacecraft-images-and-u-k-flag-flown-to-space",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Framed present from NASA (2006) featuring spacecraft images and U.K. flag flown to space」（2006），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "turing"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8407790",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1980,
+    "yearLabel": "1980",
+    "title": {
+      "zh": "阿波罗计划：Model of Apollo spacecraft",
+      "en": "Model of Apollo spacecraft"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "Y1990.255.2",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8407790/model-of-apollo-spacecraft",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of Apollo spacecraft」（1980），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "apollo",
+        "阿波罗"
+      ]
+    }
+  },
+  {
+    "id": "smg-co8610299",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 2015,
+    "yearLabel": "2015",
+    "title": {
+      "zh": "英国科学博物馆计算器物：BepiColombo Structural Thermal Model",
+      "en": "BepiColombo Structural Thermal Model"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "L2018-24/1",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/745/51/large_thumbnail_l2018_0024_0001__0001_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8610299/bepicolombo-structural-thermal-model",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「BepiColombo Structural Thermal Model」（2015），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co8407781",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1980,
+    "yearLabel": "1980-1989",
+    "title": {
+      "zh": "航天器：Model of Orion 3 spacecraft",
+      "en": "Model of Orion 3 spacecraft"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "Y1990.251.1",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8407781/model-of-orion-3-spacecraft",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of Orion 3 spacecraft」（1980-1989），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  },
+  {
+    "id": "smg-co423089",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1996,
+    "yearLabel": "1996",
+    "title": {
+      "zh": "英国科学博物馆计算器物：Model 1:100 Ariane V Launcher",
+      "en": "Model 1:100 Ariane V Launcher"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1997-463",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co423089/model-1-100-ariane-v-launcher",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model 1:100 Ariane V Launcher」（1996），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing",
+      "Batch-Ingest"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    }
+  }
+]
