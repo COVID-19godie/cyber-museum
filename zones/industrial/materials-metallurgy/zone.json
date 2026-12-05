@@ -1,0 +1,18 @@
+{
+  "id": "materials-metallurgy",
+  "branch": "industrial",
+  "order": 4,
+  "name": {
+    "zh": "冶金铸造、陶瓷与现代材料",
+    "en": "Metallurgy, Ceramics & Materials"
+  },
+  "eraSpan": "3000 BCE–Present",
+  "targetCount": 3000,
+  "recommendedSources": [
+    "The Met",
+    "Cleveland Museum of Art",
+    "Rijksmuseum",
+    "Science Museum"
+  ],
+  "description": "青铜器范铸、景德镇窑炉、贝塞麦转炉与碳纤维复合材料"
+}

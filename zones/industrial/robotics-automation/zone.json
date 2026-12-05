@@ -1,0 +1,17 @@
+{
+  "id": "robotics-automation",
+  "branch": "industrial",
+  "order": 6,
+  "name": {
+    "zh": "自动人偶、数控与工业机器人",
+    "en": "Automata & Robotics"
+  },
+  "eraSpan": "1738–Present",
+  "targetCount": 1500,
+  "recommendedSources": [
+    "Science Museum Group UK",
+    "Deutsches Museum",
+    "MIT Museum"
+  ],
+  "description": "雅克-德罗自动人偶、雅卡尔提花机、PUMA 机械臂与现代机器人"
+}

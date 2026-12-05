@@ -1,0 +1,14 @@
+{
+  "id": "bioscience-medical-wellcome",
+  "branch": "bioscience",
+  "zone": "medical-genetics",
+  "source": "Wellcome Collection & Science Museum Group",
+  "scope": "Microbiology, X-ray, genetics & medical instrumentation (CC0/CC-BY)",
+  "status": "open",
+  "assignee": "unassigned",
+  "assigneeType": "unassigned",
+  "targetItems": 1200,
+  "ingestedItems": 0,
+  "updatedAt": "2026-12-05",
+  "notes": "Ready for Phase B incremental crawler"
+}

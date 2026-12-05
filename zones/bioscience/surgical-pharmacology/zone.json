@@ -1,0 +1,17 @@
+{
+  "id": "surgical-pharmacology",
+  "branch": "bioscience",
+  "order": 4,
+  "name": {
+    "zh": "外科器械、青霉素与公共卫生",
+    "en": "Surgery & Pharmacology"
+  },
+  "eraSpan": "1000–Present",
+  "targetCount": 2000,
+  "recommendedSources": [
+    "Science Museum Group UK",
+    "Wellcome Collection",
+    "Smithsonian"
+  ],
+  "description": "古代手术器械套盒、听诊器演进、青霉素培养皿与疫苗冷链"
+}

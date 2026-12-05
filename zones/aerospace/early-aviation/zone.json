@@ -1,0 +1,17 @@
+{
+  "id": "early-aviation",
+  "branch": "aerospace",
+  "order": 1,
+  "name": {
+    "zh": "早期航空与空气动力学",
+    "en": "Early Aviation"
+  },
+  "eraSpan": "1903–1956",
+  "targetCount": 1500,
+  "recommendedSources": [
+    "Smithsonian NASM",
+    "Science Museum Group UK",
+    "Wikidata"
+  ],
+  "description": "人类挣脱重力束缚、掌握三轴控制飞行的早期里程碑"
+}

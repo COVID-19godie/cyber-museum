@@ -1,0 +1,17 @@
+{
+  "id": "silicon-supercomputing",
+  "branch": "computing",
+  "order": 3,
+  "name": {
+    "zh": "晶体管、航天软件与超算",
+    "en": "Silicon & Supercomputing"
+  },
+  "eraSpan": "1947–Present",
+  "targetCount": 2500,
+  "recommendedSources": [
+    "CHM",
+    "Smithsonian NMAH",
+    "Science Museum Group UK"
+  ],
+  "description": "点接触晶体管、阿波罗制导计算机与 Cray-1 矢量架构"
+}

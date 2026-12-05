@@ -1,0 +1,17 @@
+{
+  "id": "earth-paleontology",
+  "branch": "bioscience",
+  "order": 1,
+  "name": {
+    "zh": "地球物理、深海与古生物",
+    "en": "Earth, Ocean & Fossils"
+  },
+  "eraSpan": "132–Present",
+  "targetCount": 4000,
+  "recommendedSources": [
+    "Smithsonian NMNH",
+    "Natural History Museum UK",
+    "Wikidata"
+  ],
+  "description": "张衡地动仪、始祖鸟、寒武纪三叶虫与阿尔文号深潜器"
+}

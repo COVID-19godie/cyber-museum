@@ -1,0 +1,18 @@
+{
+  "id": "horology-navigation",
+  "branch": "instruments",
+  "order": 3,
+  "name": {
+    "zh": "精密计时、六分仪与大地测绘",
+    "en": "Horology & Navigation"
+  },
+  "eraSpan": "1088–1900",
+  "targetCount": 2500,
+  "recommendedSources": [
+    "Royal Museums Greenwich",
+    "Science Museum Group UK",
+    "The Met",
+    "Rijksmuseum"
+  ],
+  "description": "水运仪象台、哈里森航海时计、经纬仪与远洋罗盘"
+}

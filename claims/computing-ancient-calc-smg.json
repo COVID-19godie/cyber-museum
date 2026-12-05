@@ -1,0 +1,14 @@
+{
+  "id": "computing-ancient-calc-smg",
+  "branch": "computing",
+  "zone": "ancient-mechanical-calc",
+  "source": "Science Museum Group UK API",
+  "scope": "Computing & Mathematical Instruments (pre-1930)",
+  "status": "open",
+  "assignee": "unassigned",
+  "assigneeType": "unassigned",
+  "targetItems": 600,
+  "ingestedItems": 0,
+  "updatedAt": "2026-12-05",
+  "notes": "Ready for Phase B Science Museum Group ingestor"
+}

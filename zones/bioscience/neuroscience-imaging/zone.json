@@ -1,0 +1,17 @@
+{
+  "id": "neuroscience-imaging",
+  "branch": "bioscience",
+  "order": 5,
+  "name": {
+    "zh": "神经元染色与脑科学仪器",
+    "en": "Neuroscience & Brain Imaging"
+  },
+  "eraSpan": "1873–Present",
+  "targetCount": 1200,
+  "recommendedSources": [
+    "Wellcome Collection",
+    "Science Museum Group UK",
+    "NIH"
+  ],
+  "description": "卡哈尔神经绘图、脑电图机、膜片钳与功能核磁共振线圈"
+}

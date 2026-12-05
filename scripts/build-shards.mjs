@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { normalizeAccession, normalizeTitleYear, normalizeUrl } from './lib/dedup.mjs';
 
 const CHUNK_SIZE = 200;
 
@@ -15,11 +16,27 @@ function walk(dir, filename) {
 }
 
 const byId = new Map();
+const dedupIds = {};
+const dedupUrls = {};
+const dedupAccessions = {};
+const dedupQids = {};
+const dedupTitleYears = {};
+
+function indexDedup(id, { officialPage, institutionName, accessionNumber, wikidataQid, titleEn, titleZh, year }) {
+  dedupIds[id] = id;
+  const u = normalizeUrl(officialPage);
+  if (u && !dedupUrls[u]) dedupUrls[u] = id;
+  const a = normalizeAccession(institutionName, accessionNumber);
+  if (a && !dedupAccessions[a]) dedupAccessions[a] = id;
+  if (wikidataQid && !dedupQids[wikidataQid]) dedupQids[wikidataQid] = id;
+  const ty = normalizeTitleYear(titleEn || titleZh, year);
+  if (ty && !dedupTitleYears[ty]) dedupTitleYears[ty] = id;
+}
 
 // 1. Load flagship pluggable archives
 for (const file of walk('archives', 'archive.json')) {
   const a = JSON.parse(fs.readFileSync(file, 'utf-8'));
-  byId.set(a.id, {
+  const item = {
     id: a.id,
     branch: a.branch,
     zone: a.zone || 'general',
@@ -39,6 +56,16 @@ for (const file of walk('archives', 'archive.json')) {
     license: a.license,
     summaryZh: a.summary?.zh || '',
     tags: a.tags || [],
+  };
+  byId.set(a.id, item);
+  indexDedup(a.id, {
+    officialPage: a.links?.officialPage,
+    institutionName: a.institution?.name,
+    accessionNumber: a.institution?.accessionNumber,
+    wikidataQid: a.wikidataQid,
+    titleEn: a.title?.en,
+    titleZh: a.title?.zh,
+    year: a.year,
   });
 }
 
@@ -50,6 +77,15 @@ if (fs.existsSync('ingest')) {
     for (const item of list) {
       if (!byId.has(item.id)) {
         byId.set(item.id, item);
+        indexDedup(item.id, {
+          officialPage: item.officialPage,
+          institutionName: item.institutionName,
+          accessionNumber: item.accessionNumber,
+          wikidataQid: item.wikidataQid,
+          titleEn: item.title?.en,
+          titleZh: item.title?.zh,
+          year: item.year,
+        });
       }
     }
   }
@@ -96,8 +132,9 @@ for (const [key, items] of zoneBuckets.entries()) {
   zones.push({ branch, zone, count: items.length, chunks });
 }
 
+const now = new Date().toISOString();
 const manifest = {
-  generatedAt: new Date().toISOString(),
+  generatedAt: now,
   totalCount: byId.size,
   byBranch,
   zones,
@@ -108,6 +145,21 @@ fs.writeFileSync(
   JSON.stringify(manifest, null, 2)
 );
 
+const dedupIndex = {
+  generatedAt: now,
+  totalRecords: byId.size,
+  ids: dedupIds,
+  urls: dedupUrls,
+  accessions: dedupAccessions,
+  qids: dedupQids,
+  titleYears: dedupTitleYears,
+};
+
+fs.writeFileSync(
+  path.join(outRoot, 'dedup-index.json'),
+  JSON.stringify(dedupIndex)
+);
+
 console.log(
-  `✓ Built ${zones.length} zone shards totaling ${byId.size} exhibits -> public/data/catalog-manifest.json`
+  `✓ Built ${zones.length} zone shards totaling ${byId.size} exhibits + dedup-index.json -> public/data/`
 );

@@ -1,0 +1,14 @@
+{
+  "id": "aerospace-rocketry-apollo-smithsonian",
+  "branch": "aerospace",
+  "zone": "rocketry-apollo",
+  "source": "Smithsonian Open Access API (NASM)",
+  "scope": "unit_code:NASM AND (Apollo OR Saturn OR Rocket) with CC0 media",
+  "status": "open",
+  "assignee": "unassigned",
+  "assigneeType": "unassigned",
+  "targetItems": 1500,
+  "ingestedItems": 0,
+  "updatedAt": "2026-12-05",
+  "notes": "Ready for Phase B Mac mini incremental crawler"
+}

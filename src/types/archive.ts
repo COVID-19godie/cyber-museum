@@ -31,6 +31,34 @@ export interface ZoneMeta {
   name: BilingualText;
   eraSpan: string;
   description: string;
+  targetCount?: number;
+  order?: number;
+  recommendedSources?: string[];
+}
+
+export interface ClaimLock {
+  id: string;
+  branch: ScienceBranchId;
+  zone: string;
+  source: string;
+  scope: string;
+  status: 'open' | 'claimed' | 'in_progress' | 'completed';
+  assignee: string;
+  assigneeType?: 'human' | 'agent' | 'unassigned';
+  targetItems?: number;
+  ingestedItems?: number;
+  updatedAt?: string;
+  notes?: string;
+}
+
+export interface DedupIndex {
+  generatedAt: string;
+  totalRecords: number;
+  ids: Record<string, string>;
+  urls: Record<string, string>;
+  accessions: Record<string, string>;
+  qids: Record<string, string>;
+  titleYears: Record<string, string>;
 }
 
 export interface MuseumProfile {

@@ -1,4 +1,4 @@
-import { Clock, Cpu, Globe, Landmark, Moon, PlusCircle, Sun } from 'lucide-react';
+import { Clock, Cpu, Globe, Landmark, Moon, PlusCircle, SlidersHorizontal, Sun } from 'lucide-react';
 import { SCIENCE_BRANCHES, type ScienceBranchId } from '../types/archive';
 
 export type ActiveRoute =
@@ -7,7 +7,8 @@ export type ActiveRoute =
   | { view: 'scrolly'; curationId?: string }
   | { view: 'stage'; exhibitId: string }
   | { view: 'imuseum'; museumId?: string }
-  | { view: 'replicas' };
+  | { view: 'replicas' }
+  | { view: 'studio' };
 
 interface TopNavProps {
   route: ActiveRoute;
@@ -108,6 +109,14 @@ export function TopNav({
           <Cpu size={14} />
           <span>数字复刻特区</span>
           <span className="drawer-tab-count">{replicaCount}</span>
+        </button>
+
+        <button
+          className={`drawer-tab ${route.view === 'studio' ? 'active' : ''}`}
+          onClick={() => onNavigate({ view: 'studio' })}
+        >
+          <SlidersHorizontal size={14} />
+          <span>策展管理台</span>
         </button>
       </nav>
     </header>

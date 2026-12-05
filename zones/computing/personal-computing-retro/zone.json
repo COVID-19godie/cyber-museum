@@ -1,0 +1,18 @@
+{
+  "id": "personal-computing-retro",
+  "branch": "computing",
+  "order": 4,
+  "name": {
+    "zh": "个人微机与图形界面黎明",
+    "en": "Personal Computing & GUI"
+  },
+  "eraSpan": "1971–1995",
+  "targetCount": 3000,
+  "recommendedSources": [
+    "CHM",
+    "Living Computers",
+    "Internet Archive",
+    "GitHub"
+  ],
+  "description": "Altair 8800、Xerox Alto、Apple II、IBM PC 与早期家用机"
+}

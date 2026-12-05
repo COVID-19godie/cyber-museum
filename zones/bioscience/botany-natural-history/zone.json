@@ -1,0 +1,18 @@
+{
+  "id": "botany-natural-history",
+  "branch": "bioscience",
+  "order": 3,
+  "name": {
+    "zh": "本草图谱、植物标本与博物学",
+    "en": "Botany & Natural History"
+  },
+  "eraSpan": "1500–Present",
+  "targetCount": 4000,
+  "recommendedSources": [
+    "Smithsonian NMNH",
+    "Kew Gardens",
+    "Rijksmuseum",
+    "BHL"
+  ],
+  "description": "植物压制标本、铜版博物学插画、达尔文采集箱与种子库"
+}

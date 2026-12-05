@@ -1,0 +1,18 @@
+{
+  "id": "optics-astronomy",
+  "branch": "instruments",
+  "order": 1,
+  "name": {
+    "zh": "天文测绘与光学仪器",
+    "en": "Optics & Astronomy"
+  },
+  "eraSpan": "1050–1700",
+  "targetCount": 2500,
+  "recommendedSources": [
+    "Science Museum Group UK",
+    "Museo Galileo",
+    "Rijksmuseum",
+    "The Met"
+  ],
+  "description": "平面星盘、伽利略望远镜、胡克复式显微镜与对数计算尺"
+}

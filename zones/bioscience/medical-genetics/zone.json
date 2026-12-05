@@ -1,0 +1,17 @@
+{
+  "id": "medical-genetics",
+  "branch": "bioscience",
+  "order": 2,
+  "name": {
+    "zh": "微生物学、医学影像与基因",
+    "en": "Medicine & Genetics"
+  },
+  "eraSpan": "1859–Present",
+  "targetCount": 3000,
+  "recommendedSources": [
+    "Science Museum Group UK",
+    "Wellcome Collection",
+    "Smithsonian"
+  ],
+  "description": "巴斯德鹅颈瓶、伦琴 X 射线、DNA 51 号衍射图与 MRI"
+}

@@ -2,11 +2,14 @@ import type { ComponentType } from 'react';
 import type {
   ArchiveManifest,
   CatalogShardManifest,
+  ClaimLock,
   CurationManifest,
+  DedupIndex,
   MuseumProfile,
   ResolvedArchive,
   ScienceBranchId,
   ShardItemSummary,
+  ZoneMeta,
 } from '../types/archive';
 
 const archiveModules = import.meta.glob('../../archives/**/archive.json', {
@@ -34,6 +37,24 @@ const museumModules = import.meta.glob('../../museums/**/museum.json', {
   eager: true,
   import: 'default',
 }) as Record<string, MuseumProfile>;
+
+const zoneModules = import.meta.glob('../../zones/**/zone.json', {
+  eager: true,
+  import: 'default',
+}) as Record<string, ZoneMeta>;
+
+const claimModules = import.meta.glob('../../claims/*.json', {
+  eager: true,
+  import: 'default',
+}) as Record<string, ClaimLock>;
+
+export const PLUGGABLE_ZONES: ZoneMeta[] = Object.values(zoneModules).sort(
+  (a, b) => (a.order ?? 99) - (b.order ?? 99) || a.id.localeCompare(b.id)
+);
+
+export const CLAIM_LOCKS: ClaimLock[] = Object.values(claimModules).sort((a, b) =>
+  a.id.localeCompare(b.id)
+);
 
 function folderKey(filePath: string): string {
   const parts = filePath.split('/');
@@ -119,7 +140,20 @@ export function loadMuseumCatalog(): {
 }
 
 let cachedManifest: CatalogShardManifest | null = null;
+let cachedDedup: DedupIndex | null = null;
 const shardCache = new Map<string, ShardItemSummary[]>();
+
+export async function fetchDedupIndex(): Promise<DedupIndex | null> {
+  if (cachedDedup) return cachedDedup;
+  try {
+    const res = await fetch('./data/dedup-index.json');
+    if (!res.ok) return null;
+    cachedDedup = await res.json();
+    return cachedDedup;
+  } catch {
+    return null;
+  }
+}
 
 export async function fetchShardManifest(): Promise<CatalogShardManifest | null> {
   if (cachedManifest) return cachedManifest;

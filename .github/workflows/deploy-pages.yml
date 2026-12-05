@@ -1,9 +1,8 @@
-name: CI Validate, Build & GitHub Pages Deploy
+name: Deploy GitHub Pages
 
 on:
+  workflow_dispatch:
   push:
-    branches: [main]
-  pull_request:
     branches: [main]
 
 permissions:
@@ -12,8 +11,12 @@ permissions:
   id-token: write
 
 jobs:
-  build-and-validate:
+  deploy:
+    if: github.event_name == 'workflow_dispatch' || vars.ENABLE_GITHUB_PAGES == 'true'
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -24,17 +27,7 @@ jobs:
       - run: npm run validate:archives
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
-        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
         with:
           path: dist
-
-  deploy-pages:
-    needs: build-and-validate
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
       - id: deployment
         uses: actions/deploy-pages@v4

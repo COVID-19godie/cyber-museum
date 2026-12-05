@@ -2,19 +2,20 @@ import fs from 'node:fs';
 import path from 'node:path';
 import Ajv from 'ajv';
 import addFormats from 'ajv-formats';
+import { normalizeAccession, normalizeUrl } from './lib/dedup.mjs';
 
 const ajv = new Ajv({ allErrors: true });
 addFormats(ajv);
 
-const archiveSchema = JSON.parse(
-  fs.readFileSync('schemas/archive.schema.json', 'utf-8')
-);
-const curationSchema = JSON.parse(
-  fs.readFileSync('schemas/curation.schema.json', 'utf-8')
-);
+const archiveSchema = JSON.parse(fs.readFileSync('schemas/archive.schema.json', 'utf-8'));
+const curationSchema = JSON.parse(fs.readFileSync('schemas/curation.schema.json', 'utf-8'));
+const zoneSchema = JSON.parse(fs.readFileSync('schemas/zone.schema.json', 'utf-8'));
+const claimSchema = JSON.parse(fs.readFileSync('schemas/claim.schema.json', 'utf-8'));
 
 const validateArchive = ajv.compile(archiveSchema);
 const validateCuration = ajv.compile(curationSchema);
+const validateZone = ajv.compile(zoneSchema);
+const validateClaim = ajv.compile(claimSchema);
 
 function walk(dir, filename) {
   const results = [];
@@ -22,14 +23,55 @@ function walk(dir, filename) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) results.push(...walk(full, filename));
-    else if (entry.name === filename) results.push(full);
+    else if (!filename || entry.name === filename) results.push(full);
   }
   return results;
 }
 
+let hasError = false;
+
+// 1. Validate pluggable zones
+const zoneFiles = walk('zones', 'zone.json');
+const zoneKeys = new Set();
+for (const file of zoneFiles) {
+  const z = JSON.parse(fs.readFileSync(file, 'utf-8'));
+  if (!validateZone(z)) {
+    console.error(`[ZONE SCHEMA ERROR] ${file}:`, validateZone.errors);
+    hasError = true;
+  }
+  const key = `${z.branch}/${z.id}`;
+  if (zoneKeys.has(key)) {
+    console.error(`[DUPLICATE ZONE] ${key} in ${file}`);
+    hasError = true;
+  }
+  zoneKeys.add(key);
+}
+
+// 2. Validate claim locks
+const claimFiles = walk('claims', null).filter((f) => f.endsWith('.json'));
+const claimIds = new Set();
+for (const file of claimFiles) {
+  const c = JSON.parse(fs.readFileSync(file, 'utf-8'));
+  if (!validateClaim(c)) {
+    console.error(`[CLAIM SCHEMA ERROR] ${file}:`, validateClaim.errors);
+    hasError = true;
+  }
+  if (claimIds.has(c.id)) {
+    console.error(`[DUPLICATE CLAIM ID] ${c.id} in ${file}`);
+    hasError = true;
+  }
+  claimIds.add(c.id);
+  if (zoneKeys.size > 0 && !zoneKeys.has(`${c.branch}/${c.zone}`)) {
+    console.error(`[CLAIM UNKNOWN ZONE] ${file} references unknown zone "${c.branch}/${c.zone}"`);
+    hasError = true;
+  }
+}
+
+// 3. Validate archives + deduplication fingerprints
 const archiveFiles = walk('archives', 'archive.json');
 const ids = new Set();
-let hasError = false;
+const seenUrls = new Map();
+const seenAccessions = new Map();
 
 for (const file of archiveFiles) {
   const data = JSON.parse(fs.readFileSync(file, 'utf-8'));
@@ -42,6 +84,31 @@ for (const file of archiveFiles) {
     hasError = true;
   }
   ids.add(data.id);
+
+  if (data.zone && zoneKeys.size > 0 && !zoneKeys.has(`${data.branch}/${data.zone}`)) {
+    console.error(`[ARCHIVE UNKNOWN ZONE] ${file} references unknown zone "${data.branch}/${data.zone}"`);
+    hasError = true;
+  }
+
+  const normUrl = normalizeUrl(data.links?.officialPage);
+  if (normUrl) {
+    if (seenUrls.has(normUrl)) {
+      console.error(`[DUPLICATE URL] ${file} shares officialPage "${normUrl}" with ${seenUrls.get(normUrl)}`);
+      hasError = true;
+    } else {
+      seenUrls.set(normUrl, data.id);
+    }
+  }
+
+  const acc = normalizeAccession(data.institution?.name, data.institution?.accessionNumber);
+  if (acc) {
+    if (seenAccessions.has(acc)) {
+      console.error(`[DUPLICATE ACCESSION] ${file} shares accession "${acc}" with ${seenAccessions.get(acc)}`);
+      hasError = true;
+    } else {
+      seenAccessions.set(acc, data.id);
+    }
+  }
 }
 
 for (const file of archiveFiles) {
@@ -54,6 +121,7 @@ for (const file of archiveFiles) {
   }
 }
 
+// 4. Validate curations
 const curationFiles = walk('curations', 'curation.json');
 for (const file of curationFiles) {
   const data = JSON.parse(fs.readFileSync(file, 'utf-8'));
@@ -73,5 +141,5 @@ for (const file of curationFiles) {
 
 if (hasError) process.exit(1);
 console.log(
-  `✓ Validated ${archiveFiles.length} archives and ${curationFiles.length} curations cleanly.`
+  `✓ Validated ${zoneFiles.length} zones, ${claimFiles.length} claims, ${archiveFiles.length} archives, and ${curationFiles.length} curations cleanly.`
 );

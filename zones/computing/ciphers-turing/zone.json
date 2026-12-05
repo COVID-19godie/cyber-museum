@@ -1,0 +1,17 @@
+{
+  "id": "ciphers-turing",
+  "branch": "computing",
+  "order": 2,
+  "name": {
+    "zh": "密码机与图灵计算黎明",
+    "en": "Ciphers & Early Digital"
+  },
+  "eraSpan": "1936–1946",
+  "targetCount": 1200,
+  "recommendedSources": [
+    "Science Museum Group UK",
+    "Bletchley Park",
+    "CHM"
+  ],
+  "description": "Enigma、Bombe、Colossus 与 ENIAC 通用电子计算诞生"
+}

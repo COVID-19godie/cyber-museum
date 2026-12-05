@@ -1,0 +1,17 @@
+{
+  "id": "synthesizers-digital-media",
+  "branch": "computing",
+  "order": 6,
+  "name": {
+    "zh": "电子合成器与交互数字媒介",
+    "en": "Synthesizers & Digital Media"
+  },
+  "eraSpan": "1964–Present",
+  "targetCount": 1500,
+  "recommendedSources": [
+    "Smithsonian NMAH",
+    "Science Museum Group UK",
+    "DIY/GitHub"
+  ],
+  "description": "Moog 模块合成器、TR-808、Game Boy 与浏览器拟物互动复原"
+}

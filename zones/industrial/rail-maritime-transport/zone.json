@@ -1,0 +1,17 @@
+{
+  "id": "rail-maritime-transport",
+  "branch": "industrial",
+  "order": 3,
+  "name": {
+    "zh": "蒸汽机车、船舶与土木桥梁",
+    "en": "Rail, Maritime & Civil"
+  },
+  "eraSpan": "1804–Present",
+  "targetCount": 2500,
+  "recommendedSources": [
+    "Science Museum Group UK",
+    "Smithsonian NMAH",
+    "Europeana"
+  ],
+  "description": "火箭号蒸汽机车、泰坦尼克/玛丽女王号模型与大跨度桥梁工程"
+}

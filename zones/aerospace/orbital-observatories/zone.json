@@ -1,0 +1,17 @@
+{
+  "id": "orbital-observatories",
+  "branch": "aerospace",
+  "order": 4,
+  "name": {
+    "zh": "轨道空间站与空间望远镜",
+    "en": "Orbital Stations & Telescopes"
+  },
+  "eraSpan": "1981–Present",
+  "targetCount": 2000,
+  "recommendedSources": [
+    "NASA 3D",
+    "ESA Open",
+    "Smithsonian NASM"
+  ],
+  "description": "航天飞机、国际空间站、哈勃与詹姆斯·韦伯空间望远镜"
+}

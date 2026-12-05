@@ -1,0 +1,17 @@
+{
+  "id": "deep-space-probes",
+  "branch": "aerospace",
+  "order": 3,
+  "name": {
+    "zh": "行星际与深空探测器",
+    "en": "Deep-Space Probes"
+  },
+  "eraSpan": "1972–Present",
+  "targetCount": 2500,
+  "recommendedSources": [
+    "NASA 3D",
+    "NASA Images API",
+    "ESA Open"
+  ],
+  "description": "先驱者、旅行者、卡西尼、朱诺号与火星车群像"
+}

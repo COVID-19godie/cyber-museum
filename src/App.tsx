@@ -8,6 +8,7 @@ import { ExhibitStage } from './components/ExhibitStage';
 import { IMuseumView } from './components/IMuseumView';
 import { TimelineDrawer } from './components/TimelineDrawer';
 import { LegacyReplicasWing } from './components/LegacyReplicasWing';
+import { MuseumStudio } from './components/MuseumStudio';
 import { LEGACY_REPLICAS } from './data/legacyReplicas';
 import type {
   CatalogShardManifest,
@@ -34,6 +35,7 @@ function parseHash(): ActiveRoute {
   const mSc = hash.match(/^#\/story\/([a-z0-9-]+)/);
   if (mSc) return { view: 'scrolly', curationId: mSc[1] };
   if (hash.startsWith('#/replicas')) return { view: 'replicas' };
+  if (hash.startsWith('#/studio')) return { view: 'studio' };
   return { view: 'lobby' };
 }
 
@@ -47,6 +49,7 @@ function toHash(route: ActiveRoute): string {
   if (route.view === 'stage') return `#/exhibit/${route.exhibitId}`;
   if (route.view === 'scrolly') return `#/story/${route.curationId ?? 'history-of-computation'}`;
   if (route.view === 'replicas') return '#/replicas';
+  if (route.view === 'studio') return '#/studio';
   return '#/';
 }
 
@@ -204,6 +207,10 @@ export function App() {
 
       {route.view === 'replicas' && (
         <LegacyReplicasWing initialFocusId={replicaFocus} />
+      )}
+
+      {route.view === 'studio' && (
+        <MuseumStudio shardManifest={shardManifest} repoUrl={REPO_URL} />
       )}
 
       <TimelineDrawer

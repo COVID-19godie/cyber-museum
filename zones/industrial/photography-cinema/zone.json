@@ -1,0 +1,17 @@
+{
+  "id": "photography-cinema",
+  "branch": "industrial",
+  "order": 5,
+  "name": {
+    "zh": "摄影术、暗箱与电影机械",
+    "en": "Photography & Cinema Tech"
+  },
+  "eraSpan": "1826–Present",
+  "targetCount": 2500,
+  "recommendedSources": [
+    "Science Museum Group UK",
+    "George Eastman Museum",
+    "Smithsonian"
+  ],
+  "description": "达盖尔银版相机、徕卡旁轴、卢米埃尔电影机与胶片放映技术"
+}

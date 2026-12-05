@@ -1,0 +1,14 @@
+{
+  "id": "aerospace-deep-space-probes-nasa-3d",
+  "branch": "aerospace",
+  "zone": "deep-space-probes",
+  "source": "NASA 3D Resources GitHub",
+  "scope": "All official NASA .glb spacecraft & planetary 3D models (257 items)",
+  "status": "completed",
+  "assignee": "ingest/nasa-3d.mjs",
+  "assigneeType": "agent",
+  "targetItems": 257,
+  "ingestedItems": 257,
+  "updatedAt": "2026-12-05",
+  "notes": "Completed via scripts/ingest/nasa-3d.mjs into ingest/nasa-3d-catalog.json"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chemistry-spectroscopy",
+  "branch": "instruments",
+  "order": 4,
+  "name": {
+    "zh": "化学玻璃器皿与光谱分析",
+    "en": "Chemistry & Spectroscopy"
+  },
+  "eraSpan": "1661–Present",
+  "targetCount": 1800,
+  "recommendedSources": [
+    "Science Museum Group UK",
+    "Science History Institute",
+    "Smithsonian"
+  ],
+  "description": "波义耳气泵、拉瓦锡天平、本生光谱仪与元素分析仪"
+}

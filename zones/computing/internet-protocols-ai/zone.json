@@ -1,0 +1,18 @@
+{
+  "id": "internet-protocols-ai",
+  "branch": "computing",
+  "order": 5,
+  "name": {
+    "zh": "互联网协议、开源与人工智能",
+    "en": "Internet, Open Source & AI"
+  },
+  "eraSpan": "1969–Present",
+  "targetCount": 2000,
+  "recommendedSources": [
+    "CHM",
+    "CERN Open",
+    "Wikidata",
+    "GitHub"
+  ],
+  "description": "ARPANET IMP、TCP/IP、万维网 NeXT 工作站与神经网络里程碑"
+}

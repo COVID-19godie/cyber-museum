@@ -1,0 +1,17 @@
+{
+  "id": "telegraph-wireless",
+  "branch": "industrial",
+  "order": 2,
+  "name": {
+    "zh": "电报、电话与无线电通信",
+    "en": "Telegraph & Wireless"
+  },
+  "eraSpan": "1844–1901",
+  "targetCount": 2000,
+  "recommendedSources": [
+    "Science Museum Group UK",
+    "Smithsonian NMAH",
+    "Wikidata"
+  ],
+  "description": "莫尔斯电报键、贝尔语音电话与马可尼跨大西洋无线电"
+}

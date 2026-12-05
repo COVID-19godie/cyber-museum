@@ -1,0 +1,17 @@
+{
+  "id": "avionics-flight-systems",
+  "branch": "aerospace",
+  "order": 5,
+  "name": {
+    "zh": "航电仪表、陀螺仪与飞控",
+    "en": "Avionics & Flight Control"
+  },
+  "eraSpan": "1914–Present",
+  "targetCount": 1200,
+  "recommendedSources": [
+    "Smithsonian NASM",
+    "Science Museum Group UK",
+    "CHM"
+  ],
+  "description": "惯性导航平台、人工地平仪、飞行数据记录仪与线传飞控"
+}

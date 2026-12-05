@@ -1,0 +1,17 @@
+{
+  "id": "electromagnetism-nuclear",
+  "branch": "instruments",
+  "order": 2,
+  "name": {
+    "zh": "电磁学、核物理与高能粒子",
+    "en": "Electromagnetism & Particle Physics"
+  },
+  "eraSpan": "1800–Present",
+  "targetCount": 2500,
+  "recommendedSources": [
+    "Science Museum Group UK",
+    "CERN Open Data",
+    "Smithsonian NMAH"
+  ],
+  "description": "伏打电堆、法拉第感应环、居里实验室与 CERN LHC 探测器"
+}

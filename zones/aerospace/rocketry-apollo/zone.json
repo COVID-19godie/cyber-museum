@@ -1,0 +1,17 @@
+{
+  "id": "rocketry-apollo",
+  "branch": "aerospace",
+  "order": 2,
+  "name": {
+    "zh": "运载火箭与阿波罗登月",
+    "en": "Rocketry & Apollo"
+  },
+  "eraSpan": "1957–1975",
+  "targetCount": 3000,
+  "recommendedSources": [
+    "NASA 3D",
+    "Smithsonian NASM",
+    "Wikidata"
+  ],
+  "description": "从斯普特尼克、土星五号到阿波罗登月舱的载人航天巅峰"
+}

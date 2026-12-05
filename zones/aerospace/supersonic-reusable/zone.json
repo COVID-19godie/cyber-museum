@@ -1,0 +1,17 @@
+{
+  "id": "supersonic-reusable",
+  "branch": "aerospace",
+  "order": 6,
+  "name": {
+    "zh": "超音速飞行与可回收航天",
+    "en": "Supersonic & Reusable Launch"
+  },
+  "eraSpan": "1947–Present",
+  "targetCount": 1500,
+  "recommendedSources": [
+    "Smithsonian NASM",
+    "NASA NTRS",
+    "Wikidata"
+  ],
+  "description": "X-1、协和客机、SR-71 与垂直回收火箭技术演进"
+}

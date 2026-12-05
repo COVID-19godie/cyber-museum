@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { BookOpen, Compass, ExternalLink, GitBranch, Grid, List, Tag } from 'lucide-react';
 import {
-  MUSEUM_ZONES,
   SCIENCE_BRANCHES,
   type CatalogShardManifest,
   type CurationManifest,
@@ -11,7 +10,7 @@ import {
   type ShardItemSummary,
 } from '../types/archive';
 import { LEGACY_REPLICAS } from '../data/legacyReplicas';
-import { fetchZoneShardItems, shardItemToResolved } from '../lib/museumRegistry';
+import { PLUGGABLE_ZONES, fetchZoneShardItems, shardItemToResolved } from '../lib/museumRegistry';
 import { ScrollytellingView } from './ScrollytellingView';
 
 interface PavilionViewProps {
@@ -50,7 +49,7 @@ export function PavilionView({
 
   const meta = SCIENCE_BRANCHES.find((b) => b.id === branch)!;
   const zones = useMemo(
-    () => MUSEUM_ZONES.filter((z) => z.branch === branch),
+    () => PLUGGABLE_ZONES.filter((z) => z.branch === branch),
     [branch]
   );
   const branchCuration = curations.find((c) => c.branch === branch) ?? curations[0];

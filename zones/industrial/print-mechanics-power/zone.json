@@ -1,0 +1,17 @@
+{
+  "id": "print-mechanics-power",
+  "branch": "industrial",
+  "order": 1,
+  "name": {
+    "zh": "印刷、齿轮机械与热机动力",
+    "en": "Print, Mechanics & Power"
+  },
+  "eraSpan": "132–1886",
+  "targetCount": 3000,
+  "recommendedSources": [
+    "Science Museum Group UK",
+    "Deutsches Museum",
+    "Smithsonian"
+  ],
+  "description": "中国古代机械复原、古腾堡印刷、达·芬奇齿轮与瓦特蒸汽机"
+}

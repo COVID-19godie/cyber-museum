@@ -1,0 +1,17 @@
+{
+  "id": "quantum-metrology",
+  "branch": "instruments",
+  "order": 5,
+  "name": {
+    "zh": "原子钟与量子精密计量",
+    "en": "Quantum Metrology"
+  },
+  "eraSpan": "1900–Present",
+  "targetCount": 1000,
+  "recommendedSources": [
+    "NIST Digital Archives",
+    "CERN",
+    "Science Museum Group UK"
+  ],
+  "description": "铯原子钟、激光干涉引力波探测器与国际单位制量子基准"
+}

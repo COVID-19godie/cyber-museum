@@ -1,0 +1,18 @@
+{
+  "id": "ancient-mechanical-calc",
+  "branch": "computing",
+  "order": 1,
+  "name": {
+    "zh": "古典算具与机械计算",
+    "en": "Ancient & Mechanical Calc"
+  },
+  "eraSpan": "200 BCE–1890",
+  "targetCount": 1200,
+  "recommendedSources": [
+    "Science Museum Group UK",
+    "CHM",
+    "Arithmeum",
+    "Wikidata"
+  ],
+  "description": "算盘、安提凯希拉齿轮、纳皮尔筹、帕斯卡与巴贝奇差分机"
+}
