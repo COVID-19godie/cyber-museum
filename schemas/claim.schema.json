@@ -24,6 +24,12 @@
     "targetItems": { "type": "integer", "minimum": 1 },
     "ingestedItems": { "type": "integer", "minimum": 0 },
     "updatedAt": { "type": "string" },
+    "expiresAt": { "type": "string" },
+    "rewardXpEstimate": { "type": "integer", "minimum": 0 },
+    "acceptanceCriteria": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
     "notes": { "type": "string" }
   }
 }

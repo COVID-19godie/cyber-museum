@@ -10,5 +10,12 @@
   "targetItems": 1500,
   "ingestedItems": 0,
   "updatedAt": "2026-12-05",
-  "notes": "Ready for Phase B Mac mini incremental crawler"
+  "notes": "Ready for Phase B Mac mini incremental crawler",
+  "rewardXpEstimate": 591,
+  "expiresAt": "2026-12-12",
+  "acceptanceCriteria": [
+    "CC0 / Public Domain / 开源协议",
+    "含有效 officialPage 与非空中文标题",
+    "通过 reconcile.mjs 0-Token 查重且 validate:archives 0 错误"
+  ]
 }

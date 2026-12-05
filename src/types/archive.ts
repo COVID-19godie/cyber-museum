@@ -43,6 +43,9 @@ export interface ClaimLock {
   targetItems?: number;
   ingestedItems?: number;
   updatedAt?: string;
+  expiresAt?: string;
+  rewardXpEstimate?: number;
+  acceptanceCriteria?: string[];
   notes?: string;
 }
 

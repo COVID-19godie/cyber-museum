@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T08:41:24.562Z",
+  "generatedAt": "2026-12-05T08:48:25.911Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
   "totalIndexedExhibits": 310,
@@ -12,7 +12,14 @@
       "zone": "rocketry-apollo",
       "source": "Smithsonian Open Access API (NASM)",
       "scope": "unit_code:NASM AND (Apollo OR Saturn OR Rocket) with CC0 media",
-      "targetItems": 1500
+      "targetItems": 1500,
+      "rewardXpEstimate": 591,
+      "expiresAt": "2026-12-12",
+      "acceptanceCriteria": [
+        "CC0 / Public Domain / 开源协议",
+        "含有效 officialPage 与非空中文标题",
+        "通过 reconcile.mjs 0-Token 查重且 validate:archives 0 错误"
+      ]
     },
     {
       "id": "bioscience-medical-wellcome",
@@ -20,7 +27,14 @@
       "zone": "medical-genetics",
       "source": "Wellcome Collection & Science Museum Group",
       "scope": "Microbiology, X-ray, genetics & medical instrumentation (CC0/CC-BY)",
-      "targetItems": 1200
+      "targetItems": 1200,
+      "rewardXpEstimate": 585,
+      "expiresAt": "2026-12-12",
+      "acceptanceCriteria": [
+        "CC0 / Public Domain / 开源协议",
+        "含有效 officialPage 与非空中文标题",
+        "通过 reconcile.mjs 0-Token 查重且 validate:archives 0 错误"
+      ]
     },
     {
       "id": "computing-ancient-calc-smg",
@@ -28,7 +42,14 @@
       "zone": "ancient-mechanical-calc",
       "source": "Science Museum Group UK API",
       "scope": "Computing & Mathematical Instruments (pre-1930)",
-      "targetItems": 600
+      "targetItems": 600,
+      "rewardXpEstimate": 567,
+      "expiresAt": "2026-12-12",
+      "acceptanceCriteria": [
+        "CC0 / Public Domain / 开源协议",
+        "含有效 officialPage 与非空中文标题",
+        "通过 reconcile.mjs 0-Token 查重且 validate:archives 0 错误"
+      ]
     },
     {
       "id": "industrial-materials-met-cleveland",
@@ -36,7 +57,14 @@
       "zone": "materials-metallurgy",
       "source": "The Met Open Access & Cleveland Museum of Art",
       "scope": "Historical metallurgy, ceramics, astronomical metalwork (CC0)",
-      "targetItems": 1500
+      "targetItems": 1500,
+      "rewardXpEstimate": 591,
+      "expiresAt": "2026-12-12",
+      "acceptanceCriteria": [
+        "CC0 / Public Domain / 开源协议",
+        "含有效 officialPage 与非空中文标题",
+        "通过 reconcile.mjs 0-Token 查重且 validate:archives 0 错误"
+      ]
     }
   ],
   "topNeededZones": [

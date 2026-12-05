@@ -445,27 +445,35 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
     .replace(/^-|-$/g, '')
     .slice(0, 24)}`;
 
-  const claimPayload = useMemo(
-    () =>
-      JSON.stringify(
-        {
-          id: claimIdSlug,
-          branch: claimBranch,
-          zone: claimZone,
-          source: claimSource,
-          scope: claimScope,
-          status: 'claimed',
-          assignee: claimAssignee,
-          assigneeType: claimAssigneeType,
-          targetItems: Number(claimTarget) || 500,
-          ingestedItems: 0,
-          updatedAt: new Date().toISOString().slice(0, 10),
-        },
-        null,
-        2
-      ),
-    [claimIdSlug, claimBranch, claimZone, claimSource, claimScope, claimAssignee, claimAssigneeType, claimTarget]
-  );
+  const claimPayload = useMemo(() => {
+    const target = Number(claimTarget) || 500;
+    const estXp = Math.min(target * 2, 400) + Math.round(Math.log10(Math.max(1, target)) * 60);
+    const expires = new Date(Date.now() + 7 * 86400 * 1000).toISOString().slice(0, 10);
+    return JSON.stringify(
+      {
+        id: claimIdSlug,
+        branch: claimBranch,
+        zone: claimZone,
+        source: claimSource,
+        scope: claimScope,
+        status: 'claimed',
+        assignee: claimAssignee,
+        assigneeType: claimAssigneeType,
+        targetItems: target,
+        ingestedItems: 0,
+        updatedAt: new Date().toISOString().slice(0, 10),
+        expiresAt: expires,
+        rewardXpEstimate: estXp,
+        acceptanceCriteria: [
+          'CC0 / Public Domain / 开源协议',
+          '含有效 officialPage 与非空中文标题',
+          '通过 reconcile.mjs 0-Token 查重且 validate:archives 0 错误',
+        ],
+      },
+      null,
+      2
+    );
+  }, [claimIdSlug, claimBranch, claimZone, claimSource, claimScope, claimAssignee, claimAssigneeType, claimTarget]);
 
   const claimDslPrompt = useMemo(
     () =>
@@ -946,15 +954,28 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                   <div key={c.id} className="studio-claim-item">
                     <div className="studio-zone-head">
                       <span className={`pill claim-status-${c.status}`}>{c.status.toUpperCase()}</span>
-                      <span className="studio-zone-ratio">
-                        {c.assigneeType === 'agent' ? <Bot size={13} /> : <User size={13} />} {c.assignee}
-                      </span>
+                      <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                        {c.rewardXpEstimate && (
+                          <span className="tag-badge" style={{ color: '#16a34a', fontWeight: 600 }}>
+                            +{c.rewardXpEstimate} XP
+                          </span>
+                        )}
+                        <span className="studio-zone-ratio">
+                          {c.assigneeType === 'agent' ? <Bot size={13} /> : <User size={13} />} {c.assignee}
+                        </span>
+                      </div>
                     </div>
                     <strong>{c.branch} / {c.zone} — {c.source}</strong>
                     <p className="studio-zone-desc">{c.scope}</p>
+                    {c.acceptanceCriteria && c.acceptanceCriteria.length > 0 && (
+                      <div className="studio-zone-ratio" style={{ marginBottom: 6 }}>
+                        验收：{c.acceptanceCriteria.join(' · ')}
+                      </div>
+                    )}
                     <div className="studio-zone-head">
                       <span className="studio-zone-ratio">
                         进度：{c.ingestedItems ?? 0} / {c.targetItems ?? '?'}
+                        {c.expiresAt ? ` · TTL ${c.expiresAt}` : ''}
                       </span>
                       <button className="icon-btn" onClick={() => copyText(`cp-${c.id}`, cPrompt)}>
                         <Sparkles size={12} /> {copiedId === `cp-${c.id}` ? '已复制 DSL' : '复制提示词'}

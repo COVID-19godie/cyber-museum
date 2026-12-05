@@ -41,9 +41,11 @@ for (const file of walk('zones', 'zone.json')) {
 zones.sort((a, b) => b.gap - a.gap);
 
 const openClaims = [];
+const todayIso = new Date().toISOString().slice(0, 10);
 for (const file of walk('claims', null).filter((f) => f.endsWith('.json'))) {
   const c = JSON.parse(fs.readFileSync(file, 'utf-8'));
-  if (c.status === 'open') {
+  const isExpiredClaim = c.status === 'claimed' && c.expiresAt && c.expiresAt < todayIso;
+  if (c.status === 'open' || isExpiredClaim) {
     openClaims.push({
       id: c.id,
       branch: c.branch,
@@ -51,6 +53,9 @@ for (const file of walk('claims', null).filter((f) => f.endsWith('.json'))) {
       source: c.source,
       scope: c.scope,
       targetItems: c.targetItems,
+      rewardXpEstimate: c.rewardXpEstimate ?? null,
+      expiresAt: c.expiresAt ?? null,
+      acceptanceCriteria: c.acceptanceCriteria ?? [],
     });
   }
 }

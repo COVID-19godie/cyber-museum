@@ -10,5 +10,11 @@
   "targetItems": 257,
   "ingestedItems": 257,
   "updatedAt": "2026-12-05",
-  "notes": "Completed via scripts/ingest/nasa-3d.mjs into ingest/nasa-3d-catalog.json"
+  "notes": "Completed via scripts/ingest/nasa-3d.mjs into ingest/nasa-3d-catalog.json",
+  "rewardXpEstimate": 545,
+  "acceptanceCriteria": [
+    "CC0 / Public Domain / 开源协议",
+    "含有效 officialPage 与非空中文标题",
+    "通过 reconcile.mjs 0-Token 查重且 validate:archives 0 错误"
+  ]
 }
