@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:24:48.327Z",
+  "generatedAt": "2026-12-05T11:51:45.843Z",
   "levels": [
     {
       "level": 1,
@@ -37,17 +37,18 @@
     {
       "id": "COVID-19godie",
       "kind": "human",
-      "curationXp": 2665,
+      "curationXp": 2765,
       "ingestXp": 0,
-      "totalXp": 2665,
+      "totalXp": 2765,
       "archivesCount": 53,
-      "essaysCount": 0,
+      "essaysCount": 5,
       "widgetsCount": 1,
       "curationsCount": 0,
       "ingestedItemsCount": 0,
       "claimsCompleted": 0,
       "badges": [
         "旗舰策展人",
+        "深度导览者",
         "交互工匠"
       ],
       "level": 5,

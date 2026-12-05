@@ -21,7 +21,8 @@
   "mediaLayer": "native-image",
   "links": {
     "officialPage": "https://commons.wikimedia.org/wiki/File:X-ray-diffraction-pattern-and-DNA-molecule.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/X-ray-diffraction-pattern-and-DNA-molecule.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/X-ray-diffraction-pattern-and-DNA-molecule.jpg",
+    "embedUrl": "https://molstar.org/viewer/?pdb=1bna"
   },
   "specs": [
     {

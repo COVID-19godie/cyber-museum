@@ -13,5 +13,13 @@
 - **双层观展体验**：编辑策展杂志流首页 + 侧边时间轴抽屉 + Scrollytelling 专题演进长卷 + 单品舞台因果链与同台对比。
 - **数字复刻与开源模拟特区**：完整保留 72 件 GitHub 开源拟物硬件与算法沙箱，重型资产独立托管于 [cyber-museum-assets](https://github.com/COVID-19godie/cyber-museum-assets)。
 
+## 策展与交互资源规范（重要）
+- **保留互动仿真接口，但严格分级准入**：
+  - **常规默认（搜集现成高质量资源）**：优先检索并绑定经过验证的权威或开源现成资源（如 **NASA 3D Resources**、**NASA Eyes**、**PhET 互动仿真**、**Mol\*** 分子三维浏览器、**Virtual AGC / Moonjs**、**Virtual Astrolabe**、**Internet Archive** 等）。写入 `embedUrl` 前必须实测 **HTTPS + HTTP 200** 且未被 `X-Frame-Options` / `CSP frame-ancestors` 拦截。
+  - **自研互动仿真（`widget.tsx`）仅限旗舰模型**：`widget.tsx` 交互实验台接口予以保留，但**仅允许 Google (Gemini) / OpenAI / Anthropic 旗舰模型**参与设计与编写高质量互动仿真，禁止小模型或未验证脚本手写简化玩具模拟。
+- **审核分流机制**：
+  - **爬虫采集资源免审**：来自权威馆藏 API 抓取的 `ingest/`（及配套 `claims/`）增量 PR，通过 `validate:archives && build` 硬门禁后免人工审核直接合并。
+  - **提交内容必须审核**：所有人工或 AI 提交的 `archives/`（含 `widget.tsx`、`essay.md`）、`curations/` 与核心代码 PR，一律禁止自动合并，必须经过人工审阅与本地预览验收。
+
 ## 参与协作
 请阅读 [CONTRIBUTING.md](./CONTRIBUTING.md)，支持 **GitHub Issue 零代码表单投稿（自动转 PR）** 与 **可插拔目录 PR 提交**。

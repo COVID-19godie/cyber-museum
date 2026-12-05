@@ -63,14 +63,42 @@ const prDiff = runGh(['pr', 'diff', prNumber]);
 
 const files = prMeta.files ?? [];
 const byArea = { ingest: 0, archives: 0, curations: 0, claims: 0, code: 0, other: 0 };
+const widgetFiles = [];
 for (const f of files) {
   const p = f.path || '';
+  if (p.endsWith('/widget.tsx') || p.endsWith('widget.tsx')) widgetFiles.push(p);
   if (p.startsWith('ingest/')) byArea.ingest++;
   else if (p.startsWith('archives/')) byArea.archives++;
   else if (p.startsWith('curations/')) byArea.curations++;
   else if (p.startsWith('claims/')) byArea.claims++;
   else if (p.startsWith('src/') || p.startsWith('scripts/')) byArea.code++;
   else byArea.other++;
+}
+
+const isCrawlOnlyPr =
+  files.length > 0 &&
+  byArea.archives === 0 &&
+  byArea.curations === 0 &&
+  byArea.code === 0 &&
+  byArea.other === 0 &&
+  (byArea.ingest > 0 || byArea.claims > 0);
+
+if (isCrawlOnlyPr) {
+  console.log(`🕷️ 检测到纯爬虫采集 PR（ingest: ${byArea.ingest}, claims: ${byArea.claims}），已通过 CI 硬门禁校验，免人工审核。`);
+  if (shouldComment) {
+    runGh([
+      'pr',
+      'comment',
+      prNumber,
+      '--body',
+      `### 🕷️ 爬虫采集资源自动放行\n- 变更范围：\`ingest/\` (${byArea.ingest} 个文件)、\`claims/\` (${byArea.claims} 个文件)\n- 规则：现有权威 API 抓取资源通过 \`validate:archives && build\` 后免人工审核，直接合入。`,
+    ]);
+  }
+  if (shouldAutoMerge) {
+    runGh(['pr', 'merge', prNumber, '--merge', '--delete-branch']);
+    console.log(`🎉 纯爬虫 PR #${prNumber} 已免审自动合并到 main！`);
+  }
+  process.exit(0);
 }
 
 // 从 diff 中抽取新增的展品 JSON 样本（最多 sampleLimit 条），避免把几千条全塞给小模型
@@ -271,27 +299,24 @@ console.log(`\n================ ${path.basename(modelId)} PR 审阅报告 ======
 console.log(report);
 console.log('\n======================================================\n');
 
-const DATA_ONLY_PREFIXES = [
-  'ingest/',
-  'claims/',
-  'archives/',
-  'curations/',
-  'branches/',
-  'zones/',
-  'museums/',
-  'public/data/',
-];
-const isDataOnlyPr =
-  files.length > 0 &&
-  files.every((f) => DATA_ONLY_PREFIXES.some((prefix) => (f.path || '').startsWith(prefix)));
+const requiresHumanReview = byArea.archives > 0 || byArea.curations > 0 || byArea.code > 0 || byArea.other > 0;
+const isApprovedByQwen =
+  !requiresHumanReview &&
+  report.includes('建议合并') &&
+  !report.includes('建议先修改') &&
+  ruleWarnings.length === 0;
 
-const isApprovedByQwen = report.includes('建议合并') && !report.includes('建议先修改') && ruleWarnings.length === 0;
-
-if (shouldComment && report) {
+if (shouldComment && (report || requiresHumanReview)) {
+  const widgetNotice =
+    widgetFiles.length > 0
+      ? `\n- ⚠️ **含自研互动仿真 \`widget.tsx\`（${widgetFiles.length} 个）**：请人工核验是否由 **Google / OpenAI / Anthropic 旗舰模型** 构建，并完成本地预览验收。`
+      : '';
+  const reviewNotice = requiresHumanReview
+    ? `\n- 🛑 **需人工审核**：本 PR 包含主动提交内容（\`archives/\` ${byArea.archives}、\`curations/\` ${byArea.curations}、\`src/scripts\` ${byArea.code}），已按规则拦截自动合并。${widgetNotice}`
+    : '';
   const body = [
-    `### 🤖 本地 Qwen (${path.basename(modelId)}) 自动把关报告`,
-    `- PR 类型：${isDataOnlyPr ? '纯数据 / 策展 PR（校验与审阅通过可自动合并）' : '含代码 / 配置改动（需人工确认合并）'}`,
-    `- 抽样条目：${sampledExhibits.length} 条 | 预检告警：${ruleWarnings.length} 条`,
+    `### 🤖 PR 把关与分流报告 (${path.basename(modelId)})`,
+    `- 抽样条目：${sampledExhibits.length} 条 | 预检告警：${ruleWarnings.length} 条${reviewNotice}`,
     ``,
     report,
   ].join('\n');
@@ -300,13 +325,15 @@ if (shouldComment && report) {
 }
 
 if (shouldAutoMerge) {
-  if (!isDataOnlyPr) {
-    console.log(`🛡️ 该 PR 包含代码或配置改动，已跳过自动合并，请人工确认后 Merge。`);
+  if (requiresHumanReview) {
+    console.log(`🛡️ 该 PR 包含主动提交内容或代码改动，已跳过自动合并，请人工审核后 Merge。`);
   } else if (isApprovedByQwen) {
     console.log(`✅ 纯数据/策展 PR 校验无告警且 Qwen 判定【建议合并】，正在自动合并 PR #${prNumber}...`);
     runGh(['pr', 'merge', prNumber, '--merge', '--delete-branch']);
     console.log(`🎉 PR #${prNumber} 已自动合并到 main！`);
   } else {
-    console.log(`⏸️ 未满足自动合并条件（预检告警 ${ruleWarnings.length} 条，或 Qwen 未给出【建议合并】），保留人工确认。`);
+    console.log(
+      `⏸️ 保留人工审核（requiresHumanReview=${requiresHumanReview}, 预检告警=${ruleWarnings.length}）。`
+    );
   }
 }

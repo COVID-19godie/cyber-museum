@@ -8,11 +8,16 @@
 
 | 科技分支 (`branch`) | 策展档案员赛道（零代码） | 媒介交互工程师赛道（代码） |
 |---|---|---|
-| `aerospace` 航空航天与深空 | 采集 NASA / Smithsonian 馆藏与演进故事 | 开发 3D 模型预设视角、NASA Eyes 联动 |
-| `computing` 计算史与数学算法 | 采集 CHM / Bletchley Park 档案与因果链 | 编写 `widget.tsx` 算法沙箱 / 算具交互 |
-| `instruments` 科学仪器与物理 | 采集 Science Museum UK / CERN 仪器档案 | 增强高清缩放标注与实验原理演示 |
-| `industrial` 工业机械与通信 | 采集蒸汽机、钟表、电报电话权威链接 | 制作机械传动与信号编码交互组件 |
-| `bioscience` 生物医药与地学 | 采集自然史、医学史、深海与地球科学标本 | 优化标本图谱与多维参数对比 |
+| `aerospace` 航空航天与深空 | 采集 NASA / Smithsonian 馆藏与演进故事 | 检索并验证 NASA 3D `.glb` 与 NASA Eyes 可嵌入链接 |
+| `computing` 计算史与数学算法 | 采集 CHM / Bletchley Park 档案与因果链 | 搜集并验证开源模拟器（Virtual AGC、Internet Archive 等） |
+| `instruments` 科学仪器与物理 | 采集 Science Museum UK / CERN 仪器档案 | 搜集并验证 PhET、Virtual Astrolabe 等权威互动仿真 |
+| `industrial` 工业机械与通信 | 采集蒸汽机、钟表、电报电话权威链接 | 搜集并验证波谱、机械与通信领域现成开源交互资源 |
+| `bioscience` 生物医药与地学 | 采集自然史、医学史、深海与地球科学标本 | 搜集并验证 Mol* / RCSB PDB、PhET 生物物理等现成交互 |
+
+> **核心原则**：
+> 1. **现成高质量资源优先**：`model3d` / `embedUrl` 一律优先搜集权威或开源现成仿真（NASA 3D、NASA Eyes、PhET、Mol\*、Moonjs、Virtual Astrolabe 等）。
+> 2. **`widget.tsx` 仅限 Google / OpenAI / Anthropic 旗舰模型参与**：保留 `widget.tsx` 互动仿真接口，但仅允许上述三家旗舰模型撰写，禁止小模型生成低质玩具模拟。
+> 3. **审核分流**：`ingest/` 爬虫采集资源通过校验后免审自动合并；提交 `archives/`（尤其 `widget.tsx`）的 PR 必须人工审核。
 
 ---
 

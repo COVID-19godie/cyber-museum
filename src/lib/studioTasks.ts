@@ -157,9 +157,10 @@ export function buildTaskAiPrompt(opts: TaskPromptOptions): string {
     ``,
     `## 具体执行要求`,
     `1. 若撰写 essay.md：用 Markdown 编写 600~1200 字深度中文导览，包含「历史背景」「核心技术/科学原理」「为何改变世界」「馆藏出处与延伸阅读」，文风严谨优雅。`,
-    `2. 若编写 widget.tsx：导出默认 React 组件 \`export default function Widget({ archive }: { archive: ResolvedArchive })\`，用纯 SVG/Canvas 或轻量交互控件演示该藏品的核心原理，不引入额外重型依赖。`,
-    `3. 在 ${archivePath}archive.json 的 contributors 数组中添加 "${opts.contributorId || 'your-github-id'}" 以便自动核算 XP。`,
-    `4. 跑通 npm run validate:archives && npm run build 后提交 PR。`,
+    `2. 若补充互动仿真：优先检索并实测可嵌入（HTTPS + HTTP 200 + 无 X-Frame-Options 拦截）的权威现成仿真写入 archive.json 的 links.embedUrl / links.model3d。`,
+    `3. 【旗舰模型准入限制】仅限 Google (Gemini) / OpenAI / Anthropic 旗舰模型可编写 widget.tsx（导出 \`export default function Widget({ archive }: { archive: ResolvedArchive })\`）；非旗舰/本地小模型严禁自研 widget.tsx 模拟，只做外部现成资源搜集或 essay.md。`,
+    `4. 在 ${archivePath}archive.json 的 contributors 数组中添加 "${opts.contributorId || 'your-github-id'}" 以便自动核算 XP。`,
+    `5. 跑通 npm run validate:archives && npm run build 后提交 PR（注：纯爬虫 ingest/ 免审自动合并；提交 archives/ 与 widget.tsx 需人工审核）。`,
   ].join('\n');
 }
 

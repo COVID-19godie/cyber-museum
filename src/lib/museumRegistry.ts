@@ -96,10 +96,10 @@ export function loadMuseumCatalog(): {
 
   for (const [path, manifest] of Object.entries(archiveModules)) {
     const folder = folderKey(path);
-    void essayLoaderByFolder.get(folder);
     const item: ResolvedArchive = {
       ...manifest,
       zone: manifest.zone ?? 'general',
+      loadEssay: essayLoaderByFolder.get(folder),
       WidgetComponent: widgetByFolder.get(folder),
       resolvedFollows: [],
       resolvedPrecedes: [],

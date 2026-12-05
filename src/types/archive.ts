@@ -136,6 +136,7 @@ export interface ArchiveManifest {
 export interface ResolvedArchive extends ArchiveManifest {
   zone: string;
   essayMarkdown?: string;
+  loadEssay?: () => Promise<string>;
   WidgetComponent?: ComponentType<{ archive: ResolvedArchive }>;
   resolvedFollows: ResolvedArchive[];
   resolvedPrecedes: ResolvedArchive[];

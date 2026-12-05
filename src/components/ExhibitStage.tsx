@@ -1,7 +1,8 @@
-import { Suspense, useEffect, useState } from 'react';
+import { Suspense, useEffect, useState, type ReactNode } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
+  BookOpen,
   Columns2,
   ExternalLink,
   GitBranch,
@@ -49,6 +50,7 @@ export function ExhibitStage({
   const [activeTab, setActiveTab] = useState<'media' | 'widget' | 'embed'>('media');
   const [compareId, setCompareId] = useState<string>('');
   const [liked, setLiked] = useState(false);
+  const [essayText, setEssayText] = useState<string>(exhibit.essayMarkdown ?? '');
 
   useEffect(() => {
     recordExhibitView(exhibit);
@@ -58,7 +60,17 @@ export function ExhibitStage({
     if (exhibit.mediaLayer === 'native-3d' && exhibit.links.model3d) {
       void ensureModelViewer();
     }
-  }, [exhibit.id, exhibit.mediaLayer, exhibit.links.model3d]);
+    let cancelled = false;
+    setEssayText(exhibit.essayMarkdown ?? '');
+    if (!exhibit.essayMarkdown && exhibit.loadEssay) {
+      void exhibit.loadEssay().then((md) => {
+        if (!cancelled) setEssayText(md);
+      });
+    }
+    return () => {
+      cancelled = true;
+    };
+  }, [exhibit]);
 
   const branchMeta = SCIENCE_BRANCHES.find((b) => b.id === exhibit.branch);
   const compareTarget = compareId ? byId.get(compareId) : undefined;
@@ -86,12 +98,25 @@ export function ExhibitStage({
       exhibit.links.embedUrl
     ) {
       return (
-        <iframe
-          src={exhibit.links.embedUrl}
-          title={exhibit.title.zh}
-          style={{ width: '100%', height: '100%', border: 'none' }}
-          allow="fullscreen; autoplay"
-        />
+        <>
+          <iframe
+            src={exhibit.links.embedUrl}
+            title={exhibit.title.zh}
+            style={{ width: '100%', height: '100%', border: 'none' }}
+            allow="fullscreen; autoplay"
+          />
+          <div style={{ position: 'absolute', bottom: 14, left: 14, display: 'flex', gap: 8 }}>
+            <a
+              className="icon-btn"
+              href={exhibit.links.embedUrl}
+              target="_blank"
+              rel="noreferrer"
+              style={{ background: 'rgba(15,23,42,0.85)', color: '#fff', borderColor: '#334155' }}
+            >
+              <ExternalLink size={13} /> 新标签页全屏打开
+            </a>
+          </div>
+        </>
       );
     }
 
@@ -411,6 +436,36 @@ export function ExhibitStage({
         </div>
       )}
 
+      {essayText && (
+        <section
+          style={{
+            marginTop: 24,
+            padding: '24px 28px',
+            borderRadius: 16,
+            background: 'var(--surface)',
+            border: '1px solid var(--border)',
+          }}
+        >
+          <div
+            className="mono"
+            style={{
+              fontSize: 11,
+              color: 'var(--accent)',
+              marginBottom: 14,
+              display: 'flex',
+              alignItems: 'center',
+              gap: 6,
+            }}
+          >
+            <BookOpen size={13} />
+            深度策展导览 · CURATORIAL ESSAY
+          </div>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 12, maxWidth: '78ch' }}>
+            {renderSimpleMarkdown(essayText)}
+          </div>
+        </section>
+      )}
+
       <section className="lineage-strip">
         <div
           className="mono"
@@ -486,4 +541,75 @@ export function ExhibitStage({
       </section>
     </main>
   );
+}
+
+function renderInlineMarkdown(text: string): ReactNode[] {
+  const parts = text.split(/(\*\*[^*]+\*\*|`[^`]+`)/g);
+  return parts.map((part, idx) => {
+    if (part.startsWith('**') && part.endsWith('**')) {
+      return <strong key={idx}>{part.slice(2, -2)}</strong>;
+    }
+    if (part.startsWith('`') && part.endsWith('`')) {
+      return (
+        <code
+          key={idx}
+          className="mono"
+          style={{
+            fontSize: '0.9em',
+            padding: '1px 5px',
+            borderRadius: 4,
+            background: 'var(--surface-alt)',
+          }}
+        >
+          {part.slice(1, -1)}
+        </code>
+      );
+    }
+    return part;
+  });
+}
+
+function renderSimpleMarkdown(md: string): ReactNode[] {
+  const blocks = md.replace(/\r\n/g, '\n').split(/\n{2,}/);
+  return blocks
+    .map((block) => block.trim())
+    .filter(Boolean)
+    .map((block, idx) => {
+      if (block.startsWith('### ')) {
+        return (
+          <h4 key={idx} className="serif" style={{ margin: '8px 0 0', fontSize: 18 }}>
+            {renderInlineMarkdown(block.slice(4))}
+          </h4>
+        );
+      }
+      if (block.startsWith('## ')) {
+        return (
+          <h3 key={idx} className="serif" style={{ margin: '10px 0 0', fontSize: 21 }}>
+            {renderInlineMarkdown(block.slice(3))}
+          </h3>
+        );
+      }
+      if (block.startsWith('# ')) {
+        return (
+          <h2 key={idx} className="serif" style={{ margin: '4px 0 0', fontSize: 24 }}>
+            {renderInlineMarkdown(block.slice(2))}
+          </h2>
+        );
+      }
+      const lines = block.split('\n');
+      if (lines.every((l) => /^[-*]\s+/.test(l.trim()))) {
+        return (
+          <ul key={idx} style={{ margin: 0, paddingLeft: 20, lineHeight: 1.8, fontSize: 15 }}>
+            {lines.map((l, li) => (
+              <li key={li}>{renderInlineMarkdown(l.trim().replace(/^[-*]\s+/, ''))}</li>
+            ))}
+          </ul>
+        );
+      }
+      return (
+        <p key={idx} style={{ margin: 0, lineHeight: 1.85, fontSize: 15, color: 'var(--ink)' }}>
+          {renderInlineMarkdown(block.replace(/\n/g, ' '))}
+        </p>
+      );
+    });
 }

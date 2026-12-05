@@ -39,6 +39,8 @@
 - **并行零冲突规则（必须严格遵守）**：
   - **Phase B（API 批量采集）**：只读写 `ingest/` 与 `claims/`，严禁修改 `archives/`、`curations/` 或手工编辑 `public/data/`。
   - **Phase C（双语精编与 Scrollytelling 策展）**：只读写 `archives/` 与 `curations/`，严禁修改 `ingest/`。
+    - **模型准入提示**：`archives/<branch>/<id>/widget.tsx` 自研互动仿真接口予以保留，但**仅限 Google (Gemini) / OpenAI / Anthropic 旗舰模型**参与编写；非旗舰/小模型只负责搜集现成 `embedUrl`/`model3d` 或撰写 `essay.md`。
+    - **审核分流**：纯 `ingest/` + `claims/` 爬虫采集 PR 通过校验后免审自动合并；凡提交 `archives/`（含 `widget.tsx`）、`curations/` 或核心代码 PR，必须人工审核。
   - 合并入 `main` 时由 CI 统一运行 `npm run validate:archives && npm run build` 生成全馆分片、账本与清单。
 - **开源采集脚本（`scripts/ingest/`）**：
   - `smithsonian.mjs`、`smg-uk.mjs`、`wellcome.mjs`、`met-cleveland.mjs`、`wikidata.mjs` 均支持统一参数：
