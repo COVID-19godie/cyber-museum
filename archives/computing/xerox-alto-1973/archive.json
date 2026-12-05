@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "xerox-alto-1973",
+  "branch": "computing",
+  "provenanceType": "authoritative",
+  "zone": "personal-computing-retro",
+  "year": 1973,
+  "yearLabel": "1973",
+  "title": {
+    "zh": "施乐 Alto 个人工作站",
+    "en": "Xerox Alto Personal Workstation"
+  },
+  "subtitle": {
+    "zh": "位图图形界面、鼠标交互与以太网的共同源头",
+    "en": "Origin of Bitmapped GUI, Mouse Interaction & Ethernet"
+  },
+  "institution": {
+    "name": "Computer History Museum",
+    "accessionNumber": "102710353",
+    "country": "USA"
+  },
+  "wikidataQid": "Q1140061",
+  "license": "CHM Archival Record (Metadata)",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://www.computerhistory.org/collections/catalog/102710353"
+  },
+  "specs": [
+    {
+      "label": "研发机构",
+      "value": "Xerox PARC (Chuck Thacker / Butler Lampson / Alan Kay)"
+    },
+    {
+      "label": "处理器与内存",
+      "value": "74181 位片微码 CPU (5.88 MHz) / 128 KB RAM"
+    },
+    {
+      "label": "位图显示",
+      "value": "606 × 808 单色竖屏 CRT (BitBlt 光栅引擎)"
+    },
+    {
+      "label": "网络与存储",
+      "value": "3 Mbps 实验以太网 / 2.5 MB Diablo 可拆卸磁盘"
+    },
+    {
+      "label": "商品化程度",
+      "value": "约生产 1,500–2,000 台，主要交付高校与机构，从未作为商品零售"
+    },
+    {
+      "label": "馆藏记录",
+      "value": "CHM 编号 102710353 的著录类型为静像（Still Image / 照片），非实物整机；因此本条目不含开放图像"
+    }
+  ],
+  "summary": {
+    "zh": "1973 年诞生于施乐帕洛阿尔托研究中心（PARC），把位图光栅显示、三键鼠标、所见即所得排版与以太网局域网第一次集成在一台桌面工作站上。它从未零售，只交付给高校与科研机构，却直接启发了苹果 Lisa 与 Macintosh——界面革命的全部要素，在这台机器上已经齐备，缺的只是价格。",
+    "en": "Built at Xerox PARC in 1973, the Alto put a bitmapped display, a three-button mouse, WYSIWYG editing and Ethernet into one desktop workstation for the first time. It was never sold — only given to universities and research labs — yet it directly seeded Apple's Lisa and Macintosh. Every element of the interface revolution was already here; only the price was missing."
+  },
+  "lineage": {
+    "follows": [
+      "eniac-1945",
+      "bell-transistor-1947"
+    ],
+    "precedes": [
+      "apple-lisa-1983",
+      "macintosh-128k-1984"
+    ]
+  },
+  "tags": [
+    "Xerox PARC",
+    "GUI",
+    "BitBlt",
+    "Ethernet",
+    "CHM"
+  ],
+  "contributors": [
+    "Antigravity"
+  ]
+}
