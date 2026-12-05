@@ -1,0 +1,21 @@
+{
+  "id": "bioscience-botany-natural-history-gbif",
+  "branch": "bioscience",
+  "zone": "botany-natural-history",
+  "source": "GBIF Global Biodiversity Information Facility (occurrence API)",
+  "scope": "World herbaria · Plantae PRESERVED_SPECIMEN with digitised specimen sheets, collected 1810–1990",
+  "status": "completed",
+  "assignee": "workbuddy-agent",
+  "assigneeType": "agent",
+  "targetItems": 400,
+  "ingestedItems": 411,
+  "updatedAt": "2026-12-05",
+  "expiresAt": "2026-12-12",
+  "rewardXpEstimate": 556,
+  "acceptanceCriteria": [
+    "CC0 / Public Domain / 开源协议",
+    "含有效 officialPage 与非空中文标题",
+    "通过 reconcile.mjs 0-Token 查重且 validate:archives 0 错误"
+  ],
+  "notes": "scripts/ingest/gbif-herbaria.mjs 按 1800–1990 每十年窗口分层抽样 GBIF 开放 occurrence 数据（无需 API Key），仅保留带可直连高清标本纸影像、真实馆藏号与 CC0 / CC BY 授权的记录；17 家权威标本馆（邱园、史密森尼 US、柏林 BGBM、爱丁堡、斯德哥尔摩、奥胡斯等）→ ingest/gbif-herbaria.json，reconcile 0 冲突。"
+}
