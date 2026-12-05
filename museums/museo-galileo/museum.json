@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/museum.schema.json",
+  "id": "museo-galileo",
+  "name": {
+    "zh": "伽利略博物馆 (佛罗伦萨)",
+    "en": "Museo Galileo"
+  },
+  "region": "Europe",
+  "country": "Italy",
+  "city": "Florence",
+  "address": "Piazza dei Giudici 1, 50122 Firenze FI, Italy",
+  "coordinates": {
+    "lat": 43.7677,
+    "lng": 11.2559
+  },
+  "website": "https://www.museogalileo.it/en/",
+  "visitingInfo": "每日 09:30–18:00（周二闭馆至 13:00）",
+  "highlights": "伽利略亲手磨制的 1609 年望远镜真品、美第奇家族黄铜星盘与伏打电堆"
+}

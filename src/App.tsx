@@ -1,14 +1,19 @@
 import { useEffect, useMemo, useState } from 'react';
-import { loadMuseumCatalog } from './lib/museumRegistry';
+import { fetchShardManifest, loadMuseumCatalog } from './lib/museumRegistry';
 import { TopNav, type ActiveRoute } from './components/TopNav';
 import { EditorialLobby } from './components/EditorialLobby';
 import { PavilionView } from './components/PavilionView';
 import { ScrollytellingView } from './components/ScrollytellingView';
 import { ExhibitStage } from './components/ExhibitStage';
+import { IMuseumView } from './components/IMuseumView';
 import { TimelineDrawer } from './components/TimelineDrawer';
 import { LegacyReplicasWing } from './components/LegacyReplicasWing';
 import { LEGACY_REPLICAS } from './data/legacyReplicas';
-import type { ScienceBranchId } from './types/archive';
+import type {
+  CatalogShardManifest,
+  ResolvedArchive,
+  ScienceBranchId,
+} from './types/archive';
 
 const REPO_URL = 'https://github.com/COVID-19godie/cyber-museum';
 
@@ -22,6 +27,8 @@ function parseHash(): ActiveRoute {
       mode: (mPav[2] as 'story' | 'gallery') ?? 'gallery',
     };
   }
+  const mMus = hash.match(/^#\/imuseum(?:\/([a-z0-9-]+))?/);
+  if (mMus) return { view: 'imuseum', museumId: mMus[1] };
   const mEx = hash.match(/^#\/exhibit\/([a-z0-9-]+)/);
   if (mEx) return { view: 'stage', exhibitId: mEx[1] };
   const mSc = hash.match(/^#\/story\/([a-z0-9-]+)/);
@@ -34,6 +41,9 @@ function toHash(route: ActiveRoute): string {
   if (route.view === 'pavilion') {
     return `#/pavilion/${route.branch}${route.mode === 'story' ? '/story' : ''}`;
   }
+  if (route.view === 'imuseum') {
+    return route.museumId ? `#/imuseum/${route.museumId}` : '#/imuseum';
+  }
   if (route.view === 'stage') return `#/exhibit/${route.exhibitId}`;
   if (route.view === 'scrolly') return `#/story/${route.curationId ?? 'history-of-computation'}`;
   if (route.view === 'replicas') return '#/replicas';
@@ -41,13 +51,25 @@ function toHash(route: ActiveRoute): string {
 }
 
 export function App() {
-  const { archives, byId, curations } = useMemo(() => loadMuseumCatalog(), []);
+  const { archives, byId, curations, museums, museumsById } = useMemo(
+    () => loadMuseumCatalog(),
+    []
+  );
   const [route, setRoute] = useState<ActiveRoute>(() => parseHash());
   const [theme, setTheme] = useState<'daylight' | 'space'>('daylight');
   const [timelineOpen, setTimelineOpen] = useState(false);
   const [replicaFocus, setReplicaFocus] = useState<string | undefined>(undefined);
+  const [shardManifest, setShardManifest] = useState<CatalogShardManifest | null>(null);
+  const [transientExhibit, setTransientExhibit] = useState<ResolvedArchive | null>(null);
+
+  useEffect(() => {
+    fetchShardManifest().then((m) => {
+      if (m) setShardManifest(m);
+    });
+  }, []);
 
   const archiveCounts = useMemo(() => {
+    if (shardManifest?.byBranch) return shardManifest.byBranch;
     const counts: Record<ScienceBranchId, number> = {
       aerospace: 0,
       computing: 0,
@@ -59,7 +81,7 @@ export function App() {
       counts[a.branch] = (counts[a.branch] ?? 0) + 1;
     }
     return counts;
-  }, [archives]);
+  }, [archives, shardManifest]);
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
@@ -77,8 +99,20 @@ export function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  const openExhibit = (id: string, fallback?: ResolvedArchive) => {
+    if (fallback && !byId.has(id)) {
+      setTransientExhibit(fallback);
+    } else {
+      setTransientExhibit(null);
+    }
+    navigate({ view: 'stage', exhibitId: id });
+  };
+
   const activeExhibit =
-    route.view === 'stage' ? byId.get(route.exhibitId) : undefined;
+    route.view === 'stage'
+      ? byId.get(route.exhibitId) ??
+        (transientExhibit?.id === route.exhibitId ? transientExhibit : undefined)
+      : undefined;
 
   return (
     <>
@@ -86,6 +120,7 @@ export function App() {
         route={route}
         theme={theme}
         archiveCounts={archiveCounts}
+        museumCount={museums.length}
         replicaCount={LEGACY_REPLICAS.length}
         onNavigate={(r) => {
           setReplicaFocus(undefined);
@@ -100,8 +135,12 @@ export function App() {
         <EditorialLobby
           archives={archives}
           curations={curations}
-          onOpenExhibit={(id) => navigate({ view: 'stage', exhibitId: id })}
+          museumsById={museumsById}
+          totalShardedCount={shardManifest?.totalCount ?? archives.length}
+          onOpenExhibit={(id) => openExhibit(id)}
           onOpenCuration={(curationId) => navigate({ view: 'scrolly', curationId })}
+          onOpenPavilion={(branch) => navigate({ view: 'pavilion', branch, mode: 'gallery' })}
+          onOpenMuseum={(museumId) => navigate({ view: 'imuseum', museumId })}
         />
       )}
 
@@ -112,9 +151,19 @@ export function App() {
           archives={archives}
           curations={curations}
           byId={byId}
+          shardManifest={shardManifest}
           onChangeMode={(m) => navigate({ view: 'pavilion', branch: route.branch, mode: m })}
-          onOpenExhibit={(id) => navigate({ view: 'stage', exhibitId: id })}
+          onOpenExhibit={(id, fallback) => openExhibit(id, fallback)}
           onSelectCuration={(curationId) => navigate({ view: 'scrolly', curationId })}
+        />
+      )}
+
+      {route.view === 'imuseum' && (
+        <IMuseumView
+          museums={museums}
+          archives={archives}
+          initialMuseumId={route.museumId}
+          onOpenExhibit={(id) => openExhibit(id)}
         />
       )}
 
@@ -124,7 +173,7 @@ export function App() {
           activeCurationId={route.curationId}
           byId={byId}
           onSelectCuration={(curationId) => navigate({ view: 'scrolly', curationId })}
-          onOpenExhibit={(id) => navigate({ view: 'stage', exhibitId: id })}
+          onOpenExhibit={(id) => openExhibit(id)}
         />
       )}
 
@@ -133,12 +182,14 @@ export function App() {
           exhibit={activeExhibit}
           allArchives={archives}
           byId={byId}
+          museumsById={museumsById}
           onBack={() => navigate({ view: 'pavilion', branch: activeExhibit.branch, mode: 'gallery' })}
-          onOpenExhibit={(id) => navigate({ view: 'stage', exhibitId: id })}
+          onOpenExhibit={(id) => openExhibit(id)}
           onOpenReplica={(repId) => {
             setReplicaFocus(repId);
             navigate({ view: 'replicas' });
           }}
+          onOpenMuseum={(museumId) => navigate({ view: 'imuseum', museumId })}
         />
       )}
 
@@ -146,7 +197,7 @@ export function App() {
         <main className="editorial-shell">
           <p>未找到该展品档案，正在返回首页…</p>
           <button className="btn-primary" onClick={() => navigate({ view: 'lobby' })}>
-            返回画廊首页
+            返回策划杂志总馆
           </button>
         </main>
       )}
@@ -159,7 +210,7 @@ export function App() {
         open={timelineOpen}
         archives={archives}
         onClose={() => setTimelineOpen(false)}
-        onSelectExhibit={(id) => navigate({ view: 'stage', exhibitId: id })}
+        onSelectExhibit={(id) => openExhibit(id)}
       />
     </>
   );

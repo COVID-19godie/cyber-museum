@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/museum.schema.json",
+  "id": "musee-arts-metiers",
+  "name": {
+    "zh": "巴黎工艺美术博物馆",
+    "en": "Musée des Arts et Métiers"
+  },
+  "region": "Europe",
+  "country": "France",
+  "city": "Paris",
+  "address": "60 Rue Réaumur, 75003 Paris, France",
+  "coordinates": {
+    "lat": 48.8666,
+    "lng": 2.3554
+  },
+  "website": "https://www.arts-et-metiers.net/",
+  "visitingInfo": "周二至周日 10:00–18:00（周四延至 21:30）",
+  "highlights": "帕斯卡加法器 (Pascaline) 原件、傅科摆、拉瓦锡实验室与早期蒸汽机"
+}

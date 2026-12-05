@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/museum.schema.json",
+  "id": "bletchley-park",
+  "name": {
+    "zh": "布莱切利园与国家计算博物馆",
+    "en": "Bletchley Park & The National Museum of Computing"
+  },
+  "region": "Europe",
+  "country": "UK",
+  "city": "Milton Keynes",
+  "address": "The Mansion, Bletchley Park, Sherwood Dr, Milton Keynes MK3 6EB, UK",
+  "coordinates": {
+    "lat": 51.9977,
+    "lng": -0.7407
+  },
+  "website": "https://bletchleypark.org.uk/",
+  "visitingInfo": "每日 09:30–17:00 · 购票参观（含 Hut 8 图灵办公室与 Colossus 重建机）",
+  "highlights": "Enigma 密码机群、图灵 Bombe 重建机、世界首台全电子 Colossus Mark 2"
+}

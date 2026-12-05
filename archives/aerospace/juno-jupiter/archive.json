@@ -25,17 +25,36 @@
     "image": null
   },
   "specs": [
-    { "label": "太阳能翼展", "value": "20 m (三叶放射状太阳能帆板)" },
-    { "label": "辐射防护", "value": "钛合金抗辐射电子舱 (Juno Radiation Vault)" }
+    {
+      "label": "太阳能翼展",
+      "value": "20 m (三叶放射状太阳能帆板)"
+    },
+    {
+      "label": "辐射防护",
+      "value": "钛合金抗辐射电子舱 (Juno Radiation Vault)"
+    }
   ],
   "summary": {
     "zh": "突破以往外太阳系探测器只能依赖核电池的限制，以三片 9 米长高效率太阳能翼进入木星极轨道，利用微波辐射计与引力场测绘木星核心。",
     "en": "First outer-planet mission powered by solar arrays, mapping Jupiter's gravitational field, magnetosphere, and deep water abundance."
   },
   "lineage": {
-    "follows": ["voyager-spacecraft"],
+    "follows": [
+      "voyager-spacecraft"
+    ],
     "precedes": []
   },
-  "tags": ["NASA", "3D-GLB", "Jupiter", "Solar"],
-  "contributors": ["COVID-19godie"]
+  "tags": [
+    "NASA",
+    "3D-GLB",
+    "Jupiter",
+    "Solar"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "zone": "deep-space-probes",
+  "museumId": "nasa-jpl",
+  "monthDay": "08-05",
+  "provenanceType": "authoritative"
 }

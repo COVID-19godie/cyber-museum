@@ -1,4 +1,4 @@
-import { Clock, Cpu, Landmark, Moon, PlusCircle, Sun } from 'lucide-react';
+import { Clock, Cpu, Globe, Landmark, Moon, PlusCircle, Sun } from 'lucide-react';
 import { SCIENCE_BRANCHES, type ScienceBranchId } from '../types/archive';
 
 export type ActiveRoute =
@@ -6,12 +6,14 @@ export type ActiveRoute =
   | { view: 'pavilion'; branch: ScienceBranchId; mode?: 'gallery' | 'story' }
   | { view: 'scrolly'; curationId?: string }
   | { view: 'stage'; exhibitId: string }
+  | { view: 'imuseum'; museumId?: string }
   | { view: 'replicas' };
 
 interface TopNavProps {
   route: ActiveRoute;
   theme: 'daylight' | 'space';
   archiveCounts: Record<ScienceBranchId, number>;
+  museumCount: number;
   replicaCount: number;
   onNavigate: (r: ActiveRoute) => void;
   onToggleTheme: () => void;
@@ -23,6 +25,7 @@ export function TopNav({
   route,
   theme,
   archiveCounts,
+  museumCount,
   replicaCount,
   onNavigate,
   onToggleTheme,
@@ -69,7 +72,7 @@ export function TopNav({
           onClick={() => onNavigate({ view: 'lobby' })}
         >
           <Landmark size={14} />
-          <span>总馆策展</span>
+          <span>策划杂志总馆</span>
         </button>
 
         {SCIENCE_BRANCHES.map((b) => {
@@ -88,6 +91,15 @@ export function TopNav({
             </button>
           );
         })}
+
+        <button
+          className={`drawer-tab ${route.view === 'imuseum' ? 'active' : ''}`}
+          onClick={() => onNavigate({ view: 'imuseum' })}
+        >
+          <Globe size={14} />
+          <span>实体博物馆志</span>
+          <span className="drawer-tab-count">{museumCount}</span>
+        </button>
 
         <button
           className={`drawer-tab ${route.view === 'replicas' ? 'active' : ''}`}

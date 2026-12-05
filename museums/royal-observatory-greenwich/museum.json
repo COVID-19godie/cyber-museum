@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/museum.schema.json",
+  "id": "royal-observatory-greenwich",
+  "name": {
+    "zh": "格林尼治皇家天文台",
+    "en": "Royal Observatory Greenwich"
+  },
+  "region": "Europe",
+  "country": "UK",
+  "city": "London",
+  "address": "Blackheath Ave, London SE10 8XJ, UK",
+  "coordinates": {
+    "lat": 51.4769,
+    "lng": -0.0005
+  },
+  "website": "https://www.rmg.co.uk/royal-observatory",
+  "visitingInfo": "每日 10:00–17:00 · 本初子午线所在地",
+  "highlights": "约翰·哈里森 H1–H4 航海精密时计、经度难题历史馆藏"
+}

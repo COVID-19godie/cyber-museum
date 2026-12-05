@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "iMuseum Physical Museum Profile Schema",
+  "type": "object",
+  "required": ["id", "name", "region", "country", "city", "address", "coordinates", "website", "highlights"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "name": {
+      "type": "object",
+      "required": ["zh", "en"],
+      "properties": { "zh": { "type": "string" }, "en": { "type": "string" } }
+    },
+    "region": { "type": "string", "enum": ["North America", "Europe", "Asia", "Other"] },
+    "country": { "type": "string" },
+    "city": { "type": "string" },
+    "address": { "type": "string" },
+    "coordinates": {
+      "type": "object",
+      "required": ["lat", "lng"],
+      "properties": { "lat": { "type": "number" }, "lng": { "type": "number" } }
+    },
+    "website": { "type": "string", "format": "uri" },
+    "visitingInfo": { "type": "string" },
+    "highlights": { "type": "string" }
+  }
+}

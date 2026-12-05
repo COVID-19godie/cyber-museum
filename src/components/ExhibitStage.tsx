@@ -1,40 +1,66 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
   Columns2,
   ExternalLink,
   GitBranch,
+  Heart,
+  MapPin,
   RotateCw,
   ZoomIn,
   ZoomOut,
 } from 'lucide-react';
-import { SCIENCE_BRANCHES, type ResolvedArchive } from '../types/archive';
+import {
+  SCIENCE_BRANCHES,
+  type MuseumProfile,
+  type ResolvedArchive,
+} from '../types/archive';
+import {
+  getInterestProfile,
+  recordExhibitView,
+  toggleLikeExhibit,
+} from '../lib/recommender';
 
 interface ExhibitStageProps {
   exhibit: ResolvedArchive;
   allArchives: ResolvedArchive[];
   byId: Map<string, ResolvedArchive>;
+  museumsById: Map<string, MuseumProfile>;
   onBack: () => void;
   onOpenExhibit: (id: string) => void;
   onOpenReplica: (replicaId: string) => void;
+  onOpenMuseum: (museumId: string) => void;
 }
 
 export function ExhibitStage({
   exhibit,
   allArchives,
   byId,
+  museumsById,
   onBack,
   onOpenExhibit,
   onOpenReplica,
+  onOpenMuseum,
 }: ExhibitStageProps) {
   const [zoom, setZoom] = useState(1);
   const [autoRotate, setAutoRotate] = useState(true);
   const [activeTab, setActiveTab] = useState<'media' | 'widget' | 'embed'>('media');
   const [compareId, setCompareId] = useState<string>('');
+  const [liked, setLiked] = useState(false);
+
+  useEffect(() => {
+    recordExhibitView(exhibit);
+    setLiked(getInterestProfile().likedIds.includes(exhibit.id));
+    setActiveTab('media');
+    setZoom(1);
+  }, [exhibit.id]);
 
   const branchMeta = SCIENCE_BRANCHES.find((b) => b.id === exhibit.branch);
   const compareTarget = compareId ? byId.get(compareId) : undefined;
+  const physicalMuseum = exhibit.museumId
+    ? museumsById.get(exhibit.museumId)
+    : undefined;
 
   const hasWidget = Boolean(exhibit.WidgetComponent);
   const hasEmbed = Boolean(exhibit.links.embedUrl);
@@ -75,15 +101,7 @@ export function ExhibitStage({
             exposure="1.05"
             style={{ width: '100%', height: '100%', background: '#0b0d12' }}
           />
-          <div
-            style={{
-              position: 'absolute',
-              bottom: 14,
-              left: 14,
-              display: 'flex',
-              gap: 8,
-            }}
-          >
+          <div style={{ position: 'absolute', bottom: 14, left: 14, display: 'flex', gap: 8 }}>
             <button
               className="icon-btn"
               onClick={() => setAutoRotate((v) => !v)}
@@ -122,15 +140,7 @@ export function ExhibitStage({
             }}
           />
         </div>
-        <div
-          style={{
-            position: 'absolute',
-            bottom: 14,
-            left: 14,
-            display: 'flex',
-            gap: 8,
-          }}
-        >
+        <div style={{ position: 'absolute', bottom: 14, left: 14, display: 'flex', gap: 8 }}>
           <button
             className="icon-btn"
             onClick={() => setZoom((z) => Math.min(3, +(z + 0.5).toFixed(1)))}
@@ -162,9 +172,22 @@ export function ExhibitStage({
           flexWrap: 'wrap',
         }}
       >
-        <button className="icon-btn" onClick={onBack}>
-          <ArrowLeft size={14} /> 返回画廊
-        </button>
+        <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
+          <button className="icon-btn" onClick={onBack}>
+            <ArrowLeft size={14} /> 返回分馆
+          </button>
+          <button
+            className="icon-btn"
+            onClick={() => setLiked(toggleLikeExhibit(exhibit))}
+            style={{
+              borderColor: liked ? '#be123c' : undefined,
+              color: liked ? '#be123c' : undefined,
+            }}
+          >
+            <Heart size={14} fill={liked ? '#be123c' : 'none'} />
+            {liked ? '已收藏 (已纳入推荐)' : '收藏 / 喜欢'}
+          </button>
+        </div>
 
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
           {(hasWidget || hasEmbed) && (
@@ -180,7 +203,7 @@ export function ExhibitStage({
                   className={`filter-chip ${activeTab === 'embed' ? 'active' : ''}`}
                   onClick={() => setActiveTab('embed')}
                 >
-                  NASA 实时互动
+                  互动仿真
                 </button>
               )}
               {hasWidget && (
@@ -260,17 +283,6 @@ export function ExhibitStage({
                 <p style={{ fontSize: 13, lineHeight: 1.6, color: 'var(--ink-muted)' }}>
                   {item.summary.zh}
                 </p>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: 6, marginTop: 12 }}>
-                  {(item.specs ?? []).map((sp) => (
-                    <div
-                      key={sp.label}
-                      style={{ display: 'flex', justifyContent: 'space-between', fontSize: 12 }}
-                    >
-                      <span style={{ color: 'var(--ink-muted)' }}>{sp.label}</span>
-                      <strong>{sp.value}</strong>
-                    </div>
-                  ))}
-                </div>
               </div>
             </div>
           ))}
@@ -281,10 +293,7 @@ export function ExhibitStage({
 
           <aside className="stage-plaque">
             <div>
-              <div
-                className="mono"
-                style={{ fontSize: 11, color: branchMeta?.accent, fontWeight: 600 }}
-              >
+              <div className="mono" style={{ fontSize: 11, color: branchMeta?.accent, fontWeight: 600 }}>
                 {branchMeta?.name.zh} · {exhibit.yearLabel}
               </div>
               <h1 className="serif" style={{ margin: '8px 0 4px', fontSize: 28, lineHeight: 1.2 }}>
@@ -311,6 +320,25 @@ export function ExhibitStage({
                 <span style={{ color: 'var(--ink-muted)' }}>馆藏机构：</span>
                 <strong>{exhibit.institution.name}</strong>
               </div>
+              {physicalMuseum && (
+                <button
+                  onClick={() => onOpenMuseum(physicalMuseum.id)}
+                  style={{
+                    background: 'none',
+                    border: 'none',
+                    padding: 0,
+                    color: 'var(--accent)',
+                    fontSize: 12,
+                    textAlign: 'left',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: 4,
+                  }}
+                >
+                  <MapPin size={12} />
+                  查看实体馆址：{physicalMuseum.city} · {physicalMuseum.address}
+                </button>
+              )}
               {exhibit.institution.accessionNumber && (
                 <div>
                   <span style={{ color: 'var(--ink-muted)' }}>馆藏编号：</span>

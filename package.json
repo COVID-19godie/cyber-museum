@@ -6,8 +6,10 @@
   "description": "Human Science, Technology & Algorithm Heritage Museum — Pluggable Editorial & Scrollytelling Archive",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "node scripts/build-shards.mjs && tsc -b && vite build",
     "preview": "vite preview",
+    "build:shards": "node scripts/build-shards.mjs",
+    "ingest:nasa3d": "node scripts/ingest/nasa-3d.mjs",
     "validate:archives": "node scripts/validate-archives.mjs",
     "check:links": "node scripts/check-links.mjs",
     "new:archive": "node scripts/new-archive.mjs"

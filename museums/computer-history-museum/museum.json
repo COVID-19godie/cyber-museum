@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/museum.schema.json",
+  "id": "computer-history-museum",
+  "name": {
+    "zh": "计算机历史博物馆 (CHM)",
+    "en": "Computer History Museum"
+  },
+  "region": "North America",
+  "country": "USA",
+  "city": "Mountain View, CA",
+  "address": "1401 N Shoreline Blvd, Mountain View, CA 94043, USA",
+  "coordinates": {
+    "lat": 37.4143,
+    "lng": -122.0774
+  },
+  "website": "https://computerhistory.org/",
+  "visitingInfo": "周三至周日 10:00–17:00 · 硅谷核心科技朝圣地",
+  "highlights": "纳皮尔筹、霍勒里斯制表机、ENIAC 部件、Apple I 与 Cray-1"
+}

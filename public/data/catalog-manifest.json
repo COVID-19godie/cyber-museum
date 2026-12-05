@@ -1,0 +1,117 @@
+{
+  "generatedAt": "2026-12-05T08:01:28.560Z",
+  "totalCount": 310,
+  "byBranch": {
+    "aerospace": 270,
+    "computing": 14,
+    "instruments": 9,
+    "industrial": 9,
+    "bioscience": 8
+  },
+  "zones": [
+    {
+      "branch": "aerospace",
+      "zone": "rocketry-apollo",
+      "count": 20,
+      "chunks": [
+        "./data/shards/aerospace/rocketry-apollo/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "aerospace",
+      "zone": "deep-space-probes",
+      "count": 197,
+      "chunks": [
+        "./data/shards/aerospace/deep-space-probes/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "aerospace",
+      "zone": "orbital-observatories",
+      "count": 46,
+      "chunks": [
+        "./data/shards/aerospace/orbital-observatories/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "aerospace",
+      "zone": "early-aviation",
+      "count": 7,
+      "chunks": [
+        "./data/shards/aerospace/early-aviation/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "bioscience",
+      "zone": "earth-paleontology",
+      "count": 4,
+      "chunks": [
+        "./data/shards/bioscience/earth-paleontology/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "bioscience",
+      "zone": "medical-genetics",
+      "count": 4,
+      "chunks": [
+        "./data/shards/bioscience/medical-genetics/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "computing",
+      "zone": "ancient-mechanical-calc",
+      "count": 7,
+      "chunks": [
+        "./data/shards/computing/ancient-mechanical-calc/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "computing",
+      "zone": "silicon-supercomputing",
+      "count": 3,
+      "chunks": [
+        "./data/shards/computing/silicon-supercomputing/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "computing",
+      "zone": "ciphers-turing",
+      "count": 4,
+      "chunks": [
+        "./data/shards/computing/ciphers-turing/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "industrial",
+      "zone": "telegraph-wireless",
+      "count": 3,
+      "chunks": [
+        "./data/shards/industrial/telegraph-wireless/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "industrial",
+      "zone": "print-mechanics-power",
+      "count": 6,
+      "chunks": [
+        "./data/shards/industrial/print-mechanics-power/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "instruments",
+      "zone": "optics-astronomy",
+      "count": 4,
+      "chunks": [
+        "./data/shards/instruments/optics-astronomy/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "instruments",
+      "zone": "electromagnetism-nuclear",
+      "count": 5,
+      "chunks": [
+        "./data/shards/instruments/electromagnetism-nuclear/chunk-000.json"
+      ]
+    }
+  ]
+}

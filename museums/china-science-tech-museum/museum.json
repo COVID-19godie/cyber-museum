@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/museum.schema.json",
+  "id": "china-science-tech-museum",
+  "name": {
+    "zh": "中国科学技术馆",
+    "en": "China Science and Technology Museum"
+  },
+  "region": "Asia",
+  "country": "China",
+  "city": "Beijing",
+  "address": "中国北京市朝阳区北辰东路 5 号",
+  "coordinates": {
+    "lat": 40.0044,
+    "lng": 116.3981
+  },
+  "website": "https://www.cstm.org.cn/",
+  "visitingInfo": "周二至周日 09:30–17:00 · 需提前在官方公众号预约",
+  "highlights": "华夏之光展厅（算盘、张衡候风地动仪、水运仪象台、记里鼓车、古代织机）"
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/museum.schema.json",
+  "id": "smithsonian-nasm",
+  "name": {
+    "zh": "史密森尼国家航空航天博物馆",
+    "en": "Smithsonian National Air and Space Museum"
+  },
+  "region": "North America",
+  "country": "USA",
+  "city": "Washington, D.C.",
+  "address": "600 Independence Ave SW, Washington, DC 20560, USA",
+  "coordinates": {
+    "lat": 38.8882,
+    "lng": -77.0199
+  },
+  "website": "https://airandspace.si.edu/",
+  "visitingInfo": "每日 10:00–17:30 · 免费入场（需官网预约定时门票）",
+  "highlights": "1903 莱特飞行者一号原机、阿波罗 11 号指令舱 Columbia、发现号航天飞机"
+}

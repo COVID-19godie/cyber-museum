@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/museum.schema.json",
+  "id": "nasa-jpl",
+  "name": {
+    "zh": "NASA 喷气推进实验室 (JPL)",
+    "en": "NASA Jet Propulsion Laboratory"
+  },
+  "region": "North America",
+  "country": "USA",
+  "city": "Pasadena, CA",
+  "address": "4800 Oak Grove Dr, Pasadena, CA 91109, USA",
+  "coordinates": {
+    "lat": 34.2014,
+    "lng": -118.1714
+  },
+  "website": "https://www.jpl.nasa.gov/",
+  "visitingInfo": "需提前在 JPL 官网预约公众导览团 · 线上开放 NASA 3D 与 NASA Eyes",
+  "highlights": "旅行者号、卡西尼号、毅力号与机智号火星直升机控制中心"
+}

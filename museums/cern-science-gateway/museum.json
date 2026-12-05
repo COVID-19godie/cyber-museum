@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/museum.schema.json",
+  "id": "cern-science-gateway",
+  "name": {
+    "zh": "欧洲核子研究中心科学门户 (CERN)",
+    "en": "CERN Science Gateway"
+  },
+  "region": "Europe",
+  "country": "Switzerland",
+  "city": "Meyrin (Geneva)",
+  "address": "Esplanade des Particules 1, 1217 Meyrin, Switzerland",
+  "coordinates": {
+    "lat": 46.233,
+    "lng": 6.0557
+  },
+  "website": "https://visit.cern/",
+  "visitingInfo": "周二至周日 09:00–17:00 · 免费参观（地面导览与粒子加速展）",
+  "highlights": "大型强子对撞机 (LHC) 展区、万维网 (WWW) 诞生纪念机房"
+}

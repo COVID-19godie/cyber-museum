@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/museum.schema.json",
+  "id": "science-museum-london",
+  "name": {
+    "zh": "英国科学博物馆 (伦敦南肯辛顿)",
+    "en": "Science Museum, London"
+  },
+  "region": "Europe",
+  "country": "UK",
+  "city": "London",
+  "address": "Exhibition Rd, South Kensington, London SW7 2DD, UK",
+  "coordinates": {
+    "lat": 51.4978,
+    "lng": -0.1745
+  },
+  "website": "https://www.sciencemuseum.org.uk/",
+  "visitingInfo": "每日 10:00–18:00 · 免费入场（建议提前线上领票）",
+  "highlights": "巴贝奇差分机 1/2 号、瓦特旋转蒸汽机、阿波罗 10 号指令舱、CC0 开放馆藏"
+}

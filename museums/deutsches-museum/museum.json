@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/museum.schema.json",
+  "id": "deutsches-museum",
+  "name": {
+    "zh": "德意志博物馆 (慕尼黑)",
+    "en": "Deutsches Museum"
+  },
+  "region": "Europe",
+  "country": "Germany",
+  "city": "Munich",
+  "address": "Museumsinsel 1, 80538 München, Germany",
+  "coordinates": {
+    "lat": 48.1299,
+    "lng": 11.5834
+  },
+  "website": "https://www.deutsches-museum.de/en",
+  "visitingInfo": "每日 09:00–17:00 · 世界上历史最悠久、规模最大的科技博物馆之一",
+  "highlights": "Cray-1 超级计算机、Konrad Zuse Z3 复原机、莱特兄弟与天文物理仪"
+}

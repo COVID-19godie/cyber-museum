@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/museum.schema.json",
+  "id": "nama-athens",
+  "name": {
+    "zh": "雅典国家考古博物馆",
+    "en": "National Archaeological Museum, Athens"
+  },
+  "region": "Europe",
+  "country": "Greece",
+  "city": "Athens",
+  "address": "44 Patission St, Athina 106 82, Greece",
+  "coordinates": {
+    "lat": 37.9891,
+    "lng": 23.7327
+  },
+  "website": "https://www.namuseum.gr/en/",
+  "visitingInfo": "每日开放（冬夏季闭馆时间略有调整）",
+  "highlights": "安提凯希拉机械装置 (Antikythera Mechanism) 原始青铜齿轮残片"
+}

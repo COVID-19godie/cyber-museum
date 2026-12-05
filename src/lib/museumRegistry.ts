@@ -1,9 +1,13 @@
 import type { ComponentType } from 'react';
-import type { ArchiveManifest, CurationManifest, ResolvedArchive } from '../types/archive';
-
-// Pluggable Auto-Discovery via Vite import.meta.glob
-// Contributors drop files into archives/<branch>/<id>/archive.json (+ optional essay.md, widget.tsx)
-// and curations/<id>/curation.json — zero central registry edits needed!
+import type {
+  ArchiveManifest,
+  CatalogShardManifest,
+  CurationManifest,
+  MuseumProfile,
+  ResolvedArchive,
+  ScienceBranchId,
+  ShardItemSummary,
+} from '../types/archive';
 
 const archiveModules = import.meta.glob('../../archives/**/archive.json', {
   eager: true,
@@ -26,6 +30,11 @@ const curationModules = import.meta.glob('../../curations/**/curation.json', {
   import: 'default',
 }) as Record<string, CurationManifest>;
 
+const museumModules = import.meta.glob('../../museums/**/museum.json', {
+  eager: true,
+  import: 'default',
+}) as Record<string, MuseumProfile>;
+
 function folderKey(filePath: string): string {
   const parts = filePath.split('/');
   parts.pop();
@@ -36,6 +45,8 @@ export function loadMuseumCatalog(): {
   archives: ResolvedArchive[];
   byId: Map<string, ResolvedArchive>;
   curations: CurationManifest[];
+  museums: MuseumProfile[];
+  museumsById: Map<string, MuseumProfile>;
 } {
   const essayByFolder = new Map<string, string>();
   for (const [p, raw] of Object.entries(essayModules)) {
@@ -54,6 +65,7 @@ export function loadMuseumCatalog(): {
     const folder = folderKey(path);
     const item: ResolvedArchive = {
       ...manifest,
+      zone: manifest.zone ?? 'general',
       essayMarkdown: essayByFolder.get(folder),
       WidgetComponent: widgetByFolder.get(folder),
       resolvedFollows: [],
@@ -63,7 +75,6 @@ export function loadMuseumCatalog(): {
     byId.set(item.id, item);
   }
 
-  // Build bidirectional causal lineage graph automatically
   const followsMap = new Map<string, Set<string>>();
   const precedesMap = new Map<string, Set<string>>();
 
@@ -99,5 +110,73 @@ export function loadMuseumCatalog(): {
     a.id.localeCompare(b.id)
   );
 
-  return { archives: resolvedList, byId, curations };
+  const museums = Object.values(museumModules).sort((a, b) =>
+    a.name.zh.localeCompare(b.name.zh)
+  );
+  const museumsById = new Map(museums.map((m) => [m.id, m]));
+
+  return { archives: resolvedList, byId, curations, museums, museumsById };
+}
+
+let cachedManifest: CatalogShardManifest | null = null;
+const shardCache = new Map<string, ShardItemSummary[]>();
+
+export async function fetchShardManifest(): Promise<CatalogShardManifest | null> {
+  if (cachedManifest) return cachedManifest;
+  try {
+    const res = await fetch('./data/catalog-manifest.json');
+    if (!res.ok) return null;
+    cachedManifest = await res.json();
+    return cachedManifest;
+  } catch {
+    return null;
+  }
+}
+
+export async function fetchZoneShardItems(
+  branch: ScienceBranchId,
+  zone: string
+): Promise<ShardItemSummary[]> {
+  const key = `${branch}/${zone}`;
+  if (shardCache.has(key)) return shardCache.get(key)!;
+
+  const manifest = await fetchShardManifest();
+  const zMeta = manifest?.zones.find((z) => z.branch === branch && z.zone === zone);
+  if (!zMeta || zMeta.chunks.length === 0) return [];
+
+  // Load first chunk (200 items) on demand; additional chunks can be paginated
+  const res = await fetch(zMeta.chunks[0]);
+  if (!res.ok) return [];
+  const items = (await res.json()) as ShardItemSummary[];
+  shardCache.set(key, items);
+  return items;
+}
+
+export function shardItemToResolved(s: ShardItemSummary): ResolvedArchive {
+  return {
+    id: s.id,
+    branch: s.branch,
+    zone: s.zone,
+    museumId: s.museumId,
+    monthDay: s.monthDay,
+    provenanceType: s.provenanceType,
+    year: s.year,
+    yearLabel: s.yearLabel,
+    title: s.title,
+    subtitle: s.subtitle,
+    institution: { name: s.institutionName },
+    license: s.license,
+    mediaLayer: s.mediaLayer,
+    links: {
+      officialPage: s.officialPage,
+      image: s.image,
+      model3d: s.model3d,
+      embedUrl: s.embedUrl,
+    },
+    summary: { zh: s.summaryZh, en: s.subtitle.en },
+    tags: s.tags,
+    contributors: ['NASA / Batch-Ingest'],
+    resolvedFollows: [],
+    resolvedPrecedes: [],
+  };
 }
