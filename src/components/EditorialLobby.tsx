@@ -22,6 +22,8 @@ interface EditorialLobbyProps {
   onOpenCuration: (curationId: string) => void;
   onOpenPavilion: (branch: ScienceBranchId) => void;
   onOpenMuseum: (museumId: string) => void;
+  onOpenVision: () => void;
+  onOpenStudio: () => void;
 }
 
 export function EditorialLobby({
@@ -33,6 +35,8 @@ export function EditorialLobby({
   onOpenCuration,
   onOpenPavilion,
   onOpenMuseum,
+  onOpenVision,
+  onOpenStudio,
 }: EditorialLobbyProps) {
   const dailyPick = useMemo(
     () => getDailyFeatured(archives) ?? archives[0],
@@ -111,6 +115,36 @@ export function EditorialLobby({
           </div>
         </section>
       )}
+
+      {/* 1.5 众包博物馆介绍与权威信息来源 */}
+      <section className="lobby-provenance-banner" aria-label="关于这座众包博物馆">
+        <div className="lobby-provenance-copy">
+          <div className="mono" style={{ fontSize: 11, color: 'var(--accent)', display: 'flex', alignItems: 'center', gap: 6 }}>
+            <Compass size={13} />
+            OPEN CROWDSOURCED MUSEUM · 开源众包 · 100% 权威溯源
+          </div>
+          <h2>这是一座由人类专家与 AI 共同编修的科技史众包博物馆</h2>
+          <p>
+            馆内已汇聚 <strong>{totalShardedCount.toLocaleString()}</strong> 件展品档案，覆盖航空航天、计算史、经典科学仪器、工业革命与生物医药五大分支。
+            所有条目均溯自全球权威公开馆藏，既可作为<strong>测试本地小模型与大模型能力的真实选题</strong>，也欢迎各领域专家前来审阅把关，共同沉淀人类文明的记忆。
+          </p>
+          <div className="lobby-provenance-sources">
+            <span className="tag-badge">Smithsonian (CC0)</span>
+            <span className="tag-badge">Science Museum UK (CC-BY)</span>
+            <span className="tag-badge">NASA Public Domain</span>
+            <span className="tag-badge">Deutsches Museum / CHM</span>
+            <span className="tag-badge">Wikidata & Wikimedia</span>
+          </div>
+        </div>
+        <div className="lobby-provenance-actions">
+          <button type="button" className="btn-primary" onClick={onOpenVision}>
+            阅读项目愿景与 AI 试炼指南 <ArrowRight size={14} />
+          </button>
+          <button type="button" className="btn-secondary" onClick={onOpenStudio}>
+            进入策展台领任务 / 人类审阅
+          </button>
+        </div>
+      </section>
 
       {/* 2. 科技史上的今天 / 本月历史节点 · ON THIS DAY */}
       {anniversaryList.length > 0 && (

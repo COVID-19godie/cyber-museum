@@ -21,6 +21,9 @@ const LegacyReplicasWing = lazy(() =>
 const MuseumStudio = lazy(() =>
   import('./components/MuseumStudio').then((m) => ({ default: m.MuseumStudio }))
 );
+const VisionManifestoView = lazy(() =>
+  import('./components/VisionManifestoView').then((m) => ({ default: m.VisionManifestoView }))
+);
 import type {
   CatalogShardManifest,
   ResolvedArchive,
@@ -46,6 +49,7 @@ function parseHash(): ActiveRoute {
   const mSc = hash.match(/^#\/story\/([a-z0-9-]+)/);
   if (mSc) return { view: 'scrolly', curationId: mSc[1] };
   if (hash.startsWith('#/replicas')) return { view: 'replicas' };
+  if (hash.startsWith('#/vision')) return { view: 'vision' };
   if (hash.startsWith('#/studio')) return { view: 'studio' };
   return { view: 'lobby' };
 }
@@ -60,6 +64,7 @@ function toHash(route: ActiveRoute): string {
   if (route.view === 'stage') return `#/exhibit/${route.exhibitId}`;
   if (route.view === 'scrolly') return `#/story/${route.curationId ?? 'history-of-computation'}`;
   if (route.view === 'replicas') return '#/replicas';
+  if (route.view === 'vision') return '#/vision';
   if (route.view === 'studio') return '#/studio';
   return '#/';
 }
@@ -155,6 +160,8 @@ export function App() {
           onOpenCuration={(curationId) => navigate({ view: 'scrolly', curationId })}
           onOpenPavilion={(branch) => navigate({ view: 'pavilion', branch, mode: 'gallery' })}
           onOpenMuseum={(museumId) => navigate({ view: 'imuseum', museumId })}
+          onOpenVision={() => navigate({ view: 'vision' })}
+          onOpenStudio={() => navigate({ view: 'studio' })}
         />
       )}
 
@@ -221,8 +228,25 @@ export function App() {
           <LegacyReplicasWing initialFocusId={replicaFocus} />
         )}
 
+        {route.view === 'vision' && (
+          <VisionManifestoView
+            shardManifest={shardManifest}
+            totalArchiveCount={archives.length}
+            museumCount={museums.length}
+            replicaCount={LEGACY_REPLICAS.length}
+            repoUrl={REPO_URL}
+            onOpenStudio={() => navigate({ view: 'studio' })}
+            onOpenLobby={() => navigate({ view: 'lobby' })}
+            onOpenMuseums={() => navigate({ view: 'imuseum' })}
+          />
+        )}
+
         {route.view === 'studio' && (
-          <MuseumStudio shardManifest={shardManifest} repoUrl={REPO_URL} />
+          <MuseumStudio
+            shardManifest={shardManifest}
+            repoUrl={REPO_URL}
+            onOpenVision={() => navigate({ view: 'vision' })}
+          />
         )}
       </Suspense>
 
