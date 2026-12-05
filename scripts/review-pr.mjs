@@ -112,11 +112,11 @@ for (const line of addedLines) {
 
 const diffSnippet =
   sampledExhibits.length > 0
-    ? JSON.stringify(sampledExhibits, null, 2)
+    ? JSON.stringify(sampledExhibits.slice(0, 4), null, 2).slice(0, 850)
     : [
-        `改动文件列表: ${files.map((f) => f.path).slice(0, 20).join(', ')}`,
+        `改动文件列表: ${files.map((f) => f.path).slice(0, 12).join(', ')}`,
         '',
-        addedLines.slice(0, 60).join('\n').slice(0, 2600),
+        addedLines.slice(0, 20).join('\n').slice(0, 800),
       ].join('\n');
 
 const systemPrompt = '你是「人类科技与算法文化遗产博物馆」的 PR 审阅助手。直接输出简洁中文审阅结论，不要输出思考过程。';
@@ -157,15 +157,16 @@ async function callOllama(baseUrl) {
     }),
   });
   if (res.status === 404) {
-    // 自动兼容 llama-server OpenAI /v1/chat/completions 接口
+    // 自动兼容 llama-server OpenAI /v1/chat/completions 流式接口，避免 CPU 推理等待首字节超时
     const oaiEndpoint = `${cleanBase}/v1/chat/completions`;
     const oaiRes = await fetch(oaiEndpoint, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         model: modelId,
+        stream: true,
         temperature: 0.2,
-        max_tokens: 450,
+        max_tokens: 180,
         chat_template_kwargs: { enable_thinking: false },
         messages: [
           { role: 'system', content: systemPrompt },
@@ -176,8 +177,29 @@ async function callOllama(baseUrl) {
     if (!oaiRes.ok) {
       throw new Error(`OpenAI/llama-server API ${oaiRes.status}: ${await oaiRes.text()}`);
     }
-    const oaiData = await oaiRes.json();
-    return String(oaiData.choices?.[0]?.message?.content || '').trim();
+    const reader = oaiRes.body.getReader();
+    const decoder = new TextDecoder();
+    let buf = '';
+    let content = '';
+    while (true) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buf += decoder.decode(value, { stream: true });
+      const lines = buf.split('\n');
+      buf = lines.pop() ?? '';
+      for (const line of lines) {
+        const trimmed = line.trim();
+        if (!trimmed.startsWith('data:') || trimmed === 'data: [DONE]') continue;
+        try {
+          const chunk = JSON.parse(trimmed.slice(5).trim());
+          const delta = chunk.choices?.[0]?.delta?.content;
+          if (delta) content += delta;
+        } catch {
+          // ignore partial SSE line
+        }
+      }
+    }
+    return content.trim();
   }
   if (!res.ok) {
     throw new Error(`Ollama API ${res.status}: ${await res.text()}`);
