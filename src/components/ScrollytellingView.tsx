@@ -5,6 +5,7 @@ import {
   type CurationManifest,
   type ResolvedArchive,
 } from '../types/archive';
+import { ensureModelViewer } from '../lib/modelViewer';
 
 interface ScrollytellingViewProps {
   curations: CurationManifest[];
@@ -34,6 +35,7 @@ export function ScrollytellingView({
     setActiveChapterIdx(0);
     const first = curation?.chapters[0];
     setFocusedExhibitId(first?.highlightId ?? first?.exhibitIds[0]);
+    void ensureModelViewer();
   }, [curation?.id]);
 
   useEffect(() => {

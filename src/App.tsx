@@ -1,15 +1,26 @@
-import { useEffect, useMemo, useState } from 'react';
+import { Suspense, lazy, useEffect, useMemo, useState } from 'react';
 import { fetchShardManifest, loadMuseumCatalog } from './lib/museumRegistry';
 import { TopNav, type ActiveRoute } from './components/TopNav';
 import { EditorialLobby } from './components/EditorialLobby';
 import { PavilionView } from './components/PavilionView';
-import { ScrollytellingView } from './components/ScrollytellingView';
-import { ExhibitStage } from './components/ExhibitStage';
-import { IMuseumView } from './components/IMuseumView';
 import { TimelineDrawer } from './components/TimelineDrawer';
-import { LegacyReplicasWing } from './components/LegacyReplicasWing';
-import { MuseumStudio } from './components/MuseumStudio';
 import { LEGACY_REPLICAS } from './data/legacyReplicas';
+
+const ScrollytellingView = lazy(() =>
+  import('./components/ScrollytellingView').then((m) => ({ default: m.ScrollytellingView }))
+);
+const ExhibitStage = lazy(() =>
+  import('./components/ExhibitStage').then((m) => ({ default: m.ExhibitStage }))
+);
+const IMuseumView = lazy(() =>
+  import('./components/IMuseumView').then((m) => ({ default: m.IMuseumView }))
+);
+const LegacyReplicasWing = lazy(() =>
+  import('./components/LegacyReplicasWing').then((m) => ({ default: m.LegacyReplicasWing }))
+);
+const MuseumStudio = lazy(() =>
+  import('./components/MuseumStudio').then((m) => ({ default: m.MuseumStudio }))
+);
 import type {
   CatalogShardManifest,
   ResolvedArchive,
@@ -161,57 +172,59 @@ export function App() {
         />
       )}
 
-      {route.view === 'imuseum' && (
-        <IMuseumView
-          museums={museums}
-          archives={archives}
-          initialMuseumId={route.museumId}
-          onOpenExhibit={(id) => openExhibit(id)}
-        />
-      )}
+      <Suspense fallback={<main className="editorial-shell" style={{ padding: 48, textAlign: 'center', color: 'var(--ink-muted)' }}>加载展厅中…</main>}>
+        {route.view === 'imuseum' && (
+          <IMuseumView
+            museums={museums}
+            archives={archives}
+            initialMuseumId={route.museumId}
+            onOpenExhibit={(id) => openExhibit(id)}
+          />
+        )}
 
-      {route.view === 'scrolly' && (
-        <ScrollytellingView
-          curations={curations}
-          activeCurationId={route.curationId}
-          byId={byId}
-          onSelectCuration={(curationId) => navigate({ view: 'scrolly', curationId })}
-          onOpenExhibit={(id) => openExhibit(id)}
-        />
-      )}
+        {route.view === 'scrolly' && (
+          <ScrollytellingView
+            curations={curations}
+            activeCurationId={route.curationId}
+            byId={byId}
+            onSelectCuration={(curationId) => navigate({ view: 'scrolly', curationId })}
+            onOpenExhibit={(id) => openExhibit(id)}
+          />
+        )}
 
-      {route.view === 'stage' && activeExhibit && (
-        <ExhibitStage
-          exhibit={activeExhibit}
-          allArchives={archives}
-          byId={byId}
-          museumsById={museumsById}
-          onBack={() => navigate({ view: 'pavilion', branch: activeExhibit.branch, mode: 'gallery' })}
-          onOpenExhibit={(id) => openExhibit(id)}
-          onOpenReplica={(repId) => {
-            setReplicaFocus(repId);
-            navigate({ view: 'replicas' });
-          }}
-          onOpenMuseum={(museumId) => navigate({ view: 'imuseum', museumId })}
-        />
-      )}
+        {route.view === 'stage' && activeExhibit && (
+          <ExhibitStage
+            exhibit={activeExhibit}
+            allArchives={archives}
+            byId={byId}
+            museumsById={museumsById}
+            onBack={() => navigate({ view: 'pavilion', branch: activeExhibit.branch, mode: 'gallery' })}
+            onOpenExhibit={(id) => openExhibit(id)}
+            onOpenReplica={(repId) => {
+              setReplicaFocus(repId);
+              navigate({ view: 'replicas' });
+            }}
+            onOpenMuseum={(museumId) => navigate({ view: 'imuseum', museumId })}
+          />
+        )}
 
-      {route.view === 'stage' && !activeExhibit && (
-        <main className="editorial-shell">
-          <p>未找到该展品档案，正在返回首页…</p>
-          <button className="btn-primary" onClick={() => navigate({ view: 'lobby' })}>
-            返回策划杂志总馆
-          </button>
-        </main>
-      )}
+        {route.view === 'stage' && !activeExhibit && (
+          <main className="editorial-shell">
+            <p>未找到该展品档案，正在返回首页…</p>
+            <button className="btn-primary" onClick={() => navigate({ view: 'lobby' })}>
+              返回策划杂志总馆
+            </button>
+          </main>
+        )}
 
-      {route.view === 'replicas' && (
-        <LegacyReplicasWing initialFocusId={replicaFocus} />
-      )}
+        {route.view === 'replicas' && (
+          <LegacyReplicasWing initialFocusId={replicaFocus} />
+        )}
 
-      {route.view === 'studio' && (
-        <MuseumStudio shardManifest={shardManifest} repoUrl={REPO_URL} />
-      )}
+        {route.view === 'studio' && (
+          <MuseumStudio shardManifest={shardManifest} repoUrl={REPO_URL} />
+        )}
+      </Suspense>
 
       <TimelineDrawer
         open={timelineOpen}

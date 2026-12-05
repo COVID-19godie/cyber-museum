@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { Suspense, useEffect, useState } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
@@ -21,6 +21,7 @@ import {
   recordExhibitView,
   toggleLikeExhibit,
 } from '../lib/recommender';
+import { ensureModelViewer } from '../lib/modelViewer';
 
 interface ExhibitStageProps {
   exhibit: ResolvedArchive;
@@ -54,7 +55,10 @@ export function ExhibitStage({
     setLiked(getInterestProfile().likedIds.includes(exhibit.id));
     setActiveTab('media');
     setZoom(1);
-  }, [exhibit.id]);
+    if (exhibit.mediaLayer === 'native-3d' && exhibit.links.model3d) {
+      void ensureModelViewer();
+    }
+  }, [exhibit.id, exhibit.mediaLayer, exhibit.links.model3d]);
 
   const branchMeta = SCIENCE_BRANCHES.find((b) => b.id === exhibit.branch);
   const compareTarget = compareId ? byId.get(compareId) : undefined;
@@ -70,7 +74,9 @@ export function ExhibitStage({
       const Widget = exhibit.WidgetComponent;
       return (
         <div style={{ width: '100%', height: '100%', overflow: 'auto', background: 'var(--surface)' }}>
-          <Widget archive={exhibit} />
+          <Suspense fallback={<div style={{ padding: 24, color: 'var(--ink-muted)' }}>加载交互装置中…</div>}>
+            <Widget archive={exhibit} />
+          </Suspense>
         </div>
       );
     }

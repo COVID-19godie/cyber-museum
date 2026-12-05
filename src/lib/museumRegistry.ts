@@ -1,4 +1,4 @@
-import type { ComponentType } from 'react';
+import { lazy, type ComponentType } from 'react';
 import type {
   ArchiveManifest,
   BranchMeta,
@@ -20,15 +20,13 @@ const archiveModules = import.meta.glob('../../archives/**/archive.json', {
 }) as Record<string, ArchiveManifest>;
 
 const essayModules = import.meta.glob('../../archives/**/essay.md', {
-  eager: true,
   query: '?raw',
   import: 'default',
-}) as Record<string, string>;
+}) as Record<string, () => Promise<string>>;
 
 const widgetModules = import.meta.glob('../../archives/**/widget.tsx', {
-  eager: true,
   import: 'default',
-}) as Record<string, ComponentType<{ archive: ResolvedArchive }>>;
+}) as Record<string, () => Promise<ComponentType<{ archive: ResolvedArchive }>>>;
 
 const curationModules = import.meta.glob('../../curations/**/curation.json', {
   eager: true,
@@ -80,14 +78,17 @@ export function loadMuseumCatalog(): {
   museums: MuseumProfile[];
   museumsById: Map<string, MuseumProfile>;
 } {
-  const essayByFolder = new Map<string, string>();
-  for (const [p, raw] of Object.entries(essayModules)) {
-    essayByFolder.set(folderKey(p), raw);
+  const essayLoaderByFolder = new Map<string, () => Promise<string>>();
+  for (const [p, loader] of Object.entries(essayModules)) {
+    essayLoaderByFolder.set(folderKey(p), loader);
   }
 
   const widgetByFolder = new Map<string, ComponentType<{ archive: ResolvedArchive }>>();
-  for (const [p, comp] of Object.entries(widgetModules)) {
-    widgetByFolder.set(folderKey(p), comp);
+  for (const [p, loader] of Object.entries(widgetModules)) {
+    widgetByFolder.set(
+      folderKey(p),
+      lazy(() => loader().then((comp) => ({ default: comp })))
+    );
   }
 
   const resolvedList: ResolvedArchive[] = [];
@@ -95,10 +96,10 @@ export function loadMuseumCatalog(): {
 
   for (const [path, manifest] of Object.entries(archiveModules)) {
     const folder = folderKey(path);
+    void essayLoaderByFolder.get(folder);
     const item: ResolvedArchive = {
       ...manifest,
       zone: manifest.zone ?? 'general',
-      essayMarkdown: essayByFolder.get(folder),
       WidgetComponent: widgetByFolder.get(folder),
       resolvedFollows: [],
       resolvedPrecedes: [],
