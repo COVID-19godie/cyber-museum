@@ -1177,6 +1177,16 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                         >
                           <ExternalLink size={14} /> 提 GitHub Issue 提交
                         </a>
+                        <button
+                          type="button"
+                          className="icon-btn"
+                          onClick={() => {
+                            copyText('exec-ai-prompt', activeAiPrompt);
+                            setExecChannel('ai');
+                          }}
+                        >
+                          <Bot size={14} /> 让 AI 帮你做（给 AI 的提示词）
+                        </button>
                       </div>
                     </>
                   )}
@@ -1281,6 +1291,16 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                         >
                           <ExternalLink size={14} /> 一键去 GitHub 提交 PR
                         </a>
+                        <button
+                          type="button"
+                          className="icon-btn"
+                          onClick={() => {
+                            copyText('exec-ai-prompt', activeAiPrompt);
+                            setExecChannel('ai');
+                          }}
+                        >
+                          <Bot size={14} /> 让 AI 帮你做（给 AI 的提示词）
+                        </button>
                       </div>
                     </>
                   )}
@@ -1347,6 +1367,16 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                             <ExternalLink size={14} /> 一键去 GitHub 提交 PR
                           </a>
                         )}
+                        <button
+                          type="button"
+                          className="icon-btn"
+                          onClick={() => {
+                            copyText('exec-ai-prompt', activeAiPrompt);
+                            setExecChannel('ai');
+                          }}
+                        >
+                          <Bot size={14} /> 让 AI 帮你做（给 AI 的提示词）
+                        </button>
                       </div>
                     </>
                   )}
