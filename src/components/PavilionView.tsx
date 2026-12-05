@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { Suspense, lazy, startTransition, useEffect, useMemo, useState } from 'react';
 import { BookOpen, Compass, ExternalLink, GitBranch, Grid, List, Tag } from 'lucide-react';
 import type {
   CatalogShardManifest,
@@ -15,7 +15,9 @@ import {
   fetchZoneShardItems,
   shardItemToResolved,
 } from '../lib/museumRegistry';
-import { ScrollytellingView } from './ScrollytellingView';
+const ScrollytellingView = lazy(() =>
+  import('./ScrollytellingView').then((m) => ({ default: m.ScrollytellingView }))
+);
 
 interface PavilionViewProps {
   branch: ScienceBranchId;
@@ -200,7 +202,7 @@ export function PavilionView({
           <div className="drawer-tab-rail" style={{ borderBottom: 'none' }}>
             <button
               className={`drawer-tab ${activeZone === 'all' ? 'active' : ''}`}
-              onClick={() => setActiveZone('all')}
+              onClick={() => startTransition(() => setActiveZone('all'))}
             >
               <span>全部展区精品</span>
               <span className="drawer-tab-count">{branchFlagships.length}</span>
@@ -213,7 +215,7 @@ export function PavilionView({
                 <button
                   key={z.id}
                   className={`drawer-tab ${activeZone === z.id ? 'active' : ''}`}
-                  onClick={() => setActiveZone(z.id)}
+                  onClick={() => startTransition(() => setActiveZone(z.id))}
                 >
                   <span>{z.name.zh}</span>
                   <span className="drawer-tab-count">{zCount}</span>
@@ -225,13 +227,15 @@ export function PavilionView({
       </section>
 
       {mode === 'story' ? (
-        <ScrollytellingView
-          curations={curations}
-          activeCurationId={branchCuration?.id}
-          byId={byId}
-          onSelectCuration={onSelectCuration}
-          onOpenExhibit={(id) => onOpenExhibit(id)}
-        />
+        <Suspense fallback={<div style={{ padding: 48, textAlign: 'center', color: 'var(--ink-muted)' }}>加载专题长卷中…</div>}>
+          <ScrollytellingView
+            curations={curations}
+            activeCurationId={branchCuration?.id}
+            byId={byId}
+            onSelectCuration={onSelectCuration}
+            onOpenExhibit={(id) => onOpenExhibit(id)}
+          />
+        </Suspense>
       ) : (
         <main className="editorial-shell" style={{ paddingTop: 24 }}>
           <div className="filter-bar">
@@ -345,7 +349,7 @@ export function PavilionView({
                     onClick={() => onOpenExhibit(item.id, item)}
                   >
                     <div className="artifact-media">
-                      <img src={thumb} alt={item.title.zh} loading="lazy" />
+                      <img src={thumb} alt={item.title.zh} loading="lazy" decoding="async" />
                       <span className="artifact-badge">
                         {item.mediaLayer === 'native-3d'
                           ? '3D GLB'
