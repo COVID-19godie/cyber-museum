@@ -1,0 +1,14 @@
+{
+  "id": "bioscience",
+  "code": "BIO",
+  "order": 5,
+  "accent": "#be123c",
+  "name": {
+    "zh": "生物医药与地球科学标本",
+    "en": "Biomedicine & Earth Sciences"
+  },
+  "tagline": {
+    "zh": "X 射线摄影、巴斯德鹅颈瓶、DNA 51 号衍射图、地动仪与深海潜器",
+    "en": "X-Ray, Pasteur Flask, DNA Photo 51, Seismoscope & Deep-Sea Submersibles"
+  }
+}

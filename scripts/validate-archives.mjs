@@ -11,11 +11,13 @@ const archiveSchema = JSON.parse(fs.readFileSync('schemas/archive.schema.json', 
 const curationSchema = JSON.parse(fs.readFileSync('schemas/curation.schema.json', 'utf-8'));
 const zoneSchema = JSON.parse(fs.readFileSync('schemas/zone.schema.json', 'utf-8'));
 const claimSchema = JSON.parse(fs.readFileSync('schemas/claim.schema.json', 'utf-8'));
+const branchSchema = JSON.parse(fs.readFileSync('schemas/branch.schema.json', 'utf-8'));
 
 const validateArchive = ajv.compile(archiveSchema);
 const validateCuration = ajv.compile(curationSchema);
 const validateZone = ajv.compile(zoneSchema);
 const validateClaim = ajv.compile(claimSchema);
+const validateBranch = ajv.compile(branchSchema);
 
 function walk(dir, filename) {
   const results = [];
@@ -30,6 +32,22 @@ function walk(dir, filename) {
 
 let hasError = false;
 
+// 0. Validate pluggable branches
+const branchFiles = walk('branches', 'branch.json');
+const branchIds = new Set();
+for (const file of branchFiles) {
+  const b = JSON.parse(fs.readFileSync(file, 'utf-8'));
+  if (!validateBranch(b)) {
+    console.error(`[BRANCH SCHEMA ERROR] ${file}:`, validateBranch.errors);
+    hasError = true;
+  }
+  if (branchIds.has(b.id)) {
+    console.error(`[DUPLICATE BRANCH] ${b.id} in ${file}`);
+    hasError = true;
+  }
+  branchIds.add(b.id);
+}
+
 // 1. Validate pluggable zones
 const zoneFiles = walk('zones', 'zone.json');
 const zoneKeys = new Set();
@@ -37,6 +55,10 @@ for (const file of zoneFiles) {
   const z = JSON.parse(fs.readFileSync(file, 'utf-8'));
   if (!validateZone(z)) {
     console.error(`[ZONE SCHEMA ERROR] ${file}:`, validateZone.errors);
+    hasError = true;
+  }
+  if (branchIds.size > 0 && !branchIds.has(z.branch)) {
+    console.error(`[ZONE UNKNOWN BRANCH] ${file} references unknown branch "${z.branch}"`);
     hasError = true;
   }
   const key = `${z.branch}/${z.id}`;
@@ -141,5 +163,5 @@ for (const file of curationFiles) {
 
 if (hasError) process.exit(1);
 console.log(
-  `✓ Validated ${zoneFiles.length} zones, ${claimFiles.length} claims, ${archiveFiles.length} archives, and ${curationFiles.length} curations cleanly.`
+  `✓ Validated ${branchFiles.length} branches, ${zoneFiles.length} zones, ${claimFiles.length} claims, ${archiveFiles.length} archives, and ${curationFiles.length} curations cleanly.`
 );

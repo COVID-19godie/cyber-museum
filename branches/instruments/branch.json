@@ -1,0 +1,14 @@
+{
+  "id": "instruments",
+  "code": "INST",
+  "order": 3,
+  "accent": "#0f766e",
+  "name": {
+    "zh": "经典科学仪器与物理天文",
+    "en": "Scientific Instruments & Physics"
+  },
+  "tagline": {
+    "zh": "星盘、伽利略望远镜、胡克显微镜、法拉第感应环与 CERN 强子对撞机",
+    "en": "Astrolabe, Galileo Telescope, Hooke Microscope, Faraday & CERN LHC"
+  }
+}

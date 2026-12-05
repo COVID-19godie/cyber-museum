@@ -1,11 +1,6 @@
 import type { ComponentType } from 'react';
 
-export type ScienceBranchId =
-  | 'aerospace'
-  | 'computing'
-  | 'instruments'
-  | 'industrial'
-  | 'bioscience';
+export type ScienceBranchId = string;
 
 export type ProvenanceType = 'authoritative' | 'replica';
 
@@ -201,6 +196,7 @@ export interface CurationManifest {
 export interface BranchMeta {
   id: ScienceBranchId;
   code: string;
+  order?: number;
   name: BilingualText;
   accent: string;
   tagline: BilingualText;

@@ -7,7 +7,7 @@
     "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
     "branch": {
       "type": "string",
-      "enum": ["aerospace", "computing", "instruments", "industrial", "bioscience"]
+      "pattern": "^[a-z0-9-]+$"
     },
     "zone": { "type": "string", "pattern": "^[a-z0-9-]+$" },
     "source": { "type": "string", "minLength": 1 },

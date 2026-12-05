@@ -21,7 +21,6 @@ import {
 import humanGuideMd from '../../docs/HUMAN_GUIDE.md?raw';
 import agentsProtocolMd from '../../AGENTS.md?raw';
 import {
-  SCIENCE_BRANCHES,
   type CatalogShardManifest,
   type DedupIndex,
   type RewardsLedger,
@@ -29,6 +28,7 @@ import {
 } from '../types/archive';
 import {
   CLAIM_LOCKS,
+  PLUGGABLE_BRANCHES,
   PLUGGABLE_ZONES,
   fetchDedupIndex,
   fetchRewardsLedger,
@@ -219,7 +219,19 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
   const [claimAssigneeType, setClaimAssigneeType] = useState<'human' | 'agent'>('agent');
   const [claimTarget, setClaimTarget] = useState(1000);
 
-  // New pluggable zone builder inputs
+  // Curator identity & Lv.3 permission gate
+  const [activeCuratorId, setActiveCuratorId] = useState<string>('COVID-19godie');
+
+  // New pluggable branch builder inputs (Lv.3+)
+  const [showNewBranch, setShowNewBranch] = useState(false);
+  const [nbId, setNbId] = useState('');
+  const [nbCode, setNbCode] = useState('ARCH');
+  const [nbZh, setNbZh] = useState('');
+  const [nbEn, setNbEn] = useState('');
+  const [nbAccent, setNbAccent] = useState('#0369a1');
+  const [nbTaglineZh, setNbTaglineZh] = useState('');
+
+  // New pluggable zone builder inputs (Lv.3+)
   const [showNewZone, setShowNewZone] = useState(false);
   const [nzBranch, setNzBranch] = useState<ScienceBranchId>('computing');
   const [nzId, setNzId] = useState('');
@@ -242,6 +254,31 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
       if (r) setRewards(r);
     });
   }, []);
+
+  const currentCurator = useMemo(() => {
+    const found = rewards?.curators.find((c) => c.id === activeCuratorId);
+    if (found) return found;
+    return {
+      id: activeCuratorId || 'guest',
+      kind: 'human' as const,
+      curationXp: 0,
+      ingestXp: 0,
+      totalXp: 0,
+      level: 1,
+      rankTitle: '见习馆员',
+      nextLevelXp: 120,
+      archivesCount: 0,
+      essaysCount: 0,
+      widgetsCount: 0,
+      curationsCount: 0,
+      ingestedItemsCount: 0,
+      claimsCompleted: 0,
+      badges: ['见习访客'],
+    };
+  }, [rewards, activeCuratorId]);
+
+  const isAdvancedUnlocked = currentCurator.level >= 3;
+  const xpToLv3 = Math.max(0, 350 - currentCurator.totalXp);
 
   const zoneCounts = useMemo(() => {
     const map = new Map<string, number>();
@@ -463,6 +500,26 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
     [nzId, nzBranch, nzZh, nzEn, nzEra, nzTarget, nzDesc]
   );
 
+  const newBranchPayload = useMemo(
+    () =>
+      JSON.stringify(
+        {
+          id: nbId || 'new-branch-id',
+          code: (nbCode || 'NEW').toUpperCase(),
+          order: PLUGGABLE_BRANCHES.length + 1,
+          accent: nbAccent,
+          name: { zh: nbZh || '新分馆中文名', en: nbEn || 'New Pavilion' },
+          tagline: {
+            zh: nbTaglineZh || '新分馆策展导语（通过 PR 审核合并后自动生效）',
+            en: nbEn || 'New museum pavilion',
+          },
+        },
+        null,
+        2
+      ),
+    [nbId, nbCode, nbAccent, nbZh, nbEn, nbTaglineZh]
+  );
+
   const commitViaGitHubApi = async (repoPath: string, content: string, message: string) => {
     if (!ghToken.trim()) {
       setGhStatus('请先在「GitHub 直连」标签页填入 Personal Access Token，或使用右侧「在 GitHub 创建 PR」按钮。');
@@ -530,6 +587,43 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
           </button>
         </div>
       </header>
+
+      {/* 策展人身份与等级权限条 */}
+      <section className="studio-identity-bar">
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
+          <span className="pill" style={{ borderColor: isAdvancedUnlocked ? '#16a34a' : '#d97706', color: isAdvancedUnlocked ? '#16a34a' : '#d97706' }}>
+            Lv.{currentCurator.level} {currentCurator.rankTitle} · {currentCurator.totalXp} XP
+          </span>
+          <span style={{ fontSize: 13 }}>
+            {isAdvancedUnlocked
+              ? '已解锁全部高级策展权限：可提议新增分馆 / 展区、发布新任务切片及参与 PR 审核。'
+              : `当前为 Lv.1–2 基础权限（可认领现有任务与提交展品）；距 Lv.3 解锁高级权限还差 ${xpToLv3} XP。`}
+          </span>
+        </div>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+          <label style={{ fontSize: 12, color: 'var(--ink-muted)', display: 'flex', alignItems: 'center', gap: 6 }}>
+            切换策展人视角:
+            <select
+              data-ai-field="curator-identity"
+              value={activeCuratorId}
+              onChange={(e) => setActiveCuratorId(e.target.value)}
+              style={{ padding: '5px 8px', borderRadius: 8, border: '1px solid var(--border)', background: 'var(--bg)', color: 'var(--ink)' }}
+            >
+              {(rewards?.curators ?? []).map((c) => (
+                <option key={c.id} value={c.id}>
+                  {c.id} (Lv.{c.level} · {c.totalXp} XP)
+                </option>
+              ))}
+              <option value="guest">guest (Lv.1 · 0 XP 访客)</option>
+            </select>
+          </label>
+          {isAdvancedUnlocked && (
+            <a className="icon-btn" href={`${repoUrl}/pulls`} target="_blank" rel="noreferrer">
+              <ExternalLink size={13} /> PR 审核队列
+            </a>
+          )}
+        </div>
+      </section>
 
       {/* KPI 概览条 */}
       <section className="studio-kpi-grid">
@@ -600,7 +694,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
               >
                 全部分馆 ({PLUGGABLE_ZONES.length})
               </button>
-              {SCIENCE_BRANCHES.map((b) => (
+              {PLUGGABLE_BRANCHES.map((b) => (
                 <button
                   key={b.id}
                   className={`prov-pill ${branchFilter === b.id ? 'active' : ''}`}
@@ -610,19 +704,105 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                 </button>
               ))}
             </div>
-            <button className="btn-primary" onClick={() => setShowNewZone((v) => !v)}>
-              <FolderPlus size={14} /> {showNewZone ? '收起新建展区' : '新增可插拔展区'}
-            </button>
+            <div className="studio-actions">
+              <button
+                className="icon-btn"
+                data-ai-action="toggle-new-branch"
+                disabled={!isAdvancedUnlocked}
+                title={isAdvancedUnlocked ? '提议新增一级分馆（通过审核后生效）' : `需 Lv.3 解锁（还差 ${xpToLv3} XP）`}
+                onClick={() => {
+                  setShowNewBranch((v) => !v);
+                  setShowNewZone(false);
+                }}
+              >
+                <FolderPlus size={14} /> {isAdvancedUnlocked ? (showNewBranch ? '收起新建分馆' : '新增可插拔分馆') : '新增分馆 (Lv.3 解锁)'}
+              </button>
+              <button
+                className="btn-primary"
+                data-ai-action="toggle-new-zone"
+                disabled={!isAdvancedUnlocked}
+                title={isAdvancedUnlocked ? '提议新增展区' : `需 Lv.3 解锁（还差 ${xpToLv3} XP）`}
+                onClick={() => {
+                  setShowNewZone((v) => !v);
+                  setShowNewBranch(false);
+                }}
+              >
+                <FolderPlus size={14} /> {isAdvancedUnlocked ? (showNewZone ? '收起新建展区' : '新增可插拔展区') : '新增展区 (Lv.3 解锁)'}
+              </button>
+            </div>
           </div>
 
-          {showNewZone && (
+          {showNewBranch && isAdvancedUnlocked && (
+            <div className="studio-panel" style={{ marginBottom: 18 }}>
+              <h3>新增可插拔一级分馆 (`branches/&lt;id&gt;/branch.json` · 经 PR 审核合并后生效)</h3>
+              <div className="studio-form-grid">
+                <label>
+                  分馆 ID (小写连字符)
+                  <input value={nbId} onChange={(e) => setNbId(e.target.value)} placeholder="e.g. architecture" />
+                </label>
+                <label>
+                  分馆代号 (2~6 大写字母)
+                  <input value={nbCode} onChange={(e) => setNbCode(e.target.value)} placeholder="ARCH" />
+                </label>
+                <label>
+                  中文名称
+                  <input value={nbZh} onChange={(e) => setNbZh(e.target.value)} placeholder="建筑工程与城市结构" />
+                </label>
+                <label>
+                  英文名称
+                  <input value={nbEn} onChange={(e) => setNbEn(e.target.value)} placeholder="Architecture & Civil" />
+                </label>
+                <label>
+                  主题色 (Hex)
+                  <input value={nbAccent} onChange={(e) => setNbAccent(e.target.value)} placeholder="#0369a1" />
+                </label>
+              </div>
+              <label style={{ display: 'block', marginTop: 10 }}>
+                分馆导语
+                <input
+                  style={{ width: '100%', marginTop: 4 }}
+                  value={nbTaglineZh}
+                  onChange={(e) => setNbTaglineZh(e.target.value)}
+                  placeholder="从斗拱木构、罗马穹顶到现代大跨度悬索桥与参数化建筑"
+                />
+              </label>
+              <pre className="studio-code">{newBranchPayload}</pre>
+              <div className="studio-actions">
+                <button className="icon-btn" onClick={() => copyText('nb', newBranchPayload)}>
+                  <ClipboardCopy size={14} /> {copiedId === 'nb' ? '已复制 JSON' : '复制 branch.json'}
+                </button>
+                <a
+                  className="icon-btn"
+                  href={`${repoUrl}/new/main?filename=${encodeURIComponent(`branches/${nbId || 'new-branch'}/branch.json`)}&value=${encodeURIComponent(newBranchPayload)}`}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <ExternalLink size={14} /> 提交新分馆审核 PR
+                </a>
+                <button
+                  className="btn-primary"
+                  onClick={() =>
+                    commitViaGitHubApi(
+                      `branches/${nbId || 'new-branch'}/branch.json`,
+                      newBranchPayload,
+                      `feat(branch): propose new pavilion ${nbId || 'new-branch'}`
+                    )
+                  }
+                >
+                  <Send size={14} /> GitHub API 直接提交
+                </button>
+              </div>
+            </div>
+          )}
+
+          {showNewZone && isAdvancedUnlocked && (
             <div className="studio-panel" style={{ marginBottom: 18 }}>
               <h3>新增可插拔展区 (`zones/&lt;branch&gt;/&lt;id&gt;/zone.json`)</h3>
               <div className="studio-form-grid">
                 <label>
                   所属分馆
                   <select value={nzBranch} onChange={(e) => setNzBranch(e.target.value as ScienceBranchId)}>
-                    {SCIENCE_BRANCHES.map((b) => (
+                    {PLUGGABLE_BRANCHES.map((b) => (
                       <option key={b.id} value={b.id}>{b.name.zh}</option>
                     ))}
                   </select>
@@ -691,7 +871,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
               const count = zoneCounts.get(`${z.branch}/${z.id}`) ?? 0;
               const target = z.targetCount ?? 1000;
               const pct = Math.min(100, Math.round((count / target) * 100));
-              const branchMeta = SCIENCE_BRANCHES.find((b) => b.id === z.branch);
+              const branchMeta = PLUGGABLE_BRANCHES.find((b) => b.id === z.branch);
               const dslPrompt = buildCompactDslPrompt({
                 branch: z.branch,
                 zone: z.id,
@@ -787,12 +967,24 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
           </div>
 
           <div className="studio-panel">
-            <h3>认领新切片 + 自动生成 Flash Agent 提示词</h3>
+            <h3>{isAdvancedUnlocked ? '发布新任务 / 生成认领锁 + Flash Agent 提示词' : '发布新任务（需 Lv.3 解锁）'}</h3>
+            {!isAdvancedUnlocked ? (
+              <div className="dedup-warn" style={{ borderColor: '#d97706', color: '#d97706' }}>
+                <Lock size={18} />
+                <div>
+                  <strong>当前身份为 Lv.{currentCurator.level} {currentCurator.rankTitle}（{currentCurator.totalXp} XP）</strong>
+                  <p style={{ margin: '4px 0 0', fontSize: 13 }}>
+                    Lv.1–2 可在左侧直接认领现有 <code>OPEN</code> 任务或提交展品；达到 <strong>Lv.3 展区策展人（350 XP）</strong> 后自动解锁「发布新采集任务」与「新增分馆/展区」权限（还差 {xpToLv3} XP）。
+                  </p>
+                </div>
+              </div>
+            ) : (
+            <>
             <div className="studio-form-grid">
               <label>
                 分馆
                 <select value={claimBranch} onChange={(e) => setClaimBranch(e.target.value as ScienceBranchId)}>
-                  {SCIENCE_BRANCHES.map((b) => (
+                  {PLUGGABLE_BRANCHES.map((b) => (
                     <option key={b.id} value={b.id}>{b.name.zh}</option>
                   ))}
                 </select>
@@ -868,6 +1060,8 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                 <Send size={14} /> 直接写入认领锁
               </button>
             </div>
+            </>
+            )}
           </div>
         </section>
       )}

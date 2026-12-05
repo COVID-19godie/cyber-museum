@@ -1,0 +1,14 @@
+{
+  "id": "industrial",
+  "code": "IND",
+  "order": 4,
+  "accent": "#b45309",
+  "name": {
+    "zh": "工业革命、机械与通信媒介",
+    "en": "Industrial, Mechanics & Telecom"
+  },
+  "tagline": {
+    "zh": "古腾堡活字印刷、中国古代机械、瓦特蒸汽机、航海时计与无线电",
+    "en": "Gutenberg Press, Ancient Chinese Mechanics, Watt Steam Engine & Radio"
+  }
+}

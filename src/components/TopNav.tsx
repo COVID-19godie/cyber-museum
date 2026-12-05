@@ -1,5 +1,6 @@
 import { Clock, Cpu, Globe, Landmark, Moon, PlusCircle, SlidersHorizontal, Sun } from 'lucide-react';
-import { SCIENCE_BRANCHES, type ScienceBranchId } from '../types/archive';
+import type { ScienceBranchId } from '../types/archive';
+import { PLUGGABLE_BRANCHES } from '../lib/museumRegistry';
 
 export type ActiveRoute =
   | { view: 'lobby' }
@@ -76,7 +77,7 @@ export function TopNav({
           <span>策划杂志总馆</span>
         </button>
 
-        {SCIENCE_BRANCHES.map((b) => {
+        {PLUGGABLE_BRANCHES.map((b) => {
           const isActive =
             (route.view === 'pavilion' && route.branch === b.id) ||
             (route.view === 'scrolly' && route.curationId?.includes(b.id));

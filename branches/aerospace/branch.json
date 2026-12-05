@@ -1,0 +1,14 @@
+{
+  "id": "aerospace",
+  "code": "AERO",
+  "order": 1,
+  "accent": "#1d4ed8",
+  "name": {
+    "zh": "航空航天与深空探测",
+    "en": "Aerospace & Deep Space"
+  },
+  "tagline": {
+    "zh": "从莱特飞行器、土星五号、阿波罗登月舱到韦伯望远镜与 250+ NASA 3D 航天器",
+    "en": "From 1903 Wright Flyer & Saturn V to JWST and 250+ NASA 3D Spacecraft"
+  }
+}

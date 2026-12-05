@@ -1,6 +1,7 @@
 import type { ComponentType } from 'react';
 import type {
   ArchiveManifest,
+  BranchMeta,
   CatalogShardManifest,
   ClaimLock,
   CurationManifest,
@@ -38,6 +39,15 @@ const museumModules = import.meta.glob('../../museums/**/museum.json', {
   eager: true,
   import: 'default',
 }) as Record<string, MuseumProfile>;
+
+const branchModules = import.meta.glob('../../branches/**/branch.json', {
+  eager: true,
+  import: 'default',
+}) as Record<string, BranchMeta>;
+
+export const PLUGGABLE_BRANCHES: BranchMeta[] = Object.values(branchModules).sort(
+  (a, b) => (a.order ?? 99) - (b.order ?? 99) || a.id.localeCompare(b.id)
+);
 
 const zoneModules = import.meta.glob('../../zones/**/zone.json', {
   eager: true,

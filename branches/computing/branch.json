@@ -1,0 +1,14 @@
+{
+  "id": "computing",
+  "code": "COMP",
+  "order": 2,
+  "accent": "#6d28d9",
+  "name": {
+    "zh": "计算史、密码机与数学仪器",
+    "en": "Computing, Ciphers & Math"
+  },
+  "tagline": {
+    "zh": "算筹算盘、安提凯希拉机械、差分机、图灵机、Enigma 与早期巨型机",
+    "en": "Abacus, Antikythera, Difference Engine, Enigma, ENIAC & Supercomputers"
+  }
+}
