@@ -1,0 +1,37 @@
+name: NAS Qwen PR Auto Review & Merge
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+jobs:
+  qwen-nas-review:
+    # 安全门：仅允许本仓库内部分支的 PR 在 NAS 自托管 Runner 上自动运行
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: [self-hosted, nas]
+    permissions:
+      contents: write
+      pull-requests: write
+
+    steps:
+      - name: Checkout PR
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Hard gate (validate archives & build)
+        run: npm run validate:archives && npm run build
+
+      - name: Qwen3-4B CPU Review & Auto-Merge on NAS
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OLLAMA_URL: http://127.0.0.1:11434
+          QWEN_MODEL: qwen3:4b
+        run: node scripts/review-pr.mjs ${{ github.event.pull_request.number }} --comment --auto-merge
