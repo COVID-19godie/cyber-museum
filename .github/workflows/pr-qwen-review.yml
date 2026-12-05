@@ -1,37 +1,45 @@
 name: NAS Qwen PR Auto Review & Merge
 
 on:
-  pull_request:
-    types: [opened, synchronize, reopened]
+  workflow_run:
+    workflows: ['PR Archive & Build Check']
+    types: [completed]
 
 jobs:
   qwen-nas-review:
-    # 安全门：仅允许本仓库内部分支的 PR 在 NAS 自托管 Runner 上自动运行
-    if: github.event.pull_request.head.repo.full_name == github.repository
+    if: ${{ github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion == 'success' }}
     runs-on: [self-hosted, nas]
     permissions:
       contents: write
       pull-requests: write
 
     steps:
-      - name: Checkout PR
+      # 安全隔离：仅检出受信任的 main 分支（不检出 Fork PR 代码，不跑 npm ci）
+      - name: Checkout trusted main
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '20'
-          cache: 'npm'
 
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Hard gate (validate archives & build)
-        run: npm run validate:archives && npm run build
-
-      - name: Qwen3-4B CPU Review & Auto-Merge on NAS
+      - name: Qwen3-4B Read-Only Review & Data-Only Auto-Merge
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           OLLAMA_URL: http://127.0.0.1:11434
           QWEN_MODEL: qwen3:4b
-        run: node scripts/review-pr.mjs ${{ github.event.pull_request.number }} --comment --auto-merge
+          HEAD_OWNER: ${{ github.event.workflow_run.head_repository.owner.login }}
+          HEAD_BRANCH: ${{ github.event.workflow_run.head_branch }}
+          FALLBACK_PR: ${{ github.event.workflow_run.pull_requests[0].number }}
+        run: |
+          PR_NUM="$FALLBACK_PR"
+          if [ -z "$PR_NUM" ] && [ -n "$HEAD_OWNER" ] && [ -n "$HEAD_BRANCH" ]; then
+            PR_NUM=$(gh pr list --state open --head "${HEAD_OWNER}:${HEAD_BRANCH}" --json number --jq '.[0].number // empty')
+          fi
+          if [ -z "$PR_NUM" ]; then
+            echo "未找到关联的 OPEN PR，跳过审阅。"
+            exit 0
+          fi
+          node scripts/review-pr.mjs "$PR_NUM" --ollama "$OLLAMA_URL" --comment --auto-merge
