@@ -8,7 +8,7 @@
   "assignee": "workbuddy-agent",
   "assigneeType": "agent",
   "targetItems": 350,
-  "ingestedItems": 372,
+  "ingestedItems": 345,
   "updatedAt": "2026-12-05",
   "expiresAt": "2026-12-12",
   "rewardXpEstimate": 495,
@@ -17,5 +17,5 @@
     "含有效 officialPage 与非空中文标题",
     "通过 reconcile.mjs 0-Token 查重且 validate:archives 0 错误"
   ],
-  "notes": "scripts/ingest/smg-uk.mjs 新增 horology 模式（按 object name / category / description 关键词做类目过滤，避免检索噪声），15 组检索词各取配额以分散品类；仅保留带馆藏影像与真实 accession number 的记录 → ingest/smg-horology.json，覆盖 1 世纪—1975 年的计时与导航仪器谱系。"
+  "notes": "scripts/ingest/smg-uk.mjs 新增 horology 模式（按 object name / category / description 关键词做类目过滤，避免检索噪声），15 组检索词各取配额以分散品类；仅保留带馆藏影像与真实 accession number 的记录 → ingest/smg-horology.json。合并到含并行批次的主干后，reconcile 又剔除 27 件与既有 SMG 批次的重复项，实际入库 345 件（覆盖 1 世纪—1975 年计时与导航仪器谱系）。"
 }
