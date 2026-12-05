@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T13:01:09.631Z",
+  "generatedAt": "2026-12-05T14:33:23.039Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
-  "totalIndexedExhibits": 20995,
+  "totalIndexedExhibits": 21280,
   "totalZones": 28,
   "openClaims": [],
   "topNeededZones": [
@@ -57,22 +57,6 @@
       ]
     },
     {
-      "branch": "industrial",
-      "zone": "rail-maritime-transport",
-      "name": {
-        "zh": "蒸汽机车、船舶与土木桥梁",
-        "en": "Rail, Maritime & Civil"
-      },
-      "currentCount": 526,
-      "targetCount": 2500,
-      "gap": 1974,
-      "recommendedSources": [
-        "Science Museum Group UK",
-        "Smithsonian NMAH",
-        "Europeana"
-      ]
-    },
-    {
       "branch": "instruments",
       "zone": "optics-astronomy",
       "name": {
@@ -96,14 +80,30 @@
         "zh": "个人微机与图形界面黎明",
         "en": "Personal Computing & GUI"
       },
-      "currentCount": 1102,
+      "currentCount": 1104,
       "targetCount": 3000,
-      "gap": 1898,
+      "gap": 1896,
       "recommendedSources": [
         "CHM",
         "Living Computers",
         "Internet Archive",
         "GitHub"
+      ]
+    },
+    {
+      "branch": "computing",
+      "zone": "silicon-supercomputing",
+      "name": {
+        "zh": "晶体管、航天软件与超算",
+        "en": "Silicon & Supercomputing"
+      },
+      "currentCount": 713,
+      "targetCount": 2500,
+      "gap": 1787,
+      "recommendedSources": [
+        "CHM",
+        "Smithsonian NMAH",
+        "Science Museum Group UK"
       ]
     }
   ],

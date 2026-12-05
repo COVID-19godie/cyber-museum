@@ -1,0 +1,21 @@
+{
+  "id": "industrial-rail-maritime-transport-smg-uk",
+  "branch": "industrial",
+  "zone": "rail-maritime-transport",
+  "source": "Science Museum Group UK Open Collection API",
+  "scope": "Steam locomotives, railway vehicles and signalling, ship models, marine engines, canals and bridge engineering",
+  "status": "completed",
+  "assignee": "workbuddy-agent",
+  "assigneeType": "agent",
+  "targetItems": 270,
+  "ingestedItems": 281,
+  "updatedAt": "2026-12-05",
+  "expiresAt": "2026-12-12",
+  "rewardXpEstimate": 449,
+  "acceptanceCriteria": [
+    "CC0 / Public Domain / 开源协议",
+    "含有效 officialPage 与非空中文标题",
+    "通过 reconcile.mjs 0-Token 查重且 validate:archives 0 错误"
+  ],
+  "notes": "scripts/ingest/smg-uk.mjs 新增 rail 模式：16 组检索词按配额取样；类目关键词过滤 + 负面词表剔除摄影复制品、石版画、地图、制服与票证等非器物条目；同题最多保留 2 件；仅保留带馆藏影像与真实 accession number 的记录 → ingest/smg-rail.json，覆盖 15 世纪桥梁模型—1984 年机车。"
+}

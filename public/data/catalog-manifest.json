@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T13:01:09.441Z",
-  "totalCount": 20995,
+  "generatedAt": "2026-12-05T14:33:22.905Z",
+  "totalCount": 21280,
   "byBranch": {
     "aerospace": 3371,
     "computing": 3834,
     "instruments": 3155,
-    "industrial": 5144,
+    "industrial": 5429,
     "bioscience": 5491
   },
   "zones": [
@@ -139,6 +139,19 @@
     },
     {
       "branch": "computing",
+      "zone": "personal-computing-retro",
+      "count": 1104,
+      "chunks": [
+        "./data/shards/computing/personal-computing-retro/chunk-000.json",
+        "./data/shards/computing/personal-computing-retro/chunk-001.json",
+        "./data/shards/computing/personal-computing-retro/chunk-002.json",
+        "./data/shards/computing/personal-computing-retro/chunk-003.json",
+        "./data/shards/computing/personal-computing-retro/chunk-004.json",
+        "./data/shards/computing/personal-computing-retro/chunk-005.json"
+      ]
+    },
+    {
+      "branch": "computing",
       "zone": "ancient-mechanical-calc",
       "count": 732,
       "chunks": [
@@ -161,21 +174,8 @@
     },
     {
       "branch": "computing",
-      "zone": "personal-computing-retro",
-      "count": 1102,
-      "chunks": [
-        "./data/shards/computing/personal-computing-retro/chunk-000.json",
-        "./data/shards/computing/personal-computing-retro/chunk-001.json",
-        "./data/shards/computing/personal-computing-retro/chunk-002.json",
-        "./data/shards/computing/personal-computing-retro/chunk-003.json",
-        "./data/shards/computing/personal-computing-retro/chunk-004.json",
-        "./data/shards/computing/personal-computing-retro/chunk-005.json"
-      ]
-    },
-    {
-      "branch": "computing",
       "zone": "ciphers-turing",
-      "count": 376,
+      "count": 374,
       "chunks": [
         "./data/shards/computing/ciphers-turing/chunk-000.json",
         "./data/shards/computing/ciphers-turing/chunk-001.json"
@@ -204,11 +204,13 @@
     {
       "branch": "industrial",
       "zone": "rail-maritime-transport",
-      "count": 526,
+      "count": 807,
       "chunks": [
         "./data/shards/industrial/rail-maritime-transport/chunk-000.json",
         "./data/shards/industrial/rail-maritime-transport/chunk-001.json",
-        "./data/shards/industrial/rail-maritime-transport/chunk-002.json"
+        "./data/shards/industrial/rail-maritime-transport/chunk-002.json",
+        "./data/shards/industrial/rail-maritime-transport/chunk-003.json",
+        "./data/shards/industrial/rail-maritime-transport/chunk-004.json"
       ]
     },
     {
@@ -260,6 +262,18 @@
       ]
     },
     {
+      "branch": "industrial",
+      "zone": "photography-cinema",
+      "count": 926,
+      "chunks": [
+        "./data/shards/industrial/photography-cinema/chunk-000.json",
+        "./data/shards/industrial/photography-cinema/chunk-001.json",
+        "./data/shards/industrial/photography-cinema/chunk-002.json",
+        "./data/shards/industrial/photography-cinema/chunk-003.json",
+        "./data/shards/industrial/photography-cinema/chunk-004.json"
+      ]
+    },
+    {
       "branch": "instruments",
       "zone": "horology-navigation",
       "count": 864,
@@ -269,18 +283,6 @@
         "./data/shards/instruments/horology-navigation/chunk-002.json",
         "./data/shards/instruments/horology-navigation/chunk-003.json",
         "./data/shards/instruments/horology-navigation/chunk-004.json"
-      ]
-    },
-    {
-      "branch": "industrial",
-      "zone": "photography-cinema",
-      "count": 922,
-      "chunks": [
-        "./data/shards/industrial/photography-cinema/chunk-000.json",
-        "./data/shards/industrial/photography-cinema/chunk-001.json",
-        "./data/shards/industrial/photography-cinema/chunk-002.json",
-        "./data/shards/industrial/photography-cinema/chunk-003.json",
-        "./data/shards/industrial/photography-cinema/chunk-004.json"
       ]
     },
     {
