@@ -44,6 +44,20 @@ export function TopNav({
         </button>
 
         <div className="nav-actions">
+          <button
+            className={`icon-btn ${route.view === 'vision' ? 'active' : ''}`}
+            onClick={() => onNavigate({ view: 'vision' })}
+          >
+            <Compass size={14} />
+            愿景与AI试炼
+          </button>
+          <button
+            className={`icon-btn ${route.view === 'studio' ? 'active' : ''}`}
+            onClick={() => onNavigate({ view: 'studio' })}
+          >
+            <SlidersHorizontal size={14} />
+            策展管理台
+          </button>
           <button className="icon-btn" onClick={onOpenTimeline}>
             <Clock size={14} />
             时间轴抽屉
@@ -111,22 +125,6 @@ export function TopNav({
           <Cpu size={14} />
           <span>数字复刻特区</span>
           <span className="drawer-tab-count">{replicaCount}</span>
-        </button>
-
-        <button
-          className={`drawer-tab ${route.view === 'vision' ? 'active' : ''}`}
-          onClick={() => onNavigate({ view: 'vision' })}
-        >
-          <Compass size={14} />
-          <span>愿景与AI试炼</span>
-        </button>
-
-        <button
-          className={`drawer-tab ${route.view === 'studio' ? 'active' : ''}`}
-          onClick={() => onNavigate({ view: 'studio' })}
-        >
-          <SlidersHorizontal size={14} />
-          <span>策展管理台</span>
         </button>
       </nav>
     </header>

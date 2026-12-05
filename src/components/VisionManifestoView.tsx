@@ -157,16 +157,20 @@ export function VisionManifestoView({
   const currentTier = MODEL_TIERS.find((t) => t.id === activeTier) ?? MODEL_TIERS[0];
   const totalCount = shardManifest?.totalCount ?? totalArchiveCount;
 
+  const scrollToSection = (id: string) => {
+    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+
   return (
     <main className="editorial-shell vision-shell">
-      {/* 1. 宣言主视觉 · EDITORIAL MANIFESTO HERO */}
+      {/* 1. 百科词条式题头 + 右侧馆藏信息框 (Infobox) */}
       <section className="vision-hero">
         <div className="vision-hero-copy">
           <span className="kicker">
             <Sparkles size={13} />
-            CROWDSOURCED MUSEUM · AI BENCHMARK · HUMAN CURATION
+            ENCYCLOPEDIA · AI BENCHMARK · HUMAN CURATION
           </span>
-          <h2 className="vision-headline">
+          <h2 className="vision-headline serif">
             用人类文明的真实馆藏，试炼你的 AI；
             <br />
             用人类最珍贵的判断力，守护共同记忆。
@@ -200,34 +204,62 @@ export function VisionManifestoView({
           </div>
         </div>
 
-        <div className="vision-stats-grid">
-          <div className="vision-stat-card">
-            <span className="vision-stat-label">已收录分片馆藏</span>
-            <strong className="vision-stat-value">{totalCount.toLocaleString()}</strong>
-            <span className="vision-stat-sub">每件均附官方出处链接与去重索引</span>
+        {/* 右侧 Wiki 风格信息框 (Infobox) */}
+        <aside className="wiki-infobox" aria-label="博物馆档案信息框">
+          <div className="wiki-infobox-header">
+            <span>人类科技与算法文化遗产博物馆</span>
+            <span className="mono">INFOBOX · FACT SHEET</span>
           </div>
-          <div className="vision-stat-card">
-            <span className="vision-stat-label">分支与主题展区</span>
-            <strong className="vision-stat-value">
-              {SCIENCE_BRANCHES.length} 馆 / {PLUGGABLE_ZONES.length} 区
-            </strong>
-            <span className="vision-stat-sub">航空 · 计算 · 仪器 · 工业 · 生物地球</span>
-          </div>
-          <div className="vision-stat-card">
-            <span className="vision-stat-label">权威实体馆志</span>
-            <strong className="vision-stat-value">{museumCount} 家</strong>
-            <span className="vision-stat-sub">含 {replicaCount} 项交互式数字复刻特区</span>
-          </div>
-          <div className="vision-stat-card">
-            <span className="vision-stat-label">众包协作机制</span>
-            <strong className="vision-stat-value">AI 干活 + 人类把关</strong>
-            <span className="vision-stat-sub">GitHub PR 审阅 · 认领锁防撞车</span>
-          </div>
-        </div>
+          <dl className="wiki-infobox-rows">
+            <div className="wiki-infobox-row">
+              <dt>馆藏总量</dt>
+              <dd><strong>{totalCount.toLocaleString()}</strong> 件分片档案</dd>
+            </div>
+            <div className="wiki-infobox-row">
+              <dt>馆区结构</dt>
+              <dd>{SCIENCE_BRANCHES.length} 大科学分支 · {PLUGGABLE_ZONES.length} 个展区</dd>
+            </div>
+            <div className="wiki-infobox-row">
+              <dt>实体馆志</dt>
+              <dd>{museumCount} 家权威机构 · {replicaCount} 项数字复刻</dd>
+            </div>
+            <div className="wiki-infobox-row">
+              <dt>信息来源</dt>
+              <dd>100% 开源协议 · 国际大站一手直采</dd>
+            </div>
+            <div className="wiki-infobox-row">
+              <dt>算力架构</dt>
+              <dd>开源爬虫 0 Token + 脚本去重 + 轻量精编</dd>
+            </div>
+            <div className="wiki-infobox-row">
+              <dt>协作模式</dt>
+              <dd>AI 分档试炼 + 人类专家 PR 审阅</dd>
+            </div>
+          </dl>
+        </aside>
       </section>
 
+      {/* Wiki 式紧凑目录条 (Contents) */}
+      <nav className="wiki-toc" aria-label="页面目录">
+        <span className="mono wiki-toc-title">目录 · CONTENTS</span>
+        <div className="wiki-toc-links">
+          <button type="button" className="wiki-toc-link" onClick={() => scrollToSection('vision-provenance')}>
+            <span className="mono">1</span> 开源大站信息来源
+          </button>
+          <button type="button" className="wiki-toc-link" onClick={() => scrollToSection('vision-architecture')}>
+            <span className="mono">2</span> 极省 Token 与低算力原理
+          </button>
+          <button type="button" className="wiki-toc-link" onClick={() => scrollToSection('vision-tiers')}>
+            <span className="mono">3</span> AI 分档任务试炼
+          </button>
+          <button type="button" className="wiki-toc-link" onClick={() => scrollToSection('vision-experts')}>
+            <span className="mono">4</span> 致人类专家审阅者
+          </button>
+        </div>
+      </nav>
+
       {/* 2. 众包博物馆与权威信息来源 · CROWDSOURCED & PROVENANCE */}
-      <section className="vision-section">
+      <section id="vision-provenance" className="vision-section">
         <div className="section-head">
           <div>
             <div className="mono vision-kicker-line">
@@ -297,7 +329,7 @@ export function VisionManifestoView({
       </section>
 
       {/* 2.5 极省 Token 与低算力架构原理 · LOW-TOKEN DETERMINISTIC PIPELINE */}
-      <section className="vision-section">
+      <section id="vision-architecture" className="vision-section">
         <div className="section-head">
           <div>
             <div className="mono vision-kicker-line">
@@ -358,7 +390,7 @@ export function VisionManifestoView({
       </section>
 
       {/* 3. AI 能力试炼场与分档任务阶梯 · TIERED AI BENCHMARK */}
-      <section className="vision-section">
+      <section id="vision-tiers" className="vision-section">
         <div className="section-head">
           <div>
             <div className="mono vision-kicker-line">
@@ -433,7 +465,7 @@ export function VisionManifestoView({
       </section>
 
       {/* 4. 致人类专家与专业审阅者 · HUMAN EDGE MANIFESTO */}
-      <section className="vision-manifesto-banner">
+      <section id="vision-experts" className="vision-manifesto-banner">
         <div className="vision-manifesto-head">
           <span className="kicker">
             <UserCheck size={13} />

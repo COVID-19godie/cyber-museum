@@ -148,7 +148,7 @@ button {
   padding: 0 28px;
   display: flex;
   align-items: flex-end;
-  gap: 4px;
+  gap: 2px;
   overflow-x: auto;
   scrollbar-width: none;
   border-bottom: 1px solid var(--border);
@@ -162,14 +162,14 @@ button {
   position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 10px 16px 11px;
+  gap: 6px;
+  padding: 9px 11px 10px;
   border: 1px solid transparent;
   border-bottom: none;
-  border-radius: 10px 10px 0 0;
+  border-radius: 7px 7px 0 0;
   background: transparent;
   color: var(--ink-muted);
-  font-size: 13px;
+  font-size: 12.5px;
   font-weight: 500;
   white-space: nowrap;
   transition: background-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
@@ -346,16 +346,19 @@ button {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  margin: 48px 0 20px;
+  margin: 44px 0 18px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
   gap: 16px;
   flex-wrap: wrap;
 }
 
 .section-head h2 {
   font-family: var(--font-serif);
-  font-size: 26px;
+  font-size: 25px;
   margin: 0;
   font-weight: 600;
+  letter-spacing: -0.01em;
 }
 
 .curation-rail {
@@ -367,7 +370,7 @@ button {
 .curation-card {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 14px;
+  border-radius: 8px;
   overflow: hidden;
   text-align: left;
   padding: 0;
@@ -463,17 +466,18 @@ button {
 .artifact-card {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 14px;
+  border-radius: 8px;
   overflow: hidden;
   padding: 0;
   text-align: left;
   display: flex;
   flex-direction: column;
-  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
 
 .artifact-card:hover {
-  transform: translateY(-3px);
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
   box-shadow: var(--shadow);
 }
 
@@ -670,17 +674,18 @@ button {
 .stage-plaque {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 24px;
+  border-top: 3px solid var(--accent);
+  border-radius: 8px;
+  padding: 20px 22px;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 14px;
 }
 
 .lineage-strip {
   margin-top: 28px;
-  padding: 20px 24px;
-  border-radius: 16px;
+  padding: 18px 22px;
+  border-radius: 8px;
   background: var(--surface);
   border: 1px solid var(--border);
 }
@@ -1739,4 +1744,136 @@ button {
   .vision-pipeline-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* ==================== Modern Wiki × Museum Refinements ==================== */
+.lobby-provenance-banner,
+.vision-hero,
+.vision-editorial-card,
+.vision-source-card,
+.vision-tier-tab,
+.vision-tier-panel,
+.vision-tier-panel-side,
+.vision-manifesto-banner,
+.vision-pillar-card,
+.vision-pipeline-step {
+  border-radius: 8px;
+}
+
+.vision-section,
+.vision-manifesto-banner {
+  scroll-margin-top: 150px;
+}
+
+.wiki-infobox {
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: 8px;
+  background: var(--surface-alt);
+  overflow: hidden;
+}
+
+.wiki-infobox-header {
+  padding: 12px 16px;
+  background: color-mix(in srgb, var(--accent) 8%, var(--surface));
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.wiki-infobox-header span:first-child {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.wiki-infobox-header .mono {
+  font-size: 10px;
+  color: var(--accent);
+}
+
+.wiki-infobox-rows {
+  margin: 0;
+  padding: 0;
+}
+
+.wiki-infobox-row {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  gap: 10px;
+  padding: 9px 16px;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+  align-items: baseline;
+}
+
+.wiki-infobox-row:last-child {
+  border-bottom: none;
+}
+
+.wiki-infobox-row dt {
+  color: var(--ink-muted);
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.wiki-infobox-row dd {
+  margin: 0;
+  line-height: 1.45;
+}
+
+.wiki-toc {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+  padding: 12px 18px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.wiki-toc-title {
+  font-size: 11px;
+  color: var(--ink-muted);
+  letter-spacing: 0.04em;
+}
+
+.wiki-toc-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.wiki-toc-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 500;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.wiki-toc-link:hover {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 8%, var(--surface));
+}
+
+.wiki-toc-link .mono {
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+.icon-btn.active {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 8%, var(--surface));
 }
