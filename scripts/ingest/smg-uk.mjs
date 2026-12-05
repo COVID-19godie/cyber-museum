@@ -6,14 +6,137 @@ const cli = parseCliArgs(process.argv.slice(2), {
 });
 
 const mode = cli.mode;
-const outPath = cli.out || (mode === 'medical' ? 'ingest/raw-smg-medical.json' : 'ingest/raw-smg-computing.json');
+const outPath = cli.out || `ingest/raw-smg-${mode}.json`;
 const targetLimit = cli.limit;
 const targetBranch = cli.branch || (mode === 'medical' ? 'bioscience' : 'computing');
 const targetZone = cli.zone || (mode === 'medical' ? 'medical-genetics' : 'ancient-mechanical-calc');
 const branchMeta = getBranchMeta(targetBranch);
 
+// 面向其他展区的检索配置：查询词 + 类目关键词过滤 + 中文标签
+const MODE_EXTRA = {
+  rail: {
+    queries: [
+      'steam locomotive',
+      'locomotive',
+      'railway carriage',
+      'railway wagon',
+      'railway signal',
+      'railway turntable',
+      'railway bridge',
+      'ship model',
+      'steamship',
+      'paddle steamer',
+      'marine engine',
+      'lighthouse',
+      'canal lock',
+      'dock crane',
+      'suspension bridge',
+      'viaduct',
+    ],
+    filter:
+      /(locomotiv|railway|railroad|waggon|wagon|carriage|tram|signal box|permanent way|turntable|steamship|steam ship|paddle steamer|marine engine|ship|vessel|boat|harbour|harbor|dock|crane|lighthouse|canal|lock gate|bridge|viaduct|tunnel)/i,
+    maxYear: 1985,
+    requireImage: true,
+    labelZh: '英国科学博物馆铁路与航海档案',
+    tag: 'RailMaritime',
+    summary:
+      '是蒸汽机车、船舶与土木桥梁工程谱系中的一手藏品，记录了 19 世纪以来运力扩张与跨海跨江工程的技术路径。',
+  },
+  optics: {
+    queries: [
+      'telescope',
+      'refracting telescope',
+      'reflecting telescope',
+      'astronomical instrument',
+      'celestial globe',
+      'orrery',
+      'planetarium model',
+      'spectroscope',
+      'spectrometer',
+      'prism',
+      'lens',
+      'diffraction grating',
+      'interferometer',
+      'polarimeter',
+      'camera obscura',
+    ],
+    filter:
+      /(telescope|spectroscop|spectromet|prism|lens|optic|interferomet|diffraction|polarimet|celestial globe|orrery|planetarium|observatory|astronom|heliograph|photomet|sunspot)/i,
+    maxYear: 1990,
+    requireImage: true,
+    labelZh: '英国科学博物馆天文与光学仪器档案',
+    tag: 'Optics',
+    summary:
+      '是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。',
+  },
+};
+
+// 铁路/航海与光学两类器物的中文类名，让标题不再千篇一律
+const RAIL_ZH = [
+  [/steam locomotive/i, '蒸汽机车'],
+  [/locomotive/i, '机车'],
+  [/railway carriage|railway coach|railway truck/i, '铁路车辆'],
+  [/waggon|wagon/i, '铁路货车'],
+  [/signal lamp/i, '铁路信号灯'],
+  [/signal box|semaphore|signal frame/i, '铁路信号装置'],
+  [/signal/i, '铁路信号装置'],
+  [/train staff|token instrument/i, '铁路闭塞机'],
+  [/turntable/i, '机车转盘'],
+  [/paddle steamer|steamship|steam ship/i, '蒸汽船'],
+  [/marine engine/i, '船用蒸汽机'],
+  [/lighthouse/i, '灯塔'],
+  [/canal|lock gate/i, '运河船闸'],
+  [/dock|crane/i, '港口装卸机械'],
+  [/suspension bridge|viaduct/i, '桥梁工程'],
+  [/bridge/i, '桥梁工程'],
+  [/tunnel/i, '隧道工程'],
+  [/(ship|vessel|boat)/i, '船舶'],
+];
+
+const OPTICS_ZH = [
+  [/refracting telescope/i, '折射望远镜'],
+  [/reflecting telescope/i, '反射望远镜'],
+  [/telescope/i, '望远镜'],
+  [/celestial globe/i, '天球仪'],
+  [/orrery/i, '太阳系仪'],
+  [/planetarium/i, '天象仪'],
+  [/spectroscope|spectrometer/i, '光谱仪'],
+  [/diffraction grating/i, '衍射光栅'],
+  [/interferometer/i, '干涉仪'],
+  [/polarimeter/i, '偏振仪'],
+  [/prism/i, '棱镜'],
+  [/lens/i, '光学镜头'],
+  [/camera obscura/i, '暗箱'],
+  [/observatory/i, '天文台仪器'],
+];
+
+function modeTitleZh(enTitle, m) {
+  const table = m === 'rail' ? RAIL_ZH : m === 'optics' ? OPTICS_ZH : null;
+  if (table) {
+    for (const [re, zh] of table) if (re.test(enTitle)) return `${zh}：${enTitle}`;
+    return `${m === 'rail' ? '铁路与航海藏品' : '天文与光学藏品'}：${enTitle}`;
+  }
+  return null;
+}
+
+// 剔除摄影复制品、服饰、纸本文献等非「器物」条目
+const NEGATIVE_RE =
+  /(photographic print|photograph\b|photo of|daguerreotype|glass plate|negative\b|poster|ticket|timetable|handbill|leaflet|letter|document|ledger|account book|drawing|watercolour|watercolor|painting|portrait|print|lithograph|etching|engraving|gelatine|albumen|print of|\bmap\b|\batlas\b|\bbook\b|\bvolume\b|uniform|cap\b|hat\b|badge|medal|apron|overalls|boots|souvenir|mug|teaspoon)/i;
+
+function extraObjectText(attr) {
+  const names = (attr.name || []).map((n) => n.value).join(' ');
+  const desc = (attr.description || []).map((x) => x.value).join(' ').slice(0, 600);
+  const cats = (attr.category || []).map((c) => c.name || c.value || '').join(' ');
+  return `${names} ${cats} ${desc}`;
+}
+
+
+const EXTRA = MODE_EXTRA[mode] || null;
+
 const QUERIES = cli.query
   ? cli.query.split(',').map((s) => s.trim()).filter(Boolean)
+  : EXTRA
+    ? EXTRA.queries
   : mode === 'horology'
     ? [
         'marine chronometer',
@@ -90,10 +213,12 @@ function isHorologyObject(attr) {
 const { knownIds, knownPages } = await loadKnownDedupIds();
 const items = [];
 const seenIds = new Set();
+const titleSeen = new Map();
 
 console.log(`Fetching Science Museum Group UK (mode=${mode}, target=${targetLimit})...`);
 
-const perQueryCap = mode === 'horology' ? Math.ceil(targetLimit / QUERIES.length) + 6 : Infinity;
+const perQueryCap =
+  mode === 'horology' || EXTRA ? Math.ceil(targetLimit / QUERIES.length) + 6 : Infinity;
 
 for (const q of QUERIES) {
   if (items.length >= targetLimit) break;
@@ -131,9 +256,20 @@ for (const q of QUERIES) {
       if (mode === 'horology' && year > 1975) continue;
 
       if (mode === 'horology' && !isHorologyObject(attr)) continue;
+      if (EXTRA?.filter && !EXTRA.filter.test(extraObjectText(attr))) continue;
+      if (EXTRA && NEGATIVE_RE.test(enTitle)) continue;
+      if (EXTRA) {
+        const tKey = enTitle.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+        const seenCount = titleSeen.get(tKey) || 0;
+        if (seenCount >= 2) continue;
+        titleSeen.set(tKey, seenCount + 1);
+      }
+      if (EXTRA?.maxYear && year > EXTRA.maxYear) continue;
 
       const officialPage = d.links?.self;
       if (!officialPage || knownIds.has(id) || knownPages.has(officialPage.toLowerCase())) continue;
+
+      if (EXTRA?.requireImage && !attr.multimedia?.[0]?.['@processed']) continue;
 
       const mm = attr.multimedia?.[0]?.['@processed'];
       let image = mm?.large_thumbnail?.location || mm?.medium?.location || null;
@@ -154,11 +290,13 @@ for (const q of QUERIES) {
         year,
         yearLabel: dateObj.value || String(year),
         title: {
-          zh: toTitleZh(
+          zh: (EXTRA && modeTitleZh(enTitle, mode)) || toTitleZh(
             enTitle,
-            mode === 'horology'
-              ? '英国科学博物馆精密计时与导航仪器'
-              : `英国科学博物馆${branchMeta.archivePrefix}`
+            EXTRA
+              ? EXTRA.labelZh
+              : mode === 'horology'
+                ? '英国科学博物馆精密计时与导航仪器'
+                : `英国科学博物馆${branchMeta.archivePrefix}`
           ),
           en: enTitle,
         },
@@ -174,11 +312,12 @@ for (const q of QUERIES) {
         embedUrl: null,
         officialPage,
         license: 'CC-BY-NC-SA / Open Data (SMG UK)',
-        summaryZh:
-          mode === 'horology'
+        summaryZh: EXTRA
+          ? `收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「${enTitle}」（${dateObj.value || year}），${EXTRA.summary}`
+          : mode === 'horology'
             ? `收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「${enTitle}」（${dateObj.value || year}），是精密计时、航海定位与大地测绘仪器谱系中的一手藏品。`
             : `收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「${enTitle}」（${dateObj.value || year}），呈现近代科学与${branchMeta.labelZh}领域的关键演进。`,
-        tags: ['SMG-UK', mode === 'horology' ? 'Horology' : branchMeta.tag, 'Batch-Ingest'],
+        tags: ['SMG-UK', EXTRA ? EXTRA.tag : mode === 'horology' ? 'Horology' : branchMeta.tag, 'Batch-Ingest'],
       });
 
       qCount++;

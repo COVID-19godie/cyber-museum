@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:01:09.561Z",
+  "generatedAt": "2026-12-05T14:33:22.995Z",
   "levels": [
     {
       "level": 1,
@@ -37,11 +37,11 @@
     {
       "id": "COVID-19godie",
       "kind": "human",
-      "curationXp": 10645,
+      "curationXp": 11765,
       "ingestXp": 0,
-      "totalXp": 10645,
-      "archivesCount": 152,
-      "essaysCount": 152,
+      "totalXp": 11765,
+      "archivesCount": 168,
+      "essaysCount": 168,
       "widgetsCount": 1,
       "curationsCount": 0,
       "ingestedItemsCount": 0,
@@ -78,20 +78,39 @@
       "id": "workbuddy-agent",
       "kind": "agent",
       "curationXp": 0,
-      "ingestXp": 1665,
-      "totalXp": 1665,
+      "ingestXp": 2212,
+      "totalXp": 2212,
       "archivesCount": 0,
       "essaysCount": 0,
       "widgetsCount": 0,
       "curationsCount": 0,
-      "ingestedItemsCount": 1156,
-      "claimsCompleted": 3,
+      "ingestedItemsCount": 1437,
+      "claimsCompleted": 4,
       "badges": [
         "万件开拓者"
       ],
       "level": 5,
       "rankTitle": "副馆长",
       "nextLevelXp": 3000
+    },
+    {
+      "id": "museum-core",
+      "kind": "human",
+      "curationXp": 700,
+      "ingestXp": 0,
+      "totalXp": 700,
+      "archivesCount": 0,
+      "essaysCount": 0,
+      "widgetsCount": 0,
+      "curationsCount": 7,
+      "ingestedItemsCount": 0,
+      "claimsCompleted": 0,
+      "badges": [
+        "专题策展大师"
+      ],
+      "level": 3,
+      "rankTitle": "展区策展人",
+      "nextLevelXp": 800
     },
     {
       "id": "ingest/nasa-3d.mjs",
@@ -107,25 +126,6 @@
       "claimsCompleted": 1,
       "badges": [
         "万件开拓者"
-      ],
-      "level": 3,
-      "rankTitle": "展区策展人",
-      "nextLevelXp": 800
-    },
-    {
-      "id": "museum-core",
-      "kind": "human",
-      "curationXp": 500,
-      "ingestXp": 0,
-      "totalXp": 500,
-      "archivesCount": 0,
-      "essaysCount": 0,
-      "widgetsCount": 0,
-      "curationsCount": 5,
-      "ingestedItemsCount": 0,
-      "claimsCompleted": 0,
-      "badges": [
-        "专题策展大师"
       ],
       "level": 3,
       "rankTitle": "展区策展人",
