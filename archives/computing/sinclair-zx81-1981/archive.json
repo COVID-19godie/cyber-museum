@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "sinclair-zx81-1981",
+  "branch": "computing",
+  "zone": "personal-computing-retro",
+  "provenanceType": "authoritative",
+  "year": 1981,
+  "yearLabel": "1981–1984（辛克莱研究，苏格兰 Timex 代工）",
+  "title": {
+    "zh": "Sinclair ZX81 个人计算机",
+    "en": "Sinclair ZX81 Personal Computer"
+  },
+  "subtitle": {
+    "zh": "把一台计算机压到一公斤和五十英镑：英国一代人的第一台电脑",
+    "en": "A Computer Shrunk to One Kilogram and Fifty Pounds: Britain's First Home Computer"
+  },
+  "institution": {
+    "name": "Science Museum Group (Science Museum, London)",
+    "accessionNumber": "2015-27",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8063583",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/382/458/large_smg00235428.jpg"
+  },
+  "specs": [
+    {
+      "label": "制造者",
+      "value": "辛克莱研究公司（Sinclair Research Ltd）设计；苏格兰邓迪的 Timex 工厂代工"
+    },
+    {
+      "label": "处理器",
+      "value": "Zilog Z80A，3.25 MHz"
+    },
+    {
+      "label": "内存",
+      "value": "1 KB（可外接 16 KB 扩展包）"
+    },
+    {
+      "label": "固件",
+      "value": "4 KB ROM，内置 Sinclair BASIC；程序以盒式磁带保存"
+    },
+    {
+      "label": "显示",
+      "value": "无显示器，经 RF 调制输出到家用电视机，黑白、32 × 24 字符"
+    },
+    {
+      "label": "售价",
+      "value": "套件 49.95 英镑／成品 69.95 英镑（1981 年）"
+    },
+    {
+      "label": "键盘",
+      "value": "薄膜键盘，一键多义（每个键印四到五个 BASIC 关键字）"
+    },
+    {
+      "label": "本件",
+      "value": "黑色塑料机身，附电源适配器与原装包装盒"
+    }
+  ],
+  "summary": {
+    "zh": "辛克莱用一块 Z80、1KB 内存和一张薄膜键盘，把「拥有一台计算机」的门槛压到 49.95 英镑——不到当时一台彩色电视机的一半。它没有显示器接口、没有声音、内存小到只能跑几百行 BASIC，却让英国上百万个家庭第一次在自己家的电视上看见自己写的程序运行起来。ZX81 不是一台好用的机器，它是一张门票。",
+    "en": "Sinclair squeezed a Z80, 1 KB of RAM and a membrane keyboard into a £49.95 kit — less than half the price of a colour television. No monitor output, no sound, too little memory for more than a few hundred lines of BASIC, yet it let over a million British households watch their own program run on their own TV for the first time. The ZX81 was not a good machine; it was a ticket."
+  },
+  "lineage": {
+    "follows": [
+      "altair-8800b-1977"
+    ],
+    "precedes": [
+      "zx-spectrum-1982"
+    ]
+  },
+  "tags": [
+    "Science Museum Group",
+    "Sinclair",
+    "ZX81",
+    "Home Computer",
+    "Z80",
+    "1981",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

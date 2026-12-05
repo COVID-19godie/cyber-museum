@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "macintosh-128k-1984",
+  "branch": "computing",
+  "zone": "personal-computing-retro",
+  "provenanceType": "authoritative",
+  "year": 1984,
+  "yearLabel": "1984（试产机，曾交一家大型汽车公司试用评估）",
+  "title": {
+    "zh": "Apple Macintosh 128K",
+    "en": "Apple Macintosh 128K"
+  },
+  "subtitle": {
+    "zh": "把图形界面从一万美金降到两千五：这台试产机先去了一家汽车公司",
+    "en": "Taking the GUI from $10,000 to $2,500: This Preproduction Unit Went to a Car Company First"
+  },
+  "institution": {
+    "name": "Science Museum Group (Science Museum, London)",
+    "accessionNumber": "1998-750",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co459306",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/65/991/large_1998_0750_0001__0001_.jpg"
+  },
+  "specs": [
+    {
+      "label": "制造者",
+      "value": "苹果电脑（Apple Computer Inc.），美国，1984 年 1 月 24 日发布"
+    },
+    {
+      "label": "本件性质",
+      "value": "试产机（preproduction），曾提供给一家大型汽车公司做评估试用"
+    },
+    {
+      "label": "处理器",
+      "value": "Motorola 68000，7.83 MHz"
+    },
+    {
+      "label": "内存",
+      "value": "128 KB（不可扩展——这是它最致命的短板）"
+    },
+    {
+      "label": "显示",
+      "value": "9 英寸单色，512 × 342，位图；与主机一体"
+    },
+    {
+      "label": "存储",
+      "value": "3.5 英寸软驱，400 KB（当时少见的硬壳微型软盘）"
+    },
+    {
+      "label": "售价",
+      "value": "2,495 美元（1984 年）；机箱 460 × 320 × 380 mm"
+    },
+    {
+      "label": "交互",
+      "value": "单键鼠标 + 窗口 + 图标 + 菜单栏 + 剪贴板；MacPaint／MacWrite 随附"
+    }
+  ],
+  "summary": {
+    "zh": "Macintosh 做的事不是发明图形界面，而是把它变成一件买得起的消费品：同样的鼠标与窗口，价格只有 Lisa 的四分之一。128KB 内存小到打开两个程序就会耗尽，但它确立了此后四十年个人计算的默认形态——一个屏幕、一个指针、一份所见即所得的文档。这台是试产机，出厂后先去了一家汽车公司接受评估。",
+    "en": "The Macintosh did not invent the graphical interface; it made it a purchaseable consumer object — the same mouse and windows at a quarter of Lisa's price. With 128 KB it ran out of memory after two applications, yet it fixed the default shape of personal computing for the next four decades: one screen, one pointer, one what-you-see-is-what-you-get document. This unit is a preproduction machine, sent to a car company for evaluation before it was ever sold."
+  },
+  "lineage": {
+    "follows": [
+      "apple-lisa-1983",
+      "ibm-pc-5150-1981"
+    ],
+    "precedes": [
+      "next-cube-1988"
+    ]
+  },
+  "tags": [
+    "Science Museum Group",
+    "Apple",
+    "Macintosh",
+    "GUI",
+    "Desktop Metaphor",
+    "1984",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

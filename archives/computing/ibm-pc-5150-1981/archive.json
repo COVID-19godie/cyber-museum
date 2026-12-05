@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "ibm-pc-5150-1981",
+  "branch": "computing",
+  "zone": "personal-computing-retro",
+  "provenanceType": "authoritative",
+  "year": 1981,
+  "yearLabel": "1981 年发布；本件 1983 年于苏格兰格里诺克制造",
+  "title": {
+    "zh": "IBM PC 5150",
+    "en": "IBM Personal Computer 5150"
+  },
+  "subtitle": {
+    "zh": "把规格公开，就丢掉了平台：一台机器如何造出整个兼容机产业",
+    "en": "Publish the Spec, Lose the Platform: How One Machine Created an Entire Clone Industry"
+  },
+  "institution": {
+    "name": "Science Museum Group (Science Museum, London)",
+    "accessionNumber": "1993-1031",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co63961",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/65/587/large_1993_1031_0001__0001_.jpg"
+  },
+  "specs": [
+    {
+      "label": "制造者",
+      "value": "IBM；本件在苏格兰格里诺克（Greenock）工厂制造，1983 年"
+    },
+    {
+      "label": "处理器",
+      "value": "Intel 8088，4.77 MHz（8 位外部总线，16 位内部）"
+    },
+    {
+      "label": "内存",
+      "value": "16–64 KB（本机配置随件档案未著录）"
+    },
+    {
+      "label": "存储",
+      "value": "内置盒式磁带接口；可选 5.25 英寸软驱（本件附十张软盘）"
+    },
+    {
+      "label": "操作系统",
+      "value": "PC-DOS（IBM 版 MS-DOS）"
+    },
+    {
+      "label": "随件",
+      "value": "主机、显示器、键盘、打印机、十张 5.25 英寸软盘、四本说明书"
+    },
+    {
+      "label": "市场纪录",
+      "value": "首年售出约 20 万台（馆藏著录）"
+    }
+  ],
+  "summary": {
+    "zh": "1981 年，世界最大的大型机制造商决定做一台「用现成零件攒出来的」个人计算机：Intel 8088、公开的扩展总线、公开的 BIOS 规格、微软的操作系统。结果它一年卖出二十万台，也让整个行业照着同一张图纸复制——康柏、戴尔、无数兼容机厂由此起家。IBM 赢了市场，却把「IBM 兼容」变成了公共财产：个人计算机的标准从此不再属于任何一家公司。",
+    "en": "In 1981 the world's largest mainframe maker decided to build a personal computer out of off-the-shelf parts: an Intel 8088, a published expansion bus, a published BIOS spec, and Microsoft's operating system. It sold some 200,000 units in its first year — and let the whole industry copy the same blueprint. Compaq, Dell and countless cloners followed. IBM won the market and lost the platform: the PC standard stopped belonging to any single company."
+  },
+  "lineage": {
+    "follows": [
+      "altair-8800b-1977"
+    ],
+    "precedes": [
+      "apple-lisa-1983",
+      "macintosh-128k-1984"
+    ]
+  },
+  "tags": [
+    "Science Museum Group",
+    "IBM",
+    "IBM PC",
+    "5150",
+    "Open Architecture",
+    "MS-DOS",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

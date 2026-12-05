@@ -1,0 +1,95 @@
+{
+  "$schema": "../../schemas/curation.schema.json",
+  "id": "personal-computing-seven-machines",
+  "branch": "computing",
+  "title": {
+    "zh": "属于个人的机器：七台计算机如何把算力交给个人",
+    "en": "Machines That Belonged to Someone: Seven Computers That Handed Computing to Individuals"
+  },
+  "subtitle": {
+    "zh": "从一排拨动开关，到把界面、标准与网络依次交出去",
+    "en": "From a Row of Toggle Switches to Handing Over the Interface, the Standard and the Network"
+  },
+  "coverImage": "https://coimages.sciencemuseumgroup.org.uk/52/105/large_e2013_512_1__0001_.jpg",
+  "leadCurator": "COVID-19godie",
+  "estimatedMinutes": 9,
+  "chapters": [
+    {
+      "era": "1975 – 1977 · 一排开关",
+      "headline": {
+        "zh": "计算机第一次属于个人，但它还没有键盘",
+        "en": "The Computer Belonged to You Before It Had a Keyboard"
+      },
+      "narrative": {
+        "zh": "Altair 8800 用便宜到 400 美元的套件证明：微处理器可以让一台计算机落进普通人的预算。程序靠一排拨动开关逐位敲入，结果靠 LED 读出——它解决的不是「好用」，而是「有没有」。这条分界线之后，才有了「个人计算」这个词。",
+        "en": "A kit under $400 proved a microprocessor could put a computer inside an ordinary budget. Programs went in bit by bit through toggle switches, results came out as LEDs — it solved 'whether one can own it', not 'whether it is usable'. Personal computing begins after this line."
+      },
+      "exhibitIds": [
+        "altair-8800b-1977"
+      ],
+      "highlightId": "altair-8800b-1977"
+    },
+    {
+      "era": "1981 · 两条民主化路线",
+      "headline": {
+        "zh": "一路把价格压到五十英镑，一路把规格公开给全行业",
+        "en": "One Path Cut the Price to £50, the Other Published the Spec"
+      },
+      "narrative": {
+        "zh": "辛克莱用 1KB 内存和薄膜键盘把门槛压到 49.95 英镑，让英国家庭第一次在自己电视上跑自己写的程序；IBM 则用现成芯片、公开总线与买来的操作系统造出 5150，首年卖出二十万台。前者让更多人买得起，后者让更多人造得出。",
+        "en": "Sinclair squeezed the entry price to £49.95 with 1 KB of RAM and a membrane keyboard, putting a running program on British living-room TVs. IBM built the 5150 from off-the-shelf parts, a published bus and a licensed OS, and sold some 200,000 in a year. One made it affordable; the other made it buildable."
+      },
+      "exhibitIds": [
+        "sinclair-zx81-1981",
+        "ibm-pc-5150-1981"
+      ],
+      "highlightId": "ibm-pc-5150-1981"
+    },
+    {
+      "era": "1982 · 颜色与磁带",
+      "headline": {
+        "zh": "当机器便宜到人人可买，内容就成了新的稀缺品",
+        "en": "Once Everyone Could Buy the Machine, Content Became the Scarcity"
+      },
+      "narrative": {
+        "zh": "Spectrum 用 175 英镑带来彩色与声音，也带来「属性冲突」这种古怪限制——每个 8×8 字符格只允许两组颜色，逼出一整代程序员的优化技巧。随之而来的是杂志附赠磁带、卧室程序员与邮购发行，英国软件产业的起点就写在这些磁带上。",
+        "en": "For £175 the Spectrum added colour and sound — along with attribute clash, which allowed only two colours per 8 × 8 cell and forced a generation into extreme optimisation. Magazine cover tapes, bedroom coders and mail-order publishing followed; Britain's software industry starts on these cassettes."
+      },
+      "exhibitIds": [
+        "zx-spectrum-1982"
+      ],
+      "highlightId": "zx-spectrum-1982"
+    },
+    {
+      "era": "1983 – 1984 · 桌面隐喻上货架",
+      "headline": {
+        "zh": "界面革命需要两次定价：一次太贵，一次刚好",
+        "en": "The Interface Needed Two Price Tags: One Too High, One Just Right"
+      },
+      "narrative": {
+        "zh": "Lisa 把窗口、图标、鼠标与「文件夹」做成商品，却在 9,995 美元的价格上撞墙，剩余库存最终被整车掩埋；十个月后，Macintosh 用四分之一的价钱做出同一套界面，并把这台试产机先送进一家汽车公司做评估。从「技术示范」到「消费品」，中间只隔着一个数字。",
+        "en": "Lisa turned windows, icons, a mouse and folders into a product, then died at $9,995 — unsold stock was reportedly buried in a landfill. Ten months later the Macintosh delivered the same interface at a quarter of the price, its preproduction units first sent to a car company for evaluation. Between demonstration and consumer object sat a single number."
+      },
+      "exhibitIds": [
+        "apple-lisa-1983",
+        "macintosh-128k-1984"
+      ],
+      "highlightId": "macintosh-128k-1984"
+    },
+    {
+      "era": "1988 – 1996 · 硬件失败，软件永生",
+      "headline": {
+        "zh": "卖不动的立方体，成了 macOS 的祖先与万维网的第一台服务器",
+        "en": "The Cube Didn't Sell; It Became macOS's Ancestor and the Web's First Server"
+      },
+      "narrative": {
+        "zh": "NeXT 把 68030、DSP、磁光盘与 Unix 桌面装进一英尺见方的镁合金，定价 6,500 美元，硬件只卖出五万台量级。但 NeXTSTEP 在 1996 年被苹果收购后成为 macOS 与 iOS 的内核血脉；而伯纳斯-李在 CERN 的一台同型机上写出 WorldWideWeb——淘汰与传承，从来不是同一件事。",
+        "en": "NeXT packed a 68030, a DSP, magneto-optics and a Unix desktop into a one-foot magnesium cube at $6,500, and sold only tens of thousands. Yet NeXTSTEP, acquired by Apple in 1996, became the lineage of macOS and iOS — and Berners-Lee wrote WorldWideWeb on a machine of this model at CERN. Being dropped by the market and being inherited by engineering are not the same thing."
+      },
+      "exhibitIds": [
+        "next-cube-1988"
+      ],
+      "highlightId": "next-cube-1988"
+    }
+  ]
+}

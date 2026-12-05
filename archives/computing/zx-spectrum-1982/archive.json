@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "zx-spectrum-1982",
+  "branch": "computing",
+  "zone": "personal-computing-retro",
+  "provenanceType": "authoritative",
+  "year": 1982,
+  "yearLabel": "1982–1985（辛克莱研究，48K 型，序列号 148-455954）",
+  "title": {
+    "zh": "Sinclair ZX Spectrum",
+    "en": "Sinclair ZX Spectrum"
+  },
+  "subtitle": {
+    "zh": "一条彩虹条纹与一块橡皮键盘：卧室程序员如何造出英国的软件产业",
+    "en": "A Rainbow Stripe and a Rubber Keyboard: How Bedroom Coders Built a Software Industry"
+  },
+  "institution": {
+    "name": "Science Museum Group (Science Museum, London)",
+    "accessionNumber": "1985-195",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co62580",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/65/538/large_1985_0195_0001__0002_.jpg"
+  },
+  "specs": [
+    {
+      "label": "制造者",
+      "value": "辛克莱研究公司（Sinclair Research Ltd），英国"
+    },
+    {
+      "label": "上市",
+      "value": "1982 年 8 月；16K 版 125 英镑，48K 版 175 英镑"
+    },
+    {
+      "label": "处理器",
+      "value": "Zilog Z80A，3.5 MHz"
+    },
+    {
+      "label": "显示",
+      "value": "256 × 192 像素，8 种颜色，但每个 8 × 8 字符格只能共用两组颜色（著名的「属性冲突」）"
+    },
+    {
+      "label": "存储",
+      "value": "盒式磁带（约 1500 波特）；本件附「Horizon Software Starter Pack」入门磁带"
+    },
+    {
+      "label": "声音",
+      "value": "单声道蜂鸣器，1 位输出"
+    },
+    {
+      "label": "本件",
+      "value": "48K 型，序列号 148-455954，约 1984 年制，含电源"
+    }
+  ],
+  "summary": {
+    "zh": "ZX81 证明英国人可以拥有一台电脑，Spectrum 证明他们可以用它做点别的：写游戏、写音乐、写程序卖钱。它用一块 Z80、48KB 内存和一张橡皮键盘，把彩色图形和声音塞进 175 英镑，并以「属性冲突」这种古怪的显示限制逼出了整整一代程序员的优化技巧。1980 年代英国的软件产业，多数是从这台机器上的一张磁带开始的。",
+    "en": "The ZX81 proved British households could own a computer; the Spectrum proved they could do something with it — write games, write music, sell software. A Z80, 48 KB and a rubber keyboard brought colour graphics and sound in at £175, while its odd display limitation (attribute clash) forced a generation of programmers into extreme optimisation. Britain's 1980s software industry mostly began with a cassette on this machine."
+  },
+  "lineage": {
+    "follows": [
+      "sinclair-zx81-1981"
+    ],
+    "precedes": [
+      "macintosh-128k-1984"
+    ]
+  },
+  "tags": [
+    "Science Museum Group",
+    "Sinclair",
+    "ZX Spectrum",
+    "Home Computer",
+    "Software Industry",
+    "1982",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "apple-lisa-1983",
+  "branch": "computing",
+  "zone": "personal-computing-retro",
+  "provenanceType": "authoritative",
+  "year": 1983,
+  "yearLabel": "1983（苹果电脑，库比蒂诺）",
+  "title": {
+    "zh": "Apple Lisa",
+    "en": "Apple Lisa"
+  },
+  "subtitle": {
+    "zh": "一万美金的桌面：图形界面第一次被摆上货架，也第一次被价格打败",
+    "en": "A Ten-Thousand-Dollar Desktop: the GUI's First Shelf Appearance, and Its First Defeat by Price"
+  },
+  "institution": {
+    "name": "Science Museum Group (Science Museum, London)",
+    "accessionNumber": "1993-1086",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co64008",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/65/592/large_1993_1086_0001__0001_.jpg"
+  },
+  "specs": [
+    {
+      "label": "制造者",
+      "value": "苹果电脑（Apple Computer Inc.），美国加州库比蒂诺，1983 年 1 月发布"
+    },
+    {
+      "label": "处理器",
+      "value": "Motorola 68000，5 MHz"
+    },
+    {
+      "label": "内存",
+      "value": "1 MB（可扩至 2 MB）"
+    },
+    {
+      "label": "存储",
+      "value": "双 5.25 英寸软驱；本件附 ProFile 5 MB 外置硬盘"
+    },
+    {
+      "label": "显示",
+      "value": "12 英寸单色，720 × 364，位图界面"
+    },
+    {
+      "label": "交互",
+      "value": "鼠标 + 下拉菜单 + 窗口 + 图标；文件以「文件夹」形式呈现"
+    },
+    {
+      "label": "售价",
+      "value": "约 9,995 美元（1983 年）"
+    },
+    {
+      "label": "机箱",
+      "value": "470 × 480 × 400 mm，主机与显示器一体"
+    }
+  ],
+  "summary": {
+    "zh": "苹果把施乐帕洛阿尔托研究中心的实验性想法做成了一件商品：窗口、图标、鼠标、下拉菜单，以及把文件放进「文件夹」的桌面隐喻。技术上它领先业界五年，商业上它失败了——一万美金的价格刚好卡在「公司买得起」与「个人买不起」之间。1990 年，苹果把卖不掉的 Lisa 库存整车埋进了犹他州的垃圾场。界面革命的第一件商品，成了一堆废铁。",
+    "en": "Apple turned Xerox PARC's experimental ideas into a product: windows, icons, a mouse, pull-down menus, and the desktop metaphor that put documents into folders. Technically five years ahead, it failed commercially — at roughly $10,000 it sat exactly between what a company could afford and what an individual could not. In 1990 unsold Lisas were reportedly buried in a Utah landfill. The GUI's first product ended as scrap."
+  },
+  "lineage": {
+    "follows": [
+      "ibm-pc-5150-1981"
+    ],
+    "precedes": [
+      "macintosh-128k-1984"
+    ]
+  },
+  "tags": [
+    "Science Museum Group",
+    "Apple",
+    "Lisa",
+    "GUI",
+    "Xerox PARC",
+    "1983",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}
