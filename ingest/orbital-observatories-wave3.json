@@ -1,46 +1,5 @@
 [
   {
-    "id": "smg-co8590786",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1880,
-    "yearLabel": "1880",
-    "title": {
-      "zh": "哈勃空间望远镜",
-      "en": "Hubble Space Telescope tie"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2022-1192",
-    "mediaLayer": "external-dossier",
-    "image": null,
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8590786/hubble-space-telescope-tie",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "该展品为Hubble Space Telescope tie（约1880年制造），属于天文学与空间观测技术的重要科...",
-    "tags": [
-      "空间望远镜",
-      "轨道天文台",
-      "天文学",
-      "航天"
-    ],
-    "_routing": {
-      "confidence": "high",
-      "score": 3,
-      "matched": [
-        "hubble",
-        "telescope",
-        "望远镜"
-      ]
-    }
-  },
-  {
     "id": "smg-co9028717",
     "branch": "aerospace",
     "zone": "orbital-observatories",
@@ -142,43 +101,6 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8729415/solar-cells-in-lucite",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "该展品为Solar cells in lucite（约1990年制造），属于天文学与空间观测技术的重要科学仪器或观...",
-    "tags": [
-      "空间望远镜",
-      "轨道天文台",
-      "天文学",
-      "航天"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
-    "id": "smg-co537116",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 2000,
-    "yearLabel": "2000",
-    "title": {
-      "zh": "Stamp sheetlet",
-      "en": "Stamp sheetlet"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2000-1535",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/669/399/large_thumbnail_smg00001911.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co537116/stamp-sheetlet",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "该展品为Stamp sheetlet（约2000年制造），属于天文学与空间观测技术的重要科学仪器或观测设备。",
     "tags": [
       "空间望远镜",
       "轨道天文台",
@@ -415,43 +337,6 @@
       "轨道天文台",
       "航天器",
       "天文学"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
-    "id": "smg-co537114",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 2000,
-    "yearLabel": "2000",
-    "title": {
-      "zh": "Stamp sheetlet",
-      "en": "Stamp sheetlet"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2000-1533",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/669/403/large_thumbnail_smg00001915.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co537114/stamp-sheetlet",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "该展品为Stamp sheetlet（约2000年制造），属于天文学与空间观测技术的重要科学仪器或观测设备。",
-    "tags": [
-      "空间望远镜",
-      "轨道天文台",
-      "天文学",
-      "航天"
     ],
     "_routing": {
       "confidence": "low",

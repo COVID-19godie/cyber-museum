@@ -28,8 +28,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Goodeniaceae",
-      "Batch-Ingest"
+      "Goodeniaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -69,8 +68,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Lamiaceae",
-      "Batch-Ingest"
+      "Lamiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -110,8 +108,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Gentianaceae",
-      "Batch-Ingest"
+      "Gentianaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -152,8 +149,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Amaryllidaceae",
-      "Batch-Ingest"
+      "Amaryllidaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -193,8 +189,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Athyriaceae",
-      "Batch-Ingest"
+      "Athyriaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -234,8 +229,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Fabaceae",
-      "Batch-Ingest"
+      "Fabaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -275,8 +269,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Malvaceae",
-      "Batch-Ingest"
+      "Malvaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -316,8 +309,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -357,8 +349,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Sapindaceae",
-      "Batch-Ingest"
+      "Sapindaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -398,8 +389,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Rubiaceae",
-      "Batch-Ingest"
+      "Rubiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -439,8 +429,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Combretaceae",
-      "Batch-Ingest"
+      "Combretaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -480,8 +469,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cupressaceae",
-      "Batch-Ingest"
+      "Cupressaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -521,8 +509,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Hypericaceae",
-      "Batch-Ingest"
+      "Hypericaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -562,8 +549,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -603,8 +589,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Solanaceae",
-      "Batch-Ingest"
+      "Solanaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -644,8 +629,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -685,8 +669,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Euphorbiaceae",
-      "Batch-Ingest"
+      "Euphorbiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -726,8 +709,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Rosaceae",
-      "Batch-Ingest"
+      "Rosaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -767,8 +749,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Bignoniaceae",
-      "Batch-Ingest"
+      "Bignoniaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -808,8 +789,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Capparaceae",
-      "Batch-Ingest"
+      "Capparaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -849,8 +829,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pteridaceae",
-      "Batch-Ingest"
+      "Pteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -890,8 +869,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Malvaceae",
-      "Batch-Ingest"
+      "Malvaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -931,8 +909,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Lindsaeaceae",
-      "Batch-Ingest"
+      "Lindsaeaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -972,8 +949,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1013,8 +989,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Verbenaceae",
-      "Batch-Ingest"
+      "Verbenaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1054,8 +1029,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Hypoxidaceae",
-      "Batch-Ingest"
+      "Hypoxidaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1095,8 +1069,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Orchidaceae",
-      "Batch-Ingest"
+      "Orchidaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1136,8 +1109,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1177,8 +1149,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Arecaceae",
-      "Batch-Ingest"
+      "Arecaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1218,8 +1189,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pentaphylacaceae",
-      "Batch-Ingest"
+      "Pentaphylacaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1259,8 +1229,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1300,8 +1269,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Apocynaceae",
-      "Batch-Ingest"
+      "Apocynaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1341,8 +1309,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cupressaceae",
-      "Batch-Ingest"
+      "Cupressaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1382,8 +1349,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Fabaceae",
-      "Batch-Ingest"
+      "Fabaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1423,8 +1389,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Apocynaceae",
-      "Batch-Ingest"
+      "Apocynaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -1465,8 +1430,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Gesneriaceae",
-      "Batch-Ingest"
+      "Gesneriaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -1507,8 +1471,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Arecaceae",
-      "Batch-Ingest"
+      "Arecaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1548,8 +1511,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Orobanchaceae",
-      "Batch-Ingest"
+      "Orobanchaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1589,8 +1551,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Thesiaceae",
-      "Batch-Ingest"
+      "Thesiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1630,8 +1591,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Calceolariaceae",
-      "Batch-Ingest"
+      "Calceolariaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1671,8 +1631,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Fabaceae",
-      "Batch-Ingest"
+      "Fabaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1712,8 +1671,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cupressaceae",
-      "Batch-Ingest"
+      "Cupressaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1753,8 +1711,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Ebenaceae",
-      "Batch-Ingest"
+      "Ebenaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1794,8 +1751,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Rubiaceae",
-      "Batch-Ingest"
+      "Rubiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1835,8 +1791,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Caprifoliaceae",
-      "Batch-Ingest"
+      "Caprifoliaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1876,8 +1831,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Hymenophyllaceae",
-      "Batch-Ingest"
+      "Hymenophyllaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1917,8 +1871,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Arecaceae",
-      "Batch-Ingest"
+      "Arecaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1958,8 +1911,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Ranunculaceae",
-      "Batch-Ingest"
+      "Ranunculaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1999,8 +1951,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Acanthaceae",
-      "Batch-Ingest"
+      "Acanthaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2040,8 +1991,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Begoniaceae",
-      "Batch-Ingest"
+      "Begoniaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2081,8 +2031,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Loranthaceae",
-      "Batch-Ingest"
+      "Loranthaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -2123,8 +2072,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Gesneriaceae",
-      "Batch-Ingest"
+      "Gesneriaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2164,8 +2112,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Daltoniaceae",
-      "Batch-Ingest"
+      "Daltoniaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2205,8 +2152,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2246,8 +2192,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Hernandiaceae",
-      "Batch-Ingest"
+      "Hernandiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2287,8 +2232,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Araceae",
-      "Batch-Ingest"
+      "Araceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -2329,8 +2273,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Plantaginaceae",
-      "Batch-Ingest"
+      "Plantaginaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2370,8 +2313,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Zingiberaceae",
-      "Batch-Ingest"
+      "Zingiberaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2411,8 +2353,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Achariaceae",
-      "Batch-Ingest"
+      "Achariaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2452,8 +2393,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2493,8 +2433,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Amaryllidaceae",
-      "Batch-Ingest"
+      "Amaryllidaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2534,8 +2473,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2575,8 +2513,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Thymelaeaceae",
-      "Batch-Ingest"
+      "Thymelaeaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2616,8 +2553,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Juncaceae",
-      "Batch-Ingest"
+      "Juncaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -2658,8 +2594,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2699,8 +2634,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Fabaceae",
-      "Batch-Ingest"
+      "Fabaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2740,8 +2674,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Euphorbiaceae",
-      "Batch-Ingest"
+      "Euphorbiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2781,8 +2714,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Apocynaceae",
-      "Batch-Ingest"
+      "Apocynaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2822,8 +2754,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pittosporaceae",
-      "Batch-Ingest"
+      "Pittosporaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2863,8 +2794,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Apocynaceae",
-      "Batch-Ingest"
+      "Apocynaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -2905,8 +2835,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Anacardiaceae",
-      "Batch-Ingest"
+      "Anacardiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2946,8 +2875,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Primulaceae",
-      "Batch-Ingest"
+      "Primulaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2987,8 +2915,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Myrtaceae",
-      "Batch-Ingest"
+      "Myrtaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3028,8 +2955,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3069,8 +2995,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Rubiaceae",
-      "Batch-Ingest"
+      "Rubiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3110,8 +3035,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3151,8 +3075,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3192,8 +3115,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Arecaceae",
-      "Batch-Ingest"
+      "Arecaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3233,8 +3155,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Dicranellaceae",
-      "Batch-Ingest"
+      "Dicranellaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3274,8 +3195,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Ranunculaceae",
-      "Batch-Ingest"
+      "Ranunculaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3315,8 +3235,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Phyllanthaceae",
-      "Batch-Ingest"
+      "Phyllanthaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3356,8 +3275,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Amaryllidaceae",
-      "Batch-Ingest"
+      "Amaryllidaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -3398,8 +3316,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Apiaceae",
-      "Batch-Ingest"
+      "Apiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3439,8 +3356,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Apiaceae",
-      "Batch-Ingest"
+      "Apiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3480,8 +3396,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pteridaceae",
-      "Batch-Ingest"
+      "Pteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3521,8 +3436,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pittosporaceae",
-      "Batch-Ingest"
+      "Pittosporaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3562,8 +3476,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Moraceae",
-      "Batch-Ingest"
+      "Moraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3603,8 +3516,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pittosporaceae",
-      "Batch-Ingest"
+      "Pittosporaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3644,8 +3556,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Orchidaceae",
-      "Batch-Ingest"
+      "Orchidaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3685,8 +3596,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Juncaginaceae",
-      "Batch-Ingest"
+      "Juncaginaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -3727,8 +3637,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Melastomataceae",
-      "Batch-Ingest"
+      "Melastomataceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3768,8 +3677,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Geraniaceae",
-      "Batch-Ingest"
+      "Geraniaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3809,8 +3717,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Loranthaceae",
-      "Batch-Ingest"
+      "Loranthaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3850,8 +3757,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Apocynaceae",
-      "Batch-Ingest"
+      "Apocynaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3891,8 +3797,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3932,8 +3837,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Coccomyxaceae",
-      "Batch-Ingest"
+      "Coccomyxaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3973,8 +3877,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cunoniaceae",
-      "Batch-Ingest"
+      "Cunoniaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -4015,8 +3918,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Arecaceae",
-      "Batch-Ingest"
+      "Arecaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4056,8 +3958,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Nothofagaceae",
-      "Batch-Ingest"
+      "Nothofagaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4097,8 +3998,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Polygonaceae",
-      "Batch-Ingest"
+      "Polygonaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4138,8 +4038,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cyperaceae",
-      "Batch-Ingest"
+      "Cyperaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4179,8 +4078,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Capparaceae",
-      "Batch-Ingest"
+      "Capparaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4220,8 +4118,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Polypodiaceae",
-      "Batch-Ingest"
+      "Polypodiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4261,8 +4158,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Orchidaceae",
-      "Batch-Ingest"
+      "Orchidaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -4303,8 +4199,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Malvaceae",
-      "Batch-Ingest"
+      "Malvaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4344,8 +4239,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Primulaceae",
-      "Batch-Ingest"
+      "Primulaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4385,8 +4279,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Fabaceae",
-      "Batch-Ingest"
+      "Fabaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4426,8 +4319,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Polemoniaceae",
-      "Batch-Ingest"
+      "Polemoniaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4467,8 +4359,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Amaranthaceae",
-      "Batch-Ingest"
+      "Amaranthaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4508,8 +4399,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4549,8 +4439,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Orchidaceae",
-      "Batch-Ingest"
+      "Orchidaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4590,8 +4479,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Brassicaceae",
-      "Batch-Ingest"
+      "Brassicaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -4632,8 +4520,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Fabaceae",
-      "Batch-Ingest"
+      "Fabaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4673,8 +4560,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Podostemaceae",
-      "Batch-Ingest"
+      "Podostemaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4714,8 +4600,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Dioncophyllaceae",
-      "Batch-Ingest"
+      "Dioncophyllaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4755,8 +4640,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4796,8 +4680,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4837,8 +4720,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Blechnaceae",
-      "Batch-Ingest"
+      "Blechnaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4878,8 +4760,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cyperaceae",
-      "Batch-Ingest"
+      "Cyperaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4919,8 +4800,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cyperaceae",
-      "Batch-Ingest"
+      "Cyperaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4960,8 +4840,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cyperaceae",
-      "Batch-Ingest"
+      "Cyperaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5001,8 +4880,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Dryopteridaceae",
-      "Batch-Ingest"
+      "Dryopteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5042,8 +4920,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cactaceae",
-      "Batch-Ingest"
+      "Cactaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5083,8 +4960,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5124,8 +5000,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Eriocaulaceae",
-      "Batch-Ingest"
+      "Eriocaulaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5165,8 +5040,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Rutaceae",
-      "Batch-Ingest"
+      "Rutaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5206,8 +5080,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5247,8 +5120,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Gentianaceae",
-      "Batch-Ingest"
+      "Gentianaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5288,8 +5160,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Caprifoliaceae",
-      "Batch-Ingest"
+      "Caprifoliaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5329,8 +5200,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5370,8 +5240,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5411,8 +5280,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Oleaceae",
-      "Batch-Ingest"
+      "Oleaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5452,8 +5320,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cyatheaceae",
-      "Batch-Ingest"
+      "Cyatheaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5493,8 +5360,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Piperaceae",
-      "Batch-Ingest"
+      "Piperaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -5535,8 +5401,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Burmanniaceae",
-      "Batch-Ingest"
+      "Burmanniaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5576,8 +5441,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Lithophyllaceae",
-      "Batch-Ingest"
+      "Lithophyllaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5617,8 +5481,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Melastomataceae",
-      "Batch-Ingest"
+      "Melastomataceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5658,8 +5521,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Geraniaceae",
-      "Batch-Ingest"
+      "Geraniaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5699,8 +5561,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Fabaceae",
-      "Batch-Ingest"
+      "Fabaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5740,8 +5601,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Dichapetalaceae",
-      "Batch-Ingest"
+      "Dichapetalaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5781,8 +5641,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Gesneriaceae",
-      "Batch-Ingest"
+      "Gesneriaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5822,8 +5681,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Malvaceae",
-      "Batch-Ingest"
+      "Malvaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -5864,8 +5722,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Orchidaceae",
-      "Batch-Ingest"
+      "Orchidaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5905,8 +5762,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5946,8 +5802,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Primulaceae",
-      "Batch-Ingest"
+      "Primulaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -5988,8 +5843,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Primulaceae",
-      "Batch-Ingest"
+      "Primulaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6029,8 +5883,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Amaryllidaceae",
-      "Batch-Ingest"
+      "Amaryllidaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -6071,8 +5924,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6112,8 +5964,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Polemoniaceae",
-      "Batch-Ingest"
+      "Polemoniaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6153,8 +6004,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Verbenaceae",
-      "Batch-Ingest"
+      "Verbenaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6194,8 +6044,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Scrophulariaceae",
-      "Batch-Ingest"
+      "Scrophulariaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6235,8 +6084,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Annonaceae",
-      "Batch-Ingest"
+      "Annonaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6276,8 +6124,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6317,8 +6164,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Convolvulaceae",
-      "Batch-Ingest"
+      "Convolvulaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6358,8 +6204,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Fabaceae",
-      "Batch-Ingest"
+      "Fabaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6399,8 +6244,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Fabaceae",
-      "Batch-Ingest"
+      "Fabaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6440,8 +6284,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Lamiaceae",
-      "Batch-Ingest"
+      "Lamiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6481,8 +6324,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Frankeniaceae",
-      "Batch-Ingest"
+      "Frankeniaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6522,8 +6364,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6563,8 +6404,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Iridaceae",
-      "Batch-Ingest"
+      "Iridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6604,8 +6444,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cactaceae",
-      "Batch-Ingest"
+      "Cactaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6645,8 +6484,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Proteaceae",
-      "Batch-Ingest"
+      "Proteaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -6687,8 +6525,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Hymenophyllaceae",
-      "Batch-Ingest"
+      "Hymenophyllaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6728,8 +6565,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Euphorbiaceae",
-      "Batch-Ingest"
+      "Euphorbiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6769,8 +6605,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Gnetaceae",
-      "Batch-Ingest"
+      "Gnetaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -6811,8 +6646,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6852,8 +6686,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Dirachmaceae",
-      "Batch-Ingest"
+      "Dirachmaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6893,8 +6726,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Acanthaceae",
-      "Batch-Ingest"
+      "Acanthaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6934,8 +6766,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Berberidaceae",
-      "Batch-Ingest"
+      "Berberidaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6975,8 +6806,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Malvaceae",
-      "Batch-Ingest"
+      "Malvaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7016,8 +6846,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Connaraceae",
-      "Batch-Ingest"
+      "Connaraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7057,8 +6886,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Gesneriaceae",
-      "Batch-Ingest"
+      "Gesneriaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7098,8 +6926,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Sapindaceae",
-      "Batch-Ingest"
+      "Sapindaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7139,8 +6966,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Fabaceae",
-      "Batch-Ingest"
+      "Fabaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7180,8 +7006,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Annonaceae",
-      "Batch-Ingest"
+      "Annonaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7221,8 +7046,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Lauraceae",
-      "Batch-Ingest"
+      "Lauraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7262,8 +7086,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Zygophyllaceae",
-      "Batch-Ingest"
+      "Zygophyllaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7303,8 +7126,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Euphorbiaceae",
-      "Batch-Ingest"
+      "Euphorbiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7344,8 +7166,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Eriocaulaceae",
-      "Batch-Ingest"
+      "Eriocaulaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -7386,8 +7207,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7427,8 +7247,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Malvaceae",
-      "Batch-Ingest"
+      "Malvaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7468,8 +7287,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pittosporaceae",
-      "Batch-Ingest"
+      "Pittosporaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7509,8 +7327,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Rubiaceae",
-      "Batch-Ingest"
+      "Rubiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7550,8 +7367,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Colchicaceae",
-      "Batch-Ingest"
+      "Colchicaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7591,8 +7407,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Lamiaceae",
-      "Batch-Ingest"
+      "Lamiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7632,8 +7447,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Piperaceae",
-      "Batch-Ingest"
+      "Piperaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7673,8 +7487,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Rubiaceae",
-      "Batch-Ingest"
+      "Rubiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7714,8 +7527,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Lamiaceae",
-      "Batch-Ingest"
+      "Lamiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7755,8 +7567,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Costaceae",
-      "Batch-Ingest"
+      "Costaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7796,8 +7607,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Dipteridaceae",
-      "Batch-Ingest"
+      "Dipteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7837,8 +7647,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Hypericaceae",
-      "Batch-Ingest"
+      "Hypericaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7878,8 +7687,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Meliaceae",
-      "Batch-Ingest"
+      "Meliaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7919,8 +7727,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Brassicaceae",
-      "Batch-Ingest"
+      "Brassicaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7960,8 +7767,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Moraceae",
-      "Batch-Ingest"
+      "Moraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8001,8 +7807,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Apiaceae",
-      "Batch-Ingest"
+      "Apiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8042,8 +7847,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Lycopodiaceae",
-      "Batch-Ingest"
+      "Lycopodiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8083,8 +7887,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Calceolariaceae",
-      "Batch-Ingest"
+      "Calceolariaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8124,8 +7927,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Nyctaginaceae",
-      "Batch-Ingest"
+      "Nyctaginaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8165,8 +7967,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Juncaceae",
-      "Batch-Ingest"
+      "Juncaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8206,8 +8007,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Fabaceae",
-      "Batch-Ingest"
+      "Fabaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8247,8 +8047,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Iridaceae",
-      "Batch-Ingest"
+      "Iridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8288,8 +8087,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Sapindaceae",
-      "Batch-Ingest"
+      "Sapindaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8329,8 +8127,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Apiaceae",
-      "Batch-Ingest"
+      "Apiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8370,8 +8167,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cupressaceae",
-      "Batch-Ingest"
+      "Cupressaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8411,8 +8207,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cupressaceae",
-      "Batch-Ingest"
+      "Cupressaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8452,8 +8247,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Sapindaceae",
-      "Batch-Ingest"
+      "Sapindaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8493,8 +8287,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cyperaceae",
-      "Batch-Ingest"
+      "Cyperaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8534,8 +8327,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Euphorbiaceae",
-      "Batch-Ingest"
+      "Euphorbiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8575,8 +8367,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Berberidaceae",
-      "Batch-Ingest"
+      "Berberidaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8616,8 +8407,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Celastraceae",
-      "Batch-Ingest"
+      "Celastraceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -8658,8 +8448,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Brassicaceae",
-      "Batch-Ingest"
+      "Brassicaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8699,8 +8488,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asparagaceae",
-      "Batch-Ingest"
+      "Asparagaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8740,8 +8528,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Brassicaceae",
-      "Batch-Ingest"
+      "Brassicaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -8782,8 +8569,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8823,8 +8609,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Thelypteridaceae",
-      "Batch-Ingest"
+      "Thelypteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8864,8 +8649,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Apiaceae",
-      "Batch-Ingest"
+      "Apiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8905,8 +8689,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8946,8 +8729,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Caryophyllaceae",
-      "Batch-Ingest"
+      "Caryophyllaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8987,8 +8769,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cyperaceae",
-      "Batch-Ingest"
+      "Cyperaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9028,8 +8809,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9069,8 +8849,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Fabaceae",
-      "Batch-Ingest"
+      "Fabaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9110,8 +8889,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9151,8 +8929,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9192,8 +8969,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Arecaceae",
-      "Batch-Ingest"
+      "Arecaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9233,8 +9009,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Verbenaceae",
-      "Batch-Ingest"
+      "Verbenaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -9275,8 +9050,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pottiaceae",
-      "Batch-Ingest"
+      "Pottiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9316,8 +9090,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cyperaceae",
-      "Batch-Ingest"
+      "Cyperaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9357,8 +9130,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Malvaceae",
-      "Batch-Ingest"
+      "Malvaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9398,8 +9170,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Euphorbiaceae",
-      "Batch-Ingest"
+      "Euphorbiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9439,8 +9210,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cyperaceae",
-      "Batch-Ingest"
+      "Cyperaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -9481,8 +9251,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Acanthaceae",
-      "Batch-Ingest"
+      "Acanthaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9522,8 +9291,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Acanthaceae",
-      "Batch-Ingest"
+      "Acanthaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9563,8 +9331,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Orchidaceae",
-      "Batch-Ingest"
+      "Orchidaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9604,8 +9371,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Rubiaceae",
-      "Batch-Ingest"
+      "Rubiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9645,8 +9411,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Lamiaceae",
-      "Batch-Ingest"
+      "Lamiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9686,8 +9451,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Ranunculaceae",
-      "Batch-Ingest"
+      "Ranunculaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9727,8 +9491,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cyperaceae",
-      "Batch-Ingest"
+      "Cyperaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9768,8 +9531,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9809,8 +9571,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Piperaceae",
-      "Batch-Ingest"
+      "Piperaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9850,8 +9611,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9891,8 +9651,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Quillajaceae",
-      "Batch-Ingest"
+      "Quillajaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9932,8 +9691,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Eriocaulaceae",
-      "Batch-Ingest"
+      "Eriocaulaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9973,8 +9731,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10014,8 +9771,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Orchidaceae",
-      "Batch-Ingest"
+      "Orchidaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10055,8 +9811,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Combretaceae",
-      "Batch-Ingest"
+      "Combretaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10096,8 +9851,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cardiopteridaceae",
-      "Batch-Ingest"
+      "Cardiopteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10137,8 +9891,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pinaceae",
-      "Batch-Ingest"
+      "Pinaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10178,8 +9931,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Rubiaceae",
-      "Batch-Ingest"
+      "Rubiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10219,8 +9971,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Acanthaceae",
-      "Batch-Ingest"
+      "Acanthaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10260,8 +10011,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Melastomataceae",
-      "Batch-Ingest"
+      "Melastomataceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10301,8 +10051,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Hypericaceae",
-      "Batch-Ingest"
+      "Hypericaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10342,8 +10091,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10383,8 +10131,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Araliaceae",
-      "Batch-Ingest"
+      "Araliaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10424,8 +10171,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Selaginellaceae",
-      "Batch-Ingest"
+      "Selaginellaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10465,8 +10211,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cyclanthaceae",
-      "Batch-Ingest"
+      "Cyclanthaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10506,8 +10251,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10547,8 +10291,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Aspleniaceae",
-      "Batch-Ingest"
+      "Aspleniaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10588,8 +10331,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Metteniusaceae",
-      "Batch-Ingest"
+      "Metteniusaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10629,8 +10371,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Melastomataceae",
-      "Batch-Ingest"
+      "Melastomataceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10670,8 +10411,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Passifloraceae",
-      "Batch-Ingest"
+      "Passifloraceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -10712,8 +10452,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Dennstaedtiaceae",
-      "Batch-Ingest"
+      "Dennstaedtiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10753,8 +10492,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cleomaceae",
-      "Batch-Ingest"
+      "Cleomaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10794,8 +10532,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pteridaceae",
-      "Batch-Ingest"
+      "Pteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10835,8 +10572,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10876,8 +10612,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Onagraceae",
-      "Batch-Ingest"
+      "Onagraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10917,8 +10652,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Onagraceae",
-      "Batch-Ingest"
+      "Onagraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10958,8 +10692,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Acanthaceae",
-      "Batch-Ingest"
+      "Acanthaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10999,8 +10732,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Gesneriaceae",
-      "Batch-Ingest"
+      "Gesneriaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11040,8 +10772,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Burseraceae",
-      "Batch-Ingest"
+      "Burseraceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -11082,8 +10813,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11123,8 +10853,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Rubiaceae",
-      "Batch-Ingest"
+      "Rubiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11164,8 +10893,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Hymenophyllaceae",
-      "Batch-Ingest"
+      "Hymenophyllaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11205,8 +10933,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Gesneriaceae",
-      "Batch-Ingest"
+      "Gesneriaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11246,8 +10973,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pteridaceae",
-      "Batch-Ingest"
+      "Pteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11287,8 +11013,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Rosaceae",
-      "Batch-Ingest"
+      "Rosaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11328,8 +11053,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pteridaceae",
-      "Batch-Ingest"
+      "Pteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11369,8 +11093,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Passifloraceae",
-      "Batch-Ingest"
+      "Passifloraceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -11411,8 +11134,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pteridaceae",
-      "Batch-Ingest"
+      "Pteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11452,8 +11174,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Coccomyxaceae",
-      "Batch-Ingest"
+      "Coccomyxaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11493,8 +11214,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Piperaceae",
-      "Batch-Ingest"
+      "Piperaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11534,8 +11254,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Apiaceae",
-      "Batch-Ingest"
+      "Apiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11575,8 +11294,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Polypodiaceae",
-      "Batch-Ingest"
+      "Polypodiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11616,8 +11334,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cucurbitaceae",
-      "Batch-Ingest"
+      "Cucurbitaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11657,8 +11374,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pteridaceae",
-      "Batch-Ingest"
+      "Pteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11698,8 +11414,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Polypodiaceae",
-      "Batch-Ingest"
+      "Polypodiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11739,8 +11454,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Solanaceae",
-      "Batch-Ingest"
+      "Solanaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11780,8 +11494,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Blechnaceae",
-      "Batch-Ingest"
+      "Blechnaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11821,8 +11534,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Ericaceae",
-      "Batch-Ingest"
+      "Ericaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11862,8 +11574,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cleomaceae",
-      "Batch-Ingest"
+      "Cleomaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11903,8 +11614,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Convolvulaceae",
-      "Batch-Ingest"
+      "Convolvulaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11944,8 +11654,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Plumbaginaceae",
-      "Batch-Ingest"
+      "Plumbaginaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11985,8 +11694,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Euphorbiaceae",
-      "Batch-Ingest"
+      "Euphorbiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12026,8 +11734,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Salviniaceae",
-      "Batch-Ingest"
+      "Salviniaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12067,8 +11774,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Polypodiaceae",
-      "Batch-Ingest"
+      "Polypodiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12108,8 +11814,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Amaranthaceae",
-      "Batch-Ingest"
+      "Amaranthaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12149,8 +11854,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Blechnaceae",
-      "Batch-Ingest"
+      "Blechnaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12190,8 +11894,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Bryaceae",
-      "Batch-Ingest"
+      "Bryaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12231,8 +11934,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Dryopteridaceae",
-      "Batch-Ingest"
+      "Dryopteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12272,8 +11974,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pinaceae",
-      "Batch-Ingest"
+      "Pinaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12313,8 +12014,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Lamiaceae",
-      "Batch-Ingest"
+      "Lamiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12354,8 +12054,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Euphorbiaceae",
-      "Batch-Ingest"
+      "Euphorbiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12395,8 +12094,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Fabaceae",
-      "Batch-Ingest"
+      "Fabaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12436,8 +12134,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cyatheaceae",
-      "Batch-Ingest"
+      "Cyatheaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12477,8 +12174,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Boraginaceae",
-      "Batch-Ingest"
+      "Boraginaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12518,8 +12214,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Amaranthaceae",
-      "Batch-Ingest"
+      "Amaranthaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12559,8 +12254,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Moraceae",
-      "Batch-Ingest"
+      "Moraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12600,8 +12294,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Dryopteridaceae",
-      "Batch-Ingest"
+      "Dryopteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12641,8 +12334,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12682,8 +12374,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Orchidaceae",
-      "Batch-Ingest"
+      "Orchidaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12723,8 +12414,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Fabaceae",
-      "Batch-Ingest"
+      "Fabaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12764,8 +12454,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Euphorbiaceae",
-      "Batch-Ingest"
+      "Euphorbiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12805,8 +12494,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Fabaceae",
-      "Batch-Ingest"
+      "Fabaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12846,8 +12534,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Dryopteridaceae",
-      "Batch-Ingest"
+      "Dryopteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12887,8 +12574,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12928,8 +12614,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Polypodiaceae",
-      "Batch-Ingest"
+      "Polypodiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12969,8 +12654,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Hymenophyllaceae",
-      "Batch-Ingest"
+      "Hymenophyllaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13010,8 +12694,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Lycopodiaceae",
-      "Batch-Ingest"
+      "Lycopodiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13051,8 +12734,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Dryopteridaceae",
-      "Batch-Ingest"
+      "Dryopteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13092,8 +12774,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Polypodiaceae",
-      "Batch-Ingest"
+      "Polypodiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13133,8 +12814,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Rubiaceae",
-      "Batch-Ingest"
+      "Rubiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13174,8 +12854,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Rosaceae",
-      "Batch-Ingest"
+      "Rosaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13215,8 +12894,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pinaceae",
-      "Batch-Ingest"
+      "Pinaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13256,8 +12934,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Onagraceae",
-      "Batch-Ingest"
+      "Onagraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13297,8 +12974,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Begoniaceae",
-      "Batch-Ingest"
+      "Begoniaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13338,8 +13014,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Hymenophyllaceae",
-      "Batch-Ingest"
+      "Hymenophyllaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13379,8 +13054,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13419,8 +13093,7 @@
     "tags": [
       "GBIF",
       "Herbarium",
-      "Botany",
-      "Batch-Ingest"
+      "Botany"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13460,8 +13133,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Begoniaceae",
-      "Batch-Ingest"
+      "Begoniaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13501,8 +13173,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pteridaceae",
-      "Batch-Ingest"
+      "Pteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13542,8 +13213,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13583,8 +13253,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Polypodiaceae",
-      "Batch-Ingest"
+      "Polypodiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13624,8 +13293,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Amblystegiaceae",
-      "Batch-Ingest"
+      "Amblystegiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13665,8 +13333,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Sapindaceae",
-      "Batch-Ingest"
+      "Sapindaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13706,8 +13373,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pteridaceae",
-      "Batch-Ingest"
+      "Pteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13747,8 +13413,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Aspleniaceae",
-      "Batch-Ingest"
+      "Aspleniaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13788,8 +13453,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pottiaceae",
-      "Batch-Ingest"
+      "Pottiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13829,8 +13493,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13870,8 +13533,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Daltoniaceae",
-      "Batch-Ingest"
+      "Daltoniaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13911,8 +13573,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Aspleniaceae",
-      "Batch-Ingest"
+      "Aspleniaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13952,8 +13613,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Gesneriaceae",
-      "Batch-Ingest"
+      "Gesneriaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -13993,8 +13653,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Arecaceae",
-      "Batch-Ingest"
+      "Arecaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14034,8 +13693,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Arecaceae",
-      "Batch-Ingest"
+      "Arecaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14075,8 +13733,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Gesneriaceae",
-      "Batch-Ingest"
+      "Gesneriaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14116,8 +13773,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pteridaceae",
-      "Batch-Ingest"
+      "Pteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14157,8 +13813,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Moraceae",
-      "Batch-Ingest"
+      "Moraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14198,8 +13853,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Fabaceae",
-      "Batch-Ingest"
+      "Fabaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14239,8 +13893,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Dryopteridaceae",
-      "Batch-Ingest"
+      "Dryopteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14280,8 +13933,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Polypodiaceae",
-      "Batch-Ingest"
+      "Polypodiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14321,8 +13973,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Lycopodiaceae",
-      "Batch-Ingest"
+      "Lycopodiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14362,8 +14013,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Dioscoreaceae",
-      "Batch-Ingest"
+      "Dioscoreaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14403,8 +14053,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Berberidaceae",
-      "Batch-Ingest"
+      "Berberidaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14444,8 +14093,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pinaceae",
-      "Batch-Ingest"
+      "Pinaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14485,8 +14133,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Sapindaceae",
-      "Batch-Ingest"
+      "Sapindaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14526,8 +14173,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cyatheaceae",
-      "Batch-Ingest"
+      "Cyatheaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14567,8 +14213,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Gesneriaceae",
-      "Batch-Ingest"
+      "Gesneriaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14608,8 +14253,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cyperaceae",
-      "Batch-Ingest"
+      "Cyperaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14649,8 +14293,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Fabaceae",
-      "Batch-Ingest"
+      "Fabaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14690,8 +14333,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Rosaceae",
-      "Batch-Ingest"
+      "Rosaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14731,8 +14373,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Fabaceae",
-      "Batch-Ingest"
+      "Fabaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14772,8 +14413,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pinaceae",
-      "Batch-Ingest"
+      "Pinaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14813,8 +14453,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Caryophyllaceae",
-      "Batch-Ingest"
+      "Caryophyllaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14854,8 +14493,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14895,8 +14533,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pteridaceae",
-      "Batch-Ingest"
+      "Pteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14936,8 +14573,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Melastomataceae",
-      "Batch-Ingest"
+      "Melastomataceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14977,8 +14613,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Lycopodiaceae",
-      "Batch-Ingest"
+      "Lycopodiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15018,8 +14653,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Melastomataceae",
-      "Batch-Ingest"
+      "Melastomataceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15059,8 +14693,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Polypodiaceae",
-      "Batch-Ingest"
+      "Polypodiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15100,8 +14733,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Selaginellaceae",
-      "Batch-Ingest"
+      "Selaginellaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15141,8 +14773,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Anacardiaceae",
-      "Batch-Ingest"
+      "Anacardiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15182,8 +14813,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Rosaceae",
-      "Batch-Ingest"
+      "Rosaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15223,8 +14853,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Gesneriaceae",
-      "Batch-Ingest"
+      "Gesneriaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15264,8 +14893,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Euphorbiaceae",
-      "Batch-Ingest"
+      "Euphorbiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15305,8 +14933,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Passifloraceae",
-      "Batch-Ingest"
+      "Passifloraceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -15347,8 +14974,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pinaceae",
-      "Batch-Ingest"
+      "Pinaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15388,8 +15014,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pinaceae",
-      "Batch-Ingest"
+      "Pinaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15429,8 +15054,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15470,8 +15094,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Malvaceae",
-      "Batch-Ingest"
+      "Malvaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15511,8 +15134,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Pteridaceae",
-      "Batch-Ingest"
+      "Pteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15552,8 +15174,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Polypodiaceae",
-      "Batch-Ingest"
+      "Polypodiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15593,8 +15214,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Dryopteridaceae",
-      "Batch-Ingest"
+      "Dryopteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15634,8 +15254,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Fabaceae",
-      "Batch-Ingest"
+      "Fabaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15675,8 +15294,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Sapotaceae",
-      "Batch-Ingest"
+      "Sapotaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15716,8 +15334,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Rutaceae",
-      "Batch-Ingest"
+      "Rutaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15757,8 +15374,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Ebenaceae",
-      "Batch-Ingest"
+      "Ebenaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15798,8 +15414,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Polypodiaceae",
-      "Batch-Ingest"
+      "Polypodiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15839,8 +15454,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Thelypteridaceae",
-      "Batch-Ingest"
+      "Thelypteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15880,8 +15494,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Sapindaceae",
-      "Batch-Ingest"
+      "Sapindaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15921,8 +15534,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15962,8 +15574,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Hymenophyllaceae",
-      "Batch-Ingest"
+      "Hymenophyllaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16003,8 +15614,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Passifloraceae",
-      "Batch-Ingest"
+      "Passifloraceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -16045,8 +15655,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Rosaceae",
-      "Batch-Ingest"
+      "Rosaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16086,8 +15695,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Thelypteridaceae",
-      "Batch-Ingest"
+      "Thelypteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16126,8 +15734,7 @@
     "tags": [
       "GBIF",
       "Herbarium",
-      "Botany",
-      "Batch-Ingest"
+      "Botany"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16167,8 +15774,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Polypodiaceae",
-      "Batch-Ingest"
+      "Polypodiaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16208,8 +15814,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Rutaceae",
-      "Batch-Ingest"
+      "Rutaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16249,8 +15854,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Thelypteridaceae",
-      "Batch-Ingest"
+      "Thelypteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16290,8 +15894,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16331,8 +15934,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Balliaceae",
-      "Batch-Ingest"
+      "Balliaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16372,8 +15974,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Orthotrichaceae",
-      "Batch-Ingest"
+      "Orthotrichaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16413,8 +16014,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Fabaceae",
-      "Batch-Ingest"
+      "Fabaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16454,8 +16054,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Amaranthaceae",
-      "Batch-Ingest"
+      "Amaranthaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16495,8 +16094,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Dryopteridaceae",
-      "Batch-Ingest"
+      "Dryopteridaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16536,8 +16134,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Poaceae",
-      "Batch-Ingest"
+      "Poaceae"
     ],
     "_routing": {
       "confidence": "high",
@@ -16578,8 +16175,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Asteraceae",
-      "Batch-Ingest"
+      "Asteraceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16619,8 +16215,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Sapindaceae",
-      "Batch-Ingest"
+      "Sapindaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16660,8 +16255,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cyatheaceae",
-      "Batch-Ingest"
+      "Cyatheaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16701,8 +16295,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Cyperaceae",
-      "Batch-Ingest"
+      "Cyperaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16742,8 +16335,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Rhodomelaceae",
-      "Batch-Ingest"
+      "Rhodomelaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16783,8 +16375,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Podostemaceae",
-      "Batch-Ingest"
+      "Podostemaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16824,8 +16415,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Myrtaceae",
-      "Batch-Ingest"
+      "Myrtaceae"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16865,8 +16455,7 @@
       "GBIF",
       "Herbarium",
       "Botany",
-      "Rosaceae",
-      "Batch-Ingest"
+      "Rosaceae"
     ],
     "_routing": {
       "confidence": "medium",

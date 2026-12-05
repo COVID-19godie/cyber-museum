@@ -27,8 +27,7 @@
     "tags": [
       "Wikidata",
       "CC0",
-      "spacecraft-rockets",
-      "Batch-Ingest"
+      "spacecraft-rockets"
     ],
     "_routing": {
       "confidence": "low",
@@ -66,8 +65,7 @@
     "tags": [
       "Wikidata",
       "CC0",
-      "spacecraft-rockets",
-      "Batch-Ingest"
+      "spacecraft-rockets"
     ],
     "_routing": {
       "confidence": "low",
@@ -105,8 +103,7 @@
     "tags": [
       "Wikidata",
       "CC0",
-      "spacecraft-rockets",
-      "Batch-Ingest"
+      "spacecraft-rockets"
     ],
     "_routing": {
       "confidence": "low",
@@ -144,8 +141,7 @@
     "tags": [
       "Wikidata",
       "CC0",
-      "spacecraft-rockets",
-      "Batch-Ingest"
+      "spacecraft-rockets"
     ],
     "_routing": {
       "confidence": "low",
@@ -183,8 +179,7 @@
     "tags": [
       "Wikidata",
       "CC0",
-      "spacecraft-rockets",
-      "Batch-Ingest"
+      "spacecraft-rockets"
     ],
     "_routing": {
       "confidence": "low",
@@ -222,8 +217,7 @@
     "tags": [
       "Wikidata",
       "CC0",
-      "spacecraft-rockets",
-      "Batch-Ingest"
+      "spacecraft-rockets"
     ],
     "_routing": {
       "confidence": "low",
@@ -261,8 +255,7 @@
     "tags": [
       "Wikidata",
       "CC0",
-      "spacecraft-rockets",
-      "Batch-Ingest"
+      "spacecraft-rockets"
     ],
     "_routing": {
       "confidence": "low",
@@ -300,8 +293,7 @@
     "tags": [
       "Wikidata",
       "CC0",
-      "spacecraft-rockets",
-      "Batch-Ingest"
+      "spacecraft-rockets"
     ],
     "_routing": {
       "confidence": "low",
@@ -339,8 +331,7 @@
     "tags": [
       "Wikidata",
       "CC0",
-      "spacecraft-rockets",
-      "Batch-Ingest"
+      "spacecraft-rockets"
     ],
     "_routing": {
       "confidence": "low",
@@ -378,8 +369,7 @@
     "tags": [
       "Wikidata",
       "CC0",
-      "spacecraft-rockets",
-      "Batch-Ingest"
+      "spacecraft-rockets"
     ],
     "_routing": {
       "confidence": "low",
@@ -417,8 +407,7 @@
     "tags": [
       "Wikidata",
       "CC0",
-      "spacecraft-rockets",
-      "Batch-Ingest"
+      "spacecraft-rockets"
     ],
     "_routing": {
       "confidence": "low",
@@ -456,8 +445,7 @@
     "tags": [
       "Wikidata",
       "CC0",
-      "spacecraft-rockets",
-      "Batch-Ingest"
+      "spacecraft-rockets"
     ],
     "_routing": {
       "confidence": "low",
@@ -495,8 +483,7 @@
     "tags": [
       "Wikidata",
       "CC0",
-      "spacecraft-rockets",
-      "Batch-Ingest"
+      "spacecraft-rockets"
     ],
     "_routing": {
       "confidence": "low",
@@ -534,8 +521,7 @@
     "tags": [
       "Wikidata",
       "CC0",
-      "spacecraft-rockets",
-      "Batch-Ingest"
+      "spacecraft-rockets"
     ],
     "_routing": {
       "confidence": "low",
@@ -573,8 +559,7 @@
     "tags": [
       "Wikidata",
       "CC0",
-      "spacecraft-rockets",
-      "Batch-Ingest"
+      "spacecraft-rockets"
     ],
     "_routing": {
       "confidence": "low",
@@ -612,8 +597,7 @@
     "tags": [
       "Wikidata",
       "CC0",
-      "scientific-instruments",
-      "Batch-Ingest"
+      "scientific-instruments"
     ],
     "_routing": {
       "confidence": "medium",
@@ -652,8 +636,7 @@
     "tags": [
       "Wikidata",
       "CC0",
-      "scientific-instruments",
-      "Batch-Ingest"
+      "scientific-instruments"
     ],
     "_routing": {
       "confidence": "high",
@@ -693,8 +676,7 @@
     "tags": [
       "Wikidata",
       "CC0",
-      "scientific-instruments",
-      "Batch-Ingest"
+      "scientific-instruments"
     ],
     "_routing": {
       "confidence": "medium",
@@ -732,8 +714,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossil Gastrioceras (Goniatite)」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -770,8 +752,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossil Fish Scales」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -808,8 +790,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossil tooth amulet」（1840-1910），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -846,8 +828,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Calcite spine, pear-shaped, fossil」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -884,8 +866,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Lumbar vertebra of a fossil crocodile」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -922,8 +904,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Calcite spine of fossil sea urchin, labelled」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -960,8 +942,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Stem fossil charm, from Accra, Ghana, date unknown」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -998,8 +980,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossil snail or operculum worn as an amulet against snakebites」（1880-1920），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1036,8 +1018,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Club with wooden shaft and stone disc head covered with fossil traces」（1801-1910），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1074,8 +1056,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossil specimens」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1112,8 +1094,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossil」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1150,8 +1132,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Calamite fossil」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1188,8 +1170,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Lepidodendron fossil」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1226,8 +1208,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossil, Lepidondendron Bark」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1264,8 +1246,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossil crab carapace」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1302,8 +1284,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「7 groups of fossils and 6 odd ones」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1340,8 +1322,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sigillaria reniformis fossil from Bacup」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1378,8 +1360,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Specimen bottle containing fossil belemnite」（1901-1930），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1416,8 +1398,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Specimen bottle containing shih yen fossil」（1801-1950），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1454,8 +1436,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Glass jar, contains fossil shells from China」（1900-1930），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1492,8 +1474,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossil crab, of unknown provenance and date」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1530,8 +1512,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Piece of sedimentory rock bearing crustacean and mollusc fossils」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1568,8 +1550,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Glass jar containing fragments of fossil teeth」（1840-1920），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1606,8 +1588,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of fossil meal non-conducting boiler covering composition」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1644,8 +1626,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Short piece of pipe covered with fossil meal non-conducting composition」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1682,8 +1664,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Glass specimen jar ground glass stopper contains coral (possibly fossil) from China jar European」（1900-1930），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1720,8 +1702,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Coal sample」（unknown date），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1756,8 +1738,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Amuletic pendant」（1850-1920），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1792,8 +1774,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilized Freshwater Mussels」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1830,8 +1812,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Amuletic brooch」（1848），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1866,8 +1848,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilized Tree」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1904,8 +1886,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilized Sigillaria from Bickershaw Colliery」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1942,8 +1924,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「New Coal Exchange opening ticket」（1849），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -1978,8 +1960,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Jerry can with Zero Petroleum branding」（2021），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2014,8 +1996,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Engraving, Ye Paleontographical Society Instituted 1847」（1847），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2050,8 +2032,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Trade card: I. Deck」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2086,8 +2068,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Irish bog oak sample, University of Belfast, 1274-1104 BCE」（1274-1104 BCE），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2122,8 +2104,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilised dinosaur vertebra showing a tumour, United States, Triassic Age」（251 million years ago – 199.6 million years ago），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2160,8 +2142,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Materia medica chest, Netherlands, 1750-1850」（1750-1850），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2196,8 +2178,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Awful Changes」（1833），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2232,8 +2214,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Whitlockite fragments」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2268,8 +2250,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「NIBE S2125 air source heat pump」（2022），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2306,8 +2288,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「The Geological lecture room, Oxford」（1823），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2342,8 +2324,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Box of stone samples; each has a label. Contains; azurite samples」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2380,8 +2362,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「BOLT, two legged」（October 2011），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2416,8 +2398,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Essential oils」（1875），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2452,8 +2434,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「DASH+Wings, six legged」（2011），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2488,8 +2470,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Glass specimen bottle」（1870-1935），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2526,8 +2508,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Glass bottle」（1900-1930），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2562,8 +2544,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Hydrogen fuel cell (HC-100 model) made by Oy Hydrocell」（2007），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2598,8 +2580,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Rolls Royce 'Spirit of Innovation' electric aircraft」（2021），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2636,8 +2618,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Glass jar」（1840-1920），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2672,8 +2654,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilised stigmaria root」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2710,8 +2692,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Glass specimen bottle and cord stopper」（1900-1930），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2748,8 +2730,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilised organic substance」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2786,8 +2768,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilised fern impression」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2824,8 +2806,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilised organic substance」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2862,8 +2844,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilised leaf impression」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2900,8 +2882,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilised branch or stem」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2938,8 +2920,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilised organic substance」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -2976,8 +2958,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilised Sigillaria impression」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3014,8 +2996,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilised fern impression」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3052,8 +3034,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilised fruit cone」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3090,8 +3072,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilised fern impressions」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3128,8 +3110,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilised fruit cone impression」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3166,8 +3148,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilised leaf impression」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3204,8 +3186,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilised organic substance」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3242,8 +3224,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilised fern impression」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3280,8 +3262,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilised seeds from the Lepidodendron tree」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3318,8 +3300,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilised branch (Halonia Regularis)」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3356,8 +3338,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilised leaf impression」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3394,8 +3376,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilised leaf impression」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3432,8 +3414,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilised fern (Pecopteris Nervosa)」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3470,8 +3452,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Chart Coupes detaillies des terrains avec leurs etages successifs et leurs fossiles caracteristiques」（nd.），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3508,8 +3490,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fossilized shard tooth partly embedded in phosphat」（1880-1930），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3546,8 +3528,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Microphotograph of stems of plants」（circa 1940），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3582,8 +3564,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Cooke and Wheatstone telegraph cable, 1837」（1837），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3620,8 +3602,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Photomicrographs of stems of plants」（circa 1940），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3656,8 +3638,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「amber from Baltic coast」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3692,8 +3674,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Soya bean wax crayons, American, 2000-2003」（2000-2003），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3730,8 +3712,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sectioned fossilised mandible of dinosaur」（1860-1920），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3768,8 +3750,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Air-sampling flask and base used for observations of atmospheric carbon dioxide, 1980s」（1980s），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3806,8 +3788,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fleece hat, Patagonia, 2002」（2002），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3842,8 +3824,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of ‘radiolarian ooze’ collected by HMS Challenger, 1872-1876」（1872-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3880,8 +3862,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of ‘red clay’ collected by HMS Challenger, 1872-1876」（1872-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3916,8 +3898,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of ‘red clay’ collected by HMS Challenger, 1872-1876」（1872-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3952,8 +3934,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of ‘Nullipore sand’ collected by HMS Challenger, 1872-1876」（1872-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -3988,8 +3970,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of ‘diatomaceous ooze’ collected by HMS Challenger, 1872-1876」（1872-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4024,8 +4006,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「'The Trillionth Tonne' of coal」（2009），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4060,8 +4042,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of 'red clay' collected by HMS Challenger, 1872-1876」（1872-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4096,8 +4078,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of ‘volcanic sand' collected by HMS Challenger, 1872-1876」（1872-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4132,8 +4114,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of ‘Agulhas shoal' collected by HMS Challenger, 1872-1876」（1872-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4168,8 +4150,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of ‘coarse shelly bottom’ collected by HMS Challenger, 1873」（1873-10-17），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4204,8 +4186,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of ‘globigerina ooze’ collected by HMS Challenger, 1872-1876」（1872-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4240,8 +4222,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of ‘volcanic mud’ collected by HMS Challenger, 1872-1876」（1872-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4276,8 +4258,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of Globigerina ooze collected by HMS Challenger, 1872-1876」（1872-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4312,8 +4294,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of 'Globigerina ooze' collected by HMS Challenger, 1872-1876」（1872-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4348,8 +4330,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of ‘coral sand’ collected by HMS Challenger, 1872-1876」（1872-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4384,8 +4366,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Protest sign used at youth strike against climate change, March 2019」（2019），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4422,8 +4404,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Imilac meteorite」（4,500,000,000 BCE），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4460,8 +4442,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Meteorite iron」（before 1889），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4498,8 +4480,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Stony meteorite from Pena Blanca Springs」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4536,8 +4518,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fragment of Nickel-Iron meteorite from Odessa」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4574,8 +4556,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「A slice taken from a meteorite」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4612,8 +4594,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Iron meteorite from Canyon Diablos, Arizona, USA」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4650,8 +4632,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Iron meteorite (Canon Diablo)」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4688,8 +4670,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Three meteorites from the Americas」（4,500,000,000 BCE），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4726,8 +4708,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Meteoric iron」（before 1889），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4762,8 +4744,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Meteoric iron」（before 1889），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4798,8 +4780,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Meteoric iron」（before 1889），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4834,8 +4816,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Pieces of meteoric iron」（before 1889），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4870,8 +4852,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Meteoric iron」（before 1889），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4906,8 +4888,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Meteoric iron」（before 1889），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4942,8 +4924,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Meteoric iron, metallic portion melted under glass and allowed to cool in the furnace」（before 1889），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -4978,8 +4960,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Meteoric iron, rusted portion reduced by hydrogen gas and cooled by it」（before 1889），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5014,8 +4996,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Apollo 11 Passive Seismic Experiment Package, full size model」（1968），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5053,8 +5035,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Stereoscopic portrait daguerreotype of Jean-Baptiste Biot (1774-1862).」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5091,8 +5073,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Katie Paterson's book 'a place that exists only in moonlight'」（2019），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5127,8 +5109,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「photograph, \"M\" Room (Geography & Geology)」（1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5163,8 +5145,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「photograph, \"M\" Room (Geography & Geology)」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5199,8 +5181,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「White metal medal with inscribed information on the subject of Geology」（1826），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5235,8 +5217,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Selection of 44 scientific teaching diagrams」（1850-1860），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5271,8 +5253,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Bronze medal」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "high",
@@ -5311,8 +5293,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Gold Coin of Carthage (Greece)」（336-280 BCE），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5347,8 +5329,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Roman Coin of Gordianus Pius」（238-244 CE），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5383,8 +5365,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「[Drawings for Lister's 'Conchology']」（circa 1690），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5419,8 +5401,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Bronze Coin a of a Roman Emperor」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "high",
@@ -5459,8 +5441,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Roman Coin of Emperor Domitianus」（81 CE），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5495,8 +5477,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Plaster model of the lunar surface」（1844），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5531,8 +5513,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of Pumps used in Cornish Mines」（1837-1857），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5567,8 +5549,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sea bed sediment samples and nodules collected by HMS Challenger and HMS Bulldog」（1860-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5603,8 +5585,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of ‘blue mud' collected by HMS Challenger, 1872-1876」（1872-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5639,8 +5621,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of ‘Chocolate clay’collected by HMS Challenger, 1872-1876」（1872-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5675,8 +5657,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of ‘Pteropod ooze' collected by HMS Challenger, 1872-1876」（1872-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5711,8 +5693,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of ‘Globigerina ooze’ collected by HMS Challenger, 1872-1876」（1872-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5747,8 +5729,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Map, South West British Isles」（1856），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5783,8 +5765,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of small manganese nodules collected by HMS Challenger, 1875」（1875-09-16），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5819,8 +5801,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of ‘red clay’, collected by HMS Challenger, 1872-1876」（1872-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5855,8 +5837,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of ‘blue mud' collected by HMS Challenger, 1872-1876」（1872-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5891,8 +5873,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of ‘wet globigerina ooze’ collected by HMS Challenger, 1872-1876」（1872-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5927,8 +5909,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sample of ‘red clay' collected by HMS Challenger, 1872-1876」（1872-1876），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -5963,8 +5945,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Map, Newport Abergavenny & Hereford Railway」（1855），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -6001,8 +5983,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Scrapbook relating to Cornish tin mines」（1846-1850），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -6037,8 +6019,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Map, North East British Isles」（1856），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -6073,8 +6055,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Map, South East British Isles & France」（1856），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -6109,8 +6091,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Programme. Ecole des Mines」（1840-1849），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -6145,8 +6127,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Collectanea ad rem Monetariam Spectanta / N.A. Nilsen.」（circa 1820-1869），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -6181,8 +6163,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sir Edward Thomason's 'Series of Scientific and Philosophical Medals' / Struck at his Manufactory in Birmingham」（1828-1829），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -6217,8 +6199,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Photogravure Portrait of John Tyndall」（1910-1919），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -6255,8 +6237,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Acadian Iron Reference」（1859），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -6291,8 +6273,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Mines de Fer nommes Normarken dans la Province Wermelandie en Svede」（circa 1776-1805），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -6327,8 +6309,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「6 specimens illustrating mode of preparing dies for the coinage」（1842），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -6365,8 +6347,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Thomason's Scientific & Philosophical Medals」（1828），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -6401,8 +6383,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Daily Herald Photograph: Miner training」（1947-01），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -6439,8 +6421,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Press-pack for Gleneagles Hotel」（1983），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -6475,8 +6457,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Collection of 38 scientific pen and ink drawings」（1820-1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -6511,8 +6493,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Trilite inhaler」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -6547,8 +6529,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Cylindrical stick of explosive substitute in brown paper wrapper with black ICI trademark  'TRIMONITE No. 2\"」（1959-1969），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -6584,8 +6566,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6624,8 +6605,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -6663,8 +6643,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -6702,8 +6681,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -6741,8 +6719,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -6780,8 +6757,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -6819,8 +6795,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -6858,8 +6833,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -6897,8 +6871,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -6936,8 +6909,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -6975,8 +6947,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7014,8 +6985,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7053,8 +7023,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7092,8 +7061,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7131,8 +7099,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7170,8 +7137,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7209,8 +7175,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7248,8 +7213,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7287,8 +7251,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7326,8 +7289,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7365,8 +7327,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7404,8 +7365,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7443,8 +7403,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7482,8 +7441,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7521,8 +7479,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7560,8 +7517,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7599,8 +7555,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7638,8 +7593,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7677,8 +7631,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7716,8 +7669,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7755,8 +7707,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7794,8 +7745,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7833,8 +7783,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7872,8 +7821,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7911,8 +7859,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7950,8 +7897,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -7989,8 +7935,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8028,8 +7973,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8067,8 +8011,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8106,8 +8049,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8145,8 +8087,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8184,8 +8125,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8221,8 +8161,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8260,8 +8199,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8299,8 +8237,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8338,8 +8275,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8377,8 +8313,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8414,8 +8349,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8453,8 +8387,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8492,8 +8425,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8529,8 +8461,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8566,8 +8497,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -8603,8 +8533,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8640,8 +8569,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8677,8 +8605,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8716,8 +8643,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8753,8 +8679,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8790,8 +8715,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8827,8 +8751,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8864,8 +8787,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8901,8 +8823,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8938,8 +8859,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -8975,8 +8895,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9012,8 +8931,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9049,8 +8967,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9086,8 +9003,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9123,8 +9039,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9160,8 +9075,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9199,8 +9113,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9238,8 +9151,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9277,8 +9189,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9316,8 +9227,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9355,8 +9265,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9394,8 +9303,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9433,8 +9341,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9472,8 +9379,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9511,8 +9417,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9548,8 +9453,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9587,8 +9491,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9624,8 +9527,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9663,8 +9565,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9702,8 +9603,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9739,8 +9639,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9778,8 +9677,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9817,8 +9715,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9854,8 +9751,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9891,8 +9787,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9928,8 +9823,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -9965,8 +9859,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10002,8 +9895,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10039,8 +9931,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10076,8 +9967,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10113,8 +10003,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10152,8 +10041,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10191,8 +10079,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10230,8 +10117,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10267,8 +10153,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10304,8 +10189,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10343,8 +10227,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10380,8 +10263,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -10419,8 +10301,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -10458,8 +10339,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10495,8 +10375,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10532,8 +10411,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10569,8 +10447,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10608,8 +10485,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10645,8 +10521,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10682,8 +10557,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10721,8 +10595,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10758,8 +10631,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10795,8 +10667,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10832,8 +10703,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10869,8 +10739,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10906,8 +10775,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10943,8 +10811,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -10980,8 +10847,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -11017,8 +10883,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -11056,8 +10921,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -11093,8 +10957,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -11132,8 +10995,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -11171,8 +11033,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -11210,8 +11071,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -11247,8 +11107,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -11284,8 +11143,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -11323,8 +11181,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -11359,8 +11216,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Two Fossilized Freshwater Mussels」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -11397,8 +11254,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Scaleber Foss」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -11433,8 +11290,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Pecca Foss」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -11469,8 +11326,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Ausgarth Foss」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -11505,8 +11362,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Bonbridge Foss」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -11543,8 +11400,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Mill Gill Foss」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -11579,8 +11436,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Basinghall Foss. Settle」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -11615,8 +11472,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Thornton Foss. 20430 (printed)」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -11651,8 +11508,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Thornton Foss. 20428 (printed)」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -11687,8 +11544,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Aysgarth Foss. 20382 (printed)」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -11723,8 +11580,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Hardrow Foss. 20359 (printed)」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -11759,8 +11616,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Aysgarth Foss. 20379 (printed)」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -11795,8 +11652,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Staniforth Foss. 20410 (printed)」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -11831,8 +11688,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Hardrow Foss. 20359 (printed)」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -11867,8 +11724,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Aysgarth Foss. 20378 (printed)」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -11903,8 +11760,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Thornton Foss. 20428 (printed). Whole platesize」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -11939,8 +11796,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Aysgarth Foss. 20380 (printed). Impressed mark」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -11977,8 +11834,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Aysgarth Foss. 20377 (printed). Whole platesize」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -12013,8 +11870,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Aysgarth Foss. 20378 (printed). Whole platesize」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -12049,8 +11906,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Aysgarth Foss. 20380 (printed). Whole platesize」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -12085,8 +11942,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Catterick Foss. 20415 (printed). Impressed mark」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -12123,8 +11980,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Pecca Foss. 20425 (printed). Whole platesize」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -12159,8 +12016,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Hardrow Foss. 20358 (printed). Impressed mark」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -12197,8 +12054,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Staniforth Foss. 20410 (printed). Whole platesize」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -12233,8 +12090,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Scaleber foss. 20417 (printed). Impressed mark」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -12271,8 +12128,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「View near Thronton Foss. 20427 (printed)」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -12307,8 +12164,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Aysgarth Foss. 20387 (printed). Impressed mark」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -12345,8 +12202,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Whitfield Gill Foss. 20368 (printed). Impressed mark」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -12383,8 +12240,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Mill Gill Foss. 20365 (printed). Impressed mark」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -12421,8 +12278,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Low Whitfield; Gill Foss. 20367 (printed). Impressed mark」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -12459,8 +12316,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Mill Gill Foss. 20366  (printed). Impressed mark. FRITH'S SERIES」（1880），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -12497,8 +12354,8 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「LNER notice, Special instructions for working the Foss Islands Branch, York」（1927），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "地球与古生物",
+      "生命科学"
     ],
     "_routing": {
       "confidence": "low",
@@ -12534,8 +12391,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -12573,8 +12429,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -12612,8 +12467,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -12649,8 +12503,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -12686,8 +12539,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -12723,8 +12575,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -12762,8 +12613,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -12799,8 +12649,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -12838,8 +12687,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -12875,8 +12723,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -12914,8 +12761,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -12951,8 +12797,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -12990,8 +12835,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13027,8 +12871,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13066,8 +12909,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13105,8 +12947,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -13142,8 +12983,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13179,8 +13019,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13218,8 +13057,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13255,8 +13093,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13292,8 +13129,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13329,8 +13165,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13366,8 +13201,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -13405,8 +13239,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13442,8 +13275,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13481,8 +13313,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13520,8 +13351,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13557,8 +13387,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13594,8 +13423,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13631,8 +13459,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13668,8 +13495,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13707,8 +13533,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13744,8 +13569,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13781,8 +13605,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13818,8 +13641,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13855,8 +13677,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13892,8 +13713,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13929,8 +13749,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -13968,8 +13787,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14007,8 +13825,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14046,8 +13863,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14085,8 +13901,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14124,8 +13939,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14161,8 +13975,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14198,8 +14011,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -14237,8 +14049,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14274,8 +14085,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14311,8 +14121,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14350,8 +14159,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14387,8 +14195,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14426,8 +14233,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14465,8 +14271,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14502,8 +14307,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14539,8 +14343,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14578,8 +14381,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14615,8 +14417,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14654,8 +14455,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14693,8 +14493,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14730,8 +14529,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14767,8 +14565,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14804,8 +14601,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14841,8 +14637,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14878,8 +14673,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14915,8 +14709,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14952,8 +14745,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -14989,8 +14781,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15026,8 +14817,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15063,8 +14853,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15100,8 +14889,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15139,8 +14927,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15178,8 +14965,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15215,8 +15001,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15254,8 +15039,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15291,8 +15075,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -15328,8 +15111,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -15365,8 +15147,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15402,8 +15183,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15441,8 +15221,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15478,8 +15257,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15515,8 +15293,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15552,8 +15329,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15589,8 +15365,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15626,8 +15401,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15663,8 +15437,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15700,8 +15473,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15737,8 +15509,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15774,8 +15545,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15811,8 +15581,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15848,8 +15617,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15885,8 +15653,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15922,8 +15689,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15959,8 +15725,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -15998,8 +15763,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16037,8 +15801,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16074,8 +15837,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16111,8 +15873,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16150,8 +15911,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16187,8 +15947,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16224,8 +15983,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16261,8 +16019,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16298,8 +16055,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16335,8 +16091,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16372,8 +16127,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16409,8 +16163,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16446,8 +16199,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16485,8 +16237,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16524,8 +16275,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16561,8 +16311,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16600,8 +16349,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16639,8 +16387,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16676,8 +16423,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16715,8 +16461,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16754,8 +16499,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16793,8 +16537,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16832,8 +16575,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16871,8 +16613,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16908,8 +16649,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16947,8 +16687,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -16984,8 +16723,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17023,8 +16761,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17060,8 +16797,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17097,8 +16833,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17134,8 +16869,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -17173,8 +16907,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17210,8 +16943,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17247,8 +16979,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17284,8 +17015,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17321,8 +17051,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17358,8 +17087,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17395,8 +17123,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17432,8 +17159,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17469,8 +17195,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17506,8 +17231,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17543,8 +17267,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17582,8 +17305,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17619,8 +17341,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17658,8 +17379,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17695,8 +17415,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17732,8 +17451,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17769,8 +17487,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17806,8 +17523,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17843,8 +17559,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17880,8 +17595,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17917,8 +17631,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17956,8 +17669,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -17993,8 +17705,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18030,8 +17741,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18067,8 +17777,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18106,8 +17815,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18145,8 +17853,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18182,8 +17889,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18221,8 +17927,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18258,8 +17963,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18297,8 +18001,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18334,8 +18037,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18371,8 +18073,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18408,8 +18109,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18445,8 +18145,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18482,8 +18181,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18519,8 +18217,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18558,8 +18255,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18595,8 +18291,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18632,8 +18327,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18671,8 +18365,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18708,8 +18401,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18747,8 +18439,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18784,8 +18475,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18821,8 +18511,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18860,8 +18549,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18899,8 +18587,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18938,8 +18625,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -18975,8 +18661,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19014,8 +18699,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19053,8 +18737,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -19092,8 +18775,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19129,8 +18811,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19166,8 +18847,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -19203,8 +18883,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19240,8 +18919,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19277,8 +18955,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19314,8 +18991,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19351,8 +19027,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19388,8 +19063,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19425,8 +19099,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19462,8 +19135,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19499,45 +19171,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
-    "id": "wellcome-t5m9atf7",
-    "branch": "bioscience",
-    "zone": "earth-paleontology",
-    "museumId": "wellcome-collection",
-    "provenanceType": "authoritative",
-    "year": 1953,
-    "yearLabel": "1953",
-    "title": {
-      "zh": "威康医学档案：Zante, new town rebuilt after the earthquake of 1953. From a postcard (Dr. O'Malley).",
-      "en": "Zante, new town rebuilt after the earthquake of 1953. From a postcard (Dr. O'Malley)."
-    },
-    "subtitle": {
-      "zh": "威康收藏馆（Wellcome Collection）开放医学影像档案",
-      "en": "Wellcome Collection Open Medical Archive"
-    },
-    "institutionName": "Wellcome Collection",
-    "accessionNumber": "t5m9atf7",
-    "mediaLayer": "native-image",
-    "image": "https://iiif.wellcomecollection.org/image/L0001431/full/800,/0/default.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://wellcomecollection.org/works/a9u72exz",
-    "license": "Attribution 4.0 International (CC BY 4.0)",
-    "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Zante, new town rebuilt after the earthquake of 1953. From a postcard (Dr. O'Malley).」，以 CC-BY 协议开放研究。",
-    "tags": [
-      "Wellcome",
-      "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19573,8 +19207,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19610,8 +19243,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19647,8 +19279,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19684,8 +19315,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19721,8 +19351,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19758,8 +19387,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19797,8 +19425,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19834,8 +19461,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19871,8 +19497,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19910,8 +19535,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19947,8 +19571,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -19984,8 +19607,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20023,8 +19645,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20062,8 +19683,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20101,8 +19721,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20138,8 +19757,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20177,8 +19795,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20216,8 +19833,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20255,8 +19871,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20292,8 +19907,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20329,8 +19943,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -20366,8 +19979,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20403,8 +20015,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20442,8 +20053,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20479,8 +20089,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20518,8 +20127,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20557,8 +20165,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20594,8 +20201,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20633,8 +20239,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20670,8 +20275,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20707,8 +20311,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -20744,8 +20347,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20781,8 +20383,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20818,8 +20419,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20857,8 +20457,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20894,8 +20493,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20931,8 +20529,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -20970,8 +20567,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21009,8 +20605,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21048,8 +20643,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21085,8 +20679,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21122,8 +20715,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "medium",
@@ -21162,8 +20754,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -21201,8 +20792,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -21240,8 +20830,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -21279,8 +20868,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21316,8 +20904,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21353,8 +20940,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21390,8 +20976,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21429,8 +21014,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21468,8 +21052,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21505,8 +21088,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21544,8 +21126,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21581,8 +21162,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21618,8 +21198,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21657,8 +21236,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21694,8 +21272,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21731,8 +21308,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21768,8 +21344,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21805,8 +21380,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21842,8 +21416,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21879,8 +21452,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21916,8 +21488,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -21955,8 +21526,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -21994,8 +21564,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -22033,8 +21602,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -22072,8 +21640,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -22109,8 +21676,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -22148,8 +21714,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -22187,8 +21752,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -22226,8 +21790,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -22265,8 +21828,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -22304,8 +21866,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -22341,8 +21902,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -22380,8 +21940,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -22417,8 +21976,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -22456,8 +22014,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -22495,8 +22052,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -22534,8 +22090,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "medium",
@@ -22574,8 +22129,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -22613,8 +22167,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -22652,8 +22205,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -22689,8 +22241,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -22728,8 +22279,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -22767,8 +22317,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -22806,8 +22355,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -22845,8 +22393,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -22884,8 +22431,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -22923,8 +22469,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -22962,8 +22507,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -23001,8 +22545,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -23040,8 +22583,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -23079,8 +22621,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -23118,8 +22659,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -23157,8 +22697,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -23196,8 +22735,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -23235,8 +22773,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -23274,8 +22811,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -23313,8 +22849,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -23350,8 +22885,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -23387,8 +22921,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -23424,8 +22957,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -23461,8 +22993,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -23498,8 +23029,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -23537,8 +23067,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -23574,8 +23103,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -23611,8 +23139,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -23648,8 +23175,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -23685,8 +23211,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -23722,8 +23247,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -23759,8 +23283,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -23796,8 +23319,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -23833,8 +23355,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -23870,8 +23391,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -23907,8 +23427,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -23944,8 +23463,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -23981,8 +23499,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24018,8 +23535,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24055,8 +23571,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24094,8 +23609,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24133,8 +23647,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24172,8 +23685,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24211,8 +23723,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24250,8 +23761,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -24287,8 +23797,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24324,8 +23833,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -24361,8 +23869,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24400,8 +23907,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24437,8 +23943,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -24476,8 +23981,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -24513,8 +24017,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24550,8 +24053,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24587,8 +24089,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24626,8 +24127,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24663,8 +24163,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24700,8 +24199,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24737,8 +24235,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24776,8 +24273,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24813,8 +24309,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24852,8 +24347,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24889,8 +24383,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24926,8 +24419,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -24963,8 +24455,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -25002,8 +24493,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -25039,8 +24529,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -25076,8 +24565,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -25113,8 +24601,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -25150,8 +24637,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -25187,8 +24673,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -25226,8 +24711,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -25263,8 +24747,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -25300,8 +24783,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -25339,8 +24821,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -25378,8 +24859,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -25415,8 +24895,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -25452,8 +24931,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -25489,8 +24967,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",
@@ -25526,8 +25003,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -25565,8 +25041,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -25604,8 +25079,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -25643,8 +25117,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "CC-BY",
-      "Batch-Ingest"
+      "CC-BY"
     ],
     "_routing": {
       "confidence": "low",
@@ -25680,8 +25153,7 @@
     "tags": [
       "Wellcome",
       "Medical",
-      "PDM",
-      "Batch-Ingest"
+      "PDM"
     ],
     "_routing": {
       "confidence": "low",

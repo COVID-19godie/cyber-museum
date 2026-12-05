@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T10:35:53.684Z",
-  "totalCount": 15922,
+  "generatedAt": "2026-12-05T10:43:18.099Z",
+  "totalCount": 15912,
   "byBranch": {
-    "aerospace": 2702,
-    "computing": 3019,
+    "aerospace": 2699,
+    "computing": 3017,
     "instruments": 1948,
-    "industrial": 3941,
-    "bioscience": 4312
+    "industrial": 3940,
+    "bioscience": 4308
   },
   "zones": [
     {
@@ -35,7 +35,7 @@
     {
       "branch": "aerospace",
       "zone": "orbital-observatories",
-      "count": 329,
+      "count": 326,
       "chunks": [
         "./data/shards/aerospace/orbital-observatories/chunk-000.json",
         "./data/shards/aerospace/orbital-observatories/chunk-001.json"
@@ -53,7 +53,7 @@
     {
       "branch": "bioscience",
       "zone": "earth-paleontology",
-      "count": 1244,
+      "count": 1243,
       "chunks": [
         "./data/shards/bioscience/earth-paleontology/chunk-000.json",
         "./data/shards/bioscience/earth-paleontology/chunk-001.json",
@@ -67,7 +67,7 @@
     {
       "branch": "bioscience",
       "zone": "medical-genetics",
-      "count": 1091,
+      "count": 1088,
       "chunks": [
         "./data/shards/bioscience/medical-genetics/chunk-000.json",
         "./data/shards/bioscience/medical-genetics/chunk-001.json",
@@ -110,7 +110,7 @@
     {
       "branch": "industrial",
       "zone": "telegraph-wireless",
-      "count": 427,
+      "count": 426,
       "chunks": [
         "./data/shards/industrial/telegraph-wireless/chunk-000.json",
         "./data/shards/industrial/telegraph-wireless/chunk-001.json",
@@ -195,7 +195,7 @@
     {
       "branch": "computing",
       "zone": "internet-protocols-ai",
-      "count": 197,
+      "count": 195,
       "chunks": [
         "./data/shards/computing/internet-protocols-ai/chunk-000.json"
       ]
