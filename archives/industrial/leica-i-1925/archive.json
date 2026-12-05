@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "leica-i-1925",
+  "branch": "industrial",
+  "zone": "photography-cinema",
+  "provenanceType": "authoritative",
+  "year": 1925,
+  "yearLabel": "约 1925（韦茨拉尔，莱比锡春季博览会首发）",
+  "title": {
+    "zh": "徕卡 I 型相机",
+    "en": "Leica I Camera"
+  },
+  "subtitle": {
+    "zh": "把电影胶片剪成 24 × 36：一台能揣进大衣口袋的相机如何改写了「看见」",
+    "en": "24 × 36 mm Out of Cine Film: How a Pocketable Camera Rewrote the Act of Seeing"
+  },
+  "institution": {
+    "name": "Science Museum Group (National Science and Media Museum, Bradford)",
+    "accessionNumber": "1979-559/750",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8939083",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/731/417/large_smg00452069.jpg"
+  },
+  "specs": [
+    {
+      "label": "制造者",
+      "value": "恩斯特·莱兹光学工厂（Ernst Leitz），德国韦茨拉尔；主设计奥斯卡·巴纳克（Oskar Barnack, 1879–1936）"
+    },
+    {
+      "label": "镜头",
+      "value": "Elmar 50 mm f/3.5，四片三组，固定不可换"
+    },
+    {
+      "label": "快门",
+      "value": "帘幕式焦平面快门，七档：1/20、1/30、1/40、1/60、1/100、1/200、1/500 秒，另设 Z（B 门）"
+    },
+    {
+      "label": "画幅",
+      "value": "24 × 36 mm——把 35 mm 电影胶片按双格（18 × 24 mm）横置翻倍所得"
+    },
+    {
+      "label": "机身尺寸",
+      "value": "85 × 160 × 60 mm（含镜头与皮套）"
+    },
+    {
+      "label": "命名",
+      "value": "LEIca = LEItz + CAmera；1925 年莱比锡春季博览会首次公开销售"
+    }
+  ],
+  "summary": {
+    "zh": "巴纳克为「背着大画幅相机上山太累」造出的相机：改用现成的 35 mm 电影胶片，把画幅翻倍成 24 × 36 mm，机身缩到能塞进大衣口袋。焦平面快门给出 1/500 秒，Elmar 镜头足够锐利——于是摄影第一次可以在不摆布对象的情况下完成。街头、新闻、战争、旅行中的「决定瞬间」，都是在这台机器之后才成为可能。",
+    "en": "Built by Barnack because hauling a large-format camera up a mountain was exhausting: it used existing 35 mm cine film, doubled the frame to 24 × 36 mm, and shrank the body to coat-pocket size. A focal-plane shutter reaching 1/500 s and a sharp Elmar lens meant photography could finally be made without arranging the subject — street, press, war and travel photography all begin here."
+  },
+  "lineage": {
+    "follows": [
+      "kodak-no1-camera-1891",
+      "edison-kinetoscope-1894"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Science Museum Group",
+    "Leica",
+    "Barnack",
+    "35mm",
+    "Photojournalism",
+    "1925",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

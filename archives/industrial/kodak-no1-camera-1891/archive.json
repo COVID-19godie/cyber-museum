@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "kodak-no1-camera-1891",
+  "branch": "industrial",
+  "zone": "photography-cinema",
+  "provenanceType": "authoritative",
+  "year": 1891,
+  "yearLabel": "c. 1891（1889–1895 年间生产）",
+  "title": {
+    "zh": "柯达一号盒式相机",
+    "en": "Kodak No. 1 Camera"
+  },
+  "subtitle": {
+    "zh": "「你按下快门，其余交给我们」——胶卷把摄影拆成一道工序",
+    "en": "You Press the Button, We Do the Rest: How Roll Film Industrialised Photography"
+  },
+  "institution": {
+    "name": "Science Museum Group (National Science and Media Museum, Bradford)",
+    "accessionNumber": "1990-5036/1369",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8083879",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/167/94/large_1990_5036_1369_1.jpg"
+  },
+  "specs": [
+    {
+      "label": "制造商",
+      "value": "伊士曼柯达公司（Eastman Kodak Co.），美国罗切斯特"
+    },
+    {
+      "label": "生产年份",
+      "value": "1889–1895 年（本机著录为约 1891 年）"
+    },
+    {
+      "label": "镜头",
+      "value": "2½ 英寸快速直线（rapid rectilinear）镜头，固定光圈、固定焦点"
+    },
+    {
+      "label": "快门",
+      "value": "扇形（sector）快门，拉绳上弦，无速度调节"
+    },
+    {
+      "label": "装载量",
+      "value": "工厂预装胶卷，一次 100 张曝光，拍完整机送回工厂冲洗"
+    },
+    {
+      "label": "尺寸重量",
+      "value": "100 × 84 × 176 mm，0.6 kg（含皮套两件）"
+    },
+    {
+      "label": "机身编号",
+      "value": "Serial No. 10275（机身顶部与后部压印）"
+    }
+  ],
+  "summary": {
+    "zh": "柯达一号是伊士曼「把摄影从技术变成动作」的关键一步：出厂即装好 100 张胶卷，固定焦点与光圈让取景无需测距，拉绳上弦、按下即拍，拍完整机寄回罗切斯特冲洗。它把显影这一最需要专业知识的环节从使用者手中剥离，快照由此成为大众行为。",
+    "en": "The Kodak No. 1 shipped factory-loaded with 100 exposures, fixed focus and fixed aperture, cocked by a string — then the whole camera went back to Rochester for processing. By removing development from the user's hands, it turned photography into a single gesture and created the snapshot."
+  },
+  "lineage": {
+    "follows": [],
+    "precedes": [
+      "lumiere-cinematographe-1895"
+    ]
+  },
+  "tags": [
+    "Science Museum Group",
+    "Kodak",
+    "Roll Film",
+    "Snapshot",
+    "Eastman",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

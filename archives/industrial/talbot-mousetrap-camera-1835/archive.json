@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "talbot-mousetrap-camera-1835",
+  "branch": "industrial",
+  "zone": "photography-cinema",
+  "provenanceType": "authoritative",
+  "year": 1835,
+  "yearLabel": "约 1834–1836（拉科克修道院实验期）",
+  "title": {
+    "zh": "塔尔博特的「捕鼠器」相机",
+    "en": "Talbot's \"Mousetrap\" Camera"
+  },
+  "subtitle": {
+    "zh": "一只木盒，把「正像」翻成了可以无限复制的「负片」",
+    "en": "One Wooden Box That Turned a Positive into an Infinitely Reproducible Negative"
+  },
+  "institution": {
+    "name": "Science Museum Group (National Science and Media Museum, Bradford)",
+    "accessionNumber": "1937-343",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co15022",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/167/79/large_1937_343_1.jpg"
+  },
+  "specs": [
+    {
+      "label": "制作者",
+      "value": "威廉·亨利·福克斯·塔尔博特（William Henry Fox Talbot, 1800–1877）；木盒疑由拉科克当地细木匠制作"
+    },
+    {
+      "label": "结构",
+      "value": "小型木盒 + 黄铜单透镜；无快门、无取景器、无对焦机构"
+    },
+    {
+      "label": "尺寸",
+      "value": "77 × 55 × 100 mm，重 0.1 kg"
+    },
+    {
+      "label": "感光材料",
+      "value": "食盐-硝酸银敏化的书写纸（photogenic drawing），后改进为碘化银纸"
+    },
+    {
+      "label": "曝光",
+      "value": "晴天以十分钟至一小时计；1835 年 8 月拉科克格子窗一役约数分钟"
+    },
+    {
+      "label": "绰号来源",
+      "value": "塔尔博特夫人康斯坦丝见家中四处散落的木盒，说它们像「捕鼠器」(mousetraps)"
+    }
+  ],
+  "summary": {
+    "zh": "塔尔博特 1834–1836 年间在拉科克修道院用的一批小木盒相机之一。它简陋到没有快门和取景器，却承载了摄影史上一次方向性选择：以纸为底、让光把影像「翻」成负像，再用负片反复印出正片。与达盖尔唯一的银版正像相比，这条路线意味着影像第一次可以复制、可以量产、可以被印刷术接管。",
+    "en": "One of the small wooden box cameras Talbot used at Lacock Abbey between 1834 and 1836. Crude enough to lack a shutter or viewfinder, it nevertheless carried a decisive choice: paper as the substrate, light turning the image into a negative that could be printed again and again — the route that made photography reproducible, unlike Daguerre's unique positive on silvered copper."
+  },
+  "lineage": {
+    "follows": [],
+    "precedes": [
+      "kodak-no1-camera-1891",
+      "kodak-brownie-1900"
+    ]
+  },
+  "tags": [
+    "Science Museum Group",
+    "Photography",
+    "Talbot",
+    "Negative",
+    "Calotype",
+    "1835",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

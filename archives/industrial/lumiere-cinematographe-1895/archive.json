@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "lumiere-cinematographe-1895",
+  "branch": "industrial",
+  "zone": "photography-cinema",
+  "provenanceType": "authoritative",
+  "year": 1895,
+  "yearLabel": "1895（首映 12 月 28 日）· 本机 1896 年制",
+  "title": {
+    "zh": "卢米埃尔电影机",
+    "en": "Lumière Cinématographe"
+  },
+  "subtitle": {
+    "zh": "一台机器兼任摄影机、印片机与放映机，电影由此成为公共事件",
+    "en": "One Machine as Camera, Printer and Projector — and Cinema Becomes Public"
+  },
+  "institution": {
+    "name": "Science Museum Group (National Science and Media Museum, Bradford)",
+    "accessionNumber": "1990-5036/7185",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8084630",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/150/599/a003980a.jpg"
+  },
+  "specs": [
+    {
+      "label": "发明者",
+      "value": "奥古斯特·卢米埃尔（1862–1954）与路易·卢米埃尔（1864–1948）"
+    },
+    {
+      "label": "制造",
+      "value": "儒勒·卡庞蒂埃（Jules Carpentier）工坊，巴黎，1896 年"
+    },
+    {
+      "label": "功能",
+      "value": "摄影 / 印片 / 放映三用：同一光路与抓片机构可反向使用"
+    },
+    {
+      "label": "输片机构",
+      "value": "偏心轮驱动爪牙（griffe）扣住齿孔，逐格间歇拉动；片环缓冲吸收走片冲击"
+    },
+    {
+      "label": "胶片与帧率",
+      "value": "35 mm 胶片，每格两侧各一圆孔；手摇约 16 格/秒"
+    },
+    {
+      "label": "机身尺寸",
+      "value": "主体 192 × 190 × 132 mm；曲柄 110 × 80 × 20 mm"
+    },
+    {
+      "label": "本机编号",
+      "value": "机身序列号 231，木箱号 6563，附手摇曲柄"
+    },
+    {
+      "label": "首映",
+      "value": "1895 年 12 月 28 日，巴黎卡普辛大道 14 号「大咖啡馆」印度厅"
+    }
+  ],
+  "summary": {
+    "zh": "卢米埃尔兄弟把摄影、印片、放映压缩进一只 192 毫米见方的木盒：偏心轮带动爪牙，把 35 mm 胶片逐格间歇拉过片门，停格的瞬间遮光片让光线通过。手摇、约 16 格每秒、五公斤上下的机身可由一人提着走遍世界。1895 年 12 月 28 日大咖啡馆的那场收费放映，让电影从单人窥视的器械变成众人同席的公共事件。",
+    "en": "The Lumières compressed camera, printer and projector into a 192 mm wooden box: an eccentric cam drove a claw that pulled 35 mm film down frame by frame, with loop formers absorbing the shock. Hand-cranked at roughly 16 frames per second and light enough for one person to carry, it turned cinema from a peep-show device into a public event on 28 December 1895."
+  },
+  "lineage": {
+    "follows": [
+      "reynaud-praxinoscope-1877",
+      "kodak-no1-camera-1891"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Science Museum Group",
+    "Cinema",
+    "Lumière",
+    "35mm",
+    "Carpentier",
+    "1895",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

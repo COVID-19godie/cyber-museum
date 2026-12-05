@@ -1,0 +1,83 @@
+{
+  "$schema": "../../schemas/curation.schema.json",
+  "id": "photography-cinema-image-time",
+  "branch": "industrial",
+  "title": {
+    "zh": "影像与时间：九台机器如何学会记住光",
+    "en": "Image & Time: Nine Machines That Learned to Remember Light"
+  },
+  "subtitle": {
+    "zh": "从一只能捕住光的木盒，到把彩虹拆成三卷黑白胶片的铸铁机身",
+    "en": "From a Wooden Box That Trapped Light to a Cast-Iron Body That Split the Rainbow into Three Films"
+  },
+  "coverImage": "https://coimages.sciencemuseumgroup.org.uk/167/79/large_1937_343_1.jpg",
+  "leadCurator": "COVID-19godie",
+  "estimatedMinutes": 9,
+  "chapters": [
+    {
+      "era": "1835 – 1841 · 记忆光的第一层涂层",
+      "headline": {
+        "zh": "两条岔路：可复制的负片，与不可复制的银版",
+        "en": "Two Paths: the Copyable Negative and the Unique Daguerreotype"
+      },
+      "narrative": {
+        "zh": "塔尔博特用一只家人戏称为「捕鼠器」的木盒，让影像第一次离开现场、留在纸上——而且是负像，可以反复印成正片。六年后，维也纳的福伦达把达盖尔的木箱换成一具全金属锥体，用数学家佩兹瓦尔算出的 f/3.8 镜头把曝光压到一分钟，银版肖像业由此开张。清晰与复制，在这一刻分道扬镳。",
+        "en": "Talbot's wooden box, nicknamed a 'mousetrap' by his family, let an image leave the scene and stay on paper — as a negative that could be printed again and again. Six years later Voigtländer's all-metal cone and Petzval's f/3.8 lens cut exposure to a minute, and the daguerreotype portrait trade was born. Sharpness and reproducibility parted ways here."
+      },
+      "exhibitIds": [
+        "talbot-mousetrap-camera-1835",
+        "voigtlander-daguerreotype-camera-1841"
+      ],
+      "highlightId": "talbot-mousetrap-camera-1835"
+    },
+    {
+      "era": "1877 – 1895 · 把静止的格子连成时间",
+      "headline": {
+        "zh": "从镜鼓、窥视孔到一块挂起来的白布",
+        "en": "From Mirror Drum and Eyepiece to a Hanging White Sheet"
+      },
+      "narrative": {
+        "zh": "雷诺用十二面镜取代走马盘的狭缝，让活动影像第一次够亮、够稳；迪克森为爱迪生造出窥视镜，把二十秒的画面变成按次收费的商品，也顺手定下 35 毫米与四齿孔；一年后卢米埃尔把画面投上墙壁——观看从独占变成共享，电影产业由此定形。",
+        "en": "Reynaud replaced the zoetrope's slits with twelve mirrors, making motion bright and steady; Dickson built Edison's Kinetoscope, turning twenty seconds of film into a ticketed commodity and incidentally fixing 35 mm and four perforations; a year later the Lumières threw the image onto a wall, and viewing became shared rather than exclusive."
+      },
+      "exhibitIds": [
+        "reynaud-praxinoscope-1877",
+        "edison-kinetoscope-1894",
+        "lumiere-cinematographe-1895"
+      ],
+      "highlightId": "edison-kinetoscope-1894"
+    },
+    {
+      "era": "1891 – 1900 · 把相机交给不会摄影的人",
+      "headline": {
+        "zh": "卷式胶片与一美元的纸盒",
+        "en": "Roll Film and a One-Dollar Cardboard Box"
+      },
+      "narrative": {
+        "zh": "柯达先用卷式胶片把「冲洗」从用户手里拿走，再用一只售价一美元的 Brownie 纸盒把「按快门」留下。固定焦点、单档快门、邮寄冲洗——所有参数被藏起来，换来了数百万双第一次举起相机的手。照片从此记录的不再是事件，而是日子。",
+        "en": "Kodak first took processing out of the user's hands with roll film, then left only the pressing of a button with the one-dollar Brownie: fixed focus, one shutter speed, mail-in processing. Every parameter hidden, in exchange for millions of hands holding a camera for the first time. Photographs began recording ordinary days rather than events."
+      },
+      "exhibitIds": [
+        "kodak-no1-camera-1891",
+        "kodak-brownie-1900"
+      ],
+      "highlightId": "kodak-brownie-1900"
+    },
+    {
+      "era": "1925 – 1932 · 画幅与颜色都被重新定义",
+      "headline": {
+        "zh": "24 × 36 的口袋，与三条灰度通道合成的彩色",
+        "en": "A 24 × 36 Pocket, and Colour Assembled from Three Grey Channels"
+      },
+      "narrative": {
+        "zh": "巴纳克把 35 毫米电影胶片横置双格，得到 24 × 36 毫米与一台能揣进口袋的徕卡，1/500 秒让「没有摆布过的人」第一次进入照片；七年后，特艺七彩用棱镜把光拆成红绿蓝三路，分别曝光在三卷黑白片上，再以染料转移合成彩色。运动的离散化与颜色的离散化，在此完成。",
+        "en": "Barnack turned 35 mm cine film sideways and doubled the frame to 24 × 36 mm, putting a Leica in a coat pocket; 1/500 s let unposed people into photographs for the first time. Seven years on, Technicolor split light into red, green and blue across three black-and-white films and reassembled colour by dye transfer. Motion and colour had both been discretised."
+      },
+      "exhibitIds": [
+        "leica-i-1925",
+        "technicolor-three-strip-camera-1932"
+      ],
+      "highlightId": "technicolor-three-strip-camera-1932"
+    }
+  ]
+}

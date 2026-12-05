@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "kodak-brownie-1900",
+  "branch": "industrial",
+  "zone": "photography-cinema",
+  "provenanceType": "authoritative",
+  "year": 1900,
+  "yearLabel": "1900（纽约州罗切斯特，售价 1 美元）",
+  "title": {
+    "zh": "柯达 Brownie 盒式相机",
+    "en": "Kodak Brownie Box Camera"
+  },
+  "subtitle": {
+    "zh": "一美元一只纸盒：摄影从实验室走进客厅的那一步",
+    "en": "A Cardboard Box for One Dollar: the Step That Moved Photography into the Living Room"
+  },
+  "institution": {
+    "name": "Science Museum Group (National Science and Media Museum, Bradford)",
+    "accessionNumber": "1928-667",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co15245",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/52/965/large_1928_0667__0001_.jpg"
+  },
+  "specs": [
+    {
+      "label": "出品",
+      "value": "伊士曼柯达公司（Eastman Kodak Co.），纽约州罗切斯特，1900 年 2 月"
+    },
+    {
+      "label": "设计者",
+      "value": "弗兰克·布朗内尔（Frank A. Brownell）；名字取自帕尔默·考克斯漫画里的棕色小精灵「Brownies」"
+    },
+    {
+      "label": "售价",
+      "value": "1 美元（同期一台专业相机约 20–50 美元）"
+    },
+    {
+      "label": "胶片",
+      "value": "117 型卷式胶片，6 格，画幅 2¼ × 3¼ 英寸（约 57 × 83 mm）"
+    },
+    {
+      "label": "机身",
+      "value": "纸板糊制方盒，固定焦点、单档快门、无任何可调参数"
+    },
+    {
+      "label": "尺寸",
+      "value": "85 × 130 × 85 mm，重 0.25 kg"
+    },
+    {
+      "label": "商业模式",
+      "value": "相机低价出售，冲洗与印片由柯达统一完成——1888 年「你按快门，其余交给我们」的延伸"
+    }
+  ],
+  "summary": {
+    "zh": "1900 年，柯达用一只纸板方盒把摄影的门票降到一美元。它没有光圈、没有快门速度、没有对焦——正因为什么都不可调，普通人才第一次不需要懂摄影就能拍照。随机出售的还有一整套产业安排：便宜的卷式胶片、邮寄冲洗、统一印片，以及「快照」这种全新的日常行为。摄影的历史从此不再只由发明家书写，而由数百万按快门的人共同书写。",
+    "en": "In 1900 Kodak dropped the price of admission to photography to one dollar: a cardboard box with no aperture, no shutter speed, no focus. Precisely because nothing could be adjusted, ordinary people could take pictures without knowing photography. Sold with it was an entire industrial arrangement — cheap roll film, mail-in processing, standard prints, and the snapshot as a new everyday act."
+  },
+  "lineage": {
+    "follows": [
+      "kodak-no1-camera-1891",
+      "talbot-mousetrap-camera-1835"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Science Museum Group",
+    "Kodak",
+    "Brownie",
+    "Snapshot",
+    "Mass Photography",
+    "1900",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}
