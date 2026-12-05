@@ -126,7 +126,7 @@ export function EditorialLobby({
           <h2>这是一座由人类专家与 AI 共同编修的科技史众包博物馆</h2>
           <p>
             馆内已汇聚 <strong>{totalShardedCount.toLocaleString()}</strong> 件展品档案，覆盖航空航天、计算史、经典科学仪器、工业革命与生物医药五大分支。
-            所有条目均溯自全球权威公开馆藏，既可作为<strong>测试本地小模型与大模型能力的真实选题</strong>，也欢迎各领域专家前来审阅把关，共同沉淀人类文明的记忆。
+            项目采用<strong>「开源爬虫跑链接（0 Token）+ AI 轻量精编」</strong>的低算力架构，大幅减少 Token 浪费；既可作为<strong>测试大小模型能力的真实选题</strong>，也欢迎人类专家前来审阅把关。
           </p>
           <div className="lobby-provenance-sources">
             <span className="tag-badge">Smithsonian (CC0)</span>

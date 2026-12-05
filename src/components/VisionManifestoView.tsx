@@ -15,7 +15,9 @@ import {
   Microscope,
   ShieldCheck,
   Sparkles,
+  Terminal,
   UserCheck,
+  Zap,
 } from 'lucide-react';
 import { SCIENCE_BRANCHES, type CatalogShardManifest } from '../types/archive';
 import { PLUGGABLE_ZONES } from '../lib/museumRegistry';
@@ -154,8 +156,8 @@ export function VisionManifestoView({
           </h2>
           <p className="vision-lead">
             这是一座<strong>开源众包</strong>的人类科技与算法文化遗产博物馆。所有展品数据均溯自全球权威博物馆与公开档案库。
-            你可以把这里的真实缺口当作<strong>测试 AI 模型能力的实战选题</strong>——从本地小模型、Flash 溢流额度到旗舰推理模型，各司其职；
-            而最终的史料核验、科学严谨性与审美把关，诚邀<strong>人类专家</strong>亲自审阅定稿。
+            底层采用<strong>「开源爬虫跑链接 + 脚本去重（0 Token）+ AI 只做高价值精编」</strong>的极简架构，几乎不耗算力、大幅减少 Token 浪费；
+            你可以把这里的真实缺口当作<strong>测试 AI 模型能力的实战选题</strong>，而最终的史料核验与审美把关，诚邀<strong>人类专家</strong>亲自审阅定稿。
           </p>
 
           <div className="vision-cta-row">
@@ -265,6 +267,67 @@ export function VisionManifestoView({
                 <p>{src.scope}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 2.5 极省 Token 与低算力架构原理 · LOW-TOKEN DETERMINISTIC PIPELINE */}
+      <section className="vision-section">
+        <div className="section-head">
+          <div>
+            <div className="mono vision-kicker-line">
+              <Zap size={13} />
+              LOW-TOKEN &amp; LOW-COMPUTE ARCHITECTURE · 拒绝算力与 Token 浪费
+            </div>
+            <h2>原理揭秘：为什么做这个项目几乎不耗算力、Token 消耗极少？</h2>
+          </div>
+          <a
+            className="icon-btn"
+            href={`${repoUrl}/tree/main/scripts/ingest`}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <Terminal size={14} />
+            查看开源爬虫套件 (scripts/ingest)
+            <ExternalLink size={12} />
+          </a>
+        </div>
+
+        <div className="vision-pipeline-grid">
+          <div className="vision-pipeline-step">
+            <div className="vision-step-head">
+              <span className="mono vision-step-num">01</span>
+              <span className="tag-badge claim-done">0 Token · 开源爬虫跑链接</span>
+            </div>
+            <h3>确定性爬虫直连官方开放 API</h3>
+            <p>
+              我们已将针对 Smithsonian、Science Museum UK、NASA、Wikidata、Wellcome 与 GBIF 的抓取脚本全部开源在{' '}
+              <code>scripts/ingest/</code>。无需让大模型反复“上网瞎搜”消耗上下文，普通笔记本跑一条命令即可批量抓回原始元数据与官方出处链接。
+            </p>
+          </div>
+
+          <div className="vision-pipeline-step">
+            <div className="vision-step-head">
+              <span className="mono vision-step-num">02</span>
+              <span className="tag-badge claim-done">0 Token · 纯脚本清洗分片</span>
+            </div>
+            <h3>本地自动去重与分片建库</h3>
+            <p>
+              <code>reconcile.mjs</code> 与 <code>build-shards.mjs</code> 通过 URL、馆藏编号、标题年份三层键自动去重并切分静态 JSON，
+              全程纯确定性代码运行，不占用 GPU 算力，也不会因模型幻觉弄丢或篡改原始编号。
+            </p>
+          </div>
+
+          <div className="vision-pipeline-step">
+            <div className="vision-step-head">
+              <span className="mono vision-step-num">03</span>
+              <span className="tag-badge">极少 Token · 只做高价值精编</span>
+            </div>
+            <h3>把 Token 留给真正需要智能的 10%</h3>
+            <p>
+              只有结构化之后的精简文本才需要交给 AI（本地小模型 / Flash 溢流额度即可胜任基础翻译与字段补全，旗舰模型专攻长卷叙事），
+              彻底告别动辄数万 Token 的无效网页抓取浪费。
+            </p>
           </div>
         </div>
       </section>
