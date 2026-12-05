@@ -1,29 +1,12 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T09:15:02.521Z",
+  "generatedAt": "2026-12-05T09:31:41.732Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
-  "totalIndexedExhibits": 4693,
+  "totalIndexedExhibits": 6952,
   "totalZones": 28,
   "openClaims": [],
   "topNeededZones": [
-    {
-      "branch": "bioscience",
-      "zone": "botany-natural-history",
-      "name": {
-        "zh": "本草图谱、植物标本与博物学",
-        "en": "Botany & Natural History"
-      },
-      "currentCount": 0,
-      "targetCount": 4000,
-      "gap": 4000,
-      "recommendedSources": [
-        "Smithsonian NMNH",
-        "Kew Gardens",
-        "Rijksmuseum",
-        "BHL"
-      ]
-    },
     {
       "branch": "bioscience",
       "zone": "earth-paleontology",
@@ -38,6 +21,23 @@
         "Smithsonian NMNH",
         "Natural History Museum UK",
         "Wikidata"
+      ]
+    },
+    {
+      "branch": "bioscience",
+      "zone": "botany-natural-history",
+      "name": {
+        "zh": "本草图谱、植物标本与博物学",
+        "en": "Botany & Natural History"
+      },
+      "currentCount": 969,
+      "targetCount": 4000,
+      "gap": 3031,
+      "recommendedSources": [
+        "Smithsonian NMNH",
+        "Kew Gardens",
+        "Rijksmuseum",
+        "BHL"
       ]
     },
     {
@@ -64,9 +64,9 @@
         "zh": "印刷、齿轮机械与热机动力",
         "en": "Print, Mechanics & Power"
       },
-      "currentCount": 6,
+      "currentCount": 467,
       "targetCount": 3000,
-      "gap": 2994,
+      "gap": 2533,
       "recommendedSources": [
         "Science Museum Group UK",
         "Deutsches Museum",
@@ -74,35 +74,36 @@
       ]
     },
     {
-      "branch": "industrial",
-      "zone": "photography-cinema",
+      "branch": "instruments",
+      "zone": "horology-navigation",
       "name": {
-        "zh": "摄影术、暗箱与电影机械",
-        "en": "Photography & Cinema Tech"
+        "zh": "精密计时、六分仪与大地测绘",
+        "en": "Horology & Navigation"
       },
       "currentCount": 0,
       "targetCount": 2500,
       "gap": 2500,
       "recommendedSources": [
+        "Royal Museums Greenwich",
         "Science Museum Group UK",
-        "George Eastman Museum",
-        "Smithsonian"
+        "The Met",
+        "Rijksmuseum"
       ]
     },
     {
-      "branch": "industrial",
-      "zone": "rail-maritime-transport",
+      "branch": "computing",
+      "zone": "silicon-supercomputing",
       "name": {
-        "zh": "蒸汽机车、船舶与土木桥梁",
-        "en": "Rail, Maritime & Civil"
+        "zh": "晶体管、航天软件与超算",
+        "en": "Silicon & Supercomputing"
       },
-      "currentCount": 0,
+      "currentCount": 3,
       "targetCount": 2500,
-      "gap": 2500,
+      "gap": 2497,
       "recommendedSources": [
-        "Science Museum Group UK",
+        "CHM",
         "Smithsonian NMAH",
-        "Europeana"
+        "Science Museum Group UK"
       ]
     }
   ],

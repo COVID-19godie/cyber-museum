@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T09:15:02.456Z",
-  "totalCount": 4693,
+  "generatedAt": "2026-12-05T09:31:41.574Z",
+  "totalCount": 6952,
   "byBranch": {
     "aerospace": 1383,
     "computing": 614,
     "instruments": 159,
-    "industrial": 1322,
-    "bioscience": 1215
+    "industrial": 2612,
+    "bioscience": 2184
   },
   "zones": [
     {
@@ -105,9 +105,11 @@
     {
       "branch": "industrial",
       "zone": "print-mechanics-power",
-      "count": 6,
+      "count": 467,
       "chunks": [
-        "./data/shards/industrial/print-mechanics-power/chunk-000.json"
+        "./data/shards/industrial/print-mechanics-power/chunk-000.json",
+        "./data/shards/industrial/print-mechanics-power/chunk-001.json",
+        "./data/shards/industrial/print-mechanics-power/chunk-002.json"
       ]
     },
     {
@@ -127,6 +129,18 @@
       ]
     },
     {
+      "branch": "bioscience",
+      "zone": "botany-natural-history",
+      "count": 969,
+      "chunks": [
+        "./data/shards/bioscience/botany-natural-history/chunk-000.json",
+        "./data/shards/bioscience/botany-natural-history/chunk-001.json",
+        "./data/shards/bioscience/botany-natural-history/chunk-002.json",
+        "./data/shards/bioscience/botany-natural-history/chunk-003.json",
+        "./data/shards/bioscience/botany-natural-history/chunk-004.json"
+      ]
+    },
+    {
       "branch": "industrial",
       "zone": "materials-metallurgy",
       "count": 1313,
@@ -138,6 +152,25 @@
         "./data/shards/industrial/materials-metallurgy/chunk-004.json",
         "./data/shards/industrial/materials-metallurgy/chunk-005.json",
         "./data/shards/industrial/materials-metallurgy/chunk-006.json"
+      ]
+    },
+    {
+      "branch": "industrial",
+      "zone": "photography-cinema",
+      "count": 499,
+      "chunks": [
+        "./data/shards/industrial/photography-cinema/chunk-000.json",
+        "./data/shards/industrial/photography-cinema/chunk-001.json",
+        "./data/shards/industrial/photography-cinema/chunk-002.json"
+      ]
+    },
+    {
+      "branch": "industrial",
+      "zone": "rail-maritime-transport",
+      "count": 330,
+      "chunks": [
+        "./data/shards/industrial/rail-maritime-transport/chunk-000.json",
+        "./data/shards/industrial/rail-maritime-transport/chunk-001.json"
       ]
     }
   ]
