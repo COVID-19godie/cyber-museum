@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "next-cube-1988",
+  "branch": "computing",
+  "zone": "personal-computing-retro",
+  "provenanceType": "authoritative",
+  "year": 1988,
+  "yearLabel": "1988–1990（NeXT，序列号 ABS191980）",
+  "title": {
+    "zh": "NeXT Computer（The Cube）",
+    "en": "NeXT Computer (\"The Cube\")"
+  },
+  "subtitle": {
+    "zh": "一台卖不动的黑色立方体，如何变成 macOS 的祖先与万维网的第一台服务器",
+    "en": "A Black Cube That Didn't Sell: Ancestor of macOS and the Web's First Server"
+  },
+  "institution": {
+    "name": "Science Museum Group (Science Museum, London)",
+    "accessionNumber": "2008-5019",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8094437",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/168/575/large_2008_5019.jpg"
+  },
+  "specs": [
+    {
+      "label": "制造者",
+      "value": "NeXT 公司（史蒂夫·乔布斯 1985 年离开苹果后创办）；本件产地日本，序列号 ABS191980"
+    },
+    {
+      "label": "机箱",
+      "value": "305 mm（1 英尺）镁合金压铸立方体，业内通称「The Cube」"
+    },
+    {
+      "label": "处理器",
+      "value": "Motorola 68030 + 68882 浮点协处理器 + 56001 数字信号处理器（DSP）"
+    },
+    {
+      "label": "存储",
+      "value": "256 MB 磁光盘驱动器（可加硬盘）"
+    },
+    {
+      "label": "显示",
+      "value": "17 英寸 1120 × 832 像素，四级灰度，内置扬声器"
+    },
+    {
+      "label": "系统",
+      "value": "NeXTSTEP——基于 Unix（Mach + BSD），Display PostScript 图形层，Objective-C 开发"
+    },
+    {
+      "label": "售价",
+      "value": "约 6,500 美元（教育市场价），面向高校与科研"
+    },
+    {
+      "label": "历史位置",
+      "value": "蒂姆·伯纳斯-李在 NeXT 上写出 WorldWideWeb，并使同型机成为世界第一台 Web 服务器"
+    }
+  ],
+  "summary": {
+    "zh": "乔布斯离开苹果后的作品：一台一英尺见方的镁合金立方体，塞进 68030、DSP、磁光盘和一块 17 英寸灰度屏，跑着基于 Unix 的 NeXTSTEP。——硬件只卖出约五万台，商业上是一场失败。但它留下了两样东西：NeXTSTEP 在 1996 年被苹果收购后成为 macOS（以及后来的 iOS）的内核血脉；蒂姆·伯纳斯-李在这样一台机器上写出了万维网的第一个浏览器与服务器。",
+    "en": "Jobs's post-Apple project: a one-foot magnesium cube packed with a 68030, a DSP, a magneto-optical drive and a 17-inch grayscale display, running the Unix-based NeXTSTEP. The hardware sold only tens of thousands — a commercial failure. But it left two things behind: after Apple bought NeXT in 1996, NeXTSTEP became the lineage of macOS and later iOS; and Tim Berners-Lee wrote the first web browser and server on a machine of this model."
+  },
+  "lineage": {
+    "follows": [
+      "macintosh-128k-1984"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Science Museum Group",
+    "NeXT",
+    "NeXTSTEP",
+    "Unix",
+    "World Wide Web",
+    "1988",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

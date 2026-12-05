@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "altair-8800b-1977",
+  "branch": "computing",
+  "zone": "personal-computing-retro",
+  "provenanceType": "authoritative",
+  "year": 1977,
+  "yearLabel": "1977–1982（MITS 出品，Altair 8800b）",
+  "title": {
+    "zh": "Altair 8800b 微机",
+    "en": "Altair 8800b Microcomputer"
+  },
+  "subtitle": {
+    "zh": "一排开关、一排灯：计算机第一次被搬上桌面，却还没有键盘",
+    "en": "Switches and Lights: the Computer Reached the Desktop Before It Had a Keyboard"
+  },
+  "institution": {
+    "name": "Science Museum Group (Science Museum, London)",
+    "accessionNumber": "2014-41",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8384537",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/52/105/large_e2013_512_1__0001_.jpg"
+  },
+  "specs": [
+    {
+      "label": "制造者",
+      "value": "微型仪器与遥测系统公司（MITS, Micro Instrumentation and Telemetry Systems），美国新墨西哥州"
+    },
+    {
+      "label": "设计者",
+      "value": "埃德·罗伯茨（Ed Roberts, 1941–2010），MITS 创始人"
+    },
+    {
+      "label": "处理器",
+      "value": "Intel 8080（MITS 以每片 75 美元拿货，当时零售价 350 美元）"
+    },
+    {
+      "label": "售价",
+      "value": "整机套件低于 400 美元"
+    },
+    {
+      "label": "操作方式",
+      "value": "前面板拨动开关输入二进制指令，LED 灯读出结果；无键盘、无显示器"
+    },
+    {
+      "label": "本件来源",
+      "value": "1970 年代末由肯特郡一所中学的技术主管从美国自行带回英国（前开关面板式 Altair 从未在英国正式销售）"
+    }
+  ],
+  "summary": {
+    "zh": "MITS 为爱好者做的第一台「买得起的整机」。它没有键盘和屏幕，程序靠一排拨动开关逐位敲入，结果靠一排 LED 读出——用今天的眼光几乎不可用，却证明了微处理器可以把一台计算机的价格压到普通人一年积蓄之内的零头。1975 年上市时，罗伯茨只指望卖出几百套，第一个月就卖出了数千套。个人计算机的历史从这一排开关开始。",
+    "en": "MITS's first genuinely affordable complete machine for hobbyists. With no keyboard or screen, programs went in bit by bit through toggle switches and results came back as LEDs — nearly unusable today, yet it proved a microprocessor could put a computer within reach of an ordinary person's savings. Roberts expected a few hundred kits; thousands sold in the first month. Personal computing starts at this row of switches."
+  },
+  "lineage": {
+    "follows": [],
+    "precedes": [
+      "apple-ii-1977",
+      "ibm-pc-5150-1981"
+    ]
+  },
+  "tags": [
+    "Science Museum Group",
+    "Altair",
+    "MITS",
+    "Intel 8080",
+    "Homebrew",
+    "1975",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}
