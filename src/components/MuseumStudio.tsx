@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import {
   AlertTriangle,
   Award,
+  BookOpen,
   Bot,
   CheckCircle2,
   ClipboardCopy,
@@ -17,6 +18,8 @@ import {
   Trophy,
   User,
 } from 'lucide-react';
+import humanGuideMd from '../../docs/HUMAN_GUIDE.md?raw';
+import agentsProtocolMd from '../../AGENTS.md?raw';
 import {
   SCIENCE_BRANCHES,
   type CatalogShardManifest,
@@ -36,7 +39,7 @@ interface MuseumStudioProps {
   repoUrl: string;
 }
 
-type StudioTab = 'zones' | 'claims' | 'dedup' | 'rewards' | 'github';
+type StudioTab = 'zones' | 'claims' | 'dedup' | 'rewards' | 'guide' | 'github';
 
 function normalizeUrlClient(raw: string): string {
   if (!raw.trim()) return '';
@@ -186,6 +189,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
   const [branchFilter, setBranchFilter] = useState<'all' | ScienceBranchId>('all');
   const [dedupIndex, setDedupIndex] = useState<DedupIndex | null>(null);
   const [rewards, setRewards] = useState<RewardsLedger | null>(null);
+  const [guideMode, setGuideMode] = useState<'human' | 'ai'>('human');
   const [copiedId, setCopiedId] = useState<string | null>(null);
 
   // Dedup checker inputs
@@ -250,6 +254,48 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
   const totalTarget = useMemo(
     () => PLUGGABLE_ZONES.reduce((acc, z) => acc + (z.targetCount ?? 1000), 0),
     []
+  );
+
+  const aiContextPayload = useMemo(() => {
+    const openClaims = CLAIM_LOCKS.filter((c) => c.status === 'open').map((c) => ({
+      id: c.id,
+      branch: c.branch,
+      zone: c.zone,
+      source: c.source,
+      targetItems: c.targetItems,
+    }));
+    const topNeededZones = [...PLUGGABLE_ZONES]
+      .map((z) => {
+        const current = zoneCounts.get(`${z.branch}/${z.id}`) ?? 0;
+        const target = z.targetCount ?? 1000;
+        return { branch: z.branch, zone: z.id, current, target, gap: Math.max(0, target - current) };
+      })
+      .sort((a, b) => b.gap - a.gap)
+      .slice(0, 5);
+    return {
+      studioRoute: '#/studio',
+      activeTab: tab,
+      totalZones: PLUGGABLE_ZONES.length,
+      totalIndexed: shardManifest?.totalCount ?? 0,
+      openClaims,
+      topNeededZones,
+      manifestUrl: './data/ai-agent-manifest.json',
+      dedupIndexUrl: './data/dedup-index.json',
+    };
+  }, [tab, zoneCounts, shardManifest]);
+
+  const aiTakeoverPack = useMemo(
+    () =>
+      [
+        `# AI AGENT TAKEOVER PACK (COVID-19godie/cyber-museum)`,
+        `1. Read AGENTS.md & public/data/ai-agent-manifest.json first (do NOT scan whole repo).`,
+        `2. Open claims available: ${aiContextPayload.openClaims.map((c) => c.id).join(', ') || 'none'}`,
+        `3. Top needed zone: ${aiContextPayload.topNeededZones[0]?.branch}/${aiContextPayload.topNeededZones[0]?.zone} (gap: ${aiContextPayload.topNeededZones[0]?.gap})`,
+        `4. Zero-token dedup + auto-route command:`,
+        `   node scripts/ingest/reconcile.mjs raw.json --out ingest/batch.json --low pending.json`,
+        `5. Gate before PR: npm run validate:archives && npm run build`,
+      ].join('\n'),
+    [aiContextPayload]
   );
 
   const filteredZones = useMemo(
@@ -460,6 +506,11 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
 
   return (
     <main className="editorial-shell">
+      <script
+        id="museum-ai-context"
+        type="application/json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(aiContextPayload) }}
+      />
       <header className="pavilion-header">
         <div>
           <span className="kicker">MUSEUM STUDIO · GITHUB-BACKED CMS &amp; COLLABORATION WORKBENCH</span>
@@ -467,6 +518,16 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
           <p className="pavilion-tagline">
             0-Token 算法预筛 + 紧凑结构化 Agent 提示词 + Git 自动核算 Rewards 升级体系（纯静态架构，不消耗家用宽带）。
           </p>
+        </div>
+        <div className="studio-actions">
+          <button
+            className="btn-primary"
+            data-ai-action="copy-takeover-pack"
+            onClick={() => copyText('ai-takeover', aiTakeoverPack)}
+          >
+            <Bot size={14} />
+            {copiedId === 'ai-takeover' ? '已复制 AI 接管指令包' : '复制 AI 接管指令包'}
+          </button>
         </div>
       </header>
 
@@ -500,19 +561,22 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
       {/* Studio Tabs */}
       <div className="pavilion-toolbar" style={{ marginBottom: 16 }}>
         <div className="mode-switch">
-          <button className={tab === 'zones' ? 'active' : ''} onClick={() => setTab('zones')}>
+          <button data-ai-tab="zones" className={tab === 'zones' ? 'active' : ''} onClick={() => setTab('zones')}>
             <Layers size={14} /> 展区蓝图 ({PLUGGABLE_ZONES.length})
           </button>
-          <button className={tab === 'claims' ? 'active' : ''} onClick={() => setTab('claims')}>
+          <button data-ai-tab="claims" className={tab === 'claims' ? 'active' : ''} onClick={() => setTab('claims')}>
             <Lock size={14} /> 认领锁 &amp; 提示词 ({CLAIM_LOCKS.length})
           </button>
-          <button className={tab === 'dedup' ? 'active' : ''} onClick={() => setTab('dedup')}>
+          <button data-ai-tab="dedup" className={tab === 'dedup' ? 'active' : ''} onClick={() => setTab('dedup')}>
             <Database size={14} /> 查重与自动归类
           </button>
-          <button className={tab === 'rewards' ? 'active' : ''} onClick={() => setTab('rewards')}>
+          <button data-ai-tab="rewards" className={tab === 'rewards' ? 'active' : ''} onClick={() => setTab('rewards')}>
             <Trophy size={14} /> 策展荣誉榜
           </button>
-          <button className={tab === 'github' ? 'active' : ''} onClick={() => setTab('github')}>
+          <button data-ai-tab="guide" className={tab === 'guide' ? 'active' : ''} onClick={() => setTab('guide')}>
+            <BookOpen size={14} /> 使用说明 (人类/AI)
+          </button>
+          <button data-ai-tab="github" className={tab === 'github' ? 'active' : ''} onClick={() => setTab('github')}>
             <KeyRound size={14} /> GitHub 直连
           </button>
         </div>
@@ -884,6 +948,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
               粘贴采集原始 JSON 数组（或命令行运行 <code>npm run reconcile -- raw.json</code>）：自动剔除冲突项，高/中置信度直接路由至对应展区，低置信度单独剥离给 Flash Agent。
             </p>
             <textarea
+              data-ai-field="batch-raw"
               className="studio-textarea"
               rows={7}
               value={batchRaw}
@@ -891,7 +956,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
               placeholder='[{"id":"...","title":{"en":"..."},"year":1969,"officialPage":"https://..."}]'
             />
             <div className="studio-actions" style={{ marginTop: 10 }}>
-              <button className="btn-primary" onClick={runBatchTriage}>
+              <button data-ai-action="run-batch-triage" className="btn-primary" onClick={runBatchTriage}>
                 运行查重剥离与自动归类
               </button>
             </div>
@@ -1009,7 +1074,50 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
         </section>
       )}
 
-      {/* TAB 5: GitHub 直连办公 */}
+      {/* TAB 5: 使用说明 (人类 / AI) */}
+      {tab === 'guide' && (
+        <section className="studio-panel">
+          <div className="studio-zone-head" style={{ marginBottom: 14 }}>
+            <div className="provenance-pills">
+              <button
+                data-ai-action="guide-human"
+                className={`prov-pill ${guideMode === 'human' ? 'active' : ''}`}
+                onClick={() => setGuideMode('human')}
+              >
+                <User size={13} style={{ verticalAlign: 'middle', marginRight: 4 }} />
+                人类策展与协作手册 (`docs/HUMAN_GUIDE.md`)
+              </button>
+              <button
+                data-ai-action="guide-ai"
+                className={`prov-pill ${guideMode === 'ai' ? 'active' : ''}`}
+                onClick={() => setGuideMode('ai')}
+              >
+                <Bot size={13} style={{ verticalAlign: 'middle', marginRight: 4 }} />
+                AI Agent 零冗余接管协议 (`AGENTS.md`)
+              </button>
+            </div>
+            <button
+              className="icon-btn"
+              data-ai-action="copy-active-guide"
+              onClick={() =>
+                copyText('active-guide', guideMode === 'human' ? humanGuideMd : agentsProtocolMd)
+              }
+            >
+              <ClipboardCopy size={13} />
+              {copiedId === 'active-guide'
+                ? '已复制全文'
+                : guideMode === 'human'
+                ? '复制人类手册'
+                : '复制 AI 接管协议'}
+            </button>
+          </div>
+          <pre className="studio-guide-doc">
+            {guideMode === 'human' ? humanGuideMd : agentsProtocolMd}
+          </pre>
+        </section>
+      )}
+
+      {/* TAB 6: GitHub 直连办公 */}
       {tab === 'github' && (
         <section className="studio-panel">
           <h3>GitHub 直连办公设置（零服务器、免穿透）</h3>

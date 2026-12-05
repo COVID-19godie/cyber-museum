@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-05T08:33:11.932Z",
+  "repo": "COVID-19godie/cyber-museum",
+  "studioHashRoute": "#/studio",
+  "totalIndexedExhibits": 310,
+  "totalZones": 28,
+  "openClaims": [
+    {
+      "id": "aerospace-rocketry-apollo-smithsonian",
+      "branch": "aerospace",
+      "zone": "rocketry-apollo",
+      "source": "Smithsonian Open Access API (NASM)",
+      "scope": "unit_code:NASM AND (Apollo OR Saturn OR Rocket) with CC0 media",
+      "targetItems": 1500
+    },
+    {
+      "id": "bioscience-medical-wellcome",
+      "branch": "bioscience",
+      "zone": "medical-genetics",
+      "source": "Wellcome Collection & Science Museum Group",
+      "scope": "Microbiology, X-ray, genetics & medical instrumentation (CC0/CC-BY)",
+      "targetItems": 1200
+    },
+    {
+      "id": "computing-ancient-calc-smg",
+      "branch": "computing",
+      "zone": "ancient-mechanical-calc",
+      "source": "Science Museum Group UK API",
+      "scope": "Computing & Mathematical Instruments (pre-1930)",
+      "targetItems": 600
+    },
+    {
+      "id": "industrial-materials-met-cleveland",
+      "branch": "industrial",
+      "zone": "materials-metallurgy",
+      "source": "The Met Open Access & Cleveland Museum of Art",
+      "scope": "Historical metallurgy, ceramics, astronomical metalwork (CC0)",
+      "targetItems": 1500
+    }
+  ],
+  "topNeededZones": [
+    {
+      "branch": "bioscience",
+      "zone": "botany-natural-history",
+      "name": {
+        "zh": "本草图谱、植物标本与博物学",
+        "en": "Botany & Natural History"
+      },
+      "currentCount": 0,
+      "targetCount": 4000,
+      "gap": 4000,
+      "recommendedSources": [
+        "Smithsonian NMNH",
+        "Kew Gardens",
+        "Rijksmuseum",
+        "BHL"
+      ]
+    },
+    {
+      "branch": "bioscience",
+      "zone": "earth-paleontology",
+      "name": {
+        "zh": "地球物理、深海与古生物",
+        "en": "Earth, Ocean & Fossils"
+      },
+      "currentCount": 4,
+      "targetCount": 4000,
+      "gap": 3996,
+      "recommendedSources": [
+        "Smithsonian NMNH",
+        "Natural History Museum UK",
+        "Wikidata"
+      ]
+    },
+    {
+      "branch": "computing",
+      "zone": "personal-computing-retro",
+      "name": {
+        "zh": "个人微机与图形界面黎明",
+        "en": "Personal Computing & GUI"
+      },
+      "currentCount": 0,
+      "targetCount": 3000,
+      "gap": 3000,
+      "recommendedSources": [
+        "CHM",
+        "Living Computers",
+        "Internet Archive",
+        "GitHub"
+      ]
+    },
+    {
+      "branch": "industrial",
+      "zone": "materials-metallurgy",
+      "name": {
+        "zh": "冶金铸造、陶瓷与现代材料",
+        "en": "Metallurgy, Ceramics & Materials"
+      },
+      "currentCount": 0,
+      "targetCount": 3000,
+      "gap": 3000,
+      "recommendedSources": [
+        "The Met",
+        "Cleveland Museum of Art",
+        "Rijksmuseum",
+        "Science Museum"
+      ]
+    },
+    {
+      "branch": "bioscience",
+      "zone": "medical-genetics",
+      "name": {
+        "zh": "微生物学、医学影像与基因",
+        "en": "Medicine & Genetics"
+      },
+      "currentCount": 4,
+      "targetCount": 3000,
+      "gap": 2996,
+      "recommendedSources": [
+        "Science Museum Group UK",
+        "Wellcome Collection",
+        "Smithsonian"
+      ]
+    },
+    {
+      "branch": "industrial",
+      "zone": "print-mechanics-power",
+      "name": {
+        "zh": "印刷、齿轮机械与热机动力",
+        "en": "Print, Mechanics & Power"
+      },
+      "currentCount": 6,
+      "targetCount": 3000,
+      "gap": 2994,
+      "recommendedSources": [
+        "Science Museum Group UK",
+        "Deutsches Museum",
+        "Smithsonian"
+      ]
+    }
+  ],
+  "commands": {
+    "reconcileZeroToken": "node scripts/ingest/reconcile.mjs <raw.json> --out ingest/<zone>.json --low pending.json",
+    "validateAll": "npm run validate:archives",
+    "buildAll": "npm run build"
+  },
+  "browserDomHooks": {
+    "contextScriptId": "museum-ai-context",
+    "tabSelector": "[data-ai-tab=\"<zones|claims|dedup|rewards|guide|github>\"]",
+    "actionSelector": "[data-ai-action=\"<action-name>\"]",
+    "fieldSelector": "[data-ai-field=\"<field-name>\"]"
+  }
+}
