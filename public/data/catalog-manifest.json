@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T14:33:22.905Z",
-  "totalCount": 21280,
+  "generatedAt": "2026-12-05T14:42:31.354Z",
+  "totalCount": 21546,
   "byBranch": {
     "aerospace": 3371,
     "computing": 3834,
-    "instruments": 3155,
+    "instruments": 3421,
     "industrial": 5429,
     "bioscience": 5491
   },
@@ -288,11 +288,13 @@
     {
       "branch": "instruments",
       "zone": "optics-astronomy",
-      "count": 579,
+      "count": 845,
       "chunks": [
         "./data/shards/instruments/optics-astronomy/chunk-000.json",
         "./data/shards/instruments/optics-astronomy/chunk-001.json",
-        "./data/shards/instruments/optics-astronomy/chunk-002.json"
+        "./data/shards/instruments/optics-astronomy/chunk-002.json",
+        "./data/shards/instruments/optics-astronomy/chunk-003.json",
+        "./data/shards/instruments/optics-astronomy/chunk-004.json"
       ]
     },
     {

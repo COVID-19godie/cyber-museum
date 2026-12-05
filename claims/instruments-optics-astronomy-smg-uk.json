@@ -1,0 +1,21 @@
+{
+  "id": "instruments-optics-astronomy-smg-uk",
+  "branch": "instruments",
+  "zone": "optics-astronomy",
+  "source": "Science Museum Group UK Open Collection API",
+  "scope": "Telescopes, spectroscopes, prisms, gratings, interferometers, celestial globes and observatory instruments",
+  "status": "completed",
+  "assignee": "workbuddy-agent",
+  "assigneeType": "agent",
+  "targetItems": 262,
+  "ingestedItems": 266,
+  "updatedAt": "2026-12-05",
+  "expiresAt": "2026-12-12",
+  "rewardXpEstimate": 470,
+  "acceptanceCriteria": [
+    "CC0 / Public Domain / 开源协议",
+    "含有效 officialPage 与非空中文标题",
+    "通过 reconcile.mjs 0-Token 查重且 validate:archives 0 错误"
+  ],
+  "notes": "scripts/ingest/smg-uk.mjs 的 optics 模式：15 组检索词配额取样，类目关键词过滤 + 负面词表剔除星云照片、立体照片、幻灯片、卡片等非器物条目；中文标题按光学品类细分（折射/反射望远镜、光谱仪、衍射光栅、天球仪…）→ ingest/smg-optics.json，年代 1500–1990。"
+}
