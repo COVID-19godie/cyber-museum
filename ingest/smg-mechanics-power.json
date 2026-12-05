@@ -8,7 +8,7 @@
     "year": 1818,
     "yearLabel": "1818-1851",
     "title": {
-      "zh": "火箭推进器：Vertical Reciprocating Steam Engine Model",
+      "zh": "立式往复式蒸汽机模型",
       "en": "Vertical Reciprocating Steam Engine Model"
     },
     "subtitle": {
@@ -23,11 +23,11 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8419242/vertical-reciprocating-steam-engine-model",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Vertical Reciprocating Steam Engine Model」（1818-1851），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这是一台立式往复式蒸汽机模型，展示活塞在气缸内往复运动并输出动力的基本结构。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "蒸汽机",
+      "往复式",
+      "机械模型"
     ],
     "_routing": {
       "confidence": "medium",
@@ -46,7 +46,7 @@
     "year": 1848,
     "yearLabel": "1848-1850",
     "title": {
-      "zh": "火箭推进器：Inverted Vertical Steam Engine, 1848-1850",
+      "zh": "倒置立式蒸汽机（1848—1850）",
       "en": "Inverted Vertical Steam Engine, 1848-1850"
     },
     "subtitle": {
@@ -61,11 +61,11 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co51058/inverted-vertical-steam-engine-1848-1850",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Inverted Vertical Steam Engine, 1848-1850」（1848-1850），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这台倒置立式蒸汽机制造于1848至1850年间，呈现气缸倒置布置的立式蒸汽机结构。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "蒸汽机",
+      "倒置立式",
+      "动力机械"
     ],
     "_routing": {
       "confidence": "medium",
@@ -84,7 +84,7 @@
     "year": 1880,
     "yearLabel": "1880",
     "title": {
-      "zh": "火箭推进器：Model of steam engine, sectioned",
+      "zh": "剖视蒸汽机模型",
       "en": "Model of steam engine, sectioned"
     },
     "subtitle": {
@@ -99,11 +99,11 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co48319/model-of-steam-engine-sectioned",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of steam engine, sectioned」（1880），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这是一件剖开的蒸汽机模型，通过剖面展示气缸、活塞等内部构造与工作关系。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "蒸汽机",
+      "剖视模型",
+      "机械结构"
     ],
     "_routing": {
       "confidence": "medium",
@@ -122,7 +122,7 @@
     "year": 1887,
     "yearLabel": "1887-1893",
     "title": {
-      "zh": "火箭推进器：'No dead centre' Steam Engine, 1887",
+      "zh": "无死点蒸汽机（1887）",
       "en": "'No dead centre' Steam Engine, 1887"
     },
     "subtitle": {
@@ -137,11 +137,11 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co50994/no-dead-centre-steam-engine-1887",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「'No dead centre' Steam Engine, 1887」（1887-1893），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这台1887年的无死点蒸汽机模型，展示避免活塞处于死点位置的设计方案。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "蒸汽机",
+      "无死点机构",
+      "机械设计"
     ],
     "_routing": {
       "confidence": "medium",
@@ -160,7 +160,7 @@
     "year": 1900,
     "yearLabel": "1900",
     "title": {
-      "zh": "火箭推进器：High Speed Vertical Steam Engine, c. 1900",
+      "zh": "高速立式蒸汽机（约1900年）",
       "en": "High Speed Vertical Steam Engine, c. 1900"
     },
     "subtitle": {
@@ -175,11 +175,11 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co50747/high-speed-vertical-steam-engine-c-1900",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「High Speed Vertical Steam Engine, c. 1900」（1900），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这台约1900年的高速立式蒸汽机，体现立式布置下提高运转速度的设计特点。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "蒸汽机",
+      "高速",
+      "立式"
     ],
     "_routing": {
       "confidence": "medium",
@@ -198,7 +198,7 @@
     "year": 1805,
     "yearLabel": "1805-1806",
     "title": {
-      "zh": "火箭推进器：Trevithick's High Pressure Steam Engine and Boiler, c. 1806",
+      "zh": "特里维西克高压蒸汽机与锅炉（约1806）",
       "en": "Trevithick's High Pressure Steam Engine and Boiler, c. 1806"
     },
     "subtitle": {
@@ -213,11 +213,12 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co51033/trevithicks-high-pressure-steam-engine-and-boiler-c-1806",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Trevithick's High Pressure Steam Engine and Boiler, c. 1806」（1805-1806），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这件约1806年的模型展示特里维西克高压蒸汽机及其配套锅炉的组合结构。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "蒸汽机",
+      "高压",
+      "锅炉",
+      "特里维西克"
     ],
     "_routing": {
       "confidence": "medium",
@@ -236,7 +237,7 @@
     "year": 1901,
     "yearLabel": "1901",
     "title": {
-      "zh": "火箭推进器：Willans Central-valve High Speed Steam Engine 1901",
+      "zh": "威兰斯中央阀高速蒸汽机（1901）",
       "en": "Willans Central-valve High Speed Steam Engine 1901"
     },
     "subtitle": {
@@ -251,11 +252,11 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co51006/willans-central-valve-high-speed-steam-engine-1901",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Willans Central-valve High Speed Steam Engine 1901」（1901），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这台1901年的威兰斯中央阀高速蒸汽机，呈现中央配气阀与高速运转的结合。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "蒸汽机",
+      "中央配气阀",
+      "高速"
     ],
     "_routing": {
       "confidence": "medium",
@@ -274,7 +275,7 @@
     "year": 1825,
     "yearLabel": "1825",
     "title": {
-      "zh": "火箭推进器：Samuel Clegg Steam Engine Model",
+      "zh": "塞缪尔·克莱格蒸汽机模型",
       "en": "Samuel Clegg Steam Engine Model"
     },
     "subtitle": {
@@ -289,11 +290,11 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8410960/samuel-clegg-steam-engine-model",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Samuel Clegg Steam Engine Model」（1825），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这是一件塞缪尔·克莱格蒸汽机模型，用于展示其所设计蒸汽机的构造原理。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "蒸汽机",
+      "机械模型",
+      "克莱格"
     ],
     "_routing": {
       "confidence": "medium",
@@ -312,7 +313,7 @@
     "year": 1880,
     "yearLabel": "1880",
     "title": {
-      "zh": "火箭推进器：Crosby steam engine indicators",
+      "zh": "克罗斯比蒸汽机示功器",
       "en": "Crosby steam engine indicators"
     },
     "subtitle": {
@@ -327,11 +328,11 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co51475/crosby-steam-engine-indicators",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Crosby steam engine indicators」（1880），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这组克罗斯比蒸汽机示功器用于记录气缸内压力随活塞行程变化的图示。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "示功器",
+      "蒸汽机",
+      "测量仪器"
     ],
     "_routing": {
       "confidence": "medium",
@@ -350,7 +351,7 @@
     "year": 1884,
     "yearLabel": "1884",
     "title": {
-      "zh": "火箭推进器：Steam engine indicator by Casartelli",
+      "zh": "卡萨泰利蒸汽机示功器",
       "en": "Steam engine indicator by Casartelli"
     },
     "subtitle": {
@@ -365,11 +366,11 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8404494/steam-engine-indicator-by-casartelli",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Steam engine indicator by Casartelli」（1884），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这件卡萨泰利制造的蒸汽机示功器，用于测量并绘制蒸汽机气缸的压力变化图。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "示功器",
+      "精密仪器",
+      "卡萨泰利"
     ],
     "_routing": {
       "confidence": "medium",
@@ -388,7 +389,7 @@
     "year": 1914,
     "yearLabel": "1914",
     "title": {
-      "zh": "火箭推进器：non-rotary steam engine model",
+      "zh": "非回转式蒸汽机模型",
       "en": "non-rotary steam engine model"
     },
     "subtitle": {
@@ -403,11 +404,11 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8404986/non-rotary-steam-engine-model",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「non-rotary steam engine model」（1914），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这是一件非回转式蒸汽机模型，展示不依赖旋转运动的蒸汽动力输出方式。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "蒸汽机",
+      "非回转式",
+      "机械模型"
     ],
     "_routing": {
       "confidence": "medium",
@@ -426,7 +427,7 @@
     "year": 1880,
     "yearLabel": "1880",
     "title": {
-      "zh": "火箭推进器：Simplex patent steam engine indicator",
+      "zh": "Simplex 专利蒸汽机示功器",
       "en": "Simplex patent steam engine indicator"
     },
     "subtitle": {
@@ -441,11 +442,11 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co51474/simplex-patent-steam-engine-indicator",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Simplex patent steam engine indicator」（1880），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这件 Simplex 专利蒸汽机示功器，是以专利设计记录气缸压力变化的测量仪器。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "示功器",
+      "专利设计",
+      "测量仪器"
     ],
     "_routing": {
       "confidence": "medium",
@@ -464,7 +465,7 @@
     "year": 1880,
     "yearLabel": "1880",
     "title": {
-      "zh": "火箭推进器：Model triple expansion marine steam engine",
+      "zh": "三胀式船用蒸汽机模型",
       "en": "Model triple expansion marine steam engine"
     },
     "subtitle": {
@@ -479,11 +480,12 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co444291/model-triple-expansion-marine-steam-engine",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model triple expansion marine steam engine」（1880），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这件三胀式船用蒸汽机模型，展示蒸汽在三级气缸中逐级膨胀做功的构造。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "蒸汽机",
+      "三胀式",
+      "船用动力",
+      "机械模型"
     ],
     "_routing": {
       "confidence": "medium",
@@ -502,7 +504,7 @@
     "year": 1870,
     "yearLabel": "1870",
     "title": {
-      "zh": "火箭推进器：Harvey & Co Oscillating cylinder steam engine",
+      "zh": "哈维公司摆动气缸蒸汽机",
       "en": "Harvey & Co Oscillating cylinder steam engine"
     },
     "subtitle": {
@@ -517,11 +519,11 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co51053/harvey-co-oscillating-cylinder-steam-engine",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Harvey & Co Oscillating cylinder steam engine」（1870），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这件哈维公司摆动气缸蒸汽机，展示气缸可摆动以适应连杆运动的机构设计。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "蒸汽机",
+      "摆动气缸",
+      "机械设计"
     ],
     "_routing": {
       "confidence": "medium",
@@ -540,7 +542,7 @@
     "year": 1911,
     "yearLabel": "1911",
     "title": {
-      "zh": "火箭推进器：Steam Engine and Direct Current Generator",
+      "zh": "蒸汽机与直流发电机",
       "en": "Steam Engine and Direct Current Generator"
     },
     "subtitle": {
@@ -555,11 +557,11 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8411222/steam-engine-and-direct-current-generator",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Steam Engine and Direct Current Generator」（1911），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这套装置由蒸汽机与直流发电机组成，展示蒸汽动力转换为直流电能的方式。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "蒸汽机",
+      "直流发电机",
+      "能量转换"
     ],
     "_routing": {
       "confidence": "medium",
@@ -578,7 +580,7 @@
     "year": 1857,
     "yearLabel": "circa 1862-1910",
     "title": {
-      "zh": "火箭推进器：Isaac Storey & Sons steam engine indicator",
+      "zh": "艾萨克·斯托里父子公司蒸汽机示功器",
       "en": "Isaac Storey & Sons steam engine indicator"
     },
     "subtitle": {
@@ -593,11 +595,11 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8598896/isaac-storey-sons-steam-engine-indicator",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Isaac Storey & Sons steam engine indicator」（circa 1862-1910），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这件艾萨克·斯托里父子公司出品的蒸汽机示功器，用于绘制气缸压力变化图。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "示功器",
+      "测量仪器",
+      "斯托里"
     ],
     "_routing": {
       "confidence": "medium",
@@ -616,7 +618,7 @@
     "year": 1851,
     "yearLabel": "1851",
     "title": {
-      "zh": "火箭推进器：Steam Engine, Hick and Son",
+      "zh": "希克父子公司蒸汽机",
       "en": "Steam Engine, Hick and Son"
     },
     "subtitle": {
@@ -631,11 +633,11 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8615019/steam-engine-hick-and-son",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Steam Engine, Hick and Son」（1851），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这台希克父子公司制造的蒸汽机，展示其机械构造与蒸汽动力输出方式。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "蒸汽机",
+      "机械制造",
+      "希克"
     ],
     "_routing": {
       "confidence": "medium",
@@ -654,7 +656,7 @@
     "year": 1879,
     "yearLabel": "1879-1896",
     "title": {
-      "zh": "火箭推进器：Crosby steam engine indicator, in box",
+      "zh": "盒装克罗斯比蒸汽机示功器",
       "en": "Crosby steam engine indicator, in box"
     },
     "subtitle": {
@@ -669,11 +671,11 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co51443/crosby-steam-engine-indicator-in-box",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Crosby steam engine indicator, in box」（1879-1896），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这是一件装盒保存的克罗斯比蒸汽机示功器，属记录气缸压力变化的测量仪器。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "示功器",
+      "测量仪器",
+      "盒装"
     ],
     "_routing": {
       "confidence": "medium",
@@ -692,7 +694,7 @@
     "year": 1878,
     "yearLabel": "1878-1890",
     "title": {
-      "zh": "火箭推进器：Kenyon's pistonless steam engine indicator, 1878",
+      "zh": "凯尼恩无活塞蒸汽机示功器（1878）",
       "en": "Kenyon's pistonless steam engine indicator, 1878"
     },
     "subtitle": {
@@ -707,11 +709,11 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co51438/kenyons-pistonless-steam-engine-indicator-1878",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Kenyon's pistonless steam engine indicator, 1878」（1878-1890），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这件1878年的凯尼恩无活塞蒸汽机示功器，采用无活塞结构记录压力变化。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "示功器",
+      "无活塞结构",
+      "压力测量"
     ],
     "_routing": {
       "confidence": "medium",
@@ -730,7 +732,7 @@
     "year": 1850,
     "yearLabel": "1850",
     "title": {
-      "zh": "火箭推进器：Model table steam engine, c.1850.",
+      "zh": "台式蒸汽机模型（约1850年）",
       "en": "Model table steam engine, c.1850."
     },
     "subtitle": {
@@ -745,11 +747,11 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co444288/model-table-steam-engine-c-1850",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model table steam engine, c.1850.」（1850），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这件约1850年的台式蒸汽机模型，呈现小型桌面蒸汽动力装置的结构。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "蒸汽机",
+      "台式模型",
+      "小型动力"
     ],
     "_routing": {
       "confidence": "medium",
@@ -768,7 +770,7 @@
     "year": 1860,
     "yearLabel": "1860",
     "title": {
-      "zh": "火箭推进器：Horizontal Reversing Steam Engine, c. 1860",
+      "zh": "卧式可反转蒸汽机（约1860年）",
       "en": "Horizontal Reversing Steam Engine, c. 1860"
     },
     "subtitle": {
@@ -783,11 +785,11 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co51047/horizontal-reversing-steam-engine-c-1860",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Horizontal Reversing Steam Engine, c. 1860」（1860），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这台约1860年的卧式可反转蒸汽机，展示水平布置与换向运行的设计。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "蒸汽机",
+      "卧式",
+      "可反转"
     ],
     "_routing": {
       "confidence": "medium",
@@ -806,7 +808,7 @@
     "year": 1880,
     "yearLabel": "1880",
     "title": {
-      "zh": "火箭推进器：Steam engine indicator with concentric drum",
+      "zh": "带同心滚筒的蒸汽机示功器",
       "en": "Steam engine indicator with concentric drum"
     },
     "subtitle": {
@@ -821,11 +823,11 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co51446/steam-engine-indicator-with-concentric-drum",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Steam engine indicator with concentric drum」（1880），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这件带同心滚筒的蒸汽机示功器，利用滚筒记录气缸压力随行程的变化。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "示功器",
+      "同心滚筒",
+      "压力测量"
     ],
     "_routing": {
       "confidence": "medium",
@@ -844,7 +846,7 @@
     "year": 1880,
     "yearLabel": "1880",
     "title": {
-      "zh": "火箭推进器：Model of a Steam Engine Cylinder",
+      "zh": "蒸汽机气缸模型",
       "en": "Model of a Steam Engine Cylinder"
     },
     "subtitle": {
@@ -859,11 +861,11 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co51240/model-of-a-steam-engine-cylinder",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of a Steam Engine Cylinder」（1880），呈现近代科学与计算/医学仪器的关键演进。",
+    "summaryZh": "这是一件蒸汽机气缸模型，用于展示气缸的基本结构与活塞运动空间。",
     "tags": [
-      "SMG-UK",
-      "Computing",
-      "Batch-Ingest"
+      "蒸汽机",
+      "气缸",
+      "机械模型"
     ],
     "_routing": {
       "confidence": "medium",
