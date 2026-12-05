@@ -93,10 +93,19 @@ const RAIL_ZH = [
   [/(ship|vessel|boat)/i, '船舶'],
 ];
 
+const OPTICS_REQ =
+  /(telescope|spectroscop|spectromet|prism|grating|interferomet|polarimet|celestial globe|terrestrial globe|\bglobe\b|orrery|planetarium|micrometer|speculum|object[- ]glass|heliostat|heliograph|photometer|\blens\b|camera obscura|astronomical dial|lunar dial|astronomical circle|optical model|refracting|reflecting)/i;
+
 const OPTICS_ZH = [
   [/refracting telescope/i, '折射望远镜'],
   [/reflecting telescope/i, '反射望远镜'],
   [/telescope/i, '望远镜'],
+  [/spyglass|prospect glass/i, '望远镜'],
+  [/micrometer/i, '测微器'],
+  [/speculum/i, '金属反射镜'],
+  [/object[- ]glass/i, '光学镜头'],
+  [/heliostat/i, '定日镜'],
+  [/heliograph/i, '太阳摄影仪'],
   [/celestial globe/i, '天球仪'],
   [/orrery/i, '太阳系仪'],
   [/planetarium/i, '天象仪'],
@@ -121,7 +130,7 @@ function modeTitleZh(enTitle, m) {
 
 // 剔除摄影复制品、服饰、纸本文献等非「器物」条目
 const NEGATIVE_RE =
-  /(photographic print|photograph\b|photo of|daguerreotype|glass plate|negative\b|poster|ticket|timetable|handbill|leaflet|letter|document|ledger|account book|drawing|watercolour|watercolor|painting|portrait|print|lithograph|etching|engraving|gelatine|albumen|print of|\bmap\b|\batlas\b|\bbook\b|\bvolume\b|uniform|cap\b|hat\b|badge|medal|apron|overalls|boots|souvenir|mug|teaspoon)/i;
+  /(photographic print|photograph\b|photo of|daguerreotype|glass plate|negative\b|poster|ticket|timetable|handbill|leaflet|letter|document|ledger|account book|drawing|watercolour|watercolor|painting|portrait|print|lithograph|etching|engraving|gelatine|albumen|print of|\bmap\b|\batlas\b|\bbook\b|\bvolume\b|uniform|cap\b|trade card|stereoview|nebula|telescopic study|lantern slide|\bview of\b|hat\b|badge|medal|apron|overalls|boots|souvenir|mug|teaspoon)/i;
 
 function extraObjectText(attr) {
   const names = (attr.name || []).map((n) => n.value).join(' ');
@@ -257,6 +266,7 @@ for (const q of QUERIES) {
 
       if (mode === 'horology' && !isHorologyObject(attr)) continue;
       if (EXTRA?.filter && !EXTRA.filter.test(extraObjectText(attr))) continue;
+      if (mode === 'optics' && !OPTICS_REQ.test(enTitle)) continue;
       if (EXTRA && NEGATIVE_RE.test(enTitle)) continue;
       if (EXTRA) {
         const tKey = enTitle.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
