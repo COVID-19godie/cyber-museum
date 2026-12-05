@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T09:53:13.468Z",
+  "generatedAt": "2026-12-05T10:02:12.929Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
-  "totalIndexedExhibits": 7986,
+  "totalIndexedExhibits": 10866,
   "totalZones": 28,
   "openClaims": [],
   "topNeededZones": [
@@ -14,30 +14,13 @@
         "zh": "地球物理、深海与古生物",
         "en": "Earth, Ocean & Fossils"
       },
-      "currentCount": 180,
+      "currentCount": 844,
       "targetCount": 4000,
-      "gap": 3820,
+      "gap": 3156,
       "recommendedSources": [
         "Smithsonian NMNH",
         "Natural History Museum UK",
         "Wikidata"
-      ]
-    },
-    {
-      "branch": "computing",
-      "zone": "personal-computing-retro",
-      "name": {
-        "zh": "个人微机与图形界面黎明",
-        "en": "Personal Computing & GUI"
-      },
-      "currentCount": 150,
-      "targetCount": 3000,
-      "gap": 2850,
-      "recommendedSources": [
-        "CHM",
-        "Living Computers",
-        "Internet Archive",
-        "GitHub"
       ]
     },
     {
@@ -58,38 +41,6 @@
       ]
     },
     {
-      "branch": "industrial",
-      "zone": "print-mechanics-power",
-      "name": {
-        "zh": "印刷、齿轮机械与热机动力",
-        "en": "Print, Mechanics & Power"
-      },
-      "currentCount": 467,
-      "targetCount": 3000,
-      "gap": 2533,
-      "recommendedSources": [
-        "Science Museum Group UK",
-        "Deutsches Museum",
-        "Smithsonian"
-      ]
-    },
-    {
-      "branch": "computing",
-      "zone": "silicon-supercomputing",
-      "name": {
-        "zh": "晶体管、航天软件与超算",
-        "en": "Silicon & Supercomputing"
-      },
-      "currentCount": 3,
-      "targetCount": 2500,
-      "gap": 2497,
-      "recommendedSources": [
-        "CHM",
-        "Smithsonian NMAH",
-        "Science Museum Group UK"
-      ]
-    },
-    {
       "branch": "instruments",
       "zone": "electromagnetism-nuclear",
       "name": {
@@ -103,6 +54,56 @@
         "Science Museum Group UK",
         "CERN Open Data",
         "Smithsonian NMAH"
+      ]
+    },
+    {
+      "branch": "instruments",
+      "zone": "optics-astronomy",
+      "name": {
+        "zh": "天文测绘与光学仪器",
+        "en": "Optics & Astronomy"
+      },
+      "currentCount": 177,
+      "targetCount": 2500,
+      "gap": 2323,
+      "recommendedSources": [
+        "Science Museum Group UK",
+        "Museo Galileo",
+        "Rijksmuseum",
+        "The Met"
+      ]
+    },
+    {
+      "branch": "aerospace",
+      "zone": "deep-space-probes",
+      "name": {
+        "zh": "行星际与深空探测器",
+        "en": "Deep-Space Probes"
+      },
+      "currentCount": 197,
+      "targetCount": 2500,
+      "gap": 2303,
+      "recommendedSources": [
+        "NASA 3D",
+        "NASA Images API",
+        "ESA Open"
+      ]
+    },
+    {
+      "branch": "instruments",
+      "zone": "horology-navigation",
+      "name": {
+        "zh": "精密计时、六分仪与大地测绘",
+        "en": "Horology & Navigation"
+      },
+      "currentCount": 287,
+      "targetCount": 2500,
+      "gap": 2213,
+      "recommendedSources": [
+        "Royal Museums Greenwich",
+        "Science Museum Group UK",
+        "The Met",
+        "Rijksmuseum"
       ]
     }
   ],
