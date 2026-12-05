@@ -69,6 +69,7 @@ export interface TaskPromptOptions {
   contributorId: string;
   sampleItems?: ShardItemSummary[];
   targetArchive?: ResolvedArchive | null;
+  activeClaims?: { assignee: string; source: string; scope: string; status: string }[];
 }
 
 /**
@@ -80,6 +81,21 @@ export function buildTaskAiPrompt(opts: TaskPromptOptions): string {
 
   if (opts.taskType === 'ingest') {
     const sources = opts.recommendedSources.length > 0 ? opts.recommendedSources.join(', ') : 'Smithsonian, Wikidata';
+    const claimLines =
+      opts.activeClaims && opts.activeClaims.length > 0
+        ? [
+            ``,
+            `## 防重复认领锁（claims/ 已有记录，严禁重复采集以下范围）`,
+            ...opts.activeClaims.map(
+              (c) => `- [${c.status}] ${c.assignee} · ${c.source}（范围：${c.scope}）`
+            ),
+            `请先在 claims/ 新建或认领不重叠的数据源/年份切片锁，再开始采集。`,
+          ]
+        : [
+            ``,
+            `## 防重复认领锁（claims/）`,
+            `开工前请先在 claims/${opts.branch}-${opts.zone}-<source>.json 登记认领锁，避免与其他 AI/策展人撞车。`,
+          ];
     return [
       base,
       ``,
@@ -88,6 +104,7 @@ export function buildTaskAiPrompt(opts: TaskPromptOptions): string {
       `- 当前缺口：已有 ${opts.currentCount} / 目标 ${opts.targetCount}（还缺 ${gap} 件）`,
       `- 推荐数据源：${sources}`,
       `- 认领人标识：${opts.contributorId || 'ai-collaborator'}`,
+      ...claimLines,
       ``,
       `## 具体执行步骤`,
       `1. 从上述官方开放数据源拉取元数据（不要下载大体积二进制图片到本地），输出为 raw.json。`,
