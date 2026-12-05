@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 /**
- * 使用局域网 Mac mini 上的本地 Qwen3-4B 模型对 GitHub PR 进行低成本自动把关审阅。
+ * 使用 Mac mini 上的本地 Qwen3-4B 模型对 GitHub PR 进行低成本自动把关审阅。
+ * 支持局域网 `macmini` 与 Tailscale `macmini-ts` 自动回落。
  *
  * 用法：
- *   node scripts/review-pr.mjs <PR编号> [--comment] [--sample 12] [--host macmini] [--model mlx-community/Qwen3-4B-Instruct-2507-4bit]
+ *   node scripts/review-pr.mjs <PR编号> [--comment] [--sample 12] [--host macmini-ts] [--model mlx-community/Qwen3.5-9B-MLX-4bit]
  */
 import { execFileSync, spawnSync } from 'node:child_process';
 import os from 'node:os';
@@ -13,7 +14,7 @@ const args = process.argv.slice(2);
 const prNumber = args.find((a) => /^\d+$/.test(a));
 
 if (!prNumber) {
-  console.error('用法: node scripts/review-pr.mjs <PR编号> [--comment] [--sample 12] [--host macmini]');
+  console.error('用法: node scripts/review-pr.mjs <PR编号> [--comment] [--sample 12] [--host macmini-ts]');
   process.exit(1);
 }
 
@@ -24,8 +25,8 @@ function getFlag(name, fallback) {
 
 const shouldComment = args.includes('--comment');
 const sampleLimit = Number(getFlag('--sample', '12')) || 12;
-const sshHost = getFlag('--host', process.env.MACMINI_HOST || 'macmini');
-const modelId = getFlag('--model', process.env.QWEN_MODEL || 'mlx-community/Qwen3-4B-Instruct-2507-4bit');
+const explicitHost = getFlag('--host', process.env.MACMINI_HOST || '');
+const modelId = getFlag('--model', process.env.QWEN_MODEL || 'mlx-community/Qwen3.5-9B-MLX-4bit');
 
 const ghBin = process.env.GH_BIN || path.join(os.homedir(), '.local/bin/gh');
 
@@ -35,6 +36,17 @@ function runGh(ghArgs) {
   } catch {
     return execFileSync('gh', ghArgs, { encoding: 'utf-8', maxBuffer: 20 * 1024 * 1024 });
   }
+}
+
+function resolveSshHost() {
+  if (explicitHost) return explicitHost;
+  for (const candidate of ['macmini', 'macmini-ts']) {
+    const probe = spawnSync('ssh', ['-o', 'ConnectTimeout=3', '-o', 'BatchMode=yes', candidate, 'echo ok'], {
+      encoding: 'utf-8',
+    });
+    if (probe.status === 0) return candidate;
+  }
+  return 'macmini-ts';
 }
 
 console.log(`🔍 正在拉取 PR #${prNumber} 信息...`);
@@ -95,7 +107,11 @@ for (const line of addedLines) {
 const diffSnippet =
   sampledExhibits.length > 0
     ? JSON.stringify(sampledExhibits, null, 2)
-    : addedLines.slice(0, 80).join('\n').slice(0, 3500);
+    : [
+        `改动文件列表: ${files.map((f) => f.path).slice(0, 20).join(', ')}`,
+        '',
+        addedLines.slice(0, 60).join('\n').slice(0, 2600),
+      ].join('\n');
 
 const prompt = [
   `你是「人类科技与算法文化遗产博物馆」的 PR 审阅助手。请根据下面 PR 摘要与抽样数据，用简洁大白话给出把关意见。`,
@@ -108,41 +124,55 @@ const prompt = [
   `抽样变更内容:`,
   diffSnippet,
   ``,
-  `请严格按以下 4 点输出中文审阅报告（总字数 250 字以内）：`,
+  `请严格按以下 4 点直接输出最终中文审阅报告（不要输出英文思考过程，总字数 250 字以内）：`,
   `1. 结论：【建议合并】或【建议先修改】`,
   `2. 版权与来源：是否来自官方博物馆/Wikidata/开源协议，有无可疑商业图库`,
-  `3. 中文展签与分类质量：中文标题/简介是否通顺自然、展区归类是否合理`,
+  `3. 中文展签与分类质量：中文标题/简介是否通顺自然、展区归类是否合理（如果是代码PR则简述代码改动目的）`,
   `4. 需要人工留意的问题（若无则写“无”）`,
+  `/no_think`,
 ].join('\n');
 
+const sshHost = resolveSshHost();
 console.log(`🤖 正在调用 ${sshHost} 上的 ${modelId} 进行审阅（抽样 ${sampledExhibits.length} 条）...`);
 
 const remotePy = `
-import subprocess, sys, shutil
+import os, sys
 prompt = sys.stdin.read()
-model = ${JSON.stringify(modelId)}
-cmd = None
-if shutil.which("mlx_lm.generate"):
-    cmd = ["mlx_lm.generate", "--model", model, "--max-tokens", "600", "--temp", "0.2", "--prompt", prompt]
-else:
-    cmd = [sys.executable, "-m", "mlx_lm.generate", "--model", model, "--max-tokens", "600", "--temp", "0.2", "--prompt", prompt]
-res = subprocess.run(cmd, text=True)
-sys.exit(res.returncode)
+model_id = ${JSON.stringify(modelId)}
+os.environ["HF_HUB_OFFLINE"] = "1"
+venv_site = "/Users/zmg/Projects/moku_layer/.venv_mlx/lib/python3.13/site-packages"
+if os.path.isdir(venv_site) and venv_site not in sys.path:
+    sys.path.insert(0, venv_site)
+
+from mlx_lm import load, generate
+from mlx_lm.sample_utils import make_sampler
+
+model, tokenizer = load(model_id)
+messages = [
+    {"role": "system", "content": "你是博物馆 PR 审阅助手。直接输出简洁中文结论，不要输出思考过程。"},
+    {"role": "user", "content": prompt},
+]
+try:
+    text = tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True, enable_thinking=False)
+except TypeError:
+    text = tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
+
+out = generate(model, tokenizer, prompt=text, max_tokens=450, sampler=make_sampler(temp=0.2), verbose=False)
+print(out.strip())
 `;
+
+const remotePyB64 = Buffer.from(remotePy, 'utf-8').toString('base64');
+const venvPy = '/Users/zmg/Projects/moku_layer/.venv_mlx/bin/python3';
+const remoteShellCmd = `export PATH="$HOME/.local/bin:/opt/homebrew/bin:$PATH"; PY=$( [ -x "${venvPy}" ] && echo "${venvPy}" || echo "python3" ); $PY -c "exec(__import__('base64').b64decode('${remotePyB64}').decode())"`;
 
 const runner =
   sshHost === 'local'
     ? spawnSync('python3', ['-c', remotePy], { input: prompt, encoding: 'utf-8', maxBuffer: 10 * 1024 * 1024 })
-    : spawnSync(
-        'ssh',
-        [
-          '-o',
-          'ConnectTimeout=8',
-          sshHost,
-          'export PATH="$HOME/.local/bin:/opt/homebrew/bin:$PATH"; python3 -c ' + JSON.stringify(remotePy),
-        ],
-        { input: prompt, encoding: 'utf-8', maxBuffer: 10 * 1024 * 1024 }
-      );
+    : spawnSync('ssh', ['-o', 'ConnectTimeout=8', sshHost, remoteShellCmd], {
+        input: prompt,
+        encoding: 'utf-8',
+        maxBuffer: 10 * 1024 * 1024,
+      });
 
 if (runner.status !== 0) {
   console.error(`❌ 调用 ${sshHost} 失败（exit ${runner.status}）：`);
@@ -151,14 +181,21 @@ if (runner.status !== 0) {
   process.exit(runner.status || 1);
 }
 
-const report = (runner.stdout || '').trim();
-console.log('\n================ Qwen3-4B PR 审阅报告 ================\n');
+const rawOut = (runner.stdout || '').trim();
+// 过滤 mlx_lm.generate 的性能统计尾注，只保留模型正文
+const report = rawOut
+  .replace(/^==========\s*/gm, '')
+  .replace(/^(Prompt|Generation|Peak memory):.*$/gm, '')
+  .replace(/<think>[\s\S]*?<\/think>/g, '')
+  .trim();
+
+console.log(`\n================ ${path.basename(modelId)} PR 审阅报告 ================\n`);
 console.log(report);
 console.log('\n======================================================\n');
 
 if (shouldComment && report) {
   const body = [
-    `### 🤖 Mac mini 本地 Qwen3-4B 自动把关报告`,
+    `### 🤖 Mac mini 本地 ${path.basename(modelId)} 自动把关报告`,
     `- 抽样条目：${sampledExhibits.length} 条 | 预检告警：${ruleWarnings.length} 条`,
     ``,
     report,
