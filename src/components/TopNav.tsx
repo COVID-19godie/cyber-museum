@@ -1,4 +1,4 @@
-import { Clock, Cpu, Globe, Landmark, Moon, PlusCircle, SlidersHorizontal, Sun } from 'lucide-react';
+import { Clock, Compass, Cpu, Globe, Landmark, Moon, PlusCircle, SlidersHorizontal, Sun } from 'lucide-react';
 import type { ScienceBranchId } from '../types/archive';
 import { PLUGGABLE_BRANCHES } from '../lib/museumRegistry';
 
@@ -9,6 +9,7 @@ export type ActiveRoute =
   | { view: 'stage'; exhibitId: string }
   | { view: 'imuseum'; museumId?: string }
   | { view: 'replicas' }
+  | { view: 'vision' }
   | { view: 'studio' };
 
 interface TopNavProps {
@@ -110,6 +111,14 @@ export function TopNav({
           <Cpu size={14} />
           <span>数字复刻特区</span>
           <span className="drawer-tab-count">{replicaCount}</span>
+        </button>
+
+        <button
+          className={`drawer-tab ${route.view === 'vision' ? 'active' : ''}`}
+          onClick={() => onNavigate({ view: 'vision' })}
+        >
+          <Compass size={14} />
+          <span>愿景与AI试炼</span>
         </button>
 
         <button

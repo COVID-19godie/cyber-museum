@@ -54,6 +54,7 @@ import {
 interface MuseumStudioProps {
   shardManifest: CatalogShardManifest | null;
   repoUrl: string;
+  onOpenVision?: () => void;
 }
 
 type MainTab = 'zones' | 'rewards';
@@ -237,7 +238,7 @@ interface TranslationDraft {
   tagsText: string;
 }
 
-export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
+export function MuseumStudio({ shardManifest, repoUrl, onOpenVision }: MuseumStudioProps) {
   const [mainTab, setMainTab] = useState<MainTab>('zones');
   const [branchFilter, setBranchFilter] = useState<'all' | ScienceBranchId>('all');
   const [skillFilter, setSkillFilter] = useState<'all' | TaskCategoryId>('all');
@@ -914,6 +915,16 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
           </p>
         </div>
         <div className="studio-actions">
+          {onOpenVision && (
+            <button
+              type="button"
+              className="btn-secondary"
+              onClick={onOpenVision}
+            >
+              <BookOpen size={14} />
+              AI 分档评测与人类审阅宣言
+            </button>
+          )}
           <button
             className="btn-primary"
             data-ai-action="copy-takeover-pack"
