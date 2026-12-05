@@ -19,6 +19,24 @@ export function parseYear(val, fallback = 1900) {
   return fallback;
 }
 
+export const BRANCH_META = {
+  computing: { labelZh: '计算与信息技术', tag: 'Computing', archivePrefix: '计算档案' },
+  aerospace: { labelZh: '航空航天', tag: 'Aerospace', archivePrefix: '航空航天档案' },
+  industrial: { labelZh: '工业动力与机械', tag: 'Industrial', archivePrefix: '工业动力档案' },
+  instruments: { labelZh: '精密科学仪器', tag: 'Instruments', archivePrefix: '科学仪器档案' },
+  bioscience: { labelZh: '生命科学与博物', tag: 'Bioscience', archivePrefix: '生命科学档案' },
+};
+
+export function getBranchMeta(branch) {
+  return (
+    BRANCH_META[branch] || {
+      labelZh: '科学技术',
+      tag: 'Science',
+      archivePrefix: '科技馆藏档案',
+    }
+  );
+}
+
 const TERM_ZH = [
   [/apollo/i, '阿波罗计划'],
   [/saturn\s*v|saturn/i, '土星火箭'],
@@ -45,6 +63,24 @@ const TERM_ZH = [
   [/iron|steel|brass|copper|gold|silver|metalwork|alloy/i, '古代金属工艺'],
   [/telescope/i, '望远镜'],
   [/steam\s*engine|locomotive/i, '蒸汽动力机械'],
+  [/spectromet|spectroscop/i, '光谱分析仪器'],
+  [/bunsen\s*burner/i, '本生灯'],
+  [/alembic|distill/i, '蒸馏器皿'],
+  [/chromatograph/i, '色谱分析仪'],
+  [/ph\s*meter/i, '酸度计'],
+  [/baromet|barograph/i, '气压计'],
+  [/calorimet/i, '量热器'],
+  [/synthesizer/i, '电子合成器'],
+  [/gramophone|phonograph/i, '留声机'],
+  [/oscilloscope|cathode\s*ray/i, '示波器/阴极射线管'],
+  [/microphone/i, '麦克风'],
+  [/amplifier/i, '音频放大器'],
+  [/gyroscope/i, '陀螺仪'],
+  [/sextant/i, '六分仪'],
+  [/compass/i, '罗盘/航向仪'],
+  [/altimeter/i, '高度表'],
+  [/radar/i, '雷达系统'],
+  [/anemometer/i, '风速计'],
 ];
 
 export function toTitleZh(enTitle, fallbackPrefix = '数字馆藏') {
@@ -112,8 +148,19 @@ export async function loadKnownDedupIds(
   const knownIds = new Set();
   const knownPages = new Set();
   const ingest = (idx) => {
-    for (const id of idx?.ids || []) knownIds.add(id);
-    for (const url of idx?.officialPages || []) knownPages.add(String(url).toLowerCase());
+    const idList = Array.isArray(idx?.ids) ? idx.ids : Object.keys(idx?.ids || {});
+    for (const id of idList) knownIds.add(id);
+    const pageList = Array.isArray(idx?.officialPages)
+      ? idx.officialPages
+      : Object.keys(idx?.urls || {});
+    for (const url of pageList) {
+      const lower = String(url).toLowerCase();
+      knownPages.add(lower);
+      if (!lower.startsWith('http')) {
+        knownPages.add(`https://${lower}`);
+        knownPages.add(`https://www.${lower}`);
+      }
+    }
   };
   try {
     if (fs.existsSync('public/data/dedup-index.json')) {

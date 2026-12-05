@@ -1,4 +1,4 @@
-import { fetchJson, loadKnownDedupIds, parseCliArgs, parseYear, slugify, toTitleZh, writeOutput } from './_helpers.mjs';
+import { fetchJson, getBranchMeta, loadKnownDedupIds, parseCliArgs, parseYear, slugify, toTitleZh, writeOutput } from './_helpers.mjs';
 
 const cli = parseCliArgs(process.argv.slice(2), {
   out: 'ingest/raw-smithsonian-nasm.json',
@@ -13,6 +13,8 @@ const targetLimit = cli.limit;
 const baseQuery = cli.query;
 const targetBranch = cli.branch;
 const targetZone = cli.zone;
+const branchMeta = getBranchMeta(targetBranch);
+const isAerospace = targetBranch === 'aerospace';
 
 const apiKey = process.env.SMITHSONIAN_API_KEY || 'DEMO_KEY';
 const rowsPerPage = 100;
@@ -60,6 +62,8 @@ while (items.length < targetLimit) {
     const summaryText = freetext.notes?.find((n) => n.label === 'Summary')?.content || '';
     const image = cc0Media.content?.startsWith('http') ? cc0Media.content : cc0Media.thumbnail || null;
 
+    const sourceLabel = dnr.data_source || (isAerospace ? 'Smithsonian National Air and Space Museum' : 'Smithsonian Institution');
+
     items.push({
       id,
       branch: targetBranch,
@@ -69,14 +73,16 @@ while (items.length < targetLimit) {
       year,
       yearLabel: dateStr || String(year),
       title: {
-        zh: toTitleZh(enTitle, '史密森尼航天档案'),
+        zh: toTitleZh(enTitle, isAerospace ? '史密森尼航天档案' : `史密森尼${branchMeta.archivePrefix}`),
         en: enTitle,
       },
       subtitle: {
-        zh: '史密森尼国家航空航天博物馆 CC0 开放馆藏',
+        zh: isAerospace
+          ? '史密森尼国家航空航天博物馆 CC0 开放馆藏'
+          : `史密森尼学会（Smithsonian）CC0 开放${branchMeta.labelZh}馆藏`,
         en: dnr.data_source || 'Smithsonian National Air and Space Museum (CC0)',
       },
-      institutionName: dnr.data_source || 'Smithsonian National Air and Space Museum',
+      institutionName: sourceLabel,
       accessionNumber: recordId,
       mediaLayer: image ? 'native-image' : 'external-dossier',
       image,
@@ -85,9 +91,9 @@ while (items.length < targetLimit) {
       officialPage,
       license: cc0Media.usage?.access === 'CC0' ? 'CC0' : 'Public Domain (Smithsonian)',
       summaryZh: summaryText
-        ? `收录自史密森尼国家航空航天博物馆（NASM）CC0 开放馆藏：${enTitle}。${summaryText.slice(0, 140)}...`
-        : `收录自史密森尼国家航空航天博物馆（NASM）CC0 开放馆藏的「${enTitle}」历史实物与影像档案。`,
-      tags: ['Smithsonian', 'NASM', 'CC0', 'Batch-Ingest'],
+        ? `收录自${sourceLabel} CC0 开放馆藏：${enTitle}。${summaryText.slice(0, 140)}...`
+        : `收录自${sourceLabel} CC0 开放馆藏的「${enTitle}」历史实物与影像档案。`,
+      tags: ['Smithsonian', isAerospace ? 'NASM' : branchMeta.tag, 'CC0', 'Batch-Ingest'],
     });
 
     if (items.length >= targetLimit) break;

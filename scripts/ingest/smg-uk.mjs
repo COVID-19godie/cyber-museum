@@ -1,4 +1,4 @@
-import { fetchJson, loadKnownDedupIds, parseCliArgs, parseYear, slugify, toTitleZh, writeOutput } from './_helpers.mjs';
+import { fetchJson, getBranchMeta, loadKnownDedupIds, parseCliArgs, parseYear, slugify, toTitleZh, writeOutput } from './_helpers.mjs';
 
 const cli = parseCliArgs(process.argv.slice(2), {
   mode: 'computing',
@@ -10,6 +10,7 @@ const outPath = cli.out || (mode === 'medical' ? 'ingest/raw-smg-medical.json' :
 const targetLimit = cli.limit;
 const targetBranch = cli.branch || (mode === 'medical' ? 'bioscience' : 'computing');
 const targetZone = cli.zone || (mode === 'medical' ? 'medical-genetics' : 'ancient-mechanical-calc');
+const branchMeta = getBranchMeta(targetBranch);
 
 const QUERIES = cli.query
   ? cli.query.split(',').map((s) => s.trim()).filter(Boolean)
@@ -123,11 +124,10 @@ for (const q of QUERIES) {
       if (!enTitle) continue;
 
       const dateObj = attr.creation?.date?.[0] || {};
-      const year = parseYear(
-        dateObj.from || dateObj.value,
-        mode === 'medical' ? 1900 : mode === 'horology' ? 1880 : 1880
-      );
-      if (mode === 'computing' && year > 1935) continue;
+      const defaultYear =
+        targetZone === 'ancient-mechanical-calc' || mode === 'horology' ? 1880 : 1900;
+      const year = parseYear(dateObj.from || dateObj.value, defaultYear);
+      if (targetZone === 'ancient-mechanical-calc' && year > 1935) continue;
       if (mode === 'horology' && year > 1975) continue;
 
       if (mode === 'horology' && !isHorologyObject(attr)) continue;
@@ -156,11 +156,9 @@ for (const q of QUERIES) {
         title: {
           zh: toTitleZh(
             enTitle,
-            mode === 'medical'
-              ? '英国科学博物馆医学档案'
-              : mode === 'horology'
-                ? '英国科学博物馆精密计时与导航仪器'
-                : '英国科学博物馆计算器物'
+            mode === 'horology'
+              ? '英国科学博物馆精密计时与导航仪器'
+              : `英国科学博物馆${branchMeta.archivePrefix}`
           ),
           en: enTitle,
         },
@@ -179,19 +177,15 @@ for (const q of QUERIES) {
         summaryZh:
           mode === 'horology'
             ? `收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「${enTitle}」（${dateObj.value || year}），是精密计时、航海定位与大地测绘仪器谱系中的一手藏品。`
-            : `收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「${enTitle}」（${dateObj.value || year}），呈现近代科学与计算/医学仪器的关键演进。`,
-        tags: [
-          'SMG-UK',
-          mode === 'medical' ? 'Medical' : mode === 'horology' ? 'Horology' : 'Computing',
-          'Batch-Ingest',
-        ],
+            : `收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「${enTitle}」（${dateObj.value || year}），呈现近代科学与${branchMeta.labelZh}领域的关键演进。`,
+        tags: ['SMG-UK', mode === 'horology' ? 'Horology' : branchMeta.tag, 'Batch-Ingest'],
       });
 
       qCount++;
       if (items.length >= targetLimit || qCount >= perQueryCap) break;
     }
 
-    await new Promise((r) => setTimeout(r, 600));
+    await new Promise((r) => setTimeout(r, 700));
   }
 }
 

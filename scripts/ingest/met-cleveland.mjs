@@ -1,4 +1,4 @@
-import { fetchJson, loadKnownDedupIds, parseCliArgs, parseYear, slugify, toTitleZh, writeOutput } from './_helpers.mjs';
+import { fetchJson, getBranchMeta, loadKnownDedupIds, parseCliArgs, parseYear, slugify, toTitleZh, writeOutput } from './_helpers.mjs';
 
 const cli = parseCliArgs(process.argv.slice(2), {
   out: 'ingest/raw-met-cleveland.json',
@@ -11,6 +11,21 @@ const outPath = cli.out;
 const targetLimit = cli.limit;
 const targetBranch = cli.branch;
 const targetZone = cli.zone;
+const branchMeta = getBranchMeta(targetBranch);
+const isMetallurgyZone = targetZone === 'materials-metallurgy';
+
+const queryTokens = cli.query
+  ? cli.query
+      .split(',')
+      .flatMap((s) => s.trim().toLowerCase().split(/\s+/))
+      .filter((t) => t.length >= 4)
+  : [];
+
+const matchesQuery = (...fields) => {
+  if (queryTokens.length === 0) return true;
+  const hay = fields.filter(Boolean).join(' ').toLowerCase();
+  return queryTokens.some((tok) => hay.includes(tok));
+};
 
 const { knownIds, knownPages } = await loadKnownDedupIds();
 const items = [];
@@ -47,6 +62,7 @@ for (const q of cmaQueries) {
       const officialPage = row.url;
       const image = row.images?.web?.url || null;
       if (!enTitle || !officialPage || knownIds.has(id) || knownPages.has(officialPage.toLowerCase())) continue;
+      if (!matchesQuery(enTitle, row.type, row.technique)) continue;
 
       const year = parseYear(row.creation_date_earliest ?? row.creation_date, 1500);
       seenIds.add(id);
@@ -59,11 +75,13 @@ for (const q of cmaQueries) {
         year,
         yearLabel: row.creation_date || String(year),
         title: {
-          zh: toTitleZh(enTitle, '克利夫兰材质工艺'),
+          zh: toTitleZh(enTitle, isMetallurgyZone ? '克利夫兰材质工艺' : `克利夫兰${branchMeta.archivePrefix}`),
           en: enTitle,
         },
         subtitle: {
-          zh: '克利夫兰艺术博物馆 CC0 开放冶金与陶瓷馆藏',
+          zh: isMetallurgyZone
+            ? '克利夫兰艺术博物馆 CC0 开放冶金与陶瓷馆藏'
+            : `克利夫兰艺术博物馆 CC0 开放${branchMeta.labelZh}馆藏`,
           en: row.department || 'Cleveland Museum of Art (CC0)',
         },
         institutionName: 'Cleveland Museum of Art',
@@ -74,8 +92,10 @@ for (const q of cmaQueries) {
         embedUrl: null,
         officialPage,
         license: 'CC0',
-        summaryZh: `收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「${enTitle}」（${row.creation_date || year}），展现古代冶金、合金铸造或陶瓷烧制工艺。`,
-        tags: ['Cleveland', 'CC0', 'Metallurgy-Ceramics', 'Batch-Ingest'],
+        summaryZh: isMetallurgyZone
+          ? `收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「${enTitle}」（${row.creation_date || year}），展现古代冶金、合金铸造或陶瓷烧制工艺。`
+          : `收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「${enTitle}」（${row.creation_date || year}），呈现${branchMeta.labelZh}相关的历史器物与工艺演进。`,
+        tags: ['Cleveland', 'CC0', isMetallurgyZone ? 'Metallurgy-Ceramics' : branchMeta.tag, 'Batch-Ingest'],
       });
       if (items.length >= cmaTarget) break;
     }
@@ -83,17 +103,37 @@ for (const q of cmaQueries) {
   }
 }
 
-// 2. The Met Open Access API (via /objects?departmentIds=6|12|14)
+// 2. The Met Open Access API (keyword search when --query is provided, else departments 6|12|14)
 const metTarget = targetLimit - items.length;
 console.log(`Fetching The Met Open Access CC0 (target=${metTarget})...`);
 try {
-  const objList = await fetchJson(
-    'https://collectionapi.metmuseum.org/public/collection/v1/objects?departmentIds=6|12|14',
-    { headers: { 'User-Agent': 'CyberMuseumIngest/1.0' } }
-  );
-  const allIds = objList?.objectIDs || [];
+  let allIds = [];
+  if (cli.query) {
+    const idSet = new Set();
+    for (const q of cmaQueries) {
+      try {
+        const searchRes = await fetchJson(
+          `https://collectionapi.metmuseum.org/public/collection/v1.1/search?hasImages=true&limit=40&q=${encodeURIComponent(q)}`,
+          { headers: { 'User-Agent': 'CyberMuseumIngest/1.0' } }
+        );
+        for (const oid of (searchRes?.objectIDs || []).slice(0, 40)) {
+          idSet.add(oid);
+        }
+      } catch (e) {
+        console.warn(`The Met search "${q}" warning: ${e.message}`);
+      }
+      await new Promise((r) => setTimeout(r, 120));
+    }
+    allIds = [...idSet];
+  } else {
+    const objList = await fetchJson(
+      'https://collectionapi.metmuseum.org/public/collection/v1/objects?departmentIds=6|12|14',
+      { headers: { 'User-Agent': 'CyberMuseumIngest/1.0' } }
+    );
+    allIds = objList?.objectIDs || [];
+  }
   const sampleCount = Math.min(allIds.length, Math.max(200, Math.ceil(metTarget * 1.6)));
-  const step = Math.max(1, Math.floor(allIds.length / sampleCount));
+  const step = cli.query ? 1 : Math.max(1, Math.floor(allIds.length / sampleCount));
   const candidates = [];
   for (let i = 0; i < allIds.length && candidates.length < sampleCount; i += step) {
     candidates.push(allIds[i]);
@@ -117,6 +157,7 @@ try {
       if (!obj || !obj.isPublicDomain || !obj.objectURL) continue;
       const enTitle = String(obj.title || obj.objectName || '').trim();
       if (!enTitle) continue;
+      if (!matchesQuery(enTitle, obj.objectName, obj.classification)) continue;
 
       const id = `met-${obj.objectID}`;
       if (seenIds.has(id) || knownIds.has(id) || knownPages.has(obj.objectURL.toLowerCase())) continue;
@@ -134,7 +175,7 @@ try {
         year,
         yearLabel: obj.objectDate || String(year),
         title: {
-          zh: toTitleZh(enTitle, '大都会材质工艺'),
+          zh: toTitleZh(enTitle, isMetallurgyZone ? '大都会材质工艺' : `大都会${branchMeta.archivePrefix}`),
           en: enTitle,
         },
         subtitle: {
@@ -150,7 +191,7 @@ try {
         officialPage: obj.objectURL,
         license: 'CC0',
         summaryZh: `收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「${enTitle}」（${obj.medium || obj.classification || '历史工艺品'}，${obj.objectDate || year}）。`,
-        tags: ['The-Met', 'CC0', 'Metallurgy-Ceramics', 'Batch-Ingest'],
+        tags: ['The-Met', 'CC0', isMetallurgyZone ? 'Metallurgy-Ceramics' : branchMeta.tag, 'Batch-Ingest'],
       });
 
       if (items.length >= targetLimit) break;

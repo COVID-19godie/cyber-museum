@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T10:29:07.505Z",
-  "totalCount": 15487,
+  "generatedAt": "2026-12-05T10:35:53.684Z",
+  "totalCount": 15922,
   "byBranch": {
-    "aerospace": 2561,
-    "computing": 2884,
-    "instruments": 1789,
+    "aerospace": 2702,
+    "computing": 3019,
+    "instruments": 1948,
     "industrial": 3941,
     "bioscience": 4312
   },
@@ -152,9 +152,10 @@
     {
       "branch": "aerospace",
       "zone": "avionics-flight-systems",
-      "count": 176,
+      "count": 317,
       "chunks": [
-        "./data/shards/aerospace/avionics-flight-systems/chunk-000.json"
+        "./data/shards/aerospace/avionics-flight-systems/chunk-000.json",
+        "./data/shards/aerospace/avionics-flight-systems/chunk-001.json"
       ]
     },
     {
@@ -174,9 +175,10 @@
     {
       "branch": "instruments",
       "zone": "chemistry-spectroscopy",
-      "count": 110,
+      "count": 269,
       "chunks": [
-        "./data/shards/instruments/chemistry-spectroscopy/chunk-000.json"
+        "./data/shards/instruments/chemistry-spectroscopy/chunk-000.json",
+        "./data/shards/instruments/chemistry-spectroscopy/chunk-001.json"
       ]
     },
     {
@@ -292,9 +294,10 @@
     {
       "branch": "computing",
       "zone": "synthesizers-digital-media",
-      "count": 144,
+      "count": 279,
       "chunks": [
-        "./data/shards/computing/synthesizers-digital-media/chunk-000.json"
+        "./data/shards/computing/synthesizers-digital-media/chunk-000.json",
+        "./data/shards/computing/synthesizers-digital-media/chunk-001.json"
       ]
     }
   ]

@@ -1,12 +1,16 @@
-import { fetchJson, loadKnownDedupIds, parseCliArgs, parseYear, toTitleZh, writeOutput } from './_helpers.mjs';
+import { fetchJson, getBranchMeta, loadKnownDedupIds, parseCliArgs, parseYear, toTitleZh, writeOutput } from './_helpers.mjs';
 
 const cli = parseCliArgs(process.argv.slice(2), {
   out: 'ingest/raw-wikidata-heritage.json',
+  limit: 500,
+  branch: 'instruments',
+  zone: 'optics-astronomy',
 });
 const outPath = cli.out;
+const targetLimit = cli.limit;
 const { knownIds } = await loadKnownDedupIds();
 
-const SPARQL_QUERIES = [
+const DEFAULT_SPARQL_QUERIES = [
   {
     name: 'spacecraft-rockets',
     branch: 'aerospace',
@@ -67,12 +71,47 @@ const SPARQL_QUERIES = [
   },
 ];
 
+const SPARQL_QUERIES = cli.query
+  ? cli.query
+      .split(',')
+      .map((s) => s.trim())
+      .filter(Boolean)
+      .map((term) => {
+        const escaped = term.replace(/["\\]/g, ' ');
+        return {
+          name: cli.zone || term,
+          branch: cli.branch,
+          zone: cli.zone,
+          sparql: `
+            SELECT DISTINCT ?item ?itemLabelEn ?itemLabelZh ?inception ?image WHERE {
+              SERVICE wikibase:mwapi {
+                bd:serviceParam wikibase:endpoint "www.wikidata.org" ;
+                                wikibase:api "Search" ;
+                                mwapi:srsearch "${escaped}" ;
+                                mwapi:srnamespace "0" ;
+                                mwapi:srlimit "40" .
+                ?item wikibase:apiOutputItem mwapi:title .
+              }
+              FILTER NOT EXISTS { ?item wdt:P31 wd:Q13442814 }
+              FILTER NOT EXISTS { ?item wdt:P31 wd:Q5 }
+              OPTIONAL { ?item wdt:P571 ?inception . }
+              ?item wdt:P18 ?image .
+              ?item rdfs:label ?itemLabelEn . FILTER(LANG(?itemLabelEn) = "en")
+              OPTIONAL { ?item rdfs:label ?itemLabelZh . FILTER(LANG(?itemLabelZh) = "zh") }
+            } LIMIT 30
+          `,
+        };
+      })
+  : DEFAULT_SPARQL_QUERIES;
+
 const items = [];
 const seenQids = new Set();
 
-console.log('Fetching Wikidata SPARQL heritage batches...');
+console.log(`Fetching Wikidata SPARQL heritage batches (target=${targetLimit})...`);
 
 for (const q of SPARQL_QUERIES) {
+  if (items.length >= targetLimit) break;
+  const branchMeta = getBranchMeta(q.branch);
   const url = `https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(q.sparql)}`;
   let data;
   try {
@@ -88,6 +127,7 @@ for (const q of SPARQL_QUERIES) {
   }
 
   for (const b of data?.results?.bindings || []) {
+    if (items.length >= targetLimit) break;
     const uri = b.item?.value || '';
     const qid = uri.split('/').pop();
     if (!qid || !/^Q\d+$/.test(qid) || seenQids.has(qid) || knownIds.has(`wd-${qid.toLowerCase()}`)) continue;
@@ -95,7 +135,7 @@ for (const q of SPARQL_QUERIES) {
 
     const enTitle = b.itemLabelEn?.value?.trim();
     if (!enTitle) continue;
-    const zhTitle = b.itemLabelZh?.value?.trim() || toTitleZh(enTitle, '维基数据科技档案');
+    const zhTitle = b.itemLabelZh?.value?.trim() || toTitleZh(enTitle, `维基数据${branchMeta.archivePrefix}`);
     const year = parseYear(b.inception?.value, 1950);
     const image = b.image?.value ? b.image.value.replace(/^http:/, 'https:') : null;
 

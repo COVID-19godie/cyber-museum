@@ -1,4 +1,4 @@
-import { fetchJson, loadKnownDedupIds, parseCliArgs, parseYear, slugify, toTitleZh, writeOutput } from './_helpers.mjs';
+import { fetchJson, getBranchMeta, loadKnownDedupIds, parseCliArgs, parseYear, slugify, toTitleZh, writeOutput } from './_helpers.mjs';
 
 const cli = parseCliArgs(process.argv.slice(2), {
   out: 'ingest/raw-wellcome-medical.json',
@@ -11,6 +11,8 @@ const outPath = cli.out;
 const targetLimit = cli.limit;
 const targetBranch = cli.branch;
 const targetZone = cli.zone;
+const branchMeta = getBranchMeta(targetBranch);
+const isMedicalArchive = targetBranch === 'bioscience';
 
 const QUERIES = cli.query
   ? cli.query.split(',').map((s) => s.trim()).filter(Boolean)
@@ -78,12 +80,16 @@ for (const q of QUERIES) {
         year,
         yearLabel: String(year),
         title: {
-          zh: toTitleZh(enTitle, '威康医学档案'),
+          zh: toTitleZh(enTitle, isMedicalArchive ? '威康医学档案' : `威康${branchMeta.archivePrefix}`),
           en: enTitle,
         },
         subtitle: {
-          zh: '威康收藏馆（Wellcome Collection）开放医学影像档案',
-          en: 'Wellcome Collection Open Medical Archive',
+          zh: isMedicalArchive
+            ? '威康收藏馆（Wellcome Collection）开放医学影像档案'
+            : `威康收藏馆（Wellcome Collection）开放${branchMeta.labelZh}影像档案`,
+          en: isMedicalArchive
+            ? 'Wellcome Collection Open Medical Archive'
+            : 'Wellcome Collection Open Science Archive',
         },
         institutionName: 'Wellcome Collection',
         accessionNumber: img.id,
@@ -93,8 +99,8 @@ for (const q of QUERIES) {
         embedUrl: null,
         officialPage,
         license: loc.license?.label || licenseId.toUpperCase(),
-        summaryZh: `收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「${enTitle}」，以 ${licenseId.toUpperCase()} 协议开放研究。`,
-        tags: ['Wellcome', 'Medical', licenseId.toUpperCase(), 'Batch-Ingest'],
+        summaryZh: `收录自伦敦威康收藏馆（Wellcome Collection）开放${isMedicalArchive ? '医学' : branchMeta.labelZh}数字档案的「${enTitle}」，以 ${licenseId.toUpperCase()} 协议开放研究。`,
+        tags: ['Wellcome', isMedicalArchive ? 'Medical' : branchMeta.tag, licenseId.toUpperCase(), 'Batch-Ingest'],
       });
 
       if (items.length >= targetLimit) break;
