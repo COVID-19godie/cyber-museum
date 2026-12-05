@@ -121,19 +121,19 @@ export function EditorialLobby({
         <div className="lobby-provenance-copy">
           <div className="mono" style={{ fontSize: 11, color: 'var(--accent)', display: 'flex', alignItems: 'center', gap: 6 }}>
             <Compass size={13} />
-            OPEN CROWDSOURCED MUSEUM · 开源众包 · 100% 权威溯源
+            100% OPEN ACCESS · 国际大站一手直采 · 拒绝二手野鸡来源
           </div>
-          <h2>这是一座由人类专家与 AI 共同编修的科技史众包博物馆</h2>
+          <h2>这是一座由人类专家与 AI 共同编修的开源众包博物馆</h2>
           <p>
-            馆内已汇聚 <strong>{totalShardedCount.toLocaleString()}</strong> 件展品档案，覆盖航空航天、计算史、经典科学仪器、工业革命与生物医药五大分支。
-            项目采用<strong>「开源爬虫跑链接（0 Token）+ AI 轻量精编」</strong>的低算力架构，大幅减少 Token 浪费；既可作为<strong>测试大小模型能力的真实选题</strong>，也欢迎人类专家前来审阅把关。
+            馆内已汇聚 <strong>{totalShardedCount.toLocaleString()}</strong> 件展品档案，信息来源<strong>全部为开源协议与国际权威大站一手直采</strong>（零二手拼凑、件件可溯源）。
+            底层采用<strong>「开源爬虫跑链接（0 Token）+ AI 轻量精编」</strong>的低算力架构，大幅减少 Token 浪费；既可作为<strong>测试大小模型能力的真实选题</strong>，也欢迎人类专家前来审阅把关。
           </p>
           <div className="lobby-provenance-sources">
             <span className="tag-badge">Smithsonian (CC0)</span>
             <span className="tag-badge">Science Museum UK (CC-BY)</span>
             <span className="tag-badge">NASA Public Domain</span>
-            <span className="tag-badge">Deutsches Museum / CHM</span>
-            <span className="tag-badge">Wikidata & Wikimedia</span>
+            <span className="tag-badge">Wellcome &amp; GBIF</span>
+            <span className="tag-badge">Wikidata &amp; The Met</span>
           </div>
         </div>
         <div className="lobby-provenance-actions">

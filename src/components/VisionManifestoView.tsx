@@ -101,28 +101,45 @@ const MODEL_TIERS: ModelTierSpec[] = [
 const PROVENANCE_SOURCES = [
   {
     name: 'Smithsonian Open Access',
+    tier: '国家级大站',
     license: 'CC0 公共领域',
-    scope: 'NASM 航空航天馆、NMAH 美国历史馆等高清藏品与编目数据',
+    url: 'https://www.si.edu/openaccess',
+    scope: '美国史密森尼学会（NASM 航空航天馆、NMAH 美国历史馆等）百万级官方开放藏品与编目数据',
   },
   {
     name: 'Science Museum Group (UK)',
+    tier: '国家级大站',
     license: 'CC-BY 开放授权',
-    scope: '工业革命蒸汽机、经典科学仪器、早期计算机与医学史实物档案',
+    url: 'https://collection.sciencemuseumgroup.org.uk/',
+    scope: '英国科学博物馆集团官方开放 API：工业革命蒸汽机、经典科学仪器、早期计算机与医学史实物',
   },
   {
     name: 'NASA Image & Video Library',
+    tier: '国际权威机构',
     license: 'Public Domain',
-    scope: '阿波罗登月、深空探测器、哈勃/韦伯望远镜一手任务影像与元数据',
+    url: 'https://images.nasa.gov/',
+    scope: '美国国家航空航天局一手公开档案：阿波罗登月、深空探测器、哈勃/韦伯望远镜影像与元数据',
+  },
+  {
+    name: 'Wellcome Collection & GBIF',
+    tier: '国际科研开源大站',
+    license: 'CC0 / CC-BY',
+    url: 'https://wellcomecollection.org/works',
+    scope: '惠康医学史馆藏与全球生物多样性信息网络（GBIF）开放科学标本库，学术级可追溯来源',
   },
   {
     name: 'Wikidata & Wikimedia Commons',
+    tier: '全球开源知识基座',
     license: 'CC0 / CC-BY-SA',
-    scope: '全球学者共同维护的实体结构化知识图谱与公有领域高清图集',
+    url: 'https://www.wikidata.org/',
+    scope: '全球学者与维基媒体共同维护的结构化实体知识图谱与公有领域高清图集',
   },
   {
-    name: 'Deutsches Museum / CHM / Nobel Archive',
-    license: '公开档案与出处溯源',
-    scope: '计算史机器、诺贝尔奖科学里程碑与欧洲经典工程藏品索引',
+    name: 'The Met · Cleveland · CHM · Nobel',
+    tier: '国际名馆开放门户',
+    license: 'CC0 / 公开档案',
+    url: 'https://www.metmuseum.org/about-the-met/policies-and-documents/open-access',
+    scope: '大都会/克利夫兰开放藏品、计算机历史博物馆（CHM）与诺贝尔奖官方科学里程碑档案',
   },
 ];
 
@@ -215,9 +232,9 @@ export function VisionManifestoView({
           <div>
             <div className="mono vision-kicker-line">
               <Database size={13} />
-              OPEN PROVENANCE · 众包机制与权威来源溯源
+              100% OPEN ACCESS · 开源协议 · 国际大站一手直采
             </div>
-            <h2>这座博物馆里有什么？信息从哪里来？</h2>
+            <h2>信息来源全开源、全大站：拒绝二手搬运，每一件都权威可靠</h2>
           </div>
           <button type="button" className="icon-btn" onClick={onOpenMuseums}>
             <Globe size={14} />
@@ -228,30 +245,29 @@ export function VisionManifestoView({
         <div className="vision-two-col">
           <div className="vision-editorial-card">
             <h3>
-              <Layers size={17} /> 开源众包，而不是闭门造车
+              <Layers size={17} /> 开源大站一手直采，而不是野鸡二手拼凑
             </h3>
             <p>
-              传统数字博物馆往往由单一机构维护，更新缓慢且难以及时覆盖最新算法与工程遗产。
-              我们将全部档案、分片索引、策展长卷与去重规则开源在 GitHub 仓库中：任何人都可以认领展区缺口、
-              提交新藏品 PR、修正译名或撰写专题长卷。
+              AI 时代最怕“垃圾进、垃圾出”。本站<strong>严格限定只从全球国家级博物馆、权威科研机构与开放知识基座的一手开放 API 采集</strong>，
+              全部采用 CC0 / CC-BY / Public Domain 等开源开放协议，所有代码、分片索引与出处链接均在 GitHub 公开可查。
             </p>
             <ul className="vision-bullet-list">
               <li>
                 <CheckCircle2 size={15} />
                 <span>
-                  <strong>5 大科学分支</strong>：航空航天、计算与算法、经典科学仪器、工业革命、生物医药与地球科学。
+                  <strong>100% 开源开放协议</strong>：仅收录 CC0、CC-BY、Public Domain 等明确开放授权的一手馆藏，版权清晰无隐患。
                 </span>
               </li>
               <li>
                 <CheckCircle2 size={15} />
                 <span>
-                  <strong>全链路防撞车</strong>：内置 URL / 馆藏号 / 标题年份三层去重检测与认领锁（Claims），多人多模型并行不重复。
+                  <strong>国际大站权威背书</strong>：全部数据直连 Smithsonian、NASA、英国科学博物馆、Wellcome、GBIF、Wikidata 等顶级机构。
                 </span>
               </li>
               <li>
                 <CheckCircle2 size={15} />
                 <span>
-                  <strong>100% 强制溯源</strong>：没有官方馆藏链接或权威档案出处的条目，无法通过自动化校验与合入。
+                  <strong>强制原始链接核验</strong>：没有官方馆藏 URL 与去重校验的条目无法通过自动化 CI，彻底杜绝无出处编造。
                 </span>
               </li>
             </ul>
@@ -265,6 +281,15 @@ export function VisionManifestoView({
                   <span className="tag-badge">{src.license}</span>
                 </div>
                 <p>{src.scope}</p>
+                <a
+                  className="mono"
+                  href={src.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  style={{ fontSize: 11, color: 'var(--accent)', display: 'inline-flex', alignItems: 'center', gap: 4, marginTop: 'auto' }}
+                >
+                  {src.tier} · 官方开放门户 <ExternalLink size={11} />
+                </a>
               </div>
             ))}
           </div>
