@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T10:44:13.753Z",
+  "generatedAt": "2026-12-05T11:24:48.396Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
-  "totalIndexedExhibits": 15912,
+  "totalIndexedExhibits": 20896,
   "totalZones": 28,
   "openClaims": [],
   "topNeededZones": [
@@ -14,9 +14,9 @@
         "zh": "地球物理、深海与古生物",
         "en": "Earth, Ocean & Fossils"
       },
-      "currentCount": 1243,
+      "currentCount": 1444,
       "targetCount": 4000,
-      "gap": 2757,
+      "gap": 2556,
       "recommendedSources": [
         "Smithsonian NMNH",
         "Natural History Museum UK",
@@ -30,31 +30,14 @@
         "zh": "本草图谱、植物标本与博物学",
         "en": "Botany & Natural History"
       },
-      "currentCount": 1380,
+      "currentCount": 1605,
       "targetCount": 4000,
-      "gap": 2620,
+      "gap": 2395,
       "recommendedSources": [
         "Smithsonian NMNH",
         "Kew Gardens",
         "Rijksmuseum",
         "BHL"
-      ]
-    },
-    {
-      "branch": "instruments",
-      "zone": "optics-astronomy",
-      "name": {
-        "zh": "天文测绘与光学仪器",
-        "en": "Optics & Astronomy"
-      },
-      "currentCount": 257,
-      "targetCount": 2500,
-      "gap": 2243,
-      "recommendedSources": [
-        "Science Museum Group UK",
-        "Museo Galileo",
-        "Rijksmuseum",
-        "The Met"
       ]
     },
     {
@@ -64,9 +47,9 @@
         "zh": "行星际与深空探测器",
         "en": "Deep-Space Probes"
       },
-      "currentCount": 261,
+      "currentCount": 398,
       "targetCount": 2500,
-      "gap": 2239,
+      "gap": 2102,
       "recommendedSources": [
         "NASA 3D",
         "NASA Images API",
@@ -80,9 +63,9 @@
         "zh": "蒸汽机车、船舶与土木桥梁",
         "en": "Rail, Maritime & Civil"
       },
-      "currentCount": 330,
+      "currentCount": 522,
       "targetCount": 2500,
-      "gap": 2170,
+      "gap": 1978,
       "recommendedSources": [
         "Science Museum Group UK",
         "Smithsonian NMAH",
@@ -91,18 +74,36 @@
     },
     {
       "branch": "instruments",
-      "zone": "electromagnetism-nuclear",
+      "zone": "optics-astronomy",
       "name": {
-        "zh": "电磁学、核物理与高能粒子",
-        "en": "Electromagnetism & Particle Physics"
+        "zh": "天文测绘与光学仪器",
+        "en": "Optics & Astronomy"
       },
-      "currentCount": 463,
+      "currentCount": 571,
       "targetCount": 2500,
-      "gap": 2037,
+      "gap": 1929,
       "recommendedSources": [
         "Science Museum Group UK",
-        "CERN Open Data",
-        "Smithsonian NMAH"
+        "Museo Galileo",
+        "Rijksmuseum",
+        "The Met"
+      ]
+    },
+    {
+      "branch": "computing",
+      "zone": "personal-computing-retro",
+      "name": {
+        "zh": "个人微机与图形界面黎明",
+        "en": "Personal Computing & GUI"
+      },
+      "currentCount": 1100,
+      "targetCount": 3000,
+      "gap": 1900,
+      "recommendedSources": [
+        "CHM",
+        "Living Computers",
+        "Internet Archive",
+        "GitHub"
       ]
     }
   ],
