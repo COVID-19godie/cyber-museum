@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { ExternalLink, Terminal } from 'lucide-react';
+import { ExternalLink, Globe, Star, Terminal } from 'lucide-react';
 import { LEGACY_REPLICAS } from '../data/legacyReplicas';
 
 interface LegacyReplicasWingProps {
@@ -7,29 +7,33 @@ interface LegacyReplicasWingProps {
 }
 
 const CATEGORIES: Record<string, string> = {
-  ALL: '全部复刻馆藏',
-  AUD: '便携音频与播放器',
-  SYN: '合成器与乐器',
-  GAM: '掌机与游戏主机',
-  CMP: '复古电脑与小型机',
-  OS: '经典桌面操作系统',
-  COM: '通信与显示设备',
-  ALG: '算法沙箱与数学器具',
+  ALL: '全部复刻',
+  AUD: '便携音频',
+  SYN: '合成器/乐器',
+  GAM: '掌机/主机',
+  CMP: '复古电脑',
+  OS: '操作系统',
+  COM: '通信/显示',
+  ALG: '数学/算法',
 };
+
+const PLATFORMS = ['ALL', 'github', 'hackaday.io', '独立站点', 'codepen'];
 
 export function LegacyReplicasWing({ initialFocusId }: LegacyReplicasWingProps) {
   const [cat, setCat] = useState('ALL');
+  const [platform, setPlatform] = useState('ALL');
   const [query, setQuery] = useState(initialFocusId ?? '');
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return LEGACY_REPLICAS.filter((item) => {
       if (cat !== 'ALL' && item.category !== cat) return false;
+      if (platform !== 'ALL' && item.platform !== platform) return false;
       if (!q) return true;
-      const hay = `${item.id} ${item.callNumber} ${item.title} ${item.subtitle} ${item.sourceRepo} ${item.story}`.toLowerCase();
+      const hay = `${item.id} ${item.callNumber} ${item.title} ${item.subtitle} ${item.sourceRepo} ${item.story} ${item.platform}`.toLowerCase();
       return hay.includes(q);
     });
-  }, [cat, query]);
+  }, [cat, platform, query]);
 
   return (
     <main className="editorial-shell">
@@ -38,9 +42,9 @@ export function LegacyReplicasWing({ initialFocusId }: LegacyReplicasWingProps) 
           <div className="mono" style={{ fontSize: 11, color: 'var(--accent)' }}>
             DIGITAL REPLICAS & OPEN-SOURCE EMULATORS WING
           </div>
-          <h2>数字复刻与开源模拟特区 ({LEGACY_REPLICAS.length})</h2>
+          <h2>数字复刻与开源模拟特区 ({filtered.length} / {LEGACY_REPLICAS.length})</h2>
           <p style={{ color: 'var(--ink-muted)', maxWidth: '68ch', fontSize: 14, lineHeight: 1.6 }}>
-            本特区完整保留原有 72 件 GitHub 开源拟物硬件、复古操作系统与算法沙箱档案；重型 3D 与本地模拟器资产包已独立托管于{' '}
+            汇集 GitHub 开源拟物硬件、复古操作系统、算法沙箱与站外独立硬件项目（Hackaday / Neocities / CodePen）。站外项目按来源平台分组展示；重型资产托管于{' '}
             <a
               href="https://github.com/COVID-19godie/cyber-museum-assets"
               target="_blank"
@@ -54,7 +58,7 @@ export function LegacyReplicasWing({ initialFocusId }: LegacyReplicasWingProps) 
         </div>
       </div>
 
-      <div className="filter-bar">
+      <div className="filter-bar" style={{ marginBottom: 12 }}>
         {Object.entries(CATEGORIES).map(([k, label]) => (
           <button
             key={k}
@@ -64,14 +68,29 @@ export function LegacyReplicasWing({ initialFocusId }: LegacyReplicasWingProps) 
             {label}
           </button>
         ))}
-
         <input
           className="search-input"
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="检索索书号、项目名或仓库..."
+          placeholder="检索索书号、项目名、仓库或平台..."
         />
+      </div>
+
+      <div className="filter-bar">
+        <span className="mono" style={{ fontSize: 11, color: 'var(--ink-muted)' }}>
+          来源平台分组:
+        </span>
+        {PLATFORMS.map((p) => (
+          <button
+            key={p}
+            className={`filter-chip ${platform === p ? 'active' : ''}`}
+            style={{ padding: '5px 11px', fontSize: 12 }}
+            onClick={() => setPlatform(p)}
+          >
+            {p === 'ALL' ? '全部平台' : p}
+          </button>
+        ))}
       </div>
 
       <div className="gallery-grid">
@@ -85,8 +104,15 @@ export function LegacyReplicasWing({ initialFocusId }: LegacyReplicasWingProps) 
                 <span className="mono" style={{ color: 'var(--accent)', fontWeight: 600 }}>
                   {item.callNumber}
                 </span>
-                <span>
-                  {item.year} · {item.form.toUpperCase()}
+                <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+                  {item.stars !== null ? (
+                    <span style={{ display: 'inline-flex', alignItems: 'center', gap: 3 }}>
+                      <Star size={11} /> {item.stars}
+                    </span>
+                  ) : (
+                    <span>{item.platform}</span>
+                  )}
+                  <span>· {item.year}</span>
                 </span>
               </div>
               <h3 className="artifact-title" style={{ marginTop: 8 }}>
@@ -98,7 +124,9 @@ export function LegacyReplicasWing({ initialFocusId }: LegacyReplicasWingProps) 
               </p>
               <div className="artifact-foot">
                 <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
-                  <Terminal size={12} /> {item.sourceRepo}
+                  {item.platform === 'github' ? <Terminal size={12} /> : <Globe size={12} />}
+                  {item.sourceRepo}
+                  {!item.verified && ' (外链需人工直达)'}
                 </span>
                 <a
                   href={launchUrl}
@@ -107,7 +135,7 @@ export function LegacyReplicasWing({ initialFocusId }: LegacyReplicasWingProps) 
                   className="icon-btn"
                   style={{ padding: '4px 10px' }}
                 >
-                  {isExternalUrl ? '运行模拟器' : '查看源码'}
+                  {isExternalUrl ? '运行/访问' : '查看源码'}
                   <ExternalLink size={12} />
                 </a>
               </div>

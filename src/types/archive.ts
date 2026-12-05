@@ -7,6 +7,8 @@ export type ScienceBranchId =
   | 'industrial'
   | 'bioscience';
 
+export type ProvenanceType = 'authoritative' | 'replica';
+
 export type MediaLayer =
   | 'native-3d'
   | 'native-image'
@@ -26,6 +28,7 @@ export interface ArchiveSpec {
 export interface ArchiveManifest {
   id: string;
   branch: ScienceBranchId;
+  provenanceType?: ProvenanceType;
   year: number;
   yearLabel: string;
   title: BilingualText;

@@ -1,9 +1,27 @@
+import type { ScienceBranchId } from '../types/archive';
+
 export interface LegacyReplica {
-  id: string; callNumber: string; category: string; form: string;
-  title: string; subtitle: string; year: string; yearValue: number;
-  companyOrDynasty: string; creator: string; stars: number; engine: string;
-  src: string | null; sourceRepo: string; sourceUrl: string; license: string;
-  story: string; controlsHint: string;
+  id: string;
+  callNumber: string;
+  category: string;
+  branch: ScienceBranchId;
+  form: string;
+  title: string;
+  subtitle: string;
+  year: string;
+  yearValue: number;
+  companyOrDynasty: string;
+  creator: string;
+  stars: number | null;
+  platform: string;
+  verified: boolean;
+  engine: string;
+  src: string | null;
+  sourceRepo: string;
+  sourceUrl: string;
+  license: string;
+  story: string;
+  controlsHint: string;
 }
 
 export const LEGACY_REPLICAS: LegacyReplica[] = [
@@ -25,7 +43,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/COVID-19godie",
     "license": "Local",
     "story": "高精度 3D 压铸铝合金底座、频闪测速盘与 S 形静态平衡唱臂。",
-    "controlsHint": "点击启停唱盘观察唱臂落针"
+    "controlsHint": "点击启停唱盘观察唱臂落针",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "walkman_tpsl2",
@@ -45,7 +66,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/NeoVibes/TPS-L2",
     "license": "MIT",
     "story": "使用 Blender 精确还原初代索尼 TPS-L2，支持整机、开盖维修、爆炸拆解图与全零件检索。",
-    "controlsHint": "切换 Assembled / Opened up / Exploded 查看内部机芯"
+    "controlsHint": "切换 Assembled / Opened up / Exploded 查看内部机芯",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "walkman",
@@ -65,7 +89,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/GordenSun/Walkman",
     "license": "MIT",
     "story": "集成双磁带卷轴物理转动与实时琥珀点阵屏动画。",
-    "controlsHint": "开合磁带仓装入磁带并播放"
+    "controlsHint": "开合磁带仓装入磁带并播放",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "boombox",
@@ -85,7 +112,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/COVID-19godie",
     "license": "CC0",
     "story": "Khronos PBR 标准 BoomBox.glb 模型，支持低音脉冲律动。",
-    "controlsHint": "开启街舞节拍律动"
+    "controlsHint": "开启街舞节拍律动",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "react_cassette",
@@ -105,7 +135,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/chadpaulson/react-cassette-player",
     "license": "GPL-2.0",
     "story": "基于 React 构建的拟物卡式磁带播放器组件，带磁带卷轴动画与机械按键。",
-    "controlsHint": "点击面板按键控制磁带播放"
+    "controlsHint": "点击面板按键控制磁带播放",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "webamp",
@@ -125,7 +158,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/captbaritone/webamp",
     "license": "MIT",
     "story": "1.1 万 Star 传奇复刻，完整还原主窗口、均衡器、播放列表与频谱跳动。",
-    "controlsHint": "可自由拖动窗口与调节 EQ 均衡器"
+    "controlsHint": "可自由拖动窗口与调节 EQ 均衡器",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "discman",
@@ -145,7 +181,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/COVID-19godie",
     "license": "Local",
     "story": "拉丝铝合金圆形机壳搭配光学彩虹折射光盘。",
-    "controlsHint": "开合上盖并旋转光盘"
+    "controlsHint": "开合上盖并旋转光盘",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "ipod",
@@ -165,7 +204,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/tvillarete/ipod-classic-js",
     "license": "MIT",
     "story": "完整还原 Cover Flow、经典菜单层级、Breakout 砖块游戏与 Click Wheel 手感。",
-    "controlsHint": "在 Click Wheel 滚轮滑动或点击 Center 键"
+    "controlsHint": "在 Click Wheel 滚轮滑动或点击 Center 键",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "braun_rt20",
@@ -185,7 +227,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/acchuang/braun-radio",
     "license": "MIT",
     "story": "胡桃木箱体、哑光白面板与暖色刻度窗，少即是多设计准则的典范。",
-    "controlsHint": "点击电源开关点亮刻度盘并调频"
+    "controlsHint": "点击电源开关点亮刻度盘并调频",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "viktor_synth",
@@ -205,7 +250,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/nicroto/viktor",
     "license": "MIT",
     "story": "基于 Web Audio API 的经典虚拟模拟合成器，带有极具质感的金属旋钮与木纹面板。",
-    "controlsHint": "直接拨动旋钮并用键盘或鼠标弹奏琴键"
+    "controlsHint": "直接拨动旋钮并用键盘或鼠标弹奏琴键",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "roland_808",
@@ -225,7 +273,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/vincentriemer/io-808",
     "license": "MIT",
     "story": "完整还原红橙黄白 16 步进音序器与每一个模拟鼓声旋钮。",
-    "controlsHint": "点击 16 步音序器按键并按 Start 编排节奏"
+    "controlsHint": "点击 16 步音序器按键并按 Start 编排节奏",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "fm_synth",
@@ -245,7 +296,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/ThomasFoydel/fmsynth",
     "license": "MIT",
     "story": "专注调频（FM）合成的 Web Audio 实验室，实时调节载波与调制器比率。",
-    "controlsHint": "调节 FM 参数并弹奏测试金属/钟琴音色"
+    "controlsHint": "调节 FM 参数并弹奏测试金属/钟琴音色",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "lexon_tykho",
@@ -265,7 +319,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/acchuang/braun-radio",
     "license": "MIT",
     "story": "纽约 MoMA 永久馆藏，将天线本身变为 FM 调频旋钮。",
-    "controlsHint": "点击电源或旋转天线调谐"
+    "controlsHint": "点击电源或旋转天线调谐",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "webaudio_synth",
@@ -285,7 +342,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/emiliodominguez/web-audio-api-synth",
     "license": "MIT",
     "story": "采用 TypeScript 与 Web Audio API 构建的多声部拟物键盘合成器。",
-    "controlsHint": "点击琴键或切换预设音色"
+    "controlsHint": "点击琴键或切换预设音色",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "web_synth_3osc",
@@ -305,7 +365,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/yungrazr/web-synth",
     "license": "MIT",
     "story": "三路独立波形振荡器与滤波包络控制的浏览器合成器。",
-    "controlsHint": "点击琴键与滑块调制音色"
+    "controlsHint": "点击琴键与滑块调制音色",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "webaudio_drum",
@@ -325,7 +388,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/biggyspender/web-audio-drum-machine",
     "license": "MIT",
     "story": "带有步进矩阵与实时音效合成的现代 Web 鼓机面板。",
-    "controlsHint": "点亮节奏网格并播放"
+    "controlsHint": "点亮节奏网格并播放",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "modular_web_synth",
@@ -345,7 +411,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/glebis/modular-web-synth",
     "license": "MIT",
     "story": "极客终端风格的模块化合成器，内置欧几里得节奏发生器、颗粒合成与比特破碎。",
-    "controlsHint": "开启音频模块并调节螺旋音序器"
+    "controlsHint": "开启音频模块并调节螺旋音序器",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "synthwave_studio",
@@ -365,7 +434,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/shahriar-ahmed-seam/synthwave",
     "license": "MIT",
     "story": "16 复音合成器配备实时 Canvas 示波器、ADSR 包络与内置混响延迟。",
-    "controlsHint": "弹奏键盘同时观察示波器波形变化"
+    "controlsHint": "弹奏键盘同时观察示波器波形变化",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "polyphonic_ts1",
@@ -385,7 +457,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/michaelliriano/Polyphonic-TS-1",
     "license": "MIT",
     "story": "带有复古硬朗面板设计的 React + TypeScript 复音合成器。",
-    "controlsHint": "鼠标或键盘弹奏音符"
+    "controlsHint": "鼠标或键盘弹奏音符",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "modular_netlify",
@@ -405,7 +480,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/derekluciani/modularsynth",
     "license": "MIT",
     "story": "模拟 Eurorack 风格的模块化合成器网页实验室。",
-    "controlsHint": "连接或调整模块参数"
+    "controlsHint": "连接或调整模块参数",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "js_piano",
@@ -425,7 +503,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/fedeperin/piano-javascript",
     "license": "MIT",
     "story": "轻量级纯原生 JS 拟物钢琴键盘，支持键盘映射弹奏。",
-    "controlsHint": "点击黑白琴键或用电脑键盘演奏"
+    "controlsHint": "点击黑白琴键或用电脑键盘演奏",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "etch_a_sketch",
@@ -445,7 +526,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/jordanpapaditsas/etch-a-sketch",
     "license": "MIT",
     "story": "1960 年诞生的经典机械画板玩具网页拟物复刻版。",
-    "controlsHint": "滑动鼠标在红色画板上作画"
+    "controlsHint": "滑动鼠标在红色画板上作画",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "javatari",
@@ -465,7 +549,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/ppeccin/javatari.js",
     "license": "AGPL-3.0",
     "story": "完整模拟 Atari 2600 硬件与 CRT 扫描线，支持加载经典卡带 ROM。",
-    "controlsHint": "选择内置示例游戏或拖入 .bin 卡带"
+    "controlsHint": "选择内置示例游戏或拖入 .bin 卡带",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "jsnes",
@@ -485,7 +572,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/bfirsh/jsnes",
     "license": "Apache-2.0",
     "story": "JavaScript 编写的高兼容性 NES 模拟器，内置自制开源卡带可直接游玩。",
-    "controlsHint": "选择内置卡带并按方向键 / Z / X 操作"
+    "controlsHint": "选择内置卡带并按方向键 / Z / X 操作",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "nestation",
@@ -505,7 +595,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/afska/nestation",
     "license": "MIT",
     "story": "现代网页风格的 NES 模拟器前端，支持多人联机体验。",
-    "controlsHint": "载入 ROM 或浏览内置游戏"
+    "controlsHint": "载入 ROM 或浏览内置游戏",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "js7800",
@@ -525,7 +618,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/raz0red/js7800",
     "license": "GPL",
     "story": "完整模拟 Atari 7800 ProSystem 图形芯片与手柄输入。",
-    "controlsHint": "选择内置游戏或载入卡带"
+    "controlsHint": "选择内置游戏或载入卡带",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "jssms",
@@ -545,7 +641,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/gmarty/jsSMS",
     "license": "GPL",
     "story": "JavaScript 编写的世嘉 Master System 硬件模拟器。",
-    "controlsHint": "选择卡带开始游戏"
+    "controlsHint": "选择卡带开始游戏",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "gameboy",
@@ -565,7 +664,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/Snokke/game-boy-challenge",
     "license": "MIT",
     "story": "高精度 Blender 烘焙 GLB 模型，屏幕上直接运行点阵太空侵略者。",
-    "controlsHint": "开机听经典 Ba-Ding 音效"
+    "controlsHint": "开机听经典 Ba-Ding 音效",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "gameboy_css",
@@ -585,7 +687,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/baumannzone/gameboy-css",
     "license": "MIT",
     "story": "完全用纯 CSS 阴影与渐变打造的 Game Boy 机身，附带原版动画与音效。",
-    "controlsHint": "点击开机开关观看经典落标动画"
+    "controlsHint": "点击开机开关观看经典落标动画",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "xnes",
@@ -605,7 +710,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/tjwei/xnes",
     "license": "MIT",
     "story": "JavaScript 实验性 16 位 SFC/SNES 主机模拟器。",
-    "controlsHint": "载入 .smc/.sfc 游戏镜像"
+    "controlsHint": "载入 .smc/.sfc 游戏镜像",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "psx_enge",
@@ -625,7 +733,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/kootstra-rene/enge-js",
     "license": "MIT",
     "story": "支持在浏览器中全速运行 Sony PlayStation 1 游戏镜像的 JS 模拟器。",
-    "controlsHint": "拖入 PS1 镜像或 BIOS 体验"
+    "controlsHint": "拖入 PS1 镜像或 BIOS 体验",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "n64wasm",
@@ -645,7 +756,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/nbarkhina/N64Wasm",
     "license": "GPL",
     "story": "基于 WebAssembly 的 Nintendo 64 浏览器模拟器。",
-    "controlsHint": "载入 N64 ROM 体验 3D 时代开端"
+    "controlsHint": "载入 N64 ROM 体验 3D 时代开端",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "nokia_snake_web",
@@ -665,7 +779,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/RabiRoshan/snake_game",
     "license": "MIT",
     "story": "复刻千禧年诺基亚手机上的经典贪吃蛇手感和计分方式。",
-    "controlsHint": "使用方向键控制蛇身移动"
+    "controlsHint": "使用方向键控制蛇身移动",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "gbajs",
@@ -685,7 +802,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/endrift/gbajs",
     "license": "BSD-2-Clause",
     "story": "由著名模拟器作者 endrift 打造的纯 HTML5 Canvas + Web Audio GBA 模拟器。",
-    "controlsHint": "拖入 .gba ROM 文件即刻开玩"
+    "controlsHint": "拖入 .gba ROM 文件即刻开玩",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "nds_desmond",
@@ -705,7 +825,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/js-emulators/desmond",
     "license": "GPL",
     "story": "基于 DeSmuME WebAssembly 移植的可嵌入 Nintendo DS 双屏模拟器。",
-    "controlsHint": "载入 .nds ROM 支持鼠标点触下屏"
+    "controlsHint": "载入 .nds ROM 支持鼠标点触下屏",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "switch_css",
@@ -725,7 +848,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/datata/nintendo-switch-css",
     "license": "MIT",
     "story": "用纯 CSS3 精确还原任天堂 Switch 主机与标志性红蓝手柄。",
-    "controlsHint": "交互点击手柄按键与屏幕"
+    "controlsHint": "交互点击手柄按键与屏幕",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "pdp11_panel",
@@ -745,7 +871,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/paulnank/pdp11-js",
     "license": "MIT",
     "story": "经典小型机 PDP-11/70 仿真前面板，可运行 UNIX、RT-11 与 RSTS/E。",
-    "controlsHint": "拨动底部面板开关并启动操作系统"
+    "controlsHint": "拨动底部面板开关并启动操作系统",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "pdp11_unix",
@@ -765,7 +894,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/takahirox/pdp11-js",
     "license": "MIT",
     "story": "在浏览器内启动 1975 年原版 UNIX Sixth Edition 终端。",
-    "controlsHint": "等待启动后输入 root 登录体验"
+    "controlsHint": "等待启动后输入 root 登录体验",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "altair_8800",
@@ -785,7 +917,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/wixette/8800-simulator",
     "license": "Apache-2.0",
     "story": "完整 3D 机箱可拆解查看 S-100 主板，联动 ASR-33 电传打字机运行 Microsoft 4K BASIC。",
-    "controlsHint": "拨动 3D 开关或操作右侧电传打字机"
+    "controlsHint": "拨动 3D 开关或操作右侧电传打字机",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "altair_s2js",
@@ -805,7 +940,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://s2js.com/altair/",
     "license": "Open",
     "story": "高清晰度的 Altair 8800 前面板模拟，附带机器码示例。",
-    "controlsHint": "拨动红色开关测试 8080 指令"
+    "controlsHint": "拨动红色开关测试 8080 指令",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "apple_1",
@@ -825,7 +963,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://www.scullinsteel.com/apple1/",
     "license": "MIT",
     "story": "重现 1976 年 Apple I 监控程序与绿色荧光字符显示。",
-    "controlsHint": "点击加载 BASIC 或经典测试程序"
+    "controlsHint": "点击加载 BASIC 或经典测试程序",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "apple_ii",
@@ -845,7 +986,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/whscullin/apple2js",
     "license": "MIT",
     "story": "支持双软盘驱动器插槽与 6502 调试的完整 Apple IIe 模拟器。",
-    "controlsHint": "点击磁盘槽加载软件并键盘交互"
+    "controlsHint": "点击磁盘槽加载软件并键盘交互",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "bbc_micro",
@@ -865,7 +1009,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/mattgodbolt/jsbeeb",
     "license": "GPL",
     "story": "著名的 BBC Micro 模拟器，可直接运行《Elite》等传奇早期 3D 线框游戏。",
-    "controlsHint": "直接键盘输入 BBC BASIC 或加载磁带镜像"
+    "controlsHint": "直接键盘输入 BBC BASIC 或加载磁带镜像",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "pcjs_museum",
@@ -885,7 +1032,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/jeffpar/pcjs",
     "license": "MIT",
     "story": "老牌开源复古计算机馆藏计划，提供时钟周期级 IBM 5150 与老式计算器模拟。",
-    "controlsHint": "在目录中选择 IBM 5150 或计算器启动"
+    "controlsHint": "在目录中选择 IBM 5150 或计算器启动",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "c64_jsc64",
@@ -905,7 +1055,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/Reggino/jsc64",
     "license": "GPL",
     "story": "带有标志性蓝底浅蓝字 BASIC 启动画面的 Commodore 64 浏览器模拟器。",
-    "controlsHint": "输入 BASIC 语句或加载 .d64 磁盘"
+    "controlsHint": "输入 BASIC 语句或加载 .d64 磁盘",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "zx_spectrum",
@@ -925,7 +1078,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/gasman/jsspeccy3",
     "license": "GPL-3.0",
     "story": "精密复刻 ZX Spectrum 48K/128K 图形与蜂鸣器音效的开源模拟器。",
-    "controlsHint": "选择内置示例磁带体验经典 ZX Spectrum"
+    "controlsHint": "选择内置示例磁带体验经典 ZX Spectrum",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "trs80_cloudt",
@@ -945,7 +1101,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://bitchin100.com/CloudT/",
     "license": "Open",
     "story": "1983 年配备 8 行×40 列单色 LCD 与 5 号电池供电的记者神器笔记本电脑。",
-    "controlsHint": "在液晶屏中输入 BASIC 或打开 TEXT 文本"
+    "controlsHint": "在液晶屏中输入 BASIC 或打开 TEXT 文本",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "macintosh",
@@ -965,7 +1124,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/twvd/snow",
     "license": "MIT",
     "story": "完整重现 1984 年黑白 Macintosh 桌面、MacPaint 与 System 6/7 系统。",
-    "controlsHint": "用鼠标操作黑白 Macintosh 桌面窗口"
+    "controlsHint": "用鼠标操作黑白 Macintosh 桌面窗口",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "minivmac",
@@ -985,7 +1147,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/yksoft1/minivmac-em",
     "license": "GPL",
     "story": "轻量级 Macintosh Plus 网页模拟器。",
-    "controlsHint": "拖拽软盘镜像或操作桌面"
+    "controlsHint": "拖拽软盘镜像或操作桌面",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "amstrad_cpc",
@@ -1005,7 +1170,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/floooh/chips-test",
     "license": "Zlib",
     "story": "极简 WebAssembly 芯片级 Amstrad CPC 模拟器。",
-    "controlsHint": "键盘输入 BASIC 命令"
+    "controlsHint": "键盘输入 BASIC 命令",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "basiliskii",
@@ -1025,7 +1193,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/jsdf/macemu",
     "license": "GPL",
     "story": "68k 彩色 Macintosh 模拟器，直接运行 System 7 与经典软件。",
-    "controlsHint": "等待系统启动后操作彩色 Mac 桌面"
+    "controlsHint": "等待系统启动后操作彩色 Mac 桌面",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "v86_emu",
@@ -1045,7 +1216,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/copy/v86",
     "license": "BSD-2-Clause",
     "story": "即时将 x86 指令编译为 WebAssembly，支持 Windows 95、Windows 3.1、Linux、KolibriOS 等十余种系统。",
-    "controlsHint": "在主页列表任选 Windows 95 / Linux / DOS 一键开机"
+    "controlsHint": "在主页列表任选 Windows 95 / Linux / DOS 一键开机",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "halfix_x86",
@@ -1065,7 +1239,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/nepx/halfix",
     "license": "MIT",
     "story": "高性能 WASM x86 模拟器演示站。",
-    "controlsHint": "选择镜像一键启动"
+    "controlsHint": "选择镜像一键启动",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "js_dos",
@@ -1085,7 +1262,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/caiiiycuk/js-dos",
     "license": "MIT",
     "story": "浏览器端 DOSBox 移植，重温 C:\\> 提示符与 DOOM 等早期 PC 游戏时代。",
-    "controlsHint": "点击网页内示例体验 DOS 游戏"
+    "controlsHint": "点击网页内示例体验 DOS 游戏",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "jslinux",
@@ -1105,7 +1285,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://bellard.org/jslinux/",
     "license": "Open",
     "story": "在纯浏览器中毫秒级启动 Buildroot Linux 与 Windows 2000 虚拟机。",
-    "controlsHint": "点击 Startup Link 启动终端或图形界面"
+    "controlsHint": "点击 Startup Link 启动终端或图形界面",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "win98",
@@ -1125,7 +1308,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/1j01/98",
     "license": "MIT",
     "story": "1,443 Star 高精复刻 Windows 98 桌面环境，内置可运行的画图、扫雷、纸牌与文件管理器。",
-    "controlsHint": "点击左下角 Start 菜单或双击桌面图标"
+    "controlsHint": "点击左下角 Start 菜单或双击桌面图标",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "winxp",
@@ -1145,7 +1331,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/ShizukuIchi/winXP",
     "license": "MIT",
     "story": "5,872 Star 开源复刻，包含扫雷、画图、Winamp 与经典 IE 浏览器。",
-    "controlsHint": "点击 Start 菜单或打开我的电脑"
+    "controlsHint": "点击 Start 菜单或打开我的电脑",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "cryptii_enigma",
@@ -1165,7 +1354,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/cryptii/cryptii",
     "license": "MIT",
     "story": "内置真实 Enigma 转子/接线板密码机、莫尔斯电码与数十种历史加密管道。",
-    "controlsHint": "添加 Enigma Machine 或 Morse Code 模块实时加解密"
+    "controlsHint": "添加 Enigma Machine 或 Morse Code 模块实时加解密",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "typewriter",
@@ -1185,7 +1377,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/SeanLab612/Typeworld",
     "license": "MIT",
     "story": "复用 11MB Blender 高精交互打字机 GLB 模型及真实机械按键/叮铃录音文件。",
-    "controlsHint": "按键盘输入或点击测试机械音效"
+    "controlsHint": "按键盘输入或点击测试机械音效",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "flip_clock",
@@ -1205,7 +1400,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/pqina/flip",
     "license": "MIT",
     "story": "1,026 Star 极高质感机械翻页时钟与机场航班牌动画引擎。",
-    "controlsHint": "观察翻页物理阴影与实时跳动效果"
+    "controlsHint": "观察翻页物理阴影与实时跳动效果",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "oscilloscope",
@@ -1225,7 +1423,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/PublicStaticYura/OscilloscopeWeb",
     "license": "MIT",
     "story": "还原模拟示波器的旋钮、网格刻度与实时波形扫描。",
-    "controlsHint": "调节时基与增益旋钮观察波形"
+    "controlsHint": "调节时基与增益旋钮观察波形",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "casio_watch",
@@ -1245,7 +1446,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com",
     "license": "MIT",
     "story": "把 8 位液晶计算器浓缩到黑色树脂腕表之中，支持四则运算。",
-    "controlsHint": "点击表盘橡胶按键计算或切换时间"
+    "controlsHint": "点击表盘橡胶按键计算或切换时间",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "snick_tv",
@@ -1265,7 +1469,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/chairpants/snick-tv",
     "license": "MIT",
     "story": "Three.js + CSS3DRenderer + 真实 Magnavox 3D GLB 模型 + SVG 球面凸镜滤镜。",
-    "controlsHint": "拖拽旋转 3D 显像管电视，点击开机播映"
+    "controlsHint": "拖拽旋转 3D 显像管电视，点击开机播映",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "nokia_3310",
@@ -1285,7 +1492,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/jmacato/Noks",
     "license": "MIT",
     "story": "还原 Nokia 3310 深蓝机身、可玩贪吃蛇 II、T9 拨号键盘及经典 Nokia Tune 铃声。",
-    "controlsHint": "方向键或 2/4/6/8 控制贪吃蛇，♪ TUNE 播放铃声"
+    "controlsHint": "方向键或 2/4/6/8 控制贪吃蛇，♪ TUNE 播放铃声",
+    "branch": "industrial",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "algo_liuhui_pi",
@@ -1305,7 +1515,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com",
     "license": "MIT",
     "story": "支持倍增边数观察 π 收敛，并在右侧代码沙箱直接改写几何递推公式。",
-    "controlsHint": "点击倍增边数或切换「代码沙箱 (双核)」"
+    "controlsHint": "点击倍增边数或切换「代码沙箱 (双核)」",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "iztro_astrolabe",
@@ -1325,7 +1538,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/SylarLong/iztro",
     "license": "MIT",
     "story": "4.4k Star 高分开源项目，完整还原干支历法与十二宫星盘排列。",
-    "controlsHint": "输入时间推演星盘"
+    "controlsHint": "输入时间推演星盘",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "abacus",
@@ -1345,7 +1561,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/NewSmoke38/3d-abacus",
     "license": "MIT",
     "story": "支持鼠标射线点击拨动每一颗算珠并实时计数的 3D 算盘。",
-    "controlsHint": "直接点击 3D 算珠拨珠计算"
+    "controlsHint": "直接点击 3D 算珠拨珠计算",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "abacus_online",
@@ -1365,7 +1584,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/Rithishkrish25/Abacus-Learning-Simulator",
     "license": "Open",
     "story": "在线 3D 珠算教学与数字读数模拟器。",
-    "controlsHint": "直接点击算珠操作"
+    "controlsHint": "直接点击算珠操作",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "turing_machine",
@@ -1385,7 +1607,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/awmorp/turing",
     "license": "Unlicense",
     "story": "内置二进制加法、回文检测、Busy Beaver 等多台经典图灵机。",
-    "controlsHint": "加载预设机器并点击 Step/Run"
+    "controlsHint": "加载预设机器并点击 Step/Run",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "turing_online",
@@ -1405,7 +1630,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/VittGam/JSTMSimulator",
     "license": "Open",
     "story": "支持可视化状态转移编辑与纸带步进。",
-    "controlsHint": "编辑状态表并运行纸带"
+    "controlsHint": "编辑状态表并运行纸带",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "algo_quicksort",
@@ -1425,7 +1653,10 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com",
     "license": "MIT",
     "story": "结合实时柱状交换动画与可编辑 JavaScript 排序沙箱。",
-    "controlsHint": "点击单步/自动或在代码沙箱修改比较逻辑"
+    "controlsHint": "点击单步/自动或在代码沙箱修改比较逻辑",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
   },
   {
     "id": "illustrated_algos",
@@ -1445,6 +1676,1113 @@ export const LEGACY_REPLICAS: LegacyReplica[] = [
     "sourceUrl": "https://github.com/ovidiuch/illustrated-algorithms",
     "license": "MIT",
     "story": "含冒泡、快排、二分查找与递归调用栈的精密步进可视化。",
-    "controlsHint": "拖动底部时间轴步进查看变量状态"
+    "controlsHint": "拖动底部时间轴步进查看变量状态",
+    "branch": "computing",
+    "platform": "github",
+    "verified": true
+  },
+  {
+    "id": "cloudpilot-palm",
+    "callNumber": "COM-1996-PLM",
+    "category": "COM",
+    "branch": "industrial",
+    "form": "os",
+    "title": "掌上电脑 Palm OS 云领航员",
+    "subtitle": "把 1996 年的 Palm Pilot 连同一整套 Palm OS 塞进浏览器，手写区照旧要你练 Graffiti",
+    "year": "1996",
+    "yearValue": 1996,
+    "companyOrDynasty": "Palm Computing / U.S. Robotics",
+    "creator": "Jeff Hawkins",
+    "stars": 328,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://cloudpilot-emu.github.io",
+    "sourceRepo": "cloudpilot-emu/cloudpilot-emu",
+    "sourceUrl": "https://github.com/cloudpilot-emu/cloudpilot-emu",
+    "license": "GPL-3.0",
+    "story": "Cloudpilot 用 WebAssembly 复刻了 DragonBall 系列处理器，能载入真实的 Palm OS ROM 与 .prc 应用。它保留了 Palm 最反直觉的设计遗产：Graffiti 手写识别——你必须按它的笔画规则写字，机器才认。掌上设备的「一笔一划」交互，在这里被完整打捞。",
+    "controlsHint": "按屏幕下方手写区分区书写（左字母右数字）；实体按键映射到键盘方向键与回车；菜单栏可加载你自己的 ROM"
+  },
+  {
+    "id": "se-musicdj",
+    "callNumber": "COM-2002-MDJ",
+    "category": "COM",
+    "branch": "industrial",
+    "form": "2d",
+    "title": "索尼爱立信 MusicDJ 复刻",
+    "subtitle": "功能机时代最有名的「四轨拼歌」小玩具，铃声就是这样被一代人编出来的",
+    "year": "2002",
+    "yearValue": 2002,
+    "companyOrDynasty": "Sony Ericsson",
+    "creator": "Sony Ericsson 内置应用团队",
+    "stars": 162,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://pattlebass.github.io/Music-DJ/",
+    "sourceRepo": "pattlebass/Music-DJ",
+    "sourceUrl": "https://github.com/pattlebass/Music-DJ",
+    "license": "MIT",
+    "story": "MusicDJ 是 2002 年起预装在索尼爱立信手机里的四轨循环编曲器，鼓、贝斯、和弦、旋律各一格，靠「方块堆叠」完成编曲，门槛低到中学生课间就能做出铃声。这个复刻保留了原来的九宫格按键逻辑与音色库命名，是 J2ME 时代交互考古的活标本。",
+    "controlsHint": "点四个音轨格子放入/移除片段；按播放键循环试听；用方向键在格子间移动，长按可清空整轨"
+  },
+  {
+    "id": "alcatel-one-touch",
+    "callNumber": "COM-1997-OTE",
+    "category": "COM",
+    "branch": "industrial",
+    "form": "2d",
+    "title": "阿尔卡特 One Touch Easy 纯 CSS 机身",
+    "subtitle": "1997 年那台「一按就懂」的糖果色直板机，用零图片的 CSS 重建了塑料外壳的反光",
+    "year": "1997",
+    "yearValue": 1997,
+    "companyOrDynasty": "Alcatel",
+    "creator": "ManzDev（Manz）",
+    "stars": 6,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://manzdev.github.io/twitch-alcatel-one-touch-easy",
+    "sourceRepo": "ManzDev/twitch-alcatel-one-touch-easy",
+    "sourceUrl": "https://github.com/ManzDev/twitch-alcatel-one-touch-easy",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "One Touch Easy 是阿尔卡特 1997 年的入门直板机，主打「One Touch」单键理念，机身圆润得像一块香皂。作者以纯 CSS 逐层堆叠出塑料高光、按键丝印与屏幕凹槽，一行图片都没有——这是把「工业设计」翻译成样式表的一次练习。",
+    "controlsHint": "按机身按键有按压回弹动效；调整窗口大小观察等比缩放；右键查看样式表可看到壳体分层"
+  },
+  {
+    "id": "casio-f91w",
+    "callNumber": "COM-1989-F91",
+    "category": "COM",
+    "branch": "industrial",
+    "form": "2d",
+    "title": "卡西欧 F-91W 电子表",
+    "subtitle": "被称作「恐怖分子表」的 20 美元传奇，纯 CSS 复刻到连树脂表带的磨砂感都在",
+    "year": "1989",
+    "yearValue": 1989,
+    "companyOrDynasty": "Casio",
+    "creator": "Casio 手表设计部",
+    "stars": 20,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://manzdev.github.io/twitch-casio/",
+    "sourceRepo": "ManzDev/twitch-casio",
+    "sourceUrl": "https://github.com/ManzDev/twitch-casio",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "F-91W 自 1989 年量产至今几乎没停产，因价格极低、电池耐用、走时精准，成为全球销量最高的手表之一，也因被广泛用于简易定时装置而留下争议名声。它只有四个按键和七个笔画段，却被复刻者当作 CSS 拟物的极限练习：七段数码管、绿色底偏光膜、蓝色边框全靠阴影与渐变伪造。",
+    "controlsHint": "点按左上/左下/右上/右下四个实体键切换时间、日期、秒表与灯光；切换时观察段码跳变"
+  },
+  {
+    "id": "javagotchi",
+    "callNumber": "COM-1996-TMG",
+    "category": "COM",
+    "branch": "industrial",
+    "form": "2d",
+    "title": "Javagotchi 电子宠物",
+    "subtitle": "1996 年那个挂在书包上的蛋形生命，用 CSS 画出了它的三颗按键与液晶屏",
+    "year": "1996",
+    "yearValue": 1996,
+    "companyOrDynasty": "Bandai",
+    "creator": "横井昭裕 / 真板亜紀",
+    "stars": 4,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://manzdev.github.io/javagotchi/",
+    "sourceRepo": "ManzDev/javagotchi",
+    "sourceUrl": "https://github.com/ManzDev/javagotchi",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "Tamagotchi 1996 年由 Bandai 发售，全球卖出逾八千万只，把「照料一个会死的虚拟生命」变成了大众体验，也直接催生了后来的养成游戏品类。它的交互只有三颗按键：喂食、清理、玩耍——极简到令人焦虑。Javagotchi 用纯 CSS 重建了蛋形外壳与低分辨率液晶像素，宠物在像素网格里慢慢饿下去。",
+    "controlsHint": "三颗按键分别对应喂食/清理/游戏；宠物状态会随时间衰减，长时间不理会它会死亡"
+  },
+  {
+    "id": "tamagotchi-phaser",
+    "callNumber": "GAM-1996-TMC",
+    "category": "GAM",
+    "branch": "computing",
+    "form": "2d",
+    "title": "Canvas 电子宠物克隆体",
+    "subtitle": "把 Tamagotchi 的生命循环拆成状态机：饿、脏、困、病、死，一条都不少",
+    "year": "1996",
+    "yearValue": 1996,
+    "companyOrDynasty": "Bandai（玩法原型）",
+    "creator": "ChrisChrisLoLo",
+    "stars": 52,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://hungry-wing-82501e.netlify.app/",
+    "sourceRepo": "ChrisChrisLoLo/tamagotchiClone",
+    "sourceUrl": "https://github.com/ChrisChrisLoLo/tamagotchiClone",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "这一版用 Phaser 把 Tamagotchi 的隐性规则显式化了：饥饿值、清洁度、心情值同时衰减，死亡不是随机事件而是数值触底。原版之所以让人上瘾，正因为它从不显示这些数字——玩家只能从宠物表情反推系统状态。",
+    "controlsHint": "用屏幕按钮喂食、洗澡、玩耍、治疗；观察表情变化判断隐藏数值；注意不要在它睡觉时打扰"
+  },
+  {
+    "id": "nissy-girl",
+    "callNumber": "GAM-2026-NGR",
+    "category": "GAM",
+    "branch": "computing",
+    "form": "3d",
+    "title": "NissyGirl 全 CSS 立体掌机",
+    "subtitle": "没有一张图片、没有 Three.js，纯 HTML+CSS 做出能插卡带的三维掌机",
+    "year": "2026",
+    "yearValue": 2026,
+    "companyOrDynasty": "独立创作",
+    "creator": "Tanis（tanishalfelven）",
+    "stars": 0,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://tanishalfelven.github.io/nissy-girl/",
+    "sourceRepo": "tanishalfelven/nissy-girl",
+    "sourceUrl": "https://github.com/tanishalfelven/nissy-girl",
+    "license": "自定义（见仓库 LICENSE）",
+    "story": "作者从「能不能只用 CSS 渲染一台 Game Boy」出发，最后做出了可翻转的 3D 机身、可取插的卡带、XState 驱动的交互状态机，以及自研定步长游戏引擎（画布仅负责屏幕像素）。它把「拟物」推到极端：连卡带插入的阻尼感都是用 transform 与过渡曲线伪造的。",
+    "controlsHint": "点击卡带插入/弹出；方向键与 Z/X 操作游戏；拖动可旋转机身观察厚度与接缝"
+  },
+  {
+    "id": "rotary-dial",
+    "callNumber": "COM-1920-RDL",
+    "category": "COM",
+    "branch": "industrial",
+    "form": "2d",
+    "title": "旋转拨号盘",
+    "subtitle": "把「拨号」这个动作还给手指：转到底、松手、听脉冲一下一下地走",
+    "year": "1920",
+    "yearValue": 1920,
+    "companyOrDynasty": "Automatic Electric / AT&T",
+    "creator": "Almon B. Strowger（交换系统）/ Automatic Electric（拨号盘）",
+    "stars": 167,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://victorqribeiro.github.io/dial/",
+    "sourceRepo": "victorqribeiro/dial",
+    "sourceUrl": "https://github.com/victorqribeiro/dial",
+    "license": "MIT",
+    "story": "旋转拨号盘靠「断线脉冲」工作：拨到指挡再松手，弹簧回转时接点反复通断，拨 7 就断 7 次，交换机靠数脉冲判断号码。这套机制要求用户有耐心，也造成了「号码短、区号分层」的早期电话网络形态。这个实现把脉冲计数做成了可见的数字回弹，是理解「离散信号如何编码信息」的最好教具。",
+    "controlsHint": "用鼠标把指孔拖到挡片处松手，观察脉冲计数；亦可直接用键盘输入数字触发自动拨号"
+  },
+  {
+    "id": "css-crt-monitor",
+    "callNumber": "CMP-1965-CRT",
+    "category": "CMP",
+    "branch": "computing",
+    "form": "2d",
+    "title": "CRT 显像管显示器",
+    "subtitle": "玻璃弧面、荫罩栅格、消磁余辉——一台只会「亮着」的显示器",
+    "year": "1965",
+    "yearValue": 1965,
+    "companyOrDynasty": "阴极射线管工业（多家）",
+    "creator": "ManzDev（Manz）",
+    "stars": 7,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://manzdev.github.io/twitch-crt-monitor/",
+    "sourceRepo": "ManzDev/twitch-crt-monitor",
+    "sourceUrl": "https://github.com/ManzDev/twitch-crt-monitor",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "CRT 靠电子束逐行轰击荧光粉成像，因此有扫描线、余辉和几何畸变；玻璃面板的弧度和厚重边框来自真空管必须承受大气压这一物理约束。拟物 CSS 之所以像，不是因为画得细，而是因为这些「缺陷」被忠实保留了下来。",
+    "controlsHint": "点击电源键开关机，观察开机瞬间的亮点扩散与关机收缩；移动鼠标可看到屏幕反光跟随"
+  },
+  {
+    "id": "retro-tv",
+    "callNumber": "CMP-1960-RTV",
+    "category": "CMP",
+    "branch": "computing",
+    "form": "2d",
+    "title": "老式电视机",
+    "subtitle": "旋钮、兔耳天线、木纹机箱，以及「调台要用手」的年代",
+    "year": "1960",
+    "yearValue": 1960,
+    "companyOrDynasty": "模拟电视广播时代",
+    "creator": "ManzDev（Manz）",
+    "stars": 4,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://manzdev.github.io/twitch-tv/",
+    "sourceRepo": "ManzDev/twitch-tv",
+    "sourceUrl": "https://github.com/ManzDev/twitch-tv",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "在遥控器普及之前，换台靠机械旋钮切换高频头档位，信号弱时要一边转天线一边看雪花。电视机的木纹外壳是家具化设计的产物——它需要被摆在客厅里，而不是像仪器一样被藏起来。",
+    "controlsHint": "拖动右侧旋钮切换频道，观察雪花与噪点变化；调节天线角度可改善信号"
+  },
+  {
+    "id": "polaroid-css",
+    "callNumber": "CMP-1948-POL",
+    "category": "CMP",
+    "branch": "computing",
+    "form": "2d",
+    "title": "宝丽来相机（纯 CSS）",
+    "subtitle": "一次成像的仪式感：按下快门，照片自己从缝里爬出来",
+    "year": "1948",
+    "yearValue": 1948,
+    "companyOrDynasty": "Polaroid",
+    "creator": "Edwin Land（原理）/ Sarah Fossheim（CSS 复刻）",
+    "stars": 39,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://github.com/sarahfossheim/polaroid-css",
+    "sourceRepo": "sarahfossheim/polaroid-css",
+    "sourceUrl": "https://github.com/sarahfossheim/polaroid-css",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "1948 年 Land 推出 Model 95，一分钟内拿到实体照片，摄影由此从「冲洗等待」变成「现场分发」。相纸边缘那圈白框原本是化学药剂仓的位置，后来反而成了宝丽来的视觉签名。这份 CSS 复刻把它拆成可读的渐变与阴影层级，是一篇用代码写的工业设计课。",
+    "controlsHint": "（无 JS 交互）缩放窗口观察机身比例；配合作者教程逐层阅读 style 中的高光与阴影堆叠"
+  },
+  {
+    "id": "retrocam",
+    "callNumber": "CMP-2025-RCM",
+    "category": "CMP",
+    "branch": "computing",
+    "form": "3d",
+    "title": "Retro Cam 复古胶片相机",
+    "subtitle": "要手动过片、要等显影，36 张拍完才能「冲洗」——用限制换回手感",
+    "year": "2025",
+    "yearValue": 2025,
+    "companyOrDynasty": "独立创作",
+    "creator": "kenchan20141",
+    "stars": 1,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://kenchan20141.github.io/retrocam/",
+    "sourceRepo": "kenchan20141/retrocam",
+    "sourceUrl": "https://github.com/kenchan20141/retrocam",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "它调用摄像头，却刻意不给你「删除重拍」：每拍一张必须拉动过片杆，胶卷模式满 36 张才解锁冲洗，照片在暗房里从模糊逐渐显影。用 IndexedDB 存胶片，用 CSS 3D 做出可翻开的机背相册——技术栈很现代，体验逻辑却是 1970 年代的。",
+    "controlsHint": "允许摄像头权限；按快门后必须拖动过片杆才能再拍；点机身右侧锁扣打开机背查看相册"
+  },
+  {
+    "id": "flipoff",
+    "callNumber": "CMP-1960-SPL",
+    "category": "CMP",
+    "branch": "computing",
+    "form": "2d",
+    "title": "FlipOff 翻牌显示屏",
+    "subtitle": "机场与火车站的机械翻牌板，连「哗啦啦」的翻页声都是实录的",
+    "year": "1960",
+    "yearValue": 1960,
+    "companyOrDynasty": "意大利 Solari di Udine（翻牌显示先驱）",
+    "creator": "magnum6actual",
+    "stars": 3009,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://github.com/magnum6actual/flipoff",
+    "sourceRepo": "magnum6actual/flipoff",
+    "sourceUrl": "https://github.com/magnum6actual/flipoff",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "Solari 的翻牌显示（split-flap）靠每个字符位上一叠印刷翻片，用步进电机逐张翻到目标字符，因此换字时会有一连串快速的翻动与咔嗒声。它比 LED 便宜、断电后仍显示内容，曾在全球机场统治了半个世纪。FlipOff 用纯原生 JS 重建了翻片的加速—减速曲线与色彩干扰，把一个机械约束变成了视觉快感。",
+    "controlsHint": "点击画面启用声音；按 F 进入全屏电视模式；方向键手动翻页，空格暂停自动轮播"
+  },
+  {
+    "id": "nixie-clock",
+    "callNumber": "CMP-1955-NIX",
+    "category": "CMP",
+    "branch": "computing",
+    "form": "2d",
+    "title": "Nixie 辉光管时钟",
+    "subtitle": "十层金属数字叠在一支氖气管里，靠辉光放电点亮某一位",
+    "year": "1955",
+    "yearValue": 1955,
+    "companyOrDynasty": "Burroughs（Nixie 管）",
+    "creator": "Haydu Brothers / Burroughs",
+    "stars": 0,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://ryddle.github.io/nixie-clock/",
+    "sourceRepo": "ryddle/nixie-clock",
+    "sourceUrl": "https://github.com/ryddle/nixie-clock",
+    "license": "GPL-3.0",
+    "story": "Nixie 管（Numeric Indicator eXperimental）内封十片做成 0–9 形状的金属阴极，加上一层网形阳极，通电后只有被选中的那一片周围产生橙红色辉光。它需要约 170V 高压、寿命有限、怕震动，却在 2000 年代被钟表爱好者重新捡起来当作「有时间质感的显示」。",
+    "controlsHint": "自动走时；鼠标悬停可看到玻璃管的反射与辉光晕染；切换 12/24 小时观察数字层的先后"
+  },
+  {
+    "id": "nixie-radio",
+    "callNumber": "CMP-1955-NXR",
+    "category": "CMP",
+    "branch": "computing",
+    "form": "2d",
+    "title": "辉光管收音机",
+    "subtitle": "把 Nixie 数字与老式调谐盘拼在一起：一个用来显示，一个用来听",
+    "year": "1955",
+    "yearValue": 1955,
+    "companyOrDynasty": "Nixie 显示 + 模拟调谐收音",
+    "creator": "ryddle",
+    "stars": 0,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://ryddle.github.io/nixie-radio/",
+    "sourceRepo": "ryddle/nixie-radio",
+    "sourceUrl": "https://github.com/ryddle/nixie-radio",
+    "license": "GPL-3.0",
+    "story": "这一台把两种「老」叠在了一起：辉光管负责显示频道与时间，指针式表盘负责音量，音频则走 Web Audio。它的播放列表读本地文件——没有云端、没有推荐算法，像一台只属于你的短波机。",
+    "controlsHint": "点电源开关点亮辉光管；拖动表盘调音量；通过文件选择器载入本地音频作为「电台」"
+  },
+  {
+    "id": "css-typewriter",
+    "callNumber": "CMP-1874-TYP",
+    "category": "CMP",
+    "branch": "computing",
+    "form": "2d",
+    "title": "机械打字机",
+    "subtitle": "字锤打向色带的瞬间，纸面被压出一个凸起的字",
+    "year": "1874",
+    "yearValue": 1874,
+    "companyOrDynasty": "Remington / Sholes & Glidden",
+    "creator": "Christopher Latham Sholes",
+    "stars": 1,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://manzdev.github.io/twitch-typewriter-css/",
+    "sourceRepo": "ManzDev/twitch-typewriter-css",
+    "sourceUrl": "https://github.com/ManzDev/twitch-typewriter-css",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "1874 年的 Sholes & Glidden 打字机确立了 QWERTY 布局——最初是为了让常用字母组合的连杆彼此错开、避免卡死，而不是为了提高速度。它的核心是「字锤—色带—压纸滚筒」的机械链路：每敲一键，滚筒自动走一格，回车要手动推杆。",
+    "controlsHint": "用键盘打字，观察字锤起落与滚筒步进；按回车扳动换行杆，听回车铃"
+  },
+  {
+    "id": "casio-fx39",
+    "callNumber": "CMP-1980-FX9",
+    "category": "CMP",
+    "branch": "computing",
+    "form": "2d",
+    "title": "卡西欧 FX-39 计算器",
+    "subtitle": "薄膜按键、太阳能条、七段数码管——80 年代工程师口袋里的标准配置",
+    "year": "1980",
+    "yearValue": 1980,
+    "companyOrDynasty": "Casio",
+    "creator": "Casio 计算器事业部",
+    "stars": 5,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://manzdev.github.io/twitch-casio-fx39/",
+    "sourceRepo": "ManzDev/twitch-casio-fx39",
+    "sourceUrl": "https://github.com/ManzDev/twitch-casio-fx39",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "FX-39 属于卡西欧把「函数计算器」压进学生价位的产品线：塑料薄膜键盘取代机械键，太阳能电池条延长纽扣电池寿命，液晶段码用最少的笔画表达最多符号。它是 Braun 式功能主义的日本变体——没有装饰，每个凸起都对应一个功能。",
+    "controlsHint": "直接用鼠标点按键；键盘输入数字与运算符；观察液晶在光线变化下的对比度"
+  },
+  {
+    "id": "css-camera",
+    "callNumber": "CMP-2019-WCM",
+    "category": "CMP",
+    "branch": "computing",
+    "form": "3d",
+    "title": "CSS 3D 网页相机",
+    "subtitle": "一台用 CSS3 变换造出来的取景器，拍摄对象是网页本身",
+    "year": "2019",
+    "yearValue": 2019,
+    "companyOrDynasty": "独立创作",
+    "creator": "WoodNeck",
+    "stars": 212,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://woodneck.github.io/css-camera/",
+    "sourceRepo": "WoodNeck/css-camera",
+    "sourceUrl": "https://github.com/WoodNeck/css-camera",
+    "license": "MIT",
+    "story": "它不拍现实，而是把任意网页放进一个 CSS 3D 变换的「取景框」里，用透视矩阵改变观察角度。这是拟物的一次元实验：相机不再记录光，而是记录 DOM——你把「观看」这个动作本身做成了可操作的物体。",
+    "controlsHint": "拖动鼠标旋转视角；滚轮推拉镜头；在输入框换一个网址，看它把别的页面「拍」进取景器"
+  },
+  {
+    "id": "chronograph",
+    "callNumber": "ALG-1821-CHR",
+    "category": "ALG",
+    "branch": "computing",
+    "form": "3d",
+    "title": "机械计时码表（擒纵机构）",
+    "subtitle": "上链、擒纵、摆轮、导柱轮——把机械计时的每秒拆开看",
+    "year": "1821",
+    "yearValue": 1821,
+    "companyOrDynasty": "法国 / 瑞士制表业",
+    "creator": "Nicolas Mathieu Rieussec（计时码表）",
+    "stars": 12,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://iamtechartist.github.io/Chronograph/",
+    "sourceRepo": "iamtechartist/Chronograph",
+    "sourceUrl": "https://github.com/iamtechartist/Chronograph",
+    "license": "MIT",
+    "story": "机械表不靠电，靠发条储能、擒纵机构把连续的能量切成等分的时间片：摆轮每摆一次放行一个齿，滴答声就是擒纵叉撞击的声音。1821 年 Rieussec 为赛马计时造出第一台「计时码表」，用墨点把时间印在表盘上。这个 3D 模型把发条扭矩、擒纵释放与计时导柱轮做成可调参数，能直观看到「精准」是如何被机械逼近的。",
+    "controlsHint": "拖动上链；按启动/停止/归零操作计时；调低摆幅可看到走时变慢；滚轮缩放观察擒纵叉与摆轮咬合"
+  },
+  {
+    "id": "morse-telegraph",
+    "callNumber": "ALG-1844-MOR",
+    "category": "ALG",
+    "branch": "computing",
+    "form": "2d",
+    "title": "莫尔斯电报机",
+    "subtitle": "一根线、一个键、两种时长，人类第一次把语言压缩成电脉冲",
+    "year": "1844",
+    "yearValue": 1844,
+    "companyOrDynasty": "美国（华盛顿—巴尔的摩线）",
+    "creator": "Samuel Morse / Alfred Vail",
+    "stars": 56,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://simonjay69.github.io/morse-telegraph-lab/",
+    "sourceRepo": "simonjay69/morse-telegraph-lab",
+    "sourceUrl": "https://github.com/simonjay69/morse-telegraph-lab",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "莫尔斯码的天才之处是极简编码：只用一个「通断」信道，用点、划与间隔的三种时长组合出全部字符，并按英文使用频率分配码长（E 是一点，Z 是四划）。1844 年 5 月 24 日「What hath God wrought」从华盛顿发到巴尔的摩，电信时代由此开始。",
+    "controlsHint": "按住鼠标/空格键发报，短按为点、长按为划；松开后自动解码；可切换收听/发送模式练习抄报"
+  },
+  {
+    "id": "antikythera-svg",
+    "callNumber": "ALG-0100BC-ANT",
+    "category": "ALG",
+    "branch": "computing",
+    "form": "algo",
+    "title": "安提基特拉机械（表盘推演）",
+    "subtitle": "公元前 2 世纪的青铜齿轮计算机，用 235:19 与 223:19 两组齿比预测日月与食象",
+    "year": "公元前 100 年",
+    "yearValue": -100,
+    "companyOrDynasty": "古希腊（罗马时期沉船出水）",
+    "creator": "佚名希腊工匠",
+    "stars": 0,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://github.com/N3BB3Z4R/antikythera-mechanism",
+    "sourceRepo": "N3BB3Z4R/antikythera-mechanism",
+    "sourceUrl": "https://github.com/N3BB3Z4R/antikythera-mechanism",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "1901 年从安提基特拉岛沉船打捞出水的这台装置，内含至少 30 枚青铜齿轮，是已知最古老的模拟计算机。默冬周期 235 个朔望月 = 19 年，沙罗周期 223 个朔望月可预测日月食——这些天文周期被直接「铸造」进齿数里，转动曲柄即可推演天象。它证明古代希腊人已经掌握了用齿轮传动做数学运算的方法。",
+    "controlsHint": "拖动曲柄旋转主驱动轮；用滑块调节月行不均匀量；点至日/至点按钮跳到关键日期观察前后表盘"
+  },
+  {
+    "id": "antikythera-3d",
+    "callNumber": "ALG-0100BC-A3D",
+    "category": "ALG",
+    "branch": "computing",
+    "form": "3d",
+    "title": "安提基特拉机械（3D 齿轮组）",
+    "subtitle": "按 Price 与 Freeth 的复原方案，把整组齿轮连同五大行星一起转起来",
+    "year": "公元前 100 年",
+    "yearValue": -100,
+    "companyOrDynasty": "古希腊",
+    "creator": "GenBrainAI（依 Freeth et al. 复原）",
+    "stars": 0,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://github.com/GenBrainAI/antikythera",
+    "sourceRepo": "GenBrainAI/antikythera",
+    "sourceUrl": "https://github.com/GenBrainAI/antikythera",
+    "license": "Apache-2.0",
+    "story": "这版用 Three.js 按齿数程序化生成每一个齿轮的齿形，并把 2021 年 Freeth 团队复原的行星系统一并接入：日、月与五星的位置全部由齿轮传动推导，而非另行计算。你可以逐级高亮齿列，看一枚驱动轮如何把转动传递给整个宇宙模型。",
+    "controlsHint": "拖动旋转、滚轮缩放；右侧面板可播放/暂停、设定日期与速度；勾选齿轮组高亮单一传动链，点击齿轮看注解"
+  },
+  {
+    "id": "crt-beam",
+    "callNumber": "ALG-1897-CRB",
+    "category": "ALG",
+    "branch": "computing",
+    "form": "algo",
+    "title": "CRT 电子束扫描模拟",
+    "subtitle": "不是加个扫描线滤镜，而是逐像素模拟电子束的偏转、聚焦与衰减",
+    "year": "1897",
+    "yearValue": 1897,
+    "companyOrDynasty": "布劳恩管（阴极射线管）",
+    "creator": "Karl Ferdinand Braun / Timothy Lottes（Blur Busters 实现）",
+    "stars": 627,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://www.shadertoy.com/view/XfKfWd",
+    "sourceRepo": "blurbusters/crt-beam-simulator",
+    "sourceUrl": "https://github.com/blurbusters/crt-beam-simulator",
+    "license": "MIT",
+    "story": "1897 年布劳恩造出第一支阴极射线管，靠磁场偏转电子束在荧光屏上逐行扫描成像。这个着色器按「束流—荧光粉—人眼积分」的物理链路重算每个像素：束斑有高斯截面、扫描有回程、荧光有余辉，因此不同刷新率下的画面亮度与拖影都会自然变化。它是 CRT 滤镜的「真相层」。",
+    "controlsHint": "在 Shadertoy 中拖动鼠标改变观察角度；修改代码里的束斑大小、扫描速度与余辉参数对比成像差异"
+  },
+  {
+    "id": "infinite-mac",
+    "callNumber": "OS-1997-MAC",
+    "category": "OS",
+    "branch": "computing",
+    "form": "os",
+    "title": "Infinite Mac · Mac OS 8.1",
+    "subtitle": "在浏览器里开机一台 1997 年的 Macintosh，系统盘里还有 Photoshop 和 Marathon",
+    "year": "1997",
+    "yearValue": 1997,
+    "companyOrDynasty": "Apple Computer",
+    "creator": "Mihai Parparita",
+    "stars": 1660,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://infinitemac.org",
+    "sourceRepo": "mihaip/infinite-mac",
+    "sourceUrl": "https://github.com/mihaip/infinite-mac",
+    "license": "Apache-2.0",
+    "story": "Infinite Mac 把 68k/PowerPC 模拟器编译成 WebAssembly，配合云端按需加载的系统镜像，几秒钟就能进到 System 7 到 Mac OS 9 的桌面。它解决的是老问题里最难的一环——不是模拟 CPU，而是让那些依赖 CD-ROM 与磁盘镜像的软件有一处可靠的、可分享的家。",
+    "controlsHint": "选一台机型开机，等待系统从虚拟硬盘启动；鼠标即触控板，键盘映射 Command 键；菜单可切换机型与系统版本"
+  },
+  {
+    "id": "jspaint",
+    "callNumber": "OS-1985-PNT",
+    "category": "OS",
+    "branch": "computing",
+    "form": "os",
+    "title": "JS Paint · 画图",
+    "subtitle": "Windows 95 的「画图」复刻到像素级：连油漆桶漏色的老 bug 都还原了",
+    "year": "1985",
+    "yearValue": 1985,
+    "companyOrDynasty": "Microsoft",
+    "creator": "Isaiah Odhner（1j01）",
+    "stars": 7940,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://jspaint.app",
+    "sourceRepo": "1j01/jspaint",
+    "sourceUrl": "https://github.com/1j01/jspaint",
+    "license": "MIT",
+    "story": "MS Paint 1985 年随 Windows 1.0 面世，是无数人第一次「用鼠标画画」的地方：没有图层、没有撤销栈、只有 16 色和一支喷枪。JS Paint 的野心不止于像——它复刻了工具行为细节，甚至保留并可选开启当年的填色溢出 bug，还加了多语言与无障碍支持。",
+    "controlsHint": "左侧工具栏选工具，下方选颜色；Ctrl+Z 撤销（可多次）；菜单里可切换现代/复古主题与「还原老 bug」选项"
+  },
+  {
+    "id": "vamigaweb",
+    "callNumber": "OS-1985-AGW",
+    "category": "OS",
+    "branch": "computing",
+    "form": "os",
+    "title": "vAmigaWeb · Amiga 500",
+    "subtitle": "Workbench 的蓝橙配色与 4 声道采样音，在浏览器里原样复活",
+    "year": "1985",
+    "yearValue": 1985,
+    "companyOrDynasty": "Commodore",
+    "creator": "vAmigaWeb 团队（基于 vAmiga）",
+    "stars": 95,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://vamigaweb.github.io",
+    "sourceRepo": "vAmigaWeb/vAmigaWeb",
+    "sourceUrl": "https://github.com/vAmigaWeb/vAmigaWeb",
+    "license": "GPL-3.0",
+    "story": "Amiga 500 用摩托罗拉 68000 加三颗定制芯片（Agnus/Denise/Paula）实现了当时远超同价位的图形与音频能力，Demoscene 文化几乎是在这台机器上长出来的。vAmigaWeb 把逐周期精确的 Amiga 模拟器搬上 WebAssembly，支持拖入 ADF 软盘镜像，触摸屏也能用虚拟摇杆。",
+    "controlsHint": "点击屏幕唤醒后拖入 .adf 镜像启动软盘；虚拟摇杆与fire键映射原机手柄；设置里可切换 Kickstart 版本与内存"
+  },
+  {
+    "id": "scripted-amiga",
+    "callNumber": "OS-1985-ASE",
+    "category": "OS",
+    "branch": "computing",
+    "form": "os",
+    "title": "Scripted Amiga Emulator",
+    "subtitle": "不编译、不打包，直接用 index.htm 跑起一台 Amiga",
+    "year": "1985",
+    "yearValue": 1985,
+    "companyOrDynasty": "Commodore",
+    "creator": "naTmeg",
+    "stars": 356,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://scriptedamigaemulator.net",
+    "sourceRepo": "naTmeg/ScriptedAmigaEmulator",
+    "sourceUrl": "https://github.com/naTmeg/ScriptedAmigaEmulator",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "这是一个从 2012 年维护至今的纯 JavaScript Amiga 模拟器，68000 指令集、定制芯片时序、Copper 与 Blitter 都手写在脚本里，不依赖任何编译产物——打开源文件即运行。它的价值在于可读性：想搞清 Amiga 的一帧画面是如何被 Copper 列表一行行「编排」出来的，这里能直接读到实现。",
+    "controlsHint": "页面内点击启动；用屏幕虚拟键盘或实体键盘操作 Workbench；菜单可挂载软盘镜像与调整 CPU 速度"
+  },
+  {
+    "id": "win95-css",
+    "callNumber": "OS-1995-W95",
+    "category": "OS",
+    "branch": "computing",
+    "form": "os",
+    "title": "Windows 95 桌面（纯 CSS）",
+    "subtitle": "开始菜单、任务栏、凹陷按钮——用样式表复刻那套「立体灰」",
+    "year": "1995",
+    "yearValue": 1995,
+    "companyOrDynasty": "Microsoft",
+    "creator": "ManzDev（Manz）",
+    "stars": 3,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://manzdev.github.io/twitch-win95/",
+    "sourceRepo": "ManzDev/twitch-win95",
+    "sourceUrl": "https://github.com/ManzDev/twitch-win95",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "Windows 95 的视觉语言建立在两种斜面之上：外凸代表「可按」，内凹代表「已按下/输入区」。这套 2px 明暗边框的规则简单到可以被完整复述，却定义了此后二十年的 GUI 直觉。纯 CSS 复刻的意义在于证明：所谓「系统质感」，本质是一组可被穷举的边框与阴影约定。",
+    "controlsHint": "点开始菜单展开程序列表；双击桌面图标打开窗口；拖动标题栏移动、点右上角按钮最小化"
+  },
+  {
+    "id": "after-dark",
+    "callNumber": "OS-1989-AFD",
+    "category": "OS",
+    "branch": "computing",
+    "form": "os",
+    "title": "After Dark 飞行烤面包机屏保",
+    "subtitle": "1989 年那个「会飞的面包机」，是屏保作为消费品时代的图腾",
+    "year": "1989",
+    "yearValue": 1989,
+    "companyOrDynasty": "Berkeley Systems",
+    "creator": "ManzDev（复刻）/ Berkeley Systems（原作）",
+    "stars": 3,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://manzdev.github.io/twitch-after-dark",
+    "sourceRepo": "ManzDev/twitch-after-dark",
+    "sourceUrl": "https://github.com/ManzDev/twitch-after-dark",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "CRT 长时间显示静止画面会把图像「烧」在荧光粉上，屏保因此诞生；等到显示器不再怕烧屏，屏保已经变成纯粹的表达欲。After Dark 的 Flying Toasters 在 1990 年代卖出数百万份，是软件第一次以「无用之美」大规模卖钱。",
+    "controlsHint": "等待或移动鼠标触发；可切换烤面包机/飞鱼等模块；调整速度与数量观察叠加层次"
+  },
+  {
+    "id": "ghostterm",
+    "callNumber": "OS-1984-GHT",
+    "category": "OS",
+    "branch": "computing",
+    "form": "os",
+    "title": "GhostTerm 1984 · VT100 拨号终端",
+    "subtitle": "1200 波特率的调制解调器握手声，配一块琥珀色荧光屏",
+    "year": "1984",
+    "yearValue": 1984,
+    "companyOrDynasty": "DEC VT100 终端 / BBS 文化",
+    "creator": "zhoujie0420",
+    "stars": 0,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://zhoujie0420.github.io/ghostterm-1984/",
+    "sourceRepo": "zhoujie0420/ghostterm-1984",
+    "sourceUrl": "https://github.com/zhoujie0420/ghostterm-1984",
+    "license": "MIT",
+    "story": "VT100 是 1978 年 DEC 的字符终端，它定义的 ANSI 转义序列至今仍是终端模拟器的通用语言。在图形界面之前，人们通过 1200 波特（约每秒 120 字符）的拨号线路连上 BBS：文字一个一个蹦出来，等待本身就是体验的一部分。这个作品连握手音都做进了 Web Audio。",
+    "controlsHint": "输入 DIAL 听调制解调器握手；上下键调命令历史；输 HELP 看公告栏；可切换琥珀/绿色/紫色荧光配色"
+  },
+  {
+    "id": "dx7-js",
+    "callNumber": "SYN-1983-DX7",
+    "category": "SYN",
+    "branch": "industrial",
+    "form": "2d",
+    "title": "Yamaha DX7（JavaScript 实现）",
+    "subtitle": "用 FM 合成重算那台改变了 80 年代流行乐的数码钢琴",
+    "year": "1983",
+    "yearValue": 1983,
+    "companyOrDynasty": "Yamaha",
+    "creator": "mmontag（John Nesky 原始实现）",
+    "stars": 332,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "http://mmontag.github.io/dx7-synth-js/",
+    "sourceRepo": "mmontag/dx7-synth-js",
+    "sourceUrl": "https://github.com/mmontag/dx7-synth-js",
+    "license": "自定义（见仓库 LICENSE）",
+    "story": "DX7 是 1983 年第一台量产全数字合成器，用 6 个算子做 FM（频率调制）合成，音色清亮、 metallic，几乎垄断了 80 年代流行乐的电钢与贝斯。它的参数体系极不直观——6 个算子、32 种算法、每个算子独立的包络——因此当年靠音色卡传播，而非靠人调。这个 JS 版本直接读取 .syx 音色库，把那段「音色即文件」的历史也一并保住了。",
+    "controlsHint": "点虚拟琴键或用电脑键盘演奏；载入 .syx 音色文件切换预设；拖动算子包络滑块可听出 FM 音色的形变"
+  },
+  {
+    "id": "js303",
+    "callNumber": "SYN-1981-TB3",
+    "category": "SYN",
+    "branch": "industrial",
+    "form": "2d",
+    "title": "JS303 · Roland TB-303 克隆",
+    "subtitle": "那台被误造来当伴奏、却意外发明了 Acid 的银色小盒子",
+    "year": "1981",
+    "yearValue": 1981,
+    "companyOrDynasty": "Roland",
+    "creator": "Tadao Kikumoto（原设计）/ Emil Loer（JS 实现）",
+    "stars": 53,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://github.com/thedjinn/js303",
+    "sourceRepo": "thedjinn/js303",
+    "sourceUrl": "https://github.com/thedjinn/js303",
+    "license": "GPL-3.0",
+    "story": "TB-303 1981 年上市时定位是「给吉他手练琴的贝斯伴奏机」，因无法真实模拟贝斯而惨败，二手价跌到几十美元。芝加哥的音乐人把它推到极限，拧出共振滤波的尖啸，Acid House 由此诞生。它只有单音、16 步、一个梯形滤波器，却被认为是电子音乐史上影响最大的乐器之一。",
+    "controlsHint": "（需本地启动服务）在 16 步音序器里点音符；拧 Cutoff/Resonance/Env Mod 做出 acid 啸叫；调 Tempo 与滑音"
+  },
+  {
+    "id": "tr909-web",
+    "callNumber": "SYN-1983-TR9",
+    "category": "SYN",
+    "branch": "industrial",
+    "form": "2d",
+    "title": "Roland TR-909（浏览器重制）",
+    "subtitle": "909 的底鼓与军鼓是采样，踩镲是模拟电路——这台机器一半数字一半模拟",
+    "year": "1983",
+    "yearValue": 1983,
+    "companyOrDynasty": "Roland",
+    "creator": "sonicarchetype",
+    "stars": 7,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://tr909.sonicarchetype.com",
+    "sourceRepo": "sonicarchetype/TR909",
+    "sourceUrl": "https://github.com/sonicarchetype/TR909",
+    "license": "MIT",
+    "story": "TR-909 是 Roland 第一台用采样做鼓、用模拟电路做镲的混合鼓机，1983 年发售时被认为「不够真实」而停产，随后成为 House 与 Techno 的骨架音色。它的军鼓「啪」声与开镲的金属质感，至今是电子舞曲的默认审美起点。",
+    "controlsHint": "按 Play 启动 16 步音序；点格子放置鼓点；调每个声部的 Tune/Decay/Level；可切换预设节奏型"
+  },
+  {
+    "id": "casio-pt1",
+    "callNumber": "SYN-1981-PT1",
+    "category": "SYN",
+    "branch": "industrial",
+    "form": "2d",
+    "title": "卡西欧 PT-1 电子琴",
+    "subtitle": "1981 年那台带「旋律指南」的玩具琴，是无数人的第一个乐器",
+    "year": "1981",
+    "yearValue": 1981,
+    "companyOrDynasty": "Casio",
+    "creator": "Casio",
+    "stars": 7,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://manzdev.github.io/twitch-casio-pt1/",
+    "sourceRepo": "ManzDev/twitch-casio-pt1",
+    "sourceUrl": "https://github.com/ManzDev/twitch-casio-pt1",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "PT-1 是卡西欧 Casiotone 系列的入门机型，用廉价的小型键盘与预设音色把「电子琴」变成儿童玩具，也间接成为 80 年代合成器流行乐的启蒙器材。它的按键机械结构简单到可以被完全复刻——这正是纯 CSS 拟物的理想对象。",
+    "controlsHint": "点琴键或用键盘字母演奏；切换音色与节奏；按住多个键可听到它单音优先的真实限制"
+  },
+  {
+    "id": "music-box-fun",
+    "callNumber": "SYN-2019-MBX",
+    "category": "SYN",
+    "branch": "industrial",
+    "form": "2d",
+    "title": "Music Box Fun 八音盒工坊",
+    "subtitle": "在打孔纸带上扎孔，然后听它把旋律一根一根拨出来",
+    "year": "2019",
+    "yearValue": 2019,
+    "companyOrDynasty": "独立创作（八音盒原理可追溯至 1796 年瑞士）",
+    "creator": "Bryan Braun",
+    "stars": 75,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://musicbox.fun",
+    "sourceRepo": "bryanbraun/music-box-fun",
+    "sourceUrl": "https://github.com/bryanbraun/music-box-fun",
+    "license": "自定义（见仓库 LICENSE）",
+    "story": "八音盒的核心是一块旋转的金属筒（或纸带），凸起的位置拨动长度不同的钢齿，齿越长音越低。它是最早的「可编程存储介质」之一：音乐被固化在物理凸点上，机器只负责匀速转动。这个网页把纸带打孔做成可编辑网格，能导出成打印模板去真的做一个纸带八音盒。",
+    "controlsHint": "在纸带网格上点孔位设置音符；按播放听钢片拨动；可调整音阶、速度并导出可打印的纸带 PDF"
+  },
+  {
+    "id": "abacusynth",
+    "callNumber": "SYN-2021-ABX",
+    "category": "SYN",
+    "branch": "industrial",
+    "form": "3d",
+    "title": "Abacusynth 算盘合成器",
+    "subtitle": "把算盘的珠子做成音序器，拨一颗珠子就是一个音",
+    "year": "2021",
+    "yearValue": 2021,
+    "companyOrDynasty": "独立创作（算盘原型可追溯至公元前 2 世纪中国）",
+    "creator": "Elias Jarzombek",
+    "stars": 13,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://abacusynth.eliasjarzombek.com/",
+    "sourceRepo": "ejarzo/abacusynth",
+    "sourceUrl": "https://github.com/ejarzo/abacusynth",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "算盘以「珠」的位移表示数值，是可触摸的十进制寄存器。Abacusynth 把这套位移语法借来做加法合成：每根档上珠子的位置决定泛音叠加的权重，拨珠即改变音色。它是「古代计算器物 × 现代声音合成」的一次正面碰撞，而非贴皮式的复古。",
+    "controlsHint": "拖动珠子沿档位移动改变泛音配比；点播放听循环；切换预设听不同「算珠排布」的音色差异"
+  },
+  {
+    "id": "wheels-of-steel",
+    "callNumber": "AUD-1979-TTB",
+    "category": "AUD",
+    "branch": "industrial",
+    "form": "2d",
+    "title": "Wheels of Steel 双唱盘",
+    "subtitle": "两只黑胶、一个横推子，把「打碟」这件事搬进浏览器",
+    "year": "1979",
+    "yearValue": 1979,
+    "companyOrDynasty": "Technics SL-1200（DJ 唱盘标准）",
+    "creator": "Scott Schiller",
+    "stars": 56,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "http://wheelsofsteel.net/",
+    "sourceRepo": "scottschiller/wheelsofsteel.net",
+    "sourceUrl": "https://github.com/scottschiller/wheelsofsteel.net",
+    "license": "自定义（见仓库 LICENSE）",
+    "story": "1979 年 Technics SL-1200MK2 把直驱电机、可调音高推子与高扭矩做成 DJ 的标准工具，搓碟（scratching）由此从现场即兴变成可复现的技术。Wheels of Steel 用 Web Audio 把两只唱盘的转速、播放位置与横推子接起来，你能真的「搓」——虽然音源得自己准备。",
+    "controlsHint": "拖动唱片搓碟；上下拖动音高推子改变速度；用横推子在两路间切换；可载入本地音频作为唱片"
+  },
+  {
+    "id": "celestiary",
+    "callNumber": "ALG-2024-CEL",
+    "category": "ALG",
+    "branch": "computing",
+    "form": "3d",
+    "title": "Celestiary 天球仪",
+    "subtitle": "十万颗恒星、八十九个星座、二十颗卫星，装在一只可以转动的天球里",
+    "year": "2024",
+    "yearValue": 2024,
+    "companyOrDynasty": "独立创作（天球仪传统可追溯至古希腊）",
+    "creator": "Pablo Mayrgundter",
+    "stars": 0,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://celestiary.github.io/",
+    "sourceRepo": "pablo-mayrgundter/celestiary",
+    "sourceUrl": "https://github.com/pablo-mayrgundter/celestiary",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "天球仪是把星空「收进一个球」的仪器：观测者站在球心，星座被刻在球壳上，转动球体即可推演任一时刻的星象。Celestiary 用 Three.js 重建了这层关系——十万余颗恒星的真实位置、行星轨道与卫星，时间可正放可倒放。它继承的不是望远镜，而是浑天说里那只「可以转动的天」。",
+    "controlsHint": "拖动旋转天球；滚轮缩放；F4 开关天球网格与坐标；面板可调时间流速与方向，倒放可看行星逆行"
+  },
+  {
+    "id": "3d-pinball-space-cadet",
+    "callNumber": "OS-1995-PNB",
+    "category": "OS",
+    "branch": "computing",
+    "form": "3d",
+    "title": "3D Pinball · Space Cadet",
+    "subtitle": "Windows 95 附带的弹珠台，装机量以亿计的「系统自带游戏」",
+    "year": "1995",
+    "yearValue": 1995,
+    "companyOrDynasty": "Microsoft / Cinematronics（Maxis 原作）",
+    "creator": "Cinematronics（移植：lrusso）",
+    "stars": 17,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://lrusso.github.io/3DPinballSpaceCadet/3DPinballSpaceCadet.htm",
+    "sourceRepo": "lrusso/3DPinballSpaceCadet",
+    "sourceUrl": "https://github.com/lrusso/3DPinballSpaceCadet",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "Space Cadet 原是全价游戏 Full Tilt! Pinball 的一张台，微软买下授权后随 Windows 95 Plus! 附赠，从此成为办公室里的时间黑洞——它甚至被拿来测试新机器的 3D 性能。2000 年代微软因代码迁到 64 位困难而将其移除，这段「因为懒得移植所以消失」的历史，本身就是软件考古的一课。",
+    "controlsHint": "Z 左挡板、/ 右挡板、空格发射；方向键轻推台面；F2 开新局，F4 暂停"
+  },
+  {
+    "id": "win98-css",
+    "callNumber": "CMP-1998-W98",
+    "category": "CMP",
+    "branch": "computing",
+    "form": "2d",
+    "title": "98.css 视窗控件拟物体系",
+    "subtitle": "把 Windows 98 的凸起按钮、凹陷输入框与渐变标题栏，写成一套可复用的样式规则",
+    "year": "1998",
+    "yearValue": 1998,
+    "companyOrDynasty": "Microsoft",
+    "creator": "Jordan Scales（jdan）",
+    "stars": 11657,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://jdan.github.io/98.css",
+    "sourceRepo": "jdan/98.css",
+    "sourceUrl": "https://github.com/jdan/98.css",
+    "license": "MIT",
+    "story": "Windows 98 的界面只靠两种手段建立「实体感」：1px 的明暗边框（左上亮、右下暗为凸起，反向为凹陷）与 2px 的实心外框。98.css 把整套约定重写成纯 CSS，连标题栏的蓝色渐变与像素字体都照搬。它证明拟物并非「画得像」，而是一套可以被穷举、被复用的几何规则——这也是所有拟物 UI 能被工程化的原因。",
+    "controlsHint": "页面内可直接点按按钮、勾选框、进度条与窗口标题栏；缩放到 200% 观察像素边框是否仍锐利；滚动看各类控件清单"
+  },
+  {
+    "id": "css-keyboard",
+    "callNumber": "CMP-1985-KBD",
+    "category": "CMP",
+    "branch": "computing",
+    "form": "2d",
+    "title": "机械键盘（纯 CSS）",
+    "subtitle": "键帽的十字柱、外壳的倾角、指示灯的漏光，全靠样式表堆出来",
+    "year": "1985",
+    "yearValue": 1985,
+    "companyOrDynasty": "IBM（Model M 确立现代键盘布局）",
+    "creator": "ManzDev（Manz）",
+    "stars": 1,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://manzdev.github.io/twitch-keyboard/",
+    "sourceRepo": "ManzDev/twitch-keyboard",
+    "sourceUrl": "https://github.com/ManzDev/twitch-keyboard",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "1985 年 IBM Model M 用屈曲弹簧（buckling spring）做出明确的段落感与清脆声响，同时确立了今天仍在用的 101 键布局。键盘是最难拟物的物件之一：它由上百个重复单元构成，任何一处比例失调都会立刻被眼睛发现。纯 CSS 复刻的难点不在单个键帽，而在排布的一致性与整机的透视。",
+    "controlsHint": "敲击真实键盘，对应键帽会下沉并亮起；可切换背光与外壳配色；拖动视角观察键帽高度差"
+  },
+  {
+    "id": "gameboy-cartridge",
+    "callNumber": "CMP-1989-CTR",
+    "category": "CMP",
+    "branch": "computing",
+    "form": "2d",
+    "title": "Game Boy 游戏卡带",
+    "subtitle": "防插反的凹槽、镀金手指、手写标签——一块 8KB 起步的卡带里装着整个童年",
+    "year": "1989",
+    "yearValue": 1989,
+    "companyOrDynasty": "Nintendo",
+    "creator": "ManzDev（Manz）",
+    "stars": 6,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://manzdev.github.io/twitch-gameboy-cartridge/",
+    "sourceRepo": "ManzDev/twitch-gameboy-cartridge",
+    "sourceUrl": "https://github.com/ManzDev/twitch-gameboy-cartridge",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "Game Boy 卡带右上角那道凹槽是纯粹的机械防呆设计——方向插反就物理上插不进去，比任何提示都可靠。卡带内除 ROM 外常带电池供电的 SRAM 存档，电池耗尽存档即失，这是最早一批「云端之前的数据丢失焦虑」。拟物复刻保留了卡带的厚度、卡扣与金手指的镀层反光。",
+    "controlsHint": "点击卡带插入/弹出卡槽；拖动可翻转看背面金手指；标签区可修改游戏名"
+  },
+  {
+    "id": "game-and-watch-css",
+    "callNumber": "GAM-1980-GAW",
+    "category": "GAM",
+    "branch": "computing",
+    "form": "2d",
+    "title": "Game & Watch（纯 CSS）",
+    "subtitle": "横井军平在高铁上想到的点子：用最便宜的液晶，做能揣进口袋的游戏",
+    "year": "1980",
+    "yearValue": 1980,
+    "companyOrDynasty": "Nintendo",
+    "creator": "横井军平",
+    "stars": 16,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://manzdev.github.io/twitch-nintendo-game-watch-css/",
+    "sourceRepo": "ManzDev/twitch-nintendo-game-watch-css",
+    "sourceUrl": "https://github.com/ManzDev/twitch-nintendo-game-watch-css",
+    "license": "未标注（仓库无 LICENSE 文件）",
+    "story": "横井军平看到新干线上无聊的上班族反复按计算器，提出「用成熟廉价的 LCD 技术做打发时间的设备」，Game & Watch 1980 年面世，全球卖出四千多万台。它只有固定位置的液晶段，游戏靠「段亮/段灭」组合，因此每款只能玩一个玩法——但也正是在 Donkey Kong 版上，十字方向键第一次出现，成为此后所有手柄的祖型。",
+    "controlsHint": "点机身十字键与 A/B 键；观察液晶段只按固定形状亮灭；可切换时钟模式看它真的当表用"
+  },
+  {
+    "id": "vinyl-simulator",
+    "callNumber": "AUD-1948-VNL",
+    "category": "AUD",
+    "branch": "industrial",
+    "form": "3d",
+    "title": "黑胶唱机（物理仿真）",
+    "subtitle": "唱针落槽、盘面匀速、纹路里那些 0.04 毫米的起伏被真的「读」出来",
+    "year": "1948",
+    "yearValue": 1948,
+    "companyOrDynasty": "Columbia（33⅓ 转密纹唱片）",
+    "creator": "Riyoway",
+    "stars": 5,
+    "platform": "github",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://vinyl.riyo.me",
+    "sourceRepo": "Riyoway/vinyl-simulator",
+    "sourceUrl": "https://github.com/Riyoway/vinyl-simulator",
+    "license": "MIT",
+    "story": "1948 年哥伦比亚推出 33⅓ 转的密纹黑胶，把每面播放时间从几分钟拉到二十多分钟，LP 由此成为专辑的物理形态。唱针是一枚宝石，沿 V 形槽两侧的摆动被转换成电信号——声音的保真度取决于针压、循迹角度与盘速稳定性，这三项正是所有黑胶玩家争论的永恒话题。",
+    "controlsHint": "拖动唱臂放到盘面开始播放；拨动 33/45 转速开关听音高变化；可调针压与音量，观察物理参数对声音的影响"
+  },
+  {
+    "id": "ember65-browser",
+    "callNumber": "OS-2026-EMB",
+    "category": "OS",
+    "branch": "computing",
+    "form": "os",
+    "title": "Ember65 自制 65C816 计算机",
+    "subtitle": "不是仿外观，是真的把你丢进一台自己设计的主板的 EOS 提示符",
+    "year": "2026",
+    "yearValue": 2026,
+    "companyOrDynasty": "独立硬件项目（Hackaday.io #207300）",
+    "creator": "Jonathan",
+    "stars": null,
+    "platform": "hackaday.io",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://ember65x.pages.dev",
+    "sourceRepo": "hackaday.io",
+    "sourceUrl": "https://hackaday.io/project/207300",
+    "license": "未标注",
+    "story": "作者从 FPGA 起步，自绘 65C816 兼容主板、自写 EOS 操作系统，还配了 BASIC64 与 Forth 解释器。浏览器版最难得的地方在于：它跑的是与桌面那块板子同一份磁盘镜像，打开页面就是真的 EOS 提示符，demo 放完不会跳回宣传页——你还在那台机器里，可以继续 DIR、写程序、把系统搞崩。",
+    "controlsHint": "选一个 demo 启动；在 EOS Basic64 里敲一行程序再输入 RUN；用 DIR 浏览虚拟磁盘；刷新即恢复原状，随便折腾"
+  },
+  {
+    "id": "zhang-heng-seismoscope",
+    "callNumber": "ALG-0132-ZHS",
+    "category": "ALG",
+    "branch": "computing",
+    "form": "2d",
+    "title": "张衡候风地动仪（互动复原）",
+    "subtitle": "八龙衔丸、下有蟾蜍——哪一方地震，哪一条龙先松口",
+    "year": "132",
+    "yearValue": 132,
+    "companyOrDynasty": "东汉",
+    "creator": "张衡（原作）/ D.V. Rogers（互动复原）",
+    "stars": null,
+    "platform": "独立站点",
+    "verified": true,
+    "engine": "iframe",
+    "src": "https://seismoscope.allshookup.org/",
+    "sourceRepo": "独立站点",
+    "sourceUrl": "https://seismoscope.allshookup.org/",
+    "license": "未标注",
+    "story": "阳嘉元年（132 年），张衡造候风地动仪：中置「都柱」，受震则倒向震源方向，通过八道机关撬动龙首吐丸，丸落入下方蟾蜍口中，据此判断震源方位。《后汉书》记它曾测出千里之外的地震而洛阳无感，被讥为不验，数日后驿报至，众乃服。原件东汉末年失传，今日所见皆为复原——而 150 年来各国学者提出的内部结构方案有十余种，至今无定论。",
+    "controlsHint": "点/拖动八向龙首观察吐丸机制；页面下方附《后汉书》原文与各家复原方案对比，可对照阅读"
+  },
+  {
+    "id": "codepen-nixie-tubes",
+    "callNumber": "CMP-1955-NXT",
+    "category": "CMP",
+    "branch": "computing",
+    "form": "2d",
+    "title": "Nixie Tubes 辉光管数字",
+    "subtitle": "换位瞬间先乱跳再定格——那段视觉残留是真管才有的",
+    "year": "1955",
+    "yearValue": 1955,
+    "companyOrDynasty": "Burroughs（Nixie 管）",
+    "creator": "cranes（CodePen）",
+    "stars": null,
+    "platform": "codepen",
+    "verified": false,
+    "engine": "iframe",
+    "src": "https://codepen.io/cranes/pen/qKdGLG",
+    "sourceRepo": "codepen",
+    "sourceUrl": "https://codepen.io/cranes/pen/qKdGLG",
+    "license": "未标注",
+    "story": "六支管身用 border-radius 与半透明描边伪造玻璃，数字切换时先随机闪动数百毫秒再落定。这个「乱跳」不是装饰：真辉光管在切换阴极的瞬间，残留电荷会让相邻数字同时微弱起辉，观感正是混沌一片后突然清晰。",
+    "controlsHint": "无交互，自动走时；缩放窗口看管壁高光与底部阴影是否跟着变形"
+  },
+  {
+    "id": "codepen-cassette-basf",
+    "callNumber": "AUD-1963-BSF",
+    "category": "AUD",
+    "branch": "industrial",
+    "form": "2d",
+    "title": "BASF 卡带座与电平表",
+    "subtitle": "15 段 LED 从绿打到红，卷轴转速跟着带基余量变",
+    "year": "1963",
+    "yearValue": 1963,
+    "companyOrDynasty": "BASF / Philips 盒式标准",
+    "creator": "rvirino（CodePen）",
+    "stars": null,
+    "platform": "codepen",
+    "verified": false,
+    "engine": "iframe",
+    "src": "https://codepen.io/rvirino/pen/ZNgqRq",
+    "sourceRepo": "codepen",
+    "sourceUrl": "https://codepen.io/rvirino/pen/ZNgqRq",
+    "license": "未标注",
+    "story": "Pug 加 Sass 搭出的 K7 卡带座：按下播放，15 段电平表逐级点亮，两只卷轴反向转动且半径随带基转移而变。BASF 当年主推透明壳体，正是为了让用户一眼看到还剩多少带——那是卡带时代独有的「进度条」，比任何数字都直观。",
+    "controlsHint": "点播放键启动电平表与卷轴；观察绿色到红色的阈值分段；拖动可切 A/B 面"
   }
 ];

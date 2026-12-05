@@ -23,6 +23,10 @@
       "type": "string",
       "enum": ["aerospace", "computing", "instruments", "industrial", "bioscience"]
     },
+    "provenanceType": {
+      "type": "string",
+      "enum": ["authoritative", "replica"]
+    },
     "year": { "type": "number" },
     "yearLabel": { "type": "string" },
     "title": {

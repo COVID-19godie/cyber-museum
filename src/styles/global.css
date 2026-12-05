@@ -141,6 +141,76 @@ button {
   gap: 8px;
 }
 
+/* ── MUSEUM DRAWER TABS (总馆与分馆抽屉式标签页) ───────────────────────────── */
+.drawer-tab-rail {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 28px;
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  border-bottom: 1px solid var(--border);
+}
+
+.drawer-tab-rail::-webkit-scrollbar {
+  display: none;
+}
+
+.drawer-tab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px 11px;
+  border: 1px solid transparent;
+  border-bottom: none;
+  border-radius: 10px 10px 0 0;
+  background: transparent;
+  color: var(--ink-muted);
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
+}
+
+.drawer-tab:hover {
+  color: var(--ink);
+  background: var(--surface-alt);
+}
+
+.drawer-tab.active {
+  background: var(--bg);
+  color: var(--ink);
+  font-weight: 600;
+  border-color: var(--border);
+  margin-bottom: -1px;
+  padding-bottom: 12px;
+  box-shadow: 0 -4px 14px rgba(0, 0, 0, 0.04);
+}
+
+.drawer-tab-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.drawer-tab-count {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--surface-alt);
+  color: var(--ink-muted);
+}
+
+.drawer-tab.active .drawer-tab-count {
+  background: var(--ink);
+  color: var(--bg);
+}
+
 .icon-btn {
   display: inline-flex;
   align-items: center;

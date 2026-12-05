@@ -1,0 +1,60 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "mechanica-chinese-machines",
+  "branch": "industrial",
+  "provenanceType": "replica",
+  "year": 132,
+  "yearLabel": "132–1088 CE",
+  "title": {
+    "zh": "MECHANICA 中国古代机械物理仿真复原馆",
+    "en": "MECHANICA Ancient Chinese Mechanical Reconstructions"
+  },
+  "subtitle": {
+    "zh": "候风地动仪、水运仪象台、记里鼓车与老官山汉织机可驱动仿真",
+    "en": "Interactive Physics Simulators of Four Lost Ancient Chinese Machines"
+  },
+  "institution": {
+    "name": "Caleb0796 / Mechanica Open Reconstruction",
+    "accessionNumber": "OSS-MECHANICA",
+    "country": "China"
+  },
+  "license": "MIT (Open Reconstruction)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://github.com/Caleb0796/mechanica",
+    "embedUrl": "https://mechanica-museum.vercel.app",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Zhang_Heng%27s_seismoscope.jpg"
+  },
+  "specs": [
+    {
+      "label": "复原机器",
+      "value": "候风地动仪、水运仪象台、记里鼓车、老官山汉织机"
+    },
+    {
+      "label": "学术特色",
+      "value": "支持一键切换王振铎与冯锐两套地动仪学术复原方案"
+    }
+  ],
+  "summary": {
+    "zh": "将四台失传的中国古代精密机械转化为可在浏览器中实时驱动的物理仿真复原，并把王振铎（直立杆）与冯锐（悬垂摆）两套地动仪学术复原方案做成了可切换对比的交互界面。",
+    "en": "Interactive browser physics reconstructions of Zhang Heng's Seismoscope, Su Song's Water-Driven Astronomical Clocktower, the South-Pointing/Odometry Drum Carriage, and the Han Loom."
+  },
+  "lineage": {
+    "follows": [
+      "zhang-heng-seismoscope"
+    ],
+    "precedes": [
+      "da-vinci-mechanisms"
+    ]
+  },
+  "tags": [
+    "Ancient China",
+    "Physics Simulation",
+    "Seismoscope",
+    "Clockwork"
+  ],
+  "contributors": [
+    "COVID-19godie",
+    "Caleb0796"
+  ]
+}

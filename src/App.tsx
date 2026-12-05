@@ -1,17 +1,27 @@
 import { useEffect, useMemo, useState } from 'react';
-import '@google/model-viewer';
 import { loadMuseumCatalog } from './lib/museumRegistry';
 import { TopNav, type ActiveRoute } from './components/TopNav';
 import { EditorialLobby } from './components/EditorialLobby';
+import { PavilionView } from './components/PavilionView';
 import { ScrollytellingView } from './components/ScrollytellingView';
 import { ExhibitStage } from './components/ExhibitStage';
 import { TimelineDrawer } from './components/TimelineDrawer';
 import { LegacyReplicasWing } from './components/LegacyReplicasWing';
+import { LEGACY_REPLICAS } from './data/legacyReplicas';
+import type { ScienceBranchId } from './types/archive';
 
 const REPO_URL = 'https://github.com/COVID-19godie/cyber-museum';
 
 function parseHash(): ActiveRoute {
   const hash = window.location.hash || '#/';
+  const mPav = hash.match(/^#\/pavilion\/([a-z-]+)(?:\/(story|gallery))?/);
+  if (mPav) {
+    return {
+      view: 'pavilion',
+      branch: mPav[1] as ScienceBranchId,
+      mode: (mPav[2] as 'story' | 'gallery') ?? 'gallery',
+    };
+  }
   const mEx = hash.match(/^#\/exhibit\/([a-z0-9-]+)/);
   if (mEx) return { view: 'stage', exhibitId: mEx[1] };
   const mSc = hash.match(/^#\/story\/([a-z0-9-]+)/);
@@ -21,6 +31,9 @@ function parseHash(): ActiveRoute {
 }
 
 function toHash(route: ActiveRoute): string {
+  if (route.view === 'pavilion') {
+    return `#/pavilion/${route.branch}${route.mode === 'story' ? '/story' : ''}`;
+  }
   if (route.view === 'stage') return `#/exhibit/${route.exhibitId}`;
   if (route.view === 'scrolly') return `#/story/${route.curationId ?? 'history-of-computation'}`;
   if (route.view === 'replicas') return '#/replicas';
@@ -33,6 +46,20 @@ export function App() {
   const [theme, setTheme] = useState<'daylight' | 'space'>('daylight');
   const [timelineOpen, setTimelineOpen] = useState(false);
   const [replicaFocus, setReplicaFocus] = useState<string | undefined>(undefined);
+
+  const archiveCounts = useMemo(() => {
+    const counts: Record<ScienceBranchId, number> = {
+      aerospace: 0,
+      computing: 0,
+      instruments: 0,
+      industrial: 0,
+      bioscience: 0,
+    };
+    for (const a of archives) {
+      counts[a.branch] = (counts[a.branch] ?? 0) + 1;
+    }
+    return counts;
+  }, [archives]);
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
@@ -58,6 +85,8 @@ export function App() {
       <TopNav
         route={route}
         theme={theme}
+        archiveCounts={archiveCounts}
+        replicaCount={LEGACY_REPLICAS.length}
         onNavigate={(r) => {
           setReplicaFocus(undefined);
           navigate(r);
@@ -76,6 +105,19 @@ export function App() {
         />
       )}
 
+      {route.view === 'pavilion' && (
+        <PavilionView
+          branch={route.branch}
+          mode={route.mode ?? 'gallery'}
+          archives={archives}
+          curations={curations}
+          byId={byId}
+          onChangeMode={(m) => navigate({ view: 'pavilion', branch: route.branch, mode: m })}
+          onOpenExhibit={(id) => navigate({ view: 'stage', exhibitId: id })}
+          onSelectCuration={(curationId) => navigate({ view: 'scrolly', curationId })}
+        />
+      )}
+
       {route.view === 'scrolly' && (
         <ScrollytellingView
           curations={curations}
@@ -91,7 +133,7 @@ export function App() {
           exhibit={activeExhibit}
           allArchives={archives}
           byId={byId}
-          onBack={() => navigate({ view: 'lobby' })}
+          onBack={() => navigate({ view: 'pavilion', branch: activeExhibit.branch, mode: 'gallery' })}
           onOpenExhibit={(id) => navigate({ view: 'stage', exhibitId: id })}
           onOpenReplica={(repId) => {
             setReplicaFocus(repId);

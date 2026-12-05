@@ -1,7 +1,9 @@
-import { BookOpen, Clock, Cpu, Moon, PlusCircle, Sun } from 'lucide-react';
+import { Clock, Cpu, Landmark, Moon, PlusCircle, Sun } from 'lucide-react';
+import { SCIENCE_BRANCHES, type ScienceBranchId } from '../types/archive';
 
 export type ActiveRoute =
   | { view: 'lobby' }
+  | { view: 'pavilion'; branch: ScienceBranchId; mode?: 'gallery' | 'story' }
   | { view: 'scrolly'; curationId?: string }
   | { view: 'stage'; exhibitId: string }
   | { view: 'replicas' };
@@ -9,6 +11,8 @@ export type ActiveRoute =
 interface TopNavProps {
   route: ActiveRoute;
   theme: 'daylight' | 'space';
+  archiveCounts: Record<ScienceBranchId, number>;
+  replicaCount: number;
   onNavigate: (r: ActiveRoute) => void;
   onToggleTheme: () => void;
   onOpenTimeline: () => void;
@@ -18,6 +22,8 @@ interface TopNavProps {
 export function TopNav({
   route,
   theme,
+  archiveCounts,
+  replicaCount,
   onNavigate,
   onToggleTheme,
   onOpenTimeline,
@@ -30,29 +36,6 @@ export function TopNav({
           <h1>人类科技与算法文化遗产博物馆</h1>
           <span className="brand-sub">Science · Tech · Algorithms</span>
         </button>
-
-        <nav className="nav-pills" aria-label="主导航">
-          <button
-            className={`nav-pill ${route.view === 'lobby' ? 'active' : ''}`}
-            onClick={() => onNavigate({ view: 'lobby' })}
-          >
-            <BookOpen size={15} />
-            策展杂志流
-          </button>
-          <button
-            className={`nav-pill ${route.view === 'scrolly' ? 'active' : ''}`}
-            onClick={() => onNavigate({ view: 'scrolly', curationId: 'history-of-computation' })}
-          >
-            演进时间轴长卷
-          </button>
-          <button
-            className={`nav-pill ${route.view === 'replicas' ? 'active' : ''}`}
-            onClick={() => onNavigate({ view: 'replicas' })}
-          >
-            <Cpu size={15} />
-            数字复刻与开源模拟特区
-          </button>
-        </nav>
 
         <div className="nav-actions">
           <button className="icon-btn" onClick={onOpenTimeline}>
@@ -78,6 +61,43 @@ export function TopNav({
           </button>
         </div>
       </div>
+
+      {/* 总馆与分馆抽屉式标签页 */}
+      <nav className="drawer-tab-rail" aria-label="总馆与分馆抽屉导航">
+        <button
+          className={`drawer-tab ${route.view === 'lobby' ? 'active' : ''}`}
+          onClick={() => onNavigate({ view: 'lobby' })}
+        >
+          <Landmark size={14} />
+          <span>总馆策展</span>
+        </button>
+
+        {SCIENCE_BRANCHES.map((b) => {
+          const isActive =
+            (route.view === 'pavilion' && route.branch === b.id) ||
+            (route.view === 'scrolly' && route.curationId?.includes(b.id));
+          return (
+            <button
+              key={b.id}
+              className={`drawer-tab ${isActive ? 'active' : ''}`}
+              onClick={() => onNavigate({ view: 'pavilion', branch: b.id, mode: 'gallery' })}
+            >
+              <span className="drawer-tab-dot" style={{ background: b.accent }} />
+              <span>{b.name.zh.split('与')[0].split('、')[0]}分馆</span>
+              <span className="drawer-tab-count">{archiveCounts[b.id] ?? 0}</span>
+            </button>
+          );
+        })}
+
+        <button
+          className={`drawer-tab ${route.view === 'replicas' ? 'active' : ''}`}
+          onClick={() => onNavigate({ view: 'replicas' })}
+        >
+          <Cpu size={14} />
+          <span>数字复刻特区</span>
+          <span className="drawer-tab-count">{replicaCount}</span>
+        </button>
+      </nav>
     </header>
   );
 }

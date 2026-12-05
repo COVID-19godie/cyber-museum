@@ -22,6 +22,15 @@ body:
         - bioscience
     validations:
       required: true
+  - type: dropdown
+    id: provenance_type
+    attributes:
+      label: 档案性质 (Provenance Type)
+      options:
+        - authoritative
+        - replica
+    validations:
+      required: true
   - type: input
     id: year
     attributes:
