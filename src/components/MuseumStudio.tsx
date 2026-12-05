@@ -6,6 +6,8 @@ import {
   BookOpen,
   Bot,
   CheckCircle2,
+  ChevronDown,
+  ChevronUp,
   ClipboardCopy,
   Database,
   Download,
@@ -54,7 +56,7 @@ interface MuseumStudioProps {
   repoUrl: string;
 }
 
-type MainTab = 'zones' | 'tools' | 'rewards';
+type MainTab = 'zones' | 'rewards';
 type ToolboxTab = 'dedup' | 'crawlers' | 'claims' | 'github';
 type ExecChannel = 'human' | 'ai';
 
@@ -259,8 +261,8 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
   // Human ingest form state
   const [ingestTitleZh, setIngestTitleZh] = useState('');
   const [ingestTitleEn, setIngestTitleEn] = useState('');
-  const [ingestYear, setIngestYear] = useState('1969');
-  const [ingestInstitution, setIngestInstitution] = useState('Smithsonian');
+  const [ingestYear, setIngestYear] = useState('');
+  const [ingestInstitution, setIngestInstitution] = useState('');
   const [ingestOfficialPage, setIngestOfficialPage] = useState('');
   const [ingestSummaryZh, setIngestSummaryZh] = useState('');
 
@@ -269,8 +271,10 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
   const [curateArchiveId, setCurateArchiveId] = useState<string>('');
   const [essayDraft, setEssayDraft] = useState<string>('');
 
-  // Developer / AI Toolbox state
+  // Collapsible Developer / AI Toolbox state
+  const [toolboxOpen, setToolboxOpen] = useState<boolean>(false);
   const [toolboxTab, setToolboxTab] = useState<ToolboxTab>('dedup');
+  const toolboxRef = useRef<HTMLElement | null>(null);
   const [guideMode, setGuideMode] = useState<'crawlers' | 'ai' | 'human'>('crawlers');
 
   // Crawler wizard state
@@ -493,6 +497,14 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
   // Live AI prompt assembled from shared base + current task & real data
   const activeAiPrompt = useMemo(() => {
     if (!selectedZoneMeta) return '';
+    const zoneClaims = CLAIM_LOCKS.filter(
+      (c) => c.branch === selectedZoneMeta.branch && c.zone === selectedZoneMeta.id
+    ).map((c) => ({
+      assignee: c.assignee,
+      source: c.source,
+      scope: c.scope,
+      status: c.status,
+    }));
     return buildTaskAiPrompt({
       repoUrl,
       taskType: activeTaskType,
@@ -506,6 +518,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
       contributorId: activeCuratorId,
       sampleItems: zoneItems,
       targetArchive: selectedCurateArchive,
+      activeClaims: zoneClaims,
     });
   }, [repoUrl, activeTaskType, selectedZoneMeta, activeCuratorId, zoneItems, selectedCurateArchive]);
 
@@ -557,8 +570,23 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
   };
 
   const openToolboxTool = (tool: ToolboxTab) => {
-    setMainTab('tools');
+    setToolboxOpen(true);
     setToolboxTab(tool);
+    setTimeout(() => {
+      toolboxRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 60);
+  };
+
+  const quickMatchBestZone = (skill: TaskCategoryId) => {
+    const sorted = [...zonesWithGap].sort((a, b) => {
+      if (skill === 'translate') return b.cleanablePool - a.cleanablePool || b.gap - a.gap;
+      if (skill === 'curate') return b.curateGap - a.curateGap || b.gap - a.gap;
+      return b.gap - a.gap;
+    });
+    const best = sorted[0];
+    if (!best) return;
+    setSkillFilter(skill);
+    openTaskPanel(skill, best.branch, best.id);
   };
 
   // Human ingest JSON payload
@@ -712,7 +740,8 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '')
-    .slice(0, 24)}`;
+    .slice(0, 24)
+    .replace(/-+$/, '')}`;
 
   const claimPayload = useMemo(() => {
     const target = Number(claimTarget) || 500;
@@ -970,7 +999,53 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
         </div>
       </section>
 
-      {/* 3 个大白话主标签 */}
+      {/* 醒目快捷工作栏（高频关键功能置顶） */}
+      <section className="studio-spotlight">
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+          <span className="kicker">快捷匹配 · 快速开工</span>
+          <div className="provenance-pills">
+            <button
+              type="button"
+              className="btn-primary"
+              onClick={() => quickMatchBestZone('ingest')}
+            >
+              <Sparkles size={14} /> 匹配最缺展品区（扩库）
+            </button>
+            <button
+              type="button"
+              className="icon-btn"
+              onClick={() => quickMatchBestZone('translate')}
+            >
+              <PenLine size={14} /> 匹配待清洗翻译区
+            </button>
+            <button
+              type="button"
+              className="icon-btn"
+              onClick={() => quickMatchBestZone('curate')}
+            >
+              <BookOpen size={14} /> 匹配缺旗舰精编区
+            </button>
+          </div>
+        </div>
+        <div className="studio-actions">
+          <button
+            type="button"
+            className="icon-btn"
+            onClick={() => openToolboxTool('dedup')}
+          >
+            <Database size={14} /> 指纹去重检测
+          </button>
+          <button
+            type="button"
+            className="icon-btn"
+            onClick={() => openToolboxTool('github')}
+          >
+            <KeyRound size={14} /> GitHub 直连
+          </button>
+        </div>
+      </section>
+
+      {/* 2 个核心主标签（统一从展区缺口分发任务） */}
       <div className="pavilion-toolbar" style={{ marginBottom: 16 }}>
         <div className="mode-switch">
           <button
@@ -978,14 +1053,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
             className={mainTab === 'zones' ? 'active' : ''}
             onClick={() => setMainTab('zones')}
           >
-            <Layers size={14} /> 展区任务大厅 ({PLUGGABLE_ZONES.length})
-          </button>
-          <button
-            data-ai-tab="tools"
-            className={mainTab === 'tools' ? 'active' : ''}
-            onClick={() => setMainTab('tools')}
-          >
-            <Wrench size={14} /> 开发者工具
+            <Layers size={14} /> 展区缺口 ({PLUGGABLE_ZONES.length})
           </button>
           <button
             data-ai-tab="rewards"
@@ -1116,6 +1184,28 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                       ))}
                     </div>
                   )}
+                  {(() => {
+                    const zClaims = CLAIM_LOCKS.filter(
+                      (c) => c.branch === z.branch && c.zone === z.id
+                    );
+                    const activeClaims = zClaims.filter((c) => c.status !== 'completed');
+                    const doneClaims = zClaims.filter((c) => c.status === 'completed');
+                    if (zClaims.length === 0) return null;
+                    return (
+                      <div className="card-tags" style={{ marginTop: 8 }}>
+                        {activeClaims.map((c) => (
+                          <span key={c.id} className="tag-badge claim-active">
+                            <Lock size={11} /> {c.assignee} 正在做：{c.source}
+                          </span>
+                        ))}
+                        {doneClaims.length > 0 && (
+                          <span className="tag-badge claim-done">
+                            <CheckCircle2 size={11} /> 已完成 {doneClaims.length} 个切片（防重复）
+                          </span>
+                        )}
+                      </div>
+                    );
+                  })()}
                   <div className="studio-actions" style={{ marginTop: 12 }}>
                     <button
                       className="btn-primary"
@@ -1135,7 +1225,11 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
       )}
 
       {mainTab === 'zones' && selectedZoneKey && selectedZoneMeta && (
-        <section style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
+        <section
+          ref={execPanelRef}
+          className="studio-zone-workspace-top"
+          style={{ display: 'flex', flexDirection: 'column', gap: 18 }}
+        >
           <div className="studio-zone-head" style={{ flexWrap: 'wrap' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
               <button
@@ -1155,6 +1249,33 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
             </div>
           </div>
 
+          {(() => {
+            const zClaims = CLAIM_LOCKS.filter(
+              (c) => c.branch === selectedZoneMeta.branch && c.zone === selectedZoneMeta.id
+            );
+            if (zClaims.length === 0) return null;
+            return (
+              <div className="studio-panel" style={{ padding: '12px 16px' }}>
+                <div className="studio-zone-head" style={{ marginBottom: 8 }}>
+                  <strong style={{ fontSize: 13, display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+                    <Lock size={14} /> 认领锁防重看板（{zClaims.length} 条切片记录）
+                  </strong>
+                  <span className="studio-zone-ratio">新任务请避开以下数据源与范围</span>
+                </div>
+                <div className="card-tags">
+                  {zClaims.map((c) => (
+                    <span
+                      key={c.id}
+                      className={`tag-badge ${c.status === 'completed' ? 'claim-done' : 'claim-active'}`}
+                    >
+                      {c.status === 'completed' ? '✅ 已完成' : '🔒 进行中'} · {c.assignee} · {c.source}（{c.ingestedItems ?? 0}/{c.targetItems}）
+                    </span>
+                  ))}
+                </div>
+              </div>
+            );
+          })()}
+
           <div className="studio-task-grid">
             {TASK_CATEGORIES.map((task) => {
               const isSelected = activeTaskType === task.id;
@@ -1170,7 +1291,9 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                   className={`studio-task-card ${isSelected ? 'is-selected' : ''}`}
                 >
                   <div className="studio-zone-head">
-                    <span className="pill">{task.badge} · {zoneNeedText}</span>
+                    <span className="pill" style={{ whiteSpace: 'nowrap' }}>
+                      {task.badge} · {zoneNeedText}
+                    </span>
                     <span className="studio-zone-ratio">{task.timeAndXp.split('·')[1]?.trim()}</span>
                   </div>
                   <h3>{task.title}</h3>
@@ -1202,7 +1325,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
           </div>
 
           {/* 双通道执行面板 */}
-          <div ref={execPanelRef} className="studio-panel studio-exec-panel">
+          <div className="studio-panel studio-exec-panel">
             <div className="studio-zone-head" style={{ flexWrap: 'wrap', marginBottom: 12 }}>
               <div>
                 <span className="kicker">任务执行工作区</span>
@@ -1244,7 +1367,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                           <input
                             value={ingestTitleZh}
                             onChange={(e) => setIngestTitleZh(e.target.value)}
-                            placeholder="例如：阿波罗11号指令舱"
+                            placeholder={`例如：${selectedZoneMeta.name.zh}代表展品`}
                           />
                         </label>
                         <label>
@@ -1252,7 +1375,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                           <input
                             value={ingestTitleEn}
                             onChange={(e) => setIngestTitleEn(e.target.value)}
-                            placeholder="e.g. Apollo 11 Command Module"
+                            placeholder="e.g. Official English Title"
                           />
                         </label>
                         <label>
@@ -1260,7 +1383,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                           <input
                             value={ingestYear}
                             onChange={(e) => setIngestYear(e.target.value)}
-                            placeholder="1969"
+                            placeholder={selectedZoneMeta.eraSpan || 'e.g. 1920'}
                           />
                         </label>
                         <label>
@@ -1268,7 +1391,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                           <input
                             value={ingestInstitution}
                             onChange={(e) => setIngestInstitution(e.target.value)}
-                            placeholder="Smithsonian"
+                            placeholder={selectedZoneMeta.recommendedSources?.[0] || 'Museum / Institution'}
                           />
                         </label>
                         <label style={{ gridColumn: '1 / -1' }}>
@@ -1276,7 +1399,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                           <input
                             value={ingestOfficialPage}
                             onChange={(e) => setIngestOfficialPage(e.target.value)}
-                            placeholder="https://airandspace.si.edu/..."
+                            placeholder="https://..."
                           />
                         </label>
                         <label style={{ gridColumn: '1 / -1' }}>
@@ -1681,9 +1804,26 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
         </section>
       )}
 
-      {/* TAB 2: 开发者工具 */}
-      {mainTab === 'tools' && (
-        <section className="studio-toolbox-wrap">
+      {/* 开发者 / AI 工具箱（底部折叠，可通过顶部快捷栏一键直达） */}
+      <section ref={toolboxRef} className="studio-toolbox-wrap studio-zone-workspace-top">
+        <button
+          type="button"
+          className="studio-toolbox-toggle"
+          data-ai-action="toggle-toolbox"
+          aria-expanded={toolboxOpen}
+          onClick={() => setToolboxOpen((v) => !v)}
+        >
+          <span style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
+            <Wrench size={15} />
+            <strong>开发者 / AI 工具箱</strong>
+            <span className="studio-zone-ratio">
+              去重检测 · 开源爬虫 CLI · 认领锁管理 · GitHub 直连
+            </span>
+          </span>
+          {toolboxOpen ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
+        </button>
+
+        {toolboxOpen && (
           <div className="studio-toolbox-body">
             <div className="provenance-pills" style={{ marginBottom: 14 }}>
               <button
@@ -1719,7 +1859,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
             {toolboxTab === 'dedup' && (
               <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
                 <div className="studio-panel">
-                  <h3>单条指纹预检 (`public/data/dedup-index.json`)</h3>
+                  <h3>单条指纹预检（public/data/dedup-index.json）</h3>
                   <div className="studio-form-grid">
                     <label>
                       展品 ID
@@ -1743,14 +1883,18 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                     </label>
                     <label>
                       标题 + 年份
-                      <div style={{ display: 'flex', gap: 6 }}>
-                        <input style={{ flex: 2 }} value={chkTitle} onChange={(e) => setChkTitle(e.target.value)} placeholder="Voyager" />
-                        <input style={{ flex: 1 }} value={chkYear} onChange={(e) => setChkYear(e.target.value)} placeholder="1977" />
+                      <div style={{ display: 'flex', gap: 6, width: '100%' }}>
+                        <input style={{ flex: 2, minWidth: 0 }} value={chkTitle} onChange={(e) => setChkTitle(e.target.value)} placeholder="Voyager" />
+                        <input style={{ flex: 1, minWidth: 0 }} value={chkYear} onChange={(e) => setChkYear(e.target.value)} placeholder="1977" />
                       </div>
                     </label>
                   </div>
                   <div style={{ marginTop: 12 }}>
-                    {dedupHits.length === 0 ? (
+                    {!chkId.trim() && !chkUrl.trim() && !chkAcc.trim() && !chkQid.trim() && !chkTitle.trim() ? (
+                      <div className="studio-zone-ratio">
+                        <Search size={13} /> 输入任意展品 ID、URL、馆藏号、Wikidata QID 或标题后自动查重。
+                      </div>
+                    ) : dedupHits.length === 0 ? (
                       <div className="dedup-ok">
                         <CheckCircle2 size={16} />
                         <span>
@@ -1923,7 +2067,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
                       </label>
                     </div>
                     <div className="studio-actions" style={{ marginTop: 10, justifyContent: 'space-between' }}>
-                      <label style={{ display: 'inline-flex', alignItems: 'center', gap: 8, fontSize: 13 }}>
+                      <label className="studio-checkbox-label" style={{ paddingTop: 0, fontSize: 13 }}>
                         <input
                           type="checkbox"
                           checked={crawlerDryRun}
@@ -1946,7 +2090,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
             {toolboxTab === 'claims' && (
               <div className="studio-two-col">
                 <div className="studio-panel">
-                  <h3>当前认领锁 (`claims/*.json`)</h3>
+                  <h3>当前认领锁（claims/*.json）</h3>
                   <div className="studio-claim-list">
                     {CLAIM_LOCKS.map((c) => (
                       <div key={c.id} className="studio-claim-item">
@@ -2066,7 +2210,7 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
 
                   {isAdvancedUnlocked && (
                     <>
-                      <h4 style={{ margin: '10px 0 6px', fontSize: 13 }}>生成新认领锁 (`claims/{claimIdSlug}.json`)</h4>
+                      <h4 style={{ margin: '10px 0 6px', fontSize: 13 }}>生成新认领锁（claims/{claimIdSlug}.json）</h4>
                       <div className="studio-form-grid">
                         <label>
                           分馆
@@ -2147,8 +2291,8 @@ export function MuseumStudio({ shardManifest, repoUrl }: MuseumStudioProps) {
               </div>
             )}
           </div>
-        </section>
-      )}
+        )}
+      </section>
     </main>
   );
 }
