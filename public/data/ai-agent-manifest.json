@@ -1,28 +1,12 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T14:42:31.487Z",
+  "generatedAt": "2026-12-05T14:50:13.780Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
-  "totalIndexedExhibits": 21546,
+  "totalIndexedExhibits": 22004,
   "totalZones": 28,
   "openClaims": [],
   "topNeededZones": [
-    {
-      "branch": "bioscience",
-      "zone": "earth-paleontology",
-      "name": {
-        "zh": "地球物理、深海与古生物",
-        "en": "Earth, Ocean & Fossils"
-      },
-      "currentCount": 1444,
-      "targetCount": 4000,
-      "gap": 2556,
-      "recommendedSources": [
-        "Smithsonian NMNH",
-        "Natural History Museum UK",
-        "Wikidata"
-      ]
-    },
     {
       "branch": "bioscience",
       "zone": "botany-natural-history",
@@ -38,6 +22,22 @@
         "Kew Gardens",
         "Rijksmuseum",
         "BHL"
+      ]
+    },
+    {
+      "branch": "bioscience",
+      "zone": "earth-paleontology",
+      "name": {
+        "zh": "地球物理、深海与古生物",
+        "en": "Earth, Ocean & Fossils"
+      },
+      "currentCount": 1902,
+      "targetCount": 4000,
+      "gap": 2098,
+      "recommendedSources": [
+        "Smithsonian NMNH",
+        "Natural History Museum UK",
+        "Wikidata"
       ]
     },
     {

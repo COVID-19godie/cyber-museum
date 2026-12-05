@@ -31,6 +31,9 @@ const argValue = (name, fallback) => {
 
 const outPath = argValue('--out', 'ingest/paleontology.raw.json');
 const target = Number(argValue('--target', 400));
+// 种子与窗口偏移可调，便于在同一展区分批扩采而不重复命中同一批记录
+const seed = Number(argValue('--seed', 6151));
+const offsetBase = Number(argValue('--offset-base', 0));
 const verify = !args.includes('--no-verify');
 
 // 采集年份每 10 年一个窗口，保证批次在时间轴上均匀铺开
@@ -244,7 +247,7 @@ console.log(`Fetching GBIF fossil specimens across ${WINDOWS.length} decade wind
 const queues = [];
 for (const [wIdx, window] of WINDOWS.entries()) {
   const pool = [];
-  for (const offset of [0, 400, 900, 1500]) {
+  for (const offset of [0, 400, 900, 1500].map((o) => (o + offsetBase) % 2000)) {
     const url =
       'https://api.gbif.org/v1/occurrence/search' +
       '?basisOfRecord=FOSSIL_SPECIMEN' +
@@ -266,7 +269,7 @@ for (const [wIdx, window] of WINDOWS.entries()) {
   }
   const seenKeys = new Set();
   queues.push(
-    seededShuffle(pool, 6151 * (wIdx + 3)).filter((c) => {
+    seededShuffle(pool, seed * (wIdx + 3)).filter((c) => {
       if (seenKeys.has(c.rec.key)) return false;
       seenKeys.add(c.rec.key);
       return true;
