@@ -1,25 +1,26 @@
 {
-  "generatedAt": "2026-12-05T09:31:41.574Z",
-  "totalCount": 6952,
+  "generatedAt": "2026-12-05T09:41:10.102Z",
+  "totalCount": 7575,
   "byBranch": {
-    "aerospace": 1383,
-    "computing": 614,
-    "instruments": 159,
+    "aerospace": 1493,
+    "computing": 764,
+    "instruments": 466,
     "industrial": 2612,
-    "bioscience": 2184
+    "bioscience": 2240
   },
   "zones": [
     {
       "branch": "aerospace",
       "zone": "rocketry-apollo",
-      "count": 1133,
+      "count": 1243,
       "chunks": [
         "./data/shards/aerospace/rocketry-apollo/chunk-000.json",
         "./data/shards/aerospace/rocketry-apollo/chunk-001.json",
         "./data/shards/aerospace/rocketry-apollo/chunk-002.json",
         "./data/shards/aerospace/rocketry-apollo/chunk-003.json",
         "./data/shards/aerospace/rocketry-apollo/chunk-004.json",
-        "./data/shards/aerospace/rocketry-apollo/chunk-005.json"
+        "./data/shards/aerospace/rocketry-apollo/chunk-005.json",
+        "./data/shards/aerospace/rocketry-apollo/chunk-006.json"
       ]
     },
     {
@@ -49,7 +50,7 @@
     {
       "branch": "bioscience",
       "zone": "earth-paleontology",
-      "count": 124,
+      "count": 180,
       "chunks": [
         "./data/shards/bioscience/earth-paleontology/chunk-000.json"
       ]
@@ -115,7 +116,7 @@
     {
       "branch": "instruments",
       "zone": "optics-astronomy",
-      "count": 154,
+      "count": 174,
       "chunks": [
         "./data/shards/instruments/optics-astronomy/chunk-000.json"
       ]
@@ -141,6 +142,15 @@
       ]
     },
     {
+      "branch": "instruments",
+      "zone": "horology-navigation",
+      "count": 287,
+      "chunks": [
+        "./data/shards/instruments/horology-navigation/chunk-000.json",
+        "./data/shards/instruments/horology-navigation/chunk-001.json"
+      ]
+    },
+    {
       "branch": "industrial",
       "zone": "materials-metallurgy",
       "count": 1313,
@@ -152,6 +162,14 @@
         "./data/shards/industrial/materials-metallurgy/chunk-004.json",
         "./data/shards/industrial/materials-metallurgy/chunk-005.json",
         "./data/shards/industrial/materials-metallurgy/chunk-006.json"
+      ]
+    },
+    {
+      "branch": "computing",
+      "zone": "personal-computing-retro",
+      "count": 150,
+      "chunks": [
+        "./data/shards/computing/personal-computing-retro/chunk-000.json"
       ]
     },
     {

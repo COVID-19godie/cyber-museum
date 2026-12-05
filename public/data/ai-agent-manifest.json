@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T09:31:41.732Z",
+  "generatedAt": "2026-12-05T09:41:10.254Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
-  "totalIndexedExhibits": 6952,
+  "totalIndexedExhibits": 7575,
   "totalZones": 28,
   "openClaims": [],
   "topNeededZones": [
@@ -14,9 +14,9 @@
         "zh": "地球物理、深海与古生物",
         "en": "Earth, Ocean & Fossils"
       },
-      "currentCount": 124,
+      "currentCount": 180,
       "targetCount": 4000,
-      "gap": 3876,
+      "gap": 3820,
       "recommendedSources": [
         "Smithsonian NMNH",
         "Natural History Museum UK",
@@ -47,9 +47,9 @@
         "zh": "个人微机与图形界面黎明",
         "en": "Personal Computing & GUI"
       },
-      "currentCount": 0,
+      "currentCount": 150,
       "targetCount": 3000,
-      "gap": 3000,
+      "gap": 2850,
       "recommendedSources": [
         "CHM",
         "Living Computers",
@@ -74,23 +74,6 @@
       ]
     },
     {
-      "branch": "instruments",
-      "zone": "horology-navigation",
-      "name": {
-        "zh": "精密计时、六分仪与大地测绘",
-        "en": "Horology & Navigation"
-      },
-      "currentCount": 0,
-      "targetCount": 2500,
-      "gap": 2500,
-      "recommendedSources": [
-        "Royal Museums Greenwich",
-        "Science Museum Group UK",
-        "The Met",
-        "Rijksmuseum"
-      ]
-    },
-    {
       "branch": "computing",
       "zone": "silicon-supercomputing",
       "name": {
@@ -104,6 +87,22 @@
         "CHM",
         "Smithsonian NMAH",
         "Science Museum Group UK"
+      ]
+    },
+    {
+      "branch": "instruments",
+      "zone": "electromagnetism-nuclear",
+      "name": {
+        "zh": "电磁学、核物理与高能粒子",
+        "en": "Electromagnetism & Particle Physics"
+      },
+      "currentCount": 5,
+      "targetCount": 2500,
+      "gap": 2495,
+      "recommendedSources": [
+        "Science Museum Group UK",
+        "CERN Open Data",
+        "Smithsonian NMAH"
       ]
     }
   ],
