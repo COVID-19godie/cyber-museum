@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T09:53:13.468Z",
+  "generatedAt": "2026-12-05T10:00:40.282Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
   "totalIndexedExhibits": 7986,
@@ -113,7 +113,7 @@
   },
   "browserDomHooks": {
     "contextScriptId": "museum-ai-context",
-    "tabSelector": "[data-ai-tab=\"<zones|claims|dedup|rewards|guide|github>\"]",
+    "tabSelector": "[data-ai-tab=\"<tasks|gaps|rewards|dedup|claims|guide|github>\"]",
     "actionSelector": "[data-ai-action=\"<action-name>\"]",
     "fieldSelector": "[data-ai-field=\"<field-name>\"]"
   }
