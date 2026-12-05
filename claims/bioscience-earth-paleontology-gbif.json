@@ -1,0 +1,21 @@
+{
+  "id": "bioscience-earth-paleontology-gbif",
+  "branch": "bioscience",
+  "zone": "earth-paleontology",
+  "source": "GBIF Global Biodiversity Information Facility (FOSSIL_SPECIMEN)",
+  "scope": "World paleontological collections · fossil specimens with digitised images, collected 1800–1990",
+  "status": "completed",
+  "assignee": "workbuddy-agent",
+  "assigneeType": "agent",
+  "targetItems": 400,
+  "ingestedItems": 400,
+  "updatedAt": "2026-12-05",
+  "expiresAt": "2026-12-12",
+  "rewardXpEstimate": 556,
+  "acceptanceCriteria": [
+    "CC0 / Public Domain / 开源协议",
+    "含有效 officialPage 与非空中文标题",
+    "通过 reconcile.mjs 0-Token 查重且 validate:archives 0 错误"
+  ],
+  "notes": "scripts/ingest/gbif-paleontology.mjs 按采集年份 1800–1990 分层抽样 GBIF FOSSIL_SPECIMEN（免 API Key），仅保留带高清化石影像、真实馆藏号与地层/地质年代上下文的记录；11 家古生物收藏机构（耶鲁皮博迪 166、伦敦自然历史博物馆 112、史密森尼 38、德州大学杰克逊地球史博物馆 26、瑞典自然史博物馆 21、卢森堡 16 等）→ ingest/gbif-paleontology.json，reconcile 0 冲突。中文标题按「地质年代·门类」标注，简介含层位与模式标本类型。"
+}

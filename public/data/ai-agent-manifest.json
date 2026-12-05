@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T10:18:48.232Z",
+  "generatedAt": "2026-12-05T10:19:15.684Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
-  "totalIndexedExhibits": 13446,
+  "totalIndexedExhibits": 13846,
   "totalZones": 28,
   "openClaims": [],
   "topNeededZones": [
@@ -14,9 +14,9 @@
         "zh": "地球物理、深海与古生物",
         "en": "Earth, Ocean & Fossils"
       },
-      "currentCount": 844,
+      "currentCount": 1244,
       "targetCount": 4000,
-      "gap": 3156,
+      "gap": 2756,
       "recommendedSources": [
         "Smithsonian NMNH",
         "Natural History Museum UK",

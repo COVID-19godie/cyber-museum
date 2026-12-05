@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T10:18:48.164Z",
+  "generatedAt": "2026-12-05T10:19:15.640Z",
   "levels": [
     {
       "level": 1,
@@ -77,20 +77,20 @@
       "id": "workbuddy-agent",
       "kind": "agent",
       "curationXp": 0,
-      "ingestXp": 557,
-      "totalXp": 557,
+      "ingestXp": 1113,
+      "totalXp": 1113,
       "archivesCount": 0,
       "essaysCount": 0,
       "widgetsCount": 0,
       "curationsCount": 0,
-      "ingestedItemsCount": 411,
-      "claimsCompleted": 1,
+      "ingestedItemsCount": 811,
+      "claimsCompleted": 2,
       "badges": [
         "万件开拓者"
       ],
-      "level": 3,
-      "rankTitle": "展区策展人",
-      "nextLevelXp": 800
+      "level": 4,
+      "rankTitle": "首席研究员",
+      "nextLevelXp": 1600
     },
     {
       "id": "ingest/nasa-3d.mjs",
