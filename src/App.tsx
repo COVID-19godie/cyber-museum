@@ -5,6 +5,7 @@ import { EditorialLobby } from './components/EditorialLobby';
 import { PavilionView } from './components/PavilionView';
 import { TimelineDrawer } from './components/TimelineDrawer';
 import { LEGACY_REPLICAS } from './data/legacyReplicas';
+import { SCHOOL_LAB } from './data/schoolLab';
 
 const ScrollytellingView = lazy(() =>
   import('./components/ScrollytellingView').then((m) => ({ default: m.ScrollytellingView }))
@@ -17,6 +18,9 @@ const IMuseumView = lazy(() =>
 );
 const LegacyReplicasWing = lazy(() =>
   import('./components/LegacyReplicasWing').then((m) => ({ default: m.LegacyReplicasWing }))
+);
+const SchoolTrackView = lazy(() =>
+  import('./components/SchoolTrackView').then((m) => ({ default: m.SchoolTrackView }))
 );
 const MuseumStudio = lazy(() =>
   import('./components/MuseumStudio').then((m) => ({ default: m.MuseumStudio }))
@@ -49,6 +53,8 @@ function parseHash(): ActiveRoute {
   const mSc = hash.match(/^#\/story\/([a-z0-9-]+)/);
   if (mSc) return { view: 'scrolly', curationId: mSc[1] };
   if (hash.startsWith('#/replicas')) return { view: 'replicas' };
+  const mSchool = hash.match(/^#\/school(?:\/([A-Za-z0-9_-]+))?/);
+  if (mSchool) return { view: 'school', labId: mSchool[1] };
   if (hash.startsWith('#/vision')) return { view: 'vision' };
   if (hash.startsWith('#/studio')) return { view: 'studio' };
   return { view: 'lobby' };
@@ -64,6 +70,7 @@ function toHash(route: ActiveRoute): string {
   if (route.view === 'stage') return `#/exhibit/${route.exhibitId}`;
   if (route.view === 'scrolly') return `#/story/${route.curationId ?? 'history-of-computation'}`;
   if (route.view === 'replicas') return '#/replicas';
+  if (route.view === 'school') return route.labId ? `#/school/${route.labId}` : '#/school';
   if (route.view === 'vision') return '#/vision';
   if (route.view === 'studio') return '#/studio';
   return '#/';
@@ -141,6 +148,7 @@ export function App() {
         archiveCounts={archiveCounts}
         museumCount={museums.length}
         replicaCount={LEGACY_REPLICAS.length}
+        schoolCount={SCHOOL_LAB.length}
         onNavigate={(r) => {
           setReplicaFocus(undefined);
           navigate(r);
@@ -162,6 +170,7 @@ export function App() {
           onOpenMuseum={(museumId) => navigate({ view: 'imuseum', museumId })}
           onOpenVision={() => navigate({ view: 'vision' })}
           onOpenStudio={() => navigate({ view: 'studio' })}
+          onOpenSchool={() => navigate({ view: 'school' })}
         />
       )}
 
@@ -226,6 +235,14 @@ export function App() {
 
         {route.view === 'replicas' && (
           <LegacyReplicasWing initialFocusId={replicaFocus} />
+        )}
+
+        {route.view === 'school' && (
+          <SchoolTrackView
+            initialLabId={route.labId}
+            exhibitTitleById={(id) => byId.get(id)?.title.zh ?? id}
+            onOpenExhibit={(id) => openExhibit(id)}
+          />
         )}
 
         {route.view === 'vision' && (

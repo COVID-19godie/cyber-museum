@@ -24,6 +24,7 @@ interface EditorialLobbyProps {
   onOpenMuseum: (museumId: string) => void;
   onOpenVision: () => void;
   onOpenStudio: () => void;
+  onOpenSchool: () => void;
 }
 
 export function EditorialLobby({
@@ -37,6 +38,7 @@ export function EditorialLobby({
   onOpenMuseum,
   onOpenVision,
   onOpenStudio,
+  onOpenSchool,
 }: EditorialLobbyProps) {
   const dailyPick = useMemo(
     () => getDailyFeatured(archives) ?? archives[0],
@@ -142,6 +144,30 @@ export function EditorialLobby({
           </button>
           <button type="button" className="btn-secondary" onClick={onOpenStudio}>
             进入策展台领任务 / 人类审阅
+          </button>
+        </div>
+      </section>
+
+      {/* 1.6 中学专项入口 */}
+      <section className="lobby-provenance-banner" aria-label="中学专项：可交互教学仿真">
+        <div className="lobby-provenance-copy">
+          <div
+            className="mono"
+            style={{ fontSize: 11, color: 'var(--accent)', display: 'flex', alignItems: 'center', gap: 6 }}
+          >
+            <Compass size={13} />
+            SECONDARY SCHOOL TRACK · 中学专项 · 20 个可交互实验
+          </div>
+          <h2>先玩坏公式，再看人类怎么把仪器做出来</h2>
+          <p>
+            力学、电磁、天体、声波、化学五条线共 <strong>20 个可交互仿真实验</strong>，每个实验都挂着馆内对应的那件真仪器：
+            单摆对着苏利的航海时计，交流发电机对着法拉第的感应铁环，金属与酸对着伏打电堆。适合初中、高中与选修拓展，
+            支持在馆内直接操作，也可全屏投屏上课。
+          </p>
+        </div>
+        <div className="lobby-provenance-actions">
+          <button type="button" className="btn-primary" onClick={onOpenSchool}>
+            进入中学专项 <ArrowRight size={14} />
           </button>
         </div>
       </section>

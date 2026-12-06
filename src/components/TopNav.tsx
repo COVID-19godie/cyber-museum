@@ -1,4 +1,4 @@
-import { Clock, Compass, Cpu, Globe, Landmark, Moon, PlusCircle, SlidersHorizontal, Sun } from 'lucide-react';
+import { Clock, Compass, Cpu, Globe, GraduationCap, Landmark, Moon, PlusCircle, SlidersHorizontal, Sun } from 'lucide-react';
 import type { ScienceBranchId } from '../types/archive';
 import { PLUGGABLE_BRANCHES } from '../lib/museumRegistry';
 
@@ -9,6 +9,7 @@ export type ActiveRoute =
   | { view: 'stage'; exhibitId: string }
   | { view: 'imuseum'; museumId?: string }
   | { view: 'replicas' }
+  | { view: 'school'; labId?: string }
   | { view: 'vision' }
   | { view: 'studio' };
 
@@ -18,6 +19,7 @@ interface TopNavProps {
   archiveCounts: Record<ScienceBranchId, number>;
   museumCount: number;
   replicaCount: number;
+  schoolCount: number;
   onNavigate: (r: ActiveRoute) => void;
   onToggleTheme: () => void;
   onOpenTimeline: () => void;
@@ -30,6 +32,7 @@ export function TopNav({
   archiveCounts,
   museumCount,
   replicaCount,
+  schoolCount,
   onNavigate,
   onToggleTheme,
   onOpenTimeline,
@@ -125,6 +128,15 @@ export function TopNav({
           <Cpu size={14} />
           <span>数字复刻特区</span>
           <span className="drawer-tab-count">{replicaCount}</span>
+        </button>
+
+        <button
+          className={`drawer-tab ${route.view === 'school' ? 'active' : ''}`}
+          onClick={() => onNavigate({ view: 'school' })}
+        >
+          <GraduationCap size={14} />
+          <span>中学专项</span>
+          <span className="drawer-tab-count">{schoolCount}</span>
         </button>
       </nav>
     </header>
