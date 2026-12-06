@@ -6,6 +6,7 @@ import { PavilionView } from './components/PavilionView';
 import { TimelineDrawer } from './components/TimelineDrawer';
 import { LEGACY_REPLICAS } from './data/legacyReplicas';
 import { SCHOOL_LAB } from './data/schoolLab';
+import { RETRO_AUDIO_BY_ID } from './data/retroAudioExhibits';
 
 const ScrollytellingView = lazy(() =>
   import('./components/ScrollytellingView').then((m) => ({ default: m.ScrollytellingView }))
@@ -137,6 +138,7 @@ export function App() {
   const activeExhibit =
     route.view === 'stage'
       ? byId.get(route.exhibitId) ??
+        RETRO_AUDIO_BY_ID.get(route.exhibitId) ??
         (transientExhibit?.id === route.exhibitId ? transientExhibit : undefined)
       : undefined;
 
