@@ -275,14 +275,15 @@ async function emit() {
   for (const r of accepted) {
     const d = details.get(r.qid) || {};
     const id = `wd-${r.qid.toLowerCase()}`;
-    const officialPage = `https://www.wikidata.org/wiki/${r.qid}`;
+    // 部分标准类展品需要指向 RFC / FIPS / IACR 原始出处，种子可用 page 覆盖
+    const officialPage = r.page || `https://www.wikidata.org/wiki/${r.qid}`;
     const tTitle = normalizeTitleYear(r.en, r.year);
     const owned = ownedIds.has(id);
     const dupReason = !owned && seenQids.has(r.qid)
       ? 'qid'
       : !owned && seenIds.has(id)
         ? 'id'
-        : !owned && seenUrls.has(normalizeUrl(officialPage))
+        : !owned && !r.page && seenUrls.has(normalizeUrl(officialPage))
           ? 'url'
           : !owned && seenTitleYears.has(tTitle)
             ? 'titleYear'
@@ -318,7 +319,7 @@ async function emit() {
       mediaLayer: d.image ? 'native-image' : 'external-dossier',
       image: d.image || null,
       officialPage,
-      license: 'CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)',
+      license: r.page ? 'CC0 (Wikidata) / 标准原文公开可读' : 'CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)',
       summaryZh: r.summary,
       tags: ['Wikidata', SEED.tagLabel || 'Mathematics', meta.tag],
     };

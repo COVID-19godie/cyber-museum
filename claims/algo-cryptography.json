@@ -5,11 +5,11 @@
   "zone": "cryptography-security",
   "source": "Wikidata SPARQL + NIST PQC / IACR ePrint",
   "scope": "密码学与安全领域（古代–至今）：对称分组密码 DES/AES、Diffie-Hellman、RSA、椭圆曲线 ECC、zk-SNARKs 与 NIST 后量子格密码",
-  "status": "open",
-  "assignee": "unassigned",
-  "assigneeType": "unassigned",
+  "status": "in_progress",
+  "assignee": "scripts/ingest/seed-wave.mjs",
+  "assigneeType": "agent",
   "targetItems": 80,
-  "ingestedItems": 0,
+  "ingestedItems": 80,
   "updatedAt": "2026-12-06",
   "expiresAt": "2026-12-20",
   "rewardXpEstimate": 260,
@@ -19,5 +19,5 @@
     "含准确 RFC / IACR / NIST 官方出处与中文导读",
     "通过 npm run validate:archives && npm run build"
   ],
-  "notes": "面向外部 Agent 的众包任务包：重点补全公钥密码演进、零知识证明与抗量子密码标准。"
+  "notes": "Phase B 已完成：80 件净新增（13 → 93），古代–1975 / 1976–1999 / 2000– 三段年代全部标定，21 件指回 FIPS/RFC 官方原文（FIPS 197/202/203/204/205、SP 800-38D、RFC 5280/8017/8439/8446 等，均已校验可访问）。剩余验收项：Diffie-Hellman / 零知识证明 / ML-KEM 三件旗舰 essay.md 属 Phase C，需人工审核后再提交。种子与工具见 seeds/algo-cryptography-wave8.seed.json 与 scripts/ingest/seed-wave.mjs。"
 }

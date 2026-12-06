@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-06T13:06:23.609Z",
-  "totalCount": 22205,
+  "generatedAt": "2026-12-06T13:28:23.633Z",
+  "totalCount": 22285,
   "byBranch": {
     "aerospace": 3018,
     "computing": 2795,
     "instruments": 3498,
     "industrial": 5804,
     "bioscience": 6729,
-    "algorithms": 361
+    "algorithms": 441
   },
   "zones": [
     {
@@ -137,7 +137,7 @@
     {
       "branch": "algorithms",
       "zone": "cryptography-security",
-      "count": 13,
+      "count": 93,
       "chunks": [
         "./data/shards/algorithms/cryptography-security/chunk-000.json"
       ]

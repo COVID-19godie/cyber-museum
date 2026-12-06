@@ -1,0 +1,700 @@
+{
+  "wave": "wave8",
+  "branch": "algorithms",
+  "tagLabel": "Cryptography",
+  "zoneTags": {
+    "cryptography-security": "密码学"
+  },
+  "note": "密码学策展种子：三段年代（古代–1975 / 1976–1999 / 2000–），标准类展品用 page 指向 FIPS/RFC 官方原文，其余指向 Wikidata 词条；QID 由 seed-wave.mjs 强制校验。",
+  "items": [
+    {
+      "zone": "cryptography-security",
+      "zh": "斯巴达密码棒（Scytale）",
+      "en": "Scytale",
+      "year": -650,
+      "summary": "斯巴达人把皮条缠绕在定径木棒上书写，展开后字母错位、唯同径木棒可复原，是西方文献记载最早的换位密码器。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "隐写术：把消息藏在载体里",
+      "en": "Steganography",
+      "year": -440,
+      "summary": "希罗多德记载将消息剃入头皮或刻于蜡板之下，使信息「不存在」而非「看不懂」；今日演化为图像水印与元数据隐写。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "波利比奥斯方阵",
+      "en": "Polybius square",
+      "year": -150,
+      "summary": "以 5×5 方格把字母映射为行列坐标（如 23 表示 I），首次把字母转为数字对，是替换密码与坐标编码的早期范式。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "凯撒密码",
+      "en": "Caesar cipher",
+      "year": -50,
+      "summary": "以固定位移替换字母，《高卢战记》记载凯撒用位移 3 传递军令；其密钥空间仅 25 种，是频率分析最容易攻破的替换密码。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "频率分析（阿尔·金迪）",
+      "en": "frequency analysis",
+      "year": 850,
+      "summary": "金迪在《解译加密信息》中提出以字母出现频率反推替换表，是史上第一种系统性的密码分析技术，使单表替换密码从此不再安全。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "维吉尼亚密码",
+      "en": "Vigenère cipher",
+      "year": 1553,
+      "summary": "以关键词生成周期性位移、逐字母多表替换，三百年间被称为「不可破译的密码」，直至卡西斯基检验与弗里德曼指数才被普遍攻破。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "普莱费尔密码",
+      "en": "Playfair cipher",
+      "year": 1854,
+      "summary": "以 5×5 字母方阵对双字母组做行列替换，布尔战争与一战中仍被英军使用；是首个实用的双字母组（digraph）密码。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "一次性密码本",
+      "en": "one-time pad",
+      "year": 1882,
+      "summary": "以等长真随机密钥逐位异或，香农1949年证明其具有完善保密性（信息论安全），代价是密钥必须等长、一次性且安全分发。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "柯克霍夫原则",
+      "en": "Kerckhoffs's principle",
+      "year": 1883,
+      "summary": "柯克霍夫提出密码系统的安全性应只依赖于密钥而非算法保密，这一「敌人知道算法」的假设成为现代密码学设计与评估的第一原则。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "恩尼格玛密码机",
+      "en": "Enigma machine",
+      "year": 1918,
+      "summary": "德国转轮式机电密码机，每按一键转子转动使替换表不断变化；波兰与英国布莱切利园借助结构弱点与已知明文将其攻破，改变二战进程。",
+      "qid": "Q150758",
+      "accept": true
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "香农《保密系统的通信理论》",
+      "en": "Communication Theory of Secrecy Systems",
+      "year": 1949,
+      "summary": "香农以信息论定义完善保密、冗余度与唯一解距离，把密码学从技艺变为可证明的数学理论，并确立「混淆与扩散」两大设计原则。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "Feistel 网络",
+      "en": "Feistel cipher",
+      "year": 1973,
+      "summary": "费斯妥以「分半—轮函数—交换」构造可逆分组密码，加密与解密共用同一轮函数，成为 DES、FEAL 与若干国密算法的结构骨架。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "公钥密码学",
+      "en": "Public-key cryptography",
+      "year": 1976,
+      "summary": "迪菲与赫尔曼提出以成对公钥、私钥分离加密与解密，解决密钥分发难题并支撑数字签名；这是密码学史上最大的一次范式转移。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "单向函数",
+      "en": "One-way function",
+      "year": 1976,
+      "summary": "易于计算而难以求逆的函数，是公钥密码、哈希与口令存储的共同假设；其存在性至今未被证明，却是现代密码学的基石猜想。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "陷门单向函数",
+      "en": "Trapdoor function",
+      "year": 1978,
+      "summary": "在单向函数上加入只有私钥持有者才知道的「陷门」，使求逆可行；RSA 的大整数分解与 Rabin 的平方根即其典型实例。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "Merkle–Hellman 背包密码",
+      "en": "Merkle–Hellman knapsack cryptosystem",
+      "year": 1978,
+      "summary": "以超递增背包的易解结构隐藏在一般背包中构造公钥，是首个被实现的公钥加密方案；1982 年被 Shamir 用格基约化攻破。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "数字签名",
+      "en": "Digital signature",
+      "year": 1976,
+      "summary": "以私钥生成、公钥验证的不可伪造标签，提供完整性与不可否认性，是电子合同、软件分发与证书体系的法律与技术基础。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "中间相遇攻击",
+      "en": "Meet-in-the-middle attack",
+      "year": 1977,
+      "summary": "对双重加密分别从前向后与从后向前枚举密钥，把 2^(2k) 降到 2^k 的时间与空间，揭示了「加密两次」并不等于密钥长度翻倍。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "生日攻击",
+      "en": "Birthday attack",
+      "year": 1979,
+      "summary": "利用 √N 规模的碰撞概率攻击哈希，使 n 位哈希的安全性只有 2^(n/2)；SHA-1 的碰撞实例即由此类方法配合差分路径实现。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "数据加密标准（DES）",
+      "en": "Data Encryption Standard",
+      "year": 1977,
+      "page": "https://csrc.nist.gov/pubs/fips/46-3/final",
+      "summary": "IBM 与 NSA 联合设计的 56 位密钥分组密码，作为 FIPS 46 标准服役二十余年；其 56 位密钥空间最终被专用机器穷举，直接催生 AES 竞赛。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "RC4 流密码",
+      "en": "RC4",
+      "year": 1987,
+      "summary": "以密钥调度与伪随机字节流异或的流密码，因极简高效曾被 WEP、SSL 与 Office 广泛采用，后因偏差与密钥重用缺陷被全面弃用。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "MD5 消息摘要",
+      "en": "MD5",
+      "year": 1992,
+      "page": "https://www.rfc-editor.org/rfc/rfc1321",
+      "summary": "里维斯特设计的 128 位哈希，曾用于文件校验与口令存储；1996 年起陆续出现碰撞，2004 年王小云团队给出实用碰撞，现仅存历史价值。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "安全散列算法族（SHA）",
+      "en": "SHA hash functions",
+      "year": 1993,
+      "page": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final",
+      "summary": "NIST 以 FIPS 180 系列标准化的哈希族，从 SHA-0/1 演进到 SHA-2 与 SHA-3，是数字签名、证书与完整性校验的默认摘要。",
+      "qid": "Q387688",
+      "accept": true
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "SHA-1 与碰撞危机",
+      "en": "SHA-1",
+      "year": 1995,
+      "page": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final",
+      "summary": "160 位哈希，2017 年 Google 与 CWI 发布 SHAttered 碰撞实例，证明其抗碰撞性已被攻破；主流浏览器与 Git 均已弃用。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "数字签名算法（DSA）",
+      "en": "Digital Signature Algorithm",
+      "year": 1991,
+      "page": "https://csrc.nist.gov/pubs/fips/186-5/final",
+      "summary": "NIST 基于离散对数提出的签名标准（FIPS 186），与美国政府密钥托管争议相伴而生，后由 ECDSA 在现代系统中接替。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "差分密码分析",
+      "en": "Differential cryptanalysis",
+      "year": 1990,
+      "summary": "比哈姆与沙米尔以输入差分的传播概率分析分组密码，首次给出对 DES 的理论攻击框架，从此「可证明抗差分」成为设计指标。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "线性密码分析",
+      "en": "Linear cryptanalysis",
+      "year": 1993,
+      "summary": "松井以明文、密文与密钥位的线性逼近积累偏差恢复密钥，是对 DES 最有效的经典攻击之一，催生宽轨迹策略等设计准则。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "IDEA 分组密码",
+      "en": "International Data Encryption Algorithm",
+      "year": 1991,
+      "summary": "莱与梅西设计的 128 位密钥分组密码，以混合运算（异或、模加、模乘）抵抗差分与线性分析，曾用于 PGP 替代 DES。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "Blowfish 分组密码",
+      "en": "Blowfish",
+      "year": 1993,
+      "summary": "施奈尔设计的可变密钥 Feistel 密码，以密钥相关 S 盒实现快速软件加密，长期是 bcrypt 与 OpenSSH 的底层构件。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "秘密共享（Shamir）",
+      "en": "Secret sharing",
+      "year": 1979,
+      "summary": "沙米尔以多项式插值把秘密拆为 n 份、任 t 份可重构，实现 (t,n) 门限保管；用于密钥托管、多方审批与阈值签名。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "安全多方计算",
+      "en": "secure multi-party computation",
+      "year": 1982,
+      "summary": "姚期智提出「百万富翁问题」，开创各方在不泄露输入的前提下协同计算的领域，是隐私计算、联邦学习与门限签名的理论源头。",
+      "qid": "Q2465888",
+      "accept": true
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "不经意传输",
+      "en": "Oblivious transfer",
+      "year": 1981,
+      "summary": "发送方提供多个消息、接收方只取其一而双方均不知对方选择，是安全多方计算与隐私检索的基本协议原语。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "混淆电路",
+      "en": "Garbled circuit",
+      "year": 1986,
+      "summary": "姚期智把布尔电路加密为可 oblivious 求值的混淆表，使两方能在隐藏输入下计算任意函数，是 MPC 工程实现的主流路线。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "盲签名",
+      "en": "Blind signature",
+      "year": 1982,
+      "summary": "蔡米尔提出让签名者在不见消息内容的情况下签署，用于电子现金与匿名凭证；是隐私保护签名机制的开端。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "基于身份的密码",
+      "en": "Identity-based cryptography",
+      "year": 1984,
+      "summary": "沙米尔设想以身份字符串直接作为公钥，免除证书体系；2001 年 Boneh–Franklin 用双线性对给出首个实用方案。",
+      "qid": "Q582616",
+      "accept": true
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "交互式证明系统",
+      "en": "Interactive proof system",
+      "year": 1985,
+      "summary": "戈德瓦瑟、米卡利与拉科夫的 IP 模型以交互与随机性扩展可验证范围，证明 IP=PSPACE，直接引出零知识证明。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "承诺方案",
+      "en": "Commitment scheme",
+      "year": 1988,
+      "summary": "「先封存、后揭示」的密码原语，兼备隐藏性与绑定性，是零知识协议、拍卖与抛币协议的标准构件。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "伪随机函数",
+      "en": "Pseudorandom function",
+      "year": 1984,
+      "summary": "戈德瓦瑟、戈德瓦瑟与米卡利把「看起来随机的确定性函数」形式化，为分组密码、MAC 与密钥派生提供统一的安全定义。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "语义安全",
+      "en": "Semantic security",
+      "year": 1982,
+      "summary": "戈德瓦瑟定义「密文不泄露明文的任何部分信息」，把加密安全性从「无法还原」提升为「不可区分」，成为现代安全性证明的基准。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "随机预言机模型",
+      "en": "Random oracle",
+      "year": 1993,
+      "summary": "贝尔与罗加韦把哈希理想化为真随机函数以做安全性证明，使 OAEP、Fiat–Shamir 等方案可证；其现实局限也催生了标准模型研究。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "X.509 公钥证书",
+      "en": "X.509",
+      "year": 1988,
+      "page": "https://www.rfc-editor.org/rfc/rfc5280",
+      "summary": "以可信第三方签发绑定身份与公钥的证书，构成 PKI 与 HTTPS 的信任链；其撤销、策略与名称约束至今仍是工程难点。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "Kerberos 认证协议",
+      "en": "Kerberos",
+      "year": 1988,
+      "summary": "MIT 雅典娜项目以票据与对称密钥实现域内单点登录，是 Active Directory 与企业内网认证的核心协议。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "PGP 邮件加密",
+      "en": "Pretty Good Privacy",
+      "year": 1991,
+      "summary": "齐默尔曼把公钥加密与对称加密组合成可用工具，使个人邮件加密走入大众；其源码出口争议推动了密码学出口管制改革。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "SSL/TLS 传输层安全",
+      "en": "Transport Layer Security",
+      "year": 1995,
+      "page": "https://www.rfc-editor.org/rfc/rfc6101",
+      "summary": "网景 1995 年发布 SSL 3.0，IETF 接手标准化为 TLS；以握手协商密钥并加密信道，保护全部 HTTPS 流量，TLS 1.3 已精简套件并强制前向保密。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "SSH 安全远程登录",
+      "en": "Secure Shell",
+      "year": 1995,
+      "page": "https://www.rfc-editor.org/rfc/rfc4251",
+      "summary": "以公钥认证与对称加密取代明文 telnet，成为服务器运维、Git 传输与隧道转发的事实标准协议。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "侧信道攻击",
+      "en": "Side-channel attack",
+      "year": 1996,
+      "summary": "科赫尔利用功耗、电磁、缓存等物理泄漏推断密钥，绕过算法本身的安全性；由此发展出掩码、隐藏与常量时间实现等防御体系。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "时序攻击",
+      "en": "Timing attack",
+      "year": 1996,
+      "summary": "以运算时间差异反推密钥位（如 RSA 模幂的分支），证明「实现即协议」；常量时间编程与盲化由此成为密码库的硬性要求。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "McEliece 密码系统",
+      "en": "McEliece cryptosystem",
+      "year": 1978,
+      "summary": "以纠错码译码难题构造公钥加密，密钥长但至今未被有效攻破，是 NIST 后量子标准化中持续存活的经典方案。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "BB84 量子密钥分发",
+      "en": "BB84",
+      "year": 1984,
+      "summary": "贝内特与布拉萨德以量子态不可克隆实现可检测窃听的密钥协商，是量子密码学的开端；我国「墨子号」卫星已实现千公里级分发。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "Shor 量子分解算法",
+      "en": "Shor's algorithm",
+      "year": 1994,
+      "summary": "肖尔以量子傅里叶变换在多项式时间分解大整数与求离散对数，理论上可攻破 RSA/DH/ECC，是后量子密码迁移的直接动因。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "格密码",
+      "en": "Lattice-based cryptography",
+      "year": 1996,
+      "summary": "以格上最短向量、最近向量等最坏情形困难问题构造加密与签名，兼具抗量子与同态能力，是 NIST PQC 标准的主要技术路线。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "NTRU 格密码",
+      "en": "NTRU",
+      "year": 1996,
+      "summary": "霍夫斯坦等在多项环上构造的高效格密码，密钥短、速度快，是首个进入工程实践的格方案，后成为 NIST 候选与商用库的常客。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "PKCS#1 与 RSA 标准",
+      "en": "PKCS 1",
+      "year": 1991,
+      "page": "https://www.rfc-editor.org/rfc/rfc8017",
+      "summary": "RSA 实验室发布、后成为 RFC 8017 的规范，定义 RSA 密钥格式、OAEP 与 PSS 填充，是 HTTPS 证书与签名实现互操作的基础。",
+      "qid": "Q7119499",
+      "accept": true
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "椭圆曲线数字签名（ECDSA）",
+      "en": "Elliptic Curve Digital Signature Algorithm",
+      "year": 1992,
+      "page": "https://csrc.nist.gov/pubs/fips/186-5/final",
+      "summary": "把 DSA 移植到椭圆曲线群，以更短密钥获得同等安全强度，是证书、区块链与安全启动中最常见的签名算法。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "bcrypt 口令哈希",
+      "en": "bcrypt",
+      "year": 1999,
+      "summary": "普罗沃斯与马齐耶以 Blowfish 派生的可调代价哈希加盐存储口令，抵抗彩虹表与暴力枚举，至今仍是口令存储的主流选择之一。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "SHA-3（Keccak 海绵结构）",
+      "en": "SHA-3",
+      "year": 2015,
+      "page": "https://csrc.nist.gov/pubs/fips/202/final",
+      "summary": "NIST 以 Keccak 的海绵结构标准化 SHA-3（FIPS 202），与 SHA-2 结构完全不同以分散风险，并提供可扩展输出 XOF。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "GCM 认证加密模式",
+      "en": "Galois/Counter Mode",
+      "year": 2004,
+      "page": "https://csrc.nist.gov/pubs/sp/800/38/d/final",
+      "summary": "以计数器模式加密、GHASH 生成认证标签，一次完成机密性与完整性（AEAD），是 TLS 1.3 与磁盘加密的默认模式；误用 nonce 会灾难性失效。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "ChaCha20-Poly1305",
+      "en": "ChaCha20-Poly1305",
+      "year": 2008,
+      "page": "https://www.rfc-editor.org/rfc/rfc8439",
+      "summary": "伯恩斯坦的 ARX 流密码配 Poly1305 认证器，软件实现快且无 AES 硬件时更稳，被 TLS 1.3、WireGuard 与移动端广泛采用。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "Curve25519 密钥交换",
+      "en": "Curve25519",
+      "year": 2006,
+      "summary": "伯恩斯坦设计的 Montgomery 曲线，以常数时间实现高效 X25519 密钥交换，避免常见实现陷阱，是现代协议的首选曲线。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "Ed25519 签名",
+      "en": "Ed25519",
+      "year": 2011,
+      "page": "https://www.rfc-editor.org/rfc/rfc8032",
+      "summary": "基于 Edwards 曲线的确定性 Schnorr 式签名，无需随机数、抗侧信道且极快，被 SSH、Signal 与区块链广泛采用。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "BLS 聚合签名",
+      "en": "BLS digital signature",
+      "year": 2001,
+      "summary": "Boneh–Lynn–Shacham 以双线性对构造可聚合签名，多个签名可压成常数大小，用于共识投票聚合与阈值签名。",
+      "qid": "Q4835869",
+      "accept": true
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "zk-SNARK",
+      "en": "zk-SNARK",
+      "year": 2012,
+      "summary": "简洁非交互零知识论证，证明者提交常数大小证明、验证毫秒级，是 Zcash 等隐私链与可验证计算的核心技术。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "zk-STARK",
+      "en": "zk-STARK",
+      "year": 2018,
+      "summary": "以哈希与多项式承诺替代可信设置，证明更大但无需「有毒废料」，且抗量子；用于 StarkNet 与可验证计算扩容。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "施诺尔签名",
+      "en": "Schnorr signature",
+      "year": 1991,
+      "summary": "施诺尔以离散对数的非交互式知识证明构造签名，签名短且可线性聚合，是 Ed25519、Schnorr 多签与比特币 Taproot 的数学基础。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "Fiat–Shamir 启发式",
+      "en": "Fiat–Shamir heuristic",
+      "year": 1986,
+      "summary": "菲亚特与沙米尔用哈希函数把交互式证明压缩为非交互式，是数字签名「挑战值」生成与所有 zk-SNARK/STARK 的标准转换技巧。",
+      "qid": "Q5446341",
+      "accept": true
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "全同态加密（Gentry）",
+      "en": "Homomorphic encryption",
+      "year": 2009,
+      "summary": "金特里以理想格上的自举（bootstrapping）构造首个全同态方案，使云端可在密文上任意计算；此后 CKKS 等方案把效率推进到实用边缘。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "属性基加密",
+      "en": "Attribute-based encryption",
+      "year": 2005,
+      "summary": "以属性策略而非单一身份控制解密权限，支持「满足策略即可读」，是云存储细粒度访问控制与数据共享的密码学方案。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "函数加密",
+      "en": "Functional encryption",
+      "year": 2010,
+      "summary": "密钥对应一个函数而非一份数据，持有者可算出 f(x) 却看不到 x 本身，把「按需揭示」形式化为通用密码原语。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "不可区分混淆",
+      "en": "Indistinguishability obfuscation",
+      "year": 2013,
+      "summary": "把程序混淆为功能等价但不可区分的形式，2013 年 Garg 等给出首个候选构造，被视为密码学的「圣杯」原语。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "带误差学习（LWE）",
+      "en": "Learning with errors",
+      "year": 2005,
+      "summary": "Regev 提出在带噪声线性方程组中求解的困难问题，并证明其与格上最坏情形问题等价，成为格密码与全同态的统一基础。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "后量子密码学",
+      "en": "Post-quantum cryptography",
+      "year": 2016,
+      "summary": "在经典计算机上运行、可抵抗量子攻击的密码体系；NIST 自 2016 年启动标准化，2024 年发布首批三项标准，全球进入迁移期。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "ML-KEM（Kyber）",
+      "en": "ML-KEM",
+      "year": 2024,
+      "page": "https://csrc.nist.gov/pubs/fips/203/final",
+      "summary": "NIST 首批后量子标准 FIPS 203，基于模格 LWE 的密钥封装机制（源自 Kyber），用于替代 ECDH 完成密钥协商。",
+      "qid": "Q131368678",
+      "accept": true
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "ML-DSA（Dilithium）",
+      "en": "ML-DSA",
+      "year": 2024,
+      "page": "https://csrc.nist.gov/pubs/fips/204/final",
+      "summary": "FIPS 204 规定的格基数字签名（源自 Dilithium），签名较短、验证快，是后量子时代替代 RSA/ECDSA 签名的主力。",
+      "qid": "Q131368874",
+      "accept": true
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "SLH-DSA（SPHINCS+）",
+      "en": "SLH-DSA",
+      "year": 2024,
+      "page": "https://csrc.nist.gov/pubs/fips/205/final",
+      "summary": "FIPS 205 规定的无状态哈希签名（源自 SPHINCS+），只依赖哈希函数的安全性，作为格密码之外的保守备份方案。",
+      "qid": "Q131368918",
+      "accept": true
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "Heartbleed 漏洞",
+      "en": "Heartbleed",
+      "year": 2014,
+      "summary": "OpenSSL 心跳扩展的越界读漏洞（CVE-2014-0160），一次请求即可泄露服务器内存中的私钥与会话，暴露了基础密码库的供应链风险。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "Dual_EC_DRBG 后门争议",
+      "en": "Dual_EC_DRBG",
+      "year": 2006,
+      "summary": "NIST 标准化过的椭圆曲线随机数生成器，2013 年被指含 NSA 可预测后门并被撤除，成为密码标准可信性的分水岭事件。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "WebAuthn 与 FIDO2",
+      "en": "WebAuthn",
+      "year": 2019,
+      "summary": "W3C 标准以公钥凭证替代口令登录，私钥留在硬件安全密钥或平台芯片中，是抗钓鱼认证的行业基础。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "Signal 协议",
+      "en": "Signal Protocol",
+      "year": 2013,
+      "summary": "以双棘轮、X3DH 与预密钥实现前向保密与后向恢复的端到端加密，被 Signal、WhatsApp 与 RCS 采用，是移动通信隐私的事实标准。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "Argon2 口令哈希",
+      "en": "Argon2",
+      "year": 2015,
+      "page": "https://www.rfc-editor.org/rfc/rfc9106",
+      "summary": "2015 年口令哈希竞赛冠军、RFC 9106 标准，以内存硬与数据无关/相关两种模式抵抗 GPU 与侧信道攻击，OWASP 首推方案。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "scrypt 密钥派生",
+      "en": "scrypt",
+      "year": 2009,
+      "page": "https://www.rfc-editor.org/rfc/rfc7914",
+      "summary": "珀西瓦尔以大规模内存访问成本抬高并行破解代价，用于口令哈希与莱特币工作量证明，是「内存硬」函数的早期代表。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "卡西斯基检验",
+      "en": "Kasiski examination",
+      "year": 1863,
+      "summary": "卡西斯基以重复片段的间距公约数推断维吉尼亚密码的密钥长度，首次把「先定长、再逐列破解」的分析流程系统化。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "弗里德曼重合指数",
+      "en": "Index of coincidence",
+      "year": 1922,
+      "summary": "弗里德曼以密文中字母重合概率与自然语言基线的比值估计密钥长度，使多表替换密码的破解从技巧变为可计算统计。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "三重 DES（3DES）",
+      "en": "Triple DES",
+      "year": 1998,
+      "summary": "以三次 DES 运算扩展密钥长度抵御穷举，曾是金融与支付行业的标准过渡方案，2019 年起被 NIST 正式弃用。",
+      "page": "https://csrc.nist.gov/pubs/fips/46-3/final"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "HMAC 消息认证码",
+      "en": "HMAC",
+      "year": 1996,
+      "summary": "贝尔与卡诺蒂以哈希函数构造带密钥的消息认证码，抗长度扩展攻击，是 TLS、JWT 与 API 签名中最常见的完整性机制。",
+      "page": "https://www.rfc-editor.org/rfc/rfc2104"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "PBKDF2 密钥派生",
+      "en": "PBKDF2",
+      "year": 2000,
+      "summary": "以盐与大量迭代的 HMAC 派生密钥，抬高暴力破解成本，是 WPA2、文件加密与口令存储的经典 KDF。",
+      "page": "https://www.rfc-editor.org/rfc/rfc8018"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "选择明文攻击",
+      "en": "Chosen-plaintext attack",
+      "year": 1991,
+      "summary": "攻击者可自选明文获取密文以推断密钥，是现代加密「IND-CPA 安全」定义的攻击场景，也是分组密码工作模式的最低要求。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "填充 oracle 攻击",
+      "en": "Padding oracle attack",
+      "year": 2002,
+      "summary": "利用解密失败信息的差异逐字节还原密文，2002 年由 Vaudenay 系统化；曾攻破 TLS、ASP.NET 与多款加密产品。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "证书透明（CT）",
+      "en": "Certificate Transparency",
+      "year": 2013,
+      "summary": "以可审计的公开日志记录所有签发证书，使错误签发可被发现，是 HTTPS 生态从「信任 CA」走向「可验证信任」的关键机制。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "Let's Encrypt 免费证书",
+      "en": "Let's Encrypt",
+      "year": 2015,
+      "summary": "ISRG 以 ACME 协议自动化签发与续期免费证书，使 HTTPS 覆盖率从不足五成升至九成以上，重塑了 Web 的加密基线。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "FIPS 140 密码模块认证",
+      "en": "FIPS 140",
+      "year": 1994,
+      "summary": "NIST 与加拿大 CSE 共管的密码模块安全要求，分四级评估实现与物理安全，是政府、金融采购密码产品的准入门槛。",
+      "page": "https://csrc.nist.gov/pubs/fips/140-3/final"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "Noise 协议框架",
+      "en": "Noise Protocol Framework",
+      "year": 2016,
+      "summary": "以模块化握手模式（如 XX、IK）生成可证明安全的前向保密协议，是 WireGuard、WhatsApp 与 libp2p 的协议设计语言。"
+    },
+    {
+      "zone": "cryptography-security",
+      "zh": "加盐口令哈希",
+      "en": "salt",
+      "year": 1979,
+      "summary": "莫里斯与汤普森在 Unix 口令系统中为每个账户加入随机盐，使相同口令产生不同摘要，彻底击溃预计算彩虹表，成为口令存储的标准做法。",
+      "qid": "Q1500258",
+      "accept": true
+    }
+  ]
+}

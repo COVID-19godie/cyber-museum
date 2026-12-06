@@ -1474,7 +1474,7 @@
     "year": 2024,
     "yearLabel": "2024",
     "title": {
-      "zh": "密码学与信息安全论文：Homomorphic Encryption Based on Post-Quantum Cryptography",
+      "zh": "基于后量子密码学的同态加密",
       "en": "Homomorphic Encryption Based on Post-Quantum Cryptography"
     },
     "subtitle": {
@@ -1510,7 +1510,7 @@
     "year": 2024,
     "yearLabel": "2024",
     "title": {
-      "zh": "密码学与信息安全论文：Homomorphic Encryption Based on Lattice Post-Quantum Cryptography",
+      "zh": "基于格的后量子同态加密",
       "en": "Homomorphic Encryption Based on Lattice Post-Quantum Cryptography"
     },
     "subtitle": {
@@ -1546,7 +1546,7 @@
     "year": 2026,
     "yearLabel": "2026",
     "title": {
-      "zh": "密码学与信息安全论文：Post-Quantum Secure Aggregation via Code-Based Homomorphic Encryption",
+      "zh": "基于编码同态加密的后量子安全聚合",
       "en": "Post-Quantum Secure Aggregation via Code-Based Homomorphic Encryption"
     },
     "subtitle": {
@@ -1583,7 +1583,7 @@
     "year": 2025,
     "yearLabel": "2025",
     "title": {
-      "zh": "密码学与信息安全论文：Post-Quantum Homomorphic Encryption: A Case for Code-Based Alternatives",
+      "zh": "后量子同态加密：编码类方案的路径",
       "en": "Post-Quantum Homomorphic Encryption: A Case for Code-Based Alternatives"
     },
     "subtitle": {
@@ -1620,7 +1620,7 @@
     "year": 2024,
     "yearLabel": "2024",
     "title": {
-      "zh": "密码学与信息安全论文：Exact Homomorphic Encryption",
+      "zh": "精确同态加密",
       "en": "Exact Homomorphic Encryption"
     },
     "subtitle": {
@@ -1657,7 +1657,7 @@
     "year": 2019,
     "yearLabel": "2019",
     "title": {
-      "zh": "密码学与信息安全论文：Post-quantum Zero Knowledge in Constant Rounds",
+      "zh": "常轮数后量子零知识证明",
       "en": "Post-quantum Zero Knowledge in Constant Rounds"
     },
     "subtitle": {
