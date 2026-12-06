@@ -52,12 +52,17 @@ const VIEWS: Array<{ key: ViewMode; label: string; icon: typeof LayoutGrid }> = 
   { key: 'index', label: '教师索引表', icon: Table2 },
 ];
 
-const SOURCE_KEYS: Array<'ALL' | SchoolSource> = ['ALL', 'zmg', 'phet'];
+const SOURCE_KEYS: Array<'ALL' | SchoolSource> = [
+  'ALL',
+  ...(Object.keys(SCHOOL_SOURCES) as SchoolSource[]),
+];
 
 const linkOf = (item: Pick<SchoolLabItem, 'entry' | 'embedUrl'>) =>
   item.embedUrl ?? (item.entry ? `./school-lab/${item.entry}` : '#');
 
-const sourceLabel = (item: SchoolLabItem) => SCHOOL_SOURCES[item.source].label;
+/** 英文界面的条目在来源后面加个 EN，避免老师点进去才发现 */
+const sourceLabel = (item: SchoolLabItem) =>
+  item.lang === 'en' ? `${SCHOOL_SOURCES[item.source].label} · EN` : SCHOOL_SOURCES[item.source].label;
 
 const scopeLabel = (item: SchoolLabItem) =>
   item.scope === 'extend' ? '拓展' : item.book === '拓展' ? '拓展' : '教材内';
@@ -113,15 +118,19 @@ export function SchoolTrackView({ exhibitTitleById, onOpenExhibit, initialLabId 
     let extend = 0;
     let zmg = 0;
     let phet = 0;
+    let duffy = 0;
+    let en = 0;
     const books = new Map<SchoolBook, number>();
     for (const item of SCHOOL_LAB) {
       if (item.scope === 'extend') extend += 1;
       else core += 1;
       if (item.source === 'zmg') zmg += 1;
-      else phet += 1;
+      else if (item.source === 'phet') phet += 1;
+      else duffy += 1;
+      if (item.lang === 'en') en += 1;
       books.set(item.book, (books.get(item.book) ?? 0) + 1);
     }
-    return { core, extend, zmg, phet, books };
+    return { core, extend, zmg, phet, duffy, en, books };
   }, []);
 
   const filtered = useMemo(() => {
@@ -237,7 +246,8 @@ export function SchoolTrackView({ exhibitTitleById, onOpenExhibit, initialLabId 
             {SCHOOL_LAB.length} 个可交互仿真，每一项都标好了<strong style={{ color: 'var(--ink)' }}>册别与章节</strong>
             ——「教材内」指的是该项在人教版初中 / 高中教材里有明确对应的一节，「拓展」指的是超出课标、只作科普延伸的部分（黑洞、恒星演化）。 每个实验旁边都挂着博物馆里对应的那件真仪器：先用滑杆把公式玩坏，再去看人类怎么用真铁真玻璃把它做出来。
             站内 {counts.zmg} 项来自「ZMG Lab · 虚拟仿真实验室」的开源教学仿真集（南阳一中 张铭戈，公众号「戈悟志理琢瑷成器」），原样内嵌、未改一行源码；{counts.phet} 项来自科罗拉多大学 PhET
-            互动仿真（CC BY 4.0），以官方中文页面内嵌。
+            互动仿真（CC BY 4.0），以官方中文页面内嵌；{counts.duffy} 项来自波士顿大学物理系 Andrew Duffy 的 HTML5
+            仿真，<strong style={{ color: 'var(--ink)' }}>界面为英文</strong>，用来补 PhET 中文缺页的压强与浮力。
           </p>
         </div>
       </div>
@@ -257,6 +267,9 @@ export function SchoolTrackView({ exhibitTitleById, onOpenExhibit, initialLabId 
         </span>
         <span>
           <b>{counts.phet}</b>PhET
+        </span>
+        <span>
+          <b>{counts.duffy}</b>Duffy（EN）
         </span>
         <span>
           <b>{counts.books.size}</b>册教材
@@ -303,6 +316,11 @@ export function SchoolTrackView({ exhibitTitleById, onOpenExhibit, initialLabId 
               <span className={`school-scope-badge ${active.scope === 'extend' ? 'extend' : ''}`}>
                 {active.scope === 'extend' ? '拓展 · 超出课标' : '教材内'}
               </span>
+              {active.lang === 'en' && (
+                <span className="school-scope-badge extend" title="界面为英文">
+                  EN
+                </span>
+              )}
               <strong style={{ fontFamily: 'var(--font-serif)', fontSize: 17 }}>{active.title}</strong>
               <span className="mono" style={{ fontSize: 11, color: 'var(--ink-muted)' }}>
                 {active.book} · {active.chapter}
@@ -374,8 +392,8 @@ export function SchoolTrackView({ exhibitTitleById, onOpenExhibit, initialLabId 
               ))}
             </div>
             <div className="mono" style={{ fontSize: 10.5, color: 'var(--ink-muted)' }}>
-              {SCHOOL_SOURCES[active.source].hint}
-              {active.source === 'phet' ? ' · 首次加载需联网；若上方长时间空白，请点右上角「新窗口打开」' : ''}
+              {SCHOOL_SOURCES[active.source].hint} · 许可：{SCHOOL_SOURCES[active.source].license}
+              {active.source !== 'zmg' ? ' · 首次加载需联网；若上方长时间空白，请点右上角「新窗口打开」' : ''}
             </div>
           </div>
         </section>
@@ -391,7 +409,9 @@ export function SchoolTrackView({ exhibitTitleById, onOpenExhibit, initialLabId 
             style={{ padding: '5px 12px', fontSize: 12.5 }}
             onClick={() => setSource(key)}
           >
-            {key === 'ALL' ? `全部（${SCHOOL_LAB.length}）` : `${SCHOOL_SOURCES[key].label}（${key === 'zmg' ? counts.zmg : counts.phet}）`}
+            {key === 'ALL'
+              ? `全部（${SCHOOL_LAB.length}）`
+              : `${SCHOOL_SOURCES[key].label}（${counts[key]}）`}
           </button>
         ))}
       </div>
