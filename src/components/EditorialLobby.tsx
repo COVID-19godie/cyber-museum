@@ -13,6 +13,7 @@ import {
   getPersonalizedFeed,
 } from '../lib/recommender';
 import { SCHOOL_LAB } from '../data/schoolLab';
+import { RETRO_AUDIO_EXHIBITS } from '../data/retroAudioExhibits';
 
 const SCHOOL_TOTAL = SCHOOL_LAB.length;
 const SCHOOL_CORE = SCHOOL_LAB.filter((item) => item.scope === 'core').length;
@@ -52,10 +53,14 @@ export function EditorialLobby({
 
   const onThisDay = useMemo(() => getOnThisDay(archives), [archives]);
 
-  const personalizedFeed = useMemo(
-    () => getPersonalizedFeed(archives, curations, 6),
-    [archives, curations]
-  );
+  const personalizedFeed = useMemo(() => {
+    const pinned = RETRO_AUDIO_EXHIBITS.map((archive) => ({
+      archive,
+      reason: '3D 拟物声学精选',
+    }));
+    const recommended = getPersonalizedFeed(archives, curations, 1);
+    return [...pinned, ...recommended];
+  }, [archives, curations]);
 
   const dailyMuseum = dailyPick?.museumId
     ? museumsById.get(dailyPick.museumId)

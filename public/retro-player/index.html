@@ -1,0 +1,1893 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#ea580c" />
+  <title>RetroPlayer 3D · 复古音频硬件博物馆</title>
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: transparent; }
+    canvas { display: block; width: 100%; height: 100%; }
+    #crateHud {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      display: none;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(14, 15, 20, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(12px);
+      color: #f3f4f6;
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 12px;
+      z-index: 20;
+      user-select: none;
+    }
+    #crateHud button {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #fff;
+      border-radius: 999px;
+      padding: 4px 10px;
+      cursor: pointer;
+      font-size: 11px;
+      font-weight: 600;
+    }
+    #crateHud button:hover { background: rgba(255, 255, 255, 0.22); }
+    #crateHud button.primary { background: rgba(234, 88, 12, 0.75); border-color: rgba(251, 146, 60, 0.6); }
+    #crateHud .label { max-width: 170px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; opacity: 0.9; }
+
+    #ipodMenuHud, #radioTunerHud {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      width: 310px;
+      display: none;
+      flex-direction: column;
+      border-radius: 14px;
+      overflow: hidden;
+      background: rgba(18, 19, 24, 0.86);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(14px);
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      z-index: 22;
+      user-select: none;
+    }
+    .ipod-hdr {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 6px 12px;
+      background: linear-gradient(#e4e6eb, #c2c6cf);
+      color: #1c1e24; font-size: 11px; font-weight: 700;
+    }
+    .ipod-list { background: #e9edf0; color: #1a1c20; }
+    .ipod-row {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 6px 12px; font-size: 11px; cursor: pointer;
+    }
+    .ipod-row.focused {
+      background: linear-gradient(#3b3f4a, #1d2026);
+      color: #ffffff; font-weight: 600;
+    }
+    .ipod-row .sub { opacity: 0.62; font-size: 10px; max-width: 110px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .ipod-foot { padding: 5px 10px; font-size: 10px; color: rgba(255,255,255,0.62); display: flex; justify-content: space-between; }
+
+    .radio-scale {
+      position: relative; height: 48px; margin: 10px 12px 6px;
+      border-radius: 8px;
+      background: linear-gradient(#271a0e, #140d06);
+      border: 1px solid rgba(251, 146, 60, 0.35);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 12px; color: rgba(251, 146, 60, 0.8);
+      font-family: ui-monospace, SFMono-Regular, monospace; font-size: 10px;
+    }
+    .radio-needle {
+      position: absolute; top: 4px; bottom: 4px; width: 3px;
+      background: #ff542e; border-radius: 2px;
+      box-shadow: 0 0 8px rgba(255, 100, 46, 0.85);
+      transition: left 0.22s ease-out;
+    }
+    .radio-info {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 6px 12px 10px; color: #f3f4f6; font-size: 11px;
+    }
+    .radio-freq {
+      color: #fb923c; font-weight: 700; font-family: ui-monospace, monospace;
+      background: rgba(251, 146, 60, 0.14); padding: 3px 7px; border-radius: 6px;
+    }
+    .radio-tune-btn {
+      background: rgba(234, 88, 12, 0.78); color: #fff; border: none;
+      border-radius: 999px; padding: 4px 10px; font-size: 10px; font-weight: 600; cursor: pointer;
+    }
+    #retroPreloader {
+      position: fixed; inset: 0; z-index: 999;
+      background: radial-gradient(circle at 50% 45%, #1d1f28 0%, #0b0c10 78%);
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
+      color: #f3f4f6; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+      transition: opacity 0.45s ease, visibility 0.45s ease;
+    }
+    #retroPreloader.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+    .preloader-disc {
+      width: 68px; height: 68px; border-radius: 50%;
+      background: radial-gradient(circle, #ea580c 0 18%, #141518 20% 46%, #24262e 48%, #111215 100%);
+      border: 2px solid rgba(255,255,255,0.16);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.6);
+      animation: preloaderSpin 1.6s linear infinite;
+    }
+    @keyframes preloaderSpin { to { transform: rotate(360deg); } }
+    .preloader-text { font-size: 12px; color: #d1d5db; letter-spacing: 0.6px; }
+  </style>
+</head>
+<body>
+  <div id="retroPreloader">
+    <div class="preloader-disc"></div>
+    <div class="preloader-text" id="preloaderText">正在预加载 3D 复古硬件与黑胶纹理…</div>
+  </div>
+  <div id="crateHud">
+    <button id="cratePrevBtn">◀</button>
+    <span class="label" id="crateLabel">歌曲盒 (10)</span>
+    <button id="crateNextBtn">▶</button>
+    <button id="crateLoadBtn" class="primary">左滑/点击装入</button>
+  </div>
+  <div id="ipodMenuHud">
+    <div class="ipod-hdr"><span>iPod · Songs</span><span>🔋 100%</span></div>
+    <div class="ipod-list" id="ipodList"></div>
+    <div class="ipod-foot"><span>双指左右切项 · 上滑装填</span><span id="ipodCount"></span></div>
+  </div>
+  <div id="radioTunerHud">
+    <div class="radio-scale" id="radioScale">
+      <span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span>
+      <div class="radio-needle" id="radioNeedle"></div>
+    </div>
+    <div class="radio-info">
+      <span class="radio-freq" id="radioFreq">FM 96.5</span>
+      <span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;" id="radioStationTitle"></span>
+      <button class="radio-tune-btn" id="radioTuneBtn">收听</button>
+    </div>
+  </div>
+  <script>
+    window.emitRetroAction = function(payload) {
+      if (window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.retroPlayer) {
+        window.webkit.messageHandlers.retroPlayer.postMessage(payload);
+      }
+      if (window.retroH5Bridge && typeof window.retroH5Bridge.handleAction === 'function') {
+        window.retroH5Bridge.handleAction(payload);
+      }
+    };
+    window.addEventListener('error', (e) => {
+      window.emitRetroAction({ action: 'jsError', message: String(e.message || e.error) });
+    });
+    window.addEventListener('unhandledrejection', (e) => {
+      window.emitRetroAction({ action: 'jsError', message: String(e.reason) });
+    });
+  </script>
+  <script type="module">
+    import * as THREE from './three.module.min.js';
+    import { OrbitControls } from './OrbitControls.js';
+    import { RoundedBoxGeometry } from './RoundedBoxGeometry.js';
+    import { GLTFLoader } from './GLTFLoader.js';
+    import { Walkman } from './walkman.js';
+    import { createCassette3D } from './cassette3d.js';
+    import { DotDisplay } from './display.js';
+    import { StudioCDPlayer } from './cdplayer3d.js';
+    import { createCDDisc3D } from './cdjewel3d.js';
+    import { tween, tweenAsync, Ease, updateTweens } from './tween.js';
+    import { buildTurntable } from './vinyl_parts.js';
+    import { drawLabel, labelTexture } from './vinyl_textures.js';
+    import { MediaCrate3D } from './crate3d.js';
+
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(36, window.innerWidth / window.innerHeight, 0.1, 200);
+    camera.position.set(0, 2.4, 5.2);
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.shadowMap.enabled = true;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.32;
+    document.body.appendChild(renderer.domElement);
+
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.enablePan = false;
+    controls.minDistance = 1.4;
+    controls.maxDistance = 60.0;
+    controls.maxPolarAngle = Math.PI * 0.58;
+
+    scene.add(new THREE.AmbientLight(0xffffff, 1.05));
+    const keyLight = new THREE.DirectionalLight(0xfff5e8, 3.0);
+    keyLight.position.set(10, 16, 12);
+    keyLight.castShadow = true;
+    scene.add(keyLight);
+    const rimLight = new THREE.DirectionalLight(0x88baff, 1.6);
+    rimLight.position.set(-10, 8, -8);
+    scene.add(rimLight);
+    const fillLight = new THREE.PointLight(0xffcf99, 1.45, 50);
+    fillLight.position.set(0, 4, 12);
+    scene.add(fillLight);
+
+    const stageGroup = new THREE.Group();
+    scene.add(stageGroup);
+
+    const mediaCrate = new MediaCrate3D();
+    scene.add(mediaCrate.group);
+    let isHoveringCrate = false;
+    let isAnimatingLoad = false;
+
+    const crateHud = document.getElementById('crateHud');
+    const crateLabel = document.getElementById('crateLabel');
+    const ipodMenuHud = document.getElementById('ipodMenuHud');
+    const ipodListEl = document.getElementById('ipodList');
+    const ipodCountEl = document.getElementById('ipodCount');
+    const radioTunerHud = document.getElementById('radioTunerHud');
+    const radioNeedleEl = document.getElementById('radioNeedle');
+    const radioFreqEl = document.getElementById('radioFreq');
+    const radioStationTitleEl = document.getElementById('radioStationTitle');
+    let isHoveringHud = false;
+
+    [ipodMenuHud, radioTunerHud, crateHud].forEach(el => {
+      el.addEventListener('pointerenter', () => { isHoveringHud = true; controls.enableZoom = false; });
+      el.addEventListener('pointerleave', () => { isHoveringHud = false; controls.enableZoom = !isHoveringCrate; });
+    });
+
+    function updateCrateHud() {
+      const tracks = state.rackTracks || [];
+      const show = Boolean(state.showRack && tracks.length > 0);
+      const isIPod = state.mode === 'ipod';
+      const isRadio = state.mode === 'radio';
+
+      crateHud.style.display = (show && !isIPod && !isRadio) ? 'flex' : 'none';
+      ipodMenuHud.style.display = (show && isIPod) ? 'flex' : 'none';
+      radioTunerHud.style.display = (show && isRadio) ? 'flex' : 'none';
+      if (!show) return;
+
+      const idx = Math.round(Math.max(0, Math.min(tracks.length - 1, mediaCrate.targetIndex)));
+      const focused = mediaCrate.getFocusedTrack();
+
+      if (isIPod) {
+        const start = Math.max(0, Math.min(Math.max(0, tracks.length - 5), idx - 2));
+        const end = Math.min(tracks.length, start + 5);
+        ipodListEl.innerHTML = '';
+        for (let i = start; i < end; i++) {
+          const t = tracks[i];
+          const row = document.createElement('div');
+          row.className = 'ipod-row' + (i === idx ? ' focused' : '');
+          const isCur = t.title === state.title && t.artist === state.artist;
+          row.innerHTML = `<span>${isCur ? '▶ ' : ''}${t.title}</span><span class="sub">${t.artist}</span>`;
+          row.onclick = (e) => {
+            e.stopPropagation();
+            if (i === idx) selectFocusedCrateTrack();
+            else { mediaCrate.focusIndex(i); updateCrateHud(); }
+          };
+          ipodListEl.appendChild(row);
+        }
+        ipodCountEl.textContent = `${idx + 1}/${tracks.length}`;
+      } else if (isRadio) {
+        const ratio = tracks.length > 1 ? idx / (tracks.length - 1) : 0.5;
+        const freq = 88.5 + ratio * 19.2;
+        radioNeedleEl.style.left = `calc(${(ratio * 100).toFixed(1)}% - 1.5px)`;
+        radioFreqEl.textContent = `FM ${freq.toFixed(1)}`;
+        radioStationTitleEl.textContent = focused ? `${focused.title} · ${focused.artist}` : '';
+      } else {
+        crateLabel.textContent = focused ? `${idx + 1}/${tracks.length} · ${focused.title}` : '歌曲盒';
+      }
+    }
+
+    const gltfLoader = new GLTFLoader();
+    const textureLoader = new THREE.TextureLoader();
+    let state = { mode: 'vinyl', isPlaying: false, title: 'RetroPlayer', artist: '', artwork: '', showRack: true, rackTracks: [] };
+    let currentArtworkImg = null;
+    let currentArtworkTex = null;
+    let prevLoadedArtworkTex = null;
+
+    // Mode-specific handles & cached heavy assets
+    let turntable = null;
+    let cachedTurntable = null;
+    let vinylAngularVel = 0.0;
+    // 黑胶尺寸自适应：基准 scale 固定，视口自适应系数 × 用户微调系数
+    const VINYL_BASE_SCALE = 0.68;
+    let vinylSizeMultiplier = 1.0;   // 用户可调（0.6 ~ 1.8）
+    let vinylAutoScale = true;       // 是否随视口自动调节
+    let walkmanInstance = null;
+    let cachedWalkman = null;
+    let dotDisplay = null;
+    let walkmanProgress = 0.25;
+    let cdPlayer = null;
+    let cachedCDPlayer = null;
+    let boomboxRoot = null;
+    let cachedBoombox = null;
+    let boomboxBaseScale = 1.0;
+    let ipodScreenCanvas = null;
+    let ipodScreenTex = null;
+    let ipodWheelMesh = null;
+    let ipodCenterMesh = null;
+
+    /**
+     * 黑胶视口自适应系数：窄屏（手机竖屏）收一点、宽屏放一点，保证唱片始终占画面合适比例。
+     * 返回的是相对基准的比例，最终 scale = VINYL_BASE_SCALE × auto × userMultiplier。
+     */
+    function vinylViewportFactor() {
+      const w = Math.max(1, window.innerWidth);
+      const h = Math.max(1, window.innerHeight);
+      const aspect = w / h;
+      // 竖屏/窄屏：唱片是宽扁造型，按宽度受限，适当缩小避免两侧溢出
+      if (aspect < 0.72) return 0.78;
+      if (aspect < 0.95) return 0.88;
+      if (aspect < 1.25) return 0.96;
+      // 常规横屏保持基准
+      if (aspect <= 1.9) return 1.0;
+      // 超宽屏：画面高度富余，略微放大
+      return Math.min(1.18, 1.0 + (aspect - 1.9) * 0.12);
+    }
+
+    function currentVinylScale() {
+      const auto = vinylAutoScale ? vinylViewportFactor() : 1.0;
+      return VINYL_BASE_SCALE * auto * vinylSizeMultiplier;
+    }
+
+    /** 把当前计算出的尺寸应用到唱机根节点 */
+    function applyVinylScale() {
+      if (!turntable || !turntable.root) return;
+      turntable.root.scale.setScalar(currentVinylScale());
+    }
+
+    /**
+     * 黑胶模式专用相机适配。
+     * fitCameraToObject 依据物体包围盒算距离；若直接用放大后的 scale，相机会同步后退，
+     * 视觉大小不变。因此先临时归一化到基准尺寸算相机，再恢复实际 scale。
+     */
+    function fitVinylCamera() {
+      if (!turntable || !turntable.root) return;
+      const actual = turntable.root.scale.x;
+      turntable.root.scale.setScalar(VINYL_BASE_SCALE);
+      stageGroup.updateMatrixWorld(true);
+      fitCameraToObject(stageGroup, 0.58, 1.56);
+      turntable.root.scale.setScalar(actual);
+      stageGroup.updateMatrixWorld(true);
+    }
+
+    /** 设置黑胶尺寸（0.6~1.8），供 UI 滑块实时调用 */
+    function setVinylSize(multiplier, auto = vinylAutoScale) {
+      vinylSizeMultiplier = Math.max(0.6, Math.min(1.8, Number(multiplier) || 1.0));
+      vinylAutoScale = Boolean(auto);
+      if (state.mode !== 'vinyl') return;
+      applyVinylScale();
+      positionCrateForeground();
+      fitVinylCamera();
+    }
+
+    function positionCrateForeground() {
+      const box = new THREE.Box3().setFromObject(stageGroup);
+      if (box.isEmpty()) return;
+      const size = box.getSize(new THREE.Vector3());
+      const center = box.getCenter(new THREE.Vector3());
+      const maxDim = Math.max(size.x, size.y, size.z);
+      const crateScale = Math.max(0.44, maxDim * 0.40);
+      mediaCrate.group.scale.setScalar(crateScale);
+      mediaCrate.group.position.set(
+        box.max.x + size.x * 0.18 + crateScale * 0.95,
+        box.min.y,
+        center.z + size.z * 0.08
+      );
+      mediaCrate.group.rotation.set(0.04, -0.18, 0);
+    }
+
+    function fitCameraToObject(object, elevationAngle = 0.55, padding = 1.48) {
+      const box = new THREE.Box3().setFromObject(object);
+      if (box.isEmpty()) return;
+
+      const hasSideCrate = Boolean(mediaCrate.group.visible && state.mode !== 'ipod' && state.mode !== 'radio');
+      if (hasSideCrate) {
+        positionCrateForeground();
+        const crateBox = new THREE.Box3().setFromObject(mediaCrate.group);
+        if (!crateBox.isEmpty()) {
+          box.union(crateBox);
+        }
+      }
+
+      const size = box.getSize(new THREE.Vector3());
+      const center = box.getCenter(new THREE.Vector3());
+      const fovRad = camera.fov * (Math.PI / 180);
+      const aspect = Math.max(0.5, window.innerWidth / Math.max(1, window.innerHeight));
+      const distV = (size.y / 2) / Math.tan(fovRad / 2);
+      const distH = (size.x / 2) / (Math.tan(fovRad / 2) * aspect);
+
+      const finalPad = hasSideCrate ? padding * 1.16 : padding;
+      const finalAngle = hasSideCrate ? Math.max(elevationAngle, 0.44) : elevationAngle;
+      const dist = Math.max(distV, distH) * finalPad;
+
+      const targetPos = center.clone();
+
+      controls.target.copy(targetPos);
+      camera.position.set(
+        targetPos.x,
+        targetPos.y + dist * Math.sin(finalAngle),
+        targetPos.z + dist * Math.cos(finalAngle)
+      );
+      camera.lookAt(targetPos);
+      controls.update();
+    }
+
+    function createIPodWheelTexture() {
+      const c = document.createElement('canvas');
+      c.width = 512; c.height = 512;
+      const ctx = c.getContext('2d');
+      ctx.fillStyle = '#e2e4e9';
+      ctx.fillRect(0, 0, 512, 512);
+      ctx.strokeStyle = '#c4c7ce';
+      ctx.lineWidth = 6;
+      ctx.beginPath();
+      ctx.arc(256, 256, 248, 0, Math.PI * 2);
+      ctx.stroke();
+
+      ctx.fillStyle = '#555b66';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.font = 'bold 34px sans-serif';
+      ctx.fillText('MENU', 256, 62);
+      ctx.font = 'bold 36px sans-serif';
+      ctx.fillText('▶❚❚', 256, 450);
+      ctx.fillText('◀◀', 64, 256);
+      ctx.fillText('▶▶', 448, 256);
+
+      const tex = new THREE.CanvasTexture(c);
+      tex.colorSpace = THREE.SRGBColorSpace;
+      return tex;
+    }
+
+    function drawIPodScreen() {
+      if (!ipodScreenCanvas || !ipodScreenTex) return;
+      const ctx = ipodScreenCanvas.getContext('2d');
+      const w = 480, h = 360;
+      ctx.fillStyle = '#eaf2f8';
+      ctx.fillRect(0, 0, w, h);
+      ctx.fillStyle = '#cbd9e6';
+      ctx.fillRect(0, 0, w, 46);
+      ctx.fillStyle = '#111';
+      ctx.font = 'bold 20px sans-serif';
+      ctx.fillText(state.isPlaying ? '▶ Now Playing' : '❚❚ Paused', 16, 30);
+
+      if (currentArtworkImg) {
+        ctx.drawImage(currentArtworkImg, 24, 72, 170, 170);
+      } else {
+        ctx.fillStyle = '#bcc8d4';
+        ctx.fillRect(24, 72, 170, 170);
+      }
+      ctx.fillStyle = '#111';
+      ctx.font = 'bold 24px sans-serif';
+      ctx.fillText((state.title || 'RetroPlayer').slice(0, 18), 212, 128);
+      ctx.fillStyle = '#4a5568';
+      ctx.font = '18px sans-serif';
+      ctx.fillText((state.artist || 'Apple iPod').slice(0, 22), 212, 166);
+
+      ctx.fillStyle = '#cbd5e0';
+      ctx.fillRect(24, 300, w - 48, 14);
+      ctx.fillStyle = '#2b6cb0';
+      ctx.fillRect(24, 300, (w - 48) * (state.isPlaying ? 0.48 : 0.16), 14);
+      ipodScreenTex.needsUpdate = true;
+    }
+
+    function updateVinylArtwork() {
+      if (!turntable) return;
+      if (turntable.label && typeof turntable.label.update === 'function') {
+        turntable.label.update({
+          title: state.title || 'VINYL',
+          subtitle: state.artist || 'Technics SL-1200',
+          side: 'A',
+          image: currentArtworkImg
+        });
+      }
+    }
+
+    function buildDevice(mode) {
+      while (stageGroup.children.length > 0) stageGroup.remove(stageGroup.children[0]);
+      turntable = null;
+      walkmanInstance = null;
+      cdPlayer = null;
+      boomboxRoot = null;
+
+      if (mode === 'vinyl') {
+        if (!cachedTurntable) {
+          cachedTurntable = buildTurntable({ stationName: state.title || 'VINYL' });
+        }
+        turntable = cachedTurntable;
+        applyVinylScale();
+        stageGroup.add(turntable.root);
+        updateVinylArtwork();
+        fitVinylCamera();
+      } else if (mode === 'cassette') {
+        if (!dotDisplay) dotDisplay = new DotDisplay();
+        if (!cachedWalkman) {
+          cachedWalkman = new Walkman(dotDisplay.texture);
+          cachedWalkman.group.scale.setScalar(0.56);
+        }
+        walkmanInstance = cachedWalkman;
+        walkmanInstance.setArtworkImage(currentArtworkImg, state.title || 'WALKMAN 26', state.artist || '');
+        if (state.title && state.title !== 'RetroPlayer' && state.title !== 'Apple Music 实时流') {
+          walkmanInstance.tapeIn = true;
+          walkmanInstance.door.rotation.x = 0;
+          walkmanInstance.cassette.position.copy(walkmanInstance.cassetteInPos);
+          walkmanInstance.cassette.rotation.x = 0;
+          walkmanInstance.cassette.visible = true;
+        }
+        stageGroup.add(walkmanInstance.group);
+        fitCameraToObject(stageGroup, 0.14, 1.55);
+      } else if (mode === 'cd') {
+        if (!cachedCDPlayer) {
+          cachedCDPlayer = new StudioCDPlayer();
+        }
+        cdPlayer = cachedCDPlayer;
+        if (currentArtworkTex) cdPlayer.setArtworkTexture(currentArtworkTex);
+        stageGroup.add(cdPlayer.group);
+        fitCameraToObject(stageGroup, 0.52, 1.48);
+      } else if (mode === 'ipod') {
+        const ipodStandGroup = new THREE.Group();
+        const ipodBodyGroup = new THREE.Group();
+
+        const chassis = new THREE.Mesh(
+          new RoundedBoxGeometry(1.22, 0.18, 2.06, 5, 0.08),
+          new THREE.MeshStandardMaterial({ color: 0xededf2, metalness: 0.52, roughness: 0.18 })
+        );
+        chassis.castShadow = true;
+        chassis.receiveShadow = true;
+        ipodBodyGroup.add(chassis);
+
+        const bezel = new THREE.Mesh(
+          new RoundedBoxGeometry(0.94, 0.02, 0.78, 2, 0.02),
+          new THREE.MeshStandardMaterial({ color: 0x111216, roughness: 0.15 })
+        );
+        bezel.position.set(0, 0.088, -0.42);
+        ipodBodyGroup.add(bezel);
+
+        ipodScreenCanvas = document.createElement('canvas');
+        ipodScreenCanvas.width = 480; ipodScreenCanvas.height = 360;
+        ipodScreenTex = new THREE.CanvasTexture(ipodScreenCanvas);
+        ipodScreenTex.colorSpace = THREE.SRGBColorSpace;
+        if (turntable && !turntable._swapping) {
+        const hasSong = Boolean(state.title && state.title !== 'RetroPlayer' && state.title !== 'RetroPlayer H5');
+        if (turntable.record) turntable.record.visible = hasSong;
+      }
+      drawIPodScreen();
+
+        const screen = new THREE.Mesh(
+          new THREE.PlaneGeometry(0.86, 0.70),
+          new THREE.MeshBasicMaterial({ map: ipodScreenTex })
+        );
+        screen.rotation.x = -Math.PI / 2;
+        screen.position.set(0, 0.10, -0.42);
+        ipodBodyGroup.add(screen);
+
+        const wheelTex = createIPodWheelTexture();
+        ipodWheelMesh = new THREE.Mesh(
+          new THREE.CircleGeometry(0.43, 64),
+          new THREE.MeshStandardMaterial({ map: wheelTex, roughness: 0.35 })
+        );
+        ipodWheelMesh.rotation.x = -Math.PI / 2;
+        ipodWheelMesh.position.set(0, 0.102, 0.44);
+        ipodBodyGroup.add(ipodWheelMesh);
+
+        ipodCenterMesh = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.15, 0.15, 0.016, 48),
+          new THREE.MeshStandardMaterial({ color: 0xf6f7fa, roughness: 0.20 })
+        );
+        ipodCenterMesh.position.set(0, 0.104, 0.44);
+        ipodBodyGroup.add(ipodCenterMesh);
+
+        // Stand iPod upright (~73 deg reclined toward user) inside a brushed aluminum Dock
+        ipodBodyGroup.rotation.x = Math.PI / 2 - 0.30;
+        ipodBodyGroup.position.set(0, 1.12, 0.02);
+        ipodStandGroup.add(ipodBodyGroup);
+
+        const dockBaseMat = new THREE.MeshStandardMaterial({ color: 0xd8dce3, metalness: 0.65, roughness: 0.24 });
+        const dockBase = new THREE.Mesh(new RoundedBoxGeometry(1.56, 0.22, 1.12, 4, 0.06), dockBaseMat);
+        dockBase.position.set(0, 0.11, 0.05);
+        dockBase.castShadow = true;
+        dockBase.receiveShadow = true;
+        ipodStandGroup.add(dockBase);
+
+        const dockBackSupport = new THREE.Mesh(
+          new RoundedBoxGeometry(0.92, 0.52, 0.16, 3, 0.04),
+          new THREE.MeshStandardMaterial({ color: 0xc2c8d2, metalness: 0.55, roughness: 0.28 })
+        );
+        dockBackSupport.position.set(0, 0.38, -0.22);
+        dockBackSupport.rotation.x = -0.28;
+        ipodStandGroup.add(dockBackSupport);
+
+        const dockSlot = new THREE.Mesh(
+          new RoundedBoxGeometry(1.26, 0.05, 0.24, 2, 0.015),
+          new THREE.MeshStandardMaterial({ color: 0x1b1d22, roughness: 0.5 })
+        );
+        dockSlot.position.set(0, 0.225, 0.08);
+        ipodStandGroup.add(dockSlot);
+
+        stageGroup.add(ipodStandGroup);
+        fitCameraToObject(stageGroup, 0.24, 1.52);
+      } else if (mode === 'radio') {
+        if (cachedBoombox) {
+          boomboxRoot = cachedBoombox;
+          boomboxBaseScale = 80;
+          stageGroup.add(boomboxRoot);
+          fitCameraToObject(stageGroup, 0.18, 1.48);
+        } else {
+          gltfLoader.load('./BoomBox.glb', (gltf) => {
+            cachedBoombox = gltf.scene;
+            cachedBoombox.scale.setScalar(80);
+            cachedBoombox.rotation.y = Math.PI;
+            if (state.mode !== 'radio') return;
+            boomboxRoot = cachedBoombox;
+            boomboxBaseScale = 80;
+            stageGroup.add(boomboxRoot);
+            fitCameraToObject(stageGroup, 0.18, 1.48);
+            positionCrateForeground();
+          });
+        }
+      }
+      positionCrateForeground();
+      if (state.mode === 'vinyl' && turntable) fitVinylCamera();
+      else fitCameraToObject(
+        stageGroup,
+        state.mode === 'cassette' ? 0.14 : state.mode === 'ipod' ? 0.24 : state.mode === 'radio' ? 0.18 : 0.56,
+        state.mode === 'ipod' ? 1.52 : state.mode === 'cassette' ? 1.55 : 1.48
+      );
+      updateCrateHud();
+    }
+
+    function waitMs(ms) {
+      return new Promise((resolve) => setTimeout(resolve, ms));
+    }
+
+    async function flyDiscBetween(fromPos, fromQuat, fromScale, toPos, toQuat, toScale, tex, dur = 0.98) {
+      const flying = createCDDisc3D(0.90, tex || null);
+      scene.add(flying.group);
+      const qCur = new THREE.Quaternion();
+      const pCur = new THREE.Vector3();
+      // High clearance above open CD lid and player chassis (+Y and +Z front)
+      const peakY = Math.max(fromPos.y, toPos.y) + 2.45;
+      const frontZ = Math.max(fromPos.z, toPos.z) + 1.65;
+      const c1 = new THREE.Vector3(fromPos.x, peakY, frontZ);
+      const c2 = new THREE.Vector3(toPos.x, peakY, frontZ);
+      const curve = new THREE.CubicBezierCurve3(fromPos.clone(), c1, c2, toPos.clone());
+      await tweenAsync({
+        from: 0,
+        to: 1,
+        dur,
+        ease: Ease.inOutCubic,
+        onUpdate: (k) => {
+          curve.getPoint(k, pCur);
+          qCur.slerpQuaternions(fromQuat, toQuat, k);
+          const s = fromScale + (toScale - fromScale) * k;
+          flying.group.position.copy(pCur);
+          flying.group.quaternion.copy(qCur);
+          flying.group.scale.setScalar(s);
+          flying.updateShader();
+        }
+      });
+      scene.remove(flying.group);
+    }
+
+    async function performCDCaseSwap(prevTitle, prevArtist, prevTex, nextTitle, nextArtist, nextTex) {
+      const activeCD = cdPlayer;
+      if (!activeCD || activeCD.busy) return;
+      const oldItem = prevTitle ? mediaCrate.findItemByMeta(prevTitle, prevArtist) : null;
+      const newItem = mediaCrate.findItemByMeta(nextTitle, nextArtist);
+
+      if (!newItem || !newItem.jewelApi || !mediaCrate.group.visible) {
+        await activeCD.swapDisc(() => {
+          if (nextTex) activeCD.setArtworkTexture(nextTex);
+        });
+        return;
+      }
+
+      activeCD.busy = true;
+      try {
+        const spindlePos = new THREE.Vector3();
+        const spindleQuat = new THREE.Quaternion();
+        const casePos = new THREE.Vector3();
+        const caseQuat = new THREE.Quaternion();
+
+        const playerWorldScale = new THREE.Vector3();
+        activeCD.discGroup.getWorldScale(playerWorldScale);
+        const crateWorldScale = new THREE.Vector3();
+        mediaCrate.group.getWorldScale(crateWorldScale);
+        const caseDiscWorldScale = (0.45 * crateWorldScale.x) / 0.90;
+
+        // 1. Return old disc to its original jewel case
+        if (oldItem && oldItem.jewelApi && oldItem !== newItem) {
+          await Promise.all([
+            activeCD.openLid(),
+            mediaCrate.pullOutCase(oldItem)
+          ]);
+          await waitMs(110);
+          activeCD.getSpindleWorldTransform(spindlePos, spindleQuat);
+          oldItem.jewelApi.getDiscWorldTransform(casePos, caseQuat);
+          activeCD.setDiscVisible(false);
+          await flyDiscBetween(spindlePos, spindleQuat, playerWorldScale.x, casePos, caseQuat, caseDiscWorldScale * 1.18, prevTex, 0.95);
+          oldItem.jewelApi.setDiscPresent(true);
+          mediaCrate.loadedCDTrackId = null;
+          await waitMs(90);
+          await mediaCrate.returnCase(oldItem);
+          await waitMs(130);
+        }
+
+        // 2. Pull out new jewel case, open it, and fly new disc into CD player
+        await Promise.all([
+          activeCD.openLid(),
+          mediaCrate.pullOutCase(newItem)
+        ]);
+        await waitMs(110);
+        newItem.jewelApi.getDiscWorldTransform(casePos, caseQuat);
+        activeCD.getSpindleWorldTransform(spindlePos, spindleQuat);
+        newItem.jewelApi.setDiscPresent(false);
+        mediaCrate.loadedCDTrackId = newItem.id;
+        await flyDiscBetween(casePos, caseQuat, caseDiscWorldScale * 1.18, spindlePos, spindleQuat, playerWorldScale.x, nextTex, 1.08);
+        if (nextTex) activeCD.setArtworkTexture(nextTex);
+        activeCD.setDiscVisible(true);
+        await waitMs(100);
+
+        await Promise.all([
+          activeCD.closeLid(),
+          mediaCrate.returnCase(newItem)
+        ]);
+      } finally {
+        activeCD.busy = false;
+      }
+    }
+
+    function loadImageWithTimeout(url, timeoutMs = 4500) {
+      if (!url) return Promise.resolve(null);
+      return Promise.race([
+        new Promise((resolve) => {
+          const img = new Image();
+          img.crossOrigin = 'anonymous';
+          img.onload = () => resolve(img);
+          img.onerror = () => resolve(null);
+          img.src = url;
+        }),
+        new Promise((resolve) => setTimeout(() => resolve(null), timeoutMs))
+      ]);
+    }
+
+    // Shared reusable geometries to prevent GC stutters during vinyl swaps
+    const SHARED_SLEEVE_GEO = new RoundedBoxGeometry(2.15, 2.15, 0.06, 2, 0.015);
+    const SHARED_SLEEVE_SIDE_MAT = new THREE.MeshStandardMaterial({ color: 0x1e1b18, roughness: 0.7 });
+    const SHARED_VINYL_DISC_GEO = new THREE.CylinderGeometry(1.0, 1.0, 0.03, 64);
+    const SHARED_VINYL_DISC_MAT = new THREE.MeshPhysicalMaterial({
+      color: 0x111113, roughness: 0.28, metalness: 0.0, clearcoat: 0.15, clearcoatRoughness: 0.25
+    });
+    const SHARED_VINYL_LABEL_GEO = new THREE.CircleGeometry(0.3333, 64);
+
+    function createVinylSleeveAssembly(artworkUrl, preloadedTex = null) {
+      const sleeveGroup = new THREE.Group();
+      const sleeveFrontMat = new THREE.MeshStandardMaterial({
+        color: 0xffffff,
+        roughness: 0.45,
+        map: preloadedTex || null
+      });
+      if (!preloadedTex && artworkUrl) {
+        loadImageWithTimeout(artworkUrl, 1500).then((img) => {
+          if (!img) return;
+          const tex = new THREE.Texture(img);
+          tex.colorSpace = THREE.SRGBColorSpace;
+          tex.needsUpdate = true;
+          sleeveFrontMat.map = tex;
+          sleeveFrontMat.needsUpdate = true;
+        });
+      }
+      const sleeveMesh = new THREE.Mesh(
+        SHARED_SLEEVE_GEO,
+        [SHARED_SLEEVE_SIDE_MAT, SHARED_SLEEVE_SIDE_MAT, SHARED_SLEEVE_SIDE_MAT, SHARED_SLEEVE_SIDE_MAT, sleeveFrontMat, sleeveFrontMat]
+      );
+      sleeveGroup.add(sleeveMesh);
+      return sleeveGroup;
+    }
+
+    async function moveObjectVerticalCrate(obj, fromPos, toPos, fromQuat, toQuat, liftClearance, durExtract = 0.44, durMove = 0.56) {
+      const liftPos = new THREE.Vector3(fromPos.x, fromPos.y + liftClearance, fromPos.z);
+      await tweenAsync({
+        from: 0, to: 1, dur: durExtract, ease: Ease.outCubic,
+        onUpdate: (k) => {
+          obj.position.lerpVectors(fromPos, liftPos, k);
+        }
+      });
+      await tweenAsync({
+        from: 0, to: 1, dur: durMove, ease: Ease.inOutCubic,
+        onUpdate: (k) => {
+          obj.position.lerpVectors(liftPos, toPos, k);
+          obj.quaternion.slerpQuaternions(fromQuat, toQuat, k);
+        }
+      });
+    }
+
+    async function returnObjectVerticalCrate(obj, fromPos, toPos, fromQuat, toQuat, liftClearance, durMove = 0.54, durDrop = 0.42) {
+      const aboveCratePos = new THREE.Vector3(toPos.x, toPos.y + liftClearance, toPos.z);
+      await tweenAsync({
+        from: 0, to: 1, dur: durMove, ease: Ease.inOutCubic,
+        onUpdate: (k) => {
+          obj.position.lerpVectors(fromPos, aboveCratePos, k);
+          obj.quaternion.slerpQuaternions(fromQuat, toQuat, k);
+        }
+      });
+      await tweenAsync({
+        from: 0, to: 1, dur: durDrop, ease: Ease.inCubic,
+        onUpdate: (k) => {
+          obj.position.lerpVectors(aboveCratePos, toPos, k);
+        }
+      });
+    }
+
+    async function performVinylRackSwap(prevTitle, prevArtist, prevArtworkUrl, nextTitle, nextArtist, nextArtworkUrl) {
+      const activeTurntable = turntable;
+      if (!activeTurntable || activeTurntable._swapping) return;
+      activeTurntable._swapping = true;
+      let innerDisc = null;
+      let sleeveGroup = null;
+      try {
+        const playerPose = getPlayerTargetWorldPose('vinyl');
+        const oldItem = prevTitle ? mediaCrate.findItemByMeta(prevTitle, prevArtist) : null;
+        const newItem = mediaCrate.findItemByMeta(nextTitle, nextArtist);
+
+        // 0. Always lift and park the tonearm completely clear before touching any record
+        window.emitRetroAction({ action: 'sfx', type: 'tonearmClick' });
+        if (activeTurntable.arm?.lift) {
+          await new Promise((res) => {
+            tween({
+              from: activeTurntable.arm.lift.rotation.x,
+              to: -0.28,
+              dur: 0.24,
+              onUpdate: (v) => { if (activeTurntable.arm?.lift) activeTurntable.arm.lift.rotation.x = v; },
+              onComplete: res
+            });
+          });
+        }
+        if (activeTurntable.arm?.yaw && activeTurntable.angles) {
+          await new Promise((res) => {
+            tween({
+              from: activeTurntable.arm.yaw.rotation.y,
+              to: activeTurntable.angles.park + 0.16,
+              dur: 0.30,
+              onUpdate: (v) => { if (activeTurntable.arm?.yaw) activeTurntable.arm.yaw.rotation.y = v; },
+              onComplete: res
+            });
+          });
+        }
+        await waitMs(120);
+
+        const stageBox = new THREE.Box3().setFromObject(stageGroup);
+        const stageSize = stageBox.getSize(new THREE.Vector3());
+        const crateBox = mediaCrate.group.visible ? new THREE.Box3().setFromObject(mediaCrate.group) : stageBox;
+        const safeArcH = Math.max(9.0, stageSize.y * 2.2);
+        const safeFrontZ = Math.max(stageBox.max.z, crateBox.max.z) + Math.max(2.6, stageSize.z * 0.30);
+        const crateLiftY = Math.max(5.5, stageSize.y * 0.95);
+
+        // Keep sleeve showcase strictly above the crate's own airspace (inspired by cratedigger)
+        // so sleeves never cross into turntable/tonearm space
+        const crateCenter = crateBox.getCenter(new THREE.Vector3());
+        const showcasePos = new THREE.Vector3(
+          crateCenter.x,
+          crateBox.max.y + stageSize.y * 0.65,
+          crateCenter.z + stageSize.z * 0.12
+        );
+        const showcaseQuat = new THREE.Quaternion().setFromEuler(new THREE.Euler(-0.14, -0.18, 0));
+
+        const hadOldTrack = Boolean(
+          prevTitle &&
+          prevTitle !== 'RetroPlayer' &&
+          prevTitle !== 'RetroPlayer H5' &&
+          prevTitle !== 'Apple Music 实时流'
+        );
+        const oldPose = (oldItem && oldItem !== newItem && mediaCrate.group.visible)
+          ? mediaCrate.getItemWorldPose(oldItem)
+          : (hadOldTrack && mediaCrate.group.visible ? mediaCrate.getFocusedWorldPose() : null);
+
+        // 1. Symmetric RETURN ritual: lift old disc IMMEDIATELY -> pull empty old sleeve -> slide disc into sleeve -> return sleeve
+        if (oldPose) {
+          if (oldItem) {
+            const oldIdx = mediaCrate.items.indexOf(oldItem);
+            if (oldIdx >= 0) {
+              mediaCrate.focusIndex(oldIdx);
+              await waitMs(180);
+            }
+            mediaCrate.setHiddenTrack(oldItem.id);
+          }
+
+          const prevImg = await loadImageWithTimeout(prevArtworkUrl, 1000);
+          const sleeveScale = oldPose.scale.clone().multiplyScalar(0.76);
+          const oldCachedTex = oldItem ? (oldItem.frontMat?.map || mediaCrate.textureCache.get(oldItem.id)?.tex || null) : null;
+          sleeveGroup = createVinylSleeveAssembly(prevArtworkUrl || '', oldCachedTex);
+          scene.add(sleeveGroup);
+          sleeveGroup.position.copy(oldPose.pos);
+          sleeveGroup.quaternion.copy(oldPose.quat);
+          sleeveGroup.scale.copy(sleeveScale);
+
+          // Step 1a: Lift old vinyl disc straight up off the platter IMMEDIATELY (seamless handoff, zero gap!)
+          const oldDisc = createFlyingMedium('vinyl', prevArtworkUrl || '', prevImg, prevTitle, prevArtist);
+          const hoverStartPos = new THREE.Vector3(playerPose.pos.x, playerPose.pos.y + stageSize.y * 0.65, playerPose.pos.z);
+          oldDisc.position.copy(playerPose.pos);
+          oldDisc.quaternion.copy(playerPose.quat);
+          oldDisc.scale.copy(playerPose.scale);
+          scene.add(oldDisc);
+          if (activeTurntable.record) activeTurntable.record.visible = false;
+
+          await Promise.all([
+            tweenAsync({
+              from: playerPose.pos.y,
+              to: hoverStartPos.y,
+              dur: 0.42,
+              ease: Ease.outCubic,
+              onUpdate: (y) => { oldDisc.position.y = y; }
+            }),
+            moveObjectVerticalCrate(sleeveGroup, oldPose.pos, showcasePos, oldPose.quat, showcaseQuat, crateLiftY, 0.36, 0.48)
+          ]);
+
+          // Step 1b: Fly hovering old vinyl disc high over to the top opening of old sleeve
+          const sleeveTopDummy = new THREE.Object3D();
+          sleeveTopDummy.position.set(0, 2.45, 0.01);
+          sleeveTopDummy.rotation.x = Math.PI / 2;
+          sleeveGroup.add(sleeveTopDummy);
+          sleeveGroup.updateMatrixWorld(true);
+          const slotTopPos = new THREE.Vector3();
+          const slotTopQuat = new THREE.Quaternion();
+          const slotTopScale = new THREE.Vector3();
+          sleeveTopDummy.getWorldPosition(slotTopPos);
+          sleeveTopDummy.getWorldQuaternion(slotTopQuat);
+          sleeveTopDummy.getWorldScale(slotTopScale);
+          sleeveGroup.remove(sleeveTopDummy);
+
+          scene.remove(oldDisc);
+          await flyMeshArc(oldDisc, hoverStartPos, slotTopPos, playerPose.quat, slotTopQuat, playerPose.scale, slotTopScale, safeArcH * 0.75, 0.62, safeFrontZ - Math.max(hoverStartPos.z, slotTopPos.z));
+
+          // Step 1c: Slide old vinyl smoothly down into the sleeve opening
+          innerDisc = createFlyingMedium('vinyl', prevArtworkUrl || '', prevImg, prevTitle, prevArtist);
+          innerDisc.rotation.x = Math.PI / 2;
+          innerDisc.position.set(0, 2.45, 0.01);
+          sleeveGroup.add(innerDisc);
+          await tweenAsync({
+            from: 2.45, to: 0.04, dur: 0.38, ease: Ease.inOutCubic,
+            onUpdate: (y) => { innerDisc.position.y = y; }
+          });
+
+          // Step 1d: Return full old sleeve vertically down into its crate slot
+          await returnObjectVerticalCrate(sleeveGroup, showcasePos, oldPose.pos, showcaseQuat, oldPose.quat, crateLiftY, 0.32, 0.24);
+          scene.remove(sleeveGroup);
+          sleeveGroup = null;
+          innerDisc = null;
+          mediaCrate.setHiddenTrack(null);
+          await waitMs(90);
+        }
+
+        // 2. Strictly sequential EXTRACTION ritual for the new vinyl (never overlaps with old vinyl)
+        if (newItem && mediaCrate.group.visible) {
+          const newIdx = mediaCrate.items.indexOf(newItem);
+          if (newIdx >= 0) {
+            mediaCrate.focusIndex(newIdx);
+            await waitMs(280);
+          }
+        }
+        const newPose = (newItem && mediaCrate.group.visible)
+          ? mediaCrate.getItemWorldPose(newItem)
+          : null;
+        if (newPose) {
+          if (activeTurntable.record) activeTurntable.record.visible = false;
+          mediaCrate.setHiddenTrack(newItem.id);
+
+          const cachedImg = newItem ? (newItem.frontMat?.map?.image || mediaCrate.textureCache.get(newItem.id)?.tex?.image || null) : null;
+          const nextImg = cachedImg || await loadImageWithTimeout(nextArtworkUrl, 4500);
+          currentArtworkImg = nextImg;
+
+          const newCachedTex = newItem ? (newItem.frontMat?.map || mediaCrate.textureCache.get(newItem.id)?.tex || null) : null;
+          sleeveGroup = createVinylSleeveAssembly(nextArtworkUrl || '', newCachedTex);
+          innerDisc = createFlyingMedium('vinyl', nextArtworkUrl || '', nextImg, nextTitle, nextArtist);
+          innerDisc.rotation.x = Math.PI / 2;
+          innerDisc.position.set(0, 0.04, 0.01);
+          sleeveGroup.add(innerDisc);
+
+          const sleeveScale = newPose.scale.clone().multiplyScalar(0.76);
+          scene.add(sleeveGroup);
+          sleeveGroup.position.copy(newPose.pos);
+          sleeveGroup.quaternion.copy(newPose.quat);
+          sleeveGroup.scale.copy(sleeveScale);
+
+          // Step 2a: Pull new sleeve vertically out of crate to showcase pose
+          await moveObjectVerticalCrate(sleeveGroup, newPose.pos, showcasePos, newPose.quat, showcaseQuat, crateLiftY, 0.26, 0.34);
+          await waitMs(80);
+
+          // Step 2b: Slowly slide the new vinyl disc upward (+Y) out of the top opening
+          await tweenAsync({
+            from: 0.04, to: 2.45, dur: 0.42, ease: Ease.outCubic,
+            onUpdate: (y) => { innerDisc.position.y = y; }
+          });
+          await waitMs(60);
+
+          // Detach extracted disc in world space, then return empty sleeve vertically BEFORE flying disc to platter
+          const discWorldPos = new THREE.Vector3();
+          const discWorldQuat = new THREE.Quaternion();
+          const discWorldScale = new THREE.Vector3();
+          innerDisc.getWorldPosition(discWorldPos);
+          innerDisc.getWorldQuaternion(discWorldQuat);
+          innerDisc.getWorldScale(discWorldScale);
+          sleeveGroup.remove(innerDisc);
+          scene.add(innerDisc);
+          innerDisc.position.copy(discWorldPos);
+          innerDisc.quaternion.copy(discWorldQuat);
+          innerDisc.scale.copy(discWorldScale);
+
+          // Step 2c: Return empty sleeve vertically back into crate first
+          await returnObjectVerticalCrate(sleeveGroup, showcasePos, newPose.pos, showcaseQuat, newPose.quat, crateLiftY, 0.30, 0.24);
+          scene.remove(sleeveGroup);
+          sleeveGroup = null;
+
+          // Step 2d: Fly extracted vinyl high over turntable and settle vertically onto spindle with subtle bounce
+          scene.remove(innerDisc);
+          const hoverPlatterPos = new THREE.Vector3(playerPose.pos.x, playerPose.pos.y + stageSize.y * 0.55, playerPose.pos.z);
+          await flyMeshArc(innerDisc, discWorldPos, hoverPlatterPos, discWorldQuat, playerPose.quat, discWorldScale, playerPose.scale, safeArcH, 0.62, safeFrontZ - Math.max(discWorldPos.z, hoverPlatterPos.z));
+
+          // Drop vertically onto platter spindle cleanly using the exact same label artwork
+          const droppingDisc = createFlyingMedium('vinyl', nextArtworkUrl || '', currentArtworkImg, nextTitle, nextArtist);
+          droppingDisc.position.copy(hoverPlatterPos);
+          droppingDisc.quaternion.copy(playerPose.quat);
+          droppingDisc.scale.copy(playerPose.scale);
+          scene.add(droppingDisc);
+          await tweenAsync({
+            from: hoverPlatterPos.y,
+            to: playerPose.pos.y,
+            dur: 0.26,
+            ease: Ease.outCubic,
+            onUpdate: (y) => { droppingDisc.position.y = y; }
+          });
+          scene.remove(droppingDisc);
+          innerDisc = null;
+          mediaCrate.setHiddenTrack(null);
+          await waitMs(120);
+        }
+
+        // 3. Ensure artwork image is loaded before showing turntable.record so label matches flying disc immediately
+        if (nextArtworkUrl && (!currentArtworkImg || !currentArtworkImg.complete)) {
+          const cachedFallback = newItem ? (newItem.frontMat?.map?.image || mediaCrate.textureCache.get(newItem.id)?.tex?.image || null) : null;
+          currentArtworkImg = cachedFallback || await loadImageWithTimeout(nextArtworkUrl, 4500);
+        } else if (!nextArtworkUrl) {
+          currentArtworkImg = null;
+        }
+        updateVinylArtwork();
+        if (activeTurntable.record) activeTurntable.record.visible = true;
+
+        if (activeTurntable.arm?.yaw && activeTurntable.angles) {
+          await new Promise((res) => {
+            tween({
+              from: activeTurntable.arm.yaw.rotation.y,
+              to: activeTurntable.angles.leadIn,
+              dur: 0.52,
+              onUpdate: (v) => { if (activeTurntable.arm?.yaw) activeTurntable.arm.yaw.rotation.y = v; },
+              onComplete: res
+            });
+          });
+        }
+        if (activeTurntable.arm?.lift) {
+          await new Promise((res) => {
+            tween({
+              from: activeTurntable.arm.lift.rotation.x,
+              to: 0.0,
+              dur: 0.24,
+              onUpdate: (v) => { if (activeTurntable.arm?.lift) activeTurntable.arm.lift.rotation.x = v; },
+              onComplete: res
+            });
+          });
+          window.emitRetroAction({ action: 'sfx', type: 'needleDrop' });
+        }
+        window.emitRetroAction({ action: 'swapLanded', mode: 'vinyl', title: nextTitle });
+      } finally {
+        if (sleeveGroup) scene.remove(sleeveGroup);
+        if (innerDisc) scene.remove(innerDisc);
+        mediaCrate.setHiddenTrack(null);
+        if (activeTurntable.record) activeTurntable.record.visible = true;
+        activeTurntable._swapping = false;
+      }
+    }
+
+    async function performCassetteRackSwap(prevTitle, prevArtist, prevArtworkUrl, nextTitle, nextArtist, nextArtworkUrl, nextImg) {
+      const activeWalkman = walkmanInstance;
+      if (!activeWalkman || activeWalkman.busy || activeWalkman._swapping) return;
+      activeWalkman._swapping = true;
+      try {
+        const oldItem = prevTitle ? mediaCrate.findItemByMeta(prevTitle, prevArtist) : null;
+        const newItem = mediaCrate.findItemByMeta(nextTitle, nextArtist);
+
+        if (activeWalkman.tapeIn) {
+          await activeWalkman.eject();
+          await waitMs(90);
+        }
+
+        // Compute cassette world pose AFTER eject() so the target aligns with cassetteOutPos outside the open door
+        const ejectPose = getPlayerTargetWorldPose('cassette');
+
+        const hadOldTrack = Boolean(
+          prevTitle &&
+          prevTitle !== 'RetroPlayer' &&
+          prevTitle !== 'RetroPlayer H5' &&
+          prevTitle !== 'Apple Music 实时流'
+        );
+        const oldPose = (oldItem && oldItem !== newItem && mediaCrate.group.visible)
+          ? mediaCrate.getItemWorldPose(oldItem)
+          : (hadOldTrack && mediaCrate.group.visible ? mediaCrate.getFocusedWorldPose() : null);
+
+        if (oldPose) {
+          if (oldItem) {
+            const oldIdx = mediaCrate.items.indexOf(oldItem);
+            if (oldIdx >= 0) mediaCrate.focusIndex(oldIdx);
+            mediaCrate.setHiddenTrack(oldItem.id);
+          }
+          if (activeWalkman.cassette) activeWalkman.cassette.visible = false;
+          const oldTape = createFlyingMedium('cassette', prevArtworkUrl || '');
+          await flyMeshArc(oldTape, ejectPose.pos, oldPose.pos, ejectPose.quat, oldPose.quat, ejectPose.scale, oldPose.scale, 4.0, 0.88, 1.65);
+          mediaCrate.setHiddenTrack(null);
+          await waitMs(110);
+        }
+
+        if (newItem && mediaCrate.group.visible) {
+          const newIdx = mediaCrate.items.indexOf(newItem);
+          if (newIdx >= 0) {
+            mediaCrate.focusIndex(newIdx);
+            await waitMs(140);
+          }
+        }
+        const newPose = (newItem && mediaCrate.group.visible)
+          ? mediaCrate.getItemWorldPose(newItem)
+          : null;
+        if (newPose) {
+          if (activeWalkman.cassette) activeWalkman.cassette.visible = false;
+          mediaCrate.setHiddenTrack(newItem.id);
+          const newTape = createFlyingMedium('cassette', nextArtworkUrl || '', nextImg || null);
+          await flyMeshArc(newTape, newPose.pos, ejectPose.pos, newPose.quat, ejectPose.quat, newPose.scale, ejectPose.scale, 4.0, 0.96, 1.65);
+          mediaCrate.setHiddenTrack(null);
+          await waitMs(60);
+        }
+
+        activeWalkman.setArtworkImage(nextImg || currentArtworkImg, nextTitle || 'WALKMAN 26', nextArtist || '');
+        if (activeWalkman.cassette) activeWalkman.cassette.visible = true;
+        await activeWalkman.insert();
+      } finally {
+        mediaCrate.setHiddenTrack(null);
+        if (activeWalkman.cassette) activeWalkman.cassette.visible = true;
+        activeWalkman._swapping = false;
+      }
+    }
+
+    window.updateRetroState = async (next) => {
+      const prevTitle = state.title;
+      const prevArtist = state.artist;
+      const prevArtworkUrl = state.artwork;
+      const modeChanged = next.mode !== state.mode;
+      const isInitialMetadataSync = !prevTitle || prevTitle === 'RetroPlayer' || prevTitle === 'RetroPlayer H5' || prevTitle === 'Apple Music 实时流';
+      const trackChanged = !isInitialMetadataSync && (next.title !== state.title || next.artist !== state.artist);
+      const artChanged = next.artwork && next.artwork !== state.artwork;
+      if (trackChanged) {
+        prevLoadedArtworkTex = currentArtworkTex;
+      }
+      state = next;
+
+      const wasRackVisible = mediaCrate.group.visible;
+      mediaCrate.group.visible = Boolean(
+        state.showRack && state.rackTracks && state.rackTracks.length > 0 && state.mode !== 'ipod' && state.mode !== 'radio'
+      );
+      if (state.rackTracks) {
+        if (state.mode === 'cd') {
+          const cdTitle = (trackChanged && !isAnimatingLoad) ? prevTitle : state.title;
+          const cdArtist = (trackChanged && !isAnimatingLoad) ? prevArtist : state.artist;
+          const active = state.rackTracks.find(t => t.title === cdTitle && t.artist === cdArtist);
+          mediaCrate.loadedCDTrackId = active ? active.id : null;
+        }
+        mediaCrate.setTracks(state.mode, state.rackTracks, state.title, state.artist);
+      }
+      updateCrateHud();
+
+      let nextArtTexPromise = null;
+      let nextArtImgPromise = null;
+      const willAnimateSwap = Boolean(!modeChanged && trackChanged && !isAnimatingLoad && (walkmanInstance || turntable || cdPlayer));
+      if (willAnimateSwap) {
+        isAnimatingLoad = true;
+        if (turntable) turntable._swapping = true;
+      }
+      if (artChanged && !willAnimateSwap) {
+        nextArtImgPromise = loadImageWithTimeout(state.artwork, 2500).then((img) => {
+          currentArtworkImg = img;
+          if (img) {
+            if (walkmanInstance && !walkmanInstance.busy) {
+              walkmanInstance.setArtworkImage(img, state.title || 'WALKMAN 26', state.artist || '');
+            }
+            if (turntable && !turntable._swapping && !isAnimatingLoad) updateVinylArtwork();
+            if (turntable && !turntable._swapping) {
+        const hasSong = Boolean(state.title && state.title !== 'RetroPlayer' && state.title !== 'RetroPlayer H5');
+        if (turntable.record) turntable.record.visible = hasSong;
+      }
+      drawIPodScreen();
+          } else if (turntable && !turntable._swapping && !isAnimatingLoad) {
+            updateVinylArtwork();
+          }
+          return img;
+        });
+
+        nextArtTexPromise = new Promise((resolve) => {
+          textureLoader.load(state.artwork, (tex) => {
+            currentArtworkTex = tex;
+            if (cdPlayer && !cdPlayer.busy) cdPlayer.setArtworkTexture(tex);
+            resolve(tex);
+          }, undefined, () => resolve(null));
+        });
+      } else if (!state.artwork && trackChanged && !willAnimateSwap) {
+        currentArtworkImg = null;
+        if (turntable && !turntable._swapping && !isAnimatingLoad) updateVinylArtwork();
+      }
+
+      if (modeChanged) {
+        buildDevice(state.mode);
+      } else {
+        if (mediaCrate.group.visible !== wasRackVisible) {
+          if (state.mode === 'vinyl' && turntable) fitVinylCamera();
+          else fitCameraToObject(
+            stageGroup,
+            state.mode === 'cassette' ? 0.14 : state.mode === 'ipod' ? 0.24 : state.mode === 'radio' ? 0.18 : 0.56,
+            state.mode === 'ipod' ? 1.52 : state.mode === 'cassette' ? 1.55 : 1.48
+          );
+        }
+        if (willAnimateSwap) {
+          try {
+            if (state.mode === 'cassette' && walkmanInstance) {
+              const nextImg = nextArtImgPromise ? await nextArtImgPromise : currentArtworkImg;
+              try {
+                await performCassetteRackSwap(prevTitle, prevArtist, prevArtworkUrl, state.title, state.artist, state.artwork, nextImg);
+              } finally {
+                window.emitRetroAction({ action: 'swapLanded', mode: 'cassette', title: state.title });
+              }
+            } else if (state.mode === 'vinyl' && turntable) {
+              turntable._swapping = false; // performVinylRackSwap manages _swapping internally
+              if (nextArtImgPromise) await nextArtImgPromise;
+              await performVinylRackSwap(prevTitle, prevArtist, prevArtworkUrl, state.title, state.artist, state.artwork);
+            } else if (state.mode === 'cd' && cdPlayer) {
+              const activeTrack = (state.rackTracks || []).find(t => t.title === state.title && t.artist === state.artist);
+              const cached = activeTrack ? mediaCrate.textureCache.get(activeTrack.id) : null;
+              const nextTex = (cached && cached.tex) || (nextArtTexPromise ? await nextArtTexPromise : currentArtworkTex);
+              try {
+                await performCDCaseSwap(prevTitle, prevArtist, prevLoadedArtworkTex, state.title, state.artist, nextTex);
+              } finally {
+                window.emitRetroAction({ action: 'swapLanded', mode: 'cd', title: state.title });
+              }
+            } else {
+              window.emitRetroAction({ action: 'swapLanded', mode: state.mode, title: state.title });
+            }
+          } finally {
+            isAnimatingLoad = false;
+            if (turntable) turntable._swapping = false;
+          }
+        } else {
+          window.emitRetroAction({ action: 'swapLanded', mode: state.mode, title: state.title });
+        }
+      }
+      if (turntable && !turntable._swapping) {
+        const hasSong = Boolean(state.title && state.title !== 'RetroPlayer' && state.title !== 'RetroPlayer H5');
+        if (turntable.record) turntable.record.visible = hasSong;
+      }
+      drawIPodScreen();
+    };
+
+    const raycaster = new THREE.Raycaster();
+    const pointer = new THREE.Vector2();
+    let downX = 0, downY = 0;
+
+    let cachedFlyingCassette = null;
+    let cachedFlyingCassetteWrapper = null;
+    let cachedFlyingCassetteArtKey = null;
+
+    function createFlyingMedium(mode, artworkUrl, preloadedImg = null, title = '', artist = '') {
+      if (mode === 'cassette') {
+        if (!cachedFlyingCassette) {
+          cachedFlyingCassette = createCassette3D({ title: '', artist: '', artworkImg: null });
+          cachedFlyingCassette.group.scale.setScalar(0.96 / 6.0);
+          cachedFlyingCassetteWrapper = new THREE.Group();
+          cachedFlyingCassetteWrapper.add(cachedFlyingCassette.group);
+        }
+        const artKey = artworkUrl || (preloadedImg ? '__img__' : '');
+        if (preloadedImg && preloadedImg.complete && preloadedImg.naturalWidth > 0) {
+          if (cachedFlyingCassetteArtKey !== artKey) {
+            cachedFlyingCassetteArtKey = artKey;
+            cachedFlyingCassette.updateLabel('', '', preloadedImg, 0);
+          }
+        } else if (artworkUrl && cachedFlyingCassetteArtKey !== artworkUrl) {
+          cachedFlyingCassetteArtKey = artworkUrl;
+          const img = new Image();
+          img.onload = () => cachedFlyingCassette?.updateLabel('', '', img, 0);
+          img.src = artworkUrl;
+        }
+        return cachedFlyingCassetteWrapper;
+      }
+
+      const g = new THREE.Group();
+      const applyTex = (mat) => {
+        if (!artworkUrl) return;
+        textureLoader.load(artworkUrl, (tex) => {
+          tex.colorSpace = THREE.SRGBColorSpace;
+          mat.map = tex;
+          mat.needsUpdate = true;
+        });
+      };
+
+      if (mode === 'vinyl') {
+        const disc = new THREE.Mesh(SHARED_VINYL_DISC_GEO, SHARED_VINYL_DISC_MAT);
+        // Use the exact same procedural labelTexture() generator as turntable.record so flying & landed labels match 100%
+        const lbl = labelTexture({
+          title: title || state.title || 'VINYL',
+          subtitle: artist || state.artist || 'Technics SL-1200',
+          side: 'A',
+          image: preloadedImg || null
+        });
+        const labelMat = new THREE.MeshStandardMaterial({ map: lbl.texture, roughness: 0.72, metalness: 0.05 });
+        const labelMesh = new THREE.Mesh(SHARED_VINYL_LABEL_GEO, labelMat);
+        labelMesh.rotation.x = -Math.PI / 2;
+        labelMesh.position.y = 0.017;
+        g.add(disc, labelMesh);
+        if (!preloadedImg && artworkUrl) {
+          loadImageWithTimeout(artworkUrl, 1500).then((img) => {
+            if (!img) return;
+            lbl.update({
+              title: title || state.title || 'VINYL',
+              subtitle: artist || state.artist || 'Technics SL-1200',
+              side: 'A',
+              image: img
+            });
+          });
+        }
+      } else {
+        const cdMat = new THREE.MeshStandardMaterial({ color: 0xe2e8f0, roughness: 0.22, metalness: 0.35 });
+        applyTex(cdMat);
+        const disc = new THREE.Mesh(new THREE.CylinderGeometry(0.68, 0.68, 0.02, 48), cdMat);
+        const hole = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.14, 0.14, 0.024, 24),
+          new THREE.MeshStandardMaterial({ color: 0x111827, roughness: 0.4 })
+        );
+        g.add(disc, hole);
+      }
+      return g;
+    }
+
+    function flyMeshArc(mesh, fromPos, toPos, fromQuat, toQuat, fromScale, toScale, arcHeight, dur = 0.95, frontBiasZ = 0.95) {
+      return new Promise((resolve) => {
+        scene.add(mesh);
+        const topY = Math.max(fromPos.y, toPos.y) + arcHeight;
+        // Lift vertically straight up from fromPos, and descend vertically straight down onto toPos
+        // so vinyl/cassette edges never sweep sideways into the tonearm/stylus or lid
+        const c1 = new THREE.Vector3(fromPos.x, topY, fromPos.z + frontBiasZ * 0.25);
+        const c2 = new THREE.Vector3(toPos.x, topY, toPos.z + frontBiasZ * 0.25);
+        const curve = new THREE.CubicBezierCurve3(fromPos.clone(), c1, c2, toPos.clone());
+        tween({
+          from: 0,
+          to: 1,
+          dur,
+          ease: Ease.inOutCubic,
+          onUpdate: (ease) => {
+            curve.getPoint(ease, mesh.position);
+            mesh.quaternion.slerpQuaternions(fromQuat, toQuat, ease);
+            mesh.scale.lerpVectors(fromScale, toScale, ease);
+          },
+          onComplete: () => {
+            scene.remove(mesh);
+            resolve();
+          }
+        });
+      });
+    }
+
+    function getPlayerTargetWorldPose(mode) {
+      stageGroup.updateMatrixWorld(true);
+      const pos = new THREE.Vector3();
+      const quat = new THREE.Quaternion();
+      const box = new THREE.Box3().setFromObject(stageGroup);
+
+      if (mode === 'vinyl' && turntable && turntable.platter) {
+        turntable.platter.getWorldPosition(pos);
+        turntable.platter.getWorldQuaternion(quat);
+        const pScale = new THREE.Vector3();
+        turntable.platter.getWorldScale(pScale);
+        // Exact 1:1 match with RECORD.radius (15cm) and RECORD top height (3.4cm) scaled by current adaptive stage scale
+        pos.y += 3.4 * pScale.y;
+        const recRadius = 15.0 * pScale.x;
+        return { pos, quat, scale: new THREE.Vector3(recRadius, recRadius, recRadius) };
+      }
+      if (mode === 'cd' && cdPlayer && cdPlayer.discGroup) {
+        cdPlayer.discGroup.getWorldPosition(pos);
+        pos.y += 0.25;
+        cdPlayer.discGroup.getWorldQuaternion(quat);
+        return { pos, quat, scale: new THREE.Vector3(1.15, 1.15, 1.15) };
+      }
+      if (mode === 'cassette' && walkmanInstance && walkmanInstance.cassette) {
+        walkmanInstance.cassette.getWorldPosition(pos);
+        walkmanInstance.cassette.getWorldQuaternion(quat);
+        const wScale = new THREE.Vector3();
+        walkmanInstance.cassette.getWorldScale(wScale);
+        const s = (6.0 * wScale.x) / 0.96;
+        return { pos, quat, scale: new THREE.Vector3(s, s, s) };
+      }
+      box.getCenter(pos);
+      return { pos, quat, scale: new THREE.Vector3(1, 1, 1) };
+    }
+
+    async function animateMediaLoad(focused) {
+      if (isAnimatingLoad) return;
+      if (state.mode === 'ipod' || state.mode === 'radio') {
+        window.emitRetroAction({ action: 'selectTrack', id: focused.id });
+        return;
+      }
+
+      const cratePose = mediaCrate.getFocusedWorldPose();
+      if (!cratePose) {
+        window.emitRetroAction({ action: 'selectTrack', id: focused.id });
+        return;
+      }
+
+      isAnimatingLoad = true;
+      const trackData = (state.rackTracks || []).find(t => t.id === focused.id) || {};
+      const playerPose = getPlayerTargetWorldPose(state.mode);
+      const hadPrevious = Boolean(state.title && state.title !== 'RetroPlayer' && state.title !== 'Apple Music 实时流');
+
+      try {
+        if (state.mode === 'cd' && cdPlayer) {
+          const cached = mediaCrate.textureCache.get(focused.id);
+          let nextTex = cached ? cached.tex : null;
+          if (!nextTex && trackData.artwork) {
+            nextTex = await new Promise((resolve) => {
+              textureLoader.load(trackData.artwork, resolve, undefined, () => resolve(null));
+            });
+          }
+          const prevTitle = state.title;
+          const prevArtist = state.artist;
+          const prevTex = currentArtworkTex;
+          // Update local state immediately so Swift's async updateRetroState echo does not trigger a second swap
+          state.title = focused.title;
+          state.artist = focused.artist;
+          if (nextTex) currentArtworkTex = nextTex;
+          await performCDCaseSwap(prevTitle, prevArtist, prevTex, focused.title, focused.artist, nextTex);
+          window.emitRetroAction({ action: 'selectTrack', id: focused.id });
+          return;
+        }
+
+        if (state.mode === 'vinyl' && turntable) {
+          const prevTitle = state.title;
+          const prevArtist = state.artist;
+          const prevArtworkUrl = state.artwork;
+          const nextArtUrl = trackData.artwork || '';
+          let nextImg = null;
+          if (nextArtUrl) {
+            nextImg = await new Promise((resolve) => {
+              const img = new Image();
+              img.onload = () => resolve(img);
+              img.onerror = () => resolve(null);
+              img.src = nextArtUrl;
+            });
+          }
+          state.title = focused.title;
+          state.artist = focused.artist;
+          state.artwork = nextArtUrl;
+          if (nextImg) currentArtworkImg = nextImg;
+          await performVinylRackSwap(prevTitle, prevArtist, prevArtworkUrl, focused.title, focused.artist, nextArtUrl);
+          window.emitRetroAction({ action: 'selectTrack', id: focused.id });
+          return;
+        }
+
+        if (state.mode === 'cassette' && walkmanInstance) {
+          const prevTitle = state.title;
+          const prevArtist = state.artist;
+          const prevArtworkUrl = state.artwork;
+          const nextArtUrl = trackData.artwork || '';
+          let nextImg = null;
+          if (nextArtUrl) {
+            nextImg = await new Promise((resolve) => {
+              const img = new Image();
+              img.onload = () => resolve(img);
+              img.onerror = () => resolve(null);
+              img.src = nextArtUrl;
+            });
+          }
+          state.title = focused.title;
+          state.artist = focused.artist;
+          state.artwork = nextArtUrl;
+          if (nextImg) currentArtworkImg = nextImg;
+          await performCassetteRackSwap(prevTitle, prevArtist, prevArtworkUrl, focused.title, focused.artist, nextArtUrl, nextImg);
+          window.emitRetroAction({ action: 'selectTrack', id: focused.id });
+          return;
+        }
+      } finally {
+        mediaCrate.setHiddenTrack(null);
+        isAnimatingLoad = false;
+      }
+    }
+
+    function selectFocusedCrateTrack() {
+      const focused = mediaCrate.getFocusedTrack();
+      if (!focused) return;
+      animateMediaLoad(focused);
+    }
+
+    document.getElementById('cratePrevBtn').addEventListener('click', (e) => {
+      e.stopPropagation();
+      mediaCrate.step(-1);
+      updateCrateHud();
+    });
+    document.getElementById('crateNextBtn').addEventListener('click', (e) => {
+      e.stopPropagation();
+      mediaCrate.step(1);
+      updateCrateHud();
+    });
+    document.getElementById('crateLoadBtn').addEventListener('click', (e) => {
+      e.stopPropagation();
+      selectFocusedCrateTrack();
+    });
+    document.getElementById('radioTuneBtn').addEventListener('click', (e) => {
+      e.stopPropagation();
+      selectFocusedCrateTrack();
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if (!mediaCrate.group.visible) return;
+      if (e.code === 'ArrowLeft' || e.code === 'ArrowUp') {
+        mediaCrate.step(-1);
+        updateCrateHud();
+      } else if (e.code === 'ArrowRight' || e.code === 'ArrowDown') {
+        mediaCrate.step(1);
+        updateCrateHud();
+      } else if (e.code === 'Enter') {
+        selectFocusedCrateTrack();
+      }
+    });
+
+    renderer.domElement.addEventListener('pointermove', (e) => {
+      if (!mediaCrate.group.visible) {
+        isHoveringCrate = false;
+        controls.enableZoom = true;
+        return;
+      }
+      const rect = renderer.domElement.getBoundingClientRect();
+      pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+      pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+      raycaster.setFromCamera(pointer, camera);
+
+      const hits = raycaster.intersectObjects(mediaCrate.hitTargets, false);
+      const boxHits = hits.length > 0 ? hits : raycaster.intersectObject(mediaCrate.enclosureGroup, true);
+      isHoveringCrate = hits.length > 0 || boxHits.length > 0;
+      controls.enableZoom = !(isHoveringCrate || isHoveringHud);
+      const itemHit = hits.find(h => h.object.userData?.trackId);
+      mediaCrate.hoveredId = itemHit ? itemHit.object.userData.trackId : null;
+    });
+
+    let wheelAccumY = 0;
+    let wheelAccumLeft = 0;
+    let wheelResetTimer = null;
+
+    window.addEventListener('wheel', (e) => {
+      const rackActive = Boolean(state.showRack && state.rackTracks && state.rackTracks.length > 0);
+      if (!rackActive) return;
+      if (!(isHoveringCrate || isHoveringHud)) return;
+
+      e.preventDefault();
+      clearTimeout(wheelResetTimer);
+      wheelResetTimer = setTimeout(() => { wheelAccumY = 0; wheelAccumLeft = 0; }, 180);
+
+      if (Math.abs(e.deltaY) >= Math.abs(e.deltaX)) {
+        // Vertical two-finger swipe browses tracks (natural scrolling)
+        wheelAccumY += e.deltaY;
+        const stepPx = 42;
+        while (wheelAccumY >= stepPx) {
+          wheelAccumY -= stepPx;
+          mediaCrate.step(1);
+          updateCrateHud();
+        }
+        while (wheelAccumY <= -stepPx) {
+          wheelAccumY += stepPx;
+          mediaCrate.step(-1);
+          updateCrateHud();
+        }
+      } else if (Math.abs(e.deltaX) > Math.abs(e.deltaY) * 1.1) {
+        // Horizontal two-finger swipe left (deltaX > 0 in macOS natural scrolling) loads into left player
+        if (e.deltaX > 0) {
+          wheelAccumLeft += e.deltaX;
+          if (wheelAccumLeft >= 58) {
+            wheelAccumLeft = 0;
+            selectFocusedCrateTrack();
+          }
+        }
+      }
+    }, { passive: false });
+
+    renderer.domElement.addEventListener('pointerdown', (e) => {
+      downX = e.clientX;
+      downY = e.clientY;
+    });
+
+    renderer.domElement.addEventListener('pointerup', async (e) => {
+      const moved = Math.hypot(e.clientX - downX, e.clientY - downY);
+      if (moved > 6) return;
+
+      const rect = renderer.domElement.getBoundingClientRect();
+      pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+      pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+      raycaster.setFromCamera(pointer, camera);
+
+      if (mediaCrate.group.visible && mediaCrate.hitTargets.length > 0) {
+        const crateHits = raycaster.intersectObjects(mediaCrate.hitTargets, false);
+        if (crateHits.length > 0) {
+          const itemHit = crateHits.find(h => h.object.userData?.trackId);
+          if (itemHit) {
+            const idx = itemHit.object.userData.crateItemIndex;
+            const currentIdx = Math.round(mediaCrate.targetIndex);
+            if (idx !== currentIdx) {
+              mediaCrate.focusIndex(idx);
+              updateCrateHud();
+            } else {
+              selectFocusedCrateTrack();
+            }
+          }
+          return;
+        }
+      }
+
+      if (walkmanInstance && walkmanInstance.hitTargets) {
+        const hits = raycaster.intersectObjects(walkmanInstance.hitTargets, true);
+        if (hits.length > 0) {
+          let obj = hits[0].object;
+          while (obj && !obj.userData?.action) obj = obj.parent;
+          const action = obj?.userData?.action;
+          if (action === 'door' || action === 'eject') {
+            walkmanInstance.pressVisual('eject');
+            setTimeout(() => walkmanInstance?.releaseVisual('eject'), 140);
+            if (walkmanInstance.tapeIn) {
+              if (state.isPlaying) window.emitRetroAction({ action: 'stop' });
+              await walkmanInstance.eject();
+            } else {
+              await walkmanInstance.insert();
+            }
+            return;
+          }
+          if (action === 'stop') {
+            walkmanInstance.pressVisual('stop');
+            setTimeout(() => walkmanInstance?.releaseVisual('stop'), 140);
+            window.emitRetroAction({ action: 'stop' });
+            return;
+          }
+          if (action === 'ff') {
+            walkmanInstance.pressVisual('ff');
+            setTimeout(() => walkmanInstance?.releaseVisual('ff'), 140);
+            window.emitRetroAction({ action: 'next' });
+            return;
+          }
+          if (action === 'rew') {
+            walkmanInstance.pressVisual('rew');
+            setTimeout(() => walkmanInstance?.releaseVisual('rew'), 140);
+            window.emitRetroAction({ action: 'prev' });
+            return;
+          }
+          // Ensure lid is closed BEFORE starting playback!
+          if (!walkmanInstance.tapeIn && !walkmanInstance.busy) {
+            await walkmanInstance.insert();
+          }
+          walkmanInstance.pressVisual('play');
+          setTimeout(() => walkmanInstance?.releaseVisual('play'), 140);
+        }
+      }
+
+      if (cdPlayer && cdPlayer.hitTargets) {
+        const hits = raycaster.intersectObjects(cdPlayer.hitTargets, true);
+        if (hits.length > 0) {
+          const action = hits[0].object.userData?.action;
+          if (action === 'lid' || action === 'eject') {
+            await cdPlayer.swapDisc();
+            return;
+          }
+          if (action === 'stop') {
+            window.emitRetroAction({ action: 'stop' });
+            return;
+          }
+          if (action === 'next') {
+            window.emitRetroAction({ action: 'next' });
+            return;
+          }
+          if (action === 'prev') {
+            window.emitRetroAction({ action: 'prev' });
+            return;
+          }
+        }
+      }
+
+      if (state.mode === 'ipod' && ipodWheelMesh && ipodCenterMesh) {
+        const centerHits = raycaster.intersectObject(ipodCenterMesh, false);
+        if (centerHits.length > 0) {
+          window.emitRetroAction({ action: 'togglePlay' });
+          return;
+        }
+        const wheelHits = raycaster.intersectObject(ipodWheelMesh, false);
+        if (wheelHits.length > 0 && wheelHits[0].uv) {
+          const u = wheelHits[0].uv.x - 0.5;
+          const v = wheelHits[0].uv.y - 0.5;
+          if (Math.abs(u) > Math.abs(v)) {
+            window.emitRetroAction({ action: u > 0 ? 'next' : 'prev' });
+          } else {
+            window.emitRetroAction({ action: 'togglePlay' });
+          }
+          return;
+        }
+      }
+
+      window.emitRetroAction({ action: 'togglePlay' });
+    });
+
+    window.addEventListener('resize', () => {
+      camera.aspect = window.innerWidth / Math.max(1, window.innerHeight);
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+      if (state.mode === 'vinyl' && turntable) {
+        // 视口变化时重算黑胶尺寸，再以基准尺寸 fit 相机，保证自适应可见
+        applyVinylScale();
+        positionCrateForeground();
+        fitVinylCamera();
+        return;
+      }
+      const angle = state.mode === 'cassette' ? 0.14 : state.mode === 'ipod' ? 0.24 : state.mode === 'radio' ? 0.18 : 0.56;
+      const pad = state.mode === 'ipod' ? 1.52 : state.mode === 'cassette' ? 1.55 : state.mode === 'vinyl' ? 1.56 : 1.48;
+      fitCameraToObject(stageGroup, angle, pad);
+    });
+
+    let shelfZoomed = false;
+    let renderPaused = false;
+
+    window.retroSceneApi = {
+      updateState: (next) => window.updateRetroState(next),
+      focusShelfCamera(enabled) {
+        shelfZoomed = Boolean(enabled);
+        if (!mediaCrate.group.visible) {
+          if (state.mode === 'vinyl' && turntable) { fitVinylCamera(); return; }
+          const angle = state.mode === 'cassette' ? 0.14 : state.mode === 'ipod' ? 0.24 : 0.56;
+          const pad = state.mode === 'ipod' ? 1.52 : state.mode === 'cassette' ? 1.55 : 1.48;
+          fitCameraToObject(stageGroup, angle, pad);
+          return;
+        }
+        if (shelfZoomed) {
+          mediaCrate.group.updateMatrixWorld(true);
+          const crateBox = new THREE.Box3().setFromObject(mediaCrate.group);
+          const c = crateBox.getCenter(new THREE.Vector3());
+          const s = crateBox.getSize(new THREE.Vector3());
+          const dist = Math.max(s.x, s.y, s.z) * 1.45;
+          const startTarget = controls.target.clone();
+          const startCam = camera.position.clone();
+          const endTarget = new THREE.Vector3(c.x, c.y + 0.12, c.z);
+          const endCam = new THREE.Vector3(c.x - 0.35, c.y + dist * 0.48, c.z + dist * 0.92);
+          tween({
+            from: 0,
+            to: 1,
+            dur: 0.48,
+            ease: Ease.outCubic,
+            onUpdate: (k) => {
+              controls.target.lerpVectors(startTarget, endTarget, k);
+              camera.position.lerpVectors(startCam, endCam, k);
+              camera.lookAt(controls.target);
+            }
+          });
+        } else {
+          if (state.mode === 'vinyl' && turntable) { fitVinylCamera(); return; }
+          const angle = state.mode === 'cassette' ? 0.14 : state.mode === 'ipod' ? 0.24 : 0.56;
+          const pad = state.mode === 'ipod' ? 1.52 : state.mode === 'cassette' ? 1.55 : 1.48;
+          fitCameraToObject(stageGroup, angle, pad);
+        }
+      },
+      setVinylSize(multiplier, auto = vinylAutoScale) {
+        setVinylSize(multiplier, auto);
+      },
+      getVinylSize() {
+        return { multiplier: vinylSizeMultiplier, auto: vinylAutoScale, scale: currentVinylScale() };
+      },
+      setRenderPaused(paused) {
+        renderPaused = Boolean(paused);
+        renderer.domElement.style.display = renderPaused ? 'none' : 'block';
+      },
+      getMediaCrate() {
+        return mediaCrate;
+      }
+    };
+
+    buildDevice('vinyl');
+    // Pre-compile WebGL shaders & render warm-up frames before revealing the stage
+    try { renderer.compile(scene, camera); } catch {}
+    const clock = new THREE.Clock();
+    let warmupFrames = 0;
+    let preloaderDismissed = false;
+    function dismissPreloader() {
+      if (preloaderDismissed) return;
+      preloaderDismissed = true;
+      const el = document.getElementById('retroPreloader');
+      if (el) {
+        el.classList.add('hidden');
+        setTimeout(() => el.remove(), 500);
+      }
+    }
+    setTimeout(dismissPreloader, 2200);
+
+    function animate() {
+      requestAnimationFrame(animate);
+      if (renderPaused) {
+        dismissPreloader();
+        return;
+      }
+      if (!preloaderDismissed) {
+        warmupFrames++;
+        if (warmupFrames >= 4) dismissPreloader();
+      }
+      const dt = Math.min(clock.getDelta(), 0.05);
+      updateTweens(dt);
+
+      if (walkmanInstance && dotDisplay) {
+        // Strictly require tapeIn && !busy (lid fully closed) before spinning/playing
+        const isActuallyPlaying = state.isPlaying && walkmanInstance.tapeIn && !walkmanInstance.busy;
+        if (isActuallyPlaying) {
+          walkmanProgress = (walkmanProgress + dt * 0.015) % 1.0;
+        }
+        const vu = isActuallyPlaying
+          ? [0.4 + Math.abs(Math.sin(clock.elapsedTime * 7)) * 0.5, 0.35 + Math.abs(Math.cos(clock.elapsedTime * 9)) * 0.55, 0.3 + Math.abs(Math.sin(clock.elapsedTime * 11)) * 0.6]
+          : [0.05, 0.05, 0.05];
+        dotDisplay.update(dt, {
+          title: state.title || 'RetroPlayer',
+          playing: isActuallyPlaying,
+          seekDir: 0,
+          time: walkmanProgress * 210,
+          duration: 210,
+          index: 0,
+          count: 1,
+          vu,
+          tapeIn: walkmanInstance.tapeIn
+        });
+        walkmanInstance.update(dt, { playing: isActuallyPlaying, seekDir: 0, progress: walkmanProgress, vu }, false);
+      }
+
+      if (turntable) {
+        const targetVel = state.isPlaying ? 3.49 : 0.0;
+        vinylAngularVel += (targetVel - vinylAngularVel) * Math.min(1.0, dt * 3.5);
+        if (turntable.platter) {
+          turntable.platter.rotation.y += vinylAngularVel * dt;
+        }
+
+        if (!isAnimatingLoad && !turntable._swapping && turntable.arm?.yaw && turntable.arm?.lift && turntable.angles) {
+          const hasRecordReady = Boolean(
+            turntable.record?.visible &&
+            state.title &&
+            state.title !== 'RetroPlayer' &&
+            state.title !== 'RetroPlayer H5'
+          );
+          // 4-state tonearm logic:
+          // 1. No disc: parked outside platter, lifted
+          // 2. Disc loaded + paused: stays over disc (leadIn), stylus lifted (-0.22)
+          // 3. Disc loaded + playing: stays over disc (leadIn), stylus dropped (0.0)
+          // 4. Swapping: handled by performVinylRackSwap (lifted & parked clear)
+          const targetYaw = hasRecordReady ? turntable.angles.leadIn : turntable.angles.park;
+          turntable.arm.yaw.rotation.y += (targetYaw - turntable.arm.yaw.rotation.y) * Math.min(1.0, dt * 5.0);
+          const targetLift = (hasRecordReady && state.isPlaying) ? 0.0 : -0.22;
+          turntable.arm.lift.rotation.x += (targetLift - turntable.arm.lift.rotation.x) * Math.min(1.0, dt * 6.0);
+        }
+      }
+
+      if (cdPlayer) {
+        cdPlayer.update(dt, state.isPlaying, clock.elapsedTime, state.title);
+      }
+
+      if (boomboxRoot) {
+        boomboxRoot.scale.setScalar(boomboxBaseScale);
+      }
+
+      if (mediaCrate.group.visible) {
+        mediaCrate.update(dt);
+      }
+
+      controls.update();
+      renderer.render(scene, camera);
+    }
+    animate();
+  </script>
+  <script type="module" src="./js/h5-app.js"></script>
+</body>
+</html>
