@@ -1,4 +1,5 @@
 import { Suspense, useEffect, useState, type ReactNode } from 'react';
+import { getArchiveImageSrc, handleArchiveImageError } from '../lib/imageFallback';
 import {
   ArrowLeft,
   ArrowRight,
@@ -222,8 +223,20 @@ export function ExhibitStage({
           }}
         >
           <img
-            src={exhibit.links.image ?? ''}
+            src={getArchiveImageSrc(
+              exhibit.links.image,
+              exhibit.title.zh,
+              `${exhibit.yearLabel} · ${exhibit.institution.name}`
+            )}
             alt={exhibit.title.zh}
+            referrerPolicy="no-referrer"
+            onError={(e) =>
+              handleArchiveImageError(
+                e,
+                exhibit.title.zh,
+                `${exhibit.yearLabel} · ${exhibit.institution.name}`
+              )
+            }
             style={{
               maxWidth: zoom === 1 ? '100%' : 'none',
               maxHeight: zoom === 1 ? '100%' : 'none',
@@ -369,8 +382,20 @@ export function ExhibitStage({
                   />
                 ) : (
                   <img
-                    src={item.links.image ?? ''}
+                    src={getArchiveImageSrc(
+                      item.links.image,
+                      item.title.zh,
+                      `${item.yearLabel} · ${item.institution.name}`
+                    )}
                     alt={item.title.zh}
+                    referrerPolicy="no-referrer"
+                    onError={(e) =>
+                      handleArchiveImageError(
+                        e,
+                        item.title.zh,
+                        `${item.yearLabel} · ${item.institution.name}`
+                      )
+                    }
                     style={{ width: '100%', height: '100%', objectFit: 'contain' }}
                   />
                 )}

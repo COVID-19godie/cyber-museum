@@ -14,6 +14,7 @@ import {
 } from '../lib/recommender';
 import { SCHOOL_LAB } from '../data/schoolLab';
 import { RETRO_AUDIO_EXHIBITS } from '../data/retroAudioExhibits';
+import { getArchiveImageSrc, handleArchiveImageError } from '../lib/imageFallback';
 
 const SCHOOL_TOTAL = SCHOOL_LAB.length;
 const SCHOOL_CORE = SCHOOL_LAB.filter((item) => item.scope === 'core').length;
@@ -112,11 +113,20 @@ export function EditorialLobby({
 
           <div className="hero-frame">
             <img
-              src={
-                dailyPick.links.image ||
-                'https://images-assets.nasa.gov/image/as11-37-5445/as11-37-5445~medium.jpg'
-              }
+              src={getArchiveImageSrc(
+                dailyPick.links.image,
+                dailyPick.title.zh,
+                `${dailyPick.yearLabel} · ${dailyPick.institution.name}`
+              )}
               alt={dailyPick.title.zh}
+              referrerPolicy="no-referrer"
+              onError={(e) =>
+                handleArchiveImageError(
+                  e,
+                  dailyPick.title.zh,
+                  `${dailyPick.yearLabel} · ${dailyPick.institution.name}`
+                )
+              }
             />
             <div className="hero-caption">
               <div>
@@ -241,9 +251,12 @@ export function EditorialLobby({
         <div className="gallery-grid">
           {personalizedFeed.map(({ archive, reason }) => {
             const b = SCIENCE_BRANCHES.find((x) => x.id === archive.branch);
-            const thumb =
-              archive.links.image ||
-              'https://images-assets.nasa.gov/image/as11-37-5445/as11-37-5445~medium.jpg';
+            const thumb = getArchiveImageSrc(
+              archive.links.image,
+              archive.title.zh,
+              `${archive.yearLabel} · ${archive.institution.name}`,
+              b?.accent
+            );
             return (
               <button
                 key={archive.id}
@@ -251,7 +264,21 @@ export function EditorialLobby({
                 onClick={() => onOpenExhibit(archive.id)}
               >
                 <div className="artifact-media">
-                  <img src={thumb} alt={archive.title.zh} loading="lazy" />
+                  <img
+                    src={thumb}
+                    alt={archive.title.zh}
+                    loading="lazy"
+                    decoding="async"
+                    referrerPolicy="no-referrer"
+                    onError={(e) =>
+                      handleArchiveImageError(
+                        e,
+                        archive.title.zh,
+                        `${archive.yearLabel} · ${archive.institution.name}`,
+                        b?.accent
+                      )
+                    }
+                  />
                   <span className="artifact-badge">{reason}</span>
                 </div>
                 <div className="artifact-body">
@@ -289,7 +316,17 @@ export function EditorialLobby({
             const b = SCIENCE_BRANCHES.find((x) => x.id === c.branch);
             return (
               <div key={c.id} className="curation-card">
-                <img className="curation-thumb" src={c.coverImage} alt={c.title.zh} />
+                <img
+                  className="curation-thumb"
+                  src={getArchiveImageSrc(c.coverImage, c.title.zh, c.subtitle.zh, b?.accent)}
+                  alt={c.title.zh}
+                  loading="lazy"
+                  decoding="async"
+                  referrerPolicy="no-referrer"
+                  onError={(e) =>
+                    handleArchiveImageError(e, c.title.zh, c.subtitle.zh, b?.accent)
+                  }
+                />
                 <div className="curation-body" style={{ flex: 1 }}>
                   <div className="curation-meta" style={{ color: b?.accent }}>
                     {b?.code} · {c.chapters.length} 章节 · 约 {c.estimatedMinutes} 分钟

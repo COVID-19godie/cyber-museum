@@ -6,6 +6,7 @@ import {
   type ResolvedArchive,
 } from '../types/archive';
 import { ensureModelViewer } from '../lib/modelViewer';
+import { getArchiveImageSrc, handleArchiveImageError } from '../lib/imageFallback';
 
 interface ScrollytellingViewProps {
   curations: CurationManifest[];
@@ -127,8 +128,26 @@ export function ScrollytellingView({
               />
             ) : (
               <img
-                src={focusedExhibit?.links.image ?? curation.coverImage}
+                src={getArchiveImageSrc(
+                  focusedExhibit?.links.image ?? curation.coverImage,
+                  focusedExhibit?.title.zh ?? curation.title.zh,
+                  focusedExhibit
+                    ? `${focusedExhibit.yearLabel} · ${focusedExhibit.institution.name}`
+                    : curation.subtitle.zh,
+                  branchMeta?.accent
+                )}
                 alt={focusedExhibit?.title.zh ?? curation.title.zh}
+                referrerPolicy="no-referrer"
+                onError={(e) =>
+                  handleArchiveImageError(
+                    e,
+                    focusedExhibit?.title.zh ?? curation.title.zh,
+                    focusedExhibit
+                      ? `${focusedExhibit.yearLabel} · ${focusedExhibit.institution.name}`
+                      : curation.subtitle.zh,
+                    branchMeta?.accent
+                  )
+                }
               />
             )}
           </div>

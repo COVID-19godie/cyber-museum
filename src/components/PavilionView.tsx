@@ -1,5 +1,6 @@
 import { Suspense, lazy, startTransition, useEffect, useMemo, useState } from 'react';
 import { BookOpen, Compass, ExternalLink, GitBranch, Grid, List, Tag } from 'lucide-react';
+import { getArchiveImageSrc, handleArchiveImageError } from '../lib/imageFallback';
 import type {
   CatalogShardManifest,
   CurationManifest,
@@ -338,9 +339,12 @@ export function PavilionView({
             <div className="gallery-grid">
               {pagedArchives.map((item) => {
                 const lineageCount = item.resolvedFollows.length + item.resolvedPrecedes.length;
-                const thumb =
-                  item.links.image ||
-                  'https://images-assets.nasa.gov/image/as11-37-5445/as11-37-5445~medium.jpg';
+                const thumb = getArchiveImageSrc(
+                  item.links.image,
+                  item.title.zh,
+                  `${item.yearLabel} · ${item.institution.name}`,
+                  meta.accent
+                );
 
                 return (
                   <button
@@ -349,7 +353,21 @@ export function PavilionView({
                     onClick={() => onOpenExhibit(item.id, item)}
                   >
                     <div className="artifact-media">
-                      <img src={thumb} alt={item.title.zh} loading="lazy" decoding="async" />
+                      <img
+                        src={thumb}
+                        alt={item.title.zh}
+                        loading="lazy"
+                        decoding="async"
+                        referrerPolicy="no-referrer"
+                        onError={(e) =>
+                          handleArchiveImageError(
+                            e,
+                            item.title.zh,
+                            `${item.yearLabel} · ${item.institution.name}`,
+                            meta.accent
+                          )
+                        }
+                      />
                       <span className="artifact-badge">
                         {item.mediaLayer === 'native-3d'
                           ? '3D GLB'
