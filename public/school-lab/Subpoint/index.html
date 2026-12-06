@@ -1,0 +1,1154 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>多星仿真 - 卫星轨道可视化终端</title>
+    <style>
+        :root {
+            --bg: #f7f8fb;
+            --bg-accent: #edf2f9;
+            --panel: rgba(255, 255, 255, 0.9);
+            --panel-strong: rgba(255, 255, 255, 0.98);
+            --line: rgba(67, 104, 153, 0.18);
+            --line-strong: rgba(67, 104, 153, 0.32);
+            --text: #1c2a39;
+            --muted: #6a7a8d;
+            --primary: #2c6bed;
+            --primary-soft: rgba(44, 107, 237, 0.12);
+            --warn: #d97706;
+            --danger: #d14343;
+            --success: #1f8f55;
+            --shadow: 0 18px 40px rgba(30, 48, 76, 0.12);
+        }
+
+        * {
+            box-sizing: border-box;
+            user-select: none;
+            outline: none;
+        }
+
+        html, body {
+            width: 100%;
+            min-height: 100%;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background:
+                radial-gradient(circle at top left, rgba(44, 107, 237, 0.1), transparent 22%),
+                radial-gradient(circle at top right, rgba(15, 118, 110, 0.08), transparent 18%),
+                linear-gradient(180deg, #fbfcfe 0%, #f2f5fa 100%);
+            color: var(--text);
+            font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+            overflow: hidden;
+        }
+
+        #layout {
+            display: grid;
+            width: 100vw;
+            height: 100vh;
+            min-height: 100dvh;
+            grid-template-columns: 280px 380px 1fr;
+            grid-template-rows: 1fr 320px;
+            gap: 10px;
+            padding: 10px;
+            background-image:
+                linear-gradient(rgba(104, 132, 177, 0.06) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(104, 132, 177, 0.06) 1px, transparent 1px);
+            background-size: 48px 48px;
+        }
+
+        .panel {
+            background: var(--panel);
+            border: 1px solid var(--line);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: var(--shadow);
+            backdrop-filter: blur(10px);
+            border-radius: 18px;
+        }
+
+        .panel canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+            flex: 1;
+        }
+
+        .panel::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(to right, rgba(44, 107, 237, 0.45) 2px, transparent 2px) 0 0,
+                linear-gradient(to bottom, rgba(44, 107, 237, 0.45) 2px, transparent 2px) 0 0,
+                linear-gradient(to left, rgba(44, 107, 237, 0.45) 2px, transparent 2px) 100% 0,
+                linear-gradient(to bottom, rgba(44, 107, 237, 0.45) 2px, transparent 2px) 100% 0,
+                linear-gradient(to right, rgba(44, 107, 237, 0.45) 2px, transparent 2px) 0 100%,
+                linear-gradient(to top, rgba(44, 107, 237, 0.45) 2px, transparent 2px) 0 100%,
+                linear-gradient(to left, rgba(44, 107, 237, 0.45) 2px, transparent 2px) 100% 100%,
+                linear-gradient(to top, rgba(44, 107, 237, 0.45) 2px, transparent 2px) 100% 100%;
+            background-size: 10px 10px;
+            background-repeat: no-repeat;
+            opacity: 0.28;
+            pointer-events: none;
+            z-index: 10;
+        }
+
+        .scanline {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background: linear-gradient(to bottom, rgba(44, 107, 237, 0), rgba(44, 107, 237, 0) 55%, rgba(44, 107, 237, 0.03) 55%, rgba(44, 107, 237, 0.03));
+            background-size: 100% 6px;
+            z-index: 5;
+            opacity: 0.45;
+        }
+
+        .panel-header {
+            font-family: "Consolas", "SFMono-Regular", monospace;
+            font-size: 11px;
+            color: var(--primary);
+            padding: 10px 14px;
+            background: linear-gradient(90deg, rgba(44, 107, 237, 0.12), transparent);
+            border-bottom: 1px solid var(--line);
+            flex-shrink: 0;
+            z-index: 6;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            letter-spacing: 0.08em;
+        }
+
+        #ctrl-box {
+            grid-column: 1 / 2;
+            grid-row: 1 / 3;
+            border-top: 3px solid var(--danger);
+            background: var(--panel-strong);
+        }
+
+        #lat-box {
+            grid-column: 2 / 3;
+            grid-row: 1 / 2;
+        }
+
+        #earth-box {
+            grid-column: 2 / 3;
+            grid-row: 2 / 3;
+            border: 1px solid rgba(217, 119, 6, 0.35);
+            box-shadow: inset 0 0 40px rgba(255, 255, 255, 0.35), var(--shadow);
+            cursor: grab;
+            touch-action: none;
+        }
+
+        #earth-box.expanded {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: 9999;
+            border: none;
+            border-radius: 0;
+            background: #f7f8fb;
+        }
+
+        #map-box {
+            grid-column: 3 / 4;
+            grid-row: 1 / 2;
+            border-left: 1px dashed var(--line);
+            border-bottom: 1px dashed var(--line);
+        }
+
+        #lon-box {
+            grid-column: 3 / 4;
+            grid-row: 2 / 3;
+            border-top: none;
+            border-left: 1px solid var(--line);
+        }
+
+        .ctrl-group {
+            padding: 15px;
+            border-bottom: 1px solid rgba(67, 104, 153, 0.1);
+            position: relative;
+        }
+
+        .ctrl-group::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 4px;
+            height: 4px;
+            background: var(--primary);
+            opacity: 0.45;
+        }
+
+        label {
+            display: block;
+            font-size: 11px;
+            color: var(--muted);
+            margin-bottom: 6px;
+            letter-spacing: 0.08em;
+        }
+
+        .val-disp {
+            float: right;
+            color: var(--primary);
+            font-family: "Consolas", "SFMono-Regular", monospace;
+            font-size: 12px;
+        }
+
+        input[type=range] {
+            width: 100%;
+            height: 6px;
+            background: #d8e3f4;
+            appearance: none;
+            margin-top: 8px;
+            border: 1px solid #c8d4e8;
+            border-radius: 999px;
+        }
+
+        input[type=range]::-webkit-slider-thumb {
+            appearance: none;
+            width: 18px;
+            height: 18px;
+            background: #fff;
+            cursor: pointer;
+            border: 2px solid var(--primary);
+            border-radius: 50%;
+            box-shadow: 0 4px 10px rgba(44, 107, 237, 0.2);
+        }
+
+        select {
+            width: 100%;
+            background: #fff;
+            color: var(--text);
+            border: 1px solid #cbd6e6;
+            padding: 11px 12px;
+            font-size: 12px;
+            margin-top: 5px;
+            font-family: inherit;
+            border-radius: 12px;
+        }
+
+        .toggle-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-top: 12px;
+            background: rgba(44, 107, 237, 0.04);
+            padding: 12px;
+            border-left: 3px solid #cad6ea;
+            transition: 0.2s;
+            border-radius: 12px;
+        }
+
+        .toggle-row:hover {
+            border-left-color: var(--primary);
+            background: rgba(44, 107, 237, 0.08);
+        }
+
+        input[type=checkbox] {
+            accent-color: var(--primary);
+            cursor: pointer;
+            width: 18px;
+            height: 18px;
+            flex: 0 0 auto;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 20px;
+            padding: 14px;
+            background: linear-gradient(135deg, var(--primary), #5f8ef2);
+            border: 1px solid transparent;
+            color: #fff;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.2s;
+            letter-spacing: 0.12em;
+            font-size: 12px;
+            font-family: inherit;
+            border-radius: 14px;
+        }
+
+        button:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 12px 24px rgba(44, 107, 237, 0.22);
+        }
+
+        #sat-list {
+            margin-top: 10px;
+            max-height: 220px;
+            overflow-y: auto;
+            padding-right: 5px;
+        }
+
+        .sat-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 12px;
+            margin-bottom: 6px;
+            background: rgba(255, 255, 255, 0.75);
+            border: 1px solid #d6dfed;
+            font-size: 11px;
+            cursor: pointer;
+            transition: 0.2s;
+            border-radius: 12px;
+        }
+
+        .sat-item:hover {
+            border-color: var(--primary);
+        }
+
+        .sat-item.active {
+            background: rgba(44, 107, 237, 0.08);
+            border-color: var(--primary);
+            color: var(--text);
+            box-shadow: inset 3px 0 0 var(--primary);
+        }
+
+        #watermark {
+            position: absolute;
+            bottom: 8px;
+            right: 12px;
+            text-align: right;
+            color: rgba(28, 42, 57, 0.22);
+            font-size: 12px;
+            font-family: "KaiTi", "STKaiti", serif;
+            pointer-events: none;
+            z-index: 100;
+        }
+
+        #three-container,
+        #three-container canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+
+        #three-container canvas {
+            touch-action: none;
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: rgba(67, 104, 153, 0.08);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: rgba(67, 104, 153, 0.4);
+            border-radius: 999px;
+        }
+
+        @media (max-width: 1180px) {
+            body {
+                overflow: auto;
+            }
+
+            #layout {
+                width: 100%;
+                height: auto;
+                min-height: 100dvh;
+                grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+                grid-template-rows: auto auto auto;
+            }
+
+            #ctrl-box {
+                grid-column: 1 / 3;
+                grid-row: 1 / 2;
+            }
+
+            #earth-box {
+                grid-column: 1 / 2;
+                grid-row: 2 / 3;
+                min-height: 360px;
+            }
+
+            #map-box {
+                grid-column: 2 / 3;
+                grid-row: 2 / 3;
+                min-height: 360px;
+            }
+
+            #lat-box {
+                grid-column: 1 / 2;
+                grid-row: 3 / 4;
+                min-height: 260px;
+            }
+
+            #lon-box {
+                grid-column: 2 / 3;
+                grid-row: 3 / 4;
+                min-height: 260px;
+            }
+        }
+
+        @media (max-width: 760px) {
+            body {
+                overflow: auto;
+            }
+
+            #layout {
+                grid-template-columns: 1fr;
+                grid-template-rows: auto;
+                height: auto;
+                padding:
+                    max(10px, env(safe-area-inset-top))
+                    max(10px, env(safe-area-inset-right))
+                    max(10px, env(safe-area-inset-bottom))
+                    max(10px, env(safe-area-inset-left));
+            }
+
+            #ctrl-box,
+            #lat-box,
+            #earth-box,
+            #map-box,
+            #lon-box {
+                grid-column: auto;
+                grid-row: auto;
+                min-height: 280px;
+            }
+
+            #ctrl-box {
+                min-height: auto;
+            }
+
+            #earth-box,
+            #map-box {
+                min-height: 320px;
+            }
+
+            .panel {
+                border-radius: 16px;
+            }
+
+            .panel-header {
+                padding: 12px 14px;
+                font-size: 12px;
+            }
+
+            .ctrl-group {
+                padding: 16px 14px;
+            }
+
+            label,
+            .sat-item,
+            button,
+            select,
+            .toggle-row,
+            #watermark {
+                font-size: 12px;
+            }
+
+            button {
+                padding: 16px;
+            }
+
+            #sat-list {
+                max-height: 260px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div id="layout">
+    <div id="ctrl-box" class="panel">
+        <div class="scanline"></div>
+        <div class="panel-header" style="color: var(--danger);">/// SYSTEM CONTROL</div>
+        <div style="padding:10px; flex:1; overflow-y:auto;">
+            <div class="ctrl-group">
+                <label>ORBIT RADIUS (Re)</label>
+                <input type="range" id="inp-r" min="5.5" max="15" step="0.1" value="10.0">
+                <div id="txt-r" class="val-disp">10.0</div>
+            </div>
+            <div class="ctrl-group">
+                <label>INCLINATION (Deg)</label>
+                <input type="range" id="inp-inc" min="0" max="90" step="1" value="55">
+                <div id="txt-inc" class="val-disp">55°</div>
+            </div>
+            <div class="ctrl-group">
+                <label>CONFIG</label>
+                <select id="inp-dir">
+                    <option value="1">PROGRADE [顺行]</option>
+                    <option value="-1">RETROGRADE [逆行]</option>
+                </select>
+                <div class="toggle-row">
+                    <span>SHOW ORBIT TRAILS</span>
+                    <input type="checkbox" id="inp-show-orbit" checked>
+                </div>
+                <div class="toggle-row">
+                    <span style="color: var(--warn);">PROJECTION LINES (3D)</span>
+                    <input type="checkbox" id="inp-show-drop" checked>
+                </div>
+            </div>
+            <div class="ctrl-group" style="border:none;">
+                <label>SIMULATED VELOCITY</label>
+                <div id="txt-v" style="font-size:20px; color:var(--success); text-align:right; margin-top:5px;">3.07 km/s</div>
+                <button onclick="deploySat()">[+] DEPLOY SATELLITE</button>
+            </div>
+            <div style="border-top:1px solid #d6dfed; margin-top:10px; padding-top:10px;">
+                <label>ACTIVE UNITS (DEL to Remove)</label>
+                <div id="sat-list"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="lat-box" class="panel">
+        <div class="scanline"></div>
+        <div class="panel-header">LATITUDE SPECTRUM (Y-T)</div>
+        <canvas id="cvs-lat"></canvas>
+    </div>
+
+    <div id="earth-box" class="panel" ondblclick="toggleFullscreen()">
+        <div id="three-container"></div>
+        <div style="position:absolute; top:8px; left:10px; font-size:10px; color:var(--warn); font-family:'Consolas', monospace; pointer-events:none; z-index:10;">
+            :: REALTIME 3D VIEW ::
+        </div>
+        <div style="position:absolute; bottom:8px; right:10px; font-size:9px; color:rgba(28,42,57,0.35); pointer-events:none; z-index:10;">
+            [DBL-CLICK TO EXPAND]
+        </div>
+    </div>
+    <div id="map-box" class="panel">
+        <div class="scanline"></div>
+        <div class="panel-header">GLOBAL TRACKING (MERCATOR)</div>
+        <canvas id="cvs-map"></canvas>
+        <div id="watermark">南阳一中 张铁成<br>公众号：戎悟物理 珍珠成器</div>
+    </div>
+
+    <div id="lon-box" class="panel">
+        <div class="scanline"></div>
+        <div class="panel-header">LONGITUDE HISTORY (X-T)</div>
+        <canvas id="cvs-lon"></canvas>
+    </div>
+</div>
+
+<script>
+    const THREE_SCRIPT_FALLBACKS = [
+        "https://cdn.staticfile.net/three.js/0.128.0/three.min.js",
+        "https://cdn.bootcdn.net/ajax/libs/three.js/r128/three.min.js",
+        "https://lib.baomitu.com/three.js/r128/three.min.js",
+        "https://unpkg.com/three@0.128.0/build/three.min.js"
+    ];
+    const ORBIT_SCRIPT_FALLBACKS = [
+        "https://cdn.staticfile.net/three.js/0.128.0/examples/js/controls/OrbitControls.js",
+        "https://cdn.bootcdn.net/ajax/libs/three.js/r128/examples/js/controls/OrbitControls.js",
+        "https://lib.baomitu.com/three.js/r128/examples/js/controls/OrbitControls.js",
+        "https://unpkg.com/three@0.128.0/examples/js/controls/OrbitControls.js"
+    ];
+
+    function loadScriptSequentially(urls, globalCheck, label, index = 0) {
+        return new Promise((resolve, reject) => {
+            if (globalCheck()) {
+                resolve("already-loaded");
+                return;
+            }
+            if (index >= urls.length) {
+                reject(new Error(label + " all sources failed"));
+                return;
+            }
+            const script = document.createElement("script");
+            script.src = urls[index];
+            script.onload = () => {
+                if (globalCheck()) {
+                    console.info(label + " loaded from:", urls[index]);
+                    resolve(urls[index]);
+                    return;
+                }
+                script.remove();
+                loadScriptSequentially(urls, globalCheck, label, index + 1).then(resolve).catch(reject);
+            };
+            script.onerror = () => {
+                console.warn(label + " failed:", urls[index]);
+                script.remove();
+                loadScriptSequentially(urls, globalCheck, label, index + 1).then(resolve).catch(reject);
+            };
+            document.head.appendChild(script);
+        });
+    }
+
+    async function ensureDependencies() {
+        await loadScriptSequentially(THREE_SCRIPT_FALLBACKS, () => typeof window.THREE !== "undefined", "THREE");
+        await loadScriptSequentially(
+            ORBIT_SCRIPT_FALLBACKS,
+            () => typeof window.THREE !== "undefined" && typeof window.THREE.OrbitControls !== "undefined",
+            "OrbitControls"
+        );
+    }
+
+    const CONF = {
+        R_VISUAL: 5.5,
+        T_EARTH: 24.0,
+        TRAIL_MAX: 15000,
+        TIME_SCALE_X: 15,
+        TIME_SCALE_Y: 20
+    };
+    const OMEGA_E = (2 * Math.PI) / CONF.T_EARTH;
+    const PALETTE = ["#d14343", "#1f8f55", "#d97706", "#2c6bed", "#7c3aed", "#0f766e", "#111827"];
+
+    let scene;
+    let camera;
+    let renderer;
+    let earthGroup;
+    let earthMesh;
+    let mapTex;
+    let sats = [];
+    let deletedSats = [];
+    let activeId = -1;
+    let showOrbits = true;
+    let showDropLines = true;
+    let clock = null;
+
+    window.addEventListener("load", async () => {
+        try {
+            await ensureDependencies();
+        } catch (err) {
+            console.error("3D dependency load failed:", err);
+            const box = document.getElementById("three-container");
+            box.innerHTML = "<div style='display:flex;align-items:center;justify-content:center;height:100%;padding:20px;color:#d14343;text-align:center;'>3D 组件加载失败，请检查网络后刷新页面。</div>";
+            document.getElementById("earth-box").style.cursor = "default";
+            return;
+        }
+
+        clock = new THREE.Clock();
+        mapTex = genMap();
+        init3D();
+        updateUI();
+        deploySat();
+        animate();
+
+        ["inp-r", "inp-inc", "inp-dir"].forEach((id) => {
+            document.getElementById(id).addEventListener("input", updateUI);
+        });
+
+        document.getElementById("inp-show-orbit").addEventListener("change", (e) => {
+            showOrbits = e.target.checked;
+            sats.forEach((s) => {
+                if (s.orbitLine) {
+                    s.orbitLine.visible = s.visible && showOrbits;
+                }
+            });
+        });
+
+        document.getElementById("inp-show-drop").addEventListener("change", (e) => {
+            showDropLines = e.target.checked;
+            sats.forEach((s) => {
+                if (s.dropLine) {
+                    s.dropLine.visible = s.visible && showDropLines;
+                }
+            });
+        });
+
+        window.addEventListener("resize", onResize);
+        window.addEventListener("keydown", (e) => {
+            if (e.key === "Delete" || e.key === "Backspace") {
+                deleteActiveSat();
+            }
+            if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z") {
+                undoDelete();
+            }
+        });
+    });
+
+    function deleteActiveSat() {
+        if (activeId === -1) {
+            return;
+        }
+        const idx = sats.findIndex((s) => s.id === activeId);
+        if (idx > -1) {
+            const removed = sats.splice(idx, 1)[0];
+            removed.setVisibility(false);
+            deletedSats.push(removed);
+            activeId = sats.length > 0 ? sats[Math.max(0, idx - 1)].id : -1;
+            renderList();
+        }
+    }
+
+    function undoDelete() {
+        if (deletedSats.length === 0) {
+            return;
+        }
+        const s = deletedSats.pop();
+        s.setVisibility(true);
+        sats.push(s);
+        activeId = s.id;
+        renderList();
+    }
+
+    function toggleFullscreen() {
+        const box = document.getElementById("earth-box");
+        box.classList.toggle("expanded");
+        setTimeout(onResize, 50);
+        setTimeout(onResize, 450);
+    }
+
+    function genMap() {
+        const c = document.createElement("canvas");
+        c.width = 2048;
+        c.height = 1024;
+        const ctx = c.getContext("2d");
+        const w = c.width;
+        const h = c.height;
+        const g = ctx.createLinearGradient(0, 0, 0, h);
+        g.addColorStop(0, "#f8fbff");
+        g.addColorStop(1, "#ebf1f9");
+        ctx.fillStyle = g;
+        ctx.fillRect(0, 0, w, h);
+
+        ctx.strokeStyle = "rgba(44,107,237,0.08)";
+        ctx.lineWidth = 1;
+        for (let i = 1; i < 12; i += 1) {
+            const x = i * w / 12;
+            ctx.beginPath();
+            ctx.moveTo(x, 0);
+            ctx.lineTo(x, h);
+            ctx.stroke();
+        }
+        for (let i = 1; i < 6; i += 1) {
+            const y = i * h / 6;
+            ctx.beginPath();
+            ctx.moveTo(0, y);
+            ctx.lineTo(w, y);
+            ctx.stroke();
+        }
+        ctx.strokeStyle = "rgba(44,107,237,0.55)";
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(0, h / 2);
+        ctx.lineTo(w, h / 2);
+        ctx.stroke();
+
+        const tx = (lon) => (lon + 180) / 360 * w;
+        const ty = (lat) => (1 - (lat + 90) / 180) * h;
+        ctx.fillStyle = "rgba(44,107,237,0.04)";
+        ctx.strokeStyle = "rgba(44,107,237,0.3)";
+        ctx.lineWidth = 1.5;
+        const polys = [
+            [[-170, 70], [-100, 60], [-60, 10], [-75, -50], [-100, 50]],
+            [[-10, 35], [50, 30], [30, -30], [10, -30], [-15, 10]],
+            [[-10, 40], [60, 30], [100, 10], [120, 30], [180, 70], [0, 70]],
+            [[115, -20], [150, -20], [150, -40], [115, -40]]
+        ];
+        polys.forEach((p) => {
+            ctx.beginPath();
+            p.forEach((pt, i) => {
+                if (i === 0) {
+                    ctx.moveTo(tx(pt[0]), ty(pt[1]));
+                } else {
+                    ctx.lineTo(tx(pt[0]), ty(pt[1]));
+                }
+            });
+            ctx.closePath();
+            ctx.fill();
+            ctx.stroke();
+        });
+
+        ctx.strokeStyle = "#d97706";
+        ctx.lineWidth = 2;
+        ctx.fillStyle = "rgba(217,119,6,0.1)";
+        const cn = [[75, 40], [85, 48], [130, 50], [125, 30], [115, 22], [100, 22], [85, 28]];
+        ctx.beginPath();
+        cn.forEach((pt, i) => {
+            if (i === 0) {
+                ctx.moveTo(tx(pt[0]), ty(pt[1]));
+            } else {
+                ctx.lineTo(tx(pt[0]), ty(pt[1]));
+            }
+        });
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+        return c;
+    }
+
+    function init3D() {
+        const d = document.getElementById("three-container");
+        const w = Math.max(d.clientWidth, 1);
+        const h = Math.max(d.clientHeight, 1);
+
+        scene = new THREE.Scene();
+        scene.fog = new THREE.FogExp2(0xf1f5fb, 0.025);
+
+        camera = new THREE.PerspectiveCamera(30, w / h, 0.1, 1000);
+        camera.position.set(25, 12, 25);
+
+        renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+        renderer.setSize(w, h, false);
+        d.appendChild(renderer.domElement);
+
+        const controls = new THREE.OrbitControls(camera, renderer.domElement);
+        controls.enableDamping = true;
+        controls.enablePan = false;
+
+        scene.add(new THREE.AmbientLight(0x7b8da7));
+        const l = new THREE.DirectionalLight(0xffffff, 1.5);
+        l.position.set(10, 5, 10);
+        scene.add(l);
+        const rim = new THREE.DirectionalLight(0x7aa7ff, 1.0);
+        rim.position.set(-10, 0, -5);
+        scene.add(rim);
+
+        earthGroup = new THREE.Group();
+        earthGroup.rotation.z = 23.44 * Math.PI / 180;
+        scene.add(earthGroup);
+
+        const tex = new THREE.CanvasTexture(mapTex);
+        const mat = new THREE.MeshPhongMaterial({
+            map: tex,
+            shininess: 26,
+            emissive: 0xe8f1ff,
+            emissiveIntensity: 0.2
+        });
+        earthMesh = new THREE.Mesh(new THREE.SphereGeometry(CONF.R_VISUAL, 64, 64), mat);
+        earthMesh.geometry.rotateY(-Math.PI / 2);
+        earthGroup.add(earthMesh);
+
+        earthGroup.add(new THREE.ArrowHelper(new THREE.Vector3(0, 1, 0), new THREE.Vector3(0, -7, 0), 14, 0x2c6bed, 1, 0.6));
+    }
+    class Satellite {
+        constructor(id, r, inc, dir) {
+            this.id = id;
+            this.r = r;
+            this.inc = inc;
+            this.dir = dir;
+            this.omega = (2 * Math.PI * Math.sqrt(Math.pow(10, 3) / Math.pow(r, 3))) / 24 * dir;
+            this.color = PALETTE[sats.length % PALETTE.length];
+            this.phase = Math.random() * Math.PI * 2;
+            this.hist = [];
+            this.trackPoints = [];
+            this.visible = true;
+
+            const curve = new THREE.EllipseCurve(0, 0, r, r, 0, 2 * Math.PI);
+            const geo = new THREE.BufferGeometry().setFromPoints(curve.getPoints(128));
+            this.orbitLine = new THREE.Line(
+                geo,
+                new THREE.LineBasicMaterial({ color: this.color, opacity: 0.35, transparent: true })
+            );
+            this.orbitLine.rotation.x = Math.PI / 2 + THREE.Math.degToRad(inc);
+            this.orbitLine.visible = showOrbits;
+            earthGroup.add(this.orbitLine);
+
+            this.mesh = new THREE.Mesh(
+                new THREE.SphereGeometry(0.3),
+                new THREE.MeshBasicMaterial({ color: this.color })
+            );
+            earthGroup.add(this.mesh);
+
+            this.surfaceMarker = new THREE.Mesh(
+                new THREE.SphereGeometry(0.15),
+                new THREE.MeshBasicMaterial({ color: this.color })
+            );
+            earthMesh.add(this.surfaceMarker);
+
+            const lineGeo = new THREE.BufferGeometry();
+            lineGeo.setAttribute("position", new THREE.BufferAttribute(new Float32Array(6), 3));
+            this.dropLine = new THREE.Line(
+                lineGeo,
+                new THREE.LineBasicMaterial({ color: this.color, opacity: 0.45, transparent: true })
+            );
+            this.dropLine.visible = showDropLines;
+            scene.add(this.dropLine);
+
+            this.trackGeo = new THREE.BufferGeometry();
+            this.trackPositions = new Float32Array(CONF.TRAIL_MAX * 3);
+            this.trackGeo.setAttribute("position", new THREE.BufferAttribute(this.trackPositions, 3));
+            this.trackLine = new THREE.Line(
+                this.trackGeo,
+                new THREE.LineBasicMaterial({ color: this.color, transparent: true, opacity: 0.8 })
+            );
+            earthMesh.add(this.trackLine);
+        }
+
+        setVisibility(val) {
+            this.visible = val;
+            this.mesh.visible = val;
+            this.orbitLine.visible = val && showOrbits;
+            this.dropLine.visible = val && showDropLines;
+            this.surfaceMarker.visible = val;
+            this.trackLine.visible = val;
+        }
+
+        update(t) {
+            const ang = this.omega * t * 2.0 + this.phase;
+            const ir = THREE.Math.degToRad(this.inc);
+            const vLocal = new THREE.Vector3(this.r * Math.cos(ang), this.r * Math.sin(ang), 0);
+            vLocal.applyAxisAngle(new THREE.Vector3(1, 0, 0), Math.PI / 2 + ir);
+            this.mesh.position.copy(vLocal);
+
+            const satWorldPos = new THREE.Vector3();
+            this.mesh.getWorldPosition(satWorldPos);
+            const satLocalToEarth = earthMesh.worldToLocal(satWorldPos.clone());
+            const surfPosLocal = satLocalToEarth.normalize().multiplyScalar(CONF.R_VISUAL + 0.05);
+            this.surfaceMarker.position.copy(surfPosLocal);
+
+            this.trackPoints.push(surfPosLocal.clone());
+            if (this.trackPoints.length > CONF.TRAIL_MAX) {
+                this.trackPoints.shift();
+            }
+            this.update3DTrack();
+
+            const p1 = new THREE.Vector3();
+            this.mesh.getWorldPosition(p1);
+            const p2 = new THREE.Vector3();
+            this.surfaceMarker.getWorldPosition(p2);
+            const p = this.dropLine.geometry.attributes.position.array;
+            p[0] = p1.x;
+            p[1] = p1.y;
+            p[2] = p1.z;
+            p[3] = p2.x;
+            p[4] = p2.y;
+            p[5] = p2.z;
+            this.dropLine.geometry.attributes.position.needsUpdate = true;
+
+            const lat = Math.asin(vLocal.y / this.r);
+            let lon = Math.atan2(vLocal.z, vLocal.x) - (OMEGA_E * t * 2.0);
+            lon = lon % (2 * Math.PI);
+            if (lon > Math.PI) {
+                lon -= 2 * Math.PI;
+            }
+            if (lon < -Math.PI) {
+                lon += 2 * Math.PI;
+            }
+
+            if (renderer.info.render.frame % 3 === 0) {
+                this.hist.push({ lat, lon, t });
+                if (this.hist.length > CONF.TRAIL_MAX / 3) {
+                    this.hist.shift();
+                }
+            }
+        }
+
+        update3DTrack() {
+            const len = this.trackPoints.length;
+            for (let i = 0; i < len; i += 1) {
+                const pt = this.trackPoints[i];
+                this.trackPositions[i * 3] = pt.x;
+                this.trackPositions[i * 3 + 1] = pt.y;
+                this.trackPositions[i * 3 + 2] = pt.z;
+            }
+            this.trackGeo.setDrawRange(0, len);
+            this.trackGeo.attributes.position.needsUpdate = true;
+        }
+    }
+
+    function drawCharts() {
+        const cM = document.getElementById("cvs-map");
+        const ctxM = resizeCanvas(cM);
+        const mapW = cM.clientWidth;
+        const mapH = cM.clientHeight;
+        ctxM.clearRect(0, 0, mapW, mapH);
+        ctxM.drawImage(mapTex, 0, 0, mapW, mapH);
+        drawGridText(ctxM, mapW, mapH);
+
+        const cL = document.getElementById("cvs-lat");
+        const ctxL = resizeCanvas(cL);
+        const latW = cL.clientWidth;
+        const latH = cL.clientHeight;
+        ctxL.clearRect(0, 0, latW, latH);
+        drawGridLines(ctxL, "lat", latW, latH);
+
+        const cLo = document.getElementById("cvs-lon");
+        const ctxLo = resizeCanvas(cLo);
+        const lonW = cLo.clientWidth;
+        const lonH = cLo.clientHeight;
+        ctxLo.clearRect(0, 0, lonW, lonH);
+        drawGridLines(ctxLo, "lon", lonW, lonH);
+
+        sats.forEach((sat) => {
+            drawTraj(ctxM, sat, "map", mapW, mapH);
+            drawTraj(ctxL, sat, "lat", latW, latH);
+            drawTraj(ctxLo, sat, "lon", lonW, lonH);
+        });
+    }
+
+    function drawTraj(ctx, sat, mode, w, h) {
+        const pts = sat.hist;
+        if (pts.length < 2) {
+            return;
+        }
+        const now = clock.getElapsedTime();
+
+        ctx.beginPath();
+        ctx.strokeStyle = sat.color;
+        ctx.lineWidth = 2;
+        ctx.shadowBlur = 6;
+        ctx.shadowColor = sat.color;
+
+        let first = true;
+        for (let i = 0; i < pts.length; i += 1) {
+            const p = pts[i];
+            let x;
+            let y;
+
+            if (mode === "map") {
+                x = (p.lon + Math.PI) / (2 * Math.PI) * w;
+                y = (1 - (p.lat + Math.PI / 2) / Math.PI) * h;
+            } else if (mode === "lat") {
+                x = w - (now - p.t) * CONF.TIME_SCALE_Y;
+                y = (1 - (p.lat + Math.PI / 2) / Math.PI) * h;
+                if (x < 0) {
+                    continue;
+                }
+            } else {
+                x = (p.lon + Math.PI) / (2 * Math.PI) * w;
+                y = (now - p.t) * CONF.TIME_SCALE_X;
+            }
+
+            let jump = false;
+            if (!first && mode !== "lat" && Math.abs(p.lon - pts[i - 1].lon) > 4) {
+                jump = true;
+            }
+            if (first || jump) {
+                ctx.moveTo(x, y);
+            } else {
+                ctx.lineTo(x, y);
+            }
+            first = false;
+        }
+        ctx.stroke();
+        ctx.shadowBlur = 0;
+
+        if (mode === "map") {
+            const l = pts[pts.length - 1];
+            const lx = (l.lon + Math.PI) / (2 * Math.PI) * w;
+            const ly = (1 - (l.lat + Math.PI / 2) / Math.PI) * h;
+            ctx.fillStyle = sat.color;
+            ctx.beginPath();
+            ctx.arc(lx, ly, 4, 0, Math.PI * 2);
+            ctx.fill();
+            if (sat.id === activeId) {
+                ctx.strokeStyle = "rgba(28,42,57,0.35)";
+                ctx.setLineDash([2, 4]);
+                ctx.beginPath();
+                ctx.moveTo(0, ly);
+                ctx.lineTo(w, ly);
+                ctx.stroke();
+                ctx.beginPath();
+                ctx.moveTo(lx, 0);
+                ctx.lineTo(lx, h);
+                ctx.stroke();
+                ctx.setLineDash([]);
+            }
+        }
+    }
+
+    function drawGridText(ctx, w, h) {
+        ctx.fillStyle = "rgba(44,107,237,0.45)";
+        ctx.font = "9px Consolas";
+        for (let lo = -180; lo <= 180; lo += 60) {
+            ctx.fillText(lo, (lo + 180) / 360 * w + 2, h - 5);
+        }
+        for (let la = -60; la <= 60; la += 30) {
+            ctx.fillText(la, 2, (1 - (la + 90) / 180) * h - 2);
+        }
+    }
+    function drawGridLines(ctx, mode, w, h) {
+        ctx.strokeStyle = "rgba(44,107,237,0.12)";
+        ctx.beginPath();
+        if (mode === "lat") {
+            for (let i = 1; i < 4; i += 1) {
+                const y = i * h / 4;
+                ctx.moveTo(0, y);
+                ctx.lineTo(w, y);
+            }
+            ctx.stroke();
+            ctx.strokeStyle = "rgba(44,107,237,0.55)";
+            ctx.beginPath();
+            ctx.moveTo(0, h / 2);
+            ctx.lineTo(w, h / 2);
+            ctx.stroke();
+        } else {
+            for (let i = 1; i < 6; i += 1) {
+                const x = i * w / 6;
+                ctx.moveTo(x, 0);
+                ctx.lineTo(x, h);
+            }
+            ctx.stroke();
+        }
+    }
+
+    function animate() {
+        requestAnimationFrame(animate);
+        const t = clock.getElapsedTime();
+
+        if (earthMesh) {
+            earthMesh.rotation.y = OMEGA_E * t * 2.0;
+        }
+
+        sats.forEach((s) => s.update(t));
+        drawCharts();
+        renderer.render(scene, camera);
+    }
+
+    function updateUI() {
+        const r = parseFloat(document.getElementById("inp-r").value);
+        document.getElementById("txt-r").innerText = r.toFixed(1);
+        document.getElementById("txt-inc").innerText = document.getElementById("inp-inc").value + "°";
+        document.getElementById("txt-v").innerText = (Math.sqrt(10 / r) * 3.07).toFixed(2) + " km/s";
+    }
+
+    function deploySat() {
+        const r = parseFloat(document.getElementById("inp-r").value);
+        const inc = parseFloat(document.getElementById("inp-inc").value);
+        const dir = parseInt(document.getElementById("inp-dir").value, 10);
+        const s = new Satellite(Date.now() + Math.random(), r, inc, dir);
+        sats.push(s);
+        activeId = s.id;
+        renderList();
+    }
+
+    function renderList() {
+        const d = document.getElementById("sat-list");
+        d.innerHTML = "";
+        sats.forEach((s, idx) => {
+            const el = document.createElement("div");
+            el.className = "sat-item " + (s.id === activeId ? "active" : "");
+            el.innerHTML = "<span>UNIT " + (idx + 1) + "</span><span style='color:" + s.color + "; font-size:10px;'>Inc: " + s.inc + "°</span>";
+            el.onclick = () => {
+                activeId = s.id;
+                renderList();
+            };
+            d.appendChild(el);
+        });
+        d.scrollTop = d.scrollHeight;
+    }
+
+    function resizeCanvas(canvas) {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const width = Math.max(1, Math.round(canvas.clientWidth * dpr));
+        const height = Math.max(1, Math.round(canvas.clientHeight * dpr));
+        if (canvas.width !== width || canvas.height !== height) {
+            canvas.width = width;
+            canvas.height = height;
+        }
+        const ctx = canvas.getContext("2d");
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        return ctx;
+    }
+
+    function onResize() {
+        const c = document.getElementById("three-container");
+        if (c && camera && renderer) {
+            const width = Math.max(c.clientWidth, 1);
+            const height = Math.max(c.clientHeight, 1);
+            camera.aspect = width / height;
+            camera.updateProjectionMatrix();
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+            renderer.setSize(width, height, false);
+        }
+    }
+</script>
+</body>
+</html>
