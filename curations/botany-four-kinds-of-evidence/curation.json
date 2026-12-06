@@ -1,0 +1,81 @@
+{
+  "$schema": "../../schemas/curation.schema.json",
+  "id": "botany-four-kinds-of-evidence",
+  "branch": "bioscience",
+  "title": {
+    "zh": "植物的四种证据：药典、解剖、标本、模型",
+    "en": "Four Kinds of Evidence for a Plant: Pharmacopoeia, Dissection, Specimen, Model"
+  },
+  "subtitle": {
+    "zh": "一棵草要变成知识，先得被写成字、拆成件、压成纸、做成可以拆开的东西",
+    "en": "Before a Herb Becomes Knowledge It Must Be Written, Taken Apart, Pressed Flat, and Rebuilt as Something You Can Open"
+  },
+  "coverImage": "https://coimages.sciencemuseumgroup.org.uk/370/661/large_a642914_0050__0001_.jpg",
+  "leadCurator": "COVID-19godie",
+  "estimatedMinutes": 10,
+  "chapters": [
+    {
+      "era": "1603 – 1650 · 药典：两套知识各自工作",
+      "headline": {
+        "zh": "一部刻出来的书，与一段运过来的树皮",
+        "en": "A Book That Was Carved, and a Bark That Was Shipped"
+      },
+      "narrative": {
+        "zh": "李时珍取消了「上中下三品」的药效分级，改用十六部六十类的自然序列，每味药按释名、集解、正误、修治、气味、主治、发明、附方八段展开——一部以形态与生境为依据的博物志。同一时期的南美，金鸡纳树皮正被装船运往罗马的药房，磨成粉、兑进牛奶，用来治一种当时还不知道病因的病。两套知识体系的工作方式完全不同：一套靠刻书累积，一套靠商船试错；但都在做同一件事——建立「什么治什么」的对应关系，然后再慢慢追问为什么。",
+        "en": "Li Shizhen abolished the old three-tier ranking by potency and replaced it with a natural order of sixteen sections and sixty classes, each drug laid out in eight fixed headings from naming to prescriptions — a natural history ordered by form and habitat. In the same decades, cinchona bark was being shipped from South America to Roman pharmacies, ground up and mixed with milk for a disease whose cause was unknown. Two knowledge systems working very differently — one accumulating through print, one through shipping and trial — yet both building the same thing: a map from 'what' to 'what it cures', with the 'why' to be filled in much later."
+      },
+      "exhibitIds": [
+        "bencao-gangmu-1603",
+        "cinchona-bark-1650"
+      ],
+      "highlightId": "bencao-gangmu-1603"
+    },
+    {
+      "era": "约 1780 · 解剖：把花拆开",
+      "headline": {
+        "zh": "分类学需要一个动作，而它需要一件工具",
+        "en": "Taxonomy Needs a Gesture, and the Gesture Needs a Tool"
+      },
+      "narrative": {
+        "zh": "林奈的系统把植物分类建在花蕊上：几枚、怎么着生、是否连合。这套系统之所以能推广，是因为它在野外可操作——只要你能把花拆开、数清花蕊。植物学显微镜就是为这个动作做的：一枚短焦透镜、一只可翻转的载物环、几片开孔的象牙片，人的手可以从任何角度伸进去拨、撕、挑。它不是复式显微镜的低配版，它是另一种工作台：一个观察窗，一个能动手的台面。",
+        "en": "Linnaeus built classification on stamens: how many, how inserted, whether fused. The system spread because it was workable in the field — provided you could open a flower and count. The botanical microscope exists for that gesture: one short-focus lens, a stage ring you can flip, slotted ivory slides, and room for a hand to reach in and tease, tear, pick. It is not a cheaper compound microscope; it is another kind of bench — not a window but a work surface."
+      },
+      "exhibitIds": [
+        "botanic-microscope-1780"
+      ],
+      "highlightId": "botanic-microscope-1780"
+    },
+    {
+      "era": "1830 – 1883 · 证据：物产与凭证",
+      "headline": {
+        "zh": "一只瓶子证明它值钱，一张纸证明它是它",
+        "en": "One Jar Proves It Is Worth Money; One Sheet Proves It Is What It Says"
+      },
+      "narrative": {
+        "zh": "十九世纪把植物做成了两种标准化对象。一种是物产：草棉被装进玻璃筒，产地毛里求斯、装瓶英格兰、标签印刷——可陈列、可寄送、可比较，植物在这里是商品。另一种是凭证：李斯特夫妇把 1883 年旅行中采到的植物压成 53 张卡纸，写拉丁名、写地点、写上日期，两人的笔迹并排——标本在这里是证据，能被邮寄、被并排比对、被一百年后的人重新鉴定。同一门学科，一只瓶子管买卖，一张纸管真假。",
+        "en": "The nineteenth century turned plants into two kinds of standardised object. One was produce: cotton bottled in a glass tube, grown in Mauritius, bottled in England, labelled in print — displayable, postable, comparable; here the plant is a commodity. The other was voucher: the Listers pressed what they collected in 1883 onto 53 sheets with Latin names, localities and dates in two hands — here the specimen is evidence, mailable, comparable side by side, re-identifiable a century later. One discipline, one jar for trade, one sheet for truth."
+      },
+      "exhibitIds": [
+        "cotton-specimen-jar-1850",
+        "herbarium-lister-1883"
+      ],
+      "highlightId": "herbarium-lister-1883"
+    },
+    {
+      "era": "1859 – 1900 · 解释与教学",
+      "headline": {
+        "zh": "先有一个需要证据的理论，再有一个可以拆开的模型",
+        "en": "First a Theory That Needed Evidence, Then a Model You Could Open"
+      },
+      "narrative": {
+        "zh": "1859 年《物种起源》把「变异、遗传、选择」写成一套可以被标本检验的机制——从此标本不再只是认种的工具，也是追溯历史的档案。四十年后，布伦德尔父子在柏林用纸浆做桦树的花与种子，卖到各地的学校：花太小、花期太短，教室等不到实物，那就做一个随时可以拆开的。前者把植物变成时间里的证据，后者把机制变成手上的动作。",
+        "en": "In 1859 the Origin of Species turned variation, inheritance and selection into a mechanism that specimens could test — from then on a herbarium sheet was not only an identification aid but an archive of history. Forty years later the Brendels in Berlin made birch flowers and seeds in papier-mâché for schools: the flowers are tiny and the season short, so the classroom cannot wait — make something you can open on any afternoon. One turned plants into evidence in time; the other turned mechanism into a gesture of the hand."
+      },
+      "exhibitIds": [
+        "darwin-natural-selection-1859",
+        "brendel-birch-model-1890"
+      ],
+      "highlightId": "darwin-natural-selection-1859"
+    }
+  ]
+}

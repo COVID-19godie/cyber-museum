@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "herbarium-lister-1883",
+  "branch": "bioscience",
+  "zone": "botany-natural-history",
+  "provenanceType": "authoritative",
+  "year": 1883,
+  "yearLabel": "1883 年采集于奥匈帝国境内（今斯洛伐克与匈牙利）",
+  "title": {
+    "zh": "李斯特夫妇的腊叶标本",
+    "en": "Herbarium Sheets Collected by Joseph and Agnes Lister"
+  },
+  "subtitle": {
+    "zh": "一张卡纸是一种工作单位：标本可以被邮寄、被比对、被后人重新鉴定",
+    "en": "A Sheet of Card Is a Unit of Work: Specimens Can Be Posted, Compared, and Re-identified"
+  },
+  "institution": {
+    "name": "Science Museum Group (Science Museum, London)",
+    "accessionNumber": "A642914",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co192516",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/370/661/large_a642914_0050__0001_.jpg"
+  },
+  "specs": [
+    {
+      "label": "内容",
+      "value": "53 张腊叶标本（herbarium sheets），1883 年采集于奥匈帝国境内（今斯洛伐克与匈牙利）"
+    },
+    {
+      "label": "采集者",
+      "value": "外科医生约瑟夫·李斯特（Joseph Lister）与其妻阿格尼丝·李斯特（Agnes Lister）；标签上的字有两人笔迹，说明是共同完成的"
+    },
+    {
+      "label": "形制",
+      "value": "压制干燥的整株植物贴于卡纸，右下角贴手写标签，写拉丁名、采集地与日期，分类写法沿用十八世纪以来全行业通用格式"
+    },
+    {
+      "label": "为什么是纸",
+      "value": "干燥标本体积小、可邮寄、可直接并排比对，是最常见的「把植物记录在纸上」的方式；它同时是凭证标本（voucher）——后人可以重新检视同一份实物"
+    },
+    {
+      "label": "社会史一层",
+      "value": "植物学是十九世纪少数被认为适合女性从事的科学之一，这份标本因此也是一份关于谁被允许做科学的记录"
+    }
+  ],
+  "summary": {
+    "zh": "一张灰褐色卡纸上压着一株银莲花：花瓣摊平、叶片分列、根系留着，右下角一张小纸写着拉丁名与采集地。这类纸片看起来平淡，却是植物学真正的工作单位——它可以被邮寄、被并排比对、被一百年后的人重新鉴定。标签上有两个人的笔迹：推广消毒法的外科医生约瑟夫·李斯特，和他的妻子阿格尼丝。",
+    "en": "An anemone pressed flat on grey card: petals spread, leaves separated, root kept, a small label at the lower right with a Latin name and a locality. Such sheets look unremarkable, yet they are botany's real unit of work — postable, comparable, re-identifiable a century later. Two hands wrote the labels: Joseph Lister, the surgeon who pushed antiseptic practice, and his wife Agnes."
+  },
+  "lineage": {
+    "follows": [
+      "cotton-specimen-jar-1850",
+      "darwin-natural-selection-1859"
+    ],
+    "precedes": [
+      "brendel-birch-model-1890"
+    ]
+  },
+  "tags": [
+    "Science Museum Group",
+    "Herbarium",
+    "Joseph Lister",
+    "Agnes Lister",
+    "Voucher Specimen",
+    "19th Century",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

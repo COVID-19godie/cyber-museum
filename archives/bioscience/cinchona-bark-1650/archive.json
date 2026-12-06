@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "cinchona-bark-1650",
+  "branch": "bioscience",
+  "zone": "botany-natural-history",
+  "provenanceType": "authoritative",
+  "year": 1650,
+  "yearLabel": "1601–1700 年（据记录为十七世纪原件，藏于后世复制木盒中）",
+  "title": {
+    "zh": "金鸡纳树皮（十七世纪）",
+    "en": "Cinchona Bark, 17th Century"
+  },
+  "subtitle": {
+    "zh": "《本草纲目》付印的同一年代，另一块大陆的树皮也已经在当药用了",
+    "en": "In the Same Decades as the Bencao Gangmu, a Bark from Another Continent Was Already Being Used as Medicine"
+  },
+  "institution": {
+    "name": "Science Museum Group (Science Museum, London)",
+    "accessionNumber": "A654741",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co193624",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/2/740/large_a654741.jpg"
+  },
+  "specs": [
+    {
+      "label": "年代与来源",
+      "value": "1601–1700 年；据记录产自南美，很可能为秘鲁；曾藏于罗马 Santa Maria della Scala 药房一只十七世纪木盒的复制品中，树皮本身据记录为原件"
+    },
+    {
+      "label": "形制与尺寸",
+      "value": "单块树皮，101 × 21 mm；外表灰褐、内表面浅白并带纵向裂纹"
+    },
+    {
+      "label": "有效成分",
+      "value": "奎宁（quinine）——但直到 1820 年才被分离出来；此前树皮被磨碎、兑水或牛奶服下，或直接咀嚼"
+    },
+    {
+      "label": "用途",
+      "value": "治疗与预防疟疾，兼作解热镇痛药；在病原体被认识之前两百年就已有效"
+    },
+    {
+      "label": "后续命运",
+      "value": "十九世纪英国人将金鸡纳树苗自南美偷运至印度种植，奎宁的供应与殖民地种植园体系由此绑定"
+    }
+  ],
+  "summary": {
+    "zh": "深灰背景上，一段干枯的树皮。它比分类学早，比显微镜早，比奎宁的分子式早两百年——十七世纪的罗马药房里，它被磨成粉、兑进牛奶，用来治一种当时还不知道病因的病。它有效，但没人知道为什么有效；这中间的空白，正是后来植物学、化学与帝国贸易共同填满的地方。",
+    "en": "A dry strip of bark on a dark grey ground. It predates taxonomy, the microscope and the formula for quinine by two centuries: in a seventeenth-century Roman pharmacy it was ground, mixed with milk and given for a disease whose cause was unknown. It worked without anyone knowing why, and that gap is exactly where botany, chemistry and colonial trade later converged."
+  },
+  "lineage": {
+    "follows": [
+      "bencao-gangmu-1603"
+    ],
+    "precedes": [
+      "botanic-microscope-1780"
+    ]
+  },
+  "tags": [
+    "Science Museum Group",
+    "Cinchona",
+    "Quinine",
+    "Materia Medica",
+    "Economic Botany",
+    "17th Century",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "marine-chronometer-earnshaw-1800",
+  "branch": "instruments",
+  "zone": "horology-navigation",
+  "provenanceType": "authoritative",
+  "year": 1800,
+  "yearLabel": "约 1795–1805 年制于伦敦",
+  "title": {
+    "zh": "恩肖航海天文钟（No. 724）",
+    "en": "Marine Chronometer No. 724 by Thomas Earnshaw"
+  },
+  "subtitle": {
+    "zh": "把一台航海钟从「贵族的仪器」做成「船队买得起的东西」",
+    "en": "Turning a Gentleman's Instrument into Something a Fleet Could Afford"
+  },
+  "institution": {
+    "name": "Science Museum Group (Clockmakers' Museum, London)",
+    "accessionNumber": "L2015-4053",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8558587",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/684/198/large_l2015_4053__0001_.jpg"
+  },
+  "specs": [
+    {
+      "label": "制造者",
+      "value": "托马斯·恩肖（Thomas Earnshaw），伦敦，约 1795–1805 年；签「Thos Earnshaw INVT ET FECIT 724」，机芯编号 3195"
+    },
+    {
+      "label": "擒纵",
+      "value": "恩肖弹簧片擒纵（spring detent）；快轮传动（quick train）——齿轮转速高、扭矩小，减小擒纵受力"
+    },
+    {
+      "label": "调速",
+      "value": "双臂补偿摆轮；钢质游丝两端带端曲线"
+    },
+    {
+      "label": "外壳",
+      "value": "木质万向架盒带滑盖；盒内贴零售商铭牌「John S. Buckwell, Brighton」；3 英寸镀银面盘；180 × 232 × 210 mm"
+    },
+    {
+      "label": "来源与编号",
+      "value": "由 Mrs Stanley Burton 捐赠入钟表匠行会博物馆；馆藏 No. 1148"
+    }
+  ],
+  "summary": {
+    "zh": "恩肖的贡献不只是技术，是价格。他把弹簧片擒纵与补偿摆轮做成可批量复制的工序，让一台航海钟从贵族收藏变成船东的常备件。代价是他一辈子在打官司：擒纵的发明权、端曲线的主张，都卷在他与阿诺德的争执里。他活着看到自己的擒纵成为行业标准，也活着看到自己没有因此变富。",
+    "en": "Earnshaw's contribution was not only technical but economic: he turned the spring detent and compensation balance into reproducible processes, moving a chronometer from aristocratic curiosity to a shipowner's standard fitting. The price was a lifetime of litigation over priority with Arnold. He lived to see his escapement become the industry standard, and to see that it did not make him rich."
+  },
+  "lineage": {
+    "follows": [
+      "marine-chronometer-arnold-1795"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Science Museum Group",
+    "Clockmakers' Museum",
+    "Thomas Earnshaw",
+    "Marine Chronometer",
+    "Spring Detent",
+    "Navigation",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

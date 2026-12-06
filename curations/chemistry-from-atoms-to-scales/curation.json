@@ -1,0 +1,81 @@
+{
+  "$schema": "../../schemas/curation.schema.json",
+  "id": "chemistry-from-atoms-to-scales",
+  "branch": "instruments",
+  "title": {
+    "zh": "把「多少」变成可读的数：化学的四把尺",
+    "en": "Turning 'How Much' into a Readable Number: Four Rulers of Chemistry"
+  },
+  "subtitle": {
+    "zh": "从给看不见的原子编号，到让一束光替你数分子",
+    "en": "From Numbering Invisible Atoms to Letting Light Count Molecules for You"
+  },
+  "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Dalton%27s_symbols_of_the_elements._1806_Wellcome_M0004592.jpg/1280px-Dalton%27s_symbols_of_the_elements._1806_Wellcome_M0004592.jpg",
+  "leadCurator": "COVID-19godie",
+  "estimatedMinutes": 9,
+  "chapters": [
+    {
+      "era": "1808 · 先给看不见的东西编号",
+      "headline": {
+        "zh": "原子论不是哲学，是一张可以被称量的账",
+        "en": "Atomic Theory Is Not Philosophy: It Is a Ledger You Can Weigh"
+      },
+      "narrative": {
+        "zh": "道尔顿做的不是「提出原子存在」——古希腊人早就说过。他做的是给每种元素一个确定的相对原子质量，再配一个图形符号，然后用倍比定律把「几份配几份」写成可检验的整数比。这一步之后，化学才能从天平的读数推到看不见的粒子：你称的是克，你说的是个。",
+        "en": "Dalton did not propose that atoms exist — the Greeks had said so. He gave every element a definite relative atomic mass and a symbol, then used the law of multiple proportions to turn 'how many parts to how many parts' into testable integer ratios. Only after that could chemistry reason from a balance reading to invisible particles: you weigh grams, you speak of counts."
+      },
+      "exhibitIds": [
+        "dalton-atomic-model-1808"
+      ],
+      "highlightId": "dalton-atomic-model-1808"
+    },
+    {
+      "era": "1852 – 1859 · 让一束光替你数分子",
+      "headline": {
+        "zh": "吸收与吸收之间：浓度和温度都藏在光谱里",
+        "en": "Between One Absorption and Another: Concentration and Temperature Both Hide in the Spectrum"
+      },
+      "narrative": {
+        "zh": "比尔与朗伯把「光穿过溶液会变弱」写成一条线性关系：吸光度正比于浓度与光程。于是定量分析从「滴到变色为止」变成了「读一个数」——一束单色光穿过比色皿，浓度就被算出来了。三年后，廷德尔用同样的手法对准气体：水蒸气与二氧化碳选择性地吸收长波热辐射，这意味着大气本身可以被当成一台仪器来读。一条定律管溶液，一条现象管行星。",
+        "en": "Beer and Lambert turned 'light weakens passing through a solution' into a linear relation: absorbance proportional to concentration and path length. Quantitative analysis moved from 'drip until the colour changes' to 'read a number'. Three years later Tyndall aimed the same logic at gases: water vapour and carbon dioxide selectively absorb long-wave heat radiation, which means the atmosphere itself can be read as an instrument. One law governs a beaker; one phenomenon governs a planet."
+      },
+      "exhibitIds": [
+        "beer-lambert-spectrophotometer",
+        "tyndall-greenhouse-effect-1859"
+      ],
+      "highlightId": "beer-lambert-spectrophotometer"
+    },
+    {
+      "era": "1900 – 1913 · 三把尺：多少、多酸、多重",
+      "headline": {
+        "zh": "摩尔、pH、质量数：三个把连续世界切成可读数的标度",
+        "en": "Mole, pH, Mass Number: Three Scales That Cut a Continuous World into Readable Digits"
+      },
+      "narrative": {
+        "zh": "二十世纪初，化学同时装上了三把尺。摩尔与容量分析把「几克」换算成「几个分子」，让天平与烧杯接上同一条刻度；索伦森在嘉士伯的酿酒实验室里把氢离子浓度取负对数，把横跨十几个数量级的酸碱变化压成 0–14 ——一个酿酒师为了啤酒稳定，顺手给了整个二十世纪一把尺；索迪则宣告同一格周期表位置上可以住着质量不同的原子，汤姆逊与阿斯顿的质谱仪把它们一条一条分开。前两把尺量「有多少」，第三把尺量「是哪种」。",
+        "en": "In the early twentieth century chemistry acquired three rulers at once. The mole and volumetric analysis converted grams into molecule counts, putting the balance and the beaker on one scale; Sørensen, working in Carlsberg's brewing laboratory, took the negative logarithm of hydrogen-ion concentration and compressed a span of ten-plus orders of magnitude into 0–14 — a brewer, chasing beer stability, handed the century a ruler; and Soddy declared that one slot in the periodic table could hold atoms of different mass, which Thomson's and Aston's mass spectrographs then separated one line at a time. Two rulers measure how much; the third measures which."
+      },
+      "exhibitIds": [
+        "sorensen-molarity-titration",
+        "sorensen-ph-scale-1909",
+        "soddy-isotopes-mass-spec-1913"
+      ],
+      "highlightId": "sorensen-ph-scale-1909"
+    },
+    {
+      "era": "1957 · 有了成分，还要有形状",
+      "headline": {
+        "zh": "数电子对：不用算轨道，也能画出分子的立体图",
+        "en": "Count Electron Pairs: You Don't Need Orbitals to Draw a Molecule in 3D"
+      },
+      "narrative": {
+        "zh": "知道了分子由什么组成、各有多少，还差一步：它们在空间里长什么样。VSEPR 的答案是极简的——只数中心原子周围的电子对，让它们尽量互相远离，形状就出来了：两对直线、三对平面三角、四对四面体，孤对电子还会把键角压小。它不用解薛定谔方程，一支笔就能预测绝大多数分子的三维构型。这是化学最后一把尺：量的不是多少，是角度。",
+        "en": "Knowing what a molecule is made of, and how much of each, leaves one question: what shape is it in space? VSEPR answers with brutal economy — count the electron pairs around the central atom, let them get as far apart as possible, and the geometry falls out: two pairs linear, three trigonal planar, four tetrahedral, with lone pairs compressing the angles further. No Schrödinger equation required; a pencil predicts the three-dimensional shape of most molecules. This is chemistry's last ruler: it measures not quantity but angle."
+      },
+      "exhibitIds": [
+        "vsepr-molecular-geometry"
+      ],
+      "highlightId": "vsepr-molecular-geometry"
+    }
+  ]
+}
