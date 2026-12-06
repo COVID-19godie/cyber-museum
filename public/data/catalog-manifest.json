@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-06T10:53:15.556Z",
-  "totalCount": 21984,
+  "generatedAt": "2026-12-06T11:28:56.507Z",
+  "totalCount": 22104,
   "byBranch": {
     "aerospace": 3018,
     "computing": 2795,
     "instruments": 3498,
     "industrial": 5804,
     "bioscience": 6729,
-    "algorithms": 140
+    "algorithms": 260
   },
   "zones": [
     {
@@ -81,7 +81,7 @@
     {
       "branch": "algorithms",
       "zone": "calculus-optimization",
-      "count": 16,
+      "count": 58,
       "chunks": [
         "./data/shards/algorithms/calculus-optimization/chunk-000.json"
       ]
@@ -113,7 +113,7 @@
     {
       "branch": "algorithms",
       "zone": "math-foundations-coordinates",
-      "count": 14,
+      "count": 58,
       "chunks": [
         "./data/shards/algorithms/math-foundations-coordinates/chunk-000.json"
       ]
@@ -121,7 +121,7 @@
     {
       "branch": "algorithms",
       "zone": "vectors-linear-algebra",
-      "count": 14,
+      "count": 48,
       "chunks": [
         "./data/shards/algorithms/vectors-linear-algebra/chunk-000.json"
       ]

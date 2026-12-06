@@ -1,0 +1,896 @@
+{
+  "wave": "wave8",
+  "branch": "algorithms",
+  "note": "数学三展区策展种子：人工标定年份与中文展签，实体 QID 由 math-wave8.mjs 按英文标签检索并强制校验，禁止静默错配。",
+  "items": [
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "普林顿322泥板：最早的勾股数表",
+      "en": "Plimpton 322",
+      "year": -1800,
+      "summary": "古巴比伦泥板（约公元前1800年），列出15组勾股数，是人类现存最早的数论数表之一，说明巴比伦人已掌握勾股关系与倒数技巧。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "莱因德纸草书（古埃及数学手册）",
+      "en": "Rhind Mathematical Papyrus",
+      "year": -1650,
+      "summary": "古埃及抄本（约公元前1650年），含84道实用算术题，展示单位分数算法、圆面积近似与「试位法」解方程，是埃及数学的主干文献。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "巴比伦六十进制位值记数",
+      "en": "Babylonian numerals",
+      "year": -2000,
+      "summary": "以楔形符号表示1与10、按位值记数的六十进制系统，约公元前2000年成型，其进位习惯经希腊与伊斯兰数学传至今日的角度与时间计量。",
+      "qid": "Q506274"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "欧多克索斯穷竭法",
+      "en": "Method of exhaustion",
+      "year": -370,
+      "summary": "欧多克索斯创立、阿基米德发扬的求积方法：用内接多边形无限逼近曲边形，是积分思想的最早雏形，也是古希腊严格极限论证的起点。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "阿基米德《圆的度量》",
+      "en": "Measurement of a Circle",
+      "year": -250,
+      "summary": "阿基米德用内接与外切96边形夹逼圆周率，得 223/71 < π < 22/7，首次把「无限逼近」写成可验证的严格不等式。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "阿波罗尼奥斯《圆锥曲线论》",
+      "en": "Conics",
+      "year": -200,
+      "summary": "八卷本系统研究椭圆、抛物线、双曲线，以「圆锥截线」统一定义并给出焦点性质，奠定此后两千年解析几何与天体轨道的语汇。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "《九章算术》：中国古代数学体系",
+      "en": "Nine Chapters on the Mathematical Art",
+      "year": 100,
+      "summary": "东汉成书的246道应用题集，分方田、粟米、衰分、少广、商功、均输、盈不足、方程、勾股九章，含分数运算、开方术与线性方程组解法。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "刘徽割圆术与《九章算术注》",
+      "en": "Liu Hui's π algorithm",
+      "year": 263,
+      "summary": "刘徽以圆内接正多边形倍增逼近圆，算至3072边形得 π≈3.1416，并给出「割之弥细，所失弥少」的极限表述，是中国古代极限思想的代表。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "祖冲之：圆周率密率 355/113",
+      "en": "Zu Chongzhi",
+      "year": 480,
+      "summary": "祖冲之将圆周率精确到3.1415926与3.1415927之间，并以355/113为「密率」、22/7为「约率」，该精度领先世界近千年。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "丢番图《算术》与不定方程",
+      "en": "Arithmetica",
+      "year": 250,
+      "summary": "十三卷本代数著作，以缩略符号处理一次与二次不定方程的有理数解，是「丢番图方程」名称来源；费马正是在此书页边写下大定理猜想。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "花拉子米《代数学》",
+      "en": "Al-Jabr",
+      "year": 820,
+      "summary": "系统给出一次、二次方程的配方（al-jabr）与平衡（al-muqabala）算法，书名演化为「algebra」，是代数脱离几何成为独立学科的标志。",
+      "qid": "Q8369"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "印度-阿拉伯数字系统与零",
+      "en": "Hindu–Arabic numeral system",
+      "year": 800,
+      "summary": "以1–9九个数字加零号、按位值书写的十进制记数法，源于印度，经花拉子米著作传入阿拉伯世界再入欧洲，成为现代计算的基础语汇。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "婆罗摩笈多《梵明满手册》",
+      "en": "Brāhmasphuṭasiddhānta",
+      "year": 628,
+      "summary": "首次把零作为可运算的数、并给出正负数加减乘除法则的天文数学论著，同时含二次方程通解与两组勾股数生成公式。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "婆什迦罗《莉拉沃蒂》",
+      "en": "Lilavati",
+      "year": 1150,
+      "summary": "印度最流行的数学教科书，以韵文与例题讲述算术、比例、级数与不定方程，十二世纪后经波斯语译本影响欧亚大陆的初等数学教育。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "斐波那契《计算之书》",
+      "en": "Liber Abaci",
+      "year": 1202,
+      "summary": "把印度-阿拉伯记数法与十进分数系统引入欧洲的里程碑著作，书中「兔子问题」导出斐波那契数列，并系统比较了算盘与笔算。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "雷格蒙塔努斯《论各种三角形》",
+      "en": "De triangulis omnimodis",
+      "year": 1464,
+      "summary": "西方首部独立于天文学的三角学专著，系统给出正弦定理、余弦定理与球面三角公式，使三角学成为可计算的独立学科。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "卡尔达诺《大术》与三次方程求根公式",
+      "en": "Ars Magna",
+      "year": 1545,
+      "summary": "首次公开三次、四次方程代数解法，并首次在运算中承认负数的平方根，被视为复数运算的起点；公式实由塔尔塔利亚与费拉里先行发现。",
+      "qid": "Q1231083"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "帕乔利《算术、几何、比与比例概要》",
+      "en": "Summa de arithmetica",
+      "year": 1494,
+      "qid": "Q19321855",
+      "summary": "帕乔利的百科全书式著作汇总当时全部算术、代数与几何知识，并系统阐述复式记账法，被视为会计学与商业数学的奠基文本。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "韦达《分析术引论》与符号代数",
+      "en": "In artem analyticem isagoge",
+      "year": 1591,
+      "summary": "首次系统用字母表示已知量与未知量、把方程写成一般形式并做「类的计算」，使代数从文字叙述转为符号推演，被称为现代代数的开端。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "纳皮尔对数",
+      "en": "Logarithm",
+      "year": 1614,
+      "summary": "纳皮尔以运动学构造对数，把乘除化为加减，1614年《奇妙的对数表》出版后成为天文计算的标准工具，并直接催生计算尺。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "帕斯卡三角形",
+      "en": "Pascal's triangle",
+      "year": 1654,
+      "summary": "二项式系数的三角形排布，帕斯卡在《算术三角形论》中给出归纳证明与组合恒等式，成为组合数学与概率计算的通用工具。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "费马大定理",
+      "en": "Fermat's Last Theorem",
+      "year": 1637,
+      "summary": "费马在丢番图《算术》页边断言 xⁿ+yⁿ=zⁿ 在 n>2 时无正整数解，三百年间推动代数数论建立，1994年由怀尔斯证明。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "沃利斯《无穷算术》",
+      "en": "The Arithmetic of Infinitesimals",
+      "year": 1656,
+      "summary": "用无穷级数与插值法求面积，给出 π 的连乘积公式，并以「无穷小」的算术化处理取代古希腊穷竭法，是微积分前夜的关键一步。",
+      "qid": "Q130324095"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "牛顿《自然哲学的数学原理》",
+      "en": "Philosophiæ Naturalis Principia Mathematica",
+      "year": 1687,
+      "summary": "以几何形式的极限论证建立万有引力与三大运动定律，把数学分析用于自然哲学，是「数学化自然科学」的范式文本。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "欧拉《无穷分析引论》",
+      "en": "Introductio in analysin infinitorum",
+      "year": 1748,
+      "summary": "把函数而非曲线作为分析学对象，系统引入指数、对数与三角函数的级数表示，并给出 e、π 的现代用法，奠定近代分析学教材体例。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "欧拉公式 e^{iθ}=cosθ+i·sinθ",
+      "en": "Euler's formula",
+      "year": 1748,
+      "summary": "以复指数统一三角函数与指数函数，使复数获得几何解释（平面旋转），是复分析、信号处理与量子相位表述的公共起点。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "欧拉恒等式 e^{iπ}+1=0",
+      "en": "Euler's identity",
+      "year": 1748,
+      "summary": "令 θ=π 即得 e^{iπ}+1=0，把 e、i、π、1、0 五个基本常数与加乘幂三种运算压缩为一个等式，被称为最美的数学公式。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "哥德巴赫猜想",
+      "en": "Goldbach's conjecture",
+      "year": 1742,
+      "summary": "1742年致欧拉的信中提出：每个大于2的偶数可写成两素数之和。至今未决，是加法数论的核心问题，催生圆法与筛法两大工具。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "哥尼斯堡七桥问题与图论起点",
+      "en": "Seven Bridges of Königsberg",
+      "year": 1736,
+      "summary": "欧拉证明不可能一次走遍七座桥且各一次，抽象出「点—线」结构并给出连通与奇偶度判据，被公认为图论与拓扑学的开端。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "高斯与二次互反律",
+      "en": "quadratic reciprocity",
+      "year": 1801,
+      "summary": "高斯1796年证明、1801年刊于《算术研究》的二次剩余互反关系，被誉为「数论的金宝石」，其多宗教科书级证明推动代数数论与类域论发展。",
+      "qid": "Q472883"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "伽罗瓦理论：用群论判定方程可解性",
+      "en": "Galois theory",
+      "year": 1832,
+      "summary": "伽罗瓦以置换群对应方程根的对称性，证明五次及以上一般方程无根式解，把「解方程」转化为「研究自同构群」，开创近世代数。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "布尔代数：把逻辑写成方程",
+      "en": "Boolean algebra",
+      "year": 1854,
+      "summary": "布尔在《思维规律的研究》中用 0/1 与与或非运算表达命题逻辑，使推理可代数化，为百年后的数字电路与计算机逻辑设计提供数学基础。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "黎曼猜想",
+      "en": "Riemann hypothesis",
+      "year": 1859,
+      "summary": "黎曼提出 ζ 函数非平凡零点实部均为 1/2，其成立与否直接决定素数分布的误差项，是克雷数学研究所七个千禧年问题之一。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "康托尔集合论与无穷的等级",
+      "en": "Set theory",
+      "year": 1874,
+      "summary": "康托尔以一一对应区分可数与不可数无穷，证明实数不可数，把「无穷」变成可比较的数学对象，同时引发20世纪初的数学基础危机。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "皮亚诺公理",
+      "en": "Peano axioms",
+      "year": 1889,
+      "summary": "用后继、0 与归纳公理刻画自然数，把算术建立在少数公理之上，是形式化数学与计算机定理证明中最早被机器实现的公理系统之一。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "素数定理",
+      "en": "Prime number theorem",
+      "year": 1896,
+      "summary": "阿达马与德拉瓦莱-普桑独立证明 π(x) ~ x/ln x，首次精确刻画素数密度，其证明依赖复分析，标志解析数论的成熟。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "希尔伯特23个问题",
+      "en": "Hilbert's problems",
+      "year": 1900,
+      "summary": "希尔伯特在1900年国际数学家大会提出23个问题，为20世纪数学设定议程；其中第二问题（算术一致性）直接引出哥德尔不完备定理。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "哥德尔不完备定理",
+      "en": "Gödel's incompleteness theorems",
+      "year": 1931,
+      "summary": "哥德尔证明任何包含算术的一致形式系统都存在不可判定命题，且系统自身无法证明自身一致，终结了希尔伯特纲领，奠定可计算性理论。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "庞加莱猜想",
+      "en": "Poincaré conjecture",
+      "year": 1904,
+      "summary": "1904年提出：单连通的闭三维流形必同胚于三维球面。2003年佩雷尔曼以 Ricci 流与几何化纲领完成证明，拒领菲尔兹奖与千禧年奖金。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "模性定理：怀尔斯证明费马大定理的钥匙",
+      "en": "modularity theorem",
+      "year": 1994,
+      "summary": "怀尔斯与泰勒证明半稳定椭圆曲线必为模形式所参数化，由此推出费马大定理；它是谷山-志村猜想的核心情形，也是朗兰兹纲领的里程碑。",
+      "qid": "Q649469"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "秦九韶《数书九章》与大衍求一术",
+      "en": "Mathematical Treatise in Nine Sections",
+      "year": 1247,
+      "summary": "南宋秦九韶著，含高次方程数值解法（正负开方术）与中国剩余定理的完整算法「大衍求一术」，代表宋元数学的最高水平。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "行列式与克莱姆法则",
+      "en": "Determinant",
+      "year": 1750,
+      "summary": "由线性方程组的消元条件抽象出的方阵数值函数，克莱姆1750年给出以行列式之比求解线性方程组的一般法则，后成为线性代数的主不变量。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "埃尔米特矩阵",
+      "en": "Hermitian matrix",
+      "year": 1856,
+      "summary": "满足共轭转置等于自身的复方阵，其特征值为实、特征向量正交，是量子力学可观测量的矩阵表示，也是谱定理的原型对象。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "凯莱《矩阵理论回忆录》：矩阵作为独立对象",
+      "en": "matrix",
+      "year": 1858,
+      "summary": "凯莱1858年把矩阵从方程组的附属记号提升为可加乘的独立代数对象，给出矩阵乘法与逆的定义，开启矩阵代数百年发展。",
+      "qid": "Q44337"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "凯莱-哈密顿定理",
+      "en": "Cayley–Hamilton theorem",
+      "year": 1858,
+      "summary": "任何方阵都满足自身的特征多项式，把高次矩阵幂化为低次组合，是矩阵函数、最小多项式与控制理论的计算基石。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "克罗内克积",
+      "en": "Kronecker product",
+      "year": 1858,
+      "summary": "以小块乘整体构造张量积矩阵的运算，把两个线性映射合成为一个，是量子多体态、图像分块与分布式矩阵计算的标准工具。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "若尔当标准形",
+      "en": "Jordan normal form",
+      "year": 1870,
+      "summary": "复域上任何方阵都相似于由若尔当块组成的准对角阵，完整刻画矩阵在相似意义下的分类，揭示不可对角化矩阵的「缺陷」结构。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "瑞利商",
+      "en": "Rayleigh quotient",
+      "year": 1877,
+      "summary": "以 xᵀAx/xᵀx 估计矩阵特征值，其极值即最小与最大特征值，是特征值摄动分析、幂迭代与结构振动频率计算的核心泛函。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "弗罗贝尼乌斯标准形与矩阵相似分类",
+      "en": "Frobenius normal form",
+      "year": 1878,
+      "summary": "以不变因子与友矩阵块给出任意域上方阵的相似标准形，比若尔当形更一般，是模论观点下线性变换分类的经典结论。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "克利福德代数",
+      "en": "Clifford algebra",
+      "year": 1878,
+      "summary": "把内积与外积统一进一个结合代数，用几何积同时表达旋转与反射，今日是计算机图形学、机器人运动学与旋量表示的首选代数。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "矩阵的秩",
+      "en": "Rank (linear algebra)",
+      "year": 1879,
+      "summary": "弗罗贝尼乌斯引入的秩刻画线性映射像空间的维数，给出线性方程组可解性判据，也是低秩近似与压缩感知的理论支点。",
+      "qid": "Q656784"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "吉布斯《向量分析》：向量演算的诞生",
+      "en": "Vector analysis",
+      "year": 1901,
+      "summary": "吉布斯在耶鲁的讲义经威尔逊整理为《向量分析》教材，以点积、叉积与算子 ∇ 取代四元数演算，成为电磁学与流体力学的通用语言。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "格拉姆-施密特正交化",
+      "en": "Gram–Schmidt process",
+      "year": 1883,
+      "summary": "把线性无关组逐个减去投影，构造标准正交基，是 QR 分解、最小二乘与数值稳定的基底构造算法的直接前身。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "张量：多重线性关系的坐标表示",
+      "en": "Tensor",
+      "year": 1890,
+      "summary": "以多重指标数组表示与坐标选择无关的多重线性量，服从特定变换律，是广义相对论、连续介质力学与深度学习框架中张量运算的共同基础。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "阿达马矩阵",
+      "en": "Hadamard matrix",
+      "year": 1893,
+      "summary": "元素为 ±1 且行两两正交的方阵，满足 Hadamard 上界，用于纠错编码、实验设计与快速变换，其存在性即组合设计中的核心猜想。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "里奇-莱维-契维塔张量分析",
+      "en": "Ricci calculus",
+      "year": 1900,
+      "summary": "以指标记号与协变导数建立坐标无关的张量演算，使曲率等几何量可计算，直接支撑爱因斯坦1915年的广义相对论场方程。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "主成分分析（PCA）",
+      "en": "Principal component analysis",
+      "year": 1901,
+      "summary": "皮尔逊提出以方差最大的正交方向逐层投影数据，等价于协方差矩阵的特征分解，是最经典的数据降维与特征提取方法。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "谱定理",
+      "en": "Spectral theorem",
+      "year": 1906,
+      "summary": "希尔伯特证明自伴算子可由正交特征向量（或谱测度）完全分解，把矩阵对角化推广到无穷维，是量子力学与傅里叶分析的共同支柱。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "内积空间",
+      "en": "Inner product space",
+      "year": 1907,
+      "summary": "在向量空间上引入内积以定义长度、夹角与正交，使几何直觉进入抽象代数，派生出正交投影、最小二乘与希尔伯特空间理论。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "佩伦-弗罗贝尼乌斯定理",
+      "en": "Perron–Frobenius theorem",
+      "year": 1907,
+      "summary": "正矩阵存在唯一最大正特征值且对应正特征向量，保证马尔可夫链的稳态与 PageRank 收敛，是网络排序与种群模型的数学依据。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "舒尔分解",
+      "en": "Schur decomposition",
+      "year": 1909,
+      "summary": "任何复方阵都酉相似于上三角阵，把特征值问题化为稳定的三角结构，是特征值算法（QR 迭代）与矩阵函数计算的收敛基础。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "穆尔-彭罗斯伪逆",
+      "en": "Moore–Penrose inverse",
+      "year": 1920,
+      "summary": "对奇异或非方阵定义唯一满足四条彭罗斯条件的广义逆，给出不相容线性方程组的最小范数最小二乘解，是回归与信号恢复的标准解。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "赋范向量空间",
+      "en": "Normed vector space",
+      "year": 1922,
+      "summary": "以范数公理抽象长度概念，使收敛、完备与有界算子可在统一框架讨论，是巴拿赫空间与泛函分析的起点。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "矩阵力学",
+      "en": "Matrix mechanics",
+      "year": 1925,
+      "summary": "海森堡、玻恩与约尔当以不可交换矩阵表示可观测量，把量子条件写成对易关系 [x,p]=iℏ，是线性代数第一次成为物理学基本语言。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "希尔伯特空间",
+      "en": "Hilbert space",
+      "year": 1929,
+      "summary": "冯·诺依曼公理化完备内积空间，使量子态、傅里叶展开与正交投影获得统一几何图像，成为量子力学与算子理论的舞台。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "幂迭代法",
+      "en": "Power iteration",
+      "year": 1929,
+      "summary": "反复用矩阵乘向量，向量方向收敛到主特征向量，是最早的特征值数值算法，PageRank 与主成分提取至今仍以其为原型。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "克雷洛夫子空间方法",
+      "en": "Krylov subspace",
+      "year": 1931,
+      "summary": "克雷洛夫提出以 {b, Ab, A²b, …} 张成的子空间逼近解，催生共轭梯度、GMRES 与 Lanczos 等大规模稀疏线性代数主力算法。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "格什戈林圆定理",
+      "en": "Gershgorin circle theorem",
+      "year": 1931,
+      "summary": "用每行非对角元绝对值之和给出特征值所在圆盘，无需计算即可定位谱，是数值线性代数中估计条件数与稳定性的廉价工具。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "巴拿赫空间",
+      "en": "Banach space",
+      "year": 1932,
+      "summary": "完备赋范空间，巴拿赫以此建立统一框架并证明三大基本定理（哈恩-巴拿赫、开映射、闭图像），使分析学从具体函数空间走向公理化。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "冯·诺依曼《量子力学的数学基础》",
+      "en": "Mathematical Foundations of Quantum Mechanics",
+      "year": 1932,
+      "summary": "以希尔伯特空间、自伴算子与投影公理重写量子力学，确立「态即向量、观测即算子」的表述，并严格处理测量与统计诠释。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "LU 分解",
+      "en": "LU decomposition",
+      "year": 1948,
+      "summary": "图灵给出把方阵分解为下三角与上三角之积的算法与主元选取策略，使高斯消元成为可复用的数值求解流程，至今是稠密线性求解的默认路径。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "QR 分解与 QR 迭代",
+      "en": "QR decomposition",
+      "year": 1961,
+      "summary": "把方阵正交三角化，配合位移策略成为求全部特征值最稳定的算法（Francis 1961），也是最小二乘与正交基构造的工业标准。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "牛顿迭代法",
+      "en": "Newton's method",
+      "year": 1669,
+      "summary": "以切线线性化方程并迭代求根，收敛二阶；推广到多元即牛顿优化，是今日深度学习二阶方法与数值求解器的原型。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "大数定律",
+      "en": "Law of large numbers",
+      "year": 1713,
+      "summary": "雅各布·伯努利在《推测术》中证明频率依概率收敛于概率，首次把「随机性的稳定性」写成定理，是统计学与蒙特卡洛方法的合法性来源。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "泰勒级数",
+      "en": "Taylor series",
+      "year": 1715,
+      "summary": "用各阶导数在一点的值构造幂级数逼近函数，把局部微分信息转为全局展开，是数值近似、误差分析与优化信赖域方法的共同工具。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "棣莫弗-拉普拉斯中心极限定理",
+      "en": "Central limit theorem",
+      "year": 1733,
+      "summary": "独立随机变量之和经标准化后趋于正态分布，解释了正态分布的普遍性，是参数估计、假设检验与误差传播的理论核心。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "正态分布",
+      "en": "Normal distribution",
+      "year": 1733,
+      "summary": "以钟形密度描述误差与涨落，棣莫弗1733年作为二项分布极限首次给出，高斯1809年用于最小二乘误差理论，故又称高斯分布。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "偏微分方程：把物理定律写成方程",
+      "en": "Partial differential equation",
+      "year": 1740,
+      "summary": "以多元函数的偏导数关系描述场与连续介质，欧拉等人在18世纪把弦振动、流体与热传导纳入统一形式，催生整个数学物理学科。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "欧拉-拉格朗日方程",
+      "en": "Euler–Lagrange equation",
+      "year": 1744,
+      "summary": "变分问题取极值的必要条件，把「求一条最优曲线」化为微分方程，是分析力学、最优控制与几何测地线研究的通用方程。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "变分法",
+      "en": "Calculus of variations",
+      "year": 1696,
+      "summary": "以最速降线问题为起点，研究泛函的极值，把微积分从「点」推广到「曲线与函数」，直接孕育拉格朗日力学与最优控制理论。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "d'Alembert 波动方程",
+      "en": "Wave equation",
+      "year": 1746,
+      "summary": "达朗贝尔1746年导出弦振动方程并给出通解（左右行波叠加），是第一个被完整求解的偏微分方程，开启双曲型方程理论。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "欧拉法（常微分方程数值解）",
+      "en": "Euler method",
+      "year": 1768,
+      "summary": "以折线逐步逼近解曲线，是最早的常微分方程数值积分格式，其误差与稳定性分析构成今日所有时间步进算法的教学起点。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "拉普拉斯变换",
+      "en": "Laplace transform",
+      "year": 1785,
+      "summary": "把微分方程变为代数方程 s 域求解，将卷积化为乘积，是电路、控制与信号系统的标准分析工具。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "拉格朗日乘数法",
+      "en": "Lagrange multiplier",
+      "year": 1788,
+      "summary": "在等式约束下以乘数引入梯度共线条件求极值，是约束优化的起点；其推广（KKT 条件）至今是支持向量机与经济学均衡分析的方程基础。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "最小二乘法",
+      "en": "Least squares",
+      "year": 1805,
+      "summary": "高斯与勒让德以残差平方和最小拟合超定方程，导出了天文学轨道测定方法，其矩阵形式即正规方程，成为回归分析的数学原型。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "柯西《分析教程》与极限严格化",
+      "en": "Cours d'analyse",
+      "year": 1821,
+      "summary": "柯西以极限定义连续、导数与积分，把微积分从「无穷小量」的直觉论证改造为ε论证，是19世纪分析严格化运动的第一块基石。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "傅里叶级数",
+      "en": "Fourier series",
+      "year": 1822,
+      "summary": "傅里叶在《热的解析理论》中把任意函数展开为正弦余弦之和，证明「复杂波形可分解为简单振动」，直接引出频谱分析与信号处理。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "傅里叶变换",
+      "en": "Fourier transform",
+      "year": 1822,
+      "summary": "傅里叶级数的连续极限，在时域与频域之间做可逆酉变换，是图像压缩、卷积加速、频谱分析与量子动量表象的共同工具。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "热方程",
+      "en": "Heat equation",
+      "year": 1822,
+      "summary": "描述温度随时间的扩散，傅里叶以分离变量与三角级数求解，是抛物型方程的范式；其解即热核，也是高斯滤波与扩散模型的连续形式。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "布朗运动",
+      "en": "Brownian motion",
+      "year": 1827,
+      "summary": "布朗观察到花粉颗粒的无规则运动，1905年爱因斯坦给出扩散解释，1923年维纳构造其严格数学过程，成为随机分析的中心对象。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "哈密顿力学",
+      "en": "Hamiltonian mechanics",
+      "year": 1833,
+      "summary": "以位置与动量为一对共轭变量、用哈密顿函数生成时间演化，其辛结构成为几何力学、分子动力学与量子力学对应的框架。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "泊松分布",
+      "en": "Poisson distribution",
+      "year": 1837,
+      "summary": "描述单位时间稀有事件计数的离散分布，泊松1837年在《关于审判概率的研究》中给出，是排队论、可靠性工程与计数数据的标准模型。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "纳维-斯托克斯方程",
+      "en": "Navier–Stokes equations",
+      "year": 1845,
+      "summary": "描述粘性流体运动的非线性偏微分方程，是流体力学与天气预报、飞机设计的基础；三维光滑解的存在性仍是千禧年难题。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "黎曼积分",
+      "en": "Riemann integral",
+      "year": 1854,
+      "summary": "以分割与上下和的极限定义积分，把柯西的连续函数积分推广到更广函数类，并给出可积性判据，是大学微积分的标准积分定义。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "龙格-库塔法",
+      "en": "Runge–Kutta methods",
+      "year": 1900,
+      "summary": "在步内多次采样斜率加权组合，以四阶精度求解常微分方程，是工程仿真与轨道计算中最常用的显式积分器。",
+      "qid": "Q725944"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "勒贝格积分",
+      "en": "Lebesgue integration",
+      "year": 1902,
+      "summary": "以测度按值域分层求和定义积分，使更广函数可积且极限定理成立，重构了概率论（期望即积分）与泛函分析的基础。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "马尔可夫链",
+      "en": "Markov chain",
+      "year": 1906,
+      "summary": "马尔可夫提出「未来只依赖现在」的无记忆随机过程，其转移矩阵与稳态分布把概率论与线性代数连接，成为 MCMC、强化学习与 PageRank 的模型底座。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "排队论",
+      "en": "Queueing theory",
+      "year": 1917,
+      "summary": "埃尔朗以电话呼叫的等待与损失模型建立 M/M/1 等公式，用概率刻画服务系统的容量与延迟，是通信网络、云计算调度的设计依据。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "蒙特卡洛方法",
+      "en": "Monte Carlo method",
+      "year": 1946,
+      "summary": "乌拉姆与冯·诺依曼以随机抽样估计确定性量（如中子输运），把大数定律变成计算工具，今日用于金融定价、物理仿真与贝叶斯推断。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "单纯形法",
+      "en": "Simplex algorithm",
+      "year": 1947,
+      "summary": "丹齐格提出沿可行域顶点迭代改进线性目标，使线性规划从理论走向可计算，被誉为20世纪最重要的算法之一。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "线性规划",
+      "en": "Linear programming",
+      "year": 1947,
+      "summary": "在凸多面体约束下优化线性目标，康托罗维奇与丹齐格分别从经济计划与军事调度建立理论，是运筹学与现代优化的起点。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "KKT 条件",
+      "en": "Karush–Kuhn–Tucker conditions",
+      "year": 1951,
+      "summary": "不等式约束下最优解的一阶必要条件，把拉格朗日乘数推广到互补松弛形式，是凸优化、支持向量机与经济学影子价格的统一判据。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "随机梯度下降（SGD）",
+      "en": "stochastic gradient descent",
+      "year": 1951,
+      "summary": "以单样本或小批量噪声梯度代替全梯度，罗宾斯-门罗1951年的随机逼近为其提供收敛框架，成为今日深度学习训练的标准优化器。",
+      "qid": "Q7617819"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "伊藤引理",
+      "en": "Itô's lemma",
+      "year": 1951,
+      "summary": "随机过程的链式法则，比确定性微积分多出二阶变差项，使随机微分方程可运算，是布莱克-斯科尔斯期权定价的推导核心。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "共轭梯度法",
+      "en": "Conjugate gradient method",
+      "year": 1952,
+      "summary": "以共轭方向在 n 步内精确求解对称正定线性系统，无需存储矩阵，是大规模稀疏优化与有限元求解的经典迭代法。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "梅特罗波利斯-黑斯廷斯算法",
+      "en": "Metropolis–Hastings algorithm",
+      "year": 1953,
+      "summary": "以接受-拒绝规则构造满足细致平衡的马尔可夫链，从难以直接采样的分布中抽样，是贝叶斯计算与统计物理模拟的通用引擎。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "动态规划",
+      "en": "Dynamic programming",
+      "year": 1957,
+      "summary": "贝尔曼以最优性原理把多阶段决策分解为子问题递推，给出贝尔曼方程，成为强化学习价值迭代、序列比对与资源调度的基础。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "卡尔曼滤波",
+      "en": "Kalman filter",
+      "year": 1960,
+      "summary": "在线性高斯假设下递推融合预测与观测，给出最小均方误差状态估计，是阿波罗导航、GPS 与机器人定位的核心算法。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "内尔德-米德单纯形搜索",
+      "en": "Nelder–Mead method",
+      "year": 1965,
+      "summary": "用单纯形顶点的反射、扩张与收缩做无导数局部搜索，实现简单、无需梯度，是实验参数调优与工程反问题的常用启发式方法。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "BFGS 拟牛顿法",
+      "en": "Broyden–Fletcher–Goldfarb–Shanno algorithm",
+      "year": 1970,
+      "summary": "以梯度差更新近似海森矩阵，兼顾牛顿法的收敛速度与一阶方法的低成本，是中小规模光滑优化的默认算法，L-BFGS 更扩展至大模型训练。",
+      "qid": "Q2877013"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "遗传算法",
+      "en": "Genetic algorithm",
+      "year": 1975,
+      "summary": "霍兰德以选择、交叉、变异模拟自然演化求解优化问题，开创演化计算，用于组合优化、电路布局与神经架构搜索。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "期望最大化（EM）算法",
+      "en": "Expectation–maximization algorithm",
+      "year": 1977,
+      "summary": "登普斯特等以「期望步+最大化步」交替提升含隐变量模型的对数似然，保证单调收敛，是高斯混合模型与隐马尔可夫模型训练的经典方法。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "模拟退火",
+      "en": "Simulated annealing",
+      "year": 1983,
+      "summary": "柯克帕特里克借固体退火以概率接受劣解，跳出局部极小，为组合优化（如超大规模集成电路布线）提供通用近似算法。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "内点法",
+      "en": "Interior-point method",
+      "year": 1984,
+      "summary": "卡马卡以穿过可行域内部的对数障碍路径求解线性规划，具多项式复杂度，改写运筹学软件内核并延伸至凸优化与最优控制。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "支持向量机",
+      "en": "Support vector machine",
+      "year": 1995,
+      "summary": "科尔特斯与瓦普尼克以最大间隔超平面与核技巧做分类，把统计学习理论落到凸二次规划上，是核方法与深度学习之前最强的监督学习范式。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "斯蒂文《十进小数》",
+      "en": "De Thiende",
+      "year": 1585,
+      "qid": "Q4414473",
+      "summary": "斯蒂文以荷兰文小册子推广十进小数记法与四则运算，使分数可用统一位值书写，为近代度量衡、货币与科学计算铺路。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "四色定理：首个计算机辅助证明",
+      "en": "four color theorem",
+      "year": 1976,
+      "qid": "Q184410",
+      "summary": "任何平面地图只需四色即可使相邻区域异色；1976年阿佩尔与哈肯以计算机穷举逾千小时完成证明，引发「何为数学证明」的方法论争论。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "费马小定理",
+      "en": "Fermat's little theorem",
+      "year": 1640,
+      "qid": "Q188295",
+      "summary": "若 p 为素数且 a 不被 p 整除，则 a^(p−1)≡1 (mod p)；费马1640年提出，欧拉推广为欧拉定理，是 RSA 与素性检验的算术基础。"
+    },
+    {
+      "zone": "math-foundations-coordinates",
+      "zh": "欧拉示性数",
+      "en": "Euler characteristic",
+      "year": 1750,
+      "qid": "Q852973",
+      "summary": "欧拉1750年发现凸多面体满足 V−E+F=2，该整数后成为拓扑不变量，用于区分曲面亏格，是代数拓扑与网络欧拉公式的原型。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "柯西-施瓦茨不等式",
+      "en": "Cauchy–Schwarz inequality",
+      "year": 1821,
+      "qid": "Q190546",
+      "summary": "柯西1821年、施瓦茨1888年给出 |⟨x,y⟩|≤‖x‖‖y‖，把内积与长度联系起来，是三角不等式、相关系数与量子不确定性关系的基础估计。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "张量积",
+      "en": "tensor product",
+      "year": 1880,
+      "qid": "Q1163016",
+      "summary": "把两个向量空间合成为维数相乘的新空间，使双线性映射得以线性化，是多重线性代数、量子复合系统与张量网络的核心构造。"
+    },
+    {
+      "zone": "vectors-linear-algebra",
+      "zh": "对偶空间",
+      "en": "dual space",
+      "year": 1927,
+      "qid": "Q752487",
+      "summary": "由向量空间上的线性泛函构成的对偶空间，里兹与哈恩-巴拿赫在1907–1927年间确立其结构定理，是泛函分析、弱收敛与对偶优化的语言。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "拉普拉斯方程",
+      "en": "Laplace's equation",
+      "year": 1785,
+      "qid": "Q339444",
+      "summary": "Δu=0 描述无源区域的稳态势场；拉普拉斯在研究引力势时引入，其解（调和函数）满足最大值原理，是电磁学、流体力学与图像修复的基本方程。"
+    },
+    {
+      "zone": "calculus-optimization",
+      "zh": "最大似然估计",
+      "en": "maximum likelihood estimation",
+      "year": 1922,
+      "qid": "Q1045555",
+      "summary": "费希尔1922年系统提出以观测数据的似然函数取极大来估计参数，并给出充分统计量与信息量理论，是统计学与机器学习参数估计的主流方法。"
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+import fs from 'node:fs';
+import path from 'node:path';
+
+/**
+ * Math wave8 collector for the three math zones.
+ *
+ *   node scripts/ingest/math-wave8.mjs resolve   # 检索并校验 Wikidata 实体，产出复核清单
+ *   node scripts/ingest/math-wave8.mjs emit      # 依据复核结果生成 ingest/*-wave8.json
+ *
+ * 设计原则：种子里的英文标签是不可信的输入，QID 必须经标签校验；
+ * 校验不通过（< 0.9）一律不落库，只进复核清单，严禁像旧批量那样静默错配。
+ */
+
+const SEED_PATH = 'scripts/ingest/seeds/math-wave8.seed.json';
+const RESOLVED_PATH = 'scripts/ingest/seeds/math-wave8.resolved.json';
+const DEDUP_PATH = 'public/data/dedup-index.json';
+const UA = 'cyber-museum-math-collector/1.0 (https://github.com/COVID-19godie/cyber-museum)';
+
+const ACCEPT_THRESHOLD = 0.9;
+
+const ZONE_OUTPUT = {
+  'math-foundations-coordinates': {
+    file: 'ingest/math-foundations-coordinates-wave8.json',
+    tag: '数学基石',
+    unit: '数学基石与坐标系',
+  },
+  'vectors-linear-algebra': {
+    file: 'ingest/vectors-linear-algebra-wave8.json',
+    tag: '线性代数',
+    unit: '向量与线性代数',
+  },
+  'calculus-optimization': {
+    file: 'ingest/calculus-optimization-wave8.json',
+    tag: '微积分与优化',
+    unit: '微积分、概率与最优化',
+  },
+};
+
+function normalize(text) {
+  return String(text || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/\([^)]*\)/g, ' ')
+    .replace(/[^a-z0-9\u4e00-\u9fff]+/g, ' ')
+    .trim();
+}
+
+function tokens(text) {
+  return normalize(text).split(/\s+/).filter((t) => t.length > 1);
+}
+
+async function fetchWithRetry(url, { tries = 4, headers = {} } = {}) {
+  let lastErr;
+  for (let i = 0; i < tries; i++) {
+    try {
+      const res = await fetch(url, {
+        headers: { 'User-Agent': UA, Accept: 'application/json', ...headers },
+        signal: AbortSignal.timeout(45000),
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status} ${res.statusText}`);
+      return await res.json();
+    } catch (err) {
+      lastErr = err;
+      await new Promise((r) => setTimeout(r, 1200 * (i + 1)));
+    }
+  }
+  throw lastErr;
+}
+
+function scoreCandidate(seedLabels, candidateLabel) {
+  const want = normalize(seedLabels);
+  const got = normalize(candidateLabel);
+  if (!got) return 0;
+  if (want === got) return 1;
+  const wantTokens = tokens(seedLabels);
+  const gotTokens = tokens(candidateLabel);
+  if (!wantTokens.length) return 0;
+  const shared = wantTokens.filter((t) => gotTokens.includes(t)).length;
+  const coverage = shared / wantTokens.length;
+  if (got.startsWith(want) || want.startsWith(got)) return 0.95;
+  if (coverage === 1 && gotTokens.length <= wantTokens.length + 3) return 0.92;
+  if (coverage >= 0.6) return 0.75;
+  return 0.1 * coverage;
+}
+
+async function verifyPinned(item) {
+  const url =
+    'https://www.wikidata.org/w/api.php?action=wbgetentities' +
+    `&ids=${item.qid}&props=labels|descriptions&languages=en|zh&format=json`;
+  const data = await fetchWithRetry(url);
+  const ent = data.entities?.[item.qid] || {};
+  const label = ent.labels?.en?.value || ent.labels?.zh?.value || '';
+  const description = ent.descriptions?.en?.value || ent.descriptions?.zh?.value || '';
+  const score = scoreCandidate(item.en, label);
+  const ok = score >= ACCEPT_THRESHOLD;
+  return {
+    ...item,
+    candidates: [{ qid: item.qid, label, description, score }],
+    qid: ok ? item.qid : null,
+    status: ok ? 'ok' : 'needs-review',
+    score: Number(score.toFixed(2)),
+  };
+}
+
+async function resolveOne(item) {
+  if (item.qid) return verifyPinned(item);
+  const search = item.q || item.en;
+  const url =
+    'https://www.wikidata.org/w/api.php?action=wbsearchentities' +
+    `&search=${encodeURIComponent(search)}&language=en&uselang=en&type=item&limit=7&format=json`;
+  const data = await fetchWithRetry(url);
+  const candidates = (data.search || []).map((c) => ({
+    qid: c.id,
+    label: c.label,
+    description: c.description || '',
+    score: scoreCandidate(item.en, c.label),
+  }));
+  candidates.sort((a, b) => b.score - a.score);
+  const best = candidates[0];
+  return {
+    ...item,
+    candidates,
+    qid: best && best.score >= ACCEPT_THRESHOLD ? best.qid : null,
+    status: best && best.score >= ACCEPT_THRESHOLD ? 'ok' : 'needs-review',
+    score: best ? Number(best.score.toFixed(2)) : 0,
+  };
+}
+
+async function resolveAll() {
+  const seed = JSON.parse(fs.readFileSync(SEED_PATH, 'utf-8'));
+  const resolved = [];
+  for (const item of seed.items) {
+    const r = await resolveOne(item);
+    resolved.push(r);
+    const mark = r.status === 'ok' ? 'ok ' : '?? ';
+    console.log(
+      `${mark}${r.qid || '----'}  ${String(r.year).padStart(6)}  ${r.zh}  <=  ${
+        r.candidates[0] ? r.candidates[0].label + ' (' + r.score + ')' : 'no hit'
+      }`
+    );
+    await new Promise((r2) => setTimeout(r2, 220));
+  }
+  fs.writeFileSync(RESOLVED_PATH, JSON.stringify({ generatedAt: new Date().toISOString(), items: resolved }, null, 2));
+  const pending = resolved.filter((r) => r.status !== 'ok');
+  console.log(`\n解析完成：${resolved.length} 条，自动通过 ${resolved.length - pending.length} 条，待复核 ${pending.length} 条`);
+  if (pending.length) {
+    console.log('待复核清单见 ' + RESOLVED_PATH);
+  }
+}
+
+function sparqlQuery(qids) {
+  const values = qids.map((q) => `wd:${q}`).join(' ');
+  return `
+    SELECT ?item ?labelEn ?labelZh ?descEn ?descZh ?image ?date WHERE {
+      VALUES ?item { ${values} }
+      OPTIONAL { ?item rdfs:label ?labelEn . FILTER(LANG(?labelEn) = "en") }
+      OPTIONAL { ?item rdfs:label ?labelZh . FILTER(LANG(?labelZh) IN ("zh", "zh-hans", "zh-cn")) }
+      OPTIONAL { ?item schema:description ?descEn . FILTER(LANG(?descEn) = "en") }
+      OPTIONAL { ?item schema:description ?descZh . FILTER(LANG(?descZh) IN ("zh", "zh-hans", "zh-cn")) }
+      OPTIONAL { ?item wdt:P18 ?image }
+      OPTIONAL { ?item wdt:P571 ?inception }
+      OPTIONAL { ?item wdt:P577 ?published }
+      BIND(COALESCE(?inception, ?published) AS ?date)
+    }
+  `;
+}
+
+function yearFromIso(iso) {
+  if (!iso) return null;
+  const m = /^(-?\d{1,6})-(\d{2})-(\d{2})/.exec(iso);
+  if (!m) return null;
+  const y = Number(m[1]);
+  return y;
+}
+
+async function fetchDetails(qids) {
+  const details = new Map();
+  for (let i = 0; i < qids.length; i += 40) {
+    const chunk = qids.slice(i, i + 40);
+    const url =
+      'https://query.wikidata.org/sparql?format=json&query=' +
+      encodeURIComponent(sparqlQuery(chunk));
+    const data = await fetchWithRetry(url, { headers: { Accept: 'application/sparql-results+json' } });
+    for (const b of data.results.bindings) {
+      const qid = b.item.value.split('/').pop();
+      const rec = details.get(qid) || { qid };
+      if (b.labelEn && !rec.labelEn) rec.labelEn = b.labelEn.value;
+      if (b.labelZh && !rec.labelZh) rec.labelZh = b.labelZh.value;
+      if (b.descEn && !rec.descEn) rec.descEn = b.descEn.value;
+      if (b.descZh && !rec.descZh) rec.descZh = b.descZh.value;
+      if (b.image && !rec.image) {
+        rec.image = b.image.value.replace(/^http:/, 'https:');
+      }
+      if (b.date && !rec.date) rec.date = b.date.value;
+      details.set(qid, rec);
+    }
+    await new Promise((r) => setTimeout(r, 500));
+  }
+  return details;
+}
+
+function yearLabel(year) {
+  return year < 0 ? `${Math.abs(year)} BCE` : String(year);
+}
+
+function loadDedup() {
+  if (!fs.existsSync(DEDUP_PATH)) {
+    return { ids: {}, urls: {}, accessions: {}, qids: {}, titleYears: {} };
+  }
+  return JSON.parse(fs.readFileSync(DEDUP_PATH, 'utf-8'));
+}
+
+function normalizeUrl(u) {
+  return String(u || '')
+    .toLowerCase()
+    .replace(/[?#].*$/, '')
+    .replace(/^https?:\/\//, '')
+    .replace(/^www\./, '')
+    .replace(/\/+$/, '');
+}
+
+function normalizeTitleYear(title, year) {
+  return `${normalize(title).replace(/\s+/g, '')}|${year ?? ''}`;
+}
+
+function loadOwnedIds() {
+  const owned = new Set();
+  for (const meta of Object.values(ZONE_OUTPUT)) {
+    if (!fs.existsSync(meta.file)) continue;
+    for (const item of JSON.parse(fs.readFileSync(meta.file, 'utf-8'))) {
+      if (item.id) owned.add(item.id);
+    }
+  }
+  return owned;
+}
+
+async function emit() {
+  const resolved = JSON.parse(fs.readFileSync(RESOLVED_PATH, 'utf-8')).items;
+  const accepted = resolved.filter((r) => r.qid && (r.status === 'ok' || r.accept === true));
+  if (!accepted.length) {
+    console.error('没有可落库条目。');
+    process.exit(1);
+  }
+  const details = await fetchDetails([...new Set(accepted.map((r) => r.qid))]);
+  const ownedIds = loadOwnedIds();
+  const dedup = loadDedup();
+  const seenQids = new Set(Object.keys(dedup.qids || {}));
+  const seenIds = new Set(Object.keys(dedup.ids || {}));
+  const seenUrls = new Set(Object.keys(dedup.urls || {}));
+  const seenTitleYears = new Set(Object.keys(dedup.titleYears || {}));
+
+  const buckets = { 'math-foundations-coordinates': [], 'vectors-linear-algebra': [], 'calculus-optimization': [] };
+  const skipped = [];
+
+  for (const r of accepted) {
+    const d = details.get(r.qid) || {};
+    const id = `wd-${r.qid.toLowerCase()}`;
+    const officialPage = `https://www.wikidata.org/wiki/${r.qid}`;
+    const tTitle = normalizeTitleYear(r.en, r.year);
+    const owned = ownedIds.has(id);
+    const dupReason = !owned && seenQids.has(r.qid)
+      ? 'qid'
+      : !owned && seenIds.has(id)
+        ? 'id'
+        : !owned && seenUrls.has(normalizeUrl(officialPage))
+          ? 'url'
+          : !owned && seenTitleYears.has(tTitle)
+            ? 'titleYear'
+            : null;
+    if (dupReason) {
+      skipped.push({ id, zh: r.zh, reason: dupReason });
+      continue;
+    }
+
+    const wdYear = yearFromIso(d.date);
+    if (wdYear !== null && Math.abs(wdYear - r.year) > 5) {
+      console.log(`  ! 年份核对差异 ${id} 种子 ${r.year} / Wikidata ${wdYear}（${r.zh}）`);
+    }
+
+    const meta = ZONE_OUTPUT[r.zone];
+    const descZh = (d.descZh || d.descEn || '').trim();
+    const descEn = (d.descEn || '').trim();
+    const item = {
+      id,
+      branch: 'algorithms',
+      zone: r.zone,
+      provenanceType: 'authoritative',
+      year: r.year,
+      yearLabel: yearLabel(r.year),
+      title: { zh: r.zh, en: r.en },
+      subtitle: {
+        zh: descZh ? `${descZh}（Wikidata ${r.qid}）` : `Wikidata 权威词条 ${r.qid} · ${meta.unit}`,
+        en: descEn || r.en,
+      },
+      institutionName: 'Wikidata / Wikimedia Commons',
+      accessionNumber: r.qid,
+      wikidataQid: r.qid,
+      mediaLayer: d.image ? 'native-image' : 'external-dossier',
+      image: d.image || null,
+      officialPage,
+      license: 'CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)',
+      summaryZh: r.summary,
+      tags: ['Wikidata', 'Mathematics', meta.tag, meta.unit],
+    };
+    buckets[r.zone].push(item);
+    seenQids.add(r.qid);
+    seenIds.add(id);
+    seenUrls.add(normalizeUrl(officialPage));
+    seenTitleYears.add(tTitle);
+  }
+
+  for (const [zone, items] of Object.entries(buckets)) {
+    const meta = ZONE_OUTPUT[zone];
+    items.sort((a, b) => a.year - b.year);
+    fs.writeFileSync(meta.file, JSON.stringify(items, null, 2) + '\n');
+    console.log(`${meta.file}: ${items.length} 条`);
+  }
+
+  if (skipped.length) {
+    console.log(`\n去重跳过 ${skipped.length} 条：`);
+    for (const s of skipped) console.log(`  - ${s.id} ${s.zh} (${s.reason})`);
+  }
+  const total = Object.values(buckets).reduce((n, arr) => n + arr.length, 0);
+  console.log(`\n合计落库 ${total} 条`);
+}
+
+const command = process.argv[2];
+if (command === 'resolve') await resolveAll();
+else if (command === 'emit') await emit();
+else {
+  console.log('Usage: node scripts/ingest/math-wave8.mjs resolve|emit');
+  process.exit(1);
+}

@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-06T10:51:12.016Z",
+  "generatedAt": "2026-12-06T11:28:56.663Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
-  "totalIndexedExhibits": 23934,
+  "totalIndexedExhibits": 22104,
   "totalZones": 37,
   "openClaims": [
     {
@@ -71,22 +71,6 @@
       ]
     },
     {
-      "id": "algo-math-foundations",
-      "branch": "algorithms",
-      "zone": "math-foundations-coordinates",
-      "source": "Wikidata SPARQL + arXiv API",
-      "scope": "数学底座领域（古代–至今）：欧几里得几何、笛卡尔坐标系、线性代数向量空间、牛顿-莱布尼茨微积分、高斯消元与凸优化",
-      "targetItems": 120,
-      "rewardXpEstimate": 320,
-      "expiresAt": "2026-12-20",
-      "acceptanceCriteria": [
-        "按数学底座三段独立时间轴（古代–1699 / 1700–1899 / 1900–至今）补全准确年份",
-        "覆盖 math-foundations-coordinates、vectors-linear-algebra、calculus-optimization 三个展区",
-        "仅收录 CC0 / Public Domain / arXiv 开放元数据并含有效 officialPage 与中文展签",
-        "通过 npm run validate:archives && npm run build"
-      ]
-    },
-    {
       "id": "algo-music-audio",
       "branch": "algorithms",
       "zone": "algorithmic-music-audio",
@@ -105,15 +89,32 @@
   ],
   "topNeededZones": [
     {
+      "branch": "computing",
+      "zone": "personal-computing-retro",
+      "name": {
+        "zh": "个人微机与图形界面黎明",
+        "en": "Personal Computing & GUI"
+      },
+      "currentCount": 655,
+      "targetCount": 3000,
+      "gap": 2345,
+      "recommendedSources": [
+        "CHM",
+        "Living Computers",
+        "Internet Archive",
+        "GitHub"
+      ]
+    },
+    {
       "branch": "aerospace",
       "zone": "deep-space-probes",
       "name": {
         "zh": "行星际与深空探测器",
         "en": "Deep-Space Probes"
       },
-      "currentCount": 371,
+      "currentCount": 363,
       "targetCount": 2500,
-      "gap": 2129,
+      "gap": 2137,
       "recommendedSources": [
         "NASA 3D",
         "NASA Images API",
@@ -127,9 +128,9 @@
         "zh": "本草图谱、植物标本与博物学",
         "en": "Botany & Natural History"
       },
-      "currentCount": 1950,
+      "currentCount": 1946,
       "targetCount": 4000,
-      "gap": 2050,
+      "gap": 2054,
       "recommendedSources": [
         "Smithsonian NMNH",
         "Kew Gardens",
@@ -139,19 +140,18 @@
     },
     {
       "branch": "computing",
-      "zone": "personal-computing-retro",
+      "zone": "silicon-supercomputing",
       "name": {
-        "zh": "个人微机与图形界面黎明",
-        "en": "Personal Computing & GUI"
+        "zh": "晶体管、航天软件与超算",
+        "en": "Silicon & Supercomputing"
       },
-      "currentCount": 1032,
-      "targetCount": 3000,
-      "gap": 1968,
+      "currentCount": 527,
+      "targetCount": 2500,
+      "gap": 1973,
       "recommendedSources": [
         "CHM",
-        "Living Computers",
-        "Internet Archive",
-        "GitHub"
+        "Smithsonian NMAH",
+        "Science Museum Group UK"
       ]
     },
     {
@@ -161,9 +161,9 @@
         "zh": "微生物学、医学影像与基因",
         "en": "Medicine & Genetics"
       },
-      "currentCount": 1157,
+      "currentCount": 1143,
       "targetCount": 3000,
-      "gap": 1843,
+      "gap": 1857,
       "recommendedSources": [
         "Science Museum Group UK",
         "Wellcome Collection",
@@ -171,35 +171,19 @@
       ]
     },
     {
-      "branch": "computing",
-      "zone": "silicon-supercomputing",
+      "branch": "instruments",
+      "zone": "electromagnetism-nuclear",
       "name": {
-        "zh": "晶体管、航天软件与超算",
-        "en": "Silicon & Supercomputing"
+        "zh": "电磁学、核物理与高能粒子",
+        "en": "Electromagnetism & Particle Physics"
       },
-      "currentCount": 675,
+      "currentCount": 662,
       "targetCount": 2500,
-      "gap": 1825,
+      "gap": 1838,
       "recommendedSources": [
-        "CHM",
-        "Smithsonian NMAH",
-        "Science Museum Group UK"
-      ]
-    },
-    {
-      "branch": "aerospace",
-      "zone": "rocketry-apollo",
-      "name": {
-        "zh": "运载火箭与阿波罗登月",
-        "en": "Rocketry & Apollo"
-      },
-      "currentCount": 1209,
-      "targetCount": 3000,
-      "gap": 1791,
-      "recommendedSources": [
-        "NASA 3D",
-        "Smithsonian NASM",
-        "Wikidata"
+        "Science Museum Group UK",
+        "CERN Open Data",
+        "Smithsonian NMAH"
       ]
     }
   ],
