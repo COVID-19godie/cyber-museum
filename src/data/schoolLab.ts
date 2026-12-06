@@ -22,20 +22,25 @@ export type SchoolBook =
   | '选择性必修第三册'
   | '拓展';
 
-export type SchoolSource = 'zmg' | 'phet';
+export type SchoolSource = 'zmg' | 'phet' | 'duffy';
 
 /** core = 教材中有明确对应章节；extend = 超出课标范围的科普拓展 */
 export type SchoolScope = 'core' | 'extend';
+
+/** 界面语言：en 的条目会在卡片上标注「英文界面」 */
+export type SchoolLang = 'zh' | 'en';
 
 export interface SchoolLabItem {
   id: string;
   title: string;
   subtitle: string;
   source: SchoolSource;
-  /** ZMG 自托管实验的相对入口；PhET 项无此字段 */
+  /** ZMG 自托管实验的相对入口；外部站点项无此字段 */
   entry?: string;
-  /** PhET 官方 HTML5 仿真地址（中文界面） */
+  /** 外部站点的仿真页面地址（PhET 用中文页） */
   embedUrl?: string;
+  /** 缺省为中文界面 */
+  lang?: SchoolLang;
   subject: SchoolSubject;
   stage: SchoolStage;
   scope: SchoolScope;
@@ -56,9 +61,18 @@ export const SCHOOL_SUBJECTS: Record<SchoolSubject, { label: string; color: stri
   chemistry: { label: '化学', color: '#5c7a1f', en: 'Chemistry' },
 };
 
-export const SCHOOL_SOURCES: Record<SchoolSource, { label: string; hint: string }> = {
-  zmg: { label: 'ZMG Lab', hint: '站内自托管仿真，原样内嵌、不改源码' },
-  phet: { label: 'PhET', hint: '科罗拉多大学 PhET 互动仿真 · CC BY 4.0 · 官方页面内嵌' },
+export const SCHOOL_SOURCES: Record<SchoolSource, { label: string; hint: string; license: string }> = {
+  zmg: { label: 'ZMG Lab', hint: '站内自托管仿真，原样内嵌、不改源码', license: '作者授权站内托管' },
+  phet: {
+    label: 'PhET',
+    hint: '科罗拉多大学 PhET 互动仿真 · CC BY 4.0 · 官方中文页面内嵌',
+    license: 'CC BY 4.0',
+  },
+  duffy: {
+    label: 'Duffy Lab',
+    hint: '波士顿大学物理系 Andrew Duffy 的 HTML5 仿真 · 英文界面 · 作者公开用于教学',
+    license: '作者站点公开用于教学',
+  },
 };
 
 export const SCHOOL_BOOKS: SchoolBook[] = [
@@ -956,7 +970,7 @@ const PHET_PICKS: SchoolLabItem[] = [
     relatedIds: ['newton-gravity-cavendish-1798'],
   },
   {
-    id: 'phet-states-matter',
+    id: 'phet-states-matter-basics',
     title: '物质状态：基础',
     subtitle: 'PhET · States of Matter: Basics',
     source: 'phet',
@@ -989,13 +1003,385 @@ const PHET_PICKS: SchoolLabItem[] = [
     interaction: '在跷跷板上放置不同质量与位置的物体，观察倾斜与力矩数值。',
     relatedIds: ['newton-gravity-cavendish-1798'],
   },
+
+  /* ── 第二轮补齐：热学 4 · 化学 4 · 电磁 5 · 天体 2 · 振动能量 2 ── */
+  {
+    id: 'phet-blackbody',
+    title: '黑体辐射',
+    subtitle: 'PhET · Blackbody Spectrum',
+    source: 'phet',
+    embedUrl: phet('blackbody-spectrum'),
+    subject: 'thermal',
+    stage: '高中',
+    scope: 'core',
+    book: '选择性必修第三册',
+    chapter: '第四章 原子结构和波粒二象性',
+    blurb:
+      '把恒星、白炽灯、人体的辐射谱摆在同一张坐标上：温度只改变峰值的位置，不改变形状。经典物理在这里失效的那一小段，正是量子论的入口。',
+    concepts: ['黑体辐射谱', '维恩位移定律', '斯特凡-玻尔兹曼定律', '经典理论的紫外灾难'],
+    interaction: '拖动温度滑块（300K–10000K），观察谱峰左右移动与总辐射强度变化，可切换太阳/灯泡/人体预设。',
+    relatedIds: ['planck-blackbody-1900'],
+  },
+  {
+    id: 'phet-states-matter',
+    title: '物质状态',
+    subtitle: 'PhET · States of Matter',
+    source: 'phet',
+    embedUrl: phet('states-of-matter'),
+    subject: 'thermal',
+    stage: '初中',
+    scope: 'core',
+    book: '初中九',
+    chapter: '第十三章 内能',
+    blurb:
+      '和「基础版」相比，这一版多了相互作用势能与相图：给足热量，粒子先跑散、再挣脱束缚——吸的热去哪了，曲线会告诉你。',
+    concepts: ['分子动能与势能', '三态与相互作用力', '相变潜热', '温度与内能'],
+    interaction: '在「状态 / 相图 / 势能」三个标签间切换，改变温度与压强观察粒子行为。',
+    relatedIds: ['dalton-atomic-model-1808'],
+  },
+  {
+    id: 'phet-gases-intro',
+    title: '气体基础',
+    subtitle: 'PhET · Gases Intro',
+    source: 'phet',
+    embedUrl: phet('gases-intro'),
+    subject: 'thermal',
+    stage: '高中',
+    scope: 'core',
+    book: '选择性必修第三册',
+    chapter: '第二章 气体、固体和液体',
+    blurb:
+      '往容器里塞粒子，撞壁次数就是压强，平均速率就是温度。p、V、T 三个量谁牵着谁，把活塞推一推比背三条定律更快明白。',
+    concepts: ['压强的微观解释', '玻意耳定律与查理定律', '理想气体状态方程', '温度与平均动能'],
+    interaction: '调节粒子数、温度与容器体积，观察撞壁频率、压强读数与速度分布。',
+    relatedIds: ['planck-blackbody-1900'],
+  },
+  {
+    id: 'phet-energy-forms',
+    title: '能量的形式与转换',
+    subtitle: 'PhET · Energy Forms and Changes',
+    source: 'phet',
+    embedUrl: phet('energy-forms-and-changes'),
+    subject: 'thermal',
+    stage: '初中',
+    scope: 'core',
+    book: '初中八下',
+    chapter: '第十一章 功和机械能',
+    blurb:
+      '给水加热、让铁块降温、点亮灯泡、转动风车——能量在系统之间来回搬家，但总量不变。这套「能量记账」是初中物理最该带走的一句话。',
+    concepts: ['能量守恒', '动能与势能转换', '热传递与温度变化', '能量形式与效率'],
+    interaction: '拖动热源/冷源改变温度，观察能量流向箭头与能量条的变化；也可切换「系统」视图看总量。',
+    relatedIds: ['watt-steam-engine'],
+  },
+  {
+    id: 'phet-balancing-chem',
+    title: '配平化学方程式',
+    subtitle: 'PhET · Balancing Chemical Equations',
+    source: 'phet',
+    embedUrl: phet('balancing-chemical-equations'),
+    subject: 'chemistry',
+    stage: '初中',
+    scope: 'core',
+    book: '九年级化学',
+    chapter: '第五单元 化学方程式',
+    blurb:
+      '左边少了两个氧，右边就凑不齐——把系数拨对，天平才平。配平不是算术技巧，是「原子一个都不能凭空出现」的硬约束。',
+    concepts: ['质量守恒定律', '化学计量数与配平', '反应物与生成物', '原子守恒'],
+    interaction: '调节各物质前的系数，观察原子计数与天平是否平衡；含「游戏模式」随机出题。',
+    relatedIds: ['dalton-atomic-model-1808'],
+  },
+  {
+    id: 'phet-ph-scale',
+    title: 'PH 值',
+    subtitle: 'PhET · pH Scale',
+    source: 'phet',
+    embedUrl: phet('ph-scale'),
+    subject: 'chemistry',
+    stage: '初中',
+    scope: 'core',
+    book: '九年级化学',
+    chapter: '第十单元 酸和碱',
+    blurb:
+      '咖啡、肥皂水、胃液、柠檬汁排到一条 0–14 的线上，颜色随 pH 连续变化。把水稀释一百倍，pH 只挪一格——对数刻度感觉得到才叫懂了。',
+    concepts: ['pH 与酸碱性强弱', '对数刻度', '指示剂与颜色', '稀释对 pH 的影响'],
+    interaction: '把各种液体倒入试管测 pH，或稀释溶液后重新测量，观察数值与颜色变化。',
+    relatedIds: ['dalton-atomic-model-1808'],
+  },
+  {
+    id: 'phet-build-molecule',
+    title: '创造一个分子',
+    subtitle: 'PhET · Build a Molecule',
+    source: 'phet',
+    embedUrl: phet('build-a-molecule'),
+    subject: 'chemistry',
+    stage: '初中',
+    scope: 'core',
+    book: '九年级化学',
+    chapter: '第三单元 物质构成的奥秘',
+    blurb:
+      '把原子拖到一起，它会自己「扣」成分子：两个氢加一个氧就是水，多给一个氧就变成过氧化氢。分子式不是背下来的，是拼出来的。',
+    concepts: ['原子与分子', '化学式的意义', '分子的三维结构', '同种原子与不同种原子'],
+    interaction: '从原子库拖出原子拼装分子，系统自动给出分子名称与化学式，可进入收集任务。',
+    relatedIds: ['dalton-atomic-model-1808'],
+  },
+  {
+    id: 'phet-concentration',
+    title: '溶液浓度',
+    subtitle: 'PhET · Concentration',
+    source: 'phet',
+    embedUrl: phet('concentration'),
+    subject: 'chemistry',
+    stage: '初中',
+    scope: 'core',
+    book: '九年级化学',
+    chapter: '第九单元 溶液',
+    blurb:
+      '加水、加溶质、倒掉一半——三种操作对「溶质质量分数」的影响完全不同。屏幕上的粒子计数替你把「浓」和「多」分开。',
+    concepts: ['溶质质量分数', '饱和与不饱和', '稀释与浓缩', '溶液均一性'],
+    interaction: '用开关加水/加溶质/排液，切换「粒子视图」与「浓度读数」，观察比例变化。',
+    relatedIds: ['dalton-atomic-model-1808'],
+  },
+  {
+    id: 'phet-ohms-law',
+    title: '部分电路欧姆定律',
+    subtitle: 'PhET · Ohm’s Law',
+    source: 'phet',
+    embedUrl: phet('ohms-law'),
+    subject: 'electricity',
+    stage: '初中',
+    scope: 'core',
+    book: '初中九',
+    chapter: '第十七章 欧姆定律',
+    blurb:
+      '调电压、调电阻，看电流表指针怎么走。三者关系用一条直线和一个反比曲线就能讲清，比三行公式更容易记住。',
+    concepts: ['I = U/R', '电压与电流的正比关系', '电阻对电流的阻碍', '控制变量法'],
+    interaction: '拖动电压与电阻滑块，观察电流变化与实时公式；可切换显示 I-U 图像。',
+    relatedIds: ['ohm-resistance-law-1827', 'voltaic-pile-1800'],
+  },
+  {
+    id: 'phet-resistance-wire',
+    title: '导线的电阻',
+    subtitle: 'PhET · Resistance in a Wire',
+    source: 'phet',
+    embedUrl: phet('resistance-in-a-wire'),
+    subject: 'electricity',
+    stage: '高中',
+    scope: 'core',
+    book: '必修第三册',
+    chapter: '第十一章 电路及其应用',
+    blurb:
+      '把导线拉长、加粗、换材料，电阻跟着变。ρL/S 这个式子里的三个符号，各自对应一个可以单独拨动的滑块。',
+    concepts: ['电阻定律 R = ρL/S', '电阻率与材料', '长度与横截面积的影响', '控制变量'],
+    interaction: '调整长度、截面积与材料，观察电阻数值与导线粗细变化；可显示公式推导。',
+    relatedIds: ['ohm-resistance-law-1827'],
+  },
+  {
+    id: 'phet-capacitor',
+    title: '电容器实验：基础',
+    subtitle: 'PhET · Capacitor Lab: Basics',
+    source: 'phet',
+    embedUrl: phet('capacitor-lab-basics'),
+    subject: 'electricity',
+    stage: '高中',
+    scope: 'core',
+    book: '必修第三册',
+    chapter: '第十章 静电场中的能量',
+    blurb:
+      '两张平行金属板之间能存多少电？加大面积、拉开距离、塞入电介质——电容跟着变，电场线也跟着变密或变疏。',
+    concepts: ['C = Q/U', '平行板电容器', '电介质与相对介电常数', '电场能与电场线'],
+    interaction: '调节板间距、板面积与介质，观察电荷、电压、电容读数与电场线分布。',
+    relatedIds: ['coulomb-torsion-balance-1785'],
+  },
+  {
+    id: 'phet-faraday-lab',
+    title: '法拉第电磁实验室',
+    subtitle: 'PhET · Faraday’s Electromagnetic Lab',
+    source: 'phet',
+    embedUrl: phet('faradays-electromagnetic-lab'),
+    subject: 'electricity',
+    stage: '高中',
+    scope: 'core',
+    book: '选择性必修第二册',
+    chapter: '第二章 电磁感应',
+    blurb:
+      '摇动磁铁、转动线圈、开关电源——只有「变化」才能生出电流。磁通量的增减率，屏幕上直接变成检流计的摆幅。',
+    concepts: ['电磁感应', '磁通量与变化率', '楞次定律', '发电机与变压器原理'],
+    interaction: '在「磁铁 / 线圈 / 电磁铁 / 发电机 / 变压器」五个标签下操作，观察检流计与磁场线。',
+    relatedIds: ['faraday-induction-ring'],
+  },
+  {
+    id: 'phet-magnet-compass',
+    title: '磁铁和指南针',
+    subtitle: 'PhET · Magnet and Compass',
+    source: 'phet',
+    embedUrl: phet('magnet-and-compass'),
+    subject: 'electricity',
+    stage: '初中',
+    scope: 'core',
+    book: '初中九',
+    chapter: '第二十章 电与磁',
+    blurb:
+      '把小磁针撒在条形磁铁周围，针尖连起来就是磁感线。看不见的场，靠一堆会转的小针显形——这是初中最漂亮的一个实验设计。',
+    concepts: ['磁场与磁感线', '磁极与相互作用', '地磁场与指南针', '磁化'],
+    interaction: '拖动磁铁、放置指南针、切换「磁场计」视图，观察磁场方向与强度。',
+    relatedIds: ['voltaic-pile-1800'],
+  },
+  {
+    id: 'phet-kepler',
+    title: '开普勒定律',
+    subtitle: 'PhET · Kepler’s Laws',
+    source: 'phet',
+    embedUrl: phet('keplers-laws'),
+    subject: 'astrophysics',
+    stage: '高中',
+    scope: 'core',
+    book: '必修第二册',
+    chapter: '第七章 万有引力与宇宙航行',
+    blurb:
+      '把行星轨道拉成椭圆，近日点快、远日点慢，扫过的面积却一样大。三定律在同一块屏幕上同时成立，比分别背三条更牢。',
+    concepts: ['椭圆轨道定律', '面积速度守恒', '周期与半长轴的关系', '近日点与远日点'],
+    interaction: '调整离心率与半长轴，观察轨道形状、扫过面积与周期变化，可叠加速度矢量。',
+    relatedIds: ['kepler-planetary-laws-1609'],
+  },
+  {
+    id: 'phet-gravity-lab',
+    title: '万有引力实验',
+    subtitle: 'PhET · Gravity Force Lab',
+    source: 'phet',
+    embedUrl: phet('gravity-force-lab'),
+    subject: 'astrophysics',
+    stage: '高中',
+    scope: 'core',
+    book: '必修第二册',
+    chapter: '第七章 万有引力与宇宙航行',
+    blurb:
+      '两个铅球之间的引力小到看不见，这条仿真把它放大成可以拖的箭头。质量翻倍、距离翻倍，力怎么变，一眼就能验证平方反比。',
+    concepts: ['万有引力定律', '平方反比关系', '引力常量 G', '质量与距离的影响'],
+    interaction: '拖动两球改变质量与距离，观察引力大小数值与矢量方向。',
+    relatedIds: ['newton-universal-gravitation-1687', 'newton-gravity-cavendish-1798'],
+  },
+  {
+    id: 'phet-hooke',
+    title: '胡克定律',
+    subtitle: 'PhET · Hooke’s Law',
+    source: 'phet',
+    embedUrl: phet('hookes-law'),
+    subject: 'mechanics',
+    stage: '高中',
+    scope: 'core',
+    book: '必修第一册',
+    chapter: '第三章 相互作用——力',
+    blurb:
+      '挂一个砝码伸一格，挂两个伸两格——在弹性限度内，弹簧的伸长与拉力成正比。把弹簧换成两根串联，k 会变成多少？',
+    concepts: ['F = kx', '弹性限度', '劲度系数', '弹簧串并联'],
+    interaction: '选择一根或两根弹簧串并联，改变悬挂质量与弹簧劲度，观察伸长量与受力。',
+    relatedIds: ['hooke-elasticity-law-1660'],
+  },
+  {
+    id: 'phet-skate-park',
+    title: '能量滑板竞技场',
+    subtitle: 'PhET · Energy Skate Park',
+    source: 'phet',
+    embedUrl: phet('energy-skate-park'),
+    subject: 'mechanics',
+    stage: '高中',
+    scope: 'core',
+    book: '必修第二册',
+    chapter: '第八章 机械能守恒定律',
+    blurb:
+      '修一条轨道让滑板飞出去，动能、势能、摩擦生热三条曲线实时此消彼长。加上摩擦，总机械能就开始「漏」——漏到哪去了，热条会告诉你。',
+    concepts: ['动能与重力势能转换', '机械能守恒条件', '摩擦生热', '能量图像'],
+    interaction: '用轨道工具搭建坡道与环形轨道，观察滑板运动与动能/势能/热能柱状图。',
+    relatedIds: ['galileo-projectile-motion-1638'],
+  },
+  {
+    id: 'phet-waves-intro',
+    title: '波动入门',
+    subtitle: 'PhET · Waves Intro',
+    source: 'phet',
+    embedUrl: phet('waves-intro'),
+    subject: 'acoustics',
+    stage: '初中',
+    scope: 'core',
+    book: '初中八上',
+    chapter: '第二章 声现象',
+    blurb:
+      '水波、声波、光波放进同一个界面：调频率看疏密，调振幅看高低。声音的「音调」「响度」两个词，在这里变成两个滑块。',
+    concepts: ['波峰与波谷', '频率与振幅', '波速与介质', '声波与光波的差异'],
+    interaction: '在「水 / 声 / 光」三种波源间切换，调节频率与振幅，观察波形与传播动画。',
+    relatedIds: ['young-wave-string-1801'],
+  },
 ];
 
-export const SCHOOL_LAB: SchoolLabItem[] = [...ZMG_LAB, ...PHET_PICKS];
+/* ------------------------------------------------------------------ *
+ *  四、Duffy Lab：波士顿大学 Andrew Duffy 的 HTML5 仿真（英文界面）
+ *  只收 PhET 中文目录里确实没有、且教材里有对应章节的部分
+ * ------------------------------------------------------------------ */
+const DUFFY_BASE = 'https://physics.bu.edu/~duffy/HTML5';
+const duffy = (slug: string) => `${DUFFY_BASE}/${slug}.html`;
+
+const DUFFY_LAB: SchoolLabItem[] = [
+  {
+    id: 'duffy-buoyancy',
+    title: '浮力从哪来',
+    subtitle: 'Duffy · The buoyant force (EN)',
+    source: 'duffy',
+    embedUrl: duffy('fluid_buoyant_force'),
+    lang: 'en',
+    subject: 'mechanics',
+    stage: '初中',
+    scope: 'core',
+    book: '初中八下',
+    chapter: '第十章 浮力',
+    blurb:
+      '同一块木块放进水、油、水银里，排开的液体不一样多，浮力也就不一样。把阿基米德原理的「排开液体所受重力」直接画成一支箭头。',
+    concepts: ['阿基米德原理', '排开液体的体积', '浮力与液体密度', '漂浮与悬浮'],
+    interaction: '切换液体种类与物体密度，观察浮力箭头、排开体积与浸没深度（界面为英文，参数皆为滑块）。',
+    relatedIds: ['archimedes-buoyancy-hull'],
+  },
+  {
+    id: 'duffy-pressure',
+    title: '液体内部压强',
+    subtitle: 'Duffy · Pressure in a static fluid (EN)',
+    source: 'duffy',
+    embedUrl: duffy('pressure'),
+    lang: 'en',
+    subject: 'mechanics',
+    stage: '初中',
+    scope: 'core',
+    book: '初中八下',
+    chapter: '第九章 压强',
+    blurb:
+      '越往下潜，压强越大——而且只跟深度和液体密度有关，跟容器形状无关。拖动探针在不同深度读数，p = ρgh 就成了一条直线。',
+    concepts: ['液体压强 p = ρgh', '深度与压强', '连通器', '压强与受力面积'],
+    interaction: '拖动压强计探针改变深度，切换液体密度，读取探针示数与深度曲线（英文界面）。',
+    relatedIds: ['archimedes-buoyancy-hull'],
+  },
+  {
+    id: 'duffy-apparent-weight',
+    title: '视重与浮力',
+    subtitle: 'Duffy · Apparent weight (EN)',
+    source: 'duffy',
+    embedUrl: duffy('fluid_apparent_weight'),
+    lang: 'en',
+    subject: 'mechanics',
+    stage: '初中',
+    scope: 'core',
+    book: '初中八下',
+    chapter: '第十章 浮力',
+    blurb:
+      '把石块挂在弹簧秤上再浸进水里，读数变小了——少的那些就是浮力。初中「称重法测浮力」的那道题，在这里可以一次做对。',
+    concepts: ['称重法测浮力', '视重与实重', '浮力与重力差', '弹簧秤读数'],
+    interaction: '改变物体密度与浸没深度，同时读取弹簧秤示数、重力与浮力（英文界面）。',
+    relatedIds: ['archimedes-buoyancy-hull'],
+  },
+];
+
+export const SCHOOL_LAB: SchoolLabItem[] = [...ZMG_LAB, ...PHET_PICKS, ...DUFFY_LAB];
 
 export const SCHOOL_LAB_BY_ID = new Map(SCHOOL_LAB.map((item) => [item.id, item]));
 
-/** 原 ZMG 清单里 4 个缺文件的模块，现在各自由哪一项覆盖 */
+/** 原 ZMG 清单里 4 个缺文件的模块 + 中文供给缺口，各自由哪一项覆盖 */
 export const GAP_FILLERS: Array<{ gap: string; coveredBy: string; note: string }> = [
   {
     gap: '碰撞实验 collision',
@@ -1016,5 +1402,10 @@ export const GAP_FILLERS: Array<{ gap: string; coveredBy: string; note: string }
     gap: '卫星星下点 1_6_7',
     coveredBy: 'Subpoint',
     note: '同主题已由 ZMG 的 Subpoint 覆盖，不重复收录',
+  },
+  {
+    gap: '压强与浮力（PhET 中文缺页）',
+    coveredBy: 'duffy-buoyancy',
+    note: 'PhET 的 buoyancy 只有英文页、中文 404 → 改用波士顿大学 Duffy 的流体仿真覆盖八下第九、十章，卡片标注「英文界面」',
   },
 ];

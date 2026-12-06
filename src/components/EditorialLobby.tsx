@@ -324,7 +324,8 @@ export function EditorialLobby({
               </div>
               <h3>中学专项：先玩坏公式，再看真仪器</h3>
               <p>
-                覆盖 {SCHOOL_BOOKS} 册教材（{SCHOOL_CORE} 项对应人教版章节，其余为天文/前沿拓展）。每个实验都关联馆内历史真仪器，支持直接操控与章节总览。
+                覆盖 {SCHOOL_BOOKS} 册教材（{SCHOOL_CORE} 项对应人教版章节，其余为天文/前沿拓展）。来源是 PhET 中文、ZMG Lab
+                与波士顿大学 Duffy 实验室，逐项实测可嵌；英文界面的条目会标注 EN。支持按教材章节总览、导出教师索引表。
               </p>
             </div>
             <div>
