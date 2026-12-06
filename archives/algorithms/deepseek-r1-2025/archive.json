@@ -1,0 +1,60 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "deepseek-r1-2025",
+  "branch": "algorithms",
+  "zone": "transformer-reasoning-llms",
+  "provenanceType": "authoritative",
+  "year": 2025,
+  "yearLabel": "2025",
+  "monthDay": "01-20",
+  "title": {
+    "zh": "DeepSeek-R1 开源推理大模型",
+    "en": "DeepSeek-R1: Incentive-Driven RL Reasoning LLM"
+  },
+  "subtitle": {
+    "zh": "以纯强化学习（GRPO）涌现长链自主反思推理并完全开源权重与技术报告的里程碑",
+    "en": "Open-Weight Reasoning Model Demonstrating Emergent Chain-of-Thought via Pure Reinforcement Learning"
+  },
+  "institution": {
+    "name": "DeepSeek (杭州深度求索)",
+    "accessionNumber": "ARXIV-2501-12948-DEEPSEEK-R1",
+    "country": "China"
+  },
+  "license": "MIT License (Open Weights & Code)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://github.com/deepseek-ai/DeepSeek-R1",
+    "image": "https://raw.githubusercontent.com/deepseek-ai/DeepSeek-R1/main/figures/benchmark.png"
+  },
+  "specs": [
+    {
+      "label": "核心算法",
+      "value": "Group Relative Policy Optimization (GRPO) + 多阶段冷启动 RL"
+    },
+    {
+      "label": "开源仓库",
+      "value": "github.com/deepseek-ai/DeepSeek-R1 (MIT 协议，arXiv:2501.12948)"
+    }
+  ],
+  "summary": {
+    "zh": "2025 年 1 月 20 日深度求索发布并开源 DeepSeek-R1（MIT 协议），首次在公开文献中证明：无需人工标注推理轨迹，仅凭结果导向的纯强化学习（DeepSeek-R1-Zero / GRPO）即可令大模型自主涌现长思维链、自我验证与「顿悟时刻」，在数学、代码与科学推理上比肩闭源前沿模型。",
+    "en": "Released on January 20, 2025 under the MIT license, DeepSeek-R1 proved that pure outcome-driven reinforcement learning (GRPO) can elicit emergent long-horizon chain-of-thought, self-verification, and 'Aha moments' in open-weight LLMs."
+  },
+  "lineage": {
+    "follows": [
+      "alphago-vs-kejie-2017",
+      "vaswani-transformer-2017"
+    ]
+  },
+  "tags": [
+    "DeepSeek-R1",
+    "GRPO",
+    "Reinforcement Learning",
+    "Reasoning LLM",
+    "Open Weights",
+    "2025"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

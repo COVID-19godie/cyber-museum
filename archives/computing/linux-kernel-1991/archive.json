@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "linux-kernel-1991",
+  "branch": "computing",
+  "zone": "internet-protocols-ai",
+  "provenanceType": "authoritative",
+  "year": 1991,
+  "yearLabel": "1991",
+  "title": {
+    "zh": "Linux 0.01 内核与自由开源软件运动",
+    "en": "Linux 0.01 Kernel & The Free/Open Source Software Movement"
+  },
+  "subtitle": {
+    "zh": "「只是一个爱好，不会像 GNU 那样庞大专业」——改变全球服务器与云基座的邮件宣言",
+    "en": "\"Just a hobby, won't be big and professional like gnu\" — The Kernel That Powered the Cloud"
+  },
+  "institution": {
+    "name": "Linux Kernel Organization / Free Software Foundation",
+    "accessionNumber": "OSS-LINUX-001-1991",
+    "country": "Finland / USA"
+  },
+  "license": "GPL-2.0 (Linux Kernel) / CC BY-SA 4.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://www.kernel.org/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/600px-Tux.svg.png"
+  },
+  "specs": [
+    {
+      "label": "发布者",
+      "value": "Linus Torvalds（赫尔辛基大学计算机系学生，1991 年 8 月 25 日发布于 comp.os.minix）"
+    },
+    {
+      "label": "初始规模",
+      "value": "Linux 0.01 约 10,239 行 C 与汇编代码，运行于 Intel 80386 架构"
+    },
+    {
+      "label": "开源协议",
+      "value": "GNU General Public License (GPL v2)，与 GNU 工具链合流构成完整操作系统"
+    }
+  ],
+  "summary": {
+    "zh": "1991 年，芬兰大学生林纳斯·托瓦兹在 Usenet 新闻组发布了一段谦逊的宣言，公开了一个运行在 386 PC 上的类 Unix 内核。当它与理查德·斯托曼的 GNU 用户态工具及 GPL 协议结合后，催生了互联网基础设施、超级计算机与智能手机的共同底座。",
+    "en": "In 1991, Finnish student Linus Torvalds posted a modest Usenet announcement for a hobby Unix-like kernel on 386 PCs. Combined with GNU tools and the GPL license, Linux became the foundation of the internet, supercomputers, and mobile devices."
+  },
+  "lineage": {
+    "follows": [
+      "ibm-pc-5150-1981"
+    ],
+    "precedes": [
+      "git-scm-2005",
+      "docker-container-2013"
+    ]
+  },
+  "tags": [
+    "Linux",
+    "GNU",
+    "Open Source",
+    "Kernel",
+    "GPL"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

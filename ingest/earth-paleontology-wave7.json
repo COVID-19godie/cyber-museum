@@ -26,8 +26,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Sir Charles Lyell. Photograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -62,8 +61,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Sir Charles Lyell. Photograph by Mayall.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -98,8 +96,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Sir Charles Lyell. Photograph by John Watkins.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -134,8 +131,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Sir Charles Lyell. Photograph by Maull & Co.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -170,8 +166,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Sir Charles Lyell. Stipple engraving by W. H. Mote.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -206,8 +201,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Sir Charles Lyell. Wood engraving by W. Murden, 1865.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -242,8 +236,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Sir Charles Lyell. Lithograph by T. H. Maguire, 1849.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -278,8 +271,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Sir Charles Lyell. Stipple engraving by C. H. Jeens, 1875.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -314,8 +306,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Sir Charles Lyell. Line engraving by F. Croll after J. Mayall.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -350,8 +341,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Virgin Mary as an infant among maids. Engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -388,8 +378,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin). Coloured reproduction of an engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -401,8 +390,8 @@
   },
   {
     "id": "wellcome-csdjhpyr",
-    "branch": "bioscience",
-    "zone": "earth-paleontology",
+    "branch": "industrial",
+    "zone": "robotics-automation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1810,
@@ -426,14 +415,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Joseph-Marie Jacquard, seated in an armchair. Weaving by Carquillat after Bruyas, ca. 1810.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "jacquard"
       ]
     }
   },
@@ -464,8 +452,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary Magdalen, fainting or dying, supported by an angel. Photograph after B. Luti.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -502,8 +489,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An orchid hybrid (Laelia x Cattleya \"Lady Mary Measures\"): flowering stem and leaves. Watercolour, 1907.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -538,8 +524,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) with the Christ Child, Saint John the Baptist, Saint Jerome and Saint Mary Magdalen and an angel. Engraving by Agostino Carracci, 1586, after A. Allegri, il Correggio.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -576,8 +561,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Virgin Mary adoring Christ as an infant. Line engraving by G.D. Picchianti after F. Petrucci after Titian.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -612,8 +596,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) with the Christ Child and an angel. Engraving by G. Vallet after S. Bourdon.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -650,8 +633,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) with the Christ Child, an unidentified bishop saint and angels. Engraving by P.S. Bartoli.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -688,8 +670,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) with the Christ Child, an angel and a donor. Etching by W. Unger after H. Memlinc.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -726,8 +707,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) with the Christ Child, Saint John the Baptist and an angel. Engraving after Leonardo da Vinci.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -764,8 +744,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) with the Christ Child, Saint John the Baptist and an angel. Etching by or after C. Maratta.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -802,8 +781,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「King Henri IV and Queen Marie de' Medici are submerged in the Seine in an accident when crossing the river in carriages. Etching.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -838,8 +816,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) and Saint Joseph with the Christ Child and an angel. Process print by G. Petit after L. Lotto.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -876,8 +853,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Virgin Mary with Christ as an infant with Joseph and Anne, in the background the archangel Gabriel holding a lily. Line engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -912,8 +888,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) with the Christ Child, Saint Joseph, Saint Catherine of Alexandria and an angel. Etching by W. Unger after L. Lotto.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -950,8 +925,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) and Saint Joseph with the Christ Child and an angel. Engraving by S.A. Bolswert after Sir A. van Dyck.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -964,7 +938,7 @@
   {
     "id": "wellcome-nfmav4vb",
     "branch": "bioscience",
-    "zone": "earth-paleontology",
+    "zone": "surgical-pharmacology",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1731,
@@ -988,14 +962,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Christ as apothecary; suggesting the idea of Christ as the universal healer. Reproduction of a photograph of an oil painting after J. Marie Appeli, 1731.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "apothecary"
       ]
     }
   },
@@ -1026,8 +999,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Jerome, Mary the Blessed Virgin, Saint John the Baptist and an angel with a lily. Drawing by F. Rosaspina, c. 1830, after F. Francia.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1064,8 +1036,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Monumental stone figure from St. Mary Overies Church: an emaciated figure partially wrapped in a shroud, front view. Engraving with etching by William Deeble, 1815.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1100,8 +1071,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) and Saint Joseph with the Christ Child, Saint John the Baptist and an angel. Engraving by J. Boulanger after S. Cantarini.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1138,8 +1108,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) with the Christ Child, Saint John the Baptist and an angel. Engraving by J.J. Avril after Duchemin after S. Bourdon.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1176,8 +1145,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An oriental woman at her toilet, to the left stands a maidservant and to the right a girl. Wood engraving by A. Bertrand after D. Marie.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1214,8 +1182,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) and Saint Joseph with the Christ Child and an angel. Etching by F. Bartolozzi, 1764, after G.F. Barbieri, il Guercino.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1252,8 +1219,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) and Saint Joseph with the Christ Child and an angel. Lithograph by P. Guglielmi after G.F.M. Mazzola, il Parmigianino.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1290,8 +1256,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Anne: an angel announces to her the birth of her daughter the Virgin Mary. Wood engraving by Dalziel Brothers, 1853, after W.O. Williams after Giotto.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1328,8 +1293,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) with Saint John the Baptist, Saint Jerome and an angel. Engraving by G. Rosaspina after G. Marri after F. Raibolini, il Francia.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1366,8 +1330,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) and Saint Joseph with the Christ Child, John the Baptist and an angel. Lithograph attributed to F. de Madarazo-Kuntz after Raphael.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1404,8 +1367,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Joachim: an angel appears to Joachim and tells him that his wife Anna will give birth to a child (the Virgin Mary. Engraving by H. Wierix.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1442,8 +1404,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An unidentified female saint, Saint Paul the Apostle, Saint Mary Magdalen. Colour etching with woodcut by P.P.A. Robert and N. le Sueur after B. Ramenghi, il Bagnacavallo.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1480,8 +1441,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) with the Christ Child, a bishop saint, an angel, Saint Jerome and Saint Margaret. Engraving by F. Rosaspina after G.F.M. Mazzola, il Parmigianino.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1518,8 +1478,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) with the Christ Child, Saint Charles Borromeo, Saint Andrew the Apostle, an unidentified male saint, Saint John the Baptist and angels. Chiaroscuro woodcut by A. Andreani.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1556,8 +1515,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Anne-Marie Hérig, a girl with a skin abnormality; the conjoined twins Judith and Hélène; below, an infant with one central eye. Coloured etching by N.E. Lerouge after J. de Sève.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1592,8 +1550,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An unidentified female saint, Saint Paul the Apostle, Saint Mary Magdalen and angels above. Colour etching with woodcut by P.P.A. Robert and N. Le Sueur after B. Ramenghi, il Bagnacavallo.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1630,8 +1587,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) with the Christ Child, Saint John the Baptist, Saint Elizabeth or Saint Anne and an angel. Stipple engraving by L.J. Cossé, 1793, after A. del Sarto.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1668,8 +1624,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) with the Christ Child, Saint John the Baptist, Saint Elizabeth or Saint Anne and an angel. Colour stipple engraving by L.F. Mariage after A. del Sarto.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1706,8 +1661,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Virgin Mary and the Christ child, with Saint Augustine, Saint George, Saint John the Baptist, Saint Stephen and an angel with a lily. Drawing by F. Rosaspina, c. 1830, after F. Francia.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1744,8 +1698,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The birth of the Virgin: Saint Anne in bed receiving attention while others attend to the infant Virgin Mary, overlooked by an angel swinging a censer. Engraving by M.A. Raimondi after A. Dürer.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1782,8 +1735,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) with the Christ Child, Saint John the Baptist, Saint Antony the Great, Saint Elisabeth or Saint Anne, Saint Gregory the Great and an angel. Engraving by J. Frey, 1739, after A. Balestra.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1820,8 +1772,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Pier Leone Ghezzi standing before his easel on which is placed an image of the Virgin Mary, and pointing out of the window towards a procession of priests. Etching by W.W. Ryland, 1762, after P.L. Ghezzi.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1856,8 +1807,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A newly discovered animal! : The bonassus from the Apalachian mountains of America, is seventeen months old, and five feet ten inches high ... to be seen at 287, Strand between St. Mary-le-Strand and St. Clement's churches, aslo with an entrance at 41, Holywell-Street ...」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1894,8 +1844,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The eye of God, with the dove of the Holy Spirit, the Sacred Hearts of Christ and the Virgin, and the Eucharist, venerated by a male saint and Saint Margaret Mary Alacoque; below, the Visitation with Joseph and Zacharias. Engraving by A.A. Bourgeois de la Richardiere.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1932,8 +1881,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Annunciation. Etching by Joanos the monk.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1968,8 +1916,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A pax-board (osculatory), containing sculptures of Saint Mary (the Blessed Virgin) with the Christ Child, and saints. Engraving by W. Ottley after M. Finiguerra.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2006,8 +1953,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The crucifixion of Christ. Line engraving by J. Neeffs after P.P. Rubens, 16--.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2042,8 +1988,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary Salome. Coloured etching.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2080,8 +2025,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The coronation of the Virgin in Heaven. Etching by C. Schut.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2116,8 +2060,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The coronation of the Virgin. Coloured drawing by F. Rosaspina, c. 1830, after I. di P. Francucci.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2152,8 +2095,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The birth of Christ; in the background, shepherds are hailed by an angel. Engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2190,8 +2132,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A dramatic encounter between the Duke of Wellington, dressed in armour bearing a large sword, and Queen Victoria with Lord Melbourne kneeling in supplication and two ladies in waiting. Coloured lithograph by H.B. (John Doyle), 1840.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2228,8 +2169,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A changeling child : to be seen next door to the Black Raven, in West Smithfield, during the time of the FAIR, being a living skeleton, taken by a Venetian Galley, from a Turkish vessel in the archipelago ...」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2266,8 +2206,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The risen Christ asks Mary Magdalene not to touch him. Etching by F. Parr after C. Le Brun.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2302,8 +2241,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Mortilogus. F. Conradi Reitterii Nordlingensis Prioris monasterii Caesariensis. Epigrammata ad eruditissimos uaticolas. Hexastichon pro stemmate illustris comitis domni Henrici Caenobii Caesareae fundatoris.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2340,8 +2278,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Christ appears to the holy women after his death. Engraving by F. Bartolozzi, 1794, after A. Kauffman.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2376,8 +2313,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Joachim. Wood engraving, 1853, by Dalziel after W.O. Williams after Giotto.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2414,8 +2350,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary Magdalen (?). Engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2452,8 +2387,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Mary Davis, a woman with horns, aged 74. Engraving, 1792.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2488,8 +2422,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Mary Davis, a woman with horns, aged 74. Mezzotint.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2524,8 +2457,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Christ appears to the holy women after his death. Engraving by G. Huret after himself.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2560,8 +2492,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Maria-Theresa of Savoy-Carignan, Princess of Lamballe, is led out through the gates of La Force prison to the street in Paris where she is killed by the Revolutionary mob. Wood engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2596,8 +2527,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The young Christ lectures the doctors of the Temple. Engraving by E. Rouargue.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2632,8 +2562,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Mary and Joseph walk to Egypt with the infant Jesus. Engraving by N. Pitau, 1666, after S. François.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2668,8 +2597,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary Magdalen: The risen Christ asks her not to touch him. Etching after M. Schongauer.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2706,8 +2634,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Christ's body is carried to its tomb; the lamenting women watch. Line engraving by A. Sadeler after F. Barocci.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2742,8 +2669,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The aged Anne, mother of the Virgin Mary, meets Joachim by the Golden Gate at Jerusalem. Engraving by H. Wierix.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2778,8 +2704,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The nocturnal adoration of the shepherds. Mezzotint by E. Kirkall, 1724, after P. Buonaccorsi.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2814,8 +2739,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The marriage of Mary and Joseph. Engraving by H. Wierix.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2850,8 +2774,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Dr Richard Price kneeling on a large crown (with a demon on his back) to look through a peep-hole at a group of ruffians ransacking Marie Antoinette's bedroom; representing a speech by Price which allegedly advocated the French Revolution. Coloured etching by I. Cruikshank, 1790 (?).」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2886,8 +2809,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Highland dwarfs.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2922,8 +2844,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Christ is circumcised in a crowded church. Engraving by H. Goltzius, 1594.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2958,8 +2879,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The death of Thomas Cranmer at the stake, burned for heresy in 1556. Woodcut.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2994,8 +2914,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The death of Thomas Cranmer at the stake, burnt for heresy in 1556, with Queen Mary looking on. Etching.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3030,8 +2949,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Mary Shaw, a patient at the West Riding Lunatic Asylum, Wakefield, Yorkshire. Photograph attributed to James Crichton-Browne, 1871.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3066,8 +2984,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Tabloid mineral water salts, advertisement」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3102,8 +3019,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Oak metaria medica chest with drawers containing animal, vegetable and mineral specimens. Dutch.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3140,8 +3056,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Schwalbach, Germany: the mineral water fountain. Lithograph by F.J. Dupressoir after G. Howen.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3178,8 +3093,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The baths and mineral springs, Ems, West Germany. Line engraving by J. Willis after W. Tombleson.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3214,8 +3128,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Spa, Belgium: people making their way towards the principal mineral fountain (pouhon). Etching after A. Le Loup, 1762.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3252,8 +3165,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Bought of Robt. Alsop, chemist, soda and mineral water manufacturer, 145, Sloane Street, corner of Sloane Square / Robert Alsop.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3288,8 +3200,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Strathpeffer Mineral Wells, Ross and Cromarty, Scotland. Engraving by J.C. Armytage, 1836, after T. Allom.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3324,8 +3235,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Mineral extraction: using water to expose gold-bearing rock at the Transvaal gold fields. Wood engraving, 1889.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3360,8 +3270,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Established 1831 : P. L. Cusachs, chemist and druggist, importer of perfumery, sponges, soaps and brushes, mineral waters, vichy, kissingen, soda and mead on draught / P.L. Cusachs.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3398,8 +3307,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Observations on a tour through the Highlands and part of the Western Isles of Scotland ... to which are added a description ... of the country round Moffat, and an analysis of its mineral waters / [Thomas Garnett].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3434,8 +3342,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Above, three insects, a shrike, a mineral, a gull, a sprig of a camphor tree and a sprig and berry of a lantana shrub; below, two hares, a duck bernade, two dragon flies and a lemur. Engraving by Heath.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3470,8 +3377,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A dissertation on artificial teeth : evincing the advantages of teeth made of mineral paste, over every denomination of animal substance To which is added, advice to mothers and nurses on the prevention and cure of those diseases which attend the first dentition / By N. Dubois de Chémant.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3508,8 +3414,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A brief account of some travels in Hungaria, Servia, Bulgaria, Macedonia, Thessaly, Austria, Styria, Carinthia, Carniola, and Friuli, as also some observations on the gold, silver, copper, quick-silver mines, baths, and mineral waters in those parts. With the figures of some habits and remarkable places / By Edward Brown, M.D.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3544,8 +3449,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A compleat history of druggs divided into three classes, vegetable, animal and mineral : with their use in physick, chymistry, pharmacy, and several other arts, illustrated ... / written by Monsieur Pomet ; to which is added what is further observable on the same subject from Messrs. Lemery, and Tournefort ... Done into English from the originals [by Joseph Browne].」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3580,8 +3484,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Medical cautions : chiefly for the consideration of invalids. Containing essays on fashionable diseases, the dangerous effects of hot and crouded rooms, an enquiry into the use of medicine during a course of mineral waters, on quacks, and quack medicine, and lady doctors. And an essay on regimen, very much enlarged ... / By James Makittrick Adair.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3618,8 +3521,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Pharmacopoeia Londinensis. Or, the new London dispensatory. In VI book. Translated into English for the publick good, and fitted to the whole art of healing. Illustrated with the preparations, virtues and uses of all simple medicaments, vegetable, animal and mineral of all the compounds both internal and external and of all the chymical preparations now in life ... / by William Salmon.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3656,8 +3558,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Description of a glass apparatus, for making in a few minutes, and at a very small expence, the best mineral waters of Pyrmont, Spa, Seltzer, Seydschutz, Aix-la-Chapelle, &c. Together with the description of two new eudiometers, or instruments, for ascertaining the wholesomeness of respirable air, and the method of using these instruments, in a letter to the Rev. Dr. J. Priestley / By J.H. de Magellan, F.R.S.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3694,8 +3595,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Plate A. Minerals.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3730,8 +3630,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Traité des poisons : tirés des règnes minéral, végétal et animal, ou toxicologie générale, considérée sous les rapports de la physiologie, de la pathologie et de la médecine légale / Par M.P. Orfila.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3768,8 +3667,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Recueil des plus curieux et rares secrets touchant la médecine metallique et minerale / [Joseph Du Chesne].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3804,8 +3702,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Coloured plate of minerals. J. Mawe, 1830.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3840,8 +3737,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A discourse of naturall bathes, and minerall waters. Wherein first the originall of fountaines in generall is declared. Then the nature and differences of minerals, with examples of particular bathes from most of them. Next the generation of minerals in the earth, from whence both the actuall heate of bathes, and their vertues are proved to proceede. Also by what meanes minerall waters are to be examined and discovered. And lastly, of the nature and uses of the bathes, but especially of our bathes at Bathe in Sommersetshire / [Edward Jorden].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3878,8 +3774,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Sources of vitamins and minerals for children and adults: (a) carrots and apples, (b) citrus fruits, (c) brassicas and pulses. Colour lithograph, 1966.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3890,7 +3785,7 @@
   {
     "id": "wellcome-y76s7eqn",
     "branch": "bioscience",
-    "zone": "earth-paleontology",
+    "zone": "surgical-pharmacology",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1677,
@@ -3914,12 +3809,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Men digging minerals; a phoenix being reborn; a pelican feeding its chicks with its blood; symbols of the four elements; an apothecary's shop. Engraving by J. Drapentier, 1677.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "apothecary"
       ]
@@ -3952,8 +3846,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Miners dwellings, Hupeh province, China」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3988,8 +3881,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Miners' Petition from West Bromwich.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4024,8 +3916,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A silver mine: miners digging. Wood engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4060,8 +3951,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A coal mine: miners at work above and below ground. Coloured lithograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4096,8 +3986,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Jacques Boyol, inventeur d'une machine, servant à guérir ou à soulager les maux qui n'ont pû l'être, ni par les remèdes ni par les eaux minérales : à ses concitoyens.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4132,8 +4021,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A silver mine in Potosí, Bolivia: cross-section and miners digging. Engraving, ca. 1750.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4168,8 +4056,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An iron mine and miners working. Etching by J. Heath, 1813, after C.M. Metz.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4204,8 +4091,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「South Africa: Grahamstown Gold Mining Company miners at work. Woodburytype, 1888, after a photograph by Robert Harris.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4240,8 +4126,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A mine: cross-sections of the galleries and miners are digging. Etching by Bénard after De La Rue.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4276,8 +4161,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A mine: cross-sections of the galleries with miners digging. Etching by R. Bénard after L.J. Goussier.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4312,8 +4196,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Schemnitz, Hungary (Banská Štiavnica, Slovakia): a silver mine and miners descending. Engraving by T. Wallis, 1805, after W. Craig.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4350,8 +4233,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「South Africa: a group of miners working underground at De Beers diamond mine. Photograph by J.E.M., 1896.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4386,8 +4268,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A tin mine, Camborne, Cornwall: three miners at work in a mine shaft. Photograph by J. C. Burrow, 1890/1910.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4397,8 +4278,8 @@
   },
   {
     "id": "wellcome-gsja33wr",
-    "branch": "bioscience",
-    "zone": "earth-paleontology",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1888,
@@ -4422,12 +4303,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Kimberley, South Africa: miners and washing gear at the Bultfontein diamond mine. Woodburytype, 1888, after a photograph by Robert Harris.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "gear"
       ]
@@ -4460,8 +4340,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Tincroft tin mine, near Camborne, Cornwall: two miners at work in a mine shaft. Photograph by J. C. Burrow, 1890/1910.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4496,8 +4375,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A compleat body of chymistry: wherin is contained whatsoever is necessary for ... knowledge of this art ... and teaching the most exact preparation of animals, vegetables and minerals, so as to preserve their essential vertues / Rendered into English by P. D[e] C[ardonnel] Esq. one of the gentlemen of His Majesties Privy Chamber. Part. I.[-The second part].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4534,8 +4412,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A man in a mine, using safety apparatus invented by Auguste Denayrouze, finds asphyxiated miners. Wood engraving by J. Nash, 1874.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4570,8 +4447,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Kimberley, South Africa: miners around the Central Company's shaft in the Kimberley mine. Woodburytype, 1888, after a photograph by Robert Harris.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4606,8 +4482,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Polypharmakos kai chymistēs: or, The English unparalell'd physitian and chyrurgian : shewing the true use of all manner of plants and minerals. In which is explained, the whole art and secresy of physick and chyrurgery. Wherein is contained, 1. The cure of any internal disease, which hath taken effect, and brought forth symptoms, ... 2. The making of diverse rare and excellent balsames, oyls, plaisters, and waters, with the effects thereof. 3. The making, and use of purges, vomits, drinks, and clisters, ... 4. The nature and temperarure [sic] of herbs, plants, and vegetables, ... 5. The way to extract the spirits and quintaessences of several sorts of herbs and minerals, and the rare operations they have. 6. The making of salt of wormwood, balm, or any other herb. 7. The cure of any wound, contusion, puncture, or ulcer in any part of the body. All which have been prescribed and practised by several learned doctors and chyrurgians. / By D. Border, practitioner in physick.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4644,8 +4519,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「South Africa: miners at the main reef workings of the Ferreira Gold Mining Company. Woodburytype, 1888, after a photograph by Robert Harris.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4682,8 +4556,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Foreign prescriptions : hormone therapy incorporating fresh glands, homeopathic body minerals, multiple vitamins for the restoration and preservation of health, youth and physical perfection in both sexes. Dispensed according to the research of the most noted European & foreign specialists, physicians, dermatologists and beauty culturists, forming the most successful methods yet devised for combating ill health, premature age and loss of atractiveness / [Hancock & Co. Ltd].」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4718,8 +4591,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Dolcoath tin mine, Camborne, Cornwall: miners in a mine shaft, standing on wooden platforms connected by ladders. Photograph by J. C. Burrow, 1890/1910.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4754,8 +4626,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「I secreti de la signora Isabella Cortese ne' quali si contengono cose minerali, medicinali, arteficiose, et alchimiche, et molte de l'arte profumatoria. Appartenenti a ogni gran signora, con privilegio / [Isabella Cortese].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4792,8 +4663,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The history of Japan giving an account of the antient and present state and government of that empire; of its ... minerals, trees ... animals ... and fishes; of the chronology ... of the emperors ... of the customs and manufactures of the natives, and of their trade ... with the Dutch and Chinese. Together with a description of the Kingdom of Siam / Written in High Dutch by E. Kæmpfer ... and translated from his original manuscript, never before printed, by J. G. Scheuchzer ... With the life of the author. And an introduction. To which is added, part of a journal of a voyage to Japan, made by the English in ... 1673.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4828,8 +4698,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Pharmacologia, seu manuductio ad materiam medicam. In qua medicamenta officinalia simplicia, hoc est mineralia, vegetabilia, animalia earúmque partes in medicina [sic] officinis usitata, in methodum naturalem digesta succinctè & accurate describuntur, cum notis generum characteristicis, specierum synonymis, differentiis & viribus. Opus omnibus medicis, philosophis, pharmacopoeis, chirurgis, & pharmacopolis utilissimum.  / A Samuele Dale.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4866,8 +4735,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A seventeenth-century bath-house, or bagnio, at St. Giles, London. Wood engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4902,8 +4770,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A sculptor who carves statues from wood, stone and crystal, in his workshop. Woodcut by J. Amman.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4938,8 +4805,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Crystal Palace, London: the lily pond. Photograph, 1851/1862.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4974,8 +4840,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Crystal Palace, London: the Egyptian Court (?). Photograph, 1854/1862.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5010,8 +4875,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Crystal Palace, London: a sculpture gallery. Photograph by the London Stereoscopic Company, 1851/1862.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5046,8 +4910,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Crystal Palace during its re-erection at Sydenham, London: metal girders. Photograph by Philip Delamotte, ca. 1854.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5082,8 +4945,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Handel festival in the Crystal Palace, Sydenham, London: a large audience attending a concert. Wood engraving by J. Mahoney, 1865.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5118,8 +4980,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Crystal Palace during its re-erection at Sydenham, London: sphinxes in the unfinished interior. Photograph by Philip Delamotte, ca. 1854.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5154,8 +5015,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Great Exhibition in the Crystal Palace, Hyde Park, London: the opening by Queen Victoria. Steel engraving by H. Bibby, 1851.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5190,8 +5050,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Crystal Palace, London: sculptures by John Bell: Una and the Lion (foreground) and The Maid of Saragossa (background). Photograph, 1851/1862.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5228,8 +5087,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Crystal Palace during its re-erection at Sydenham, London: construction workers taking a break on site. Photograph by Philip Delamotte, ca. 1854.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5264,8 +5122,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Great Exhibition in the Crystal Palace, Hyde Park, London: the transept looking north. Steel engraving by W. Lacey after J.E. Mayall, 1851.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5300,8 +5157,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Herbert Military Hospital, Woolwich: the silhouette of the Crystal Palace visible on the horizon. Wood engraving by T. Heaviside after B. Sly, 1866.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5336,8 +5192,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Crystal Palace, London: entrance to the English Medieval Court showing part of the doorway from Tintern Abbey and statues from Wells Cathedral. Photograph, 1851/1862.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5372,8 +5227,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Crystal Palace during its re-erection at Sydenham, London: statues and bas-reliefs awaiting positioning in the unfinished interior. Photograph by Philip Delamotte, ca. 1854.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5410,8 +5264,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Crystal Palace during its re-erection at Sydenham, London: a large celtic cross and other statues in the unfinished interior. Photograph by Philip Delamotte, ca. 1854.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5446,8 +5299,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「[Small leaflet advertising appearances by Roberts's Greatest Phenomenon of the Age (late of the Crystal Palace), a \"young lady born without arms\", at The Horn of Plenty, Whitecross Street [London?]].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5482,8 +5334,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「International exhibition of artistic furniture and home decorations, food, health and pharmacy 1907 : Crystal Palace, London : diploma for Grand-Prix with gold medal awarded to \"Ajax\" dry-cell (section speciale de medecine) for electric-system...  / British Electric System.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5518,8 +5369,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Urea crystals」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5554,8 +5404,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Benzimidazole crystals」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5590,8 +5439,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Salicin crystals」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5626,8 +5474,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Wine crystals」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5662,8 +5509,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Tartaric acid crystals」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5698,8 +5544,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Hippuric acid crystals」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5734,8 +5579,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Vitamin C crystals」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5770,8 +5614,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Soy sauce crystals」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5806,8 +5649,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Crystals of sulphanilamide」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5842,8 +5684,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Dried buffer crystals, LM」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5878,8 +5719,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Cells crawling across crystals」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5889,8 +5729,8 @@
   },
   {
     "id": "wellcome-eghuhcnr",
-    "branch": "bioscience",
-    "zone": "earth-paleontology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -5914,21 +5754,21 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Cells crawling across ceramic crystals」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic"
+        "ceramic",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "wellcome-d76n7upn",
     "branch": "bioscience",
-    "zone": "earth-paleontology",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -5952,14 +5792,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Crystals of a DNA repair protein」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "dna"
       ]
     }
   },
@@ -5990,8 +5829,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「SEM bone, eroded calcium sulphate crystals」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6026,8 +5864,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Crystals of the amino acid cysteine」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6062,8 +5899,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Crystals of the amino acid histidine」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6098,8 +5934,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Vitamin C (ascorbic acid) crystals, LM」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6134,8 +5969,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「SEM bone, HA crystals and new bone」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6170,8 +6004,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Uric acid crystals. Photomicrograph by Léon Foucault, 1844.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6182,7 +6015,7 @@
   {
     "id": "wellcome-yngnx9pb",
     "branch": "bioscience",
-    "zone": "earth-paleontology",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -6206,14 +6039,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Crystals of a DNA repair protein bound to DNA」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "dna"
       ]
     }
   },
@@ -6244,8 +6076,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Diffraction of electrons on microcrystallitic crystals or powders; aluminium. Photograph by J.J. Trillat.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6280,8 +6111,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Diffraction of electrons on microcrystallitic crystals or powders; platinum. Photograph by J.J. Trillat.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6316,8 +6146,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Diffraction of electrons on microcrystallitic crystals or powders; beaten gold. Photograph by J.J. Trillat.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6352,8 +6181,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Optics: crystals exhibiting interference colours. Colour mezzotint by R.H. Digeon, ca. 1868, after J. Silbermann.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6388,8 +6216,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Optics: crystals exhibiting interference colours. Colour mezzotint [?] by R.H. Digeon, ca. 1883, after J. Silbermann.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6424,8 +6251,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Crystals of benzimidazole. Benzimidazole is used as a fungicide in agriculture and to treat worms in human and veterinary medicine.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6460,8 +6286,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Crystals of malic acid, an intermediate in the TCA cycle. This chemical occurs naturally in certain foods giving them a tart flavour and when added to food it is labelled as E296.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6498,8 +6323,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Vitamin C (ascorbic acid) crystals imaged by cross polarised light microscopy. Vitamin C is an antioxidant and is important for collagen formation and wound healing. A good source of vitamin C is found in a variety of fruit and vegetables including citrus friuts, brussels sprouts and broccoli. It is a water soluble vitamin that cannot be stored in the body so needs to be ingested regularly. A lack of Vitamin C causes scurvy. 100X image magnification.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6536,8 +6360,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The sportsman's handbook to practical collecting, preserving, and artistic setting-up of trophies and specimens : to which is added a synoptical guide to the hunting grounds of the world / by Rowland Ward.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6574,8 +6397,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A balloon race  from London to Hampshire, 1880. Coloured wood engraving, 1880.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6610,8 +6432,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Cinnamic Acid」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6646,8 +6467,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Fern of Benzimidazole」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6657,8 +6477,8 @@
   },
   {
     "id": "wellcome-zmv2vka3",
-    "branch": "bioscience",
-    "zone": "earth-paleontology",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1882,
@@ -6682,14 +6502,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A model electric railway with technical equipment for testing. Wood engraving by T.P. Collings, 1882.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "railway"
       ]
     }
   },
@@ -6720,8 +6539,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Butterfly wing scales」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6756,8 +6574,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Paracetamol」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6792,8 +6609,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chemistry: geometrical representations of crystalline substances. Engraving by J. Pass, 1802, after H. Lascelles.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6828,8 +6644,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chemistry: geometric representations of crystalline substances. Coloured engraving by J. Pass, 1802, after C. Hauy.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6864,8 +6679,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chemistry: various crystalline substances. Coloured engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6900,8 +6714,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chemistry: various crystalline substances. Engraving by Prevost after L.J. Goussier.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6936,8 +6749,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chemistry: various crystalline salts. Engraving by Prevost after L.J. Goussier.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -6972,8 +6784,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Crytals of Ascorbic acid」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -7008,8 +6819,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Sulphamic acid」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -7044,8 +6854,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Mitochondrial inclusions in muscle biopsy」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -7080,8 +6889,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「SEM of opal」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -7116,8 +6924,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Mother Shipton's life & prophecies.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -7152,8 +6959,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Kidney stone」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -7188,8 +6994,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Vitamin C, also known as a ascorbic acid, is a water-soluble vitamin, which means it is excreated by the body and needs to be replaced in our diet. Unlike most mammals, humans do not have the ability to make their own vitamin C. Vitamin C deficiency can lead to scurvy.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -7224,8 +7029,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Kidney stone, SEM」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -7260,8 +7064,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A hot-air balloon leaves the ground in driving rain. Coloured wood engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -7298,8 +7101,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Sixty centuries of health and physick.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -7334,8 +7136,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Catalogue of the great exhibition」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -7370,8 +7171,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An Indian man wearing a Parsi string and make-up, squatting on a rug with his hand in a rosary bag, in a studio setting. Photograph, ca.1900.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",

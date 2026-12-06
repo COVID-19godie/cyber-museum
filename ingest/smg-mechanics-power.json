@@ -2738,7 +2738,7 @@
   {
     "id": "smg-co8011724",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -2769,7 +2769,7 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "steam engine"
+        "railway"
       ]
     }
   },
@@ -9588,7 +9588,7 @@
   {
     "id": "smg-co8414715",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1845,
@@ -9616,10 +9616,10 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "railway"
       ]
     }
   },
@@ -10672,7 +10672,7 @@
   {
     "id": "smg-co33276",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1841,
@@ -10700,8 +10700,8 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "telegraph"
       ]
@@ -10784,7 +10784,7 @@
   {
     "id": "smg-co32892",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1845,
@@ -10812,8 +10812,8 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "telegraph"
       ]
@@ -11004,7 +11004,7 @@
   {
     "id": "smg-co8085135",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1895,
@@ -11032,8 +11032,8 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -11546,7 +11546,7 @@
   {
     "id": "smg-co32952",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1860,
@@ -11574,8 +11574,8 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "telegraph"
       ]
@@ -11619,8 +11619,8 @@
   },
   {
     "id": "smg-co8593449",
-    "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "branch": "computing",
+    "zone": "personal-computing-retro",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1931,
@@ -11648,10 +11648,10 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "sinclair"
       ]
     }
   },
@@ -15762,7 +15762,7 @@
   {
     "id": "smg-co32972",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1895,
@@ -15790,8 +15790,8 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "telegraph"
       ]
@@ -16159,8 +16159,8 @@
   },
   {
     "id": "smg-co40437",
-    "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "branch": "aerospace",
+    "zone": "rocketry-apollo",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -16188,8 +16188,8 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "rocket",
         "火箭"
@@ -16379,7 +16379,7 @@
   {
     "id": "smg-co51281",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -16408,7 +16408,7 @@
     ],
     "_routing": {
       "confidence": "high",
-      "score": 3,
+      "score": 6,
       "matched": [
         "bronze",
         "青铜",
@@ -16455,7 +16455,7 @@
   {
     "id": "smg-co8411220",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1924,
@@ -16483,8 +16483,8 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "telegraph"
       ]

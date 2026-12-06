@@ -1,29 +1,109 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-06T04:14:29.853Z",
+  "generatedAt": "2026-12-06T10:51:12.016Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
-  "totalIndexedExhibits": 23815,
-  "totalZones": 28,
-  "openClaims": [],
-  "topNeededZones": [
+  "totalIndexedExhibits": 23934,
+  "totalZones": 37,
+  "openClaims": [
     {
-      "branch": "bioscience",
-      "zone": "botany-natural-history",
-      "name": {
-        "zh": "本草图谱、植物标本与博物学",
-        "en": "Botany & Natural History"
-      },
-      "currentCount": 1910,
-      "targetCount": 4000,
-      "gap": 2090,
-      "recommendedSources": [
-        "Smithsonian NMNH",
-        "Kew Gardens",
-        "Rijksmuseum",
-        "BHL"
+      "id": "algo-ai-reasoning",
+      "branch": "algorithms",
+      "zone": "transformer-reasoning-llms",
+      "source": "arXiv (cs.CL / cs.LG / cs.AI) + Wikidata SPARQL",
+      "scope": "AI、博弈与大模型推理领域（1957–至今）：Perceptron、反向传播、MCTS 与 AlphaGo、Transformer、Chain-of-Thought、GRPO 与 DeepSeek-R1",
+      "targetItems": 120,
+      "rewardXpEstimate": 350,
+      "expiresAt": "2026-12-20",
+      "acceptanceCriteria": [
+        "按 AI 博弈与大模型四段独立时间轴（1957–1999 / 2000–2016 / 2017–2022 / 2023–至今）准确划分",
+        "覆盖 games-physics-simulation 与 transformer-reasoning-llms 两个展区",
+        "补充 Chain-of-Thought (2022)、Word2Vec (2013)、ResNet (2015) 等前置谱系条目",
+        "通过 npm run validate:archives && npm run build"
       ]
     },
+    {
+      "id": "algo-classic-cs",
+      "branch": "algorithms",
+      "zone": "classic-cs-algorithms",
+      "source": "Wikidata SPARQL + DBLP / ACM Open Metadata",
+      "scope": "经典算法与数据结构领域（1936–至今）：Dijkstra 最短路、快排、KMP、B-Tree、PageRank 与 Paxos/Raft 分布式共识",
+      "targetItems": 100,
+      "rewardXpEstimate": 280,
+      "expiresAt": "2026-12-20",
+      "acceptanceCriteria": [
+        "按经典算法三段独立时间轴（1936–1969 / 1970–1999 / 2000–至今）标定准确发表年份",
+        "补充核心镇馆精编（如 Dijkstra 1959、Quicksort 1961、Raft 2014）含 essay.md",
+        "仅收录公开学术文献/Wikidata 元数据，无商业版权图库",
+        "通过 npm run validate:archives && npm run build"
+      ]
+    },
+    {
+      "id": "algo-cryptography",
+      "branch": "algorithms",
+      "zone": "cryptography-security",
+      "source": "Wikidata SPARQL + NIST PQC / IACR ePrint",
+      "scope": "密码学与安全领域（古代–至今）：对称分组密码 DES/AES、Diffie-Hellman、RSA、椭圆曲线 ECC、zk-SNARKs 与 NIST 后量子格密码",
+      "targetItems": 80,
+      "rewardXpEstimate": 260,
+      "expiresAt": "2026-12-20",
+      "acceptanceCriteria": [
+        "按密码学三段独立时间轴（古代–1975 / 1976–1999 / 2000–至今）标定准确年份",
+        "至少精编 3 件镇馆展品（如 Diffie-Hellman 1976、Zero-Knowledge Proofs 1985、NIST ML-KEM/Kyber 2024）",
+        "含准确 RFC / IACR / NIST 官方出处与中文导读",
+        "通过 npm run validate:archives && npm run build"
+      ]
+    },
+    {
+      "id": "algo-graphics-rendering",
+      "branch": "algorithms",
+      "zone": "computer-graphics-rendering",
+      "source": "arXiv (cs.GR) + Wikidata SPARQL",
+      "scope": "计算机图形学领域（1963–至今）：Phong 着色、Whitted 光线追踪、Kajiya 渲染方程、Marching Cubes、NeRF 与 3D Gaussian Splatting",
+      "targetItems": 100,
+      "rewardXpEstimate": 300,
+      "expiresAt": "2026-12-20",
+      "acceptanceCriteria": [
+        "按图形学三段独立时间轴（1963–1985 / 1986–2015 / 2016–至今）准确划分年代",
+        "补充 NeRF (2020) 与 3D Gaussian Splatting (2023) 镇馆精编档案与 essay.md",
+        "arXiv 论文直接引用 https://arxiv.org/abs/<id> 与 CC-BY/开源图解",
+        "通过 npm run validate:archives && npm run build"
+      ]
+    },
+    {
+      "id": "algo-math-foundations",
+      "branch": "algorithms",
+      "zone": "math-foundations-coordinates",
+      "source": "Wikidata SPARQL + arXiv API",
+      "scope": "数学底座领域（古代–至今）：欧几里得几何、笛卡尔坐标系、线性代数向量空间、牛顿-莱布尼茨微积分、高斯消元与凸优化",
+      "targetItems": 120,
+      "rewardXpEstimate": 320,
+      "expiresAt": "2026-12-20",
+      "acceptanceCriteria": [
+        "按数学底座三段独立时间轴（古代–1699 / 1700–1899 / 1900–至今）补全准确年份",
+        "覆盖 math-foundations-coordinates、vectors-linear-algebra、calculus-optimization 三个展区",
+        "仅收录 CC0 / Public Domain / arXiv 开放元数据并含有效 officialPage 与中文展签",
+        "通过 npm run validate:archives && npm run build"
+      ]
+    },
+    {
+      "id": "algo-music-audio",
+      "branch": "algorithms",
+      "zone": "algorithmic-music-audio",
+      "source": "arXiv (cs.SD / eess.AS) + Wikidata SPARQL",
+      "scope": "声学合成与算法音乐领域（1950–至今）：MUSIC-N、Chowning FM 合成、Karplus-Strong 拨弦、MP3 心理声学、WaveNet 与 DDSP 可微合成",
+      "targetItems": 80,
+      "rewardXpEstimate": 260,
+      "expiresAt": "2026-12-20",
+      "acceptanceCriteria": [
+        "按声学合成三段独立时间轴（1950–1979 / 1980–2009 / 2010–至今）准确划分年代",
+        "补充 WaveNet (2016) 与 DDSP (2020) 等神经音频里程碑精编",
+        "遵循 CC0 / arXiv / Wikimedia 开源版权规范",
+        "通过 npm run validate:archives && npm run build"
+      ]
+    }
+  ],
+  "topNeededZones": [
     {
       "branch": "aerospace",
       "zone": "deep-space-probes",
@@ -31,13 +111,30 @@
         "zh": "行星际与深空探测器",
         "en": "Deep-Space Probes"
       },
-      "currentCount": 417,
+      "currentCount": 371,
       "targetCount": 2500,
-      "gap": 2083,
+      "gap": 2129,
       "recommendedSources": [
         "NASA 3D",
         "NASA Images API",
         "ESA Open"
+      ]
+    },
+    {
+      "branch": "bioscience",
+      "zone": "botany-natural-history",
+      "name": {
+        "zh": "本草图谱、植物标本与博物学",
+        "en": "Botany & Natural History"
+      },
+      "currentCount": 1950,
+      "targetCount": 4000,
+      "gap": 2050,
+      "recommendedSources": [
+        "Smithsonian NMNH",
+        "Kew Gardens",
+        "Rijksmuseum",
+        "BHL"
       ]
     },
     {
@@ -47,14 +144,30 @@
         "zh": "个人微机与图形界面黎明",
         "en": "Personal Computing & GUI"
       },
-      "currentCount": 1146,
+      "currentCount": 1032,
       "targetCount": 3000,
-      "gap": 1854,
+      "gap": 1968,
       "recommendedSources": [
         "CHM",
         "Living Computers",
         "Internet Archive",
         "GitHub"
+      ]
+    },
+    {
+      "branch": "bioscience",
+      "zone": "medical-genetics",
+      "name": {
+        "zh": "微生物学、医学影像与基因",
+        "en": "Medicine & Genetics"
+      },
+      "currentCount": 1157,
+      "targetCount": 3000,
+      "gap": 1843,
+      "recommendedSources": [
+        "Science Museum Group UK",
+        "Wellcome Collection",
+        "Smithsonian"
       ]
     },
     {
@@ -64,9 +177,9 @@
         "zh": "晶体管、航天软件与超算",
         "en": "Silicon & Supercomputing"
       },
-      "currentCount": 713,
+      "currentCount": 675,
       "targetCount": 2500,
-      "gap": 1787,
+      "gap": 1825,
       "recommendedSources": [
         "CHM",
         "Smithsonian NMAH",
@@ -80,29 +193,13 @@
         "zh": "运载火箭与阿波罗登月",
         "en": "Rocketry & Apollo"
       },
-      "currentCount": 1264,
+      "currentCount": 1209,
       "targetCount": 3000,
-      "gap": 1736,
+      "gap": 1791,
       "recommendedSources": [
         "NASA 3D",
         "Smithsonian NASM",
         "Wikidata"
-      ]
-    },
-    {
-      "branch": "instruments",
-      "zone": "electromagnetism-nuclear",
-      "name": {
-        "zh": "电磁学、核物理与高能粒子",
-        "en": "Electromagnetism & Particle Physics"
-      },
-      "currentCount": 774,
-      "targetCount": 2500,
-      "gap": 1726,
-      "recommendedSources": [
-        "Science Museum Group UK",
-        "CERN Open Data",
-        "Smithsonian NMAH"
       ]
     }
   ],

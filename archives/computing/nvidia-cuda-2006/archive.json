@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "nvidia-cuda-2006",
+  "branch": "computing",
+  "zone": "silicon-supercomputing",
+  "provenanceType": "authoritative",
+  "year": 2006,
+  "yearLabel": "2006–2007",
+  "title": {
+    "zh": "NVIDIA CUDA 通用 GPU 并行计算架构",
+    "en": "NVIDIA CUDA General-Purpose GPU Computing Architecture"
+  },
+  "subtitle": {
+    "zh": "把游戏显卡解放为大规模矩阵算力引擎，为深度学习时代铺平硅基跑道",
+    "en": "Unlocking Gaming GPUs for Massively Parallel Matrix Computation"
+  },
+  "institution": {
+    "name": "NVIDIA Corporation",
+    "accessionNumber": "GPU-NVIDIA-CUDA-2006",
+    "country": "USA"
+  },
+  "license": "CC BY-SA 4.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://developer.nvidia.com/cuda-zone",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Nvidia_CUDA_Logo.jpg/800px-Nvidia_CUDA_Logo.jpg"
+  },
+  "specs": [
+    {
+      "label": "首发硬件",
+      "value": "GeForce 8800 GTX（G80 统一着色器架构，128 个流处理器）"
+    },
+    {
+      "label": "编程模型",
+      "value": "C/C++ 扩展并行核函数（Kernel），SIMT（单指令多线程）调度数万轻量线程"
+    },
+    {
+      "label": "历史意义",
+      "value": "让科研人员无需借道 OpenGL 图形着色器即可直接在 GPU 上做科学计算与神经网络训练"
+    }
+  ],
+  "summary": {
+    "zh": "2006 年，NVIDIA 随 G80 架构发布 CUDA，首次向开发者开放无需伪装成图形渲染的 GPU 通用并行编程接口。这项当年看似小众的工程赌注，在六年后的 AlexNet 与后来的 Transformer 万亿参数大模型时代，成为整个 AI 算力版图的基石。",
+    "en": "Introduced in 2006 with the G80 GPU, NVIDIA CUDA exposed thousands of parallel cores directly through C-like kernels—turning gaming graphics cards into the compute backbone of modern deep learning and generative AI."
+  },
+  "lineage": {
+    "follows": [
+      "cray-1-supercomputer"
+    ],
+    "precedes": [
+      "alexnet-imagenet-2012",
+      "nvidia-h100-cluster-2022"
+    ]
+  },
+  "tags": [
+    "NVIDIA",
+    "CUDA",
+    "GPU",
+    "Parallel Computing",
+    "Deep Learning"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../schemas/claim.schema.json",
+  "id": "algo-music-audio",
+  "branch": "algorithms",
+  "zone": "algorithmic-music-audio",
+  "source": "arXiv (cs.SD / eess.AS) + Wikidata SPARQL",
+  "scope": "声学合成与算法音乐领域（1950–至今）：MUSIC-N、Chowning FM 合成、Karplus-Strong 拨弦、MP3 心理声学、WaveNet 与 DDSP 可微合成",
+  "status": "open",
+  "assignee": "unassigned",
+  "assigneeType": "unassigned",
+  "targetItems": 80,
+  "ingestedItems": 0,
+  "updatedAt": "2026-12-06",
+  "expiresAt": "2026-12-20",
+  "rewardXpEstimate": 260,
+  "acceptanceCriteria": [
+    "按声学合成三段独立时间轴（1950–1979 / 1980–2009 / 2010–至今）准确划分年代",
+    "补充 WaveNet (2016) 与 DDSP (2020) 等神经音频里程碑精编",
+    "遵循 CC0 / arXiv / Wikimedia 开源版权规范",
+    "通过 npm run validate:archives && npm run build"
+  ],
+  "notes": "面向外部 Agent 的众包任务包：重点补全心理声学编码、物理建模合成与可微音频生成。"
+}

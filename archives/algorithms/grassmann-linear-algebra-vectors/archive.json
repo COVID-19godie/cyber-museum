@@ -1,0 +1,62 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "grassmann-linear-algebra-vectors",
+  "branch": "algorithms",
+  "zone": "vectors-linear-algebra",
+  "provenanceType": "authoritative",
+  "year": 1844,
+  "yearLabel": "1844–1858",
+  "title": {
+    "zh": "向量空间与线性代数（格拉斯曼/凯莱）",
+    "en": "Grassmann & Cayley: Vector Spaces & Linear Algebra"
+  },
+  "subtitle": {
+    "zh": "从三维几何迈向任意维线性空间、矩阵乘法与特征变换的代数抽象",
+    "en": "Abstracting Geometry into n-Dimensional Vector Spaces and Matrix Transformations"
+  },
+  "institution": {
+    "name": "Leipzig University / Royal Society Philosophical Transactions",
+    "accessionNumber": "GRASSMANN-1844-AUSDEHNUNGSLEHRE",
+    "country": "Germany / UK"
+  },
+  "license": "Public Domain",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://archive.org/details/dielinealeausde00grasgoog",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Linear_subspaces_with_shading.svg"
+  },
+  "specs": [
+    {
+      "label": "奠基文献",
+      "value": "格拉斯曼《线性扩张论》(1844) / 凯莱《矩阵理论研究报告》(1858)"
+    },
+    {
+      "label": "核心结构",
+      "value": "n 维向量空间、线性无关、外积与矩阵乘法"
+    }
+  ],
+  "summary": {
+    "zh": "1844 年格拉斯曼在《线性扩张论》中首次建立任意维向量空间与线性无关概念，1858 年凯莱系统提出矩阵代数运算，共同构成了现代图形学渲染管线与大模型张量计算的数学基石。",
+    "en": "Hermann Grassmann's 1844 Ausdehnungslehre introduced n-dimensional vector spaces and linear independence, later complemented by Arthur Cayley's 1858 matrix algebra—forming the mathematical core of graphics and deep learning."
+  },
+  "lineage": {
+    "follows": [
+      "descartes-cartesian-coordinates"
+    ],
+    "precedes": [
+      "cooley-tukey-fft",
+      "kajiya-rendering-equation",
+      "vaswani-transformer-2017"
+    ]
+  },
+  "tags": [
+    "Linear Algebra",
+    "Vector Space",
+    "Grassmann",
+    "Cayley",
+    "Matrix"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

@@ -2014,7 +2014,7 @@
   {
     "id": "smg-co503905",
     "branch": "computing",
-    "zone": "ciphers-turing",
+    "zone": "silicon-supercomputing",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1976,
@@ -2042,10 +2042,11 @@
       "计算历史"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "cray"
+        "cray",
+        "supercomputer"
       ]
     }
   },
@@ -3590,7 +3591,7 @@
   {
     "id": "smg-co8654553",
     "branch": "computing",
-    "zone": "ciphers-turing",
+    "zone": "personal-computing-retro",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1985,
@@ -3618,10 +3619,10 @@
       "计算机史"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "colossus"
+        "video game"
       ]
     }
   },
@@ -4617,8 +4618,8 @@
   },
   {
     "id": "smg-co8414141",
-    "branch": "computing",
-    "zone": "ciphers-turing",
+    "branch": "aerospace",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4646,10 +4647,10 @@
       "计算机史"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "bombe"
+        "aeroplane"
       ]
     }
   },
@@ -4727,8 +4728,8 @@
   },
   {
     "id": "smg-co62556",
-    "branch": "computing",
-    "zone": "ciphers-turing",
+    "branch": "aerospace",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1940,
@@ -4756,10 +4757,10 @@
       "计算历史"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "aircraft"
       ]
     }
   },
@@ -5130,7 +5131,7 @@
   {
     "id": "smg-co8654572",
     "branch": "computing",
-    "zone": "ciphers-turing",
+    "zone": "personal-computing-retro",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1983,
@@ -5158,9 +5159,11 @@
       "计算历史"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "video game"
+      ]
     }
   },
   {
@@ -5277,8 +5280,8 @@
   },
   {
     "id": "smg-co29567",
-    "branch": "computing",
-    "zone": "ciphers-turing",
+    "branch": "aerospace",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -5306,10 +5309,10 @@
       "计算机史"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "bombe"
+        "aircraft"
       ]
     }
   },
@@ -5424,7 +5427,7 @@
   {
     "id": "smg-co60938",
     "branch": "computing",
-    "zone": "ciphers-turing",
+    "zone": "ancient-mechanical-calc",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1962,
@@ -5452,9 +5455,11 @@
       "计算历史"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "slide rule"
+      ]
     }
   },
   {
@@ -6163,8 +6168,8 @@
   },
   {
     "id": "wellcome-mgf5ng9r",
-    "branch": "computing",
-    "zone": "ciphers-turing",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1600,
@@ -6192,10 +6197,10 @@
       "计算历史"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "seed"
+        "seeds"
       ]
     }
   },

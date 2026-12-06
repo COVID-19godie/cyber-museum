@@ -2,7 +2,7 @@
   {
     "id": "smg-co40082",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "rocketry-apollo",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1945,
@@ -29,8 +29,8 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "rocket",
         "火箭"
@@ -187,8 +187,8 @@
   },
   {
     "id": "smg-co8059550",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1996,
@@ -215,10 +215,10 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "magnet"
+        "alloy"
       ]
     }
   },
@@ -331,8 +331,8 @@
   },
   {
     "id": "smg-co8245608",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1911,
@@ -359,10 +359,10 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "航空"
+        "camera"
       ]
     }
   },
@@ -442,8 +442,8 @@
   },
   {
     "id": "smg-co9351027",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -470,8 +470,8 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -480,8 +480,8 @@
   },
   {
     "id": "smg-co8714281",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -508,8 +508,8 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -518,8 +518,8 @@
   },
   {
     "id": "smg-co56136",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1944,
@@ -546,8 +546,8 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -556,8 +556,8 @@
   },
   {
     "id": "smg-co444951",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1903,
@@ -584,17 +584,17 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "航空"
+        "sextant"
       ]
     }
   },
   {
     "id": "smg-co55861",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1955,
@@ -621,8 +621,8 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -631,8 +631,8 @@
   },
   {
     "id": "smg-co53256",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1853,
@@ -659,8 +659,8 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -669,8 +669,8 @@
   },
   {
     "id": "smg-co53224",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1825,
@@ -697,17 +697,17 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "航空"
+        "sextant"
       ]
     }
   },
   {
     "id": "smg-co52790",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1835,
@@ -734,8 +734,8 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -781,8 +781,8 @@
   },
   {
     "id": "smg-co55771",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1939,
@@ -809,8 +809,8 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -819,8 +819,8 @@
   },
   {
     "id": "smg-co29094",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1944,
@@ -847,8 +847,8 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -857,8 +857,8 @@
   },
   {
     "id": "smg-co144910",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1925,
@@ -885,8 +885,8 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -895,8 +895,8 @@
   },
   {
     "id": "smg-co53148",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -923,8 +923,8 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -933,8 +933,8 @@
   },
   {
     "id": "smg-co57125",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1824,
@@ -961,10 +961,10 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "航空"
+        "sextant"
       ]
     }
   },
@@ -1007,8 +1007,8 @@
   },
   {
     "id": "smg-co29320",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1918,
@@ -1035,8 +1035,8 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -1045,8 +1045,8 @@
   },
   {
     "id": "smg-co53171",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1895,
@@ -1073,8 +1073,8 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -1083,8 +1083,8 @@
   },
   {
     "id": "smg-co8438941",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -1111,8 +1111,8 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -1121,8 +1121,8 @@
   },
   {
     "id": "smg-co8438942",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -1149,8 +1149,8 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -1159,8 +1159,8 @@
   },
   {
     "id": "smg-co8714283",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -1187,8 +1187,8 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -1197,8 +1197,8 @@
   },
   {
     "id": "smg-co8714287",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -1225,8 +1225,8 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -1236,7 +1236,7 @@
   {
     "id": "wellcome-bwjyc38p",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1795,
@@ -1260,12 +1260,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「A female figure among astronomical apparatus: representing astronomy. Stipple engraving, 1795, after C-N. Cochin the younger, 1773.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -1274,7 +1273,7 @@
   {
     "id": "wellcome-ets3fzg5",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1773,
@@ -1298,12 +1297,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「A female figure among astronomical apparatus: representing astronomy. Etching by F.D. Née after C-N. Cochin the younger, 1773.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -1312,7 +1310,7 @@
   {
     "id": "wellcome-nbgu6wad",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1336,12 +1334,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Urania, the muse of astronomy. Engraving by L. Kilian (?), 16--.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -1349,8 +1346,8 @@
   },
   {
     "id": "wellcome-znekyxvd",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1544,
@@ -1374,12 +1371,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「A female nude draws a compass over a globe; representing astrology. Engraving attributed to G. Bonasone, 1544.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -1389,7 +1385,7 @@
   {
     "id": "wellcome-z34wr83f",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1556,
@@ -1413,12 +1409,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「The castle of knowledge, flanked by the spheres of destiny and fortune. Woodcut, 1556.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -1426,8 +1421,8 @@
   },
   {
     "id": "wellcome-eh68vxbp",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1451,12 +1446,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Navigation: several quadrants and a sextant. Engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -1465,8 +1459,8 @@
   },
   {
     "id": "wellcome-s6enveur",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1768,
@@ -1490,12 +1484,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Navigation: a sextant, and detail of the cursor. Engraving, 1768.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -1505,7 +1498,7 @@
   {
     "id": "wellcome-w6rys3jb",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1809,
@@ -1529,12 +1522,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Clocks: diagrams for setting the dial of a sextant [?]. Coloured engraving by J. Pass, [1809].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -1543,7 +1535,7 @@
   {
     "id": "wellcome-srr2vxav",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1809,
@@ -1567,12 +1559,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Clocks: diagrams for setting-out the dial of a sextant [?]. Coloured engraving by J. Pass, [1809].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -1580,8 +1571,8 @@
   },
   {
     "id": "wellcome-afwpbhkb",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1624,
@@ -1605,12 +1596,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Navigation: an astrolabe, a cross-staff, and a back-staff or Davis's sextant. Drawing after Edmund Gunter, 1624.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
       "confidence": "high",
-      "score": 3,
+      "score": 6,
       "matched": [
         "astrolabe",
         "星盘",
@@ -1620,8 +1610,8 @@
   },
   {
     "id": "wellcome-wmywfpv7",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1771,
@@ -1645,12 +1635,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「A woman seated in a chamber having her exceptionally high wig (which towers above her head in an oval form, and is flanked by parallel horizontal curls) dressed by a French hair-dresser who stands on the top of a step-ladder; the woman's husband, a naval officer, is holding a sextant to his eye to ascertain the altitude of the adornment. Engraving, 1771.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -1660,7 +1649,7 @@
   {
     "id": "wellcome-drcs42hj",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1684,12 +1673,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「An episode in Dombey and son by Charles Dickens: the interior of \"The wooden midshipman\", a shop in the City of London for navigational instruments; a boy (\"Rob the Grinder\") is conversing with a pugilist known as \"The Game Chicken\". Etching by Phiz (Hablot K. Browne).」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -1698,7 +1686,7 @@
   {
     "id": "wellcome-tcef8xt3",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1722,12 +1710,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Radiograph: magnetic compass.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "CC-BY"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -1735,8 +1722,8 @@
   },
   {
     "id": "wellcome-u2hy8gva",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1760,12 +1747,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Feng shui geometric compass」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "CC-BY"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -1774,8 +1760,8 @@
   },
   {
     "id": "wellcome-zgdxexnw",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1799,12 +1785,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Navigation: a sighting compass. Engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -1813,8 +1798,8 @@
   },
   {
     "id": "wellcome-nfycwyya",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1838,12 +1823,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Magnetic compass; for astrological, geomantic calculations」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "CC-BY"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -1852,8 +1836,8 @@
   },
   {
     "id": "wellcome-ptcxbadu",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1877,12 +1861,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Clocks: a universal sundial, with a compass. Engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sundial",
         "compass"
@@ -1891,8 +1874,8 @@
   },
   {
     "id": "wellcome-h54dhnjy",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1916,12 +1899,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Navigation: a compass, and details of its use. Engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -1930,8 +1912,8 @@
   },
   {
     "id": "wellcome-asm55wy3",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1955,12 +1937,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Portrait of Mercator, holding compass on globe with inscription 'Polus magnetis-America, Peru」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "CC-BY"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -1969,8 +1950,8 @@
   },
   {
     "id": "wellcome-yxrnrjsp",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1817,
@@ -1994,12 +1975,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Royal College of Physicians, Warwick Lane, London, with a map and compass rose. Engraving by J. Greig after himself, 1817.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -2008,8 +1988,8 @@
   },
   {
     "id": "wellcome-q94w6wdf",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1761,
@@ -2033,12 +2013,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「The hand of God spans out heaven with a compass while surrounded by angels. Line engraving by Robert Pranker, ca. 1761.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -2047,8 +2026,8 @@
   },
   {
     "id": "wellcome-b2u6dxh2",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1786,
@@ -2072,12 +2051,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「A female figure at an easel is helped by another with a compass; representing perspective and geometry in art. Coloured stipple engraving, 1786.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -2086,8 +2064,8 @@
   },
   {
     "id": "wellcome-svyqdzzh",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2111,12 +2089,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「A female figure with a castle on her head measures a globe with a compass; representing geometry. Engraving by A. Vallée after M. de Vos.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -2125,8 +2102,8 @@
   },
   {
     "id": "wellcome-wn3a63v3",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1565,
@@ -2150,12 +2127,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「A woman with a castle on her head traces a compass across a globe while two men crouch over it; representing geometry. Engraving by C. Cort, 1565, after F. Floris, c. 1557.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -2165,7 +2141,7 @@
   {
     "id": "wellcome-y6ehatkf",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2189,22 +2165,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「A boy is concentrating on counting with a slate and pen (or measuring with compasses). Engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "compass",
-        "罗盘"
+        "航空"
       ]
     }
   },
   {
     "id": "wellcome-j5fvmtfr",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1896,
@@ -2228,12 +2202,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Drawing instruments (compasses, pencils) inside a case: radiograph from outside the case. Photograph by Sir Gervas Powell Glyn, 6th Bart., ca. 1896.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2242,7 +2215,7 @@
   {
     "id": "wellcome-qmvyh758",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1560,
@@ -2266,22 +2239,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「A woman looking through a level and holding a ruler and compasses, standing in front of a grid; representing perspective. Engraving by E. Delaune, ca. 1560.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "compass",
-        "罗盘"
+        "航空"
       ]
     }
   },
   {
     "id": "wellcome-ytknhvcx",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2305,22 +2276,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「The bodhisattva of compassion: Avalokiteśvara or Guanyin. Gouache painting.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "compass",
-        "罗盘"
+        "航空"
       ]
     }
   },
   {
     "id": "wellcome-b2rvxp7g",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2344,22 +2313,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「A female deity (?), possibly Kuan Yin, Buddhist deity of compassion.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "compass",
-        "罗盘"
+        "航空"
       ]
     }
   },
   {
     "id": "wellcome-aczbc4eg",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1791,
@@ -2383,22 +2350,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「A woman's head, expressive of sublime compassion. Drawing, c. 1791, after Raphael.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "compass",
-        "罗盘"
+        "航空"
       ]
     }
   },
   {
     "id": "wellcome-mjm6d8jb",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1760,
@@ -2422,22 +2387,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「\"Compassion\" from le Brun, Heads. Representing the various passions of the soul..., circa 1760」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "compass",
-        "罗盘"
+        "航空"
       ]
     }
   },
   {
     "id": "wellcome-htm3czaf",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2461,22 +2424,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Three faces: weeping (top), expressing compassion (bottom left), and scorn (bottom right). Engravings after C. Le Brun.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "compass",
-        "罗盘"
+        "航空"
       ]
     }
   },
   {
     "id": "wellcome-vmmwmxjn",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1760,
@@ -2500,22 +2461,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「A weeping face (left) and a face expressing compassion (right). Engraving, c. 1760, after C. Le Brun.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "compass",
-        "罗盘"
+        "航空"
       ]
     }
   },
   {
     "id": "wellcome-bgcubppz",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1732,
@@ -2539,22 +2498,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「A man's face inclined forward, expressing compassion. Engraving by M. Engelbrecht (?), 1732, after C. Le Brun.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "compass",
-        "罗盘"
+        "航空"
       ]
     }
   },
   {
     "id": "wellcome-zgb79fqp",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1770,
@@ -2578,22 +2535,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「A man whose profile expresses compassion. Crayon manner print by W. Hebert, c. 1770, after C. Le Brun.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "compass",
-        "罗盘"
+        "航空"
       ]
     }
   },
   {
     "id": "wellcome-puyhh7nb",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2617,12 +2572,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Four faces (clockwise from top left): laughing, weeping, showing sadness, and compassion. Etching by A.-J. Defehrt after C. Le Brun.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2631,7 +2585,7 @@
   {
     "id": "wellcome-pmc8zy37",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2655,12 +2609,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Five faces expressing human passions: (clockwise from top left:) compassion, sadness and dejection of heart, a profile and frontal view of dejection, and sadness. Pen drawing after C. Le Brun.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2669,7 +2622,7 @@
   {
     "id": "wellcome-yhwuu5nt",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2693,12 +2646,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Printer's device on last page of Dodoens' \"Stirpivm historiae..\"」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2707,7 +2659,7 @@
   {
     "id": "wellcome-df6tv5ge",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2731,12 +2683,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Paediatric nurse with infant」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "CC-BY"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2745,7 +2696,7 @@
   {
     "id": "wellcome-x5umxs6g",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2769,12 +2720,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「The angel tells Joseph to awaken and take Jesus and Mary to Egypt.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2783,7 +2733,7 @@
   {
     "id": "wellcome-n2a47wpe",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2807,12 +2757,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「A sinful courtier in Whitehall is compared to a toad and found to be the more loathsome of the two. Engraving, 16--.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2821,7 +2770,7 @@
   {
     "id": "wellcome-kv7szre4",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2845,12 +2794,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Doctor Zirkel follows Newton's famous steps under the fabled apple tree. Coloured wood engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2859,7 +2807,7 @@
   {
     "id": "wellcome-ktfwy4zk",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2883,12 +2831,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Three figures of the muscles of the foot, showing the sole of the foot progressively dissected.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2897,7 +2844,7 @@
   {
     "id": "wellcome-bd9yebxf",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1804,
@@ -2921,12 +2868,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「Two huntsmen in a clearing are surrounded by gypsies who read their palms as a decoy for stealing their belongings. Etching by J. Gillray, 1804, after B. North.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2935,7 +2881,7 @@
   {
     "id": "wellcome-cmuwhbw3",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1804,
@@ -2959,12 +2905,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「A woman carrying a chair sweeps away from a young man who has approached her, indicating her refusal to dance with him; another young woman is sitting on a chair behind him. Etching by James Gillray, 1804, after B. North.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2973,7 +2918,7 @@
   {
     "id": "wellcome-c6effbbb",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1591,
@@ -2997,12 +2942,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「A mathematician draws a semi-circle while Minerva watches over him. Engraving by R. Sadeler, 1591, after M. de Vos.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -3011,7 +2955,7 @@
   {
     "id": "wellcome-y8hfe7px",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1800,
@@ -3035,12 +2979,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「As a woman plays the piano, two string-players, one with a violin and the other with a cello, express dissatisfaction. Etching by J. Gillray, 1800, after B. North.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -3049,7 +2992,7 @@
   {
     "id": "wellcome-h5snabtb",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -3073,12 +3016,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「A witch points at Cupid above, Mars [Ares] (?) sleeps behind her. Engraving by Q. Boel after A. Allegri, il Correggio.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -3087,7 +3029,7 @@
   {
     "id": "wellcome-tjpxwkz2",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1739,
@@ -3111,12 +3053,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放航空航天数字档案的「The muscles of the back of the hand and the forearm dissected. The tendons are raised and separated by various instruments. Engraving after G. de Lairesse, 1739.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Aerospace",
-      "PDM"
+      "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -3124,8 +3065,8 @@
   },
   {
     "id": "cma-1966-480",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1890,
@@ -3149,12 +3090,11 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Miniature Table with Compass」（c. 1890–95），呈现航空航天相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -3163,8 +3103,8 @@
   },
   {
     "id": "cma-1916-358",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1700,
@@ -3188,12 +3128,11 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Compass and Sun Dial」（1700–1750），呈现航空航天相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -3202,8 +3141,8 @@
   },
   {
     "id": "met-8029",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1797,
@@ -3227,12 +3166,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Surveyor's Compass」（Brass, poplar，ca. 1800）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -3241,8 +3179,8 @@
   },
   {
     "id": "met-188837",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1800,
@@ -3266,12 +3204,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Folding compass dial」（Brass, German silver，early 19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -3280,8 +3217,8 @@
   },
   {
     "id": "met-250595",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": -670,
@@ -3305,12 +3242,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Compass or divider, fragment」（Bronze，-670）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -3319,8 +3255,8 @@
   },
   {
     "id": "met-250596",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": -670,
@@ -3344,12 +3280,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Compass or divider, fragment」（Bronze，-670）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -3358,8 +3293,8 @@
   },
   {
     "id": "met-22391",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1545,
@@ -3383,12 +3318,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Powder Flask with Bullet Box, Clock, Compass, and Sundial」（Brass, gold, steel, glass，ca. 1570–1600）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sundial",
         "compass"
@@ -3397,8 +3331,8 @@
   },
   {
     "id": "met-340538",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1600,
@@ -3422,12 +3356,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Architect in His Study Holding a Compass and Conversing with Three Men」（Pen and brown ink, brush and brown wash, over traces of black chalk on cream paper; framing line along right edge in brown ink，17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -3436,8 +3369,8 @@
   },
   {
     "id": "met-365529",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1700,
@@ -3461,12 +3394,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Two One Half Variants of a Design for Painted Wall Decoration with Arch and Perspective View Inside (recto); Negligible diagrams and compass drawn circle (verso)」（Pen and brown ink, brush and gray, red-chalk, and yellow wash, over leadpoint or graphite, with ruled construction (recto); compass construction in leadpoint or graphite, at top (verso); scribble in black chalk towards bottom (verso)，1700–80）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -3499,9 +3431,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2141325）的「光纤陀螺仪」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -3516,7 +3446,7 @@
   {
     "id": "wd-q136817821",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1820,
@@ -3539,13 +3469,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q136817821）的「维基数据航空航天档案：Mitchell House」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -3577,9 +3505,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2380112）的「陀螺仪：Gyroscope」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -3617,9 +3543,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q784567）的「史派里公司」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3655,9 +3579,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1497982）的「控制力矩陀螺」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3694,9 +3616,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1458136）的「飞轮车」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3708,8 +3628,8 @@
   },
   {
     "id": "wd-q5625529",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -3732,15 +3652,12 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5625529）的「陀螺经纬仪」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "theodolite",
         "经纬仪"
       ]
     }
@@ -3748,7 +3665,7 @@
   {
     "id": "wd-q1308920",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -3771,13 +3688,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1308920）的「维基数据航空航天档案：Gyro monorail」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -3809,9 +3724,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1706914）的「环式激光陀螺」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3848,9 +3761,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q138839774）的「陀螺仪：Sperry's New Symbolic Gyroscope」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -3888,9 +3799,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q483400）的「陀螺儀」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3903,8 +3812,8 @@
   },
   {
     "id": "wd-q99541123",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -3927,13 +3836,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q99541123）的「六分仪：Sextant with gyroscopic horizon - CnAM 11547」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -3942,8 +3849,8 @@
   },
   {
     "id": "wd-q3776143",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -3966,15 +3873,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3776143）的「六分儀 (天文學)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "avionics"
+        "sextant"
       ]
     }
   },
@@ -4004,9 +3909,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2746406）的「六分儀座B」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4018,8 +3921,8 @@
   },
   {
     "id": "wd-q51720418",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1800,
@@ -4042,13 +3945,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q51720418）的「六分仪：Sextant-MHS 40」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -4057,8 +3958,8 @@
   },
   {
     "id": "wd-q117272661",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4081,13 +3982,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q117272661）的「六分仪：Sextant-MnM 11 NA 109 D」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -4096,8 +3995,8 @@
   },
   {
     "id": "wd-q179430",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4120,13 +4019,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q179430）的「六分仪」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -4159,9 +4056,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1282228）的「六分儀座A」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4174,7 +4069,7 @@
   {
     "id": "wd-q580451",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4197,13 +4092,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q580451）的「维基数据航空航天档案：NGC 3340」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -4212,7 +4105,7 @@
   {
     "id": "wd-q581160",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4235,13 +4128,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q581160）的「维基数据航空航天档案：NGC 3047」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -4250,7 +4141,7 @@
   {
     "id": "wd-q1102178",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4273,13 +4164,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1102178）的「维基数据航空航天档案：NGC 2967」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -4288,7 +4177,7 @@
   {
     "id": "wd-q1102241",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4311,13 +4200,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1102241）的「维基数据航空航天档案：NGC 2980」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -4326,7 +4213,7 @@
   {
     "id": "wd-q1102751",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4349,13 +4236,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1102751）的「维基数据航空航天档案：NGC 3062」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -4364,7 +4249,7 @@
   {
     "id": "wd-q1103007",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4387,13 +4272,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1103007）的「维基数据航空航天档案：NGC 3117」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -4425,9 +4308,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q427293）的「八分儀」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4440,7 +4321,7 @@
   {
     "id": "wd-q965629",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4463,13 +4344,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q965629）的「维基数据航空航天档案：NGC 3339」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -4477,8 +4356,8 @@
   },
   {
     "id": "wd-q20816489",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1917,
@@ -4501,13 +4380,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q20816489）的「六分仪：Sextant」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -4516,8 +4393,8 @@
   },
   {
     "id": "wd-q1283745",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4540,23 +4417,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1283745）的「六分仪：Sextants」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "sextant",
         "六分仪"
       ]
     }
   },
   {
     "id": "wd-q141445963",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4579,13 +4453,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q141445963）的「六分仪：sextant」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -4594,8 +4466,8 @@
   },
   {
     "id": "wd-q10525",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4618,15 +4490,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10525）的「六分仪座」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "avionics"
+        "六分仪"
       ]
     }
   },
@@ -4656,9 +4526,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q696894）的「開羅會議」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4670,8 +4538,8 @@
   },
   {
     "id": "wd-q117272683",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1750,
@@ -4694,13 +4562,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q117272683）的「六分仪：Sextant-MnM 11 NA 59」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -4733,9 +4599,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q32886）的「六分儀座矮星系」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4748,7 +4612,7 @@
   {
     "id": "wd-q2001477",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4771,13 +4635,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2001477）的「维基数据航空航天档案：NGC 2979」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -4785,8 +4647,8 @@
   },
   {
     "id": "wd-q112226756",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1835,
@@ -4809,13 +4671,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q112226756）的「六分仪：Double frame sextant」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -4825,7 +4685,7 @@
   {
     "id": "wd-q1077664",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4848,13 +4708,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1077664）的「维基数据航空航天档案：LHS 292」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -4862,8 +4720,8 @@
   },
   {
     "id": "wd-q112226755",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4886,13 +4744,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q112226755）的「六分仪：Sextant」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -4925,9 +4781,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q87583916）的「🬀」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4939,8 +4793,8 @@
   },
   {
     "id": "wd-q113025872",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1800,
@@ -4963,13 +4817,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q113025872）的「六分仪：Ramsden sextant - CnAM 1841」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "六分仪"
@@ -4979,7 +4831,7 @@
   {
     "id": "wd-q1102174",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -5002,13 +4854,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1102174）的「维基数据航空航天档案：NGC 2966」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -5017,7 +4867,7 @@
   {
     "id": "wd-q1102234",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -5040,13 +4890,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1102234）的「维基数据航空航天档案：NGC 2978」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -5054,8 +4902,8 @@
   },
   {
     "id": "wd-q112239703",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1650,
@@ -5078,13 +4926,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q112239703）的「罗盘/航向仪：Triangular compass - CnAM 8850」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -5093,8 +4939,8 @@
   },
   {
     "id": "wd-q26292847",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -5117,13 +4963,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q26292847）的「罗盘/航向仪：The Compass Public House」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -5132,8 +4976,8 @@
   },
   {
     "id": "wd-q696018",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -5156,22 +5000,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q696018）的「羅盤行動」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "avionics"
+        "compass"
       ]
     }
   },
   {
     "id": "wd-q1780806",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -5194,22 +5036,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1780806）的「罗盘草」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "avionics"
+        "罗盘"
       ]
     }
   },
   {
     "id": "wd-q83480052",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1700,
@@ -5232,13 +5072,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q83480052）的「罗盘/航向仪：compass」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -5247,8 +5085,8 @@
   },
   {
     "id": "wd-q22356200",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -5271,22 +5109,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q22356200）的「伊格爾坎帕斯山」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "avionics"
+        "compass"
       ]
     }
   },
   {
     "id": "wd-q26567348",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -5309,13 +5145,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q26567348）的「罗盘/航向仪：Square And Compass」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "compass",
         "罗盘"
@@ -5324,8 +5158,8 @@
   },
   {
     "id": "wd-q1686208",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -5348,22 +5182,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1686208）的「Jeep指南者」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "avionics"
+        "compass"
       ]
     }
   },
   {
     "id": "wd-q640047",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -5386,15 +5218,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q640047）的「羅盤玫瑰」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "avionics"
+        "compass"
       ]
     }
   }

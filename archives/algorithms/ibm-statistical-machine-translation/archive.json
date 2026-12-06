@@ -1,0 +1,60 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "ibm-statistical-machine-translation",
+  "branch": "algorithms",
+  "zone": "classic-cs-algorithms",
+  "provenanceType": "authoritative",
+  "year": 1993,
+  "yearLabel": "1993",
+  "title": {
+    "zh": "IBM Model 1–5 统计机器翻译",
+    "en": "IBM Models 1–5 Statistical Machine Translation"
+  },
+  "subtitle": {
+    "zh": "以香农噪声信道模型与 EM 词对齐算法统治前 Transformer 时代的经典翻译范式",
+    "en": "Noisy-Channel Word Alignment & EM Algorithms Defining Pre-Neural Machine Translation"
+  },
+  "institution": {
+    "name": "IBM T.J. Watson Research Center / Computational Linguistics",
+    "accessionNumber": "IBM-CL-1993-BROWN-SMT",
+    "country": "USA"
+  },
+  "license": "Public Domain (Historical Paper)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://aclanthology.org/J93-2003/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Noisy_channel_model.svg"
+  },
+  "specs": [
+    {
+      "label": "核心公式",
+      "value": "ê = argmax_e P(e) · P(f | e)（贝叶斯噪声信道模型）"
+    },
+    {
+      "label": "关键文献",
+      "value": "Brown et al., Computational Linguistics 19(2), 1993"
+    }
+  ],
+  "summary": {
+    "zh": "1993 年 IBM 沃森研究中心团队发表《统计机器翻译的数学理论》，提出著名的 IBM Model 1–5，将翻译建模为贝叶斯噪声信道解码与 EM 无监督词对齐问题，奠定了二十余年统计 NLP 的工程基石。",
+    "en": "In 1993, Peter Brown and the IBM Research team introduced IBM Models 1–5, framing machine translation as noisy-channel Bayesian decoding with Expectation-Maximization word alignment—dominating NLP for over two decades."
+  },
+  "lineage": {
+    "follows": [
+      "shannon-information-theory"
+    ],
+    "precedes": [
+      "vaswani-transformer-2017"
+    ]
+  },
+  "tags": [
+    "Statistical Machine Translation",
+    "IBM Models",
+    "Noisy Channel",
+    "EM Algorithm",
+    "NLP"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

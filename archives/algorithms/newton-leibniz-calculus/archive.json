@@ -1,0 +1,61 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "newton-leibniz-calculus",
+  "branch": "algorithms",
+  "zone": "calculus-optimization",
+  "provenanceType": "authoritative",
+  "year": 1684,
+  "yearLabel": "1684–1687",
+  "title": {
+    "zh": "牛顿-莱布尼茨微积分",
+    "en": "Newton–Leibniz Infinitesimal Calculus"
+  },
+  "subtitle": {
+    "zh": "揭示瞬时变化率与连续累积之互逆关系的分析学革命",
+    "en": "The Fundamental Theorem Unifying Differentiation and Integration"
+  },
+  "institution": {
+    "name": "Acta Eruditorum / Royal Society",
+    "accessionNumber": "ACTA-ERUDITORUM-1684-LEIBNIZ",
+    "country": "Germany / UK"
+  },
+  "license": "Public Domain",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://en.wikisource.org/wiki/Nova_methodus_pro_maximis_et_minimis",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Tangent_to_a_curve.svg"
+  },
+  "specs": [
+    {
+      "label": "关键文献",
+      "value": "《求极大与极小的新方法》(1684) /《自然哲学的数学原理》(1687)"
+    },
+    {
+      "label": "核心定理",
+      "value": "微积分基本定理：∫_a^b f'(x)dx = f(b) - f(a)"
+    }
+  ],
+  "summary": {
+    "zh": "17 世纪后期牛顿以「流数术」研究力学运动，莱布尼茨则发表现代微分与积分符号体系，共同确立微积分基本定理，成为科学计算与梯度优化的核心数学引擎。",
+    "en": "Independently developed by Isaac Newton and Gottfried Wilhelm Leibniz in the late 17th century, calculus unified tangent rates and area accumulation, powering modern physics and gradient-based optimization."
+  },
+  "lineage": {
+    "follows": [
+      "descartes-cartesian-coordinates"
+    ],
+    "precedes": [
+      "backpropagation-rumelhart-1986",
+      "kajiya-rendering-equation"
+    ]
+  },
+  "tags": [
+    "Calculus",
+    "Newton",
+    "Leibniz",
+    "Optimization",
+    "1684"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

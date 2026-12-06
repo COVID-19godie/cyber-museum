@@ -1,0 +1,13 @@
+{
+  "id": "vectors-linear-algebra",
+  "branch": "algorithms",
+  "order": 2,
+  "name": {
+    "zh": "向量与线性代数",
+    "en": "Vectors & Linear Algebra"
+  },
+  "eraSpan": "1840–1960",
+  "targetCount": 400,
+  "recommendedSources": ["Wikidata", "arXiv"],
+  "description": "向量空间、矩阵变换、特征值分解、SVD 与高维张量几何的建立"
+}

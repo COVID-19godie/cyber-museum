@@ -1,0 +1,13 @@
+{
+  "id": "calculus-optimization",
+  "branch": "algorithms",
+  "order": 3,
+  "name": {
+    "zh": "微积分、概率与最优化",
+    "en": "Calculus, Probability & Optimization"
+  },
+  "eraSpan": "1665–1995",
+  "targetCount": 400,
+  "recommendedSources": ["Wikidata", "arXiv"],
+  "description": "牛顿-莱布尼茨微积分、贝叶斯推理、梯度下降与神经网络反向传播算法"
+}

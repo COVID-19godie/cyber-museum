@@ -1,0 +1,61 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "alphago-vs-kejie-2017",
+  "branch": "algorithms",
+  "zone": "games-physics-simulation",
+  "provenanceType": "authoritative",
+  "year": 2017,
+  "yearLabel": "2017",
+  "monthDay": "05-23",
+  "title": {
+    "zh": "柯洁大战 AlphaGo（乌镇围棋峰会）",
+    "en": "Ke Jie vs. AlphaGo (Future of Go Summit, Wuzhen 2017)"
+  },
+  "subtitle": {
+    "zh": "人类围棋世界第一与蒙特卡洛树搜索（MCTS）+ 深度策略价值网络的巅峰对决",
+    "en": "Human World No. 1 Meets Monte Carlo Tree Search and Deep Policy/Value Networks"
+  },
+  "institution": {
+    "name": "Google DeepMind / Chinese Weiqi Association",
+    "accessionNumber": "DEEPMIND-2017-WUZHEN-KEJIE",
+    "country": "China / UK"
+  },
+  "license": "Public Domain (Historical Event Record)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://deepmind.google/research/breakthroughs/alphago/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Floor_Goban-1.jpg"
+  },
+  "specs": [
+    {
+      "label": "赛事结果",
+      "value": "2017-05-23 至 05-27 乌镇三番棋，AlphaGo Master 3:0 胜柯洁"
+    },
+    {
+      "label": "核心算法",
+      "value": "蒙特卡洛树搜索（MCTS）+ 深度卷积策略网络 & 价值网络"
+    }
+  ],
+  "summary": {
+    "zh": "2017 年 5 月 23 日至 27 日，中国围棋世界冠军柯洁在浙江乌镇与升级版 AlphaGo Master 展开三番棋巅峰对决。此役集中展现了「深度直觉评估 + MCTS 前瞻搜索」结合强化学习在 10¹⁷⁰ 复杂状态空间中的压倒性推理威力。",
+    "en": "In May 2017 in Wuzhen, world No. 1 Go player Ke Jie faced DeepMind's AlphaGo Master in a historic three-game match, showcasing the triumph of Monte Carlo Tree Search combined with deep policy and value networks."
+  },
+  "lineage": {
+    "follows": [
+      "backpropagation-rumelhart-1986"
+    ],
+    "precedes": [
+      "deepseek-r1-2025"
+    ]
+  },
+  "tags": [
+    "AlphaGo",
+    "Ke Jie",
+    "Wuzhen 2017",
+    "MCTS",
+    "Reinforcement Learning"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

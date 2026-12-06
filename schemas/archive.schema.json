@@ -21,7 +21,7 @@
     "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
     "branch": {
       "type": "string",
-      "enum": ["aerospace", "computing", "instruments", "industrial", "bioscience"]
+      "enum": ["aerospace", "computing", "instruments", "industrial", "bioscience", "algorithms"]
     },
     "provenanceType": {
       "type": "string",

@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "google-corkboard-server-1999",
+  "branch": "computing",
+  "zone": "internet-protocols-ai",
+  "provenanceType": "authoritative",
+  "year": 1999,
+  "yearLabel": "1999",
+  "title": {
+    "zh": "Google 早期「软木板」服务器机架（PageRank 时代）",
+    "en": "Google 'Cork Board' Server Rack (1999)"
+  },
+  "subtitle": {
+    "zh": "用廉价 PC 主板与绝缘软木板拼出的搜索帝国第一代大规模集群",
+    "en": "Commodity PC Motherboards & Cork Insulation That Powered Early PageRank"
+  },
+  "institution": {
+    "name": "Science Museum Group UK",
+    "accessionNumber": "L2014-4172",
+    "country": "UK"
+  },
+  "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8358083/google-cork-board-server-1999",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Google_First_Production_Server.jpg/800px-Google_First_Production_Server.jpg"
+  },
+  "specs": [
+    {
+      "label": "馆藏来源",
+      "value": "英国科学博物馆集团（SMG UK），馆藏号 L2014-4172"
+    },
+    {
+      "label": "硬件架构",
+      "value": "无金属机箱的裸露 PC 主板阵列，采用软木板（Cork Board）作层间绝缘"
+    },
+    {
+      "label": "工程哲学",
+      "value": "用海量廉价商用硬件 + 容错软件集群，取代昂贵的传统大型机"
+    }
+  ],
+  "summary": {
+    "zh": "1998–1999 年万维网网页数量呈指数级爆炸，传统目录索引失效。拉里·佩奇与谢尔盖·布林提出基于超链接拓扑的 PageRank 算法，并在资金拮据时用软木板隔开裸露主板塞进机架，奠定了后来云计算「大规模廉价集群 + 分布式容错」的工程范式。",
+    "en": "As the Web exploded in 1999, Larry Page and Sergey Brin paired PageRank link analysis with bare PC motherboards separated by cork sheets—pioneering the hyperscale commodity-cluster paradigm of modern cloud computing."
+  },
+  "lineage": {
+    "follows": [
+      "cern-www-1990",
+      "ncsa-mosaic-1993"
+    ],
+    "precedes": [
+      "aws-ec2-2006"
+    ]
+  },
+  "tags": [
+    "Google",
+    "PageRank",
+    "Science Museum Group",
+    "Distributed Systems",
+    "Cluster"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

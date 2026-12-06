@@ -10884,8 +10884,8 @@
   },
   {
     "id": "smg-co430476",
-    "branch": "industrial",
-    "zone": "telegraph-wireless",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1952,
@@ -10916,7 +10916,6 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -11394,7 +11393,7 @@
   {
     "id": "smg-co35028",
     "branch": "industrial",
-    "zone": "telegraph-wireless",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1935,
@@ -11422,8 +11421,8 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "watt"
       ]
@@ -11577,8 +11576,8 @@
   },
   {
     "id": "smg-co440522",
-    "branch": "industrial",
-    "zone": "telegraph-wireless",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -11606,8 +11605,8 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "theodolite"
       ]
@@ -11651,8 +11650,8 @@
   },
   {
     "id": "smg-co8003783",
-    "branch": "industrial",
-    "zone": "telegraph-wireless",
+    "branch": "instruments",
+    "zone": "electromagnetism-nuclear",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -11680,15 +11679,17 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "cathode ray"
+      ]
     }
   },
   {
     "id": "smg-co430464",
-    "branch": "industrial",
-    "zone": "telegraph-wireless",
+    "branch": "computing",
+    "zone": "ancient-mechanical-calc",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1962,
@@ -11716,15 +11717,18 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 6,
+      "matched": [
+        "slide rule",
+        "计算尺"
+      ]
     }
   },
   {
     "id": "smg-co411754",
-    "branch": "industrial",
-    "zone": "telegraph-wireless",
+    "branch": "computing",
+    "zone": "ancient-mechanical-calc",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1957,
@@ -11752,9 +11756,12 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 6,
+      "matched": [
+        "slide rule",
+        "计算尺"
+      ]
     }
   },
   {
@@ -11797,8 +11804,8 @@
   },
   {
     "id": "smg-co8409958",
-    "branch": "industrial",
-    "zone": "telegraph-wireless",
+    "branch": "aerospace",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -11826,10 +11833,10 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "aircraft"
       ]
     }
   },
@@ -11909,8 +11916,8 @@
   },
   {
     "id": "smg-co8410367",
-    "branch": "industrial",
-    "zone": "telegraph-wireless",
+    "branch": "aerospace",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -11938,10 +11945,10 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "aircraft"
       ]
     }
   },
@@ -12093,8 +12100,8 @@
   },
   {
     "id": "smg-co201981",
-    "branch": "industrial",
-    "zone": "telegraph-wireless",
+    "branch": "aerospace",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -12122,10 +12129,10 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "aircraft"
       ]
     }
   },
@@ -12279,8 +12286,8 @@
   },
   {
     "id": "smg-co201980",
-    "branch": "industrial",
-    "zone": "telegraph-wireless",
+    "branch": "aerospace",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -12308,17 +12315,17 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "aircraft"
       ]
     }
   },
   {
     "id": "smg-co33986",
-    "branch": "industrial",
-    "zone": "telegraph-wireless",
+    "branch": "aerospace",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1956,
@@ -12346,10 +12353,10 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "aircraft"
       ]
     }
   },
@@ -14404,8 +14411,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Components of the electromechanical telegraph network. Process print.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14442,8 +14448,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Telegraph house, Newfoundland: telegraph workers smoking and reading papers in their mess. Coloured lithograph by G.M. McCulloch, 1866, after R.C. Dudley, 1858.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14480,8 +14485,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Simla, India: roads winding down from the telegraph office. Photograph, ca. 1900.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14518,8 +14522,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Telegraph stations in Britain and Europe. Engraving (?).」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14556,8 +14559,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A line of shops beside a dusty street, with telegraph poles overhead, in Korea.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14594,8 +14596,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Telegraph Hill, San Francisco, California. Photograph, ca. 1880.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14632,8 +14633,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Telegraphy: four different inventors' telegraph machines [on exhibition in Paris?]. Wood engraving, (1889?) by Poyet.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14670,8 +14670,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Ship-building: five kinds of quadrant (top), and two types of telegraph (below). Engraving by Turnbull.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14708,8 +14707,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Electrical appliances exhibited at the 1882 Electrical Exhibition, including chandeliers and the first telegraph instrument. Wood engraving, 1882.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14746,8 +14744,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Telegram sent by G. Marconi in Wimereux to Édouard Branly in Paris, acknowledging Branly's work in developing the electric telegraph across the Channel. Photograph, ca. 1899.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14785,8 +14782,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The ship Agamemnon at anchor off Greenwich before setting off to lay the telegraph cable across the Atlantic from Ireland to Canada. Wood engraving by F.J. Smyth, 1857, after E. Weedon.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14798,8 +14794,8 @@
   },
   {
     "id": "wellcome-fejup73g",
-    "branch": "industrial",
-    "zone": "telegraph-wireless",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1798,
@@ -14823,14 +14819,12 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The British military expedition against the Bruges-Ostend canal, 1798: Joseph Jekyll M.P provides two different reports on it by telegraph, using rolled-up newspapers as telescopes. Coloured etching by J. Gillray, 1798.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -14862,8 +14856,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The dream of a patient in Jungian analysis: a steeply descending road, with telegraph poles on the left, a wall and fields on the right, huge mountainous waves in the distance. Drawing by M.A.C.T., 1978.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14900,8 +14893,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Telegraphy: symbols used in to convey various letters and numbers telegraphically. Engraving by Mutlow.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14938,8 +14930,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A pair of police constables, wearing stovepipe hats, rushing to send a telegraphic report of a murder. Engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14976,8 +14967,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A troubled and impecunious giant was brought up at Bow-street the other day before the presiding magistrate : his name was James Patrick Tolley, aged forty-eight, standing seven feet five inches in his stockings ...」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15014,8 +15004,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Magnetism: electrical equipment and magnetic phenomena. Coloured engraving by J. Emslie, 1850.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15052,8 +15041,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Broadway, New York City: view from the Post Office. Photograph, ca. 1880.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15088,8 +15076,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「John Hyde. Engraving by W. Sharp after R. Home. Engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15124,8 +15111,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Victoria Peak, Hong Kong. Photograph by John Thomson, 1868/1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15160,8 +15146,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Nankow pass, Pechili province, China. Photograph by John Thomson, 1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15196,8 +15181,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Nankow pass, Pechili province, China. Photograph, 1981, from a negative by John Thomson, 1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15232,8 +15216,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Electricity and its industrial applications. Coloured engraving by Langevin, 1853, after L. Allard.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15268,8 +15251,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Adelaide, South Australia: King William Street. Albumen print by S.W. Sweet.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15306,8 +15288,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Edo (Tokyo): Kanda Festival Procession: four large, elaborately decorated floats are shown being pulled through the city. Colour woodcut by Yoshifuji, 1884.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15342,8 +15323,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Professors considering whether a pair of conjoined twins should be separated after the death of one of them; representing a political discussion in Bradford about the separation of two factions (?). Coloured lithograph, 1868.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15380,8 +15360,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Letter from Sir Morell Mackenzie」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15416,8 +15395,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Letter from Sir Morell Mackenzie」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15452,8 +15430,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Letter from Sir Morell Mackenzie」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15488,8 +15465,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Hand and arm infected with scabies. Process print.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15524,8 +15500,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Sir Leander Jameson ill in bed being visited by Dr. Punch; representing Jameson's involvement with the disastrous Transvaal campaign which heralded the Boer War. Wood engraving after Sir E.L. Sambourne, 1896.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15562,8 +15537,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Astronomy: a British and Egyptian party taking astronomical and photographic equipment through rocky terrain in Egypt in order to observe the transit of Venus. Wood engraving, 1874.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15600,8 +15574,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Anglo-Egyptian War, 1882: execution of an arsonist by a British firing squad in Alexandria. Wood engraving after F. Villiers, ca. 1882.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15636,8 +15609,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The hanging of the murderers of Edward Palmer, William Gill and Harold Charrington at Zagazig, Egypt, in 1883. Wood engraving by Harrison.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15672,8 +15644,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An old man is sitting at a table counting his money as a young couple look at one another over his head. Wood engraving by M. Klinkicht after L. Löfftz.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15708,8 +15679,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Dr. to John Dudman, Hampstead Borough Stores, 56 Rosslyn Hill, Hampstead : and at Belsize Park : telephone no. 905 Hampstead.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15746,8 +15716,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Dr. to John Dudman, Hampstead Borough Stores, 56 Rosslyn Hill, Hampstead, N.W. : and at Belsize Park : telephone Hampstead 905.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15784,8 +15753,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Acoustics: a telephonic demonstration at an exhibition (in Paris?). Wood engraving, ca.1889.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15820,8 +15788,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Guglielmo, Marchese Marconi. Colour lithograph by Sir L. Ward [Spy], 1905.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",

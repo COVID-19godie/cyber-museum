@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "aws-ec2-2006",
+  "branch": "computing",
+  "zone": "internet-protocols-ai",
+  "provenanceType": "authoritative",
+  "year": 2006,
+  "yearLabel": "2006",
+  "title": {
+    "zh": "Amazon EC2 弹性云计算平台",
+    "en": "Amazon Elastic Compute Cloud (AWS EC2)"
+  },
+  "subtitle": {
+    "zh": "将算力变成像水电一样的按需 API，开启现代云计算时代",
+    "en": "Turning Data-Center Compute into On-Demand Utility APIs"
+  },
+  "institution": {
+    "name": "Amazon Web Services (AWS)",
+    "accessionNumber": "CLOUD-AWS-EC2-2006",
+    "country": "USA"
+  },
+  "license": "Public Historical Reference",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://aws.amazon.com/ec2/"
+  },
+  "specs": [
+    {
+      "label": "发布时间",
+      "value": "2006 年 8 月（Public Beta），紧随 S3 对象存储（2006 年 3 月）"
+    },
+    {
+      "label": "核心技术",
+      "value": "Xen 虚拟化（后演进为 KVM / Nitro 硬件虚拟化）、REST API 按小时计费租用"
+    },
+    {
+      "label": "产业变革",
+      "value": "初创公司无需自建机房即可分钟级弹性扩容至全球百万用户"
+    }
+  ],
+  "summary": {
+    "zh": "2006 年，Amazon 将支撑自身电商帝国的虚拟化服务器能力对外开放，推出 S3 与 EC2（Elastic Compute Cloud）。开发者首次可以通过一行 API 调用在几分钟内租用一台虚拟主机，彻底改变了互联网创业与算力基础设施的经济学。",
+    "en": "Launched in 2006 alongside S3, Amazon EC2 allowed any developer to provision virtual servers via a web API in minutes and pay by the hour—transforming computing infrastructure from capital expenditure into an elastic utility."
+  },
+  "lineage": {
+    "follows": [
+      "google-corkboard-server-1999"
+    ],
+    "precedes": [
+      "docker-container-2013"
+    ]
+  },
+  "tags": [
+    "Cloud Computing",
+    "AWS",
+    "EC2",
+    "Virtualization",
+    "Infrastructure"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

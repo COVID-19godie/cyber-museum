@@ -4408,8 +4408,8 @@
   },
   {
     "id": "smg-co8411524",
-    "branch": "industrial",
-    "zone": "photography-cinema",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1890,
@@ -4436,8 +4436,8 @@
       "Industrial"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "prism"
       ]
@@ -5324,8 +5324,8 @@
   },
   {
     "id": "smg-co8430607",
-    "branch": "industrial",
-    "zone": "photography-cinema",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -5352,8 +5352,8 @@
       "Industrial"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -6136,8 +6136,8 @@
   },
   {
     "id": "smg-co134602",
-    "branch": "industrial",
-    "zone": "photography-cinema",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -6164,8 +6164,8 @@
       "Industrial"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -6584,8 +6584,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「1 photograph : glass photonegative, wet collodion」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "CC-BY"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -6620,8 +6619,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Nakhon Thom [Angkor Wat], Cambodia. Photograph by John Thomson, 1866.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -6656,8 +6654,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Glass negative showing King Mongkut of Siam (Thailand)」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -6694,8 +6691,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Chinese child seated, Canton, Kwangtung province, China」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "CC-BY"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -6730,8 +6726,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「John Thomson」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -6766,8 +6761,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Prea Sat Ling Poun, Nakhon Thom [Angkor  Wat], Cambodia.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "CC-BY"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -6802,8 +6796,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Cyprus」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -6838,8 +6831,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Amoy, Fukien province, China. Chinese temple Amoy.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "CC-BY"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -6874,8 +6866,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「China」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -6910,8 +6901,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Yuenfu, River Min, Fukien province, China. Photograph by John Thomson, 1870/1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -6946,8 +6936,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Chinese Lady holding a parasol, Canton, Kwangtung, China」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "CC-BY"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -6982,8 +6971,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Chief Officers, Foreign Office, Peking,」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "CC-BY"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7018,8 +7006,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Chinese Lady holding a parasol, Canton, Kwangtung province, China」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "CC-BY"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7054,8 +7041,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Canton lady. Canton, Kwangtung province, China」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7090,8 +7076,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Cochin China [Vietnam]. Photograph by John Thomson, 1867.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7126,8 +7111,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「China. Photograph by John Thomson, 1869.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7138,7 +7122,7 @@
   {
     "id": "wellcome-a35byy2r",
     "branch": "industrial",
-    "zone": "photography-cinema",
+    "zone": "materials-metallurgy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1869,
@@ -7162,12 +7146,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「China: a Manchu woman with her maid standing beside a bronze burner, Beijing. Photograph by John Thomson, 1869.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "high",
-      "score": 3,
+      "score": 6,
       "matched": [
         "bronze",
         "青铜",
@@ -7202,8 +7185,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Canton (Guangzhou), Kwangtung province, China: a girl. Photograph by John Thomson, 1869.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7238,8 +7220,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「China: a standing Manchu official, Beijing. Photograph by John Thomson, 1869.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7274,8 +7255,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Siam [Thailand]: monks and their assistants. Photograph by John Thomson, 1865.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7312,8 +7292,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Shantou (Swatow), Guangdong (Kwangtung) province, China: a woman with prominent coiffure. Photograph by John Thomson, 1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7348,8 +7327,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Tientsin, Pechili province, China. Photograph by John Thomson, 1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7384,8 +7362,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Nicosia, Cyprus. Photograph by John Thomson, 1878.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7420,8 +7397,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Peking, Pechili province, China: a mother with two children. Photograph by John Thomson, 1869.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7456,8 +7432,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Beijing, Pechili province, China: glazed tile pagoda at the Grand Zongjing Monastery, Fragrant Hill. Photograph by John Thomson, 1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7492,8 +7467,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Peking, Pechili province, China: a camel with its owner. Photograph by John Thomson, 1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7528,8 +7502,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Canton (Guangzhou), Kwangtung province, China: the abbot at the Temple of five hundred gods. Photograph by John Thomson, 1869.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7564,8 +7537,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Foochow (Fuzhou), Fukien province, China: a church. Photograph by John Thomson, 1870/1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7600,8 +7572,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Queen's Road west, Hong Kong. Photograph by John Thomson, 1868/1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7636,8 +7607,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「A tower at Nakhon Thom [Angkor Thom], Cambodia. Photograph by John Thomson, 1866.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7672,8 +7642,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Kiukiang, Kiangsi province, China. Photograph by John Thomson, ca. 1870.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7708,8 +7677,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Hong Kong. Photograph by John Thomson, 1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7744,8 +7712,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Saigon, Vietnam. Photograph by John Thomson, 1867.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7782,8 +7749,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Buddhist temple, Hong Kong. Photograph by John Thomson, 1868/1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7818,8 +7784,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Siam (Thailand): a khon (masked dance drama) and lakhon (acting) troupe. Photograph by John Thomson, 1865.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7856,8 +7821,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Statue of Buddha in the main hall of Yongquan Monastery, Fuzhou, China. Photograph by John Thomson, 1869.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7894,8 +7858,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Peking, Pechili province, China: an old Muslim cook with his assistant. Photograph by John Thomson, 1869.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7930,8 +7893,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Amoy, Fukien province, China. Photograph by John Thomson, 1870/1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -7966,8 +7928,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「A Mandarin official, Late Qing China. Photograph by John Thomson, 1869.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8002,8 +7963,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Nanking, Kiangsu province, China. Photograph by John Thomson, 1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8038,8 +7998,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「River Min, Fukien province, China. Photograph by John Thomson, 1870/1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8074,8 +8033,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Macao, China. Photograph by John Thomson, 1870.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8110,8 +8068,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Baksa, Formosa [Taiwan]. Photograph by John Thomson, 1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8148,8 +8105,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「China: a young woman standing in a rock garden, Beijing. Photograph by John Thomson, 1869.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8184,8 +8140,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Fukien province, China: a woman of Fukien. Photograph by John Thomson, 1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8220,8 +8175,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Lalung, Formosa [Taiwan]. Photograph by John Thomson, 1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8258,8 +8212,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Shantou (Swatow), Guangdong (Kwangtung) province, China: irrigation on the Han River. Photograph by John Thomson, 1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8294,8 +8247,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Bangkok, Siam (Thailand): the funeral meru for the cremation of King Pinklao (second king), January 1866. Photograph by John Thomson, 1866.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8332,8 +8284,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Nanking, Kiangsu province, China: three men examining a gun at the arsenal. Photograph by John Thomson, 1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8368,8 +8319,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Szechwan province, China. Photograph by John Thomson, ca. 1870.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8404,8 +8354,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Swatow (Shantou), Kwangtung (Guangdong) province, China: a girl. Photograph by John Thomson, 1869.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8440,8 +8389,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Foliage, Hong Kong. Photograph by John Thomson, 1868/1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8476,8 +8424,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Foochow (Fouzhou), Fukien province, China: a colonial mansion. Photograph by John Thomson, 1870/1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8512,8 +8459,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Bangkok, Siam (Thailand): the Golden Mount. Photograph by John Thomson, 1865/1866.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8550,8 +8496,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Fujian, province, China: a pailou (memorial arch) dedicated to a virtuous widow. Photograph by John Thomson, 1870-1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8588,8 +8533,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Pearl river, Kwangtung province, China. Photograph by John Thomson, 1870.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8624,8 +8568,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Canton, Kwangtung province, China. Photograph by John Thomson, 1869.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8660,8 +8603,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「China: a mandarin. Photograph by John Thomson, 1869.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8696,8 +8638,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Queen's Road East, Hong Kong. Photograph by John Thomson, 1868/1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8732,8 +8673,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「China. Photograph by John Thomson, 1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8768,8 +8708,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Laos. Photograph by John Thomson, 1866.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8804,8 +8743,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「White Deer Grotto, Xiamen (Amoy), Fukien province, China. Photograph by John Thomson, 1870/1871.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "CC-BY"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8840,8 +8778,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Snowy Valley, China. Photograph by John Thomson, 1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8876,8 +8813,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「China: an old Mongol woman with her horse, Beijing. Photograph by John Thomson, 1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8912,8 +8848,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Biyunsi (Temple of Azure Clouds), Beijing: the Jingangta (Diamond Sutra Pagoda), viewed through a memorial arch. Photograph by John Thomson, 1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8948,8 +8883,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Swatow, Kwangtung province, China. Photograph by John Thomson, 1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -8984,8 +8918,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「City Hall, Hong Kong. Photograph by John Thomson, 1868/1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -9020,8 +8953,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Peking, Pechili province, China: a Mongol tent. Photograph by John Thomson, 1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -9056,8 +8988,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Siam [?]. Photograph by John Thomson, 1866.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -9092,8 +9023,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Triumphal arch, Peddar's Wharf, Hong Kong. Photograph by John Thomson, ca. 1869.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -9128,8 +9058,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Hupeh province, China. Photograph by John Thomson, ca. 1870.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -9164,8 +9093,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Nanjing, China: a Buddhist priest supervising labourers. Photograph by John Thomson, 1869.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -9200,7 +9128,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Priest, France」（c. 1840s–50s），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -9236,7 +9163,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Child Standing on a Chair Holding Flowers, with Mother」（c. 1855），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -9274,7 +9200,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Hunting Party with Badger, Loire Valley, France」（c. 1850），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -9310,7 +9235,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Cleveland」（c. 1842–1843），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -9346,7 +9270,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Monkey on Branch」（c. 1855），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -9382,7 +9305,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Medallion Portrait of a Woman」（c. 1850），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -9420,7 +9342,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「A Bride and Her Bridesmaids」（1851 or later），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -9458,7 +9379,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Workman in Red Flannel Shirt and Suspenders」（c. 1855–60），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -9494,7 +9414,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Mother and Child」（c. 1860–65），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -9530,7 +9449,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Child with Drum」（1850s），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -9566,7 +9484,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Self-Portrait in Painting Studio」（c. 1843），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -9604,7 +9521,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Dead Child On a Sofa」（c. 1855），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -9640,7 +9556,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「St. Anthony Falls from Across the River」（c. 1853–54），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -9676,7 +9591,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Young Woman in a Patterned Dress」（1860s），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -9712,7 +9626,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Untitled (Nude)」（1851–1852），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -9748,7 +9661,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Two Children with Toys」（c. 1855），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -9784,7 +9696,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Artist with His Palette and Brushes」（c. 1855），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -9820,7 +9731,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Alice Montgomery (1850-1917)」（1850），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -9856,7 +9766,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Music Teacher and His Wife」（c. 1850s），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -9892,7 +9801,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「View of Angoulême」（c. 1844），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -9928,7 +9836,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Portrait of Man Leaning Away from Camera」（late 1840s），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -9966,7 +9873,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Young Woman in Pantalettes」（c. 1855），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10002,7 +9908,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Music Teacher」（c. 1850s），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10038,7 +9943,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Music Teacher's Wife」（c. 1850s），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10074,7 +9978,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Boy with Cigar」（c. 1855），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10110,7 +10013,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Girl with Doll」（1850s），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10146,7 +10048,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Map Maker」（c. 1843–45），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10182,7 +10083,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Standing boy with bottle curls」（c. 1853–54），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10218,7 +10118,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Cyrus B. Hills, Postmaster, Arlington, Vermont」（c. 1852–53），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10254,7 +10153,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Teenage girl with bottle curls」（c. 1855–60），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10290,7 +10188,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Brother and sister clasping hands」（c. 1860–65），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10326,7 +10223,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Miner」（c. 1853–55），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10362,7 +10258,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Homework Table & Parents of Five Children Doing Homework」（c. 1858–60），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10398,7 +10293,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Construction of the John Stewart Store」（c. 1856），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10434,7 +10328,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Buggy」（c. 1853），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10470,7 +10363,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Parents of five children doing homework」（c. 1858–60），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10506,7 +10398,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Magician」（c. 1850–55），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10542,7 +10433,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Black Woman and White Child」（c. 1855），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10578,7 +10468,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Secretary for a Lodge of a Temperance Organization」（c. 1854–55），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10614,7 +10503,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Seated Masonic lodge master and wife」（c. 1852–53），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10650,7 +10538,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Two Oxen and Driver」（1850s），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10686,7 +10573,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Solomon Clark Spelman and Martha W. Spelman in front of S.C. Spelman General Store, Hampden, MA」（c. 1852–55），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10722,7 +10608,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Architect with his drawings」（c. 1850），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10758,7 +10643,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「English family of seven」（c. 1840s-1850s），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10794,7 +10678,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Mother with son with blind right eye」（c. 1855），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10830,7 +10713,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Prize Horse in winter, Chemung County, New York」（c. 1852–56），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10866,7 +10748,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Post-mortem of man with Legion d'Honneur ribbon」（c. 1850），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10902,7 +10783,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Seated couple in mourning attire」（c. 1856–58），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10938,7 +10818,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「High-born lady in white bonnet」（c. 1855–58），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -10974,7 +10853,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Hunter」（c. 1862），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11010,7 +10888,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Homework Table」（c. 1858–60），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11046,7 +10923,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Portrait of a Young Boy」（c. 1848），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11084,7 +10960,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Portrait of John D. Rockefeller」（1857–58），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11122,7 +10997,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Wife」（c. 1860–65），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11158,7 +11032,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Portrait of a Young Man」（c. 1855），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11196,43 +11069,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Husband」（c. 1860–65），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
-      "Industrial"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
-    "id": "cma-2003-294",
-    "branch": "industrial",
-    "zone": "photography-cinema",
-    "museumId": "cleveland-art",
-    "provenanceType": "authoritative",
-    "year": 1850,
-    "yearLabel": "c. 1855",
-    "title": {
-      "zh": "克利夫兰工业动力档案：Post-Mortem on Pillow",
-      "en": "Post-Mortem on Pillow"
-    },
-    "subtitle": {
-      "zh": "克利夫兰艺术博物馆 CC0 开放工业动力与机械馆藏",
-      "en": "Photography"
-    },
-    "institutionName": "Cleveland Museum of Art",
-    "accessionNumber": "2003.294",
-    "mediaLayer": "native-image",
-    "image": "https://openaccess-cdn.clevelandart.org/2003.294/2003.294_web.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://clevelandart.org/art/2003.294",
-    "license": "CC0",
-    "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Post-Mortem on Pillow」（c. 1855），呈现工业动力与机械相关的历史器物与工艺演进。",
-    "tags": [
-      "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11268,7 +11104,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Husband and Wife」（c. 1860–65），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11304,7 +11139,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Seated boy in tasseled cap」（c. 1858–61），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11340,7 +11174,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Crowd with sleigh in front of LL & ER Smith store」（c. 1858–65），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11376,7 +11209,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「High Rock Tower and Stone Cottage, Lynn, Massachusetts」（c. 1862），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11412,7 +11244,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Three Carpenters」（c. 1858–65），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11448,7 +11279,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Civil War soldier with painted bivouac background」（c. 1861–65），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11486,7 +11316,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Urban Worker Smoking Tyrolean Pipe」（c. 1855），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11522,7 +11351,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Poodle」（c. 1861–63），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11558,7 +11386,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Mother and Child」（c. 1865–70），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11594,7 +11421,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Woman with elaborate nautical backdrop」（c. 1860–65），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11630,7 +11456,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Child in off-shoulder polka dot dress」（c. 1860–65），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11666,7 +11491,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Shakespearean Actor」（c. 1858–1862），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11702,7 +11526,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Seated old woman」（c. 1864–65），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11738,7 +11561,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Niagara Falls with well-dressed group」（c. 1862–64），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11774,7 +11596,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Homestead with picket fence and flowers」（c. 1857–65），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11810,7 +11631,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Ohio Civil War soldier Hanson J. Cochran with Colt revolver」（c. 1862–65），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11846,7 +11666,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Boy with hobby horse」（c. 1862–65），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11882,7 +11701,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「English family of five with marble bust」（1850–65），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11918,7 +11736,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Daguerreotype Plate Box]」（Linden wood, plated iron, iron-gall ink，1840s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11956,7 +11773,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Woman with an Accordion daguerreotype」（Daguerreotype，1840s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -11994,7 +11810,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Seated Young Man Resting Arm on Table Beside Daguerreotype Case]」（Daguerreotype with applied color，1840s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12032,7 +11847,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Young Woman Wearing Lace Gloves Holding a Daguerreotype Case]」（Daguerreotype with applied color，1860s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12070,7 +11884,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Young Woman Holding a Flower]」（Daguerreotype，ca. 1842）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12108,7 +11921,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Multiple Exposures of the Moon]」（Daguerreotype，1846–52）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12146,7 +11958,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Seated Young Woman with Hand Raised to Jawline]」（Daguerreotype，1840s–50s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12184,7 +11995,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Barefoot Boy Holding Hat and Drum Stick, Leaning Forearm on Child-sized Drum on Table]」（Daguerreotype，1850s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12222,7 +12032,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Copy of the Painting \"St. John the Evangelist\" by Domenichino]」（Daguerreotype，1846–52）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12260,7 +12069,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Profile of a Woman with Necrosis of the Nose]」（Daguerreotype，1841–48）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12298,7 +12106,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Stereographic View of Two Nude Women]」（Daguerreotype，1840s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12336,7 +12143,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「The Silver Merchants」（Daguerreotype，ca. 1850）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12374,7 +12180,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Young Man with a Concertina ambrotype」（Ambrotype，ca. 1861–65）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12410,7 +12215,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Kenji Morita」（Ambrotype，1886）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12446,7 +12250,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Geisha with Attendant]」（Ambrotype，1880s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12482,7 +12285,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Winter Quarters of Unidentified Union Army Encampment with Ambrotype and Photograph Gallery]」（Albumen silver print from glass negative，1861–65）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12518,7 +12320,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Barrel Maker]」（Ambrotype，1850s–60s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12554,7 +12355,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Two Men Seated in a Horse-Drawn Carriage in Front of Niagara Falls]」（Ambrotype，1860s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12590,7 +12390,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Portrait of E.J. Odell, Typesetter]」（Ambrotype，ca. 1850）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12628,7 +12427,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Man with Bucket and Paint Brush]」（Ambrotype，late 1850s–60s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12666,7 +12464,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Slate Roofer Holding Slate Hammer and Iron Bar]」（Ambrotype，1850s–60s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12702,7 +12499,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Three Men Seated in a Horse-Drawn Buggy in Front of a Building Under Construction]」（Ambrotype，1850s–60s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12738,7 +12534,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Three Seated Men with Arms Around Each Other]」（Ambrotype，1860s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12774,7 +12569,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Two Women Wearing Striped Dresses, One Standing, the Other Seated]」（Ambrotype with applied color，1850s–60s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -12810,8 +12604,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Samuel Byles. Coloured daguerreotype, 185-.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -12848,8 +12641,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Joseph von Berres. Lithograph by R. Theer after a daguerreotype.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -12886,8 +12678,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「A poor street peddlar selling rhubarb and spices in London. Wood engraving after R. Beard.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -12922,8 +12713,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「A man in a patterned waistcoat with a gold watch-chain. Photograph, 1840/1855.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -12960,8 +12750,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Two men in American (?) military uniform. Photograph, 1840/1855.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -12996,8 +12785,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Blood corpuscles of a frog. Photomicrograph by Léon Foucault, 1844.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13032,8 +12820,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Spermatozoa of a frog. Photomicrograph by Léon Foucault, 1844.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13068,8 +12855,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Human milk. Photomicrograph by Léon Foucault, 1844.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13104,8 +12890,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Rouleaux of blood corpuscles. Photomicrograph by Léon Foucault, 1844.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13140,8 +12925,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Spermatozoa of a mouse. Photomicrograph by Léon Foucault, 1844.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13176,8 +12960,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「A man wearing spectacles. Photograph (of a painting?), 1840/1855.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13214,8 +12997,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Joseph von Berres. Lithograph by R. Theer after a Daguerroty」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13250,8 +13032,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Four men in the basket of a balloon with some equipment. Wood engraving by Smyth after a photograph by Mayall.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13286,8 +13067,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「An elderly man after his death. Photograph, 1840/1855.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13322,8 +13102,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Use of ether at the Massachusetts General Hospital, 1847」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "CC-BY"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13358,8 +13137,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Praia Grande, Macao, China. Photograph by John Thomson, 1870.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "CC-BY"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13396,8 +13174,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Children watching a magic lantern show. Coloured lithograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13432,8 +13209,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Peking, Pechili province, China: a magic lantern show. Photograph by John Thomson, 1869.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13468,8 +13244,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「A Chinese magic lantern show. Coloured stippled engraving by J. Dadley after Pu-Qua.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13504,8 +13279,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「A man with a magic lantern (slide projector) on his back is walking along a country path. Lithograph by Gavarni, 1854.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13542,8 +13316,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「A man is projecting on to a sheet the images of a magic lantern to three children. Engraving by J. Ouvrier after J.E. Schenau, 17--.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13578,8 +13351,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「An itinerant young man is presenting a \"boîte à curiosité\" or magic lantern show to children and adults who are gathering around to look. Engraving by Noel Le Mire, 1752, after R. Brakenburg.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13614,8 +13386,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「William Hogarth with a parody of the ideas expressed in his 'Analysis of beauty'. Etching by P. Sandby, 1753.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13650,8 +13421,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Cruise stereoscope by Hamblin.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "CC-BY"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13686,8 +13456,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「SEM human alveoli,low power, stereoscopic,RH」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "CC-BY"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13722,8 +13491,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「SEM human alveoli,low power, stereoscopic,LH」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "CC-BY"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13758,8 +13526,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Ostava Torriani. Photograph by the London Stereoscopic & Photographic Co.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13794,8 +13561,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Ernest Boulton in drag. Photograph by London Stereoscopic Company, ca. 1871.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13830,8 +13596,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「John Hilton. Photograph by London Stereoscopic & Photographic Company.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13866,8 +13631,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Robert Ellis Dudgeon. Photograph by the London Stereoscopic Company.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13902,8 +13666,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「William Stokes. Photograph by London Stereoscopic & Photographic Company.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13938,8 +13701,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Arthur Henry Cheatle. Photograph by the London Stereoscopic Co.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -13974,8 +13736,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Napoleon III. Photograph by the London Stereoscopic & Photographic Coy.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14010,8 +13771,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「John Fuller. Photograph by the London Stereoscopic & Photographic Company.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14046,8 +13806,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「David Livingstone. Photograph by the London Stereoscopic & Photographic Company.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14057,8 +13816,8 @@
   },
   {
     "id": "wellcome-bb2mtkjy",
-    "branch": "industrial",
-    "zone": "photography-cinema",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -14082,12 +13841,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Charles Robert Darwin. Photograph by the London Stereoscopic & Photographic Company.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "darwin"
       ]
@@ -14120,8 +13878,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「C.J.B. Williams. Photograph by London Stereoscopic & Photographic Company.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14156,8 +13913,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Henry Morton Stanley. Photograph by the London Stereoscopic & Photographic Company.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14192,8 +13948,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Sir James Paget. Photograph by the London Stereoscopic & Photographic Company.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14228,8 +13983,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Thomas Henry Huxley. Photograph by the London Stereoscopic & Photographic Company.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14264,8 +14018,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Sir John Tenniel. Photograph by the London Stereoscopic & Photographic Co.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14300,8 +14053,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「G.H. Lindsey. Photograph by the London Stereoscopic & Photographic Company.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14336,8 +14088,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Henry Power. Photograph by the London Stereoscopic & Photographic Company Ltd.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14372,8 +14123,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Florence Nightingale. Photograph by the London Stereoscopic & Photographic Company Ltd.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14408,8 +14158,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Sir Thomas Watson. Photograph by the London Stereoscopic & Photographic Company.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14444,8 +14193,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Augustus Joseph Pepper. Photograph by the London Stereoscopic & Photographic Company.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14480,8 +14228,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Sir Austen Henry Layard. Photograph by the London Stereoscopic & Photographic Company.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14516,8 +14263,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Sir Richard Owen. Photograph by the London Stereoscopic & Photographic Company Ltd.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14552,8 +14298,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「The Hall of Columns, Karnac, Egypt; stereoscopic views. Photograph by Francis Frith, 1856/1859.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14588,8 +14333,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「International Congress of Medicine (Ophthalmology section). Photograph by London Stereoscopic Co. Ltd, 1913.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14624,8 +14368,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「The Osiride Pillars, Philae Island, Egypt; stereoscopic views. Photograph by Francis Frith, 1856/1859.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14660,8 +14403,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Sir William Withey Gull. Photograph by the London Stereoscopic & Photographic Company Ltd.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14696,8 +14438,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「The Temple of Dendera, Egypt: stereoscopic views of the portico. Photograph by Francis Frith, 1856/1859.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14732,8 +14473,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「International Congress of Medicine (Rhino-Laryngology and Otology section). Photograph by London Stereoscopic Co. Ltd, 1913.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14768,8 +14508,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「The Hypaethral Temple (called the \"Pharoah's bed\"), Philae, Egypt; stereoscopic views. Photograph by Francis Frith, 1856/1859.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14804,8 +14543,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「The Hall of Columns, Karnac, Egypt; showing hieroglyphic marks; stereoscopic views. Photograph by Francis Frith, 1856/1859.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14840,8 +14578,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Nubia, Egypt: the smaller rock temple of Abou Simbel; facade covered in hieroglyphics; stereoscopic views. Photograph by Francis Frith, 1856/1859.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14876,8 +14613,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「The Colossi of Memnon, Thebes, Egypt: the statues with small human figures at the base; stereoscopic views. Photograph by Francis Frith, 1856/1859.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14887,8 +14623,8 @@
   },
   {
     "id": "wellcome-zufphpk6",
-    "branch": "industrial",
-    "zone": "photography-cinema",
+    "branch": "computing",
+    "zone": "personal-computing-retro",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1863,
@@ -14912,12 +14648,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Two dwarfs: Minnie Warren and Commodore Nutt, bridesmaid and groomsman at the wedding of General Tom Thumb in New York. Photograph, 10th February 1863.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "commodore"
       ]
@@ -14950,8 +14685,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Chang Yu-sing the Chinese giant, with his wife, King-Foo and Chung Mow, a dwarf. Wood engraving, 1865.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -14986,8 +14720,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Annie Eastland in the Amy Louise Cott,」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "CC-BY"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -15022,8 +14755,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「St Thomas's Hospital, Lambeth: exterior seen from across the Thames. Photograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -15058,8 +14790,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「The church of St. Bartholomew the Great and surrounding area; the Dick Whittington pub on the corner of a street. Photograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "PDM"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -15094,8 +14825,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「The Edinburgh steroscopic atlas of anatomy」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "CC-BY"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -15130,8 +14860,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「SEM dust & mucus on bronchus,stereo.,LH」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "CC-BY"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -15166,8 +14895,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「SEM emphysema in human lung, stereo.,LH」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "CC-BY"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -15202,8 +14930,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「SEM emphysema in human lung, stereo.,RH」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "CC-BY"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -15238,8 +14965,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Freshwater diatom dividing, SEM, 3D image」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "CC-BY"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -15274,8 +15000,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「SEM bronchus,ciliated epithelium,stereo. LH」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "CC-BY"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",
@@ -15310,8 +15035,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「SEM bronchus,ciliat.epithelium,stereo. RH」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Industrial",
-      "CC-BY"
+      "Industrial"
     ],
     "_routing": {
       "confidence": "low",

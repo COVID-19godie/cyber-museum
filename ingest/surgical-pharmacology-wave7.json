@@ -26,8 +26,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Vorlesungen über Pharmakologie für Ärzte und Studirende / von C. Binz.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -62,8 +61,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Du hachisch et de l'aliénation mentale. Études psychologiques / Par J. Moreau (de Tours).」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -98,8 +96,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese manuscript Ch'ung-chien Erh-ju-t'ang Ch'un-fang」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -134,8 +131,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Louis Cobbett and Alfred Clark in the Pathology Department of Cambridge University. Copy photograph, ca. 1960 after the original photograph, ca. 1905 (?).」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -172,8 +168,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Letter from Daniel Hanbury to Alfred Russel Wallace.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -208,8 +203,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Louis Cobbett injecting a hamster with anti-toxin in the Pathology Department of Cambridge University, assisted by Alfred Clark. Copy photograph, ca. 1960 after the original photograph, ca. 1905 (?).」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -246,8 +240,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「First edition of Bencao Gangmu; Chinese, 1590」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -282,8 +275,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Baldwin's Patent Herbal Medicines : the medicine of nature : a life invigorating remedy for nervousness, debility, consumption, insomnia, lowness of spirits.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -318,8 +310,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Above, portrait of Daniel Sennert in a roundel; centre, a man representing Experience holds the staff of Aesculapius and a lily, while a woman representing Reason holds a balance and a torch; below, Hippocrates and Hermes shake hands, representing the union of herbal and chemical medicine. Engraving by M. Merian, ca. 1631.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -356,8 +347,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Dianthus caryophyllus L. Caryophyllaceae Carnation, clove-gilliflowers - Mediterranean Culpeper (1650) writes that ‘Clove-gilliflowers, resist the pestilence, strengthen the heart, liver and stomach, and provokes lust.’ They smell strongly of cloves, and an oil made from the petals is used in perfumery, soaps etc. The petals are sometimes used as a garnish for salads. In herbal medicine they are used to make a tonic. Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -367,8 +357,8 @@
   },
   {
     "id": "wellcome-fcvdny3q",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1741,
@@ -392,12 +382,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The discovery of herbal medicines, their transport by ship from the East Indies and their presentation to the pagan deities. Engraving after Adolf van der Laan, 1741.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "discovery"
       ]
@@ -430,8 +419,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The English physician enlarged. With three hundred and sixty-nine medicines made of English herbs, not in any former impression of Culpeper's British herbal ... Crosby's improved edition ... To which is added the Family physician, and a present for the ladies, containing the best remedies ... / By Dr. Parkins.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -469,8 +457,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Rhodiola rosea L. Crassulaceae Golden root, roseroot Distribution: Arctic, Eastern North America, mountains of central Asia. Herbalists regard it as having curative properties for diseases as diverse as cancer, influenza, depression and other conditions. It has not been licensed for use in manufactured herbal medicines in the UK. Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -483,7 +470,7 @@
   {
     "id": "wellcome-xtfbmcje",
     "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "zone": "botany-natural-history",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -507,14 +494,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Ecballium elaterium (L.)A.Rich. Benincaseae Squirting cucumber - when ripe, the seed explodes from its case, squirting some distance. Distribution: Asia, Europe and N. Africa. Contain cucurbitacins which are very bitter, cytotoxic and poisonous. A restricted herbal product, only to be supplied in registered pharmacies or under the supervision of a pharmacist (UK Medicines and Healthcare Products Regulatory Agency (MHRA)). Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "seed"
       ]
     }
   },
@@ -545,8 +531,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Epimedium pubescens Maxim. Berberidaceae. Horny (sic) Goat Weed. Distribution: China. Marketed as an aphrodisiac, with the ability to act like sildenafil and for osteoporosis. Side effects reported include dizziness, dry mouth, vomiting and cardiac irregularity. It is not listed in Wiart (2006) or Wichtl (1994). Its reputation began, apparently, when a Chinese farmer observed increased sexual activity in his goats after they had been eating Epimedium. Given the enormous profits made by medicines such as sildenafil, it is indicative of its therapeutic value that it has not been taken up by a pharmaceutical company. Poor absorption from the gut and lack of information on toxicity may be responsible. It is not licensed for sale in the UK as a Traditional Herbal Remedy (Traditional Herbal Medicines Registration, January 2013) and has not been assessed or approved by the European Medicines Agency's Committee on Herbal Medicinal Products (HMPC). Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -581,8 +566,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Viola canina L. Violaceae Distribution: Europe. Culpeper (1650) writes 'Violets (to whit the blew ones, for I know little or no use of the white ones in physic) ... provoke sleep, loosen the belly, resist fevers, help inflammations, ... ease pains in the head, help the roughness of the windpipe, soreness in the throat, inflammations in the breast and sides, pleurisies, open stoppings of the liver and help the yellow jaundice'. 'Violet leaves, they are cool, ease pains in the head proceeding of heat, and frenzies, either inwardly taken or outwardly applied, heat of the stomach, or inflammation of the lungs.' It still has the same reputation in modern herbal medicine, and while its safety is not known, it is regarded as edible and flowers are used to garnish salads. Larger quantities are emetic – make one vomit. Not licensed for use in Traditional Herbal Medicines in the UK (UK Medicines and Healthcare Products Regulatory Agency (MHRA)). Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -619,8 +603,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Echinacea purpurea (L.) Moench Asteraceae. Coneflower. Distribution: North America. Austin (2004) records that the roots were chewed, or used as a tincture for coughs by the Choctaw. It was combined with Rhus typhina to treat venereal disease by the Delaware. Very little record of this being used by Native Americans, who used E. angustifolia very widely - Regarded as a panacea and magical herb. This and E. pallida were used to treat snakebite, spider bite, cancer, toothache, burns, sores, wounds, flu and colds. E. purpurea in modern times has been used as an ‘immunostimulant’, but is known to cause a fall in white cell count, and to be purely a placebo. Licensed for use as a Traditional Herbal Medicine, which does not require proof of efficacy, in the UK. Licensed as a Traditional Herbal Remedy in the UK (Medicines and Healthcare Products Regulatory Agency (MHRA)). Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -655,8 +638,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The complete herbal, to which is now added, upwards of one hundred additional herbs, with a display of their medicinal and occult qualities; physically applied to the cure of all disorders incident to mankind, To which is now annexed, the English physician enlarged, and Key to [Galen's Method of] physic ... to which is also added, upwards of fifty choice receipts selected form the author's Last legacy / [Nicholas Culpeper].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -691,8 +673,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Scabiosa columbaria L. Dipsacaceae. Small scabious. Distribution: Europe. Culpeper (1650) writes: ‘The roots either boiled or beaten into powder and so taken, helps such as are extremely troubled with scabs and itch, are medicinal in the French-pocks [syphilis], hard swellings, inward wounds ...’ The genus name comes from the Latin word scabies, meaning ‘itch’. According to the Doctrine of Signatures, the rough leaves indicated that it would cure eczematous skin. However, the leaves are not really very rough... Not used in herbal medicine at the present time except in Southern Africa where it is used for colic and heartburn, and the roots made into an ointment for curing wounds (van Wyk, 2000). Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -703,7 +684,7 @@
   {
     "id": "wellcome-q9pnee42",
     "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "zone": "botany-natural-history",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 2003,
@@ -727,14 +708,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Arctium lappa L. Asteraceae. Greater Burdock. Distribution: Europe to India and Japan. Dioscorides (Beck, 2003) writes: '... helps those who spit blood and who suffer from abscesses ... plastered on it stems the pains around the joints that stem from twistings. The Leaves are applied beneficially on old ulcers.' Culpeper (1650) writes: ‘Burdanae, etc. Of Bur, Clot-Bur or Burdock, ... helps such as spit blood and matter, bruised and mixed salt and applied to the place, helpeth the bitings of mad dogs. It expels wind, easeth pains of the teeth, strengthens the back, helps the running of the reins, and the whites in women, being taken inwardly.’ The roots contain inulin, which is made into a non-digestible sweetener for diabetics. It has a multitude of uses in herbal medicine, in particular it is a component of a compound called ‘essiac’ that has been widely used as a treatment of cancers in the USA, but which is of no proven benefit. The young roots can be eaten raw or cooked. The seeds are hairy and care should be taken when harvesting them as inhaled they are reported as ‘toxic’. The root is licensed for use in Traditional Herbal Medicines in the UK (UK Medicines and Healthcare Products Regulatory Agency (MHRA)). Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "seeds"
       ]
     }
   },
@@ -765,8 +745,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Anemone blanda Schott & Kotschy, Ranunculaceae. Grecian windflower. Genus name may derive from Greek for wind, blanda being Latin for mild or pleasing. Perennial tuberous herb. Distribution SE Europe, Turkey, Lebanon, Syria. Not described until 1854 so no early herbal records under this name. However all species of Ranunculaceae are poisonous, containing protoanemonin, which causes blistering if sap gets on the skin and indigestion if ingested. Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -803,8 +782,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Sempervivum tectorum L. Crassulaceae Houseleek, Senegreene Distribution: Europe. Sempervivum means 'live forever', tectorum means 'roof', and was apparently grown on house roofs to protect against lightning. Lyte (1578 distinguishes Stonecrops (Sedum) from Sengreene (Sempervivum) for he advises the Sempervivum, alone or mixed with barley meal, applied topically to burns, scalds, St Anthony's fire [erysipelas], ulcers and sores, will cure them and sore eyes. Apropos of stonecrops (Sedum), he describes the redness and blistering that the sap has on bare skin, and how it is good for poisons for if taken with vinegar by mouth it causes vomiting, but only safe to do so in strong people. He seems fairly confused as to which is which. Not approved by the European Medicines Agency for Traditional Herbal Medicinal use. Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -841,8 +819,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Sempervivum tectorum L. Crassulaceae Houseleek, Senegreene Distribution: Europe. Sempervivum means 'live forever', tectorum means 'roof', and was apparently grown on house roofs to protect against lightning. Lyte (1578 distinguishes Stonecrops (Sedum) from Sengreene (Sempervivum) for he advises the latter, alone or mixed with barley meal, applied topically to burns, scalds, St Anthony's fire [erysipelas] , ulcers and sores, will cure them and sore eyes. Apropos of stonecrops (Sedum), he describes the redness and blistering that the sap has on bare skin, and how it is good for poisons for if taken with vinegar by mouth it causes vomiting, but only safe to do so in strong people. He seems fairly confused as to which is which. Not approved by the European Medicines Agency for Traditional Herbal Medicinal use. Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -879,8 +856,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Polygonum bistorta L. Polygonaceae Bistort, snakeweed, Easter Ledges. Distribution: Europe, N & W Asia. Culpeper: “... taken inwardly resist pestilence and poison, helps ruptures, and bruises, stays fluxes, vomiting and immoderate flowing of the terms in women, helps inflammations and soreness of the mouth, and fastens loose teeth, being bruised and boiled in white wine and the mouth washed with it.” In modern herbal medicine it is still used for a similar wide variety of internal conditions, but it can also be cooked and eaten as a vegetable. The use to relieve toothache, applied as a paste to the affected tooth, seems to have been widespread. Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -915,8 +891,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Echinacea purpurea (L.) Moench Asteraceae. Coneflower. Distribution: North America. Austin (2004) records that the roots were chewed, or used as a tincture for coughs by the Choctaw. It was combined with Rhus typhina to treat venereal disease by the Delaware. Very little record of this being used by Native Americans, who used E. angustifolia very widely - Regarded as a panacea and magical herb. This and E. pallida were used to treat snakebite, spider bite, cancer, toothache, burns, sores, wounds, flu and colds. E. purpurea in modern times has been used as an ‘immunostimulant’, but is known to cause a fall in white cell count, and to be purely a placebo. Licensed for use as a Traditional Herbal Medicine, which does not require proof of efficacy, in the UK. Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -951,8 +926,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Echinacea purpurea (L.) Moench Asteraceae. Coneflower. Distribution: North America. Austin (2004) records that the roots were chewed, or used as a tincture for coughs by the Choctaw. Combined with Rhus typhina to treat venereal disease by the Delaware. Very little record of this being used by Native Americans, who used E. angustifolia very widely - Regarded as a panacea and magical herb. This and E. pallida were used to treat snakebite, spider bite, cancer, toothache, burns, sores, wounds, flu and colds. E. purpurea in modern times has been used as an ‘immunostimulant’, but is known to cause a fall in white cell count, and to be purely a placebo. Licensed for use as a Traditional Herbal Medicine, which does not require proof of efficacy, in the UK. Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -963,7 +937,7 @@
   {
     "id": "wellcome-tgfz6dqv",
     "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 2004,
@@ -987,22 +961,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Scutellaria baicalensis Georgi Lamiaceae. Baikal skullcap. Distribution: China. There are several hundred species of Scutellaria, also known as skull caps, so correct identification is important - in particular from Scutellaria lateriflora an American species known as Blue skullcap. The latter is used as an abortifacient and to expel placenta by the Cherokee and for cleaning the throat by the Iroquois (Austin, 2004). Much vaunted as a treatment for rabies with unlikely statistics (1,400 cases cured by one doctor alone). Also as ‘antispasmodic, nervine, [for] chorea, convulsions, tetanus, tremors, delirium tremens, [and as a] diaphoretic and diuretic'. Toxicity symptoms include mental confusion, stupor, headache, vertigo, photophobia, dilated pupils, difficulty in micturition, bradycardia, tremulousness and languor, followed by wakefulness and restlessness (Milspaugh, 1974). Hutchens (1991) reported that it reduces sexual desire and was used for almost every nervous illness. Scutellaria baicalensis contains baicalin, baicalein and wogonin (European Medicines Agency, September 2010). It is used in Traditional Chinese Medicine for treating inflammation, cancer, bacterial and viral infections of the lungs and gut and is one of the '50 Chinese herbs' in the lists of some authors. Scutellaria lateriflora (combined with Verbena officinalis, Passiflora incarnata and the seed of Avena sativa (oats) is licensed for use in Britain as a herbal medicine for temporary relief of mild symptoms of stress such as mild anxiety and to aid sleep, based upon traditional use only. Scutellaria baicalensis is not licensed for use in the UK (UK Medicines and Healthcare Products Regulatory Agency (MHRA)). Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "imp",
-        "ai"
+        "疫苗"
       ]
     }
   },
   {
     "id": "wellcome-depwy9m5",
     "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "zone": "botany-natural-history",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1650,
@@ -1026,14 +998,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Smyrnium olusatrum L. Apiaceae. Alexanders, Black Lovage, Horse Parsley. Distribution: W & S Europe, Mediterranean. Culpeper (1650) writes: ‘Hipposelinum. Alexanders or Alisanders, provoke urine, expel the afterbirth, provoke urine, help the strangury, expel the wind.’ Culpeper has taken this mainly from Dioscorides’ Materia Medica (circa 100 AD). The genus name is said to derive from Smyrna, a city which was founded by Alexander the Great (although there was one which pre-dated his Smyrna). on the Aegean coast of Anatolia. The species name comes from the Latin olus meaning a pot herb (cooking vegetable) and atrum meaning black, in reference to the seeds. It is described as tasting like a rather bitter, second-class celery. The English name may derive from Alexandria or Alexander the Great. It is rarely used in herbal medicine now. Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "seeds"
       ]
     }
   },
@@ -1064,8 +1035,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Valeriana officinalis L. Valerianaceae Valerianus, Phu, Nardus sylvestris, Setwal. Distribution: Europe. Popular herbalism attributes sedation to Valerian, but this is not mentioned by Coles (1657) or Gerard (1633) or Lobel (1576) or Lyte (1578) or Dioscorides (ex Gunther, 1959) or Fuchs (1553), where he quotes Pliny, Dioscorides and Galen, or Parkinson (1640), or Pomet (1712). The English translation of Tournefort (1719-1730) covers a whole page of the uses of all the different valerians, but never mentions sedation or treating anxiety. Quincy (1718) does not mention it. Because it was used in epilepsy, for which Woodville (1792) says it was useless, Haller, in his Historia stirpium indegenarum Helvetae inchoatae (1768) advocates it for those with irritability of the nervous system, as does Thomson's London Dispensatory (1811) although he lists it as an 'antispasmodic and stimulant' and for inducing menstruation. Lindley (1838) notes (as many did) that the roots smell terrible and that this makes cats excited, and in man, in large doses, induce 'scintillations, agitation and even convulsions' so used in asthenic fever, epilepsy, chorea, hysteria and as an antihelminthic.' Fluckiger & Hanbury (1879) give a wonderful account of the history of its names, but give its use as 'stimulant and antispasmodic' as do Barton & Castle (1877). but by 1936 (Martindale's Extra Pharmacopoeia) its only use was 'Given in hysterical and neurotic conditions as a sedative. Its action has been attributed to its unpleasant smell'. The European Medicines Agency (2006) approves its use as a traditional herbal medicine for mild anxiety and sleeplessness for up to 4 weeks. Despite what is written continuously about its use in ancient Greece and Rome, the only reason for its use has been because it was thought, for a brief while, to be good for epilepsy and therefore might deal with persons of a nervous disposition because of its foul smell. It has been suggested that even its Greek name, 'Phu' came from the expression of disgust which is made when one sniffs an unpleasant odour. For 1,800 years, before the last century, no-one had thought it sedative. Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1076,7 +1046,7 @@
   {
     "id": "wellcome-cmehh9mg",
     "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1650,
@@ -1100,21 +1070,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Punica granatum L. Lythraceae Pomegranate, granatum malum, balustines. Distribution: E. Mediterranean to Himalayas. The Pomegranate is in the centre of the Arms of the Royal College of Physicians, perhaps for its use in cooling, and therefore for fevers. However it was the sour pomegranate that would have been used as Dioscorides says the sweet ones are unfit for use in agues. Culpeper (1650) makes no mention of the fruit, but says of the flowers ‘... they stop fluxes and the Terms in women.’ In the Complete Herbal and English Physician (1826) he says the fruit ‘... has the same general qualities as other acid fruits.’ Of the flowers he says (among other properties) that ‘A strong infusion of these cures ulcers in the mouth and throat, and fastens loose teeth.’ Gerard (1633) says that the cravings of pregnant women can be abolished with the juice, and perhaps it was scurvy which was being treated effectively when he reports that the juice was very effective against splitting of blood and for loose teeth. The dwarf form of this species, Punica granatum var. nana has fruits no more than 3cm across. Pomegranate bark can only be sold by registered pharmacies in the UK and used to be used as a vermifuge, with the secondary use that the tincture made from it doubled as a permanent ink. In South Africa the fruit rind is used for diarrhoea and stomach ache, and the bark as a vermifuge, but undesirable side effects make this dangerous. It is reported to be effective against fevers, as a diuretic, to lower blood sugar and to be both antibacterial and antiviral (van Wyk, 2000). Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "疫苗"
       ]
     }
   },
   {
     "id": "wellcome-eh4spm4y",
     "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1650,
@@ -1138,21 +1107,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Punica granatum L. Lythraceae Pomegranate, granatum malum, balustines. Distribution: E. Mediterranean to Himalayas. The Pomegranate is in the centre of the Arms of the Royal College of Physicians, perhaps for its use in cooling, and therefore for fevers. However it was the sour pomegranate that would have been used as Dioscorides says the sweet ones are unfit for use in agues. Culpeper (1650) makes no mention of the fruit, but says of the flowers ‘... they stop fluxes and the Terms in women.’ In the Complete Herbal and English Physician (1826) says the fruit ‘... has the same general qualities as other acid fruits.’ Of the flowers he says (among other properties) that ‘A strong infusion of these cures ulcers in the mouth and throat, and fastens loose teeth.’ Gerard (1633) says that the cravings of pregnant women can be abolished with the juice, and perhaps it was scurvy which was being treated effectively when he reports that the juice was very effective against splitting of blood and for loose teeth. The dwarf form of this species, Punica granatum var. nana has fruits no more than 3cm across. Pomegranate bark can only be sold by registered pharmacies in the UK and used to be used as a vermifuge, with the secondary use that the tincture made from it doubled as a permanent ink. In South Africa the fruit rind is used for diarrhoea and stomach ache, and the bark as a vermifuge, but undesirable side effects make this dangerous. It is reported to be effective against fevers, as a diuretic, to lower blood sugar and to be both antibacterial and antiviral (van Wyk, 2000). Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "疫苗"
       ]
     }
   },
   {
     "id": "wellcome-jzh5439d",
     "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "zone": "botany-natural-history",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 899,
@@ -1176,22 +1144,21 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Paeonia officinalis L. Paeoniaceae, European Peony, Distribution: Europe. The peony commemorates Paeon, physician to the Gods of ancient Greece (Homer’s Iliad v. 401 and 899, circa 800 BC). Paeon, came to be associated as being Apollo, Greek god of healing, poetry, the sun and much else, and father of Aesculapius/Asclepias. Theophrastus (circa 300 BC), repeated by Pliny, wrote that if a woodpecker saw one collecting peony seed during the day, it would peck out one’s eyes, and (like mandrake) the roots had to be pulled up at night by tying them to the tail of a dog, and one’s ‘fundament might fall out’ [anal prolapse] if one cut the roots with a knife. Theophrastus commented ‘all this, however, I take to be so much fiction, most frivolously invented to puff up their supposed marvellous properties’. Dioscorides (70 AD, tr. Beck, 2003) wrote that 15 of its black seeds, drunk with wine, were good for nightmares, uterine suffocation and uterine pains. Officinalis indicates it was used in the offices, ie the clinics, of the monks in the medieval era. The roots, hung round the neck, were regarded as a cure for epilepsy for nearly two thousand years, and while Galen would have used P. officinalis, Parkinson (1640) recommends the male peony (P. mascula) for this. He also recommends drinking a decoction of the roots. Elizabeth Blackwell’s A Curious Herbal (1737), published by the College of Physicians, explains that it was used to cure febrile fits in children, associated with teething. Although she does not mention it, these stop whatever one does. Parkinson also reports that the seeds are used for snake bite, uterine bleeding, people who have lost the power of speech, nightmares and melancholy. Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "apollo",
-        "阿波罗"
+        "seed",
+        "seeds"
       ]
     }
   },
   {
     "id": "wellcome-mn9q6q3y",
     "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1650,
@@ -1215,21 +1182,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Punica granatum L. Lythraceae Pomegranate, granatum malum, balustines. Distribution: E. Mediterranean to Himalayas. The Pomegranate is in the centre of the Arms of the Royal College of Physicians, perhaps for its use in cooling, and therefore for fevers. However it was the sour pomegranate that would have been used as Dioscorides says the sweet ones are unfit for use in agues. Culpeper (1650) makes no mention of the fruit, but says of the flowers ‘... they stop fluxes and the Terms in women.’ In the Complete Herbal and English Physician (1826) says the fruit ‘... has the same general qualities as other acid fruits.’ Of the flowers he says (among other properties) that ‘A strong infusion of these cures ulcers in the mouth and throat, and fastens loose teeth.’ Gerard (1633) says that the cravings of pregnant women can be abolished with the juice, and perhaps it was scurvy which was being treated effectively when he reports that the juice was very effective against splitting of blood and for loose teeth. The dwarf form of this species, Punica granatum var. nana with fruits no more than 3cm across. Pomegranate bark can only be sold by registered pharmacies in the UK and used to be used as a vermifuge, with the secondary use that the tincture made from it doubled as a permanent ink. In South Africa the fruit rind is used for diarrhoea and stomach ache, and the bark as a vermifuge, but undesirable side effects make this dangerous. It is reported to be effective against fevers, as a diuretic, to lower blood sugar and to be both antibacterial and antiviral (van Wyk, 2000). Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "疫苗"
       ]
     }
   },
   {
     "id": "wellcome-p8kyjs4x",
     "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1650,
@@ -1253,14 +1219,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Punica granatum L. Lythraceae Pomegranate, granatum malum, balustines. Distribution: E. Mediterranean to Himalayas. The Pomegranate is in the centre of the Arms of the Royal College of Physicians, perhaps for its use in cooling, and therefore for fevers. However it was the sour pomegranate that would have been used as Dioscorides says the sweet ones are unfit for use in agues. Culpeper (1650) makes no mention of the fruit, but says of the flowers ‘... they stop fluxes and the Terms in women.’ In the Complete Herbal and English Physician (1826) says the fruit ‘... has the same general qualities as other acid fruits.’ Of the flowers he says (among other properties) that ‘A strong infusion of these cures ulcers in the mouth and throat, and fastens loose teeth.’ Gerard (1633) says that the cravings of pregnant women can be abolished with the juice, and perhaps it was scurvy which was being treated effectively when he reports that the juice was very effective against splitting of blood and for loose teeth. The dwarf form of this species, Punica granatum var. nana with fruits no more than 3cm across, grows in the border beds. Pomegranate bark can only be sold by registered pharmacies in the UK and used to be used as a vermifuge, with the secondary use that the tincture made from it doubled as a permanent ink. In South Africa the fruit rind is used for diarrhoea and stomach ache, and the bark as a vermifuge, but undesirable side effects make this dangerous. It is reported to be effective against fevers, as a diuretic, to lower blood sugar and to be both antibacterial and antiviral (van Wyk, 2000). Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "疫苗"
       ]
     }
   },
@@ -1291,8 +1256,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A medical author seated at his desk, writing, a herbal on his lap. Engraving by P. Aubry, ca. 1657.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1327,8 +1291,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Medical botany : a course of lectures delivered at Sussex Hall, during 1850 / by A.I. Coffin.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1363,8 +1326,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Two Glass Bottles, marked SPt. LAVEND and SPt HARTSHORX」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1399,8 +1361,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Pewter Inhaler, [Mudge Type]」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1435,8 +1396,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Wood masseur operating on another's head.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1471,8 +1431,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Lacquered wood, masseurs operating on shoulders and back.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1507,8 +1466,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Digitalis purpurea (Purple foxglove)」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1543,8 +1501,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Digitalis lanata (Woolly foxglove)」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1579,8 +1536,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A family herbal: or, Familiar account of the medical properties of British and foreign plants, also their uses in dying, and the various arts, arranged according to the Linnaean system / [Robert John Thornton].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1615,8 +1571,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「L. Fuchs, Neu Kreuterbuch, in welchem nit al」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1651,8 +1606,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「De simplicibus medicamentis ex Occidentali India delatis, quorum in medicina vsus est. / Auctore D. Nicolao Monardis Hispalensi medico; Interprete Carolo Clusio Atrebate.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1689,8 +1643,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Elizabeth Blackwell, A curious herbal, conta」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1725,8 +1678,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Stinging nettle (Urtica dioica) stem, SEM」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1761,8 +1713,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Leprosy: prosthesis」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1797,8 +1748,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Tools used in dental prosthesis,」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1833,8 +1783,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Dental prosthesis, 19th century」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1869,8 +1818,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Dental tools used in dental prosthesis, P. Fauchard, 1728.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1905,8 +1853,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Prosthesis, 16th century; A. Pare」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1941,8 +1888,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A metal leg covering or prosthesis: decorative with spokes at the knee, housed at the German National Museum, Nürnberg. Photograph by Christof Müller, 1910/1930 (?).」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1977,8 +1923,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A lady retiring to bed, and ordering her maid to look after her artificial aids to beauty (wig, teeth, glass eye etc.). Coloured etching by P. Roberts after G.M Woodward.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2015,8 +1960,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A dentist demonstrating the adaptability of false teeth to an apprehensive patient by taking out his own. Wood engraving by C. Keene, 1877.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2051,8 +1995,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Three vignettes relating to Georges Fattet the inventor of false teeth. Lithograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2087,8 +2030,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Sallot (?) holding up a tooth and leaning on a grossly oversized set of dentures through which a fleur-de-lis is growing, in the background is a oversized skull wearing a helmet. Coloured wood engraving (?) by Marchandeux after A. Gill, 1867.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2123,8 +2065,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A couple assemble their false body parts: false teeth, a glass eye and wigs. Coloured lithograph by L. Boilly, 1825.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2159,8 +2100,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A man sells a woman an artificial leg at national health service prices. Colour photomechanical reproduction of a lithograph by N. Dorville, c. 1901.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2195,8 +2135,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「N. Dubois de Chémant demonstrating his own and a woman's false teeth to a prospective male patient with disordered teeth. Coloured etching by T. Rowlandson, 1811.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2231,8 +2170,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Leprosy: constructing artificial limb」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2267,8 +2205,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Artificial teeth with.springs. P. Fauchard, 1728.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2303,8 +2240,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A short dentist (standing on a stool) extracting a tooth from an extremely tall lady who in her agony kicks over his work table. Coloured etching by G. Cruikshank, 1821, after A.E.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2339,8 +2275,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Children with orthopedic disorders. Twenty six pen drawings.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2375,8 +2310,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese woodcut: Orthopedic technique to treat prolapsed disk」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2411,8 +2345,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Three men wearing orthopedic apparatus exercising; another is strapped into leg braces. Aquatint by P. Sandby (?), 1783.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2447,8 +2380,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Orthopedic traction, the Archimedes screw and astronomical instruments: seven figures. Etching, 1769.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2483,8 +2415,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A brass corset used to minimise the waist or as an orthopedic device to support the back or correct a spinal deformity. Probably English」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2521,8 +2452,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese materia medica (Ming), .Contents page」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2557,8 +2487,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Lapis lazuli, Charles Alston's lectures on materia medica」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2593,8 +2522,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Bencao Gangmu -- Ming materia medica, Trifoliate orange, etc.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2629,8 +2557,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Bencao Gangmu -- C.16 Chinese materia medica, Snakes」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2665,8 +2592,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Bencao Gangmu -- C.16 Chinese materia medica, Shellfish」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2701,8 +2627,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Bencao Gangmu -- C.16 Chinese materia medica, Precious metals」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2737,8 +2662,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Bencao Gangmu -- C.16 Chinese materia medica, Bezoars, etc.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2773,8 +2697,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A market selling drugs and materia medica. Etching by J. Phillips, 18--.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2809,8 +2732,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese Materia Medica illustration, Ming: Cinnabar」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2845,8 +2767,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese Materia Medica illustration, Ming: Huangqin」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2881,8 +2802,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Wellcome Building, Euston Road, London: working area in the materia medica stores. Photograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2917,8 +2837,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese Materia Medica illustration, Ming: Red cockerel」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2953,8 +2872,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese Materia Medica illustration, Ming: Sichuan honey」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2989,8 +2907,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese Materia medica, C17: Plant drugs,」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3025,8 +2942,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese Materia Medica illustration, Ming: Cassia blossom」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3061,8 +2977,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese Materia medica, C17: Plant drugs, Chrysanthemum」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3097,8 +3012,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese Materia medica, C17: Plant drugs, Hellebore」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3133,8 +3047,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese Materia medica, C17: Plant drugs, Plantago」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3169,8 +3082,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese Materia medica, C17: Birds, White pigeon/dove」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3205,8 +3117,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese Materia medica, C17: Plant drugs, Thistles」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3241,8 +3152,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese Materia medica, C17: Plant drugs, Lichee」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3277,8 +3187,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese Materia medica, C17: Plant drugs, Ginseng」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3313,8 +3222,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Marcos Villodas, Phjha Nana. Materia medica, c. 1730」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3349,8 +3257,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese Materia medica, C17: Plant drugs, First page」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3385,8 +3292,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese Materia medica, C17: Plant drugs, Sophora flavescens」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3421,8 +3327,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese Materia medica, C17: Plant drugs, Blackberry lily」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3457,8 +3362,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese Materia medica, C17: Plant drugs, Cattail polle」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3495,8 +3399,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese Materia medica, C17: Plant drugs, Caulis Dendrobium」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3531,8 +3434,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese Materia medica, C17: Plant drugs, Caulis impatientis」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3569,8 +3471,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese Materia medica, C17: Birds, red-rumped swallow」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3605,8 +3506,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An apothecary sitting in his shop, sorting through materia medica, surrounded by paraphernalia of his profession. Engraving, ca. 1750.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3643,8 +3543,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Institutionum pharmaceuticarum, libri quinque quibus accedunt de materia medica, libri tres. Omnibus succedit officina pharmaceutica, sive antidotarium ab eodem auctore / [Jean de Renou].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3679,8 +3578,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A manual of materia medica, containing a brief account of all the simples directed in the London and Edinburgh dispensatories, with their several preparations and the principal compositions into which they enter / [John Aikin].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3718,8 +3616,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Materia medica from a Chinese apothecary's shop: heads and beaks of birds, hoofs and legs of other animals and bears' feet in lines on the ground. Photograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3756,8 +3653,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Commentarii secundo aucti, in libros sex Pedacii Dioscoridis Anazarbei de medica materia / Adjectis quam plurimis plantarum, et animalium imaginibus quae in priore editione non habentur, eodem authore. His accessit ejusdem apologia adversus Amathum Lusitanum, quin et censura in ejusdem enarrationes.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3792,8 +3688,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Lectures on the materia medica, as delivered by William Cullen, M.D., professor of medicine in the University of Edinburgh / Now published by permission of the author, and with many corrections from the collation of different manuscripts by the editors.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3830,8 +3725,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Commentarii in sex libros Pedacii Dioscoridis Anazarbei de medica materia / jam denuo ab ipso autore recogniti, et locis plus mille aucti. Adjectis plantarum, et animalium iconibus, supra priores editiones longe pluribus, ad vivum delineatis. Accesserunt quoque ad margines Graeci contextus quam plurimi, ex antiquissimis codicibus desumpti, qui Dioscoridis ipsius depravatam lectionem restituunt.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3868,8 +3762,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Petri Andreæ Matthioli Senensis medici, Commentarii in sex libros Pedacii Dioscoridis Anazarbei de medica materia / iam denuo ab ipso autore recogniti et locis plus mille aucti. Adiectis magnis, ac nouis plantarum, ac animalium iconibus, supra priores editiones longè pluribus, ad viuum delineatis. Accesserunt quoque ad margines græci contextus quàm plurimi, ex antiquissimis codicibus desumpti, qui Dioscoridis ipsius deprauatam lectionem restituunt. Cum locupletissimis indicbus.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3906,8 +3799,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「[In hoc volumine continentur Valerii Cordi Simesusij Annotationes in Pedacij Diocoridis Anazarbei de medica materia libros V. Longe aliae quam ante hac sunt evulgatae : Ejusdem Val Cordi historiae stirpium libri IIII posthumi, nunc primum in lucem editi, adjectis etiam stirpium iconibus, & brevissimus annotatiunculis Sylva, qua rerum fossilium in Germanium plurimarum metallorum, Lapidum, & stirpium aliquot rariorum notitiam brevissime persequitur nunquam hactenus visa De artificiosis extractionibus liber. Compositiones medicinales aliquot, non vulgares his accedunt Storcc-Hornii et Nessi In Bernatium Helvetiorum ditione monitum, & nascentium in eis stirpium descriptio Benedict Aretii item Conradi Gesneri De hortus Germaniae, Liber recens ... / Omnia summo studio atque industria ... Conradi Gesneri ... collecta, et praefationibus illustrata].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3919,8 +3811,8 @@
   },
   {
     "id": "wellcome-h8hehhxk",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -3944,12 +3836,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Medicina flagellata: or, the doctor scarify'd. Laying open the vices of the Faculty, the insignificancy of a great part of their materia medica; with certain rules to discern the true physician from the emperick, and the useful medicine from the noxious and trading physick. With an essay on health, or the power of a regimen. To which is added, a discovery of some remarkable errors in the late writings on the plague / by Dr. Mead, Quincey, Bradley, etc. With some useful and necessary rules to be observed in the time of that contagious distemper.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "discovery"
       ]
@@ -3982,8 +3873,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Notes taken by an anonymous student of lectures on Midwifery by Dr. Colin Mackenzie at the General Lying-in Hospital [afterwards Queen Charlotte's Hospital.] [Followed by] Diseases of children, with directions for the management of them. To which is added the symptoms by which you can distinguish their complaints, and the Materia Medica infantum [by] Dr. Osborn and Mr. Clark. The first leaf of text is dated January 29, 1770. Produced in London.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3996,7 +3886,7 @@
   {
     "id": "wellcome-wjyynu2k",
     "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "zone": "botany-natural-history",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1500,
@@ -4020,14 +3910,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Matthiola incana (L.)W.T.Aiton Brassicaceae Distribution: The genus name commemorates Pietro Andrea Mattioli (1500/1–77), physician and botanist, whose name is Latinised to Matthiolus.. Incana means hoary or grey, referring to the colour of the leaves. Mattioli's commentaries on the Materia Medica of Dioscorides were hugely popular. Matthiola incana was first described by Linnaeus as Cheiranthus incanus, being changed to Matthiola by William Aiton, at Kew, in 1812. It is in the cabbage family. Commercial seed packets contain a mixture of single and double forms. The latter are sterile, but selective breeding has increased the proportion of double forms from the seed of single forms to as much as 80%. ‘Ten week stocks’ are popular garden annuals, flowering in the year of sowing, whereas ‘Brompton stocks’ (another variety of M. incana) are biennials, flowering the following year. Gerard (1633), called them Stocke Gillofloure or Leucoium, and notes the white and purple forms, singles and doubles. About their medicinal value he writes ‘not used in Physicke except among certain Empiricks and Quacksalvers, about love and lust matters, which for modestie I omit’. The thought of a member of the cabbage family being an aphrodisiac might encourage the gullible to take more seriously the government’s plea to eat five portions of vegetable/fruit per day. Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "seed"
       ]
     }
   },
@@ -4058,8 +3947,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「I discorsi ... nelli sei libri di Pedacio Dioscoride Anazarbeo della materia medicinale / Hora di nuovo dal suo istesso autore ricorretti, ed ... aumentati.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4094,8 +3982,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Ambrosia altera.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4130,8 +4017,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Pedanii Dioscoridis Anazarbei De medicinali materia libri sex / Ioanne Ruellio Suessionensi interprete.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4166,8 +4052,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The British herbal and family physician to which is added a dispensatory for the use of private families / By Nicholas Culpepper.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4202,8 +4087,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Seplasivm. The compleat English physician: or, the druggist's shop opened. Explicating all the particulars of which medicines at this day are composed and made. Shewing their various names and natures, their several preparations, virtues, uses, and doses, as they are applicable to the whole art of physick, and containing above 600 chymical processes ... In X. books / By William Salmon.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4240,8 +4124,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Physicas Hildegardis : Elementorum, fluminum aliquot Germaniae, metallorum, leguminum, fructuum, & herbarum: arborum, & arbustorum: piscium deni[que], volatilium, & animantium terrae naturas & operationes : IIII. Libris mirabili experientia posteritati tradens. Oribasii medici de simplicibus libri quinque. Theodori physici dieta, docens quibusnam salubriter utendum, uel abstinendum. Esculapii liber vnus, de morborum, infirmitatum, passionum[que] corporis humani caussis, descriptionibus, & cura.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4278,8 +4161,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Culpeper's [!] family physician ... The English physician enlarged / containing 300 medicines, made of American herbs. Being an astrologo-physical discourse of the vulgar herbs of this nation. Likewise, a variety or receipts.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4316,8 +4198,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Peppermint.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4327,8 +4208,8 @@
   },
   {
     "id": "wellcome-k4yfp79c",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "instruments",
+    "zone": "chemistry-spectroscopy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -4352,14 +4233,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Kreuterbůch, von natürlichem Nutz, und gründtlichem Gebrauch der Kreutter, Bäum, Gesteud, unnd Früchten, fürnemlich Teutscher Lande. Deszgleichen der Gethier, edlen Gesteyn, Metal, und anderer Simplicien und Stucken der Artznei. Mit aller deren fleissiger Beschreibung, und leblichen Abconterfeytungen. Distillierns Bereydtschafft, und Bericht, kostbarliche Wasser zubrennen, abziehen, halten, und zugebrauchen / [Eucharius Rösslin].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "iss"
+        "蒸馏"
       ]
     }
   },
@@ -4390,8 +4270,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An apothecary publically preparing the drug theriac, under the supervision of a physician. Woodcut.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4428,7 +4307,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Abraham Francen, Apothecary」（c. 1657），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -4466,7 +4344,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Apothecary's Bottle」（1670s），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -4479,8 +4356,8 @@
   },
   {
     "id": "cma-1941-550",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1470,
@@ -4504,19 +4381,20 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Pharmacy Jar (Albarello)」（c. 1475–80），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "陶瓷"
+      ]
     }
   },
   {
     "id": "cma-1965-553",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1505,
@@ -4540,13 +4418,14 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Pharmacy Jar (Albarello)」（c. 1510），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "陶瓷"
+      ]
     }
   },
   {
@@ -4576,7 +4455,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Pharmacy Bottle」（c. 1500–1510），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -4612,7 +4490,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Pair of Pharmacy Bottles」（c. 1500–1510），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -4625,8 +4502,8 @@
   },
   {
     "id": "cma-1954-258",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1445,
@@ -4650,19 +4527,20 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Pharmacy Jar (Albarello)」（c. 1450），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "陶瓷"
+      ]
     }
   },
   {
     "id": "cma-1943-391",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1425,
@@ -4686,13 +4564,14 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Two-Handled \"Oak Leaf\" Pharmacy Jar with Fleur-de-Lys」（c. 1430–50），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "陶瓷"
+      ]
     }
   },
   {
@@ -4722,7 +4601,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Albarello」（c. 1400–1420），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -4733,8 +4611,8 @@
   },
   {
     "id": "cma-1966-219",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1650,
@@ -4758,13 +4636,14 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Pharmacy Jar (Albarello)」（1650–1675），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "陶瓷"
+      ]
     }
   },
   {
@@ -4794,7 +4673,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Medicine Bottle」（1670s），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -4830,7 +4708,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Albarello with Two Rabbits」（1300s），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -4866,7 +4743,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Mortar」（c. 1550–1560），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -4904,7 +4780,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Feline Mortar」（700–1 BCE），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -4940,7 +4815,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Snuff Mortar (Tesa Ya Ma Kanya)」（late 1800s），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -4976,7 +4850,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Feline Mortar and Pestle」（700–1 BCE），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -5012,7 +4885,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Mortar」（1100s–1200s），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -5048,7 +4920,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Mortar」（1712），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -5061,8 +4932,8 @@
   },
   {
     "id": "cma-1996-298",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 900,
@@ -5086,13 +4957,14 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Albarello Jar with an Aphorism」（900s），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "陶瓷"
+      ]
     }
   },
   {
@@ -5122,7 +4994,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Albarello with Pseudo-Kufic Letters」（1300s），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -5133,8 +5004,8 @@
   },
   {
     "id": "cma-1940-968",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1200,
@@ -5158,13 +5029,14 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Albarello Jar」（1200s），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "陶瓷"
+      ]
     }
   },
   {
@@ -5194,7 +5066,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Medicine Master Buddha and the Twelve Divine Generals」（1200s），呈现生命科学与博物相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -5205,8 +5076,8 @@
   },
   {
     "id": "met-463086",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1400,
@@ -5230,13 +5101,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pharmacy Jar」（Tin-glazed earthenware，1400–1450）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "陶瓷"
+      ]
     }
   },
   {
@@ -5266,7 +5138,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pharmacy bottle」（Maiolica (tin-glazed earthenware)，ca. 1470–1500）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -5279,8 +5150,8 @@
   },
   {
     "id": "met-5597",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1830,
@@ -5304,19 +5175,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pharmacy Jar」（Free-blown green glass，1830–70）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "陶瓷"
+      ]
     }
   },
   {
     "id": "met-187791",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1679,
@@ -5340,19 +5212,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pharmacy jar」（Blue glazed earthenware，dated 1679）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "陶瓷"
+      ]
     }
   },
   {
     "id": "met-471757",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1450,
@@ -5376,19 +5249,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pharmacy Jar」（Tin-glazed earthenware，second half 15th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "陶瓷"
+      ]
     }
   },
   {
     "id": "met-208083",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1722,
@@ -5412,21 +5286,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pharmacy jar」（Faience (tin-glazed earthenware)，1722）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "陶瓷"
       ]
     }
   },
   {
     "id": "met-467958",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1500,
@@ -5450,19 +5323,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pharmacy Jar」（Earthenware, tin-glaze (lusterware)，16th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "陶瓷"
+      ]
     }
   },
   {
     "id": "met-471756",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1440,
@@ -5486,19 +5360,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pharmacy Jar」（Tin-glazed earthenware，1440–1460）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "陶瓷"
+      ]
     }
   },
   {
     "id": "met-199744",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1800,
@@ -5522,21 +5397,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pharmacy jar (albarello)」（Maiolica (tin-glazed earthenware) or lead-glazed slipware，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "陶瓷"
       ]
     }
   },
   {
     "id": "met-204514",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1495,
@@ -5560,21 +5434,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pharmacy jar (albarello)」（Maiolica (tin-glazed earthenware)，ca. 1500–1510）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "陶瓷"
       ]
     }
   },
   {
     "id": "met-188536",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1551,
@@ -5598,14 +5471,13 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pharmacy jar (albarello)」（Maiolica (tin-glazed earthenware)，dated 1551）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "陶瓷"
       ]
     }
   },
@@ -5636,7 +5508,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mortar」（Elephant ivory，900–950）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -5672,7 +5543,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mortar」（Copper alloy, light olive-green to brown patina.，18th or 19th century, after a 15th century model）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -5710,7 +5580,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mortar」（Copper alloy, pale olive color.，19th century, after a 16th century Iberian model）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -5748,7 +5617,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mortar」（Bell metal，15th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -5786,7 +5654,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mortar」（Basalt，before 18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -5822,7 +5689,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mortar」（Limestone，7th–6th millennium BCE）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -5858,7 +5724,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mortar」（Limestone，ca. late 8th millennium BCE）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -5894,7 +5759,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Chlorite mortar」（Chlorite，ca. 1600–700 BCE）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -5930,7 +5794,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mortar」（Bronze，9th–10th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -5968,7 +5831,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Albarello」（Faience (tin-glazed earthenware)，ca. 1545）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
@@ -5981,8 +5843,8 @@
   },
   {
     "id": "met-199745",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1500,
@@ -6006,21 +5868,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Storage Jar (Albarello)」（Maiolica (tin-glazed earthenware)，ca. 1505–10）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "陶瓷"
       ]
     }
   },
   {
     "id": "met-194608",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1495,
@@ -6044,21 +5905,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Storage jar (albarello)」（Maiolica (tin-glazed earthenware)，ca. 1500）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "陶瓷"
       ]
     }
   },
   {
     "id": "met-188540",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1535,
@@ -6082,21 +5942,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pharmacy jar (albarello)」（Maiolica (tin-glazed earthenware)，ca. 1540–50）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "陶瓷"
       ]
     }
   },
   {
     "id": "met-198941",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1543,
@@ -6120,21 +5979,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Storage jar (albarello) for mostarda」（Maiolica (tin-glazed earthenware)，dated 1543）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "陶瓷"
       ]
     }
   },
   {
     "id": "met-194303",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1540,
@@ -6158,13 +6016,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pharmacy jar (albarello)」（Tin-glazed earthenware，ca. 1545）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "陶瓷"
+      ]
     }
   },
   {
@@ -8410,8 +8269,8 @@
   },
   {
     "id": "wellcome-bv2stgv6",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -8435,14 +8294,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Selection of apothecary jars」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "apothecary"
+        "陶瓷"
       ]
     }
   },
@@ -8473,8 +8331,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An apothecary. Oil painting.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -8511,8 +8368,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Titlepage: The countrey-man's apothecary」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -8549,8 +8405,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Caricature: Valentine print, grotesque apothecary.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -8587,8 +8442,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A friar in an apothecary」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -8625,8 +8479,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「'Mathew Manna, a country apothecary'」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -8663,8 +8516,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An apothecary shop in Amsterdam」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -8701,8 +8553,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Apparatus for an apothecary. Wood engraving, 1861.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -8739,8 +8590,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An apothecary in his shop. Wood engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -8777,8 +8627,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Henry Vlll's bill from his apothecary 1546」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -8790,8 +8639,8 @@
   },
   {
     "id": "wellcome-fkusnywq",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -8815,14 +8664,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Apothecary jar」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "apothecary"
+        "陶瓷"
       ]
     }
   },
@@ -8853,8 +8701,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Apothecary's laboratory」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -8891,8 +8738,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Composite image of a physician and an apothecary.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -8929,8 +8775,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Surgical scenes in an apothecary's shop. Oil painting.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "high",
@@ -8969,8 +8814,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An apothecary in his shop, with three customers. Woodcut.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9007,8 +8851,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A fashionably-dressed dandy apothecary. Etching by M. Darly, 1772.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9045,8 +8888,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An aged unpleasant apothecary. Coloured etching by M. Darly, 1774.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9083,8 +8925,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「St Bartholomew's Hospital, London: the apothecary's shop. Photograph, c.1890.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9121,8 +8962,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A surgeon-apothecary pulling out a man's tooth. Oil painting.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9159,8 +8999,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A woman visits an apothecary; death lurks nearby. Etching, 1895.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9172,8 +9011,8 @@
   },
   {
     "id": "wellcome-e2zag2gy",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -9197,14 +9036,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Apothecary jar for emerald fragments」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "apothecary"
+        "陶瓷"
       ]
     }
   },
@@ -9235,8 +9073,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「'Matthew Manna, a country Apothecary'」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9273,8 +9110,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A fashionably dressed apothecary's wife. Coloured etching by M. Darly, 1774.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9311,8 +9147,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An apothecary composed of the attributes of the trade. Line engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9349,8 +9184,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An apothecary making up a prescription in his working room. Chromolithograph, 1901(?).」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9362,8 +9196,8 @@
   },
   {
     "id": "wellcome-hy7c6m2q",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -9387,14 +9221,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Apothecary jar used fro emerald fragments」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "apothecary"
+        "陶瓷"
       ]
     }
   },
@@ -9425,8 +9258,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The dance of death: the apothecary. Coloured aquatint after T. Rowlandson, 1816.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9463,8 +9295,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An apothecary making a concoction in the street outside his workshop. Etching.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9501,8 +9332,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「'The Apothecary' by Henry Stacy Marks.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9539,8 +9369,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Ames, Surgeon, Apothecary and Man-midwife」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9552,8 +9381,8 @@
   },
   {
     "id": "wellcome-nvbfm99a",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -9577,14 +9406,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Death as an apothecary's assistant making up medicines in a jar for the apothecary attending a female patient who sits by the fireside. Watercolour by T. Rowlandson or one of his followers.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "apothecary"
+        "陶瓷"
       ]
     }
   },
@@ -9615,8 +9443,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A surgeon-apothecary bleeding a patient, his servant boy catches the drops. Watercolour.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9653,8 +9480,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Apothecary bottle used for scury-grass water.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9691,8 +9517,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Apothecary bottle used for scurvy-grass water.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9729,8 +9554,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A.J. Tartiss, druggist & apothecary, 268 Putnam Ave., Cor. Nostrand, Brooklyn, N.Y.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9767,8 +9591,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Antony Cass (1776-?1828), surgeon-apothecary at Leeds. Oil painting attributed to William Robinson.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9805,8 +9628,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An alchemist or apothecary in his laboratory. Oil painting attributed to Egbert van Heemskerck.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9843,8 +9665,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A monkey holding a clyster in an apothecary's shop. Engraving after D. Teniers the younger.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9881,8 +9702,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Landesmuseum, Zürich: reconstruction of a seventeenth-century apothecary's shop with carved wooden entrance, in the. Photograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9919,8 +9739,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Apothecary giving medicine to dog, Augsburg school, 18th c.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9957,8 +9776,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A Frenchman receiving an enema from a Hungarian apothecary by order of a Dutch doctor. Etching, 1742.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -9970,8 +9788,8 @@
   },
   {
     "id": "wellcome-fekscrxy",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -9995,14 +9813,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A man with a herbal and a jar of theriac: an apothecary or pharmaceutical scholar. Oil painting.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "陶瓷"
       ]
     }
   },
@@ -10033,8 +9850,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The interior of a seventeenth-century apothecary's shop recreated for the German National Museum in Nürnberg. Photograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -10071,8 +9887,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Matthew Manna, a country apothecary outside his shop. Etching by M. Darly, 1773, after R.St. G. Mansergh.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -10084,8 +9899,8 @@
   },
   {
     "id": "wellcome-ccqcdk89",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -10109,14 +9924,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Apothecary jar for iron oxide with painted label and parchment cover.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "陶瓷"
       ]
     }
   },
@@ -10147,8 +9961,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A Chinese apothecary carrying medicines in a basket. Coloured stipple print by J. Dadley after Pu-Quà, 1799.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -10185,8 +9998,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Romeo giving money to an apothecary for a poison that will enable him to kill himself. Mezzotint, 17--.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -10223,8 +10035,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A young male apothecary serving two young women in his shop. Coloured lithograph by C. Philipon, ca. 1830.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -10261,8 +10072,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An eighteenth-century apothecary's shop with intricately carved wooden showcases; recreated for the Deutsches Museum in Nürnberg. Photograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -10299,8 +10109,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A monkey holding a clyster in an apothecary's shop. Engraving by F. Basan after D. Teniers the younger.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -10337,8 +10146,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「People standing outside an apothecary shop in Rotterdam. Lithograph by J.C. d'Armand Gerkens after L.A. Vintcent.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -10375,8 +10183,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Certifcate: indenture by which E.M. Grace was apprenticed to his father to learn of surgeon and apothecary, Bristol」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -10413,8 +10220,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An anatomy lesson in an apothecary shop; represented by anthropomorphic participants. Engraving after Egbert von Heemskerck, ca. 1730-79.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -10451,8 +10257,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An apothecary with instruments of his profession seated in an arched window. Lithograph by M. Vernaut after G. Metsu.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -10489,8 +10294,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Two drunken soldiers ask an apothecary for some 'eau de vie' - some brandy. Coloured lithograph by J. Rigo.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -10527,8 +10331,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A female apothecary mixing up a prescription for a child. Etching by G. Greux, 187-,  after Q.G. van Brekelenkam.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -10565,8 +10368,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A lady, with her maid, consults an apothecary in his workroom, for a love philtre (?). Coloured lithograph, c.1850.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -10603,8 +10405,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An apothecary tells a drug addict to fill in his own prescription. Colour photomechanical reproduction of a lithograph, c. 1900.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -10641,8 +10442,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An apothecary wearing a gown and skull cap, pouring fluid from a bottle. Chalk drawing by or after H. Stacy Marks.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",

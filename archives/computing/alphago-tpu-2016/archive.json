@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "alphago-tpu-2016",
+  "branch": "computing",
+  "zone": "silicon-supercomputing",
+  "provenanceType": "authoritative",
+  "year": 2016,
+  "yearLabel": "2016",
+  "title": {
+    "zh": "AlphaGo 与 Google TPU v1 张量处理器系统",
+    "en": "AlphaGo & Google TPU v1 Tensor Processing Unit System"
+  },
+  "subtitle": {
+    "zh": "专为矩阵乘加打造的脉动阵列专用芯片，支撑深度学习攻克围棋人类巅峰",
+    "en": "Systolic-Array AI ASIC Silicon Powering AlphaGo's Historic Victory"
+  },
+  "institution": {
+    "name": "Google / DeepMind",
+    "accessionNumber": "AI-TPU-ALPHAGO-2016",
+    "country": "UK / USA"
+  },
+  "license": "CC BY-SA 4.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://deepmind.google/technologies/alphago/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Tensor_Processing_Unit_v1.jpg/800px-Tensor_Processing_Unit_v1.jpg"
+  },
+  "specs": [
+    {
+      "label": "专用芯片",
+      "value": "Google TPU v1（28nm 工艺，256×256 脉动阵列 MXU，92 TOPS INT8 推理吞吐）"
+    },
+    {
+      "label": "系统架构",
+      "value": "策略网络 + 价值网络 + 蒙特卡洛树搜索（MCTS）分布式推理集群"
+    },
+    {
+      "label": "里程碑事件",
+      "value": "2016 年 3 月首尔 4:1 击败世界冠军李世石，「第 37 手」震惊全球"
+    }
+  ],
+  "summary": {
+    "zh": "2016 年 3 月，DeepMind 的 AlphaGo 在首尔以 4:1 击败围棋世界冠军李世石。其背后除了蒙特卡洛树搜索与深度神经网络，更首次秘密启用了 Google 历时 15 个月秘密研制的专用 AI 芯片 TPU v1，开启了全球算力向「专用张量加速 ASIC」演进的新赛道。",
+    "en": "In March 2016, DeepMind's AlphaGo defeated Go champion Lee Sedol 4–1 in Seoul, secretly powered by Google's first-generation Tensor Processing Unit (TPU v1)—ushering in the era of domain-specific AI accelerator silicon."
+  },
+  "lineage": {
+    "follows": [
+      "alexnet-imagenet-2012",
+      "nvidia-cuda-2006"
+    ],
+    "precedes": [
+      "transformer-attention-2017",
+      "nvidia-h100-cluster-2022"
+    ]
+  },
+  "tags": [
+    "AlphaGo",
+    "TPU",
+    "ASIC",
+    "DeepMind",
+    "Reinforcement Learning"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

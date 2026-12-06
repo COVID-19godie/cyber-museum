@@ -562,6 +562,86 @@ export function ExhibitStage({
         </section>
       )}
 
+      {exhibit.parts && exhibit.parts.length > 0 && (
+        <section className="parts-section">
+          <div
+            className="mono"
+            style={{
+              fontSize: 11,
+              color: branchMeta?.accent ?? 'var(--accent)',
+              marginBottom: 8,
+              fontWeight: 700,
+              letterSpacing: '0.06em',
+            }}
+          >
+            ATTACHED COMPONENTS &amp; ACCESSORIES · 附带组件与原装配件 ({exhibit.parts.length})
+          </div>
+          <p style={{ margin: '0 0 16px', fontSize: 13, color: 'var(--ink-muted)' }}>
+            以下 {exhibit.parts.length} 件同馆藏号序列或隶属该整机的分号部件、电源、外盒与附件已自动归并至此，避免在展区列表重复刷屏。
+          </p>
+          <div className="parts-grid">
+            {exhibit.parts.map((part) => {
+              const pThumb = getArchiveImageSrc(
+                part.image,
+                part.title.zh || part.title.en,
+                part.accessionNumber ?? part.yearLabel ?? exhibit.institution.name,
+                branchMeta?.accent
+              );
+              return (
+                <div key={part.id} className="part-card">
+                  <img
+                    className="part-thumb"
+                    src={pThumb}
+                    alt={part.title.zh || part.title.en}
+                    loading="lazy"
+                    referrerPolicy="no-referrer"
+                    onError={(e) =>
+                      handleArchiveImageError(
+                        e,
+                        part.title.zh || part.title.en,
+                        part.accessionNumber ?? part.yearLabel ?? exhibit.institution.name,
+                        branchMeta?.accent
+                      )
+                    }
+                  />
+                  <div style={{ flex: 1, minWidth: 0 }}>
+                    <div className="mono" style={{ fontSize: 11, color: branchMeta?.accent ?? 'var(--accent)' }}>
+                      {part.accessionNumber || part.yearLabel || 'PART'}
+                    </div>
+                    <div style={{ fontWeight: 600, fontSize: 13.5, marginTop: 2 }}>
+                      {part.title.zh || part.title.en}
+                    </div>
+                    {part.title.en && part.title.zh !== part.title.en && (
+                      <div style={{ fontSize: 12, color: 'var(--ink-muted)', marginTop: 2 }}>
+                        {part.title.en}
+                      </div>
+                    )}
+                    {part.officialPage && (
+                      <a
+                        href={part.officialPage}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="mono"
+                        style={{
+                          display: 'inline-flex',
+                          alignItems: 'center',
+                          gap: 4,
+                          fontSize: 11,
+                          color: 'var(--accent)',
+                          marginTop: 6,
+                        }}
+                      >
+                        原馆部件档案 <ExternalLink size={11} />
+                      </a>
+                    )}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      )}
+
       <section className="lineage-strip">
         <div
           className="mono"

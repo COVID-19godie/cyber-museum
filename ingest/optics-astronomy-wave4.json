@@ -161,8 +161,8 @@
   },
   {
     "id": "smg-co53040",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1701,
@@ -194,7 +194,6 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -441,8 +440,8 @@
   },
   {
     "id": "smg-co2254",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1749,
@@ -474,15 +473,14 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co8338781",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -514,7 +512,6 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -841,8 +838,8 @@
   },
   {
     "id": "smg-co4387",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -874,7 +871,6 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -1321,8 +1317,8 @@
   },
   {
     "id": "wellcome-q3cug3me",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1354,8 +1350,7 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
-        "望远镜"
+        "galileo"
       ]
     }
   },
@@ -1881,8 +1876,8 @@
   },
   {
     "id": "wellcome-jmqww97w",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1609,
@@ -1914,8 +1909,7 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
-        "望远镜"
+        "galileo"
       ]
     }
   },
@@ -2081,8 +2075,8 @@
   },
   {
     "id": "wellcome-q35b53fu",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1809,
@@ -2111,11 +2105,10 @@
       "光学"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "telescope",
-        "望远镜"
+        "magic lantern"
       ]
     }
   },
@@ -2633,7 +2626,7 @@
   {
     "id": "wellcome-auauumg2",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2662,8 +2655,8 @@
       "光学"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sextant"
       ]
@@ -2672,7 +2665,7 @@
   {
     "id": "wellcome-qcmt5262",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2701,10 +2694,10 @@
       "光学"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "sextant"
       ]
     }
   },
@@ -2748,7 +2741,7 @@
   {
     "id": "wellcome-x9f7fnba",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2777,8 +2770,8 @@
       "光学"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sextant",
         "compass"

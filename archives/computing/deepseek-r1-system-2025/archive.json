@@ -1,0 +1,64 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "deepseek-r1-system-2025",
+  "branch": "computing",
+  "zone": "internet-protocols-ai",
+  "provenanceType": "authoritative",
+  "year": 2025,
+  "yearLabel": "2025",
+  "title": {
+    "zh": "DeepSeek-R1 开源推理系统与 MoE 工程突破",
+    "en": "DeepSeek-R1 Open-Weight Reasoning System & MoE Engineering"
+  },
+  "subtitle": {
+    "zh": "MIT 协议完全开源的 671B 混合专家推理模型，以系统级通信与精度优化重构大模型经济学",
+    "en": "MIT-Licensed 671B Mixture-of-Experts Reasoning Model Redefining AI Systems Economics"
+  },
+  "institution": {
+    "name": "DeepSeek (深度求索)",
+    "accessionNumber": "OSS-DEEPSEEK-R1-2025",
+    "country": "China"
+  },
+  "license": "MIT License (Weights & Code) / arXiv:2501.12948",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://api-docs.deepseek.com/news/news250120"
+  },
+  "specs": [
+    {
+      "label": "架构规模",
+      "value": "671B 总参数混合专家（MoE），每 Token 仅激活 37B 参数；MLA 多头潜在注意力大幅压缩 KV Cache"
+    },
+    {
+      "label": "工程创新",
+      "value": "FP8 混合精度训练、DualPipe 双向流水线并行、PTX 底层通信调优与 GRPO 纯强化学习"
+    },
+    {
+      "label": "开源意义",
+      "value": "以 MIT 协议开源完整权重与蒸馏小模型，让前沿推理能力脱离闭源云端垄断"
+    }
+  ],
+  "summary": {
+    "zh": "2025 年 1 月，深度求索（DeepSeek）以 MIT 协议开源 DeepSeek-R1。在计算系统层面上，团队通过 MLA 低秩键值压缩、FP8 原生训练、DualPipe 计算通信重叠以及纯强化学习（GRPO）测试时计算扩展，证明了精巧的系统工程与开源协作能够以极低算力成本追平顶尖闭源推理系统。",
+    "en": "Released in January 2025 under the MIT license, DeepSeek-R1 paired 671B/37B-active MoE, Multi-Head Latent Attention (MLA), FP8 training, and DualPipe scheduling with pure RL (GRPO)—proving open-weight engineering can rival frontier proprietary reasoning systems."
+  },
+  "lineage": {
+    "follows": [
+      "transformer-attention-2017",
+      "chatgpt-gpt-2022",
+      "nvidia-h100-cluster-2022"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "DeepSeek-R1",
+    "MoE",
+    "Open Source",
+    "Test-Time Compute",
+    "FP8",
+    "arXiv"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

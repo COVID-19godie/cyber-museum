@@ -26,8 +26,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Mouse receiving anaesthetic」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -62,8 +61,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Mouse receiving anaesthetic」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -98,8 +96,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Canine dentistry, anaesthetic」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -134,8 +131,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Dog castration, injecting anaesthetic」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -170,8 +166,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Canine dentistry, preparing anaesthetic」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -206,8 +201,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Dog castration, inflating anaesthetic cuff」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -242,8 +236,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Administration of inhalational anaesthetic, circa 1911」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -278,8 +271,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Anaesthetic: Neonatal, 1955」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -314,8 +306,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Equipment for the application of a local ether anaesthetic.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -350,8 +341,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Anaesthetic: poscard of a diorama」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -386,8 +376,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「C. Langton Hewer's Anaesthetic Case.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -422,8 +411,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Anaesthetic Apparatus. Manufacturer's catalogue, p. 325.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -458,8 +446,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Early history of the anaesthetic discovery; or painless surgical operations. With letters to and from Sir James Y. Simpson, Dr. Benjamin W. Richardson and Dr. Henry Bennet. Boston versus Hartford / [Robert Hanham Collyer].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -473,7 +460,7 @@
   {
     "id": "wellcome-w4d2zdpf",
     "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "zone": "neuroscience-imaging",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1903,
@@ -497,14 +484,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Erythroxylum coca Lam. Erythroxylaceae Coca. Distribution: Peru . Cocaine is extracted from the leaf. It is no longer in the UK Pharmacopoeia (used to be used as a euphoriant in ‘Brompton Mixture’ for terminally ill patients). Cocaine, widely used as a local anaesthetic until 1903, inhibits re-uptake of dopamine and serotonin at brain synapses so these mood elevating chemicals build up and cause a ‘high’. Its use was often fatal. Coca leaf chewing was described by Nicolas Monardes (1569」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "brain"
       ]
     }
   },
@@ -535,8 +521,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Anaesthetics: Morton's Ether Inhaler」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -571,8 +556,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Anaesthetics: J.T. Clover」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -607,8 +591,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Anaesthetics ancient and modern, a historica」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -643,8 +626,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The administration of chloroform and of other anaesthetics.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -679,8 +661,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Dr. D. Buxton's apparatus for giving nitrous oxide, from his, Anaesthetics.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -715,8 +696,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「On chloroform and other anaesthetics : their action and administration / by John Snow ; edited, with a memoir of the Author, by Benjamin W. Richardson.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -751,8 +731,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Illustration shows the excision of a cancerous growth from a woman's breast, an operation which Hanaoka Seishu first carried out in 1804 using general anasthetic」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -787,8 +766,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Illustration shows the excision of a cancerous growth or tumour from a woman's breast, an operation which Hanaoka Seishu first carried out in 1804 using general anasthetic」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -823,8 +801,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Walton-Minnitt Gas Air Apparatus, circa 1937」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -861,8 +838,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Snow's Chloroform Inhaler」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -897,8 +873,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Laughing gas, a new comic song」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -933,8 +908,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Nooth's Apparatus.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -969,8 +943,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Hordeum vulgare (Barley)」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1005,8 +978,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Hordeum vulgare (Barley)」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1041,8 +1013,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Hordeum vulgare (Barley)」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1077,8 +1048,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An operation at St. Bartholomew's Hospital 1910」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1113,8 +1083,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Patient being given chloroform (T) Chloroform bottle (B)」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1149,8 +1118,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Mandragora officinarum (Mandrake)」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1185,8 +1153,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Mandragora officinarum (Mandrake)」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1221,8 +1188,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Mandragora officinarum (Mandrake)」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1257,8 +1223,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Mandragora officinarum (Mandrake)」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1293,8 +1258,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Vials of drug solution」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1329,8 +1293,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「J. M. Charcot, Lecons du mardi, Paris: 1887」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1365,8 +1328,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Diseased skin on the face of a patient suffering from elephantiasis graecorum or true leprosy, with the knee and thigh of another sufferer, shown below. Chromolithograph by E. Burgess, 1850/1880?.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1401,8 +1363,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Cockatiel with infected leg, anaesthetising bird」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1437,8 +1398,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Cockatiel with infected leg, anaesthetising bird」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1473,8 +1433,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「History of surgical anaesthesia, Morton, Diorama」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1512,8 +1471,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「John Snow's inhaler.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1548,8 +1506,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Rabbit health check,anaesthetising animal」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1584,8 +1541,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Walton-Minnitt Gas Air Apparatus circa 1937」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1622,8 +1578,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Photograph: 'E.S.O.' Chloroform apparatus.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1658,8 +1613,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Veterinary practice operating theatre」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1694,8 +1648,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Veterinary operating theatre」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1730,8 +1683,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Veterinary operating theatre」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1766,8 +1718,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Leprosy: prevention of injury」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1802,8 +1753,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The first use of ether in dental surgery, 1846. Ernest Board.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1838,8 +1788,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Leprosy: prevention of injury」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1874,8 +1823,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Leprosy: prevention of injury」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1910,8 +1858,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Leprosy: prevention of injury」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1946,8 +1893,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Leprosy: prevention of injury」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -1982,8 +1928,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Leprosy: physical and social management」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2018,8 +1963,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Women gathering leaves of the coca plant (Erythroxylum coca) in Bolivia. Wood engraving, c. 1867.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2054,8 +1998,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Mid-borderline leprosy」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2090,8 +2033,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Leprosy: complications」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2126,8 +2068,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Leprosy: prevention of injury」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2162,8 +2103,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Leprosy: health education」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2198,8 +2138,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Leprosy: footdrop」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2234,8 +2173,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Leprosy: complications」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2270,8 +2208,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Leprosy: clinical examination」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2306,8 +2243,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Leprosy: scalded feet」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2342,8 +2278,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Leprosy: physical aids/appliances」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2380,8 +2315,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Leprosy: protective footware」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2416,8 +2350,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The first use of ether in dental surgery, 1846. Oil painting by Ernest Board.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2454,8 +2387,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Leprosy: daily foot care」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2492,8 +2424,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Leprosy: microcellular rubber for protective footware」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2528,8 +2459,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A surgical operation. Oil painting attributed to Egbert van Heemskerck III.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2567,8 +2497,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A dog on a laboratory bench sits up and begs the prospective vivisector for mercy. Engraving by C.J. Tomkins, 1883, after a painting by J. McClure Hamilton.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2605,8 +2534,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Crusiate repair procedure on Rotweiler 2.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2643,8 +2571,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The left forearm of Sir George Turner (?), showing symptoms of leprosy. Colour photograph, 19--.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2679,8 +2606,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Leprosy: impairment records」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2718,8 +2644,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chinese woodcut, Famous medical figures: Portrait of Hua Tuo」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2756,8 +2681,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Pravaz syringe」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2794,8 +2718,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Pravaz syringe」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2832,8 +2755,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Ivory enema syringe」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2870,8 +2792,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Pewter enema syringe」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2908,8 +2829,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Ebony enema syringe」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2946,8 +2866,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Ebony enema syringe」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2984,8 +2903,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Pewter enema syringe」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3022,8 +2940,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Ivory enema syringe」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3060,8 +2977,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Ivory enema syringe」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3098,8 +3014,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Pewter enema syringe」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3136,8 +3051,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The \"simplex\" clyster syringe.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3174,8 +3088,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Rabbit health check, syringe feeding」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3212,8 +3125,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Rabbit health check, syringe feeding」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3250,8 +3162,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Lachrymal syringe of Domenique Anel」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3288,8 +3199,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Lachrymal syringe of Domenique Anel」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3326,8 +3236,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Enema syringe, London, England, 1866-1927」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3364,8 +3273,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Enema syringe, London, England, 1866-1927」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3402,8 +3310,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Enema syringe, London, England, 1866-1927」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3440,8 +3347,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Anel syringe from 17th century.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3478,8 +3384,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Syringe」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3516,8 +3421,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Alexander Wood's Hypodermic syringe, 19th century」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3554,8 +3458,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Brass, ivory, ebony and pewter enema syringe」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3592,8 +3495,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Brass, ivory, ebony and pewter enema syringe」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3630,8 +3532,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Brass, ivory, ebony and pewter enema syringe」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3668,8 +3569,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Brass, ivory, ebony and pewter enema syringe」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3706,8 +3606,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Brass, ivory, ebony and pewter enema syringe」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3744,8 +3643,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Brass, ivory, ebony and pewter enema syringe」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3782,8 +3680,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Pewter vaginal syringe in case, 19th century.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3820,8 +3717,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Small pewter syringe with pistol handle, ivory inlay.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3858,8 +3754,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Metal syringe, with metal urethral tube and bone rectal tube」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3896,8 +3791,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A man carrying a giant syringe. Pen drawing, ca. 1810.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3934,8 +3828,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Urethral syringe, silver and silver gilt. In stamped, leather case, not original.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3972,8 +3865,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Hypodermic Syringe and injector, emergency case」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4010,8 +3902,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A monkey squirting water through a large syringe at two other monkeys. Lithograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4048,8 +3939,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Hypodermic Syringe in a silver-plated container」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4086,8 +3976,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Three women, one of them wielding a syringe approach three apprehensive men. Pen drawing.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4124,8 +4013,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Syringe, silver plate, with graduations on handle. French.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4162,8 +4050,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Duplex Syringe.Fig. 177, page 442, 'Dental Electricity' by Levitt E Custer, 1901.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4200,8 +4087,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「S S White Electric Warm Air Syringe. Fig 142, page 327 'Dental Electricity' by Levitt E Custer, 1901.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4238,8 +4124,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Examples of hydrostatics: Aldersea's engine for raising water, London Bridge water works, a syringe, Tantalus's cup, and a cross-section of a wave. Engraving by W. Lowry.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4276,8 +4161,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A long queue (line) of angry patients agitating outside the house of a doctor (surgeon-apothecary); he squirts a syringe at them from an upstairs room. Watercolour, ca. 1800.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4315,8 +4199,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A gentleman compares the size of his syringe with a physician's clyster; he says that his is for the other side of the body. Process print after J-A. Faivre, 1902.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4353,8 +4236,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A doctor holding death at bay from his patient: illustrated by him squirting a syringe at a skeletal figure entering via the window. Line engraving by N. Goodnight, 1787, after S. Collings.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4391,8 +4273,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A diseased woman turning into a mermaid, a physician riding a cow and an apothecary wielding a syringe form a grotesque procession that scares children; referring to the distrust of the French public in the face of vaccination. Coloured etching.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4430,8 +4311,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Syringes」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4468,8 +4348,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A diseased woman turning into a mermaid, a physician with a lancet riding on a cow and an apothecary wielding a syringe form a grotesque procession, scaring children as they go; referring to the distrust of the French public in the face of vaccination. Coloured etching.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4507,8 +4386,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A diseased woman turning into a mermaid, a physician with a lancet riding on a cow and an apothecary wielding a syringe form a grotesque procession, scaring children as they go; referring to the distrust of the French public in the face of vaccination. Coloured etching.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4546,8 +4424,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Syringes」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4584,8 +4461,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Hypodermic and Tumour Syringes.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4622,8 +4498,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Patent for dental syringes, 1897.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4660,8 +4535,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Syringes: Hypodermic, made by Down Bros.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4698,8 +4572,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Hypodermic Syringes. Manufacturer's catalogue, p. 322.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4736,8 +4609,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Hypodermic Syringes. Manufacturer's catalogue, p. 320.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4774,8 +4646,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Hypodermic Syringes. Manufacturer's catalogue, p. 321.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4812,8 +4683,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Hypodermic Syringes. Manufacturer's catalogue, p. 319.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4850,8 +4720,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A parade of health professionals bearing vaccination syringes, drugs and banners, lined on each side by their victims' graves and topped by the grim reaper, presenting a satirical view of the medical profession. Reproduction of an engraving by Walter Harrison Cady, 1910/1930.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4888,8 +4757,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Rosmarinus officinalis L. Lamiaceae Rosemary. Woody perennial. Distribution: Mediterranean. Quincy (1718) commended the flowers for epilepsy, apoplexy, palsies, uterine obstruction, jaundice, gout, and syringed into the ear with warm water for dislodging wax. It is licensed for use in Traditional Herbal Medicines in the UK (UK Medicines and Healthcare Products Regulatory Agency (MHRA)). Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4926,8 +4794,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Pocket case with small mortar and pestle.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4962,8 +4829,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Medical equipment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4998,8 +4864,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Holī festival. Watercolour by a Lucknow painter, 18--.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5036,8 +4901,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An army of demons armed with clysters, one of which is a huge cannon, attack a man tied to a tree; suggesting the awful experience of having an enema. Pen drawing.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5072,8 +4936,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A French physician. Engraving by M. Darly, 1771.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5108,8 +4971,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A physician with a garland of bottles, pill boxes and a clyster-pipe. Coloured etching after T. Rowlandson.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5144,8 +5006,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Medical equipment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5180,8 +5041,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Rivalry between newspapers; caricatured by two men squirting printing ink at one another from either end of a table. Lithograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5191,8 +5051,8 @@
   },
   {
     "id": "wellcome-jqhpetzu",
-    "branch": "bioscience",
-    "zone": "surgical-pharmacology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -5216,13 +5076,14 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A doctor with a garland of pill boxes, bottles and a clyster pipe; a publican with pipes, different bottles and a punch bowl. Etching after T. Rowlandson.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "陶瓷"
+      ]
     }
   },
   {
@@ -5252,8 +5113,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A French physician on his rounds with his entourage. Etching by J. Caldwell, 1771, after M. Brandoin.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5288,8 +5148,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The medical and surgical reporter.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5327,8 +5186,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Mouth and ear surgical procedures」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5366,8 +5224,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Attendence certificate of anatomical surgical lectures」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5405,8 +5262,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Sudan: a surgical operation. Photograph, 19--.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5444,8 +5300,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Edinburgh medical and surgical journal.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5483,8 +5338,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Aseptic surgical case, early 20th century.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5522,8 +5376,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Sir Rickman Goodle performing a surgical operation」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5561,8 +5414,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Baker Brown, On surgical diseases of women」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5600,8 +5452,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Plate IV. The surgical dissection of the thorax.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5639,8 +5490,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Plate XLIX. Various surgical treatments on the eye.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5678,8 +5528,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Surgical Equipment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5717,8 +5566,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Medical and surgical report of the Boston City Hospital.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5756,8 +5604,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The surgical, mechanical, and medical treatment of the teeth」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5795,8 +5642,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Indian method of surgical restoration of the nose. 1764.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5834,8 +5680,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Surgery: surgical instruments for the surgical removals of stones from the urinary tract (lithotomy). Engraving with etching by B.L. Prevost after L.-J. Goussier.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5873,8 +5718,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Plate XV. The surgical dissection of the elbow and forearm.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5912,8 +5756,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Mrs Prince, after surgical removal of a breast. Watercolour, 1841.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5951,8 +5794,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A gloved hand making surgical stitches. Coloured pencil drawing, 19--.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -5989,8 +5831,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Clinical lectures and reports by the medical and surgical staff.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6028,8 +5869,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Plate IX. Surgical dissection」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6067,8 +5907,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Eye diseases and surgical instruments. Line engraving by F. Sesone, 1749.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6106,8 +5945,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A surgical operation: total knee replacement. Drawing by Virginia Powell, 1996.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6145,8 +5983,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A surgical operation: total knee replacement. Drawing by Virginia Powell, 1997.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6184,8 +6021,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The anatomy and surgical treatment of hernia / by Henry O. Marcy.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6223,8 +6059,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A surgical operation: left scapular osteotomy. Drawing by Virginia Powell, 1997.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6262,8 +6097,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An operating theatre: surgical staff performing an operation. Photograph, ca. 1970.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6301,8 +6135,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The surgery, surgical pathology and surgical anatomy of the female pelvic organs : in a series of coloured plates taken from nature with commentaries, notes and cases / by Henry Savage.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6340,8 +6173,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Three pairs of surgical forceps, used to remove foreign bodies. Woodcut, 1560/1600.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "high",
@@ -6380,8 +6212,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Northumberland War Hospital, Surgical Division.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6419,8 +6250,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Surgical chair. Engraving with etching.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6458,8 +6288,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Surgical bandages. Engraving with etching.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",

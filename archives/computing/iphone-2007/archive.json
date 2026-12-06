@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "iphone-2007",
+  "branch": "computing",
+  "zone": "personal-computing-retro",
+  "provenanceType": "authoritative",
+  "year": 2007,
+  "yearLabel": "2007",
+  "title": {
+    "zh": "Apple iPhone（初代）与 iOS 多点触控平台",
+    "en": "Apple iPhone (1st Generation) & Multi-Touch Mobile OS"
+  },
+  "subtitle": {
+    "zh": "「宽屏 iPod + 革命性手机 + 突破性互联网通信器」——把个人电脑装进口袋",
+    "en": "\"An iPod, a Phone, and an Internet Communicator\" — Putting a Unix Computer in Every Pocket"
+  },
+  "institution": {
+    "name": "Apple Inc. / Computer History Museum",
+    "accessionNumber": "MOBILE-IPHONE-2007",
+    "country": "USA"
+  },
+  "license": "CC BY-SA 4.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://www.computerhistory.org/revolution/mobile-computing/18/315",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/IPhone_1st_Gen.svg/600px-IPhone_1st_Gen.svg.png"
+  },
+  "specs": [
+    {
+      "label": "人机交互",
+      "value": "3.5 英寸电容式多点触控屏（Multi-Touch），取消物理键盘与手写笔，引入惯性滚动与双指缩放"
+    },
+    {
+      "label": "操作系统",
+      "value": "iPhone OS 1.0（继承自 macOS / NeXTSTEP 的 Darwin Unix 内核）"
+    },
+    {
+      "label": "历史意义",
+      "value": "开启移动互联网与 App Store 生态，让数十亿人首次全天候接入互联网"
+    }
+  ],
+  "summary": {
+    "zh": "2007 年 1 月，史蒂夫·乔布斯发布初代 iPhone，将电容多点触控、完整桌面级 Safari 浏览器与源自 NeXTSTEP/macOS 的 Unix 内核塞进一块玻璃与铝合金机身中，彻底终结了物理键盘手机时代并引爆移动互联网革命。",
+    "en": "Unveiled by Steve Jobs in January 2007, the original iPhone fused capacitive multi-touch, a desktop-class web browser, and a Darwin/NeXTSTEP Unix core into a pocketable slab—igniting the mobile internet era."
+  },
+  "lineage": {
+    "follows": [
+      "next-cube-1988",
+      "macintosh-128k-1984"
+    ],
+    "precedes": [
+      "apple-vision-pro-2024"
+    ]
+  },
+  "tags": [
+    "iPhone",
+    "Multi-Touch",
+    "Mobile Computing",
+    "Apple",
+    "iOS"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

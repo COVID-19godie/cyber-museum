@@ -1382,7 +1382,7 @@
   {
     "id": "smg-co412536",
     "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "zone": "personal-computing-retro",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1978,
@@ -1409,10 +1409,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "radio"
+        "personal computer"
       ]
     }
   },
@@ -2148,8 +2148,8 @@
   },
   {
     "id": "smg-co62349",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "aerospace",
+    "zone": "rocketry-apollo",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1949,
@@ -2176,8 +2176,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "火箭"
       ]
@@ -3469,8 +3469,8 @@
   },
   {
     "id": "smg-co8404660",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "instruments",
+    "zone": "electromagnetism-nuclear",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1839,
@@ -3497,17 +3497,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "magnet"
+        "electromagnet"
       ]
     }
   },
   {
     "id": "smg-co8357583",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -3534,10 +3534,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "magnet"
+        "marconi"
       ]
     }
   },
@@ -4409,8 +4409,8 @@
   },
   {
     "id": "smg-co55538",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1650,
@@ -4437,8 +4437,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sundial",
         "compass"
@@ -4589,8 +4589,8 @@
   },
   {
     "id": "smg-co1148",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1751,
@@ -4617,10 +4617,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "magnet"
+        "sundial"
       ]
     }
   },
@@ -4836,8 +4836,8 @@
   },
   {
     "id": "smg-co537200",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "robotics-automation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1870,
@@ -4864,8 +4864,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "jacquard"
       ]
@@ -5503,8 +5503,8 @@
   },
   {
     "id": "smg-co417245",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1945,
@@ -5531,10 +5531,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "penicillin"
+        "疫苗"
       ]
     }
   },
@@ -5575,8 +5575,8 @@
   },
   {
     "id": "smg-co44888",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1867,
@@ -5603,10 +5603,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "loom"
+        "jacquard loom"
       ]
     }
   },
@@ -5717,8 +5717,8 @@
   },
   {
     "id": "smg-co8404795",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "robotics-automation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1895,
@@ -5745,10 +5745,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "loom"
+        "jacquard"
       ]
     }
   },
@@ -6178,8 +6178,8 @@
   },
   {
     "id": "smg-co44902",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "robotics-automation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1870,
@@ -6206,10 +6206,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "loom"
+        "jacquard"
       ]
     }
   },
@@ -6392,8 +6392,8 @@
   },
   {
     "id": "smg-co503962",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "robotics-automation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1890,
@@ -6420,8 +6420,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "jacquard"
       ]
@@ -7129,8 +7129,8 @@
   },
   {
     "id": "smg-co8405056",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "robotics-automation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1905,
@@ -7157,10 +7157,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "loom"
+        "jacquard"
       ]
     }
   },
@@ -7378,8 +7378,8 @@
   },
   {
     "id": "smg-co8646834",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "robotics-automation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1985,
@@ -7406,10 +7406,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "altair"
+        "jacquard"
       ]
     }
   },
@@ -7451,7 +7451,7 @@
   {
     "id": "smg-co62406",
     "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "zone": "ciphers-turing",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1943,
@@ -7478,8 +7478,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "eniac"
       ]
@@ -7487,8 +7487,8 @@
   },
   {
     "id": "smg-co8069443",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "robotics-automation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1870,
@@ -7515,10 +7515,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "loom"
+        "jacquard"
       ]
     }
   },
@@ -7842,7 +7842,7 @@
   {
     "id": "smg-co62408",
     "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "zone": "ciphers-turing",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1943,
@@ -7869,8 +7869,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "eniac"
       ]
@@ -7879,7 +7879,7 @@
   {
     "id": "smg-co62407",
     "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "zone": "ciphers-turing",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1943,
@@ -7906,8 +7906,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "eniac"
       ]
@@ -11256,8 +11256,8 @@
   },
   {
     "id": "smg-co8408141",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "robotics-automation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1925,
@@ -11284,8 +11284,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "jacquard"
       ]
@@ -11579,8 +11579,8 @@
   },
   {
     "id": "smg-co224346",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1938,
@@ -11607,10 +11607,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 6,
       "matched": [
-        "ai"
+        "railways",
+        "british railways"
       ]
     }
   },
@@ -12038,8 +12039,8 @@
   },
   {
     "id": "smg-co9021818",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 2020,
@@ -12066,9 +12067,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
@@ -12215,8 +12218,8 @@
   },
   {
     "id": "smg-co8406822",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -12243,8 +12246,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "kodak"
       ]
@@ -12322,8 +12325,8 @@
   },
   {
     "id": "smg-co9021817",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 2020,
@@ -12350,9 +12353,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
@@ -12745,7 +12750,7 @@
   {
     "id": "smg-co8669729",
     "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "zone": "personal-computing-retro",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -12772,15 +12777,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "personal computer"
+      ]
     }
   },
   {
     "id": "smg-co8669717",
     "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "zone": "personal-computing-retro",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -12807,15 +12814,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "personal computer"
+      ]
     }
   },
   {
     "id": "smg-co8669722",
     "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "zone": "personal-computing-retro",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -12842,15 +12851,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "personal computer"
+      ]
     }
   },
   {
     "id": "smg-co413470",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1975,
@@ -12877,9 +12888,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "typewriter"
+      ]
     }
   },
   {
@@ -14280,8 +14293,8 @@
   },
   {
     "id": "smg-co8420085",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1958,
@@ -14308,10 +14321,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "transistor"
+        "radio receiver"
       ]
     }
   },
@@ -14983,8 +14996,8 @@
   },
   {
     "id": "smg-co34265",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1959,
@@ -15011,17 +15024,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "transistor"
+        "radio receiver"
       ]
     }
   },
   {
     "id": "smg-co34412",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1955,
@@ -15048,10 +15061,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "transistor"
+        "radio receiver"
       ]
     }
   },
@@ -15834,8 +15847,8 @@
   },
   {
     "id": "smg-co34266",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1961,
@@ -15862,10 +15875,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "transistor"
+        "radio receiver"
       ]
     }
   },
@@ -15908,8 +15921,8 @@
   },
   {
     "id": "smg-co34267",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -15936,10 +15949,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "transistor"
+        "radio receiver"
       ]
     }
   },
@@ -16056,8 +16069,8 @@
   },
   {
     "id": "smg-co34263",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -16084,10 +16097,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "transistor"
+        "radio receiver"
       ]
     }
   },
@@ -18372,7 +18385,7 @@
   {
     "id": "smg-co8654545",
     "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "zone": "personal-computing-retro",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1986,
@@ -18399,9 +18412,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "video game"
+      ]
     }
   },
   {
@@ -19082,8 +19097,8 @@
   },
   {
     "id": "smg-co416792",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1996,
@@ -19110,10 +19125,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -19438,8 +19453,8 @@
   },
   {
     "id": "smg-co19712",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "instruments",
+    "zone": "electromagnetism-nuclear",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1903,
@@ -19466,9 +19481,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "transformer"
+      ]
     }
   },
   {
@@ -19580,8 +19597,8 @@
   },
   {
     "id": "smg-co21180",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1889,
@@ -19608,8 +19625,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "alloy"
       ]
@@ -20078,8 +20095,8 @@
   },
   {
     "id": "smg-co62565",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "aerospace",
+    "zone": "rocketry-apollo",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1984,
@@ -20106,9 +20123,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "火箭"
+      ]
     }
   },
   {

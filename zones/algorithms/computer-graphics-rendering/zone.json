@@ -1,0 +1,13 @@
+{
+  "id": "computer-graphics-rendering",
+  "branch": "algorithms",
+  "order": 6,
+  "name": {
+    "zh": "计算机图形学与渲染",
+    "en": "Computer Graphics & Rendering"
+  },
+  "eraSpan": "1968–Present",
+  "targetCount": 500,
+  "recommendedSources": ["arXiv", "Wikidata", "SIGGRAPH"],
+  "description": "光栅化、Bezier 曲线、Kajiya 渲染方程、光线追踪、NeRF 与 3D Gaussian Splatting"
+}

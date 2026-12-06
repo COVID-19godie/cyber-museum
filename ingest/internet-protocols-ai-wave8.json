@@ -1,0 +1,572 @@
+[
+  {
+    "id": "wd-q8036",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1990,
+    "yearLabel": "1990",
+    "title": {
+      "zh": "WorldWideWeb 首个浏览器与编辑器",
+      "en": "Italian Grand Prix"
+    },
+    "subtitle": {
+      "zh": "Italian Grand Prix（Wikidata Q8036）",
+      "en": "auto race held in Italy"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q8036",
+    "wikidataQid": "Q8036",
+    "mediaLayer": "native-image",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Monza_track_map.svg/800px-Monza_track_map.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q8036",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "auto race held in Italy",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "Open Source",
+      "internet-protocols-ai"
+    ]
+  },
+  {
+    "id": "wd-q8777",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1991,
+    "yearLabel": "1991",
+    "title": {
+      "zh": "HTTP 超文本传输协议",
+      "en": "Hypertext Transfer Protocol"
+    },
+    "subtitle": {
+      "zh": "適用於分佈式協作超媒體信息系統的應用協議",
+      "en": "application-layer protocol for transferring web resources"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q8777",
+    "wikidataQid": "Q8777",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q8777",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "適用於分佈式協作超媒體信息系統的應用協議",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "Open Source",
+      "internet-protocols-ai"
+    ]
+  },
+  {
+    "id": "wd-q8811",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1993,
+    "yearLabel": "1993",
+    "title": {
+      "zh": "HTML 超文本标记语言",
+      "en": "HTML"
+    },
+    "subtitle": {
+      "zh": "用於創建網頁的標準標記語言",
+      "en": "family of markup languages for displaying content in a web browser"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q8811",
+    "wikidataQid": "Q8811",
+    "mediaLayer": "native-image",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/HTML.svg/800px-HTML.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q8811",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用於創建網頁的標準標記語言",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "Open Source",
+      "internet-protocols-ai"
+    ]
+  },
+  {
+    "id": "wd-q388",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1991,
+    "yearLabel": "1991",
+    "title": {
+      "zh": "Linux 操作系统内核",
+      "en": "Linux"
+    },
+    "subtitle": {
+      "zh": "使用 Linux 内核的操作系統系列。 例如 GNU/Linux 或 Android。",
+      "en": "family of Unix-like operating systems"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q388",
+    "wikidataQid": "Q388",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q388",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "使用 Linux 内核的操作系統系列。 例如 GNU/Linux 或 Android。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "Open Source",
+      "internet-protocols-ai"
+    ]
+  },
+  {
+    "id": "wd-q11354",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1995,
+    "yearLabel": "1995",
+    "title": {
+      "zh": "Apache HTTP Server 开源服务器",
+      "en": "Apache HTTP Server"
+    },
+    "subtitle": {
+      "zh": "开源网页服务器软件",
+      "en": "open-source web server software"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q11354",
+    "wikidataQid": "Q11354",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q11354",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "开源网页服务器软件",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "Open Source",
+      "internet-protocols-ai"
+    ]
+  },
+  {
+    "id": "wd-q698",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2002,
+    "yearLabel": "2002",
+    "title": {
+      "zh": "Mozilla Firefox 开源浏览器",
+      "en": "Mozilla Firefox"
+    },
+    "subtitle": {
+      "zh": "由Mozilla基金會開發的網頁瀏覽器",
+      "en": "free and open source web browser"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q698",
+    "wikidataQid": "Q698",
+    "mediaLayer": "native-image",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Firefox_145.0_on_Linux_screenshot.webp/800px-Firefox_145.0_on_Linux_screenshot.webp",
+    "officialPage": "https://www.wikidata.org/wiki/Q698",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "由Mozilla基金會開發的網頁瀏覽器",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "Open Source",
+      "internet-protocols-ai"
+    ]
+  },
+  {
+    "id": "wd-q52",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2001,
+    "yearLabel": "2001",
+    "title": {
+      "zh": "Wikipedia 维基百科协作知识库",
+      "en": "Wikipedia"
+    },
+    "subtitle": {
+      "zh": "人人可編輯的自由線上百科全書，2001年於美國創立",
+      "en": "free multilingual online encyclopedia"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q52",
+    "wikidataQid": "Q52",
+    "mediaLayer": "native-image",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Wikipedia_Portal_Screenshot_(2022).svg/800px-Wikipedia_Portal_Screenshot_(2022).svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q52",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "人人可編輯的自由線上百科全書，2001年於美國創立",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "Open Source",
+      "internet-protocols-ai"
+    ]
+  },
+  {
+    "id": "wd-q186055",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2005,
+    "yearLabel": "2005",
+    "title": {
+      "zh": "Git 分布式版本控制系统",
+      "en": "Git"
+    },
+    "subtitle": {
+      "zh": "自由開源的版本控制軟體",
+      "en": "distributed version control system"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q186055",
+    "wikidataQid": "Q186055",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q186055",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "自由開源的版本控制軟體",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "Open Source",
+      "internet-protocols-ai"
+    ]
+  },
+  {
+    "id": "wd-q477690",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 2006,
+    "yearLabel": "2006",
+    "title": {
+      "zh": "NVIDIA CUDA 通用并行计算平台",
+      "en": "CUDA"
+    },
+    "subtitle": {
+      "zh": "NVIDIA所推出的一種軟硬體整合技術",
+      "en": "parallel computing platform and programming model"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q477690",
+    "wikidataQid": "Q477690",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q477690",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "NVIDIA所推出的一種軟硬體整合技術",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "Open Source",
+      "silicon-supercomputing"
+    ]
+  },
+  {
+    "id": "wd-q15206305",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2013,
+    "yearLabel": "2013",
+    "title": {
+      "zh": "Docker 容器化虚拟引擎",
+      "en": "Docker"
+    },
+    "subtitle": {
+      "zh": "用於部署容器化應用程式的開放原始碼軟體",
+      "en": "open-source software for deploying and running of containerized applications"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q15206305",
+    "wikidataQid": "Q15206305",
+    "mediaLayer": "native-image",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Docker_commands_screenshot.webp/800px-Docker_commands_screenshot.webp",
+    "officialPage": "https://www.wikidata.org/wiki/Q15206305",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用於部署容器化應用程式的開放原始碼軟體",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "Open Source",
+      "internet-protocols-ai"
+    ]
+  },
+  {
+    "id": "wd-q22661306",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2014,
+    "yearLabel": "2014",
+    "title": {
+      "zh": "Kubernetes 容器编排系统",
+      "en": "Kubernetes"
+    },
+    "subtitle": {
+      "zh": "Kubernetes（Wikidata Q22661306）",
+      "en": "software to manage containers on a server-cluster"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q22661306",
+    "wikidataQid": "Q22661306",
+    "mediaLayer": "native-image",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Kubernetes.png/800px-Kubernetes.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q22661306",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "software to manage containers on a server-cluster",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "Open Source",
+      "internet-protocols-ai"
+    ]
+  },
+  {
+    "id": "wd-q21447895",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2015,
+    "yearLabel": "2015",
+    "title": {
+      "zh": "TensorFlow 开源机器学习框架",
+      "en": "TensorFlow"
+    },
+    "subtitle": {
+      "zh": "機器學習軟件庫",
+      "en": "machine learning software framework"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q21447895",
+    "wikidataQid": "Q21447895",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q21447895",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "機器學習軟件庫",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "Open Source",
+      "internet-protocols-ai"
+    ]
+  },
+  {
+    "id": "wd-q47509047",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2016,
+    "yearLabel": "2016",
+    "title": {
+      "zh": "PyTorch 动态图深度学习框架",
+      "en": "PyTorch"
+    },
+    "subtitle": {
+      "zh": "以 Torch 為基礎的 Python 開放源碼機器學習函數庫",
+      "en": "open source machine learning library for Python, based on Torch"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q47509047",
+    "wikidataQid": "Q47509047",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q47509047",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以 Torch 為基礎的 Python 開放源碼機器學習函數庫",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "Open Source",
+      "internet-protocols-ai"
+    ]
+  },
+  {
+    "id": "wd-q59867016",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2018,
+    "yearLabel": "2018",
+    "title": {
+      "zh": "BERT 双向 Transformer 预训练模型",
+      "en": "Chemie der Cyborgs - zur Verknüpfung technischer Systeme mit Lebewesen"
+    },
+    "subtitle": {
+      "zh": "Chemie der Cyborgs - zur Verknüpfung technischer Systeme mit Lebewesen（Wikidata Q59867016）",
+      "en": "Chemie der Cyborgs - zur Verknüpfung technischer Systeme mit Lebewesen"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q59867016",
+    "wikidataQid": "Q59867016",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q59867016",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "BERT 双向 Transformer 预训练模型",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "Open Source",
+      "internet-protocols-ai"
+    ]
+  },
+  {
+    "id": "wd-q113577667",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2022,
+    "yearLabel": "2022",
+    "title": {
+      "zh": "Stable Diffusion 开源潜在扩散模型",
+      "en": "Q113577667"
+    },
+    "subtitle": {
+      "zh": "Q113577667（Wikidata Q113577667）",
+      "en": "Q113577667"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q113577667",
+    "wikidataQid": "Q113577667",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q113577667",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "Stable Diffusion 开源潜在扩散模型",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "Open Source",
+      "internet-protocols-ai"
+    ]
+  },
+  {
+    "id": "wd-q117075878",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2023,
+    "yearLabel": "2023",
+    "title": {
+      "zh": "GPT-4 多模态大语言模型",
+      "en": "Q117075878"
+    },
+    "subtitle": {
+      "zh": "维基媒体消歧义页",
+      "en": "Wikimedia disambiguation page"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q117075878",
+    "wikidataQid": "Q117075878",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q117075878",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "维基媒体消歧义页",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "Open Source",
+      "internet-protocols-ai"
+    ]
+  },
+  {
+    "id": "wd-q116957135",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2023,
+    "yearLabel": "2023",
+    "title": {
+      "zh": "LLaMA 开源大语言模型家族",
+      "en": "Numerical simulation of the 1940 Lima-Peru earthquake and tsunami (Mw 8.0)"
+    },
+    "subtitle": {
+      "zh": "2019年学术文章",
+      "en": "scholarly article"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q116957135",
+    "wikidataQid": "Q116957135",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q116957135",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "2019年学术文章",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "Open Source",
+      "internet-protocols-ai"
+    ]
+  },
+  {
+    "id": "wd-q131917226",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2023,
+    "yearLabel": "2023",
+    "title": {
+      "zh": "DeepSeek 深度求索开源大模型体系",
+      "en": "Q131917226"
+    },
+    "subtitle": {
+      "zh": "Q131917226（Wikidata Q131917226）",
+      "en": "Q131917226"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q131917226",
+    "wikidataQid": "Q131917226",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q131917226",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "DeepSeek 深度求索开源大模型体系",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "Open Source",
+      "internet-protocols-ai"
+    ]
+  },
+  {
+    "id": "wd-q119109352",
+    "branch": "computing",
+    "zone": "personal-computing-retro",
+    "provenanceType": "authoritative",
+    "year": 2024,
+    "yearLabel": "2024",
+    "title": {
+      "zh": "Apple Vision Pro 空间计算头显",
+      "en": "On Yi Xin’s Diplomatic Thought"
+    },
+    "subtitle": {
+      "zh": "On Yi Xin’s Diplomatic Thought（Wikidata Q119109352）",
+      "en": "On Yi Xin’s Diplomatic Thought"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q119109352",
+    "wikidataQid": "Q119109352",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q119109352",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "Apple Vision Pro 空间计算头显",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "Open Source",
+      "personal-computing-retro"
+    ]
+  }
+]

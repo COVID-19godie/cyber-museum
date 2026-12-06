@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "apple-vision-pro-2024",
+  "branch": "computing",
+  "zone": "personal-computing-retro",
+  "provenanceType": "authoritative",
+  "year": 2024,
+  "yearLabel": "2024",
+  "title": {
+    "zh": "Apple Vision Pro 与 visionOS 空间计算系统",
+    "en": "Apple Vision Pro & visionOS Spatial Computing Platform"
+  },
+  "subtitle": {
+    "zh": "眼动追踪 + 裸手捏合 + 双 Micro-OLED，把操作系统从平面矩形解放到三维空间",
+    "en": "Eye Tracking, Hand Gestures & Dual Micro-OLED Liberating the OS into 3D Space"
+  },
+  "institution": {
+    "name": "Apple Inc.",
+    "accessionNumber": "SPATIAL-VISIONPRO-2024",
+    "country": "USA"
+  },
+  "license": "CC BY-SA 4.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://www.apple.com/apple-vision-pro/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Apple_Vision_Pro_headset.jpg/800px-Apple_Vision_Pro_headset.jpg"
+  },
+  "specs": [
+    {
+      "label": "双芯片架构",
+      "value": "Apple M2（计算与图形）+ Apple R1（专职 12 路摄像头/传感器 12ms 低延迟视频透视）"
+    },
+    {
+      "label": "显示光学",
+      "value": "双硅基 Micro-OLED 面板（总计 2300 万像素）+ 定制三片式 Pancake 折叠光路"
+    },
+    {
+      "label": "空间交互",
+      "value": "visionOS 零手柄交互：「眼睛注视即光标，拇指食指轻捏即点击」"
+    }
+  ],
+  "summary": {
+    "zh": "2024 年 2 月发售的 Apple Vision Pro 延续了 Macintosh（鼠标桌面）与 iPhone（多点触控）的交互演进路线，通过 12ms 端到端视频透视与高精度眼动+手势追踪，首次将无边框三维空间定义为通用个人计算画布。",
+    "en": "Released in February 2024, Apple Vision Pro extended the Macintosh-to-iPhone lineage into spatial computing—combining 12ms R1 passthrough, dual 23M-pixel Micro-OLED displays, and zero-controller eye-and-hand interaction."
+  },
+  "lineage": {
+    "follows": [
+      "iphone-2007",
+      "macintosh-128k-1984"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Spatial Computing",
+    "Apple Vision Pro",
+    "visionOS",
+    "Micro-OLED",
+    "HCI"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

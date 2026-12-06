@@ -1,0 +1,60 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "chowning-fm-synthesis",
+  "branch": "algorithms",
+  "zone": "algorithmic-music-audio",
+  "provenanceType": "authoritative",
+  "year": 1973,
+  "yearLabel": "1973",
+  "title": {
+    "zh": "John Chowning FM 调频电子合成音",
+    "en": "John Chowning FM Audio Synthesis"
+  },
+  "subtitle": {
+    "zh": "仅用两个正弦振荡器即可生成丰富铜管、钟磬与电钢音色的前 AI 数字音乐核心算法",
+    "en": "Generating Rich Harmonic & Inharmonic Timbres with Two Sine Oscillators"
+  },
+  "institution": {
+    "name": "Stanford University CCRMA / Journal of the Audio Engineering Society",
+    "accessionNumber": "CCRMA-1973-CHOWNING-FM",
+    "country": "USA"
+  },
+  "license": "Public Domain / Historical Patent Reference",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://ccrma.stanford.edu/sites/default/files/user/jc/fm_synthesispaper-2.pdf",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/FM_synthesis_diagram.svg"
+  },
+  "specs": [
+    {
+      "label": "核心公式",
+      "value": "e(t) = A sin(ω_c t + I sin(ω_m t))"
+    },
+    {
+      "label": "代表硬件",
+      "value": "Yamaha DX7 (1983) / Sound Blaster OPL2/OPL3"
+    }
+  ],
+  "summary": {
+    "zh": "1973 年斯坦福大学约翰·乔宁发表 FM 调频音频合成算法，用一个正弦调制器改变载波瞬时频率，以极低算力创造出逼真且富有表现力的泛音列，直接催生了 Yamaha DX7 与 1980 年代电子流行音乐浪潮。",
+    "en": "Published by John Chowning at Stanford in 1973, FM synthesis modulates a carrier sine wave with a modulator oscillator, producing complex brass, bell, and electric piano timbres that powered the Yamaha DX7."
+  },
+  "lineage": {
+    "follows": [
+      "cooley-tukey-fft"
+    ],
+    "precedes": [
+      "karplus-strong-string-synthesis"
+    ]
+  },
+  "tags": [
+    "FM Synthesis",
+    "John Chowning",
+    "CCRMA",
+    "Yamaha DX7",
+    "Algorithmic Audio"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

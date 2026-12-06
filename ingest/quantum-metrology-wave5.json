@@ -290,7 +290,7 @@
   {
     "id": "smg-co8558057",
     "branch": "instruments",
-    "zone": "quantum-metrology",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -318,9 +318,11 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "water clock"
+      ]
     }
   },
   {
@@ -470,7 +472,7 @@
   {
     "id": "smg-co8557989",
     "branch": "instruments",
-    "zone": "quantum-metrology",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1660,
@@ -498,9 +500,11 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "pendulum clock"
+      ]
     }
   },
   {
@@ -1082,7 +1086,7 @@
   {
     "id": "smg-co8557990",
     "branch": "instruments",
-    "zone": "quantum-metrology",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1795,
@@ -1110,10 +1114,11 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 6,
       "matched": [
-        "orrery"
+        "orrery",
+        "celestial globe"
       ]
     }
   },
@@ -1266,7 +1271,7 @@
   {
     "id": "smg-co461",
     "branch": "instruments",
-    "zone": "quantum-metrology",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1840,
@@ -1294,9 +1299,11 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "water clock"
+      ]
     }
   },
   {
@@ -2132,7 +2139,7 @@
   {
     "id": "smg-co8686",
     "branch": "instruments",
-    "zone": "quantum-metrology",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -2160,8 +2167,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "microscope",
         "显微镜"
@@ -2497,7 +2504,7 @@
   {
     "id": "smg-co8558710",
     "branch": "instruments",
-    "zone": "quantum-metrology",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1663,
@@ -2525,9 +2532,11 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "pendulum clock"
+      ]
     }
   },
   {
@@ -2676,8 +2685,8 @@
   },
   {
     "id": "smg-co1016",
-    "branch": "instruments",
-    "zone": "quantum-metrology",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1840,
@@ -2705,17 +2714,17 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "railway"
       ]
     }
   },
   {
     "id": "smg-co8625456",
-    "branch": "instruments",
-    "zone": "quantum-metrology",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1660,
@@ -2743,8 +2752,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "gear"
       ]
@@ -2826,8 +2835,8 @@
   },
   {
     "id": "smg-co8625457",
-    "branch": "instruments",
-    "zone": "quantum-metrology",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1660,
@@ -2855,8 +2864,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "gear"
       ]
@@ -2937,7 +2946,7 @@
   {
     "id": "smg-co8593065",
     "branch": "instruments",
-    "zone": "quantum-metrology",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1921,
@@ -2965,10 +2974,10 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "galileo"
+        "pendulum clock"
       ]
     }
   },
@@ -3227,7 +3236,7 @@
   {
     "id": "smg-co48371",
     "branch": "instruments",
-    "zone": "quantum-metrology",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3255,9 +3264,11 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "pendulum clock"
+      ]
     }
   },
   {
@@ -9105,9 +9116,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3878989）的「维基数据科技档案：Nova」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9143,9 +9152,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1258461）的「维基数据科技档案：Dresden Laser Acceleration Source」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9181,9 +9188,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q20977778）的「维基数据科技档案：Polaris」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9219,9 +9224,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q13417033）的「维基数据科技档案：BELLA」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9257,9 +9260,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5017052）的「铯钟」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9295,9 +9296,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4789794）的「维基数据科技档案：Argus laser」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9333,9 +9332,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5442943）的「维基数据科技档案：Femtosecond laser for cataract surgery」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9371,9 +9368,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5442944）的「维基数据科技档案：Femtosecond laser intrastromal vision correction」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9409,9 +9404,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1149108）的「维基数据科技档案：NIST-7」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9447,9 +9440,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7034818）的「维基数据科技档案：Nike laser」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9485,9 +9476,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q25103941）的「维基数据科技档案：Vortex laser beam」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9523,9 +9512,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q131286070）的「计时仪器：optical clock」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9561,9 +9548,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q491149）的「计时仪器：Atomic Clock Ensemble in Space」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -9600,9 +9585,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5260243）的「美国国防部主时钟」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9638,9 +9621,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q499637）的「维基数据科技档案：rubidium standard」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9676,9 +9657,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1440593）的「氫激微波」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9714,9 +9693,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q6954382）的「NIST-F2 銫原子鐘」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9752,9 +9729,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2073205）的「维基数据科技档案：Petawatt High Energy Laser for Heavy Ion Experiments」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9790,9 +9765,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3218278）的「百萬焦耳激光」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9828,9 +9801,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1090233）的「NIST-F1 銫原子鐘」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9866,9 +9837,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q125522742）的「计时仪器：U.S. Naval Observatory Alternate Master Clock」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",

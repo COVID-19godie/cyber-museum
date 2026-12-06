@@ -1,0 +1,62 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "backpropagation-rumelhart-1986",
+  "branch": "algorithms",
+  "zone": "calculus-optimization",
+  "provenanceType": "authoritative",
+  "year": 1986,
+  "yearLabel": "1986",
+  "title": {
+    "zh": "误差反向传播算法（Backpropagation）",
+    "en": "Error Backpropagation in Neural Networks"
+  },
+  "subtitle": {
+    "zh": "借助链式法则与逆向自动微分训练多层神经网络隐藏层表征的深度学习基石",
+    "en": "Training Multi-Layer Neural Representations via Reverse-Mode Automatic Differentiation"
+  },
+  "institution": {
+    "name": "UC San Diego / Nature",
+    "accessionNumber": "NATURE-1986-RUMELHART-BP",
+    "country": "USA / Canada"
+  },
+  "license": "Public Domain (Historical Paper)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://www.nature.com/articles/323533a0",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Colored_neural_network.svg"
+  },
+  "specs": [
+    {
+      "label": "核心机制",
+      "value": "逆向模式自动微分（Reverse-Mode AD）+ 梯度下降"
+    },
+    {
+      "label": "关键文献",
+      "value": "Rumelhart, Hinton & Williams, Nature 323 (1986)"
+    }
+  ],
+  "summary": {
+    "zh": "1986 年鲁梅尔哈特、辛顿与威廉姆斯在《自然》发表里程碑论文，展示误差反向传播算法如何通过微积分链式法则高效更新多层隐藏单元权重，使神经网络突破线性可分限制并直接奠定当代深度学习基础。",
+    "en": "In 1986, Rumelhart, Hinton, and Williams demonstrated in Nature how error backpropagation uses the chain rule to train internal hidden representations, unlocking multi-layer neural networks and modern deep learning."
+  },
+  "lineage": {
+    "follows": [
+      "newton-leibniz-calculus",
+      "grassmann-linear-algebra-vectors"
+    ],
+    "precedes": [
+      "alphago-vs-kejie-2017",
+      "vaswani-transformer-2017"
+    ]
+  },
+  "tags": [
+    "Backpropagation",
+    "Geoffrey Hinton",
+    "Deep Learning",
+    "Chain Rule",
+    "1986"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

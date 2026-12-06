@@ -1,0 +1,67 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "alexnet-imagenet-2012",
+  "branch": "computing",
+  "zone": "internet-protocols-ai",
+  "provenanceType": "authoritative",
+  "year": 2012,
+  "yearLabel": "2012",
+  "title": {
+    "zh": "AlexNet 与 ImageNet GPU 深度学习革命",
+    "en": "AlexNet & The ImageNet GPU Deep Learning Breakthrough"
+  },
+  "subtitle": {
+    "zh": "两块游戏显卡跑出的 8 层卷积神经网络，一举击穿计算机视觉十年瓶颈",
+    "en": "An 8-Layer CNN Trained on Two Gaming GPUs That Ignited the Deep Learning Boom"
+  },
+  "institution": {
+    "name": "University of Toronto (Geoffrey Hinton Lab)",
+    "accessionNumber": "AI-ALEXNET-2012",
+    "country": "Canada"
+  },
+  "license": "CC BY-SA 4.0 (Wikimedia Commons) / Academic Reference",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Comparison_image_neural_networks.svg/800px-Comparison_image_neural_networks.svg.png"
+  },
+  "specs": [
+    {
+      "label": "作者团队",
+      "value": "Alex Krizhevsky、Ilya Sutskever、Geoffrey Hinton（多伦多大学）"
+    },
+    {
+      "label": "训练硬件",
+      "value": "2 块 NVIDIA GTX 580（每块仅 3GB 显存），通过 CUDA 编写双卡模型并行卷积内核"
+    },
+    {
+      "label": "关键突破",
+      "value": "ImageNet 2012 Top-5 错误率降至 15.3%（领先第二名传统方法超 10.8 个百分点），推广 ReLU 与 Dropout"
+    }
+  ],
+  "summary": {
+    "zh": "2012 年 9 月，Alex Krizhevsky 在 Ilya Sutskever 与 Geoffrey Hinton 指导下，用 CUDA 在两块消费级 GTX 580 显卡上训练出 6000 万参数的 AlexNet，在 ImageNet 竞赛中以断层式优势碾压人工特征工程，正式拉开了前 Transformer 深度学习黄金时代的序幕。",
+    "en": "In 2012, Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton trained the 60M-parameter AlexNet on two GTX 580 GPUs via CUDA, slashing ImageNet error rates and proving that end-to-end neural networks outperform hand-crafted features."
+  },
+  "lineage": {
+    "follows": [
+      "perceptron-rosenblatt-1958",
+      "nvidia-cuda-2006"
+    ],
+    "precedes": [
+      "tensorflow-neural-playground",
+      "alphago-tpu-2016",
+      "transformer-attention-2017"
+    ]
+  },
+  "tags": [
+    "AlexNet",
+    "CNN",
+    "ImageNet",
+    "Deep Learning",
+    "CUDA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

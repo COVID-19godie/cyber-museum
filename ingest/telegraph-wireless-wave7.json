@@ -512,8 +512,8 @@
   },
   {
     "id": "smg-co202097",
-    "branch": "industrial",
-    "zone": "telegraph-wireless",
+    "branch": "aerospace",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1915,
@@ -540,10 +540,10 @@
       "Industrial"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "aircraft"
       ]
     }
   },
@@ -587,8 +587,8 @@
   },
   {
     "id": "smg-co8576409",
-    "branch": "industrial",
-    "zone": "telegraph-wireless",
+    "branch": "instruments",
+    "zone": "electromagnetism-nuclear",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1920,
@@ -615,9 +615,11 @@
       "Industrial"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "galvanometer"
+      ]
     }
   },
   {
@@ -766,7 +768,7 @@
   {
     "id": "smg-co108418",
     "branch": "industrial",
-    "zone": "telegraph-wireless",
+    "zone": "materials-metallurgy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1751,
@@ -793,9 +795,11 @@
       "Industrial"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "陶瓷"
+      ]
     }
   },
   {
@@ -3270,8 +3274,8 @@
   },
   {
     "id": "smg-co91362",
-    "branch": "industrial",
-    "zone": "telegraph-wireless",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3298,8 +3302,8 @@
       "Industrial"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "stethoscope",
         "听诊器"
@@ -3453,7 +3457,7 @@
   {
     "id": "smg-co206147",
     "branch": "industrial",
-    "zone": "telegraph-wireless",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -3480,10 +3484,10 @@
       "Industrial"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "railway"
       ]
     }
   },
@@ -3526,8 +3530,8 @@
   },
   {
     "id": "smg-co428714",
-    "branch": "industrial",
-    "zone": "telegraph-wireless",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1801,
@@ -3554,8 +3558,8 @@
       "Industrial"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "stethoscope",
         "听诊器"
@@ -3962,8 +3966,8 @@
   },
   {
     "id": "smg-co93487",
-    "branch": "industrial",
-    "zone": "telegraph-wireless",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1834,
@@ -3990,8 +3994,8 @@
       "Industrial"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "stethoscope",
         "听诊器"
@@ -4471,8 +4475,8 @@
   },
   {
     "id": "smg-co94271",
-    "branch": "industrial",
-    "zone": "telegraph-wireless",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1955,
@@ -4499,8 +4503,8 @@
       "Industrial"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "stethoscope",
         "听诊器"

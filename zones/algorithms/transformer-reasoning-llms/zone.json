@@ -1,0 +1,13 @@
+{
+  "id": "transformer-reasoning-llms",
+  "branch": "algorithms",
+  "order": 9,
+  "name": {
+    "zh": "Transformer 与推理模型（DeepSeek R1）",
+    "en": "Transformers & Reasoning (DeepSeek R1)"
+  },
+  "eraSpan": "2017–Present",
+  "targetCount": 600,
+  "recommendedSources": ["arXiv", "GitHub", "Wikidata"],
+  "description": "Attention Is All You Need、Scaling Laws、CoT 思维链、MoE 与 DeepSeek-R1 纯强化学习推理"
+}

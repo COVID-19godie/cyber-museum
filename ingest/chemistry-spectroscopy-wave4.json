@@ -2,7 +2,7 @@
   {
     "id": "smg-co116490",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -30,8 +30,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -40,7 +40,7 @@
   {
     "id": "smg-co8338785",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -68,8 +68,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -78,7 +78,7 @@
   {
     "id": "smg-co115304",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -106,8 +106,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -116,7 +116,7 @@
   {
     "id": "smg-co4368",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -144,8 +144,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -154,7 +154,7 @@
   {
     "id": "smg-co8029941",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -182,8 +182,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -192,7 +192,7 @@
   {
     "id": "smg-co57209",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -220,8 +220,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -230,7 +230,7 @@
   {
     "id": "smg-co433915",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1850,
@@ -258,8 +258,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -268,7 +268,7 @@
   {
     "id": "smg-co56244",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1876,
@@ -296,8 +296,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -306,7 +306,7 @@
   {
     "id": "smg-co4367",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1885,
@@ -334,8 +334,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -344,7 +344,7 @@
   {
     "id": "smg-co56243",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1876,
@@ -372,8 +372,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -382,7 +382,7 @@
   {
     "id": "smg-co56183",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1868,
@@ -410,8 +410,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "prism",
         "spectroscope"
@@ -421,7 +421,7 @@
   {
     "id": "smg-co93290",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1871,
@@ -449,8 +449,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -459,7 +459,7 @@
   {
     "id": "smg-co56241",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1876,
@@ -487,8 +487,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -497,7 +497,7 @@
   {
     "id": "smg-co119882",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1871,
@@ -525,8 +525,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -535,7 +535,7 @@
   {
     "id": "smg-co8450135",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -563,8 +563,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -573,7 +573,7 @@
   {
     "id": "smg-co4047",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -601,8 +601,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -649,7 +649,7 @@
   {
     "id": "smg-co12071",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -677,8 +677,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -687,7 +687,7 @@
   {
     "id": "smg-co13739",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -715,8 +715,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -725,7 +725,7 @@
   {
     "id": "smg-co94374",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1751,
@@ -753,8 +753,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -763,7 +763,7 @@
   {
     "id": "smg-co13895",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -791,8 +791,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -801,7 +801,7 @@
   {
     "id": "smg-co116907",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -829,8 +829,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -839,7 +839,7 @@
   {
     "id": "smg-co4606",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1875,
@@ -867,8 +867,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -877,7 +877,7 @@
   {
     "id": "smg-co145086",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1967,
@@ -905,8 +905,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -915,7 +915,7 @@
   {
     "id": "smg-co146343",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -943,17 +943,17 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "iss"
+        "spectroscope"
       ]
     }
   },
   {
     "id": "smg-co3783",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1861,
@@ -981,8 +981,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -991,7 +991,7 @@
   {
     "id": "smg-co3714",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1019,8 +1019,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -1029,7 +1029,7 @@
   {
     "id": "smg-co116905",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -1057,8 +1057,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -1067,7 +1067,7 @@
   {
     "id": "smg-co4640",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -1095,8 +1095,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -1143,7 +1143,7 @@
   {
     "id": "smg-co4657",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1870,
@@ -1171,8 +1171,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -1181,7 +1181,7 @@
   {
     "id": "smg-co56245",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1876,
@@ -1212,7 +1212,6 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "prism",
         "spectroscope"
       ]
     }
@@ -1220,7 +1219,7 @@
   {
     "id": "smg-co146191",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -1248,8 +1247,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -1258,7 +1257,7 @@
   {
     "id": "smg-co56369",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1867,
@@ -1286,8 +1285,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -1296,7 +1295,7 @@
   {
     "id": "smg-co509956",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -1324,8 +1323,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -1334,7 +1333,7 @@
   {
     "id": "smg-co116884",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1362,8 +1361,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -1372,7 +1371,7 @@
   {
     "id": "smg-co4432",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1920,
@@ -1400,8 +1399,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "prism",
         "spectroscope"
@@ -1411,7 +1410,7 @@
   {
     "id": "smg-co4365",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -1439,8 +1438,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -1449,7 +1448,7 @@
   {
     "id": "smg-co8338786",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1908,
@@ -1477,8 +1476,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -1487,7 +1486,7 @@
   {
     "id": "smg-co12039",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1920,
@@ -1515,8 +1514,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -1525,7 +1524,7 @@
   {
     "id": "smg-co13843",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1863,
@@ -1553,8 +1552,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -1563,7 +1562,7 @@
   {
     "id": "smg-co116780",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1591,17 +1590,17 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "imp"
+        "spectroscope"
       ]
     }
   },
   {
     "id": "smg-co3216",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -1629,8 +1628,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -1639,7 +1638,7 @@
   {
     "id": "smg-co4366",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -1667,8 +1666,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -1677,7 +1676,7 @@
   {
     "id": "smg-co3312",
     "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1875,
@@ -1705,8 +1704,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "prism",
         "spectroscope"
@@ -2247,8 +2246,8 @@
   },
   {
     "id": "smg-co13190",
-    "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1910,
@@ -2276,8 +2275,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -2628,8 +2627,8 @@
   },
   {
     "id": "smg-co535515",
-    "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "branch": "aerospace",
+    "zone": "rocketry-apollo",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1973,
@@ -2657,8 +2656,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "rocket",
         "火箭"
@@ -3313,8 +3312,8 @@
   },
   {
     "id": "smg-co12230",
-    "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3342,8 +3341,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -3529,8 +3528,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A seated man in a monk's habit, blowing bellows, with an alembic. Pencil drawing.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3567,8 +3565,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An alchemist at his alembic; surrounded by vignettes of scientific pursuits. Wood engraving by Dalziel, 18--.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3605,8 +3602,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An alchemist in a short orange gown blowing bellows into a still with an alembic. Pastel drawing.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3643,8 +3639,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Wellcome Historical Medical Museum, Wigmore Street, London: alembic flasks and other apparatus in a sixteenth-century alchemist's laboratory. Photograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3681,8 +3676,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A man in the foreground conducts an alchemical experiment with an alembic; in the background a female figure representing the world looks at a chemist, who prepares an oxygen experiment with a glass jar and a candle; representing the historical transition from alchemy to chemistry. Stipple engraving by J. Chapman, 1805, after R. Corbould.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3719,8 +3713,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A man conducts an alchemical experiment with an alembic, in the foreground, in the background a female figure representing the world observes a man of the new school of chemistry who prepares an oxygen experiment with a glass jar and a candle: a representation of the historical transition between alchemy and chemistry. Coloured stipple engraving by J. Chapman, 1805, after R. Corbould.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3757,8 +3750,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Chemistry: distilling apparatus. Engraving by W. Lowry, 1802.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3793,8 +3785,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An alchemist concentrates on a book in his study, while Death next to him tells him \"My dear Herr Collaborator, you are are too hardworking\". Gouache painting.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3831,8 +3822,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A chemist holds up a flask to show his young assistant. Woodcut.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3867,8 +3857,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Richard Burdon Haldane as an alchemist using bellows, representing his eloquence, to distil a new military unit from three older units. Pen drawing by A.S. Boyd, 1907.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3905,8 +3894,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A young woman, perhaps Prudentia, warns an alchemist of the dangers of abusing fire: in the background fires rage in buildings and mines. Engraving by C. de Passe after M. de Vos, 16th century.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3941,8 +3929,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An alchemist using bellows at a furnace in his laboratory. Etching by T. Major, 1750, after D. Teniers the younger.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3979,8 +3966,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An alchemist's laboratory: a young man drinks an elixir of life while the alchemist is incapacitated. Wood engraving by H.K. Browne (Phiz), 1865.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4015,8 +4001,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An alchemist applying bellows to a fire beneath a retort. Oil painting by a Neapolitan painter, 18th (?) century.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4053,8 +4038,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「King George III analysing the residue from a large glass retort containing a small figure; representing the English view of Napoleon. Coloured aquatint by T. West, 1803.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4091,8 +4075,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A chemist and his assistant as \"puffers\" heating a substance in a retort; representing a theatre critic who \"puffs\" the actor Joseph Holman at the bidding of his editor. Etching attributed to T. Rowlandson, ca. 1786.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4129,8 +4112,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Mercury (Hermes) holding the caduceus. Oil painting after Raphael.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4167,8 +4149,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Interior of a pharmaceutical laboratory with people at work; the shop is visible through a doorway. Engraving, 1747.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",

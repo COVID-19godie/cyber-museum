@@ -1356,7 +1356,7 @@
   {
     "id": "smg-co77337",
     "branch": "bioscience",
-    "zone": "neuroscience-imaging",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1821,
@@ -1383,10 +1383,10 @@
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ai"
+        "specimen jar"
       ]
     }
   },
@@ -1911,7 +1911,7 @@
   {
     "id": "smg-co8641088",
     "branch": "bioscience",
-    "zone": "neuroscience-imaging",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 2012,
@@ -1938,10 +1938,10 @@
       "Bioscience"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "mri"
       ]
     }
   },
@@ -2934,8 +2934,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Essay on the anatomy of the brain.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -2972,8 +2971,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The anatomy of the brain, explained in a series of engravings / By Charles Bell.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3010,8 +3008,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Anatomy: section of the brain. Photograph, ca. 1900.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3048,8 +3045,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Anatomy: section of the brain showing fissures on the left cerebral hemisphere. Photograph, ca. 1900.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3086,8 +3082,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Anatomy: a head with part of the skull removed showing the gyri of the brain. Photograph, ca. 1900.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3124,8 +3119,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The morbid anatomy of the human brain. Illustrated by coloured engravings of the most frequent and important organic diseases to which that viscus is subject / [Robert Hooper].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3163,8 +3157,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A compendious system of anatomy. In six parts. I. Osteology. II. Of the muscles, &c. III. Of the abdomen. IV. Of the thorax. V. Of the brain and nerves. VI. Of the senses / From the Encyclopaedia. Illustrated with twelve large copperplates.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3201,8 +3194,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The anatomy of the brain. Containing its mechanism and physiology; together with some new discoveries and corrections of ancient and modern authors upon that subject to which is annex'd a particular account of animal functions and muscular motion ... / [Humphrey Ridley].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3215,7 +3207,7 @@
   {
     "id": "wellcome-nk79exf4",
     "branch": "bioscience",
-    "zone": "neuroscience-imaging",
+    "zone": "surgical-pharmacology",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -3239,12 +3231,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Anatomy of the heart, cranium, and brain : adapted to the purposes of the medical and surgical practitioner; to which is added, in notes, observations on the laws of life and sensation / by Alexander Ramsay.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "surgical",
         "外科"
@@ -3278,8 +3269,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Anatomy and botany: top left, arteries in thorax and abdomen; top right, superior section of the brain; centre left, lateral distortion owing to chronic pleurisy; centre right, part of the lung; bottom, foxglove and aconite. Coloured engraving, 1834-1837.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3316,8 +3306,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Dr. Willis's Practice of physick, being the whole works of that renowned and famous physician: containing these eleven several treatises, viz. I. Of fermentation. II. Of feavers. III. Of urines. IV. Of the accension of the blood. V. Of musculary motion. VI. Of the anatomy of the brain. VII. Of the description and use of the nerves. VIII. Of convulsive diseases. IX. Pharmaceutice rationalis, the first and second part. X. Of the scurvy. XI. Two discourses concerning the soul of brutes. Wherein most of the diseases belonging to the body of man are treated of, with excellent methods and receipts for the cure of the same. Fitted to the meanest capacity by an index for the explaining of all the hard and unusual words and terms of art derived from the Greek, Latine, or other languages for the benefit of the English reader. With forty copper plates / The Pharmaceutice new translated [as also the remainder, by Samuel Pordage], and the whole carefully corrected. And amended.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3354,8 +3343,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Image of brain of F.-Achille Longet's Anatomie et physiologie du systeme nerveux」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3392,8 +3380,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Brain and viscera: two figures showing a dissected torso, with brain and internal organs. Coloured line engraving by J. Pass, 1796.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3430,8 +3417,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The brain, after Haller and Ridley. Engraving by Prevost, 1762.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3468,8 +3454,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The brain, after Haller and Ridley. Engraving, 18th century.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3506,8 +3491,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The brain, after Haller and Ridley. Engraving by Benard, late 18th century.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3544,8 +3528,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Viscera, heart, brain and blood vessels: six figures, including two views of a dissected torso. Line engraving by Heath, after Walker, 1806.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3582,8 +3565,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Anatomical section of the brain showing the optic chiasma. Colour lithograph by F. Foedisch,  1875.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3620,8 +3602,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「T. Willis, Cerebi anatome, London」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3656,8 +3637,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Fibre connections of basal ganglia and spinal cord」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3692,8 +3672,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「\"Die Himwindungen des Menschen\", 1869」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3728,8 +3707,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A standing dissected man, posterior view, with separate sections of the brain. Oil painting by Jacques-Fabien Gautier D'Agoty, 1764/1765.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3766,8 +3744,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Cerebrum: view of the mid-brain, including the gyri. Line engraving by Campbell, 1800/1830(?).」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3804,8 +3781,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Cerebrum: view from below. Line engraving by Campbell, 1816/1821.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3842,8 +3818,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The nervous system of the human body. Engraving by J. Wandelaar, 1726, after a woodcut, 1543.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3878,8 +3853,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The head of a man with a moustache and beard: above, with some of the skin removed; below, showing part of the brain. Line engraving by A. Bell after G. Bidloo, 1798.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3916,8 +3890,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Two heads with brains exposed. Colour mezzotint by J.F. Gautier d'Agoty, 1748.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3954,8 +3927,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Dissections of the brain and blood vessels: three figures. Colour mezzotint by J.F. Gautier d'Agoty, 1748.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -3992,8 +3964,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Nervous system after Vieussens (fig. 1); brain and spinal cord after Eustachius (fig. 2) Engraving by Defehrt, 1762.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4030,8 +4001,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Coronal and sagittal sections of the brain, after Tarin. Engraving by Benard, late 18th century.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4068,8 +4038,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Nervous system after Vieussens (fig. 1); brain and spinal cord after Eustachius (fig. 2) Engraving by Benard, late 18th century.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4106,8 +4075,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Tongue, brain, nasal cavity: two dissections. Colour mezzotint by J.F. Gautier d'Agoty, 1748.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4144,8 +4112,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Head and neck: sagittal section. Colour mezzotint by J.F. Gautier d'Agoty, 1748.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4180,8 +4147,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Face and brain: dissections. Colour mezzotint by J.F. Gautier d'Agoty, 1748.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4218,8 +4184,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Nervous system: eight figures, including cross sections of the head and brain, the mouth and the skin. Line engraving by Kirkwood & Son, 1813.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4256,8 +4221,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Brain, after Tarin」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4294,8 +4258,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A wax model of the brain made by F. La Croix after dissections by G. J. Duverney. Engraving by P.E. Moitte after J. de Sève, 1749.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -4331,9 +4294,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4531136）的「维基数据生命科学档案：electroencephalogram」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "neuroscience-imaging"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4367,9 +4328,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q179965）的「腦電圖」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "neuroscience-imaging"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4405,9 +4364,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q384188）的「腦磁圖」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "neuroscience-imaging"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4443,9 +4400,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q208376）的「正子斷層照影」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "neuroscience-imaging"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4481,9 +4436,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3488638）的「PET-CT」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "neuroscience-imaging"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4517,9 +4470,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7316120）的「静息态」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "neuroscience-imaging"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4555,9 +4506,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q903809）的「功能性磁共振成像」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "neuroscience-imaging"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4593,9 +4542,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2196894）的「高尔基染色法」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "neuroscience-imaging"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4631,9 +4578,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q29043471）的「Neuralink」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "neuroscience-imaging"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4669,9 +4614,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q111338639）的「维基数据生命科学档案：Escola Santiago Ramon y Cajal」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "neuroscience-imaging"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4707,9 +4650,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q9034960）的「维基数据生命科学档案：Cajal」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "neuroscience-imaging"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4745,9 +4686,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106874910）的「维基数据生命科学档案：Avenida Santiago Ramón y Cajal」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "neuroscience-imaging"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4783,9 +4722,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q64784949）的「维基数据生命科学档案：Palacete de Santiago Ramón y Cajal」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "neuroscience-imaging"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4821,9 +4758,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q101088713）的「维基数据生命科学档案：quotes about Spain by Santiago Ramón y Cajal」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "neuroscience-imaging"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4859,9 +4794,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5884572）的「维基数据生命科学档案：Gran Vía Santiago Ramón y Cajal」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "neuroscience-imaging"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4897,9 +4830,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3298768）的「维基数据生命科学档案：Cajal Institute」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "neuroscience-imaging"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4935,9 +4866,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q111420063）的「维基数据生命科学档案：Casa natal de Ramón y Cajal (Petilla)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "neuroscience-imaging"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4973,9 +4902,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q113663757）的「维基数据生命科学档案：Santiago Ramón y Cajal」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "neuroscience-imaging"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5011,9 +4938,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q110748655）的「维基数据生命科学档案：Santiago Ramón y Cajal」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "neuroscience-imaging"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",

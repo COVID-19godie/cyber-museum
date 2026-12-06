@@ -1127,8 +1127,8 @@
   },
   {
     "id": "smg-co8356230",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1990,
@@ -1155,8 +1155,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -2333,8 +2333,8 @@
   },
   {
     "id": "smg-co8208331",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1982,
@@ -2361,8 +2361,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "camera",
         "kodak"
@@ -2371,8 +2371,8 @@
   },
   {
     "id": "smg-co8208334",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1982,
@@ -2399,8 +2399,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "camera",
         "kodak"
@@ -2409,8 +2409,8 @@
   },
   {
     "id": "smg-co8208339",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1982,
@@ -2437,8 +2437,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "camera",
         "kodak"
@@ -2447,8 +2447,8 @@
   },
   {
     "id": "smg-co8208333",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1982,
@@ -2475,8 +2475,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "camera",
         "kodak"
@@ -2486,7 +2486,7 @@
   {
     "id": "smg-co448158",
     "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "zone": "personal-computing-retro",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1976,
@@ -2513,10 +2513,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "radio"
+        "personal computer"
       ]
     }
   },
@@ -3901,8 +3901,8 @@
   },
   {
     "id": "smg-co33620",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1970,
@@ -3929,8 +3929,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "telephone"
       ]
@@ -4537,8 +4537,8 @@
   },
   {
     "id": "smg-co524247",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1999,
@@ -4565,9 +4565,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {

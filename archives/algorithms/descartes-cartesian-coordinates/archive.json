@@ -1,0 +1,57 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "descartes-cartesian-coordinates",
+  "branch": "algorithms",
+  "zone": "math-foundations-coordinates",
+  "provenanceType": "authoritative",
+  "year": 1637,
+  "yearLabel": "1637",
+  "title": {
+    "zh": "笛卡尔直角坐标系与《几何学》",
+    "en": "Descartes' Cartesian Coordinates & La Géométrie"
+  },
+  "subtitle": {
+    "zh": "将几何图形转化为代数方程的解析几何基石",
+    "en": "Foundational Framework Unifying Euclidean Geometry and Algebra"
+  },
+  "institution": {
+    "name": "Bibliothèque nationale de France / Leiden Edition",
+    "accessionNumber": "BNF-DESCARTES-1637-GEOM",
+    "country": "France / Netherlands"
+  },
+  "license": "Public Domain (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://gallica.bnf.fr/ark:/12148/btv1b86069594",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Cartesian-coordinate-system.svg"
+  },
+  "specs": [
+    {
+      "label": "原著出处",
+      "value": "《谈谈方法》附录《几何学》(La Géométrie)"
+    },
+    {
+      "label": "核心映射",
+      "value": "平面点 (x, y) ↔ 二元代数方程 f(x, y) = 0"
+    }
+  ],
+  "summary": {
+    "zh": "1637 年勒内·笛卡尔在《几何学》中引入坐标映射思想，首次用代数方程系统描述几何曲线，奠定了解析几何、微积分与现代计算机图形坐标系统的共同基础。",
+    "en": "Published in 1637 as an appendix to Discourse on the Method, René Descartes' La Géométrie bridged algebra and geometry via coordinate representation, laying the foundation for calculus and computer graphics."
+  },
+  "lineage": {
+    "precedes": [
+      "newton-leibniz-calculus",
+      "grassmann-linear-algebra-vectors"
+    ]
+  },
+  "tags": [
+    "Cartesian Coordinates",
+    "Analytic Geometry",
+    "Descartes",
+    "1637"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

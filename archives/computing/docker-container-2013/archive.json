@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "docker-container-2013",
+  "branch": "computing",
+  "zone": "internet-protocols-ai",
+  "provenanceType": "authoritative",
+  "year": 2013,
+  "yearLabel": "2013",
+  "title": {
+    "zh": "Docker Linux 容器化引擎与云原生基座",
+    "en": "Docker Container Engine & Cloud-Native Infrastructure"
+  },
+  "subtitle": {
+    "zh": "「一次构建，随处运行」——用 Linux Namespace 与 Cgroups 封装软件交付标准",
+    "en": "\"Build Once, Run Anywhere\" — Packaging Software with Linux Namespaces & Cgroups"
+  },
+  "institution": {
+    "name": "Docker Inc. / Cloud Native Computing Foundation (CNCF)",
+    "accessionNumber": "OSS-DOCKER-2013",
+    "country": "USA"
+  },
+  "license": "Apache-2.0 (Docker/Moby) / CC BY-SA 4.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://www.docker.com/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/800px-Docker_%28container_engine%29_logo.svg.png"
+  },
+  "specs": [
+    {
+      "label": "底层机制",
+      "value": "Linux 内核 Namespaces（进程/网络隔离）、Cgroups（资源配额）与 UnionFS 分层只读镜像"
+    },
+    {
+      "label": "工程价值",
+      "value": "彻底终结「在我机器上能跑」，实现毫秒级启动与跨云平台一致环境"
+    },
+    {
+      "label": "生态演进",
+      "value": "催生 Kubernetes 容器编排与 OCI 开放容器标准，成为 AI 训练与微服务标准交付格式"
+    }
+  ],
+  "summary": {
+    "zh": "2013 年 Solomon Hykes 在 PyCon 演示了仅 5 分钟的 Docker 原型：把应用连同依赖库打包成轻量级不可变镜像，直接共享宿主机 Linux 内核运行。Docker 迅速统一了云计算与机器学习工程的环境分发标准。",
+    "en": "Unveiled by Solomon Hykes at PyCon 2013, Docker packaged applications and dependencies into portable layered images sharing the host Linux kernel—standardizing cloud-native deployment and reproducible AI pipelines."
+  },
+  "lineage": {
+    "follows": [
+      "linux-kernel-1991",
+      "aws-ec2-2006"
+    ],
+    "precedes": [
+      "nvidia-h100-cluster-2022"
+    ]
+  },
+  "tags": [
+    "Docker",
+    "Containers",
+    "Cloud Native",
+    "Linux",
+    "DevOps"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

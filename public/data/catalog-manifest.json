@@ -1,18 +1,19 @@
 {
-  "generatedAt": "2026-12-06T04:14:29.767Z",
-  "totalCount": 23815,
+  "generatedAt": "2026-12-06T10:53:15.556Z",
+  "totalCount": 21984,
   "byBranch": {
-    "aerospace": 3370,
-    "computing": 3875,
-    "instruments": 3608,
-    "industrial": 6052,
-    "bioscience": 6910
+    "aerospace": 3018,
+    "computing": 2795,
+    "instruments": 3498,
+    "industrial": 5804,
+    "bioscience": 6729,
+    "algorithms": 140
   },
   "zones": [
     {
       "branch": "aerospace",
       "zone": "rocketry-apollo",
-      "count": 1264,
+      "count": 1203,
       "chunks": [
         "./data/shards/aerospace/rocketry-apollo/chunk-000.json",
         "./data/shards/aerospace/rocketry-apollo/chunk-001.json",
@@ -26,7 +27,7 @@
     {
       "branch": "aerospace",
       "zone": "avionics-flight-systems",
-      "count": 364,
+      "count": 236,
       "chunks": [
         "./data/shards/aerospace/avionics-flight-systems/chunk-000.json",
         "./data/shards/aerospace/avionics-flight-systems/chunk-001.json"
@@ -35,26 +36,24 @@
     {
       "branch": "aerospace",
       "zone": "supersonic-reusable",
-      "count": 368,
+      "count": 165,
       "chunks": [
-        "./data/shards/aerospace/supersonic-reusable/chunk-000.json",
-        "./data/shards/aerospace/supersonic-reusable/chunk-001.json"
+        "./data/shards/aerospace/supersonic-reusable/chunk-000.json"
       ]
     },
     {
       "branch": "aerospace",
       "zone": "deep-space-probes",
-      "count": 417,
+      "count": 363,
       "chunks": [
         "./data/shards/aerospace/deep-space-probes/chunk-000.json",
-        "./data/shards/aerospace/deep-space-probes/chunk-001.json",
-        "./data/shards/aerospace/deep-space-probes/chunk-002.json"
+        "./data/shards/aerospace/deep-space-probes/chunk-001.json"
       ]
     },
     {
       "branch": "aerospace",
       "zone": "orbital-observatories",
-      "count": 517,
+      "count": 512,
       "chunks": [
         "./data/shards/aerospace/orbital-observatories/chunk-000.json",
         "./data/shards/aerospace/orbital-observatories/chunk-001.json",
@@ -64,7 +63,7 @@
     {
       "branch": "aerospace",
       "zone": "early-aviation",
-      "count": 440,
+      "count": 539,
       "chunks": [
         "./data/shards/aerospace/early-aviation/chunk-000.json",
         "./data/shards/aerospace/early-aviation/chunk-001.json",
@@ -72,9 +71,81 @@
       ]
     },
     {
+      "branch": "algorithms",
+      "zone": "games-physics-simulation",
+      "count": 17,
+      "chunks": [
+        "./data/shards/algorithms/games-physics-simulation/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "algorithms",
+      "zone": "calculus-optimization",
+      "count": 16,
+      "chunks": [
+        "./data/shards/algorithms/calculus-optimization/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "algorithms",
+      "zone": "algorithmic-music-audio",
+      "count": 15,
+      "chunks": [
+        "./data/shards/algorithms/algorithmic-music-audio/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "algorithms",
+      "zone": "classic-cs-algorithms",
+      "count": 17,
+      "chunks": [
+        "./data/shards/algorithms/classic-cs-algorithms/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "algorithms",
+      "zone": "transformer-reasoning-llms",
+      "count": 20,
+      "chunks": [
+        "./data/shards/algorithms/transformer-reasoning-llms/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "algorithms",
+      "zone": "math-foundations-coordinates",
+      "count": 14,
+      "chunks": [
+        "./data/shards/algorithms/math-foundations-coordinates/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "algorithms",
+      "zone": "vectors-linear-algebra",
+      "count": 14,
+      "chunks": [
+        "./data/shards/algorithms/vectors-linear-algebra/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "algorithms",
+      "zone": "computer-graphics-rendering",
+      "count": 14,
+      "chunks": [
+        "./data/shards/algorithms/computer-graphics-rendering/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "algorithms",
+      "zone": "cryptography-security",
+      "count": 13,
+      "chunks": [
+        "./data/shards/algorithms/cryptography-security/chunk-000.json"
+      ]
+    },
+    {
       "branch": "bioscience",
       "zone": "earth-paleontology",
-      "count": 2560,
+      "count": 2474,
       "chunks": [
         "./data/shards/bioscience/earth-paleontology/chunk-000.json",
         "./data/shards/bioscience/earth-paleontology/chunk-001.json",
@@ -94,17 +165,18 @@
     {
       "branch": "bioscience",
       "zone": "surgical-pharmacology",
-      "count": 557,
+      "count": 739,
       "chunks": [
         "./data/shards/bioscience/surgical-pharmacology/chunk-000.json",
         "./data/shards/bioscience/surgical-pharmacology/chunk-001.json",
-        "./data/shards/bioscience/surgical-pharmacology/chunk-002.json"
+        "./data/shards/bioscience/surgical-pharmacology/chunk-002.json",
+        "./data/shards/bioscience/surgical-pharmacology/chunk-003.json"
       ]
     },
     {
       "branch": "bioscience",
       "zone": "botany-natural-history",
-      "count": 1910,
+      "count": 1946,
       "chunks": [
         "./data/shards/bioscience/botany-natural-history/chunk-000.json",
         "./data/shards/bioscience/botany-natural-history/chunk-001.json",
@@ -121,7 +193,7 @@
     {
       "branch": "bioscience",
       "zone": "neuroscience-imaging",
-      "count": 471,
+      "count": 427,
       "chunks": [
         "./data/shards/bioscience/neuroscience-imaging/chunk-000.json",
         "./data/shards/bioscience/neuroscience-imaging/chunk-001.json",
@@ -131,35 +203,50 @@
     {
       "branch": "bioscience",
       "zone": "medical-genetics",
-      "count": 1412,
+      "count": 1143,
       "chunks": [
         "./data/shards/bioscience/medical-genetics/chunk-000.json",
         "./data/shards/bioscience/medical-genetics/chunk-001.json",
         "./data/shards/bioscience/medical-genetics/chunk-002.json",
         "./data/shards/bioscience/medical-genetics/chunk-003.json",
         "./data/shards/bioscience/medical-genetics/chunk-004.json",
-        "./data/shards/bioscience/medical-genetics/chunk-005.json",
-        "./data/shards/bioscience/medical-genetics/chunk-006.json",
-        "./data/shards/bioscience/medical-genetics/chunk-007.json"
+        "./data/shards/bioscience/medical-genetics/chunk-005.json"
+      ]
+    },
+    {
+      "branch": "computing",
+      "zone": "internet-protocols-ai",
+      "count": 331,
+      "chunks": [
+        "./data/shards/computing/internet-protocols-ai/chunk-000.json",
+        "./data/shards/computing/internet-protocols-ai/chunk-001.json"
+      ]
+    },
+    {
+      "branch": "computing",
+      "zone": "silicon-supercomputing",
+      "count": 527,
+      "chunks": [
+        "./data/shards/computing/silicon-supercomputing/chunk-000.json",
+        "./data/shards/computing/silicon-supercomputing/chunk-001.json",
+        "./data/shards/computing/silicon-supercomputing/chunk-002.json"
       ]
     },
     {
       "branch": "computing",
       "zone": "personal-computing-retro",
-      "count": 1146,
+      "count": 655,
       "chunks": [
         "./data/shards/computing/personal-computing-retro/chunk-000.json",
         "./data/shards/computing/personal-computing-retro/chunk-001.json",
         "./data/shards/computing/personal-computing-retro/chunk-002.json",
-        "./data/shards/computing/personal-computing-retro/chunk-003.json",
-        "./data/shards/computing/personal-computing-retro/chunk-004.json",
-        "./data/shards/computing/personal-computing-retro/chunk-005.json"
+        "./data/shards/computing/personal-computing-retro/chunk-003.json"
       ]
     },
     {
       "branch": "computing",
       "zone": "ancient-mechanical-calc",
-      "count": 731,
+      "count": 642,
       "chunks": [
         "./data/shards/computing/ancient-mechanical-calc/chunk-000.json",
         "./data/shards/computing/ancient-mechanical-calc/chunk-001.json",
@@ -169,19 +256,8 @@
     },
     {
       "branch": "computing",
-      "zone": "silicon-supercomputing",
-      "count": 713,
-      "chunks": [
-        "./data/shards/computing/silicon-supercomputing/chunk-000.json",
-        "./data/shards/computing/silicon-supercomputing/chunk-001.json",
-        "./data/shards/computing/silicon-supercomputing/chunk-002.json",
-        "./data/shards/computing/silicon-supercomputing/chunk-003.json"
-      ]
-    },
-    {
-      "branch": "computing",
       "zone": "ciphers-turing",
-      "count": 374,
+      "count": 325,
       "chunks": [
         "./data/shards/computing/ciphers-turing/chunk-000.json",
         "./data/shards/computing/ciphers-turing/chunk-001.json"
@@ -190,27 +266,16 @@
     {
       "branch": "computing",
       "zone": "synthesizers-digital-media",
-      "count": 456,
+      "count": 315,
       "chunks": [
         "./data/shards/computing/synthesizers-digital-media/chunk-000.json",
-        "./data/shards/computing/synthesizers-digital-media/chunk-001.json",
-        "./data/shards/computing/synthesizers-digital-media/chunk-002.json"
-      ]
-    },
-    {
-      "branch": "computing",
-      "zone": "internet-protocols-ai",
-      "count": 455,
-      "chunks": [
-        "./data/shards/computing/internet-protocols-ai/chunk-000.json",
-        "./data/shards/computing/internet-protocols-ai/chunk-001.json",
-        "./data/shards/computing/internet-protocols-ai/chunk-002.json"
+        "./data/shards/computing/synthesizers-digital-media/chunk-001.json"
       ]
     },
     {
       "branch": "industrial",
       "zone": "rail-maritime-transport",
-      "count": 905,
+      "count": 928,
       "chunks": [
         "./data/shards/industrial/rail-maritime-transport/chunk-000.json",
         "./data/shards/industrial/rail-maritime-transport/chunk-001.json",
@@ -222,7 +287,7 @@
     {
       "branch": "industrial",
       "zone": "telegraph-wireless",
-      "count": 553,
+      "count": 571,
       "chunks": [
         "./data/shards/industrial/telegraph-wireless/chunk-000.json",
         "./data/shards/industrial/telegraph-wireless/chunk-001.json",
@@ -232,7 +297,7 @@
     {
       "branch": "industrial",
       "zone": "materials-metallurgy",
-      "count": 1380,
+      "count": 1528,
       "chunks": [
         "./data/shards/industrial/materials-metallurgy/chunk-000.json",
         "./data/shards/industrial/materials-metallurgy/chunk-001.json",
@@ -240,23 +305,23 @@
         "./data/shards/industrial/materials-metallurgy/chunk-003.json",
         "./data/shards/industrial/materials-metallurgy/chunk-004.json",
         "./data/shards/industrial/materials-metallurgy/chunk-005.json",
-        "./data/shards/industrial/materials-metallurgy/chunk-006.json"
+        "./data/shards/industrial/materials-metallurgy/chunk-006.json",
+        "./data/shards/industrial/materials-metallurgy/chunk-007.json"
       ]
     },
     {
       "branch": "industrial",
       "zone": "robotics-automation",
-      "count": 409,
+      "count": 292,
       "chunks": [
         "./data/shards/industrial/robotics-automation/chunk-000.json",
-        "./data/shards/industrial/robotics-automation/chunk-001.json",
-        "./data/shards/industrial/robotics-automation/chunk-002.json"
+        "./data/shards/industrial/robotics-automation/chunk-001.json"
       ]
     },
     {
       "branch": "industrial",
       "zone": "print-mechanics-power",
-      "count": 1690,
+      "count": 1560,
       "chunks": [
         "./data/shards/industrial/print-mechanics-power/chunk-000.json",
         "./data/shards/industrial/print-mechanics-power/chunk-001.json",
@@ -265,27 +330,25 @@
         "./data/shards/industrial/print-mechanics-power/chunk-004.json",
         "./data/shards/industrial/print-mechanics-power/chunk-005.json",
         "./data/shards/industrial/print-mechanics-power/chunk-006.json",
-        "./data/shards/industrial/print-mechanics-power/chunk-007.json",
-        "./data/shards/industrial/print-mechanics-power/chunk-008.json"
+        "./data/shards/industrial/print-mechanics-power/chunk-007.json"
       ]
     },
     {
       "branch": "industrial",
       "zone": "photography-cinema",
-      "count": 1115,
+      "count": 925,
       "chunks": [
         "./data/shards/industrial/photography-cinema/chunk-000.json",
         "./data/shards/industrial/photography-cinema/chunk-001.json",
         "./data/shards/industrial/photography-cinema/chunk-002.json",
         "./data/shards/industrial/photography-cinema/chunk-003.json",
-        "./data/shards/industrial/photography-cinema/chunk-004.json",
-        "./data/shards/industrial/photography-cinema/chunk-005.json"
+        "./data/shards/industrial/photography-cinema/chunk-004.json"
       ]
     },
     {
       "branch": "instruments",
       "zone": "horology-navigation",
-      "count": 1046,
+      "count": 1034,
       "chunks": [
         "./data/shards/instruments/horology-navigation/chunk-000.json",
         "./data/shards/instruments/horology-navigation/chunk-001.json",
@@ -298,7 +361,7 @@
     {
       "branch": "instruments",
       "zone": "optics-astronomy",
-      "count": 850,
+      "count": 970,
       "chunks": [
         "./data/shards/instruments/optics-astronomy/chunk-000.json",
         "./data/shards/instruments/optics-astronomy/chunk-001.json",
@@ -310,7 +373,7 @@
     {
       "branch": "instruments",
       "zone": "chemistry-spectroscopy",
-      "count": 578,
+      "count": 529,
       "chunks": [
         "./data/shards/instruments/chemistry-spectroscopy/chunk-000.json",
         "./data/shards/instruments/chemistry-spectroscopy/chunk-001.json",
@@ -320,7 +383,7 @@
     {
       "branch": "instruments",
       "zone": "electromagnetism-nuclear",
-      "count": 774,
+      "count": 662,
       "chunks": [
         "./data/shards/instruments/electromagnetism-nuclear/chunk-000.json",
         "./data/shards/instruments/electromagnetism-nuclear/chunk-001.json",
@@ -331,7 +394,7 @@
     {
       "branch": "instruments",
       "zone": "quantum-metrology",
-      "count": 360,
+      "count": 303,
       "chunks": [
         "./data/shards/instruments/quantum-metrology/chunk-000.json",
         "./data/shards/instruments/quantum-metrology/chunk-001.json"

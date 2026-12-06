@@ -234,6 +234,7 @@ export function shardItemToResolved(s: ShardItemSummary): ResolvedArchive {
     },
     summary: { zh: s.summaryZh, en: s.subtitle.en },
     tags: s.tags,
+    parts: s.parts,
     contributors: ['NASA / Batch-Ingest'],
     resolvedFollows: [],
     resolvedPrecedes: [],

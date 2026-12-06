@@ -25,9 +25,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q474472）的「暗淡藍點」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -63,9 +61,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2534926）的「航海家」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -102,9 +98,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q155311）的「航海家計畫」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -141,9 +135,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q156315）的「旅行者金唱片」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -181,9 +173,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q14545062）的「古代金属工艺：images on the Voyager Golden Record」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -220,9 +210,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q48469）的「航行者1號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -259,9 +247,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q48475）的「旅行者2号」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -299,9 +285,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1431796）的「鲁坦旅行者」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -339,9 +323,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1474724）的「邁希夫二號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -378,9 +360,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q6458519）的「维基数据航空航天档案：LG Voyager」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -417,9 +397,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1346566）的「扬帆」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -433,7 +411,7 @@
   {
     "id": "wd-q6718014",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -456,13 +434,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q6718014）的「维基数据航空航天档案：MS Clipper Ranger」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -494,9 +470,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q412）的「先驅者鍍金鋁板」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -533,9 +507,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q190108）的「先鋒計劃」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -572,9 +544,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q54287）的「SS-20导弹」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -588,7 +558,7 @@
   {
     "id": "wd-q3388919",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -611,23 +581,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3388919）的「维基数据航空航天档案：Pioneer Days」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "pioneer",
-        "probe"
+        "航空"
       ]
     }
   },
   {
     "id": "wd-q112917023",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -650,16 +617,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q112917023）的「维基数据航空航天档案：The Pioneer」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "pioneer",
-        "probe"
+        "航空"
       ]
     }
   },
@@ -689,9 +653,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q59103）的「先驱者10号」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -705,7 +667,7 @@
   {
     "id": "wd-q102346330",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1936,
@@ -728,23 +690,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q102346330）的「维基数据航空航天档案：Former Officers' Mess of the Pioneer School I (10)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "pioneer",
-        "probe"
+        "航空"
       ]
     }
   },
   {
     "id": "wd-q87349268",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -767,23 +726,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q87349268）的「维基数据航空航天档案：Pioneer Trails」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "pioneer",
-        "probe"
+        "航空"
       ]
     }
   },
   {
     "id": "wd-q3388920",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -806,16 +762,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3388920）的「维基数据航空航天档案：The Pioneer Scout」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "pioneer",
-        "probe"
+        "航空"
       ]
     }
   },
@@ -845,9 +798,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q59113）的「先驱者11号」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -861,7 +812,7 @@
   {
     "id": "wd-q106960386",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -884,16 +835,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106960386）的「维基数据航空航天档案：Pioneer Memorial Museum」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "pioneer",
-        "probe"
+        "航空"
       ]
     }
   },
@@ -923,9 +871,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1187441）的「先驱者P-30 (Y)号」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -939,7 +885,7 @@
   {
     "id": "wd-q16986273",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -962,16 +908,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16986273）的「维基数据航空航天档案：Cassini retirement」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "cassini",
-        "probe"
+        "航空"
       ]
     }
   },
@@ -1001,9 +944,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q165585）的「卡西尼－惠更斯号」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1040,9 +981,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2941291）的「卡西尼号」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1079,9 +1018,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q714789）的「惠更斯号」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1094,7 +1031,7 @@
   {
     "id": "wd-q1791012",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -1117,23 +1054,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1791012）的「维基数据航空航天档案：Cassini–Huygens timeline」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "cassini",
-        "probe"
+        "航空"
       ]
     }
   },
   {
     "id": "wd-q17598919",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "rocketry-apollo",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -1156,16 +1090,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17598919）的「航天器：Juno spacecraft bound for Jupiter」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "juno",
-        "probe"
+        "spacecraft"
       ]
     }
   },
@@ -1195,9 +1126,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q48546）的「朱诺号」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1234,9 +1163,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q140164599）的「维基数据航空航天档案：New Horizons 2013」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -1273,9 +1200,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q104251084）的「维基数据航空航天档案：New Horizons」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -1312,9 +1237,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q90451727）的「亞歷山大大帝：在版圖的最前線」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1350,9 +1273,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q43008128）的「维基数据航空航天档案：New Horizons Dome Theater & Planetarium」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -1389,9 +1310,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q140164535）的「维基数据航空航天档案：New Horizons 2000 Belize」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -1428,9 +1347,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105425030）的「“伽利略”号木星探测器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -1468,9 +1385,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q182008）的「伽利略号探测器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -1485,7 +1400,7 @@
   {
     "id": "wd-q7437440",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -1508,23 +1423,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7437440）的「维基数据航空航天档案：Scott Viking 1」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "viking",
-        "probe"
+        "航空"
       ]
     }
   },
   {
     "id": "wd-q21208645",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -1547,16 +1459,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q21208645）的「维基数据航空航天档案：Viking Link」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "viking",
-        "probe"
+        "航空"
       ]
     }
   },
@@ -1586,9 +1495,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q407888）的「维基数据航空航天档案：Air Viking」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1625,9 +1532,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q207164）的「2001火星奧德賽號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1640,7 +1545,7 @@
   {
     "id": "wd-q4026848",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -1663,13 +1568,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4026848）的「维基数据航空航天档案：Mars Climate Sounder」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -1701,9 +1604,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1110462）的「玛西斯雷达」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1739,9 +1640,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q559463）的「小獵犬2號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1777,9 +1676,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q205672）的「火星快車號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1815,9 +1712,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4387008）的「三菱Maven」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1830,7 +1725,7 @@
   {
     "id": "wd-q140144292",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -1853,13 +1748,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q140144292）的「维基数据航空航天档案：Intrepid Maven Oasis」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -1868,7 +1761,7 @@
   {
     "id": "wd-q140144320",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -1891,13 +1784,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q140144320）的「维基数据航空航天档案：Intrepid Maven 25」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -1929,9 +1820,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q327075）的「火星大气与挥发物演化任务」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1967,9 +1856,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2090722）的「火星微量氣體任務衛星」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2005,9 +1892,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q206300）的「火星全球探勘者號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2043,9 +1928,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q331778）的「月球勘测轨道飞行器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2058,7 +1941,7 @@
   {
     "id": "wd-q124653753",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -2081,13 +1964,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q124653753）的「维基数据航空航天档案：Lunar Reconnaissance Orbiter Camera」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2119,9 +2000,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q49055）的「克萊門汀號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2157,9 +2036,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q649336）的「大西洋月鰺」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2172,7 +2049,7 @@
   {
     "id": "wd-q13565124",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -2195,13 +2072,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q13565124）的「维基数据航空航天档案：Taenaris selene」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2210,7 +2085,7 @@
   {
     "id": "wd-q99455357",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -2233,13 +2108,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q99455357）的「维基数据航空航天档案：Selene」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2248,7 +2121,7 @@
   {
     "id": "wd-q1404657",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -2271,13 +2144,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1404657）的「维基数据航空航天档案：HMS Selene」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2286,7 +2157,7 @@
   {
     "id": "wd-q52210437",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1713,
@@ -2309,13 +2180,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q52210437）的「维基数据航空航天档案：Diana (Selene) and Endymion」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2324,7 +2193,7 @@
   {
     "id": "wd-q99666056",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1886,
@@ -2347,13 +2216,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q99666056）的「维基数据航空航天档案：Selene」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2362,7 +2229,7 @@
   {
     "id": "wd-q64521842",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1630,
@@ -2385,13 +2252,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q64521842）的「维基数据航空航天档案：Selene and Endymion」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2423,9 +2288,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1235172）的「卢娜」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2438,7 +2301,7 @@
   {
     "id": "wd-q116286901",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -2461,13 +2324,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116286901）的「维基数据航空航天档案：Marble sarcophagus with the myth of Selene and Endymion」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2476,7 +2337,7 @@
   {
     "id": "wd-q126008777",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -2499,13 +2360,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q126008777）的「维基数据航空航天档案：Sarcophagus of Selene and Endymion」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2514,7 +2373,7 @@
   {
     "id": "wd-q17338673",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1680,
@@ -2537,13 +2396,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17338673）的「维基数据航空航天档案：Selene and Endymion」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2552,7 +2409,7 @@
   {
     "id": "wd-q111439601",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1600,
@@ -2575,13 +2432,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q111439601）的「维基数据航空航天档案：Pan and Selene」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2590,7 +2445,7 @@
   {
     "id": "wd-q115610429",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -2613,13 +2468,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q115610429）的「维基数据航空航天档案：Sarcophagus Selene & Endymion」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2628,7 +2481,7 @@
   {
     "id": "wd-q13227832",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -2651,13 +2504,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q13227832）的「维基数据航空航天档案：Acrosterigma selene」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2666,7 +2517,7 @@
   {
     "id": "wd-q20879962",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1770,
@@ -2689,13 +2540,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q20879962）的「维基数据航空航天档案：Selene and Endymion」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2727,9 +2576,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q825069）的「隆背月鰺」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2742,7 +2589,7 @@
   {
     "id": "wd-q119877322",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -2765,13 +2612,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q119877322）的「维基数据航空航天档案：Selene and Endymion」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2780,7 +2625,7 @@
   {
     "id": "wd-q105296753",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1600,
@@ -2803,13 +2648,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105296753）的「维基数据航空航天档案：Landscape with Hermes, Helios and Selene.」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2818,7 +2661,7 @@
   {
     "id": "wd-q17319736",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1670,
@@ -2841,13 +2684,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17319736）的「维基数据航空航天档案：Selene and Endymion」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -2879,9 +2720,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q49011）的「月船1号」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2917,9 +2756,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3406955）的「月船计划」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2955,9 +2792,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q325065）的「月船2号」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2970,7 +2805,7 @@
   {
     "id": "wd-q123509491",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -2993,13 +2828,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q123509491）的「维基数据航空航天档案：Chandrayaan-4」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -3031,9 +2864,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q65049774）的「月船3号」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3069,9 +2900,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q182539）的「信使号」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3107,9 +2936,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q48558）的「曙光號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3145,9 +2972,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q217188）的「會合-舒梅克號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3183,9 +3008,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q205747）的「星尘号」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3198,7 +3021,7 @@
   {
     "id": "wd-q112958759",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -3221,13 +3044,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q112958759）的「维基数据航空航天档案：Deep Impact Impactor」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -3259,9 +3080,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q208231）的「深度撞击号」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3273,8 +3092,8 @@
   },
   {
     "id": "wd-q604428",
-    "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "branch": "instruments",
+    "zone": "chemistry-spectroscopy",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -3297,22 +3116,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q604428）的「太陽系起源、光谱解析、资源识别、安全保障、小行星风化层探索者」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "probe"
+        "光谱"
       ]
     }
   },
   {
     "id": "wd-q122830789",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -3335,13 +3152,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q122830789）的「维基数据航空航天档案：NASA's OSIRIS-REx arrives in Houston, US after returning asteroid samples to Earth」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -3373,9 +3188,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q124613090）的「航天器：OSIRIS-REx Sample Return Capsule」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3411,9 +3224,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q113169）的「貝皮可倫坡號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3426,7 +3237,7 @@
   {
     "id": "wd-q28472819",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -3449,13 +3260,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q28472819）的「维基数据航空航天档案：Mercury Magnetospheric Orbiter」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -3464,7 +3273,7 @@
   {
     "id": "wd-q28472827",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -3487,13 +3296,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q28472827）的「维基数据航空航天档案：Mercury Planetary Orbiter」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -3525,9 +3332,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q899091）的「帕克太陽探測器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3563,9 +3368,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q59131）的「水手10號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3579,7 +3382,7 @@
   {
     "id": "wd-q123593399",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1952,
@@ -3602,16 +3405,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q123593399）的「维基数据航空航天档案：Pilot Mariner Mk II」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "mariner",
-        "probe"
+        "航空"
       ]
     }
   },
@@ -3641,9 +3441,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q202894）的「水手號計劃」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3680,9 +3478,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q208984）的「水手2號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3696,7 +3492,7 @@
   {
     "id": "wd-q7871546",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -3719,16 +3515,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7871546）的「维基数据航空航天档案：USS Mariner」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "mariner",
-        "probe"
+        "航空"
       ]
     }
   },
@@ -3758,9 +3551,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q213506）的「水手5號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3774,7 +3565,7 @@
   {
     "id": "wd-q23917405",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -3797,16 +3588,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q23917405）的「维基数据航空航天档案：5 Mariner」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "mariner",
-        "probe"
+        "航空"
       ]
     }
   },
@@ -3836,9 +3624,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1538864）的「PBM水手型飛艇」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3875,9 +3661,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1152178）的「海洋水手號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3891,7 +3675,7 @@
   {
     "id": "wd-q719710",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -3914,16 +3698,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q719710）的「维基数据航空航天档案：Mariner 6 and 7」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "mariner",
-        "probe"
+        "航空"
       ]
     }
   },
@@ -3953,9 +3734,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4281486）的「水手6號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3969,7 +3748,7 @@
   {
     "id": "wd-q24039444",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -3992,16 +3771,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q24039444）的「维基数据航空航天档案：GSI Mariner」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "mariner",
-        "probe"
+        "航空"
       ]
     }
   },
@@ -4031,9 +3807,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q9178422）的「水手7號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4070,9 +3844,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q708177）的「老水手之歌 (鐵娘子歌曲)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4086,7 +3858,7 @@
   {
     "id": "wd-q4441192",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4109,16 +3881,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4441192）的「维基数据航空航天档案：The Ancient Mariner」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "mariner",
-        "probe"
+        "航空"
       ]
     }
   },
@@ -4148,9 +3917,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q123496887）的「维基数据航空航天档案：Mariner-K」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4164,7 +3931,7 @@
   {
     "id": "wd-q4654259",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4187,16 +3954,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4654259）的「维基数据航空航天档案：ASJA Viking II」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "viking",
-        "probe"
+        "航空"
       ]
     }
   },
@@ -4226,9 +3990,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q212131）的「維京2號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4242,7 +4004,7 @@
   {
     "id": "wd-q141663014",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4265,16 +4027,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q141663014）的「维基数据航空航天档案：Viking signs」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "viking",
-        "probe"
+        "航空"
       ]
     }
   },
@@ -4304,9 +4063,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4141649）的「维基数据航空航天档案：Viking Wind Farm」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4343,9 +4100,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q594496）的「維克斯VC.1維京」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4382,9 +4137,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4009580）的「维纳斯和丘比特」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4420,9 +4173,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q131397）的「维伦多尔夫的维纳斯」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4458,9 +4209,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q152800）的「金星7號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4496,9 +4245,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4009570）的「维纳斯与阿多尼斯」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4534,9 +4281,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q151047）的「维纳斯的诞生」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4549,7 +4294,7 @@
   {
     "id": "wd-q7920622",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1550,
@@ -4572,13 +4317,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7920622）的「维基数据航空航天档案：Venus and Music」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -4610,9 +4353,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2393412）的「维纳斯、武尔坎努斯和玛尔斯」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4648,9 +4389,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q615629）的「黑色维纳斯」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4663,7 +4402,7 @@
   {
     "id": "wd-q45896010",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1509,
@@ -4686,13 +4425,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q45896010）的「维基数据航空航天档案：Venus and Cupid」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -4701,7 +4438,7 @@
   {
     "id": "wd-q19911647",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1638,
@@ -4724,13 +4461,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q19911647）的「维基数据航空航天档案：Venus and Adonis」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -4762,9 +4497,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q728292）的「金星9號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4777,7 +4510,7 @@
   {
     "id": "wd-q4009572",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1560,
@@ -4800,13 +4533,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4009572）的「维基数据航空航天档案：Venus and Adonis」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -4815,7 +4546,7 @@
   {
     "id": "wd-q28070811",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1656,
@@ -4838,13 +4569,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q28070811）的「维基数据航空航天档案：Venus and Cupid」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -4853,7 +4582,7 @@
   {
     "id": "wd-q116968120",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1649,
@@ -4876,13 +4605,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116968120）的「维基数据航空航天档案：Venus and Cupid」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -4914,9 +4641,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q372064）的「金星13號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4952,9 +4677,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q727875）的「乌尔比诺的维纳斯」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4990,9 +4713,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2293953）的「维纳斯与战神」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5028,9 +4749,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3143）的「木衛二」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5043,7 +4762,7 @@
   {
     "id": "wd-q35282076",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -5066,13 +4785,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q35282076）的「维基数据航空航天档案：Castle of the Luna family」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -5104,9 +4821,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1159913）的「月球1号」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5142,9 +4857,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1159927）的「月球2号」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5157,7 +4870,7 @@
   {
     "id": "wd-q29361130",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -5180,13 +4893,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q29361130）的「维基数据航空航天档案：palacio de los Luna」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -5218,9 +4929,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q34951）的「佩什吕纳」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5233,7 +4942,7 @@
   {
     "id": "wd-q58425793",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1908,
@@ -5256,13 +4965,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q58425793）的「维基数据航空航天档案：Venice (\"Fra sole e luna\")」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "deep-space-probes"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]

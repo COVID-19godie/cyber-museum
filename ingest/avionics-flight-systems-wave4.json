@@ -3078,7 +3078,7 @@
   {
     "id": "smg-co29722",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1930,
@@ -3106,10 +3106,11 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "airship"
+        "airship",
+        "航空"
       ]
     }
   },
@@ -3534,7 +3535,7 @@
   {
     "id": "smg-co240829",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1940,
@@ -3562,10 +3563,11 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "altimeter"
+        "aircraft",
+        "航空"
       ]
     }
   },
@@ -3648,7 +3650,7 @@
   {
     "id": "smg-co30060",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1911,
@@ -3676,10 +3678,11 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "airship"
+        "airship",
+        "航空"
       ]
     }
   }

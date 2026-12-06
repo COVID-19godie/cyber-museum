@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "kajiya-rendering-equation",
+  "branch": "algorithms",
+  "zone": "computer-graphics-rendering",
+  "provenanceType": "authoritative",
+  "year": 1986,
+  "yearLabel": "1986",
+  "title": {
+    "zh": "Kajiya 渲染方程与蒙特卡洛路径追踪",
+    "en": "Kajiya Rendering Equation & Monte Carlo Path Tracing"
+  },
+  "subtitle": {
+    "zh": "用 Fredholm 积分方程统一全局光照、焦散与软阴影的真实感图形学圣杯",
+    "en": "Unifying Global Illumination, Caustics, and Soft Shadows via Integral Transport"
+  },
+  "institution": {
+    "name": "Caltech / ACM SIGGRAPH",
+    "accessionNumber": "SIGGRAPH-1986-KAJIYA-RENDERING",
+    "country": "USA"
+  },
+  "license": "Public Domain (Historical Paper)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://dl.acm.org/doi/10.1145/15922.15902",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Rendering_eq.png"
+  },
+  "specs": [
+    {
+      "label": "核心方程",
+      "value": "L_o(x, ω_o) = L_e(x, ω_o) + ∫_Ω f_r(x, ω_i, ω_o) L_i(x, ω_i) (ω_i · n) dω_i"
+    },
+    {
+      "label": "求解方法",
+      "value": "蒙特卡洛路径追踪（Monte Carlo Path Tracing）"
+    }
+  ],
+  "summary": {
+    "zh": "1986 年加州理工学院詹姆斯·卡吉亚在 SIGGRAPH 提出渲染方程与路径追踪算法，首次用能量守恒积分方程统一描述光线在场景中的无穷次反弹，成为现代电影特效与实时光追引擎的理论总纲。",
+    "en": "Presented by James Kajiya at SIGGRAPH 1986, the Rendering Equation formalized light transport as an energy-conserving integral equation, introducing Monte Carlo path tracing as the foundation of photorealistic CGI."
+  },
+  "lineage": {
+    "follows": [
+      "newton-leibniz-calculus",
+      "grassmann-linear-algebra-vectors"
+    ]
+  },
+  "tags": [
+    "Rendering Equation",
+    "Path Tracing",
+    "Computer Graphics",
+    "SIGGRAPH",
+    "Monte Carlo"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

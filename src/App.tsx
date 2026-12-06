@@ -4,6 +4,7 @@ import { TopNav, type ActiveRoute } from './components/TopNav';
 import { EditorialLobby } from './components/EditorialLobby';
 import { PavilionView } from './components/PavilionView';
 import { TimelineDrawer } from './components/TimelineDrawer';
+import { GlobalSearchModal } from './components/GlobalSearchModal';
 import { LEGACY_REPLICAS } from './data/legacyReplicas';
 import { SCHOOL_LAB } from './data/schoolLab';
 import { RETRO_AUDIO_BY_ID } from './data/retroAudioExhibits';
@@ -39,12 +40,13 @@ const REPO_URL = 'https://github.com/COVID-19godie/cyber-museum';
 
 function parseHash(): ActiveRoute {
   const hash = window.location.hash || '#/';
-  const mPav = hash.match(/^#\/pavilion\/([a-z-]+)(?:\/(story|gallery))?/);
+  const mPav = hash.match(/^#\/pavilion\/([a-z-]+)(?:\/(story|gallery|timeline))?(?:\/zone\/([a-z0-9-]+))?/);
   if (mPav) {
     return {
       view: 'pavilion',
       branch: mPav[1] as ScienceBranchId,
-      mode: (mPav[2] as 'story' | 'gallery') ?? 'gallery',
+      mode: (mPav[2] as 'gallery' | 'story' | 'timeline') ?? 'gallery',
+      zone: mPav[3],
     };
   }
   const mMus = hash.match(/^#\/imuseum(?:\/([a-z0-9-]+))?/);
@@ -63,7 +65,12 @@ function parseHash(): ActiveRoute {
 
 function toHash(route: ActiveRoute): string {
   if (route.view === 'pavilion') {
-    return `#/pavilion/${route.branch}${route.mode === 'story' ? '/story' : ''}`;
+    const modePart =
+      route.mode === 'story' ? '/story' : route.mode === 'timeline' ? '/timeline' : '/gallery';
+    const zonePart = route.zone ? `/zone/${route.zone}` : '';
+    return route.zone
+      ? `#/pavilion/${route.branch}${modePart}${zonePart}`
+      : `#/pavilion/${route.branch}${route.mode === 'story' || route.mode === 'timeline' ? modePart : ''}`;
   }
   if (route.view === 'imuseum') {
     return route.museumId ? `#/imuseum/${route.museumId}` : '#/imuseum';
@@ -85,6 +92,7 @@ export function App() {
   const [route, setRoute] = useState<ActiveRoute>(() => parseHash());
   const [theme, setTheme] = useState<'daylight' | 'space'>('daylight');
   const [timelineOpen, setTimelineOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
   const [replicaFocus, setReplicaFocus] = useState<string | undefined>(undefined);
   const [shardManifest, setShardManifest] = useState<CatalogShardManifest | null>(null);
   const [transientExhibit, setTransientExhibit] = useState<ResolvedArchive | null>(null);
@@ -118,6 +126,17 @@ export function App() {
     const onHash = () => setRoute(parseHash());
     window.addEventListener('hashchange', onHash);
     return () => window.removeEventListener('hashchange', onHash);
+  }, []);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setSearchOpen((v) => !v);
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
   }, []);
 
   const navigate = (next: ActiveRoute) => {
@@ -157,6 +176,7 @@ export function App() {
         }}
         onToggleTheme={() => setTheme((t) => (t === 'daylight' ? 'space' : 'daylight'))}
         onOpenTimeline={() => setTimelineOpen(true)}
+        onOpenSearch={() => setSearchOpen(true)}
         repoUrl={REPO_URL}
       />
 
@@ -165,14 +185,18 @@ export function App() {
           archives={archives}
           curations={curations}
           museumsById={museumsById}
+          shardManifest={shardManifest}
           totalShardedCount={shardManifest?.totalCount ?? archives.length}
           onOpenExhibit={(id) => openExhibit(id)}
           onOpenCuration={(curationId) => navigate({ view: 'scrolly', curationId })}
-          onOpenPavilion={(branch) => navigate({ view: 'pavilion', branch, mode: 'gallery' })}
+          onOpenPavilion={(branch, zone) =>
+            navigate({ view: 'pavilion', branch, mode: 'gallery', zone })
+          }
           onOpenMuseum={(museumId) => navigate({ view: 'imuseum', museumId })}
           onOpenVision={() => navigate({ view: 'vision' })}
           onOpenStudio={() => navigate({ view: 'studio' })}
           onOpenSchool={() => navigate({ view: 'school' })}
+          onOpenReplicas={() => navigate({ view: 'replicas' })}
         />
       )}
 
@@ -180,11 +204,22 @@ export function App() {
         <PavilionView
           branch={route.branch}
           mode={route.mode ?? 'gallery'}
+          initialZone={route.zone}
           archives={archives}
           curations={curations}
           byId={byId}
           shardManifest={shardManifest}
-          onChangeMode={(m) => navigate({ view: 'pavilion', branch: route.branch, mode: m })}
+          onChangeMode={(m) =>
+            navigate({ view: 'pavilion', branch: route.branch, mode: m, zone: route.zone })
+          }
+          onSelectZone={(z) =>
+            navigate({
+              view: 'pavilion',
+              branch: route.branch,
+              mode: 'gallery',
+              zone: z === 'all' ? undefined : z,
+            })
+          }
           onOpenExhibit={(id, fallback) => openExhibit(id, fallback)}
           onSelectCuration={(curationId) => navigate({ view: 'scrolly', curationId })}
         />
@@ -274,6 +309,23 @@ export function App() {
         archives={archives}
         onClose={() => setTimelineOpen(false)}
         onSelectExhibit={(id) => openExhibit(id)}
+      />
+
+      <GlobalSearchModal
+        open={searchOpen}
+        onClose={() => setSearchOpen(false)}
+        archives={archives}
+        curations={curations}
+        onOpenExhibit={(id) => openExhibit(id)}
+        onOpenPavilion={(branch, zone) =>
+          navigate({ view: 'pavilion', branch, mode: 'gallery', zone })
+        }
+        onOpenCuration={(curationId) => navigate({ view: 'scrolly', curationId })}
+        onOpenReplica={(repId) => {
+          setReplicaFocus(repId);
+          navigate({ view: 'replicas' });
+        }}
+        onOpenSchool={(labId) => navigate({ view: 'school', labId })}
       />
     </>
   );

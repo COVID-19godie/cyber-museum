@@ -154,7 +154,7 @@
   {
     "id": "smg-co8665081",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1945,
@@ -182,10 +182,11 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "concorde"
+        "aircraft",
+        "航空"
       ]
     }
   },
@@ -1598,7 +1599,7 @@
   {
     "id": "smg-co29774",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -1626,10 +1627,11 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "concorde"
+        "aircraft",
+        "航空"
       ]
     }
   },
@@ -2472,7 +2474,7 @@
   {
     "id": "smg-co202601",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -2500,10 +2502,11 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "concorde"
+        "aircraft",
+        "航空"
       ]
     }
   },
@@ -2548,7 +2551,7 @@
   {
     "id": "smg-co29890",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -2576,10 +2579,11 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "concorde"
+        "aviation",
+        "航空"
       ]
     }
   },
@@ -2624,7 +2628,7 @@
   {
     "id": "smg-co8592239",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -2652,10 +2656,11 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "concorde"
+        "aircraft",
+        "航空"
       ]
     }
   },
@@ -2996,7 +3001,7 @@
   {
     "id": "smg-co8408376",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "rocketry-apollo",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -3024,8 +3029,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "火箭"
       ]
@@ -3071,8 +3076,8 @@
   },
   {
     "id": "smg-co240776",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1955,
@@ -3100,8 +3105,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -3109,8 +3114,8 @@
   },
   {
     "id": "smg-co240812",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1955,
@@ -3138,17 +3143,17 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "tunnel"
       ]
     }
   },
   {
     "id": "smg-co240780",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1955,
@@ -3176,8 +3181,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -3185,8 +3190,8 @@
   },
   {
     "id": "smg-co201953",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3214,8 +3219,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -3223,8 +3228,8 @@
   },
   {
     "id": "smg-co240820",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1945,
@@ -3252,8 +3257,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -3261,8 +3266,8 @@
   },
   {
     "id": "smg-co201913",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3290,17 +3295,17 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "tunnel"
       ]
     }
   },
   {
     "id": "smg-co240871",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1948,
@@ -3328,8 +3333,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -3337,8 +3342,8 @@
   },
   {
     "id": "smg-co240844",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1948,
@@ -3366,8 +3371,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -3375,8 +3380,8 @@
   },
   {
     "id": "smg-co8406932",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3404,8 +3409,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -3413,8 +3418,8 @@
   },
   {
     "id": "smg-co8415179",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3442,8 +3447,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -3451,8 +3456,8 @@
   },
   {
     "id": "smg-co240715",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3480,8 +3485,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -3489,8 +3494,8 @@
   },
   {
     "id": "smg-co203129",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3518,8 +3523,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -3527,8 +3532,8 @@
   },
   {
     "id": "smg-co29742",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3556,8 +3561,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -3565,8 +3570,8 @@
   },
   {
     "id": "smg-co203127",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3594,8 +3599,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -3604,7 +3609,7 @@
   {
     "id": "smg-co8415261",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3632,17 +3637,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co8415264",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3670,17 +3676,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co8415259",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3708,17 +3715,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co8415253",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3746,17 +3754,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co29743",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3784,8 +3793,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -3794,7 +3803,7 @@
   {
     "id": "smg-co8415260",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3822,17 +3831,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co8415258",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3860,17 +3870,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co8415257",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3898,17 +3909,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co8415265",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3936,17 +3948,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co8415255",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3974,17 +3987,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co8415262",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4012,17 +4026,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co8415266",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4050,17 +4065,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co8415267",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4088,17 +4104,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co8415254",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4126,17 +4143,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co413015",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1940,
@@ -4164,17 +4182,17 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "balance"
+        "tunnel"
       ]
     }
   },
   {
     "id": "smg-co8415256",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4202,17 +4220,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co8415263",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4240,17 +4259,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co203128",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4278,17 +4298,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co201971",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4316,8 +4337,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -4325,8 +4346,8 @@
   },
   {
     "id": "smg-co240768",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -4354,8 +4375,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -4363,8 +4384,8 @@
   },
   {
     "id": "smg-co203133",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4392,8 +4413,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -4401,8 +4422,8 @@
   },
   {
     "id": "smg-co432210",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1980,
@@ -4430,8 +4451,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -4439,8 +4460,8 @@
   },
   {
     "id": "smg-co8064855",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4468,8 +4489,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -4478,7 +4499,7 @@
   {
     "id": "smg-co8417468",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1948,
@@ -4506,17 +4527,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co432213",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1980,
@@ -4544,8 +4566,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -4553,8 +4575,8 @@
   },
   {
     "id": "smg-co412894",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -4582,8 +4604,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -4591,8 +4613,8 @@
   },
   {
     "id": "smg-co202729",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4620,8 +4642,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -4629,8 +4651,8 @@
   },
   {
     "id": "smg-co412925",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1965,
@@ -4658,8 +4680,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -4667,8 +4689,8 @@
   },
   {
     "id": "smg-co202359",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4696,17 +4718,17 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "propeller"
+        "tunnel"
       ]
     }
   },
   {
     "id": "smg-co240713",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4734,8 +4756,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -4744,7 +4766,7 @@
   {
     "id": "smg-co8730661",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1916,
@@ -4772,17 +4794,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "propeller"
+        "propeller",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co202227",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4810,17 +4833,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "propeller"
+        "propeller",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co202374",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4848,17 +4872,17 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "iss"
+        "tunnel"
       ]
     }
   },
   {
     "id": "smg-co201941",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4886,17 +4910,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co8410799",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1956,
@@ -4924,8 +4949,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -4934,7 +4959,7 @@
   {
     "id": "smg-co202596",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4962,17 +4987,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co412932",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "rocketry-apollo",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1952,
@@ -5000,8 +5026,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "rocket",
         "火箭"
@@ -5010,8 +5036,8 @@
   },
   {
     "id": "smg-co8414467",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -5039,8 +5065,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -5048,8 +5074,8 @@
   },
   {
     "id": "smg-co201987",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -5077,8 +5103,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -5086,8 +5112,8 @@
   },
   {
     "id": "smg-co202735",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -5115,17 +5141,17 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "iss"
+        "tunnel"
       ]
     }
   },
   {
     "id": "smg-co202710",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -5153,8 +5179,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -5162,8 +5188,8 @@
   },
   {
     "id": "smg-co202224",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -5191,8 +5217,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -5200,8 +5226,8 @@
   },
   {
     "id": "smg-co8406934",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -5229,17 +5255,17 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "tunnel"
       ]
     }
   },
   {
     "id": "smg-co202182",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -5267,17 +5293,17 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "tunnel"
       ]
     }
   },
   {
     "id": "smg-co8730720",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1916,
@@ -5305,17 +5331,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "propeller"
+        "propeller",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co8730719",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1916,
@@ -5343,17 +5370,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "propeller"
+        "propeller",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co8730711",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1916,
@@ -5381,17 +5409,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "propeller"
+        "propeller",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co240873",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1955,
@@ -5419,8 +5448,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -5429,7 +5458,7 @@
   {
     "id": "smg-co8730710",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1916,
@@ -5457,17 +5486,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "propeller"
+        "propeller",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co8730709",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1916,
@@ -5495,17 +5525,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "propeller"
+        "propeller",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co202830",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -5533,8 +5564,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -5543,7 +5574,7 @@
   {
     "id": "smg-co8417470",
     "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "zone": "rocketry-apollo",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -5571,8 +5602,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "火箭"
       ]
@@ -5580,8 +5611,8 @@
   },
   {
     "id": "smg-co201915",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -5609,8 +5640,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -5618,8 +5649,8 @@
   },
   {
     "id": "smg-co202728",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -5647,8 +5678,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -5656,8 +5687,8 @@
   },
   {
     "id": "smg-co240850",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1965,
@@ -5685,17 +5716,17 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "iss"
+        "tunnel"
       ]
     }
   },
   {
     "id": "smg-co203132",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -5723,8 +5754,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -5732,8 +5763,8 @@
   },
   {
     "id": "smg-co8406931",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -5761,8 +5792,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -5770,8 +5801,8 @@
   },
   {
     "id": "smg-co8414472",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -5799,8 +5830,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -5808,8 +5839,8 @@
   },
   {
     "id": "smg-co201983",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -5837,8 +5868,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]
@@ -5846,8 +5877,8 @@
   },
   {
     "id": "smg-co412861",
-    "branch": "aerospace",
-    "zone": "supersonic-reusable",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1970,
@@ -5875,8 +5906,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "tunnel"
       ]

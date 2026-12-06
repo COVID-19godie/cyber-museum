@@ -1,0 +1,61 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "cooley-tukey-fft",
+  "branch": "algorithms",
+  "zone": "classic-cs-algorithms",
+  "provenanceType": "authoritative",
+  "year": 1965,
+  "yearLabel": "1965",
+  "title": {
+    "zh": "Cooley-Tukey 快速傅里叶变换（FFT）",
+    "en": "Cooley–Tukey Fast Fourier Transform (FFT)"
+  },
+  "subtitle": {
+    "zh": "以分治对称性将离散傅里叶变换复杂度从 O(N²) 降至 O(N log N) 的算法奇迹",
+    "en": "Divide-and-Conquer Breakthrough Reducing Discrete Fourier Transform to O(N log N)"
+  },
+  "institution": {
+    "name": "IBM Watson Research Center / Princeton University",
+    "accessionNumber": "MATH-COMP-1965-COOLEY-TUKEY",
+    "country": "USA"
+  },
+  "license": "Public Domain (Historical Paper)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://www.ams.org/journals/mcom/1965-19-090/S0025-5718-1965-0178586-1/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/DIT-FFT-butterfly.svg"
+  },
+  "specs": [
+    {
+      "label": "时间复杂度",
+      "value": "O(N²) → O(N log N)"
+    },
+    {
+      "label": "关键文献",
+      "value": "Mathematics of Computation, Vol. 19, No. 90 (1965)"
+    }
+  ],
+  "summary": {
+    "zh": "1965 年詹姆斯·库利与约翰·图基发表快速傅里叶变换（FFT）算法，利用单位根的周期对称性将离散频谱计算复杂度由平方级骤降至对数线性级，被誉为二十世纪最重要的数值算法之一。",
+    "en": "Published in 1965 by James Cooley and John Tukey, the FFT exploits roots-of-unity symmetry to reduce DFT complexity from O(N²) to O(N log N), unlocking modern digital signal processing, audio, and imaging."
+  },
+  "lineage": {
+    "follows": [
+      "grassmann-linear-algebra-vectors"
+    ],
+    "precedes": [
+      "chowning-fm-synthesis",
+      "karplus-strong-string-synthesis"
+    ]
+  },
+  "tags": [
+    "FFT",
+    "Cooley-Tukey",
+    "Signal Processing",
+    "Divide and Conquer",
+    "1965"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

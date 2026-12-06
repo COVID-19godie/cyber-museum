@@ -1,8 +1,8 @@
 [
   {
     "id": "smg-co8788576",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "computing",
+    "zone": "personal-computing-retro",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -30,17 +30,17 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "gyroscope"
+        "video game"
       ]
     }
   },
   {
     "id": "smg-co8655103",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "computing",
+    "zone": "personal-computing-retro",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1985,
@@ -68,10 +68,10 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "gyroscope"
+        "video game"
       ]
     }
   },
@@ -475,8 +475,8 @@
   },
   {
     "id": "smg-co55696",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1945,
@@ -504,8 +504,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "compass"
       ]
@@ -1162,7 +1162,7 @@
   {
     "id": "smg-co8065355",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "rocketry-apollo",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1970,
@@ -1190,9 +1190,11 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "spacecraft"
+      ]
     }
   },
   {
@@ -1271,8 +1273,8 @@
   },
   {
     "id": "smg-co55720",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -1300,8 +1302,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "compass"
       ]
@@ -1310,7 +1312,7 @@
   {
     "id": "smg-co55716",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1929,
@@ -1338,17 +1340,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co56088",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1914,
@@ -1376,17 +1379,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co55382",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1966,
@@ -1414,10 +1418,11 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
@@ -1713,8 +1718,8 @@
   },
   {
     "id": "smg-co55544",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1914,
@@ -1742,8 +1747,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "compass"
       ]
@@ -1823,8 +1828,8 @@
   },
   {
     "id": "smg-co9351183",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -1852,8 +1857,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "compass"
       ]
@@ -1934,7 +1939,7 @@
   {
     "id": "smg-co8406406",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -1962,15 +1967,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 3,
+      "matched": [
+        "aeroplane",
+        "航空"
+      ]
     }
   },
   {
     "id": "smg-co8406401",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -1998,15 +2006,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 3,
+      "matched": [
+        "aeroplane",
+        "航空"
+      ]
     }
   },
   {
     "id": "smg-co202239",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -2034,8 +2045,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "compass"
       ]
@@ -2043,8 +2054,8 @@
   },
   {
     "id": "smg-co202231",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -2072,8 +2083,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "compass"
       ]
@@ -2082,7 +2093,7 @@
   {
     "id": "smg-co55766",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1942,
@@ -2110,10 +2121,11 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
@@ -2156,7 +2168,7 @@
   {
     "id": "smg-co55657",
     "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1941,
@@ -2184,17 +2196,18 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ai"
+        "aircraft",
+        "航空"
       ]
     }
   },
   {
     "id": "smg-co55645",
-    "branch": "aerospace",
-    "zone": "avionics-flight-systems",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -2222,8 +2235,8 @@
       "航空航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "compass"
       ]
@@ -2291,9 +2304,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q54556500）的「维基数据科技档案：Foucault gyroscope - CnAM 7688」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2330,9 +2341,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q115574375）的「维基数据科技档案：Foucault gyroscopes」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "avionics-flight-systems"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2370,7 +2379,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q85799637）的「维基数据科技档案：Santa Maria Oceanic Control」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "avionics-flight-systems-2"
     ],
     "_routing": {
@@ -2408,7 +2416,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q134385733）的「维基数据科技档案：Samen (radar)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "avionics-flight-systems-2"
     ],
     "_routing": {
@@ -2446,7 +2453,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q41456407）的「维基数据科技档案：Bordeaux observatory würzburg radar」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "avionics-flight-systems-2"
     ],
     "_routing": {
@@ -2484,7 +2490,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q97367667）的「维基数据科技档案：German Experimental Space Surveillance and Tracking Radar」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "avionics-flight-systems-2"
     ],
     "_routing": {
@@ -2522,7 +2527,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q48839464）的「木卫二海洋到近地表评估和探测雷达」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "avionics-flight-systems-2"
     ],
     "_routing": {
@@ -2560,7 +2564,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q20103049）的「维基数据科技档案：Radar de Vallirana」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "avionics-flight-systems-2"
     ],
     "_routing": {
@@ -2598,7 +2601,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q98557064）的「维基数据科技档案：Radar」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "avionics-flight-systems-2"
     ],
     "_routing": {
@@ -2636,7 +2638,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4170742）的「多瑙河雷達」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "avionics-flight-systems-2"
     ],
     "_routing": {
@@ -2674,7 +2675,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10852724）的「超级双重极光雷达网络」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "avionics-flight-systems-2"
     ],
     "_routing": {
@@ -2712,7 +2712,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116685555）的「航天器：Haystack Ultrawideband Satellite Imaging Radar」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "avionics-flight-systems-2"
     ],
     "_routing": {
@@ -2750,7 +2749,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7897825）的「维基数据科技档案：Unwin Radar」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "avionics-flight-systems-2"
     ],
     "_routing": {
@@ -2788,7 +2786,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q635042）的「西塔克特雷达」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "avionics-flight-systems-2"
     ],
     "_routing": {
@@ -2826,7 +2823,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q40033652）的「维基数据科技档案：Chilbolton Advanced Meteorological Radar」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "avionics-flight-systems-2"
     ],
     "_routing": {
@@ -2864,7 +2860,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q21593060）的「金石太陽系雷達」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "avionics-flight-systems-2"
     ],
     "_routing": {
@@ -2902,7 +2897,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q118278821）的「维基数据科技档案：radar de Begues」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "avionics-flight-systems-2"
     ],
     "_routing": {

@@ -1,0 +1,13 @@
+{
+  "id": "math-foundations-coordinates",
+  "branch": "algorithms",
+  "order": 1,
+  "name": {
+    "zh": "古典数学与坐标系",
+    "en": "Math Foundations & Coordinates"
+  },
+  "eraSpan": "300 BC–1800",
+  "targetCount": 400,
+  "recommendedSources": ["Wikidata", "Gallica", "Smithsonian"],
+  "description": "欧几里得几何、数论、笛卡尔直角坐标系与极坐标——用数对统一几何与代数"
+}

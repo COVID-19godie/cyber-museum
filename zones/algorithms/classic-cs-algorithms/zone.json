@@ -1,0 +1,13 @@
+{
+  "id": "classic-cs-algorithms",
+  "branch": "algorithms",
+  "order": 4,
+  "name": {
+    "zh": "经典算法与机器翻译先驱",
+    "en": "Classic Algorithms & Early MT"
+  },
+  "eraSpan": "1948–2014",
+  "targetCount": 500,
+  "recommendedSources": ["Wikidata", "arXiv", "CHM"],
+  "description": "香农信息论、Dijkstra、快排、FFT 快速傅里叶变换与统计机器翻译（IBM Model / Seq2Seq）"
+}

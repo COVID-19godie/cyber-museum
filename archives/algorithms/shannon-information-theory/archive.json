@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "shannon-information-theory",
+  "branch": "algorithms",
+  "zone": "classic-cs-algorithms",
+  "provenanceType": "authoritative",
+  "year": 1948,
+  "yearLabel": "1948",
+  "title": {
+    "zh": "香农《通信的数学原理》与信息熵",
+    "en": "Shannon's Mathematical Theory of Communication & Entropy"
+  },
+  "subtitle": {
+    "zh": "定义比特、信息熵与信道容量的数字通信与压缩理论奠基之作",
+    "en": "Defining the Bit, Information Entropy, and Channel Capacity Limits"
+  },
+  "institution": {
+    "name": "Bell System Technical Journal / Bell Labs",
+    "accessionNumber": "BSTJ-1948-SHANNON-27",
+    "country": "USA"
+  },
+  "license": "Public Domain (Historical Paper)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/Binary_entropy_plot.svg"
+  },
+  "specs": [
+    {
+      "label": "核心公式",
+      "value": "H(X) = -∑ p(x) log₂ p(x)（信息熵，单位：bit）"
+    },
+    {
+      "label": "信道容量",
+      "value": "C = B log₂(1 + S/N)（香农-哈特利定理）"
+    }
+  ],
+  "summary": {
+    "zh": "1948 年克劳德·香农发表《通信的数学原理》，首次将信息量化为「比特」与概率熵，并证明了无损压缩极限与有噪信道可靠传输的理论上限，奠定了整个数字时代的理论根基。",
+    "en": "Published in 1948 by Claude Shannon, A Mathematical Theory of Communication quantified information via entropy (bits) and proved the fundamental limits of lossless compression and noisy-channel transmission."
+  },
+  "lineage": {
+    "precedes": [
+      "ibm-statistical-machine-translation",
+      "rsa-public-key-cryptography",
+      "vaswani-transformer-2017"
+    ]
+  },
+  "tags": [
+    "Information Theory",
+    "Claude Shannon",
+    "Entropy",
+    "Bell Labs",
+    "1948"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

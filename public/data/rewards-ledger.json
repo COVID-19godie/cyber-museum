@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T04:14:29.826Z",
+  "generatedAt": "2026-12-06T10:51:11.941Z",
   "levels": [
     {
       "level": 1,
@@ -37,11 +37,11 @@
     {
       "id": "COVID-19godie",
       "kind": "human",
-      "curationXp": 13010,
+      "curationXp": 15110,
       "ingestXp": 0,
-      "totalXp": 13010,
-      "archivesCount": 186,
-      "essaysCount": 186,
+      "totalXp": 15110,
+      "archivesCount": 216,
+      "essaysCount": 216,
       "widgetsCount": 2,
       "curationsCount": 0,
       "ingestedItemsCount": 0,
@@ -96,13 +96,13 @@
     {
       "id": "museum-core",
       "kind": "human",
-      "curationXp": 1100,
+      "curationXp": 1200,
       "ingestXp": 0,
-      "totalXp": 1100,
+      "totalXp": 1200,
       "archivesCount": 0,
       "essaysCount": 0,
       "widgetsCount": 0,
-      "curationsCount": 11,
+      "curationsCount": 12,
       "ingestedItemsCount": 0,
       "claimsCompleted": 0,
       "badges": [

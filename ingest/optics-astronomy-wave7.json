@@ -1,8 +1,8 @@
 [
   {
     "id": "wellcome-uhufhwn9",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -26,12 +26,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Galileo Galilei. Wood engraving by L. Dumont after H. Rousseau.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "galileo"
       ]
@@ -64,8 +63,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「An archangel revealing the physical nature of the universe to a group of natural philosophers and mathematicians. Etching by James Barry, 1795, after his painting.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -102,8 +100,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Sir Isaac Newton: optical experiments. Stipple engraving by R.M. Meadows, 1809, after G. Romney, 1796.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -138,8 +135,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「An allegorical monument to Sir Isaac Newton and his theories on prisms. Line engraving by L. Desplaces after D. M. Fratta after G.B. Pittoni, D. Valeriani and G. Valeriani.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -176,8 +172,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Measurement: a scholar making observations of a pendulum, with two servants, one writing at a table. Engraving by J. Basire, 1822, after J. Goldingham, 1821.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -212,8 +207,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Royal Naval Hospital, Greenwich, with ships and rowing boats in the foreground, small houses either side. Engraving by J. Boydell after himself, 1753.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -248,8 +242,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Royal Naval Hospital, Greenwich, from the Isle of Dogs, with ships and rowing boats in the foreground. Engraving by T. Higham, 1843, after G. Moore.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -284,8 +277,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Greenwich, with London in the distance. Engraving by J. Tomlinson, 1809, after E. Pugh, 1804.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -320,8 +312,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The Hôtel de Soissons in Paris. Etching by I. Silvestre.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -358,8 +349,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The Royal Naval Hospital and the Queen's House, Greenwich, from the south, the Isle of Dogs and West India Docks beyond. Engraving by T. Reeve after E. Pugh, 1804.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -394,8 +384,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The River Avon and the Clifton Suspension Bridge, with buildings on the river banks. Lithograph by C. Hullmandel.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -407,8 +396,8 @@
   },
   {
     "id": "wellcome-u626jtvr",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1835,
@@ -432,14 +421,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The Royal Naval Hospital and the Queen's House, Greenwich, the Gravesend Railway viaduct in front. Zincograph by Chapman & Co., 1835.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "railway"
       ]
     }
   },
@@ -470,8 +458,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「John Bird. Mezzotint by V. Green, 1776, after J. Lewis.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -506,8 +493,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A philosopher with a celestial globe. Oil painting, ca. 162-.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -544,8 +530,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Celestial Globe, 1750, Universal Magazine」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -580,8 +565,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A hermit in devotion before the Cross, turning his back on children with instruments of arts and sciences (a lute, a celestial globe, a book, and a paintbrush). Etching.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -618,8 +602,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Astronomy: a young astronomer in his study, talking with his sister, who holds a book in her lap. Engraving by C. Grignion after S. Wale.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -654,8 +637,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Royal Naval Hospital, Greenwich, the gate piers and porters' lodges: plans and elevations, with a scale of feet. Engraving by J. Basire after himself, 1752.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -690,8 +672,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A prince, clad in gold, succeeds the King; representing a stage in the alchemical process. Watercolour painting by E.A. Ibbs.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -728,8 +709,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Astronomy: a celestial sphere, showing the birthplace and time of Hesiod. Engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -739,8 +719,8 @@
   },
   {
     "id": "wellcome-f9jpujrd",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "bioscience",
+    "zone": "surgical-pharmacology",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -764,21 +744,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「An apothecary. Oil painting ascribed to Egbert van Heemskerck.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "apothecary"
       ]
     }
   },
   {
     "id": "wellcome-wxpkjt8e",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "chemistry-spectroscopy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -802,14 +781,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「An old man consulting a book and holding a flask in a room with many pharmacy jars. Oil painting in the style of Egbert van Heemskerck.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "flask"
       ]
     }
   },
@@ -840,8 +818,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Six Italian men of letters. Engraving after G. Vasari, 1543.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -852,7 +829,7 @@
   {
     "id": "wellcome-c9a8ttch",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "chemistry-spectroscopy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -876,14 +853,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A physician sitting before a table, holding a urine flask, with two women, a boy and several other figures in the room. Oil painting by Gerard Thomas.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "flask"
       ]
     }
   },
@@ -914,8 +890,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「King Charles I praying. Engraving by W. Marshall, 1649.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -950,8 +925,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「King Charles I praying. Engraving by Abraham Hertochs, 1662 after P. Fruytiers after W. Marshall.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -986,8 +960,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Geography: a combination orrery and globe. Coloured engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1024,8 +997,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The largest and most magnificent, and intelligent orrery in the British Empire and the only transparent orrery ever yet offered to the public... : Theatre Royal, Haymarket... on Friday evening, March 3, 1820, and every Monday, Wednesday & Friday, during Lent : Mr. Lloyd will give his astronomical lecture illustrated by the dioastrodoxon, or, grand transparent orrery.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1062,8 +1034,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Astronomy: a large orrery, mounted on a dodecahedral base, decorated with signs of the zodiac. Engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1100,8 +1071,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Astronomical lecture on the new dioastrodoxon, or, grand transparent orrery : twenty-one feet in diameter.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1138,8 +1108,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A philosopher giving a lecture on the orrery. Mezzotint by W. Pether, 1768, after Joseph Wright of Derby.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1176,8 +1145,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A philosopher giving an astronomical lecture on an orrery. Mezzotint by W. Pether after J. Wright, ca. 1780.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1214,8 +1182,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Astronomy: a large orrery, mounted on a dodecahedral base, decorated with signs of the zodiac. Engraving after B. Martin.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1252,8 +1219,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The largest, the most magnificent, and intelligent orrery in the British Empire : Theatre Royal, Haymarket... on Friday evening, February 26th, 1819; and every Monday, Wednesday & Friday during Lent : Mr. Lloyd will give his astronomical lecture illustrated by the dioastrodoxon, or, grand transparent orrery.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1290,8 +1256,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A man demonstrating an orrery (a model of the solar system) to two girls and another man. Woodcut by Sukenobu, 1758.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1328,8 +1293,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Theatre Royal, Haymarket, made perfectly warm by a powerful air stove in the centre of the pit : on Friday evening, March 10, 1820, and every Monday, Wednesday & Friday, during Lent : Lloyd's dioastrodoxon, the largest and most magnificent orrery in the British Empire and the only transparent orrery ever yet offered to the public.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1366,8 +1330,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Last night but four : New Theatre Royal, English Opera House, Strand : to-night, Friday 19th March, 1819; Mr. D.F. Walker's on his entirely new Eidouranion; or, large transparent orrery.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1404,8 +1367,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Positively the last times : theatre, Dover : Mr. D.F. Walker... has the honour to announce three astronomical lectures on the Eidouranion; or, large transparent orrery... to commence Saturday, 2d, Monday, 4th, and Tuesday, 5th, August, 1817.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1442,8 +1404,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「This evening, Mr. C.H. Adams, will repeat his lecture on astronomy / The King's Theatre.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1454,7 +1415,7 @@
   {
     "id": "wellcome-vh7kvsdm",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1478,12 +1439,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Sarawak: two Kenyah people consulting a sundial. Photograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -1492,7 +1452,7 @@
   {
     "id": "wellcome-gnbcv8np",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1861,
@@ -1516,12 +1476,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Clocks: diagrams for setting-out a sundial. Engraving c.1861.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -1530,7 +1489,7 @@
   {
     "id": "wellcome-xvcsfjwj",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1554,12 +1513,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Clocks: diagrams for setting-out a sundial. Engraving by A. Bell.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -1568,7 +1526,7 @@
   {
     "id": "wellcome-dgfd93xr",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1809,
@@ -1592,12 +1550,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Clocks: diagrams for setting-out a sundial. Coloured engraving by J. Pass, 1809.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -1606,7 +1563,7 @@
   {
     "id": "wellcome-g6q6meun",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1809,
@@ -1630,12 +1587,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Civil engineering: diagrams for setting-out a sundial. Engraving by J. Pass, 1809.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -1644,7 +1600,7 @@
   {
     "id": "wellcome-pc7rpfsa",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "horology-navigation",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1668,12 +1624,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A naked man is standing in front of a sundial holding a torch, he is surrounded by a sickle, a lily and a basket of apples; representing the month June. Engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -1706,8 +1661,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Diagrams for setting-out sundials. Engraving by J. Taylor.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1744,8 +1698,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Clocks: sundials and other helio-observational equipment. Engraving by T. Jefferys.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1782,8 +1735,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The double-headed eagle, representing the Holy Roman Empire, stands on a bobbin holding in its wings the outer sphere of the universe showing the elements of time from which the world is made: months, days, planets, signs of the zodiac, etc. Engraving by P. Miotte.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1818,8 +1770,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Clocks: a large carved stone gnomon, dated 1714, on Lord Reay's estate at Tongue. Lithograph after a drawing by C. G. Loch.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1854,8 +1805,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Hezekiah lies ailing in bed, surrounded by anxious soldiers and ministers. Engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1892,8 +1842,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A skull, a skeleton, candles and other symbols of mortality. Engraving attributed to G. Altzenbach, [16--].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1928,8 +1877,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Neptune presiding over a businessman making money through investment and a man drinking beer; representing the phlegmatic temperament. Etching by J.D. Nessenthaler.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1964,8 +1912,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「One plate of an astrolabe.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "high",
@@ -2004,8 +1951,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A drawing of an astrolabe」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "high",
@@ -2044,8 +1990,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Text and astrolabe from the book of the birth of Iskandar」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "high",
@@ -2084,8 +2029,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「One plate of an astrolabe. The same latitude for 41 degrees.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "high",
@@ -2124,8 +2068,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「One plate of an astrolabe. The usual stereographic projection (with unequal hour lines and the 12 astrological houses for latitude 43 degrees ? 40'.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "high",
@@ -2164,8 +2107,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「[A voyage round the world, performed in the years 1785, 1786, 1787, and 1788 / by Boussole and Astrolabe, under the command of J.F.G. de La Pérouse. Published by order of the National assembly under the superintendence of L.A. Milet-Mureau.] Charts and plates to La Pérouse's voyage. Tr. from the French.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "high",
@@ -2204,8 +2146,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A gathering at the ceremonial drinking of kava in the Friendly Islands. Lithograph by A. Noël after L.A. de Sainson.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2242,8 +2183,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「An account of the comet of the year 1811.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2278,8 +2218,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The tomb of Tongamana in Tonga, with people standing in the foreground. Lithograph by L.A. Asselineau and V. Adam after L.A. de Sainson, ca. 1833.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2316,7 +2255,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Microscope」（c. 1745– 1765），呈现精密科学仪器相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -2355,7 +2293,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Planispheric Astrolabe」（Brass and steel; cast and hammered, pierced and engraved，dated 1065 AH/1654–55 CE）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -2395,7 +2332,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Astrolabe of ‘Umar ibn Yusuf ibn ‘Umar ibn ‘Ali ibn Rasul al-Muzaffari」（Brass; cast and hammered, pierced, chased, inlaid with silver，dated 690 AH/1291 CE）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -2435,7 +2371,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Woman Examining an Armillary Sphere」（Etching，16th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -2475,7 +2410,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Dish with IHS monogram, armillary sphere, and Portuguese royal arms」（Hard-paste porcelain with underglaze cobalt blue decoration (Jingdezhen ware)，ca. 1520–40）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -2515,7 +2449,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Assembly of male and female scholars gathered around an open book, in the middle ground a man holds aloft an armillary sphere, another group of scholars in the background」（Engraving，ca. 1515–27）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -2555,7 +2488,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Rock of the Philosphers, or Mount Parnassus, many ancient philosophers gathered in groups at the base of the mountain in the foreground, Diogenes in his barrel to right and Archimedes in center studying an armillary sphere in the middleground, an angel in the sky to left, the mountain in the background, a large cloud at the top of the mountain with the assembly of the gods」（Etching; second state of two，ca. 1661）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -2570,8 +2502,8 @@
   },
   {
     "id": "met-202025",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1600,
@@ -2595,22 +2527,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Telescope stand」（Iron, brass，17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "met-54939",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1800,
@@ -2634,22 +2564,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Telescope with Its Bag」（Woodblock print (surimono); ink and color on paper，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "met-54919",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1800,
@@ -2673,22 +2601,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Spectacles and Telescope with Cases」（Woodblock print (surimono); ink and color on paper，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "met-941604",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1895,
@@ -2712,22 +2638,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Le telescope de la place de la Bastille」（Gelatin silver transparency on glass，ca. 1900）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "met-54435",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1804,
@@ -2751,23 +2675,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Still Life: Double Cherry-Blossom Branch, Telescope, Sweet Fish, and Tissue Case」（Woodblock print (surimono); ink and color on paper，ca. 1804–13）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
-      "confidence": "high",
-      "score": 3,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "iss",
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "met-813899",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1902,
@@ -2791,22 +2712,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「The Wonderful Universe Explorer, The Great 36-inch Equatorial Telescope, Lick Observatory, Mt. Hamilton, California」（Albumen silver prints，1902）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "met-396044",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1788,
@@ -2830,22 +2749,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Some of the Principal Inhabitants of the Moon, as They Were Perfectly Discovered by a Telescope...」（Etching and engraving，May 1, 1788）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "met-396555",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1721,
@@ -2869,22 +2786,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Sidrophel Examining the Kite Through His Telescope (Seventeen Small Illustrations for Samuel Butler's Hudibras, no. 10)」（Etching and engraving，1721–26）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "met-288735",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1857,
@@ -2908,14 +2823,12 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[View of Large Plant with Sign Requesting Viewers Not to Touch; Telescope Gallery]」（Albumen silver print from glass negative，ca. 1859）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -2947,7 +2860,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Microscope」（Gilt bronze, shagreen, tinted parchment with gold tooling, steel, brass, mahogany, mirror glass, glass，ca. 1750）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -2986,7 +2898,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Microscope」（Brass, mahogany，probably early 19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3025,7 +2936,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Thereza Dillwyn Llewelyn with Her Microscope]」（Salted paper print from glass negative，ca. 1854）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3064,7 +2974,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「The Microscope; Thereza and Elinor」（Salted paper print，1853–56）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3103,7 +3012,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Section of Nephrite Mounted in a Microscope Slide」（Jade (nephrite)，20th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3142,7 +3050,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Thin Section of Jadeite Mounted in a Microscope Slide」（Jadeite，20th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3181,7 +3088,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Lace in the Solar Microscope, 400 times magnified in surface」（Salted paper print，1839）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3220,7 +3126,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Chimera (Bixie) (a); magnifying glass (b)」（Gold (a); glass, tortoise shell case (b)，1st century (a); 20th century (b)）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3256,7 +3161,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Netsuke of Monkey Looking at a Fly through a Magnifying Glass」（Ivory，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3292,7 +3196,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Magnifying mirror」（Silver, glass，1874–75）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3938,7 +3841,7 @@
   {
     "id": "smg-co3266",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1865,
@@ -3965,8 +3868,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "bunsen",
         "光谱"
@@ -5235,8 +5138,8 @@
   },
   {
     "id": "smg-co4046",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -5263,8 +5166,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -5273,7 +5176,7 @@
   {
     "id": "smg-co8052775",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -5300,8 +5203,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "bunsen"
       ]
@@ -5419,7 +5322,7 @@
   {
     "id": "smg-co8102264",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1998,
@@ -5446,8 +5349,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "光谱"
       ]
@@ -5490,8 +5393,8 @@
   },
   {
     "id": "smg-co56375",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1860,
@@ -5518,10 +5421,10 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "prism"
+        "camera"
       ]
     }
   },
@@ -5961,7 +5864,7 @@
   {
     "id": "smg-co8148",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -5988,10 +5891,10 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "spectroscope"
+        "光谱"
       ]
     }
   },
@@ -6140,7 +6043,7 @@
   {
     "id": "smg-co119827",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1901,
@@ -6167,8 +6070,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "光谱"
       ]
@@ -6177,7 +6080,7 @@
   {
     "id": "smg-co15372",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1908,
@@ -6204,8 +6107,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "光谱"
       ]
@@ -6214,7 +6117,7 @@
   {
     "id": "smg-co8209272",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -6241,8 +6144,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "光谱"
       ]
@@ -6251,7 +6154,7 @@
   {
     "id": "smg-co8032884",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1903,
@@ -6278,8 +6181,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "光谱"
       ]
@@ -6288,7 +6191,7 @@
   {
     "id": "smg-co537092",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1945,
@@ -6315,8 +6218,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "光谱"
       ]
@@ -6325,7 +6228,7 @@
   {
     "id": "smg-co8000587",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1975,
@@ -6352,8 +6255,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "光谱"
       ]
@@ -6362,7 +6265,7 @@
   {
     "id": "smg-co205474",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -6389,8 +6292,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "光谱"
       ]
@@ -6399,7 +6302,7 @@
   {
     "id": "smg-co4054",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -6426,8 +6329,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "光谱"
       ]
@@ -6436,7 +6339,7 @@
   {
     "id": "smg-co13986",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -6463,8 +6366,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "光谱"
       ]
@@ -6473,7 +6376,7 @@
   {
     "id": "smg-co8000596",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1975,
@@ -6500,8 +6403,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "光谱"
       ]
@@ -6510,7 +6413,7 @@
   {
     "id": "smg-co8235201",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1914,
@@ -6537,8 +6440,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "光谱"
       ]
@@ -6582,7 +6485,7 @@
   {
     "id": "smg-co8871825",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 2020,
@@ -6609,8 +6512,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "光谱"
       ]
@@ -6654,7 +6557,7 @@
   {
     "id": "smg-co8000581",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1975,
@@ -6681,8 +6584,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "光谱"
       ]
@@ -6691,7 +6594,7 @@
   {
     "id": "smg-co8000595",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1975,
@@ -6718,8 +6621,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "光谱"
       ]
@@ -6752,8 +6655,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Optical instruments including Dallmeyer's triplet. Photolithograph by Simonau et Toovey , ca. 1860.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -6790,8 +6692,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A sheet showing optical instruments, eye examinations, and diagrams of the eye surgery with a numbered key. Wood engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -6826,8 +6727,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A sheet showing optical instruments, eye examinations and anatomical diagrams of the eye with a numbered key. Wood engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -6862,8 +6762,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「An optical experiment using a giant lens to reflect sun-rays to create fire, with optical instruments scattered and fountains in a Baroque setting. Line engraving by C.N. Cochin the elder, 1737, after J. de La Jouë.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -6900,8 +6799,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「An old man wearing spectacles and his four pupils experiment using optical instruments and materials. Line engraving by F. Pedro after F. Maggiotto.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -6936,8 +6834,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A sheet showing optical instruments, eye examinations, diagrams to show the effect of lenses and diagrams of the eye with a numbered key. Wood engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -6972,8 +6869,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The Académie des Sciences et des Beaux Arts, Paris: showing a variety of subjects studied there. Line engraving by G. Herth after G. Stein.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7008,8 +6904,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Detail: Illustration showing two prisms.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7046,8 +6941,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Mr. Gray's School, Westminster: the interior. Lithograph by J. Miller.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7082,8 +6976,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Astronomy: British preparations in Rodrigues Island for observing the transit of Venus, 1874. Wood engraving after T. Sulman, 1874, after C.E. Burton and W.A. Moore.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7118,8 +7011,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Five people looking through various types of spectacles. Colour lithograph by F.S. Delpech after L.L. Boilly.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7154,8 +7046,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The workshop of the spectacle maker and examples of his craft. Line engraving by ÆB.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7190,8 +7081,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A balloon sails over the headland and is rescued by a passing ship as it collapses. Coloured wood engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7228,8 +7118,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Jean Sylvain Bailly, Mayor of Paris, with his mistress, both represented as chickens. Etching, 1791.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7266,8 +7155,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Malta: Royal Naval Hospital or Bighi Hospital, with sailors dancing on the shore. Coloured pen and ink drawing by J. Parker, 1843, after C.F. de Brocktorff, ca. 1819 (?).」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7304,8 +7192,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Crimean War, Ukraine: patients convalescing on the beach at Castle Hospital, Balaklava. Wood engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7342,8 +7229,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Francis Bacon and William Brouncker flanking a bust of King Charles II set on a pedestal, surrounded by symbols of scientific learning representing the Royal Society. Etching by W. Hollar, 1667, after J. Evelyn.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7378,8 +7264,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A young man, 'Sir Fopling Flutter' ogles women through a lens while a bailiff serves him a writ. Mezzotint, 1769, by J. Dixon after himself.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7416,8 +7301,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A hybrid of a cannon and a clyster is attended by General Georges Mouton and Gabriel Delessert, the chief of police; representing their use of the water-cannon to dispel an uprising. Coloured lithograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7427,8 +7311,8 @@
   },
   {
     "id": "wellcome-a6jpdp2b",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1655,
@@ -7452,12 +7336,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Galileo Galilei. Line engraving by C. Audran the elder after F. Villamena, 1655-56.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "galileo"
       ]
@@ -7490,8 +7373,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Greenwich, with London in the distance. Engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7526,8 +7408,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Greenwich, with people in the foreground, London in the distance. Photo-lithograph by Dawsons after H. Dawson.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7562,8 +7443,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Commedia dell'arte characters are raising a balloon by having it pulled by horses. Coloured etching, ca. 1785.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7600,8 +7480,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Greenwich Hill, with many visitors, London in the distance. Engraving by T. A. Prior.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7636,8 +7515,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The ruling passion : Peek, Frean & Co.'s London biscuits.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7672,8 +7550,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A westerner capsizing a boat out of which tumble commodities of various sorts. Colour woodcut by Baiju Kunitoshi, 1883.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7710,8 +7587,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Dental crowns.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7746,8 +7622,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Armenian manuscript.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7782,8 +7657,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Caesar Nostradamus reveals to Marie de' Medici a vision of King Henri IV as her future husband. Etching by N. Ransonnette, 1782.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7818,8 +7692,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A canon at Cuzco, Peru, in his study, studying natural sciences while his adopted children fight. Wood engraving by Picard after E. Riou.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7854,8 +7727,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「French savants huddled together at the top of a column, while a band of Bedouin Arabs set fire to it below; exaggerating the troubled experience of the 'Commission des Sciences et des Arts' during Napoleon's invasion of Egypt. Coloured etching by J. Gillray, 1799.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7892,8 +7764,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Astronomy: the surface of the moon. Engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7928,8 +7799,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A panorama of the Tōkaidō highway showing a shogunal procession. Colour woodcut by Yoshitora, 1864.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7966,8 +7836,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Astronomy: proceedings in China on the occasion of an eclipse of the sun or moon. Lithograph by J.W. Giles after G.F. Sargent after Fo Shang.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -8002,8 +7871,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A quadrangle designed for St Mary's Hall, Oxford. Engraving by G. Vertue, 1746.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -8038,8 +7906,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「In a chamber containing stuffed animals, a globe and astrological devices Hudibras, about to draw his sword, startles Sidrophel and Whacum. Engraving by William Hogarth.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -8076,8 +7943,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The moon, viewed in oblique sunlight. Stipple engraving, 1806, by J. Russell.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -8112,8 +7978,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Cytokinesis in neural tube cells of chick embryo」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -8125,8 +7990,8 @@
   },
   {
     "id": "wellcome-fybnp2xm",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -8150,12 +8015,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Watercolour of a typical Alpine house created by using a camera lucida」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -8163,8 +8027,8 @@
   },
   {
     "id": "wellcome-vvwwuee4",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -8188,21 +8052,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Watercolous of a palace and bridge along the banks of the Rhine created via a camera lucida」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "bridge"
+        "camera"
       ]
     }
   },
   {
     "id": "wellcome-mepqevhe",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1817,
@@ -8226,12 +8089,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Street scene in Rouen, France, 21st July, 1817, taken by camera lucida on the second day of Lister's visit」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -8239,8 +8101,8 @@
   },
   {
     "id": "wellcome-hasvk7uf",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1807,
@@ -8264,12 +8126,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Camera lucida formerly in the possession of William Hyde Wollaston and patented by him in 1807」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -8302,8 +8163,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Quayside at Rouen, sketched by Joseph Lister」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -8338,8 +8198,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Joseph Jackson Lister: Journal of a tour of the Continent」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -8374,8 +8233,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A woman with an armillary sphere; representing astrology. Etching by C. Schut.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "high",
@@ -8389,8 +8247,8 @@
   },
   {
     "id": "wd-q105439232",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1701,
@@ -8413,15 +8271,12 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105439232）的「望远镜：Italian draw-tube refracting telescope with stand, 1701-1730」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -8452,9 +8307,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105439245）的「古代金属工艺：Galilean hand-held refracting telescope (spy-glass), brass」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8466,8 +8319,8 @@
   },
   {
     "id": "wd-q105439224",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1780,
@@ -8490,23 +8343,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105439224）的「望远镜：refracting achromatic telescope with mahogany body」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "wd-q106975286",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -8529,15 +8379,12 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106975286）的「望远镜：pocket achromatic refracting telescope, two-draw tube」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -8568,9 +8415,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q925534）的「瑞典太陽望遠鏡」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8582,8 +8427,8 @@
   },
   {
     "id": "wd-q3232452",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -8606,23 +8451,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3232452）的「航空望远镜」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
-        "望远镜"
+        "航空"
       ]
     }
   },
   {
     "id": "wd-q105439312",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1700,
@@ -8645,23 +8487,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105439312）的「望远镜：Refracting terrestrial telescope, 3-draw, 3-lens eyepiece」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "wd-q105439329",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1858,
@@ -8684,15 +8523,12 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105439329）的「望远镜：Calotype print by Nasmyth of lunar crater models and a refracting telescope outside his home in England, 1858」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -8723,9 +8559,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4713736）的「维基数据科学仪器档案：Aldershot Observatory」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8735,8 +8569,8 @@
   },
   {
     "id": "wd-q105439270",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1770,
@@ -8759,23 +8593,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105439270）的「望远镜：Hand-held refracting telescope by Benjamin Martin」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "wd-q216778",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -8798,23 +8629,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q216778）的「折射望远镜」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "wd-q17093028",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -8837,23 +8665,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17093028）的「望远镜：Shuckburgh telescope」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "wd-q105439244",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1695,
@@ -8876,15 +8701,12 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105439244）的「望远镜：Terrestrial refracting telescope, 5-draw」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -8915,9 +8737,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1548928）的「维基数据科学仪器档案：Potsdam Great Refractor」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8953,9 +8773,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q98686834）的「维基数据科学仪器档案：Greenwich 28-inch refractor」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8967,8 +8785,8 @@
   },
   {
     "id": "wd-q107255482",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -8991,23 +8809,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q107255482）的「望远镜：Refracting terrestrial telescope by Mann & Ayscough」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "wd-q107255483",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -9030,15 +8845,12 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q107255483）的「望远镜：Terrestrial refracting telescope」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -9069,9 +8881,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5006395）的「唐納德·謝恩望遠鏡」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9083,8 +8893,8 @@
   },
   {
     "id": "wd-q106975287",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -9107,23 +8917,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106975287）的「望远镜：Gregorian reflecting telescope, 1734-1772」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "wd-q105439396",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -9146,23 +8953,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105439396）的「望远镜：Dall-Kirkham reflecting telescope, 1960-1975」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "wd-q105439401",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -9185,23 +8989,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105439401）的「望远镜：Modified Maksutov reflecting telescope, aperture 2」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "wd-q107255491",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -9224,23 +9025,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q107255491）的「望远镜：Gregorian reflecting telescope」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "wd-q17065068",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -9263,15 +9061,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17065068）的「汞鏡面太空望遠鏡」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "telescope"
+        "space telescope"
       ]
     }
   },
@@ -9301,9 +9097,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105439208）的「古代金属工艺：Brass Gregorian reflecting telescope of 2 1/2-inch」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9315,8 +9109,8 @@
   },
   {
     "id": "wd-q105439328",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1850,
@@ -9339,23 +9133,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105439328）的「望远镜：Nasmyth reflecting telescope on turntable stand, 1850-1852」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "wd-q105439234",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1762,
@@ -9378,23 +9169,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105439234）的「望远镜：Cassegrain reflecting telescope, 1762-1774」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "wd-q105439333",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1740,
@@ -9417,23 +9205,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105439333）的「望远镜：Hadley's Gregorian reflecting telescope, c.1740」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "wd-q1055065",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -9456,23 +9241,20 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1055065）的「牛顿望远镜」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "wd-q105439359",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1753,
@@ -9495,15 +9277,12 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105439359）的「望远镜：Gregorian 3-inch aperture reflecting telescope」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -9534,9 +9313,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q61567945）的「星盘」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9573,9 +9350,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3013847）的「星盤號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9611,9 +9386,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q60659140）的「星盘」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9650,9 +9423,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q56010035）的「星盘/浑仪：Undated astrolabe by Aḥmad ibn Khalaf」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -9690,9 +9461,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55867863）的「星盘」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9729,9 +9498,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q30339365）的「星盘/浑仪：Armillary sphere」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -9769,9 +9536,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q83548829）的「星盘/浑仪：armillary sphere on a figure of Atlas」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -9809,9 +9574,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17776276）的「星盘/浑仪：Millennium Dial Armillary」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -9849,9 +9612,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q61782556）的「星盘/浑仪：Armillary Sphere at the Venetian」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -9889,9 +9650,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q112166456）的「星盘/浑仪：Desnos armillary sphere - CnAM 3854-3」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -9929,9 +9688,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q61731553）的「星盘/浑仪：Armillary Sphere, by Dominicus Sanctes Sanctini」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -9969,9 +9726,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116309941）的「星盘/浑仪：Dish with IHS monogram, armillary sphere, and Portuguese royal arms」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -10009,9 +9764,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q328720）的「浑象」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10047,9 +9800,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q112272565）的「星盘/浑仪：Armillary sphere」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -10087,9 +9838,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q52083525）的「星盘/浑仪：Heliocentric armillary sphere-MHS 1343」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -10127,9 +9876,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q19280198）的「星盘/浑仪：Table clock with an armillary sphere」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -10167,9 +9914,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q130344176）的「星盘/浑仪：Kew Gardens, Armillary sphere」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -10207,9 +9952,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q15896204）的「维基数据科学仪器档案：The Star Gauge」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10243,9 +9986,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7721834）的「维基数据科学仪器档案：The Celestial Sphere Woodrow Wilson Memorial」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10279,9 +10020,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q61731611）的「星盘/浑仪：English Copernican Armillary Sphere」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -10319,9 +10058,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q61731635）的「星盘/浑仪：Ptolemaic Armillary Sphere」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -10359,9 +10096,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q49557902）的「星盘/浑仪：Sarah Rittenhouse Armillary Sphere」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -10399,9 +10134,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q63847429）的「星盘/浑仪：Eagle on an Armillary Sphere [reverse]」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -10439,9 +10172,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q119719289）的「星盘/浑仪：Set of Allegorical Painted Panels: Astronomy; Ancient Astronomers with a Telescope and an Armillary Sphere」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -10479,9 +10210,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q64572008）的「星盘/浑仪：Wall Monument with an Armillary Sphere [verso]」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -10496,7 +10225,7 @@
   {
     "id": "wd-q104618985",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "horology-navigation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1961,
@@ -10519,13 +10248,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q104618985）的「计时仪器：Sundial in Gouda」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -10557,9 +10284,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q121363664）的「维基数据科学仪器档案：Äquatorialsonnenuhr」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10593,9 +10318,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q137577747）的「星盘/浑仪：Man in an Armillary Sphere」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -10633,9 +10356,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q112272566）的「星盘/浑仪：Armillary sphere」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -10673,9 +10394,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q20537508）的「星盘/浑仪：Portrait of a Man with an Armillary Sphere」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -10713,9 +10432,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q52495373）的「星盘/浑仪：Geocentric armillary sphere-MHS 1344」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -10753,9 +10470,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q131184814）的「星盘/浑仪：Atlas Supporting the Armillary Sphere」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -10793,9 +10508,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q50896503）的「星盘/浑仪：Armillary sphere (Ibirapuera Park)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -10833,9 +10546,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q100878677）的「星盘/浑仪：The Armillary Sphere」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -10873,9 +10584,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q112294958）的「维基数据科学仪器档案：Orrery belonging to François Schuiten」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10911,9 +10620,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q119009602）的「维基数据科学仪器档案：A Philosopher Giving That Lecture on the Orrery in Which a Lamp Is Put in Place of the Sun」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10949,9 +10656,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q110040119）的「维基数据科学仪器档案：Countess of Cork and Orrery」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10987,9 +10692,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q28044950）的「维基数据科学仪器档案：Charles Boyle, 4th Earl of Orrery」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11025,9 +10728,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106500608）的「维基数据科学仪器档案：Master of Her Majesty's Buckhounds」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11061,9 +10762,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1651874）的「一位哲学家讲授太阳系仪」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11099,9 +10798,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q112272602）的「维基数据科学仪器档案：Orrery」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11137,9 +10834,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q119710667）的「维基数据科学仪器档案：Charles Boyle (1674–1731), Earl of Orrery」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11175,9 +10870,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q28045250）的「维基数据科学仪器档案：John Boyle, 5th Earl of Cork and Orrery」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11213,9 +10906,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q23700318）的「维基数据科学仪器档案：Philosopher Giving a Lecture on the Orrery」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11251,9 +10942,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q76360011）的「维基数据科学仪器档案：A Philosopher Giving a Lecture on the Orrery」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11289,9 +10978,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q83612213）的「维基数据科学仪器档案：orrery」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11327,9 +11014,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q123910786）的「维基数据科学仪器档案：Hodzelmansplanetarium」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11363,9 +11048,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q112229089）的「维基数据科学仪器档案：Orrery - CnAM 5489」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11401,9 +11084,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17373131）的「维基数据科学仪器档案：Franeker Planetarium」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11437,9 +11118,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q110042618）的「维基数据科学仪器档案：Anne, Countess of Cork and Orrery (d. 1785)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11475,9 +11154,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q52209573）的「维基数据科学仪器档案：Orrery-MHS 818」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11513,9 +11190,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q52224386）的「维基数据科学仪器档案：Mary Sackville, Countess of Orrery later Viscountess Shannon (d.1714)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11551,9 +11226,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q110060748）的「维基数据科学仪器档案：The Orrery」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11589,9 +11262,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q112231378）的「维基数据科学仪器档案：Orrery - CnAM 773」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11627,9 +11298,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10852903）的「TRAPPIST望遠鏡」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11663,9 +11332,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q841727）的「行星掩星與星震探測衛星」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11699,9 +11366,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1548206）的「太陽儀」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11711,8 +11376,8 @@
   },
   {
     "id": "wd-q54508557",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1800,
@@ -11735,15 +11400,12 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q54508557）的「望远镜：Cassegrain telescope - CnAM 1850」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -11774,9 +11436,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17339471）的「维基数据科学仪器档案：Heliometer building, Old Observatory, Leiden」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11810,9 +11470,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q909674）的「显微镜：operating microscope」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "optics-astronomy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",

@@ -26,8 +26,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Lunar Dial」（1500-1600），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -64,8 +63,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Arabic celestial globe with meridian and equator on brass stand」（1501-1800），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -102,8 +100,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Terrestrial globe by Willem Janszoon Blaeu」（1599），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -140,8 +137,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Celestial globe by Willem Janszoon Blaeu」（1603），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -153,8 +149,8 @@
   },
   {
     "id": "smg-co56825",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1610,
@@ -178,15 +174,13 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Replica of refracting telescope by Galileo, 1610」（1610），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
-        "望远镜"
+        "galileo"
       ]
     }
   },
@@ -217,8 +211,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Dutch celestial globe, 1625」（1625），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -255,8 +248,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Italian celestial globe, 1636」（1636），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -293,8 +285,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Objective lens by John Reeves」（1657-1689），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -306,8 +297,8 @@
   },
   {
     "id": "smg-co3900",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1680,
@@ -331,14 +322,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Telescope, 4-draw, ivory caps」（1680-1700），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -370,8 +359,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Handheld reading lens and case」（1680-1700），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -383,8 +371,8 @@
   },
   {
     "id": "smg-co434041",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1680,
@@ -408,22 +396,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Leather and boxwood spyglass telescope.」（1680-1750），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co434049",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1680,
@@ -447,22 +433,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Leather and ivory spyglass telescope.」（1680-1750），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co3831",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1700,
@@ -486,14 +470,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Pocket draw-tube spyglass telescope」（1700-1750），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -525,8 +507,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Twelve inch celestial globe by John Senex」（1700-1725），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -538,8 +519,8 @@
   },
   {
     "id": "smg-co4020",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1701,
@@ -563,21 +544,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「pocket camera obscura」（1701-1800），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "望远镜"
+        "camera"
       ]
     }
   },
   {
     "id": "smg-co434043",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1701,
@@ -601,14 +581,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Leather and xwood spyglass telescope.」（1701-1800），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -640,8 +618,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Arabic celestial globe with stand」（1701-1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -678,8 +655,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Celestial globe」（1702-1740），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -716,8 +692,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Orrery made by John Rowley for the Earl of Orrery」（1712-1713），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -729,8 +704,8 @@
   },
   {
     "id": "smg-co56959",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1714,
@@ -754,14 +729,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Italian draw-tube refracting telescope, 1714-1722」（1714-1722），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -769,7 +742,7 @@
   {
     "id": "smg-co1200",
     "branch": "instruments",
-    "zone": "optics-astronomy",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1720,
@@ -793,21 +766,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Astronomical circles with compass」（1720），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "望远镜"
+        "compass"
       ]
     }
   },
   {
     "id": "smg-co4616",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1725,
@@ -831,14 +803,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Miniature spyglass telescope with boxwood case」（1725-1735.），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -870,8 +840,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Machina Coelestis, or the Great Orrery...」（1730），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -908,8 +877,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「English terrestrial globe with Moon arm, 1731-1747」（1731-1747），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -946,8 +914,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「George II's Grand Orrery」（1733），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -959,8 +926,8 @@
   },
   {
     "id": "smg-co56395",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1734,
@@ -984,14 +951,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Brass Gregorian reflecting telescope by George Adams」（1734-1796），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -1023,8 +988,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Astronomical dial」（1735-1760），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -1061,8 +1025,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Small orrery by Benjamin Martin」（1738-1777），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -1099,8 +1062,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Orrery planetary model by Benjamin Martin, 1738-1777」（1738-1777），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -1137,8 +1099,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「English glass celestial globe, 1739」（1739），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -1150,8 +1111,8 @@
   },
   {
     "id": "smg-co3890",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1740,
@@ -1175,22 +1136,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Refracting terrestrial telescope by Mann & Ayscough」（1740-1750），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co434055",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1740,
@@ -1214,22 +1173,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Pocket reflecting telescope in leather case.」（1740-1800），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co56953",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1740,
@@ -1253,22 +1210,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Small Gregorian Reflecting Telescope with shagreen tube on a ball socket stand」（1740-1769），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co57079",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1740,
@@ -1292,22 +1247,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Gregorian reflecting telescope of 2 1/2 inch aperture and 17 inch focal length」（1740-1780），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co3903",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1745,
@@ -1331,14 +1284,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「naval refracting telescope with decagonal mahogany tube」（1745-1755），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -1370,8 +1321,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「English celestial globe with Sun and Moon arms, 1747」（1747），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -1383,8 +1333,8 @@
   },
   {
     "id": "smg-co56952",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1747,
@@ -1408,14 +1358,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Gregorian reflecting telescope of 1 1/4 inch aperture by Watkins」（1747-1784），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -1447,8 +1395,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Demainbray's convex lens」（1750），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -1460,8 +1407,8 @@
   },
   {
     "id": "smg-co3927",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1750,
@@ -1485,22 +1432,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Small hand Gregorian reflecting telescope」（1750），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co4921",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1750,
@@ -1524,14 +1469,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Walking Stick Telescope (c.1750)」（1750），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -1563,8 +1506,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Demainbray's optical model」（1752），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -1576,8 +1518,8 @@
   },
   {
     "id": "smg-co2260",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1752,
@@ -1601,14 +1543,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Terrestrial refracting telescope by Dolland」（1752-1761），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -1640,8 +1580,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Orrery planetary model by James Ferguson, 1755-1756」（1755-1756），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -1653,8 +1592,8 @@
   },
   {
     "id": "smg-co56947",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1756,
@@ -1678,14 +1617,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Cassegrain reflecting Telescope of 2 1/2-inch aperture」（1756-1758），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -1717,8 +1654,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「King's electrical orrery」（1760-1770），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -1755,8 +1691,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Convex lens」（1760-1850），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -1768,8 +1703,8 @@
   },
   {
     "id": "smg-co56830",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1760,
@@ -1793,22 +1728,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Refracting telescope of 1 1/2 inch aperture and 13 inch focal length by Adams」（1760-1780），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co4625",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1763,
@@ -1832,14 +1765,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Galilean refracting telescope (spyglass) with shagreen body and brass tubes by Henry Pyefinch」（1763-1791），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -1871,8 +1802,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Twelve inch celestial globe」（1765-1772），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -1909,8 +1839,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Celestial globe by George Adams」（1766），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -1922,8 +1851,8 @@
   },
   {
     "id": "smg-co56402",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1767,
@@ -1947,22 +1876,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Reflecting telescope with trolly stand, 1767-1768」（1767-1768），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co56386",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1769,
@@ -1986,22 +1913,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Refracting telescope on stand by Ramsden, Dollond and Miller, 1769」（1769），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co4922",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1770,
@@ -2025,22 +1950,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Walking Stick Telescope (c.1770)」（1770），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co155185",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1771,
@@ -2064,14 +1987,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Three draw terrestrial refracting telescope」（1771-1830），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -2103,8 +2024,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Orrery planetary model, with case」（1775-1799），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -2141,8 +2061,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Orrery planetary model with gearwork, 1776-1785」（1776-1785），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -2154,8 +2073,8 @@
   },
   {
     "id": "smg-co3914",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1778,
@@ -2179,21 +2098,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「William Storer's 'artificial eye' (camera obscura)」（1778-1789），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "望远镜"
+        "camera"
       ]
     }
   },
   {
     "id": "smg-co3748",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1780,
@@ -2217,22 +2135,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「refracting achromatic telescope with mahogany body by John Lincoln」（1780-1790），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co3801",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1780,
@@ -2256,22 +2172,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「sectioned (longitudinally) terrestrial refracting telescope」（1780-1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co3830",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1780,
@@ -2295,14 +2209,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Galilean hand-held refracting telescope (spy-glass)」（1780-1790），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -2334,8 +2246,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Filar micrometer by William Herschel, 1780-1800」（1780-1800），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -2372,8 +2283,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Orrery planetary model with gearwork and scale」（1781-1789），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -2385,8 +2295,8 @@
   },
   {
     "id": "smg-co4112",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1782,
@@ -2410,14 +2320,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Pocket refracting telescope with tripod stand」（1782），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -2449,8 +2357,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Improved pocket celestial globe by Newton」（1783-1818），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -2462,8 +2369,8 @@
   },
   {
     "id": "smg-co4152",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1785,
@@ -2487,14 +2394,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Galilean refracting telescope on folding tripod」（1785-1795），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -2526,8 +2431,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Orrery planetary model by John Hansford, 1785-1810」（1785-1810），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -2564,8 +2468,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Orrery planetary model by William Jones, 1851-1856」（1787-1789），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -2602,8 +2505,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Orrery planetary model」（1789-1795），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -2615,8 +2517,8 @@
   },
   {
     "id": "smg-co3798",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1790,
@@ -2640,22 +2542,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Non-achomatic prospect glass telescope」（1790-1829），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co56636",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1790,
@@ -2679,14 +2579,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Brass Cassegrain reflecting telescope of 3 inch aperture, with altazimuth mount, stand and accessories」（1790-1835），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -2718,8 +2616,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Convexo convex lens」（1790-1819），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -2756,8 +2653,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「1 Convexo convex lens」（1790-1819），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -2794,8 +2690,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「William Herschel’s ‘infrared’ prism」（1795-1805），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -2807,8 +2702,8 @@
   },
   {
     "id": "smg-co57133",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1795,
@@ -2832,22 +2727,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Refracting hand-held astronomical telescope of 5 inch aperture and 24 inch focal length by Dollond」（1795-1805），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co2056",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1800,
@@ -2871,22 +2764,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Body tube of nautical refracting telescope」（1800），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co2087",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1800,
@@ -2910,22 +2801,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Eyepiece from a transit telescope」（1800-1850），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co56435",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1800,
@@ -2949,14 +2838,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Refracting telescope on portable stand, 1800-1825」（1800-1825），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -2988,8 +2875,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Heliocentric planetarium」（1800-1830），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -3026,8 +2912,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Geocentric planetarium」（1800-1830），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -3064,8 +2949,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Orrery planetary model by W & S Jones, 1800-1847」（1800-1847），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -3077,8 +2961,8 @@
   },
   {
     "id": "smg-co3364",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1801,
@@ -3102,21 +2986,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Camera obscura by Jones (artist)」（1801-1810），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "望远镜"
+        "camera"
       ]
     }
   },
   {
     "id": "smg-co56637",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1808,
@@ -3140,14 +3023,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Gregorian reflecting telescope of 2 1/2 inch aperture, with stand, tripod and case」（1808-1850），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -3179,8 +3060,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Lane's Pocket Terrestrial and Celestial Globe」（1811），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -3217,8 +3097,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Hexagonal prism」（1812-1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -3255,8 +3134,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Orrery planetary model designed by William Pearson, 1813-1822」（1813-1822），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -3268,8 +3146,8 @@
   },
   {
     "id": "smg-co434035",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1816,
@@ -3293,14 +3171,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Spyglass telescope in leather case.」（1816-1830），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -3332,8 +3208,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Celestial globe, on later plain oak stand」（1816-1820），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -3345,8 +3220,8 @@
   },
   {
     "id": "smg-co57082",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1817,
@@ -3370,14 +3245,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Gregorian reflecting telescope of 6 inch aperture and 30 inch focal length by Thomas Morton」（1817-1862），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -3409,8 +3282,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Divided object-glass micrometer by George Dollond」（1821-1857），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -3422,8 +3294,8 @@
   },
   {
     "id": "smg-co56553",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1822,
@@ -3447,14 +3319,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Refracting telescope on portable altazimuth mounting, with tripod and accessories」（1822），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -3486,8 +3356,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Celestial globe on stand」（1822-1853），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -3524,8 +3393,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Orrery planetary model by Newton & J. Addison, 1785-1810」（1822-1841），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -3562,8 +3430,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Pocket terrestrial and celestial globe」（1824），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -3575,8 +3442,8 @@
   },
   {
     "id": "smg-co3747",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1825,
@@ -3600,22 +3467,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「pancratic (variable magnification) achromatic refracting telescope」（1825-1835），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co56833",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1826,
@@ -3639,22 +3504,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Gregorian reflecting telescope of 2 5/8 inch aperture and 16 inch focal length by Thomas Wright」（1826-1842），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co431362",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1829,
@@ -3678,22 +3541,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Refracting telescope of 5.9-inch aperture, mounted on English type equatorial mounting with off-set lead counterweight」（1829），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co56941",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1829,
@@ -3717,22 +3578,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Refracting telescope with 5.9-inch aperture lens, brass tube and English type equatorial mounting and clockwork drive」（1829），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co431371",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1830,
@@ -3756,14 +3615,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Selection of eyepieces and other accessories in fitted mahogany case for (Smyth) refracting telescope」（1830），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -3795,8 +3652,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「French Clock with orrery planetary model, winding keys and wooden base」（1830-1832），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -3833,8 +3689,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Chinese celestial globe, 1830」（1830），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -3871,8 +3726,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Chinese celestial clockwork globe」（1830），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -3909,8 +3763,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Celestial globe (12-inch) by Josiah Loring」（1833），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -3922,8 +3775,8 @@
   },
   {
     "id": "smg-co3875",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1835,
@@ -3947,22 +3800,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「refracting telescope (achromatic?), three-draw tub」（1835-1845），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co8634551",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1835,
@@ -3986,14 +3837,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Tripod for Three-Inch Refracting Telescope」（circa 1840），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -4025,8 +3874,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Prism part of turret type tent camera obscura」（1840-1860），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -4063,8 +3911,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Primary metal speculum mirror with central hole」（1840-1850），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -4101,8 +3948,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Speculum Metal Mirror, 1840-60」（1840-1860），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -4139,8 +3985,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Indo-Persian celestial globe」（1842），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -4152,8 +3997,8 @@
   },
   {
     "id": "smg-co56266",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1844,
@@ -4177,14 +4022,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Model of the Great Rosse Telescope, 1842-1845」（1844-1845），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -4216,8 +4059,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Rectangular glass prism」（1845-1885），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -4254,8 +4096,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Duboscq Multipurpose Polarimeter Signed \"Duboscq a Paris」（1849-1860），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -4292,8 +4133,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「French empire ormolu clock with celestial globe supported by eagle and figure of Zeus」（1850-1890），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -4330,8 +4170,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Speculum Mirror, 1850-1870」（1850-1870），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -4368,8 +4207,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Prism and brass tube」（1850-1924），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -4406,8 +4244,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Box of six assorted lenses and prism holders」（1850-1924），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -4444,8 +4281,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Glass prisms in box」（1850-1924），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -4482,8 +4318,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Speculum Metal Mirror, 1850-70」（1850-1870），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -4520,8 +4355,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Celestial globe in the form of an umbrella」（1850-1899），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -4558,8 +4392,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Calender ring from orrery planetary model」（1850-1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -4596,8 +4429,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Polarimeter by Phillip Harris and Co. Ltd.」（1851-1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -4609,8 +4441,8 @@
   },
   {
     "id": "smg-co56150",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1851,
@@ -4634,14 +4466,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Refracting Telescope of Aperture 6.5 in ( 165mm)」（1851），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -4673,8 +4503,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Orrery planetary model」（1851-1856），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -4711,8 +4540,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Orrery planetary model by Newton & Son, 1851-1857」（1851-1857），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -4724,8 +4552,8 @@
   },
   {
     "id": "smg-co57108",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1855,
@@ -4749,22 +4577,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Brass refracting telescope of 4 1/2 inch aperture signed by  Dollond」（1855-1865），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co8408227",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1855,
@@ -4788,22 +4614,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Four and a half inch refracting telescope made by J.B Dancer」（circa 1860），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co8186651",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1857,
@@ -4827,14 +4651,13 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Kew Photoheliograph」（1857），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "望远镜"
+        "摄影"
       ]
     }
   },
@@ -4865,8 +4688,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Coddington Lens」（1859-1860），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -4903,8 +4725,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Glass Prism (1860-70)」（1860-1870），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -4941,8 +4762,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Speculum Metal Mirror, 1860」（1860），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -4954,8 +4774,8 @@
   },
   {
     "id": "smg-co8404878",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1860,
@@ -4979,14 +4799,13 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Projector Lens」（1860-1870），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "望远镜"
+        "projector"
       ]
     }
   },
@@ -5017,8 +4836,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Speculum Mirror, 1861」（1861），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5055,8 +4873,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Earth globe from orrery planetary model」（1867-1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5093,8 +4910,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Split-lens eyepiece micrometer」（1870-1874），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5106,8 +4922,8 @@
   },
   {
     "id": "smg-co56198",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1870,
@@ -5131,14 +4947,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「American refracting telescope, with accessories and tripod」（1870-1880），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -5170,8 +4984,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Duboscq-Soleil Polarimeter」（circa 1875），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5208,8 +5021,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Nicol polarizing prism」（1871-1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5246,8 +5058,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Two prisms」（1872），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5284,8 +5095,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「oscillating prism」（1873-1877），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5322,8 +5132,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Wooden base for orrery planetary model」（1875-1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5360,8 +5169,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Symmetrical lens」（circa 1880），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5398,8 +5206,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Foucault prism (one half of complete polarizing prism)」（1876），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5436,8 +5243,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「saccharimeter (polarimeter) for use in sugar refineries by C. Scheibler」（1876），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5474,8 +5280,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Regular Prism」（1876），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5512,8 +5317,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「European celestial globe」（1878），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5550,8 +5354,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「reflection diffraction grating on speculum metal」（1879），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5588,8 +5391,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Thorp's transparent replica of Rowland's metal diffraction grating 14520 lines/inch」（1880-1899），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5626,8 +5428,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Orrery planetary model with gearwork」（1880-1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5664,8 +5465,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Gearwork from orrery planetary model」（1880-1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5702,8 +5502,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「diffraction grating on speculum metal, gra」（1881），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5740,8 +5539,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Concave Rowland-type diffraction grating on speculum metal」（1882-1899），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5778,8 +5576,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「''Rectigraph'' Lens」（circa 1887），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5791,8 +5588,8 @@
   },
   {
     "id": "smg-co8638720",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1885,
@@ -5816,14 +5613,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Brass component from \"Twin Equatorial\" Telescope」（1885），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -5855,8 +5650,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「photographic diffraction grating (3001 lines to the inch)」（1888），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5893,8 +5687,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「photographic replica diffraction grating (3000 lines to the inch)」（1888），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5931,8 +5724,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「photographic replica diffraction grating (6000 lines to one Paris inch)」（1888），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -5969,8 +5761,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Paper celestial globe」（1890-1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6007,8 +5798,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「One of two 12-inch celestial globes by Malby & Company」（1890-1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6045,8 +5835,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Johnston's celestial globe」（1890-1920），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6083,8 +5872,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Exercising Prisms」（1890-1910），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6121,8 +5909,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「One polarimeter marked No. 5216 Franz Schmidt & Haensch Berlin」（circa 1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6159,8 +5946,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Polarimeter made by Schmidt and Haensch」（1895-1905），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6197,8 +5983,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Polarimeter (saccharimeter) c.1900 of polished and lacquered brass」（circa 1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6235,8 +6020,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Plane Rowland diffraction grating on speculum metal」（1895-1909 (estimated)），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6273,8 +6057,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Star finder celestial globe by Cary and Co.」（1895-1898），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6311,8 +6094,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Concave Rowland diffraction grating on speculum metal」（1898），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6324,8 +6106,8 @@
   },
   {
     "id": "smg-co57256",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1898,
@@ -6349,14 +6131,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Walnut and brass model of the \"Great Paris Telescope\"」（1898-1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -6388,8 +6168,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「The first Michelson Echelon Grating made in Europe with diffraction grating and 15 plates」（1899），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6426,8 +6205,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Concave Rowland diffraction grating on speculum metal」（1899），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6464,8 +6242,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Polarimeter, plated metal」（1900-1940），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6502,8 +6279,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Polarimeter, with accessories」（1900-1980），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6540,8 +6316,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Schmidt and Haensch polarimeter, c 1900.」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6578,8 +6353,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Polarimeter, by Schmidt and Haensch, 1911」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6616,8 +6390,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Polarimeter by Schmidt and Haensch no.7913」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6654,8 +6427,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Polarimeter with jacketted sample tube marked Fritz Kohler」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6692,8 +6464,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Polarimeter stated by donor to be by Hilger」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6730,8 +6501,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Polarimeter by Adam Hilger Ltd.」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6768,8 +6538,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Polarimeter by Bellingham and Stanley」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6806,8 +6575,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Unicam SP1400 Prism Absorptiometer」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6844,8 +6612,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Equilateral prism」（1900-1980），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6882,8 +6649,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Derogy Lens」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6920,8 +6686,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「geometrical model prism」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6958,8 +6723,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Geometrical model hexagonal prism」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -6996,8 +6760,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Prism」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -7034,8 +6797,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Lens Barrel」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -7072,8 +6834,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Lens mounts」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -7085,8 +6846,8 @@
   },
   {
     "id": "smg-co2084",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -7110,14 +6871,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Part of a refracting telescope」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -7149,8 +6908,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Lenses and prisms, boxed」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -7187,8 +6945,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Circular diffraction gratings」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -7225,8 +6982,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Direct-vision dispersing prism consisting of two glass prisms enclosing a prism-shaped space」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -7238,8 +6994,8 @@
   },
   {
     "id": "smg-co3704",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -7263,22 +7019,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Early form of terrestrial telescope」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co3710",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -7302,14 +7056,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Small refracting telescope by Peter Dollond」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -7341,8 +7093,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Circular diffraction grating」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -7379,8 +7130,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Diffraction Grating」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -7392,8 +7142,8 @@
   },
   {
     "id": "smg-co3766",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -7417,22 +7167,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sectioned (longitudinal) terrestrial achromatic refracting telescope」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co3802",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -7456,22 +7204,20 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Telescope, non-achromatic, 1-draw」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co410749",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -7495,14 +7241,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Viewing telescope, possibly for electrometer」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -7534,8 +7278,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Thorpe diffraction grating 14950 lines per inch」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -7572,8 +7315,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Pair of glass crossed diffraction gratings in single mount」（1900-1956），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -7610,8 +7352,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Cornu photopolarimeter with accessories by Ph. Pellin」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -7648,8 +7389,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Replica plane diffraction grating」（1900-1949 (estimated)），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -7686,8 +7426,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Celestial globe chalice」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -7724,8 +7463,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Electrostatic orrery on insulating stand」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -7762,8 +7500,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Diffraction Grating on Glass」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -7800,8 +7537,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Two Diffraction Gratings」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -7838,8 +7574,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Colour Splitting Prism Assembly」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -7876,8 +7611,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「TV88 Lens」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -7914,8 +7648,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Microscope Prism」（1900-1910），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7953,8 +7686,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Statham's combined telescope and microscope」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7992,8 +7724,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Mars, Venus and Eary orrery made by Geoffrey Perry」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8030,8 +7761,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Tin container associated with the Orrery planetary model by Thomas Wright. Contains spare parts including a wheel」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8068,8 +7798,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「prism stand」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8106,8 +7835,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Anastigmat lens F.6 Lens」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8144,8 +7872,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Lens.」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8182,8 +7909,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「A Lens.」（1900），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8220,8 +7946,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Lippich type Polarimeter, German, 1905-1914」（1905-1914），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8258,8 +7983,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Replica of Rowland's Diffraction Grating」（1905-1915），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8296,8 +8020,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Tessar Lens.」（circa 1914），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8334,8 +8057,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Polarimeter by Schmidt & Haensch」（1910-1920），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8372,8 +8094,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Circular diffraction grating ruled on glass」（1910-1920），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8410,8 +8131,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Circular diffraction grating ruled on  silvered glass」（1910-1915），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8448,8 +8168,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Triangular prism assembly」（1910-1950），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8486,8 +8205,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Large-sized roof prism」（1910-1950），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8524,8 +8242,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Philips' Patent Orrery」（1910-1915），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8562,8 +8279,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Concave diffraction grating on speculum metal」（1910-1948 (estimated)），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8600,8 +8316,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Diffraction Grating」（1910-1915），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8638,8 +8353,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Symmetrical Lens」（c.1910），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8676,8 +8390,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Prism Density-Comparator」（1912），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8714,8 +8427,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Replica concave diffraction grating」（1913, 14 November），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8752,8 +8464,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Anastigmat Lens.」（1915-1925），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8790,8 +8501,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Dogmar lens」（circa 1922），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8828,8 +8538,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Kalostigmat Lens.」（circa 1922），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8866,8 +8575,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「'Sprenger' type glass prism」（1920-1950），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8904,8 +8612,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Concave diffraction grating on speculum metal」（1926, May），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8942,8 +8649,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Concave Rowland-type diffraction grating on speculum metal」（1926, April），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -8980,8 +8686,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「35-plate echelon diffraction grating by Adam Hilger Ltd.」（1930），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9018,8 +8723,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Focussing Lens」（1930-1950），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9056,8 +8760,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Prism television lens」（1935-1985），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9094,8 +8797,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Lens hood for Prism Television lens」（1935-1985），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9132,8 +8834,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Liquid-filled Plastic Lens Television Magnifier, 1935-1965」（1935-1965），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9170,8 +8871,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Pocket planetarium, 1935-1939」（1935-1939），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9208,8 +8908,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Small planetarium projector, German, 1939-1945」（1939-1945），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9246,8 +8945,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Diagrammatic model of 'Merton Nut' used for making replica diffraction gratings」（1948-1956），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9284,8 +8982,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Transmission diffraction grating」（1950-1958），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9323,8 +9020,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Concave diffraction grating」（1950-1974 (estimated)），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9336,8 +9032,8 @@
   },
   {
     "id": "smg-co8406147",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1955,
@@ -9361,14 +9057,13 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Exakta Varex Camera with lens and lens hood」（1955），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "望远镜"
+        "camera"
       ]
     }
   },
@@ -9399,8 +9094,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Zoom lens」（1959），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9437,8 +9131,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Coarse plane diffraction grating for infrared radiation」（1960-1969 (estimated)），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9475,8 +9168,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Taylor Hobson Zoom Lens」（1960-1980），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9513,8 +9205,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fox-Smith prism component」（1962-1972），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9551,8 +9242,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Contact Lens」（1962），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9589,8 +9279,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Orrery planetary model by Space Educational Aids Limited, 1967-9」（1967-1969），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9627,8 +9316,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「MosS Mass spectrometry rotary calculator or ready reckoner」（1967-1972），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9665,8 +9353,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Sir Patrick Moore's Russian Lunar Globe」（1967），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9703,8 +9390,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Lens-crete lens, 1968」（1968），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9741,8 +9427,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fresnel lens」（1968），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9779,8 +9464,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Orrery planetary model by the Trippensee Planetarium Company, 1968-9」（1968-1969），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9792,8 +9476,8 @@
   },
   {
     "id": "smg-co8105269",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1968,
@@ -9817,14 +9501,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Phil Shepherdson’s home-made nine-inch reflecting telescope」（1968），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -9856,8 +9538,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Diffraction grating with focal power」（1973-1983），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9869,8 +9550,8 @@
   },
   {
     "id": "smg-co57194",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1974,
@@ -9894,14 +9575,12 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Dall-Kirkham Cassegrain reflecting telescope of folding design」（1974），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -9933,8 +9612,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Concave reflection-type diffraction grating with 528 lines per mm approx.」（1975-1979），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -9971,8 +9649,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Nikon 50mm f/1.8 lens」（1981-1990），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -10009,8 +9686,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Astronomical longcase clock with a planetarium by Roland Jarvis」（1982），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -10047,8 +9723,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Hartridge prism」（1984），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -10085,8 +9760,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Quadrupole filter for mass spectrometry」（1986），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -10123,8 +9797,7 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Celestial globe」（1987），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
       "confidence": "low",
@@ -10136,8 +9809,8 @@
   },
   {
     "id": "smg-co8088120",
-    "branch": "instruments",
-    "zone": "optics-astronomy",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1990,
@@ -10161,14 +9834,13 @@
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Camera Obscura Models by John Hammond, 1990-95」（1990-1995），是天文测绘与光学仪器谱系中的一手藏品，见证了从折射望远镜到光谱分析、干涉测量的观测手段演进。",
     "tags": [
       "SMG-UK",
-      "Optics",
-      "Batch-Ingest"
+      "Optics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "望远镜"
+        "camera"
       ]
     }
   }

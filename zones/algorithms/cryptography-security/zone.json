@@ -1,0 +1,13 @@
+{
+  "id": "cryptography-security",
+  "branch": "algorithms",
+  "order": 5,
+  "name": {
+    "zh": "密码学与零知识证明",
+    "en": "Cryptography & Zero-Knowledge"
+  },
+  "eraSpan": "1976–Present",
+  "targetCount": 300,
+  "recommendedSources": ["Wikidata", "arXiv", "IACR"],
+  "description": "Diffie-Hellman、RSA 公钥体系、椭圆曲线密码、SHA 哈希与零知识证明"
+}

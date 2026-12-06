@@ -36,8 +36,8 @@
   },
   {
     "id": "smg-co9370366",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "instruments",
+    "zone": "electromagnetism-nuclear",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -64,15 +64,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "transformer"
+      ]
     }
   },
   {
     "id": "smg-co32831",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -99,15 +101,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co37757",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -134,50 +138,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
-    "id": "smg-co8094211",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1900,
-    "yearLabel": "1900",
-    "title": {
-      "zh": "英国科学博物馆计算档案：'Telling Lives' Digital Storytelling Archive",
-      "en": "'Telling Lives' Digital Storytelling Archive"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2007-5012",
-    "mediaLayer": "external-dossier",
-    "image": null,
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8094211/telling-lives-digital-storytelling-archive",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「'Telling Lives' Digital Storytelling Archive」（1900），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
     "id": "smg-co33362",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1925,
@@ -204,15 +175,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
     "id": "smg-co33491",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1910,
@@ -239,15 +212,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co8355534",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1970,
@@ -274,15 +249,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
     "id": "smg-co33667",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1947,
@@ -309,15 +286,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
     "id": "smg-co35119",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -344,17 +323,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "radio"
+        "teleprinter"
       ]
     }
   },
   {
     "id": "smg-co32882",
     "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "zone": "ciphers-turing",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -381,8 +360,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "lorenz"
       ]
@@ -390,8 +369,8 @@
   },
   {
     "id": "smg-co8642317",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -418,15 +397,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
     "id": "smg-co33670",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1969,
@@ -453,15 +434,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
     "id": "smg-co62956",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -488,15 +471,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
     "id": "smg-co33602",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1969,
@@ -523,15 +508,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
     "id": "smg-co8088796",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -558,17 +545,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "teleprinter"
       ]
     }
   },
   {
     "id": "smg-co9013464",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1971,
@@ -595,15 +582,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
     "id": "smg-co33322",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -630,15 +619,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
     "id": "smg-co63123",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -665,15 +656,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
     "id": "smg-co33558",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -700,15 +693,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
     "id": "smg-co33390",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -735,15 +730,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
     "id": "smg-co33523",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1927,
@@ -770,15 +767,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
     "id": "smg-co32877",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -805,15 +804,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
     "id": "smg-co62505",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1968,
@@ -840,15 +841,18 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "teleprinter",
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co62960",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -875,15 +879,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
     "id": "smg-co33737",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -910,15 +916,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
     "id": "smg-co33678",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1967,
@@ -945,17 +953,18 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "marconi"
+        "marconi",
+        "teleprinter"
       ]
     }
   },
   {
     "id": "smg-co33393",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1964,
@@ -982,15 +991,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
     "id": "smg-co34215",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1984,
@@ -1017,17 +1028,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "puma"
+        "teleprinter"
       ]
     }
   },
   {
     "id": "smg-co209291",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1054,17 +1065,18 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 6,
       "matched": [
-        "ai"
+        "railways",
+        "british railways"
       ]
     }
   },
   {
     "id": "smg-co441242",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -1091,15 +1103,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
     "id": "smg-co33652",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1974,
@@ -1126,15 +1140,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
     "id": "smg-co8355535",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1161,15 +1177,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
     "id": "smg-co8458099",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1196,9 +1214,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teleprinter"
+      ]
     }
   },
   {
@@ -1273,8 +1293,8 @@
   },
   {
     "id": "smg-co8871727",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1953,
@@ -1301,17 +1321,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "teletype"
       ]
     }
   },
   {
     "id": "smg-co8871725",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1930,
@@ -1338,17 +1358,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "teletype"
       ]
     }
   },
   {
     "id": "smg-co8448731",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1375,15 +1395,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co8405869",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -1410,15 +1432,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co8405870",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1955,
@@ -1445,9 +1469,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
@@ -1522,8 +1548,8 @@
   },
   {
     "id": "smg-co62309",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -1550,15 +1576,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co32866",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1585,15 +1613,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co62965",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1620,15 +1650,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co62991",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1655,15 +1687,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co32863",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1690,15 +1724,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co32871",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1725,15 +1761,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co32860",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1760,15 +1798,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co32864",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1795,15 +1835,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co32869",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1830,15 +1872,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co8448734",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1865,15 +1909,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co32861",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1900,15 +1946,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co32867",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1935,15 +1983,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co37750",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1970,15 +2020,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "linotype"
+      ]
     }
   },
   {
     "id": "smg-co62630",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1965,
@@ -2005,15 +2057,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co32865",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2040,15 +2094,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co32859",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2075,15 +2131,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co32868",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2110,15 +2168,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co32862",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2145,15 +2205,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co32870",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2180,15 +2242,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
     "id": "smg-co62585",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -2215,9 +2279,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
@@ -2543,8 +2609,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
-    "year": 1900,
-    "yearLabel": "1900",
+    "year": 2008,
+    "yearLabel": "2008",
     "title": {
       "zh": "早期计算机：Asus Eee 900 series netbook computer. Consists of computer (/1)",
       "en": "Asus Eee 900 series netbook computer. Consists of computer (/1)"
@@ -2677,43 +2743,6 @@
       "confidence": "low",
       "score": 0,
       "matched": []
-    }
-  },
-  {
-    "id": "smg-co8927985",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 2022,
-    "yearLabel": "2022",
-    "title": {
-      "zh": "英国科学博物馆计算档案：LGBTQ+ Network Rail keyring",
-      "en": "LGBTQ+ Network Rail keyring"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2025-1036",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/763/44/large_thumbnail_2025_1036.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8927985/lgbtq-network-rail-keyring",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「LGBTQ+ Network Rail keyring」（2022），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
     }
   },
   {
@@ -2893,8 +2922,8 @@
   },
   {
     "id": "smg-co8061149",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1948,
@@ -2921,10 +2950,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 6,
       "matched": [
-        "ai"
+        "railways",
+        "british railways"
       ]
     }
   },
@@ -2967,8 +2997,8 @@
   },
   {
     "id": "smg-co8450393",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1989,
@@ -2995,17 +3025,19 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 8,
       "matched": [
-        "ai"
+        "mobile phone",
+        "phone",
+        "etacs"
       ]
     }
   },
   {
     "id": "smg-co8655094",
     "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "zone": "personal-computing-retro",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1984,
@@ -3032,9 +3064,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "home computer"
+      ]
     }
   },
   {
@@ -3392,7 +3426,7 @@
   {
     "id": "smg-co8669772",
     "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "zone": "personal-computing-retro",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1984,
@@ -3419,9 +3453,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "portable computer"
+      ]
     }
   },
   {
@@ -4026,7 +4062,7 @@
   {
     "id": "smg-co537749",
     "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "zone": "personal-computing-retro",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1986,
@@ -4053,9 +4089,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "portable computer"
+      ]
     }
   },
   {
@@ -4202,8 +4240,8 @@
   },
   {
     "id": "smg-co8448908",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1932,
@@ -4230,15 +4268,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "tube network"
+      ]
     }
   },
   {
     "id": "smg-co8448910",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1932,
@@ -4265,9 +4305,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "tube network"
+      ]
     }
   },
   {
@@ -4307,8 +4349,8 @@
   },
   {
     "id": "smg-co8448911",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1932,
@@ -4335,9 +4377,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "tube network"
+      ]
     }
   },
   {
@@ -4446,44 +4490,9 @@
     }
   },
   {
-    "id": "smg-co154652",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1830,
-    "yearLabel": "1830-1870",
-    "title": {
-      "zh": "古代金属工艺：Miser purse made of network of cut steel beads",
-      "en": "Miser purse made of network of cut steel beads"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "A466",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/216/218/large_thumbnail_a466__0001_.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co154652/miser-purse-made-of-network-of-cut-steel-beads",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Miser purse made of network of cut steel beads」（1830-1870），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
     "id": "smg-co8448909",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1932,
@@ -4510,15 +4519,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "tube network"
+      ]
     }
   },
   {
     "id": "smg-co8448907",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1932,
@@ -4545,9 +4556,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "tube network"
+      ]
     }
   },
   {
@@ -4682,8 +4695,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「3D modelling of proteins on computer」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
       "confidence": "low",
@@ -4718,8 +4730,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Computer generated fractal pattern」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
       "confidence": "low",
@@ -4754,8 +4765,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Operating theatre reception: one of the assistants sitting at a computer, with a chart of operations behind. Drawing by Virginia Powell, 1995.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
       "confidence": "low",
@@ -4790,8 +4800,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Silicon chip」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
       "confidence": "low",
@@ -4825,9 +4834,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16975268）的「维基数据计算档案：Packet Radio Van」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4843,8 +4850,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1981,
+    "yearLabel": "1981",
     "title": {
       "zh": "IP地址",
       "en": "IP address"
@@ -4863,9 +4870,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11135）的「IP地址」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4881,8 +4886,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1998,
+    "yearLabel": "1998",
     "title": {
       "zh": "IPv6",
       "en": "IPv6"
@@ -4901,9 +4906,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2551624）的「IPv6」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4919,8 +4922,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1990,
+    "yearLabel": "1990",
     "title": {
       "zh": "点对点协议",
       "en": "Point-to-point protocol"
@@ -4939,9 +4942,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q215179）的「点对点协议」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4957,8 +4958,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1974,
+    "yearLabel": "1974",
     "title": {
       "zh": "传输控制协议",
       "en": "Transmission Control Protocol"
@@ -4977,9 +4978,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q8803）的「传输控制协议」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5015,9 +5014,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q13162）的「互联网控制消息协议」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5034,8 +5031,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1994,
+    "yearLabel": "1994",
     "title": {
       "zh": "网络地址转换",
       "en": "network address translation"
@@ -5054,9 +5051,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11182）的「网络地址转换」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5072,8 +5067,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1994,
+    "yearLabel": "1994",
     "title": {
       "zh": "下一代TCP/IP",
       "en": "Windows Vista networking technologies"
@@ -5092,9 +5087,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q8024461）的「下一代TCP/IP」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5111,8 +5104,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1969,
+    "yearLabel": "1969",
     "title": {
       "zh": "Telnet",
       "en": "Telnet"
@@ -5131,9 +5124,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q160470）的「Telnet」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5149,8 +5140,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1981,
+    "yearLabel": "1981",
     "title": {
       "zh": "網際網路通訊協定第四版",
       "en": "IPv4"
@@ -5169,9 +5160,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11103）的「網際網路通訊協定第四版」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5187,8 +5176,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 2009,
+    "yearLabel": "2009",
     "title": {
       "zh": "维基数据计算档案：TCP/IP sareak (3. argitaraldia)",
       "en": "TCP/IP sareak (3. argitaraldia)"
@@ -5207,9 +5196,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q107908256）的「维基数据计算档案：TCP/IP sareak (3. argitaraldia)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5226,8 +5213,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1974,
+    "yearLabel": "1974",
     "title": {
       "zh": "互联网协议套件",
       "en": "Internet protocol suite"
@@ -5246,9 +5233,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q81414）的「互联网协议套件」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5265,8 +5250,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1990,
+    "yearLabel": "1990",
     "title": {
       "zh": "網頁伺服器",
       "en": "web server"
@@ -5285,9 +5270,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11288）的「網頁伺服器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5303,8 +5286,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1994,
+    "yearLabel": "1994",
     "title": {
       "zh": "代理服务器",
       "en": "proxy server"
@@ -5323,9 +5306,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11189）的「代理服务器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5341,8 +5322,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1994,
+    "yearLabel": "1994",
     "title": {
       "zh": "Cookie",
       "en": "HTTP cookie"
@@ -5361,9 +5342,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q178995）的「Cookie」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5399,9 +5378,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q44484）的「超文本傳輸安全協議」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5417,8 +5394,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 2002,
+    "yearLabel": "2002",
     "title": {
       "zh": "10吉比特乙太網路",
       "en": "10-gigabit Ethernet"
@@ -5437,9 +5414,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2474721）的「10吉比特乙太網路」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5456,8 +5431,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1973,
+    "yearLabel": "1973",
     "title": {
       "zh": "以太网",
       "en": "Ethernet"
@@ -5476,9 +5451,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q79984）的「以太网」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5515,9 +5488,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4503）的「網路交換器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5553,9 +5524,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q102039327）的「双绞线以太网」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5592,9 +5561,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q54366）的「网络分析仪」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5630,9 +5597,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q165233）的「网卡」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5648,8 +5613,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 2003,
+    "yearLabel": "2003",
     "title": {
       "zh": "以太网供电",
       "en": "power over Ethernet"
@@ -5668,9 +5633,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q831858）的「以太网供电」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5707,9 +5670,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q188635）的「橋接器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5745,9 +5706,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1684595）的「网络块设备」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5763,8 +5722,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1983,
+    "yearLabel": "1983",
     "title": {
       "zh": "根域名服務器",
       "en": "root name server"
@@ -5783,9 +5742,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q32867）的「根域名服務器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5801,8 +5758,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1990,
+    "yearLabel": "1990",
     "title": {
       "zh": "搜索引擎",
       "en": "search engine"
@@ -5821,9 +5778,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4182287）的「搜索引擎」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5839,8 +5794,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1990,
+    "yearLabel": "1990",
     "title": {
       "zh": "网页浏览器",
       "en": "web browser"
@@ -5859,9 +5814,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q6368）的「网页浏览器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5897,9 +5850,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q170460）的「SSH」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5915,8 +5866,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1995,
+    "yearLabel": "1995",
     "title": {
       "zh": "網際協議通話技術",
       "en": "Voice over IP"
@@ -5935,9 +5886,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q81945）的「網際協議通話技術」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5949,8 +5898,8 @@
   },
   {
     "id": "wd-q1547947",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1996,
@@ -5973,13 +5922,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1547947）的「邻居发现协议」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "discovery"
       ]
@@ -5991,8 +5938,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1999,
+    "yearLabel": "1999",
     "title": {
       "zh": "无线应用协议",
       "en": "Wireless Application Protocol"
@@ -6011,9 +5958,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q186224）的「无线应用协议」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6029,8 +5974,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1986,
+    "yearLabel": "1986",
     "title": {
       "zh": "IMAP",
       "en": "Internet Message Access Protocol"
@@ -6049,9 +5994,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q166936）的「IMAP」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6087,9 +6030,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1541964）的「主机标识协议」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6125,9 +6066,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q160453）的「简单邮件传输协议」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6164,9 +6103,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2504541）的「轻量用户数据报协议」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6182,8 +6119,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 2018,
+    "yearLabel": "2018",
     "title": {
       "zh": "DNS over HTTPS",
       "en": "DNS over HTTPS"
@@ -6202,9 +6139,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q50826096）的「DNS over HTTPS」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6240,9 +6175,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7586641）的「Ssh-keygen」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6258,8 +6191,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 2022,
+    "yearLabel": "2022",
     "title": {
       "zh": "维基数据计算档案：Internet Protocol: IPv4 & IPv6",
       "en": "Internet Protocol: IPv4 & IPv6"
@@ -6278,9 +6211,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q111284802）的「维基数据计算档案：Internet Protocol: IPv4 & IPv6」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6296,8 +6227,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 2011,
+    "yearLabel": "2011",
     "title": {
       "zh": "IPv4位址枯竭",
       "en": "IPv4 address exhaustion"
@@ -6316,9 +6247,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1089478）的「IPv4位址枯竭」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6354,85 +6283,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q507430）的「Apache Tomcat」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "wd-q20875527",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "wikidata",
-    "provenanceType": "authoritative",
-    "year": 1400,
-    "yearLabel": "1400",
-    "title": {
-      "zh": "维基数据计算档案：Cal Quic",
-      "en": "Cal Quic"
-    },
-    "subtitle": {
-      "zh": "Wikidata 知识图谱结构化实体（Q20875527）",
-      "en": "Wikidata Structured Heritage Entity (Q20875527)"
-    },
-    "institutionName": "Wikidata",
-    "wikidataQid": "Q20875527",
-    "mediaLayer": "native-image",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CAL%20QUIC%20DE%20GRANYENA%20DE%20SEGARRA%20-%20IB-566.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://www.wikidata.org/wiki/Q20875527",
-    "license": "CC0 (Wikidata)",
-    "summaryZh": "收录自 Wikidata 开放知识图谱（Q20875527）的「维基数据计算档案：Cal Quic」结构化科技遗产条目，已关联多语言实体与开放知识库。",
-    "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "wd-q3414437",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "wikidata",
-    "provenanceType": "authoritative",
-    "year": 1951,
-    "yearLabel": "1951",
-    "title": {
-      "zh": "维基数据计算档案：Quic-en-Groigne",
-      "en": "Quic-en-Groigne"
-    },
-    "subtitle": {
-      "zh": "Wikidata 知识图谱结构化实体（Q3414437）",
-      "en": "Wikidata Structured Heritage Entity (Q3414437)"
-    },
-    "institutionName": "Wikidata",
-    "wikidataQid": "Q3414437",
-    "mediaLayer": "native-image",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2%20St%20Malo.JPG",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://www.wikidata.org/wiki/Q3414437",
-    "license": "CC0 (Wikidata)",
-    "summaryZh": "收录自 Wikidata 开放知识图谱（Q3414437）的「维基数据计算档案：Quic-en-Groigne」结构化科技遗产条目，已关联多语言实体与开放知识库。",
-    "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6468,9 +6319,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7936556）的「维基数据计算档案：Visual IRC」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6506,9 +6355,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q507703）的「IRC機器人」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6544,9 +6391,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1654395）的「维基数据计算档案：IRC network」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6582,9 +6427,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q108370415）的「互聯網死亡論」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6600,8 +6443,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1989,
+    "yearLabel": "1989",
     "title": {
       "zh": "卷积神经网络",
       "en": "convolutional neural network"
@@ -6620,9 +6463,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17084460）的「卷积神经网络」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6659,9 +6500,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7315328）的「维基数据计算档案：reservoir computing」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6677,8 +6516,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 2014,
+    "yearLabel": "2014",
     "title": {
       "zh": "生成对抗网络",
       "en": "generative adversarial network"
@@ -6697,9 +6536,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q25104379）的「生成对抗网络」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6715,8 +6552,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 2025,
+    "yearLabel": "2025",
     "title": {
       "zh": "GPT-5.2",
       "en": "GPT-5.2"
@@ -6735,9 +6572,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q137401468）的「GPT-5.2」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6753,8 +6588,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 2022,
+    "yearLabel": "2022",
     "title": {
       "zh": "ChatGPT",
       "en": "ChatGPT"
@@ -6773,9 +6608,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q115564437）的「ChatGPT」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6811,9 +6644,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q95726727）的「GPT-2」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6849,9 +6680,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q95726734）的「GPT-3」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6867,8 +6696,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 2016,
+    "yearLabel": "2016",
     "title": {
       "zh": "AlphaGo對李世乭",
       "en": "AlphaGo versus Lee Sedol"
@@ -6887,9 +6716,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q23016184）的「AlphaGo對李世乭」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6905,8 +6732,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1996,
+    "yearLabel": "1996",
     "title": {
       "zh": "深蓝对卡斯帕罗夫1996年第1局",
       "en": "Deep Blue versus Kasparov, 1996, Game 1"
@@ -6925,9 +6752,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q979607）的「深蓝对卡斯帕罗夫1996年第1局」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6943,8 +6768,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1997,
+    "yearLabel": "1997",
     "title": {
       "zh": "深藍",
       "en": "Deep Blue"
@@ -6963,9 +6788,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q187899）的「深藍」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6981,8 +6804,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 1997,
+    "yearLabel": "1997",
     "title": {
       "zh": "深蓝对卡斯帕罗夫1997年第6局",
       "en": "Deep Blue versus Kasparov, 1997, Game 6"
@@ -7001,9 +6824,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2631085）的「深蓝对卡斯帕罗夫1997年第6局」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7039,9 +6860,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q12253）的「沃森」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7077,9 +6896,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q85846120）的「楚文健康管理分析公司」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7115,9 +6932,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q82753）的「電腦檔案」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7153,9 +6968,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q128003）的「集線器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7192,9 +7005,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q193446）的「分组交换」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7206,8 +7017,8 @@
   },
   {
     "id": "wd-q66175",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1930,
@@ -7230,15 +7041,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q66175）的「电传」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "电传"
       ]
     }
   },
@@ -7268,9 +7077,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5051369）的「维基数据计算档案：Catalyst 6500」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7306,9 +7113,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q622993）的「X.25」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7344,9 +7149,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1152232）的「DD-WRT」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7382,9 +7185,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3407440）的「无线路由器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7420,9 +7221,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q383978）的「纜線數據機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7458,9 +7257,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1024878）的「CMTS」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7496,9 +7293,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5481504）的「维基数据计算档案：SpeedTouch」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7534,9 +7329,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q104534）的「數位用戶迴路」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7572,9 +7365,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q22946133）的「蒂姆·伯纳斯-李Tim Berners Lee: 公开数据遍布世界新纪元」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7590,8 +7381,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 2005,
+    "yearLabel": "2005",
     "title": {
       "zh": "维基数据计算档案：Google hires Vint Cerf, the \"father of the Internet\"",
       "en": "Google hires Vint Cerf, the \"father of the Internet\""
@@ -7610,47 +7401,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17670408）的「维基数据计算档案：Google hires Vint Cerf, the \"father of the Internet\"」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "wd-q77931761",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "wikidata",
-    "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
-    "title": {
-      "zh": "维基数据计算档案：Portrait of Mrs McCarthy, Grandmother of J.H. McCarthy",
-      "en": "Portrait of Mrs McCarthy, Grandmother of J.H. McCarthy"
-    },
-    "subtitle": {
-      "zh": "Wikidata 知识图谱结构化实体（Q77931761）",
-      "en": "Wikidata Structured Heritage Entity (Q77931761)"
-    },
-    "institutionName": "Wikidata",
-    "wikidataQid": "Q77931761",
-    "mediaLayer": "native-image",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Mrs%20McCarthy%2C%20Grandmother%20of%20J.H.%20McCarthy%20P1989.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://www.wikidata.org/wiki/Q77931761",
-    "license": "CC0 (Wikidata)",
-    "summaryZh": "收录自 Wikidata 开放知识图谱（Q77931761）的「维基数据计算档案：Portrait of Mrs McCarthy, Grandmother of J.H. McCarthy」结构化科技遗产条目，已关联多语言实体与开放知识库。",
-    "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7686,9 +7437,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1950119）的「Mozilla Firefox 4」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7724,9 +7473,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q550315）的「Firefox for Android」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7762,9 +7509,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1092491）的「Mozilla Firefox 3」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7800,9 +7545,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q31020870）的「Firefox Focus」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7838,9 +7581,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q107094492）的「维基数据计算档案：Using Firefox/Installation」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7856,8 +7597,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 2009,
+    "yearLabel": "2009",
     "title": {
       "zh": "维基数据计算档案：Mozilla Firefox 3.5 logo",
       "en": "Mozilla Firefox 3.5 logo"
@@ -7876,9 +7617,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q65971282）的「维基数据计算档案：Mozilla Firefox 3.5 logo」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7914,9 +7653,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q42572338）的「维基数据计算档案：Firefox Focus Android app」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7932,8 +7669,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 2015,
+    "yearLabel": "2015",
     "title": {
       "zh": "Firefox for iOS",
       "en": "Firefox for iOS"
@@ -7952,9 +7689,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q20820972）的「Firefox for iOS」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7990,9 +7725,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5948339）的「维基数据计算档案：Mozilla Firefox 6」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8028,9 +7761,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3866728）的「维基数据计算档案：Firefox 1.5」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8046,8 +7777,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
+    "year": 2003,
+    "yearLabel": "2003",
     "title": {
       "zh": "Safari",
       "en": "Safari"
@@ -8066,9 +7797,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q35773）的「Safari」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8104,9 +7833,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q369425）的「维基数据计算档案：Apache Geronimo」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8142,9 +7869,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q616885）的「Apache JMeter」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8180,9 +7905,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q207872）的「维基数据计算档案：Lynx」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8218,9 +7941,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q282453）的「支持向量机」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8256,9 +7977,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5492884）的「Franz Lisp」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8294,9 +8013,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q849146）的「Common Lisp」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8332,9 +8049,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q132874）的「Lisp语言」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8370,9 +8085,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1427296）的「Steel Bank Common Lisp」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8408,351 +8121,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q124816689）的「维基数据计算档案：The Lisp alien」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "wd-q4380580",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "wikidata",
-    "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
-    "title": {
-      "zh": "维基数据计算档案：Prolog",
-      "en": "Prolog"
-    },
-    "subtitle": {
-      "zh": "Wikidata 知识图谱结构化实体（Q4380580）",
-      "en": "Wikidata Structured Heritage Entity (Q4380580)"
-    },
-    "institutionName": "Wikidata",
-    "wikidataQid": "Q4380580",
-    "mediaLayer": "native-image",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lobkovskiy%20Prolog%20%281262%20or%201292%2C%20GIM%29%20by%20shakko.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://www.wikidata.org/wiki/Q4380580",
-    "license": "CC0 (Wikidata)",
-    "summaryZh": "收录自 Wikidata 开放知识图谱（Q4380580）的「维基数据计算档案：Prolog」结构化科技遗产条目，已关联多语言实体与开放知识库。",
-    "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "wd-q11996326",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "wikidata",
-    "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
-    "title": {
-      "zh": "维基数据计算档案：Prolog Stasjon",
-      "en": "Prolog Stasjon"
-    },
-    "subtitle": {
-      "zh": "Wikidata 知识图谱结构化实体（Q11996326）",
-      "en": "Wikidata Structured Heritage Entity (Q11996326)"
-    },
-    "institutionName": "Wikidata",
-    "wikidataQid": "Q11996326",
-    "mediaLayer": "native-image",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Prolog%20stasjon%20II%20-%20fra%20%C3%A5pningen.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://www.wikidata.org/wiki/Q11996326",
-    "license": "CC0 (Wikidata)",
-    "summaryZh": "收录自 Wikidata 开放知识图谱（Q11996326）的「维基数据计算档案：Prolog Stasjon」结构化科技遗产条目，已关联多语言实体与开放知识库。",
-    "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "wd-q122913091",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "wikidata",
-    "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
-    "title": {
-      "zh": "维基数据计算档案：Der Bajazzo (Pagliacci). Oper mit einem Prolog und in zwei Akten",
-      "en": "Der Bajazzo (Pagliacci). Oper mit einem Prolog und in zwei Akten"
-    },
-    "subtitle": {
-      "zh": "Wikidata 知识图谱结构化实体（Q122913091）",
-      "en": "Wikidata Structured Heritage Entity (Q122913091)"
-    },
-    "institutionName": "Wikidata",
-    "wikidataQid": "Q122913091",
-    "mediaLayer": "native-image",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Erismann%20SAPA-A-1553-FO-250-1-DC.tif",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://www.wikidata.org/wiki/Q122913091",
-    "license": "CC0 (Wikidata)",
-    "summaryZh": "收录自 Wikidata 开放知识图谱（Q122913091）的「维基数据计算档案：Der Bajazzo (Pagliacci). Oper mit einem Prolog und in zwei Akten」结构化科技遗产条目，已关联多语言实体与开放知识库。",
-    "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "wd-q122913212",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "wikidata",
-    "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
-    "title": {
-      "zh": "维基数据计算档案：Der Bajazzo. Drama in zwei Akten und einem Prolog",
-      "en": "Der Bajazzo. Drama in zwei Akten und einem Prolog"
-    },
-    "subtitle": {
-      "zh": "Wikidata 知识图谱结构化实体（Q122913212）",
-      "en": "Wikidata Structured Heritage Entity (Q122913212)"
-    },
-    "institutionName": "Wikidata",
-    "wikidataQid": "Q122913212",
-    "mediaLayer": "native-image",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Erismann%20SAPA-A-1553-FO-15-1-DC.tif",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://www.wikidata.org/wiki/Q122913212",
-    "license": "CC0 (Wikidata)",
-    "summaryZh": "收录自 Wikidata 开放知识图谱（Q122913212）的「维基数据计算档案：Der Bajazzo. Drama in zwei Akten und einem Prolog」结构化科技遗产条目，已关联多语言实体与开放知识库。",
-    "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "wd-q122913189",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "wikidata",
-    "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
-    "title": {
-      "zh": "维基数据计算档案：Kleider machen Leute. Eine Komödie mit einem Prolog und in fünf Bildern",
-      "en": "Kleider machen Leute. Eine Komödie mit einem Prolog und in fünf Bildern"
-    },
-    "subtitle": {
-      "zh": "Wikidata 知识图谱结构化实体（Q122913189）",
-      "en": "Wikidata Structured Heritage Entity (Q122913189)"
-    },
-    "institutionName": "Wikidata",
-    "wikidataQid": "Q122913189",
-    "mediaLayer": "native-image",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Erismann%20SAPA-A-1553-FO-78-1-DC.tif",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://www.wikidata.org/wiki/Q122913189",
-    "license": "CC0 (Wikidata)",
-    "summaryZh": "收录自 Wikidata 开放知识图谱（Q122913189）的「维基数据计算档案：Kleider machen Leute. Eine Komödie mit einem Prolog und in fünf Bildern」结构化科技遗产条目，已关联多语言实体与开放知识库。",
-    "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "wd-q122913276",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "wikidata",
-    "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
-    "title": {
-      "zh": "维基数据计算档案：König Nicolo. Schauspiel mit einem Prolog und in neun Bildern",
-      "en": "König Nicolo. Schauspiel mit einem Prolog und in neun Bildern"
-    },
-    "subtitle": {
-      "zh": "Wikidata 知识图谱结构化实体（Q122913276）",
-      "en": "Wikidata Structured Heritage Entity (Q122913276)"
-    },
-    "institutionName": "Wikidata",
-    "wikidataQid": "Q122913276",
-    "mediaLayer": "native-image",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Erismann%20SAPA-A-1553-FO-193-1-DC.tif",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://www.wikidata.org/wiki/Q122913276",
-    "license": "CC0 (Wikidata)",
-    "summaryZh": "收录自 Wikidata 开放知识图谱（Q122913276）的「维基数据计算档案：König Nicolo. Schauspiel mit einem Prolog und in neun Bildern」结构化科技遗产条目，已关联多语言实体与开放知识库。",
-    "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "wd-q122913657",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "wikidata",
-    "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
-    "title": {
-      "zh": "维基数据计算档案：Der Bajazzo. Oper mit einem Prolog und in zwei Akten",
-      "en": "Der Bajazzo. Oper mit einem Prolog und in zwei Akten"
-    },
-    "subtitle": {
-      "zh": "Wikidata 知识图谱结构化实体（Q122913657）",
-      "en": "Wikidata Structured Heritage Entity (Q122913657)"
-    },
-    "institutionName": "Wikidata",
-    "wikidataQid": "Q122913657",
-    "mediaLayer": "native-image",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Erismann%20SAPA-A-1553-FO-436-1-DC.tif",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://www.wikidata.org/wiki/Q122913657",
-    "license": "CC0 (Wikidata)",
-    "summaryZh": "收录自 Wikidata 开放知识图谱（Q122913657）的「维基数据计算档案：Der Bajazzo. Oper mit einem Prolog und in zwei Akten」结构化科技遗产条目，已关联多语言实体与开放知识库。",
-    "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "wd-q131105337",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "wikidata",
-    "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
-    "title": {
-      "zh": "维基数据计算档案：Lobkovskiy Prolog",
-      "en": "Lobkovskiy Prolog"
-    },
-    "subtitle": {
-      "zh": "Wikidata 知识图谱结构化实体（Q131105337）",
-      "en": "Wikidata Structured Heritage Entity (Q131105337)"
-    },
-    "institutionName": "Wikidata",
-    "wikidataQid": "Q131105337",
-    "mediaLayer": "native-image",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lobkovskiy%20Prolog%20%281262%20or%201292%2C%20GIM%29%20by%20shakko%20%28cropped%29.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://www.wikidata.org/wiki/Q131105337",
-    "license": "CC0 (Wikidata)",
-    "summaryZh": "收录自 Wikidata 开放知识图谱（Q131105337）的「维基数据计算档案：Lobkovskiy Prolog」结构化科技遗产条目，已关联多语言实体与开放知识库。",
-    "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "wd-q7918985",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "wikidata",
-    "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
-    "title": {
-      "zh": "维基数据计算档案：Veliki Prolog",
-      "en": "Veliki Prolog"
-    },
-    "subtitle": {
-      "zh": "Wikidata 知识图谱结构化实体（Q7918985）",
-      "en": "Wikidata Structured Heritage Entity (Q7918985)"
-    },
-    "institutionName": "Wikidata",
-    "wikidataQid": "Q7918985",
-    "mediaLayer": "native-image",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Crkva%20Veliki%20Prolog%201.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://www.wikidata.org/wiki/Q7918985",
-    "license": "CC0 (Wikidata)",
-    "summaryZh": "收录自 Wikidata 开放知识图谱（Q7918985）的「维基数据计算档案：Veliki Prolog」结构化科技遗产条目，已关联多语言实体与开放知识库。",
-    "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8764,8 +8133,8 @@
   },
   {
     "id": "wd-q897410",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "bioscience",
+    "zone": "neuroscience-imaging",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -8788,15 +8157,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q897410）的「脑机接口」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "brain"
       ]
     }
   },
@@ -8826,9 +8193,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2727415）的「维基数据计算档案：Internet tablet」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8864,9 +8229,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q123136190）的「维基数据计算档案：Withings Wi-Fi Body Scale」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8902,9 +8265,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q139502511）的「维基数据计算档案：Wi-Fi antenna」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8940,9 +8301,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q39058221）的「维基数据计算档案：Internet-in-a-Box」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8978,9 +8337,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16240945）的「维基数据计算档案：Bluetooth keyboard」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9016,9 +8373,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q28925665）的「维基数据计算档案：Bluetooth Smart Radiator Thermostat」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9054,47 +8409,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q23808796）的「维基数据计算档案：Bluetooth low energy beacon」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "wd-q141896201",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "wikidata",
-    "provenanceType": "authoritative",
-    "year": 1950,
-    "yearLabel": "1950",
-    "title": {
-      "zh": "维基数据计算档案：Runic stone of Harald Bluetooth",
-      "en": "Runic stone of Harald Bluetooth"
-    },
-    "subtitle": {
-      "zh": "Wikidata 知识图谱结构化实体（Q141896201）",
-      "en": "Wikidata Structured Heritage Entity (Q141896201)"
-    },
-    "institutionName": "Wikidata",
-    "wikidataQid": "Q141896201",
-    "mediaLayer": "native-image",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wolin%20Rynek%20runic%20stone.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://www.wikidata.org/wiki/Q141896201",
-    "license": "CC0 (Wikidata)",
-    "summaryZh": "收录自 Wikidata 开放知识图谱（Q141896201）的「维基数据计算档案：Runic stone of Harald Bluetooth」结构化科技遗产条目，已关联多语言实体与开放知识库。",
-    "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9130,9 +8445,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q492705）的「藍牙技術聯盟」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9168,9 +8481,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q71133388）的「维基数据计算档案：Bluetooth speaker」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9206,9 +8517,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q850053）的「USB集线器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9244,9 +8553,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q42378）的「通用串行總線」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9282,9 +8589,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q168210）的「网络论坛」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9320,9 +8625,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1210425）的「互联网托管服务」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9359,9 +8662,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1531574）的「维基数据计算档案：Open PC Server Integration」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9397,9 +8698,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1566096）的「维基数据计算档案：HTTP File Server」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "internet-protocols-ai"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",

@@ -26,7 +26,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Peacock-shaped Hand Washing Device: Illustration from The Book of Knowledge of Ingenious Mechanical Devices (Automata) of Ibn al-Razza al-Jazari (recto)」（1315），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -62,7 +61,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Text Page, Arabic Prose (verso) Text from The Book of Knowledge of Ingenious Mechanical Devices (Automata) of Inb al-Razza al-Jazari」（1315），呈现工业动力与机械相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -98,7 +96,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Automaton」（Gold, enamel, diamond, ruby，ca. 1820）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -136,7 +133,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pair-case automaton watch」（Outer case: gold, partly enameled and set with gemstones and paste jewels; Inner case: gold; Dial: white enamel, with frame set with paste jewels; Movement: with diamond endstone，ca. 1770）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -174,7 +170,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Box with watch and automaton」（Gold, enamel, pearls，ca. 1825–30）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -212,7 +207,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Automaton clock in the form of a lion」（Case: gilded brass and gilded silver on a base of ebony, and ebony veneered on fruitwood; Dial: silvered brass; Movement: iron and brass，ca. 1620–35）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -250,7 +244,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Automaton clock in the form of an eagle」（Case: gilded brass on base of ebony and ebony veneered on fruitwood; Movement: brass and iron，ca. 1630）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -288,7 +281,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Automaton clock in the form of the Madonna and Child」（Case: gilded brass, silver, and ebony veneered on oak; Movement: brass and iron，ca. 1620–25）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -326,7 +318,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Automaton in the Form of a Triumphal Chariot Drawn by Four Horses」（Gilt bronze, brilliants，ca. 1760–70）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -364,7 +355,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Automaton in the form of a chariot pushed by a Chinese attendant and set with a clock」（Case: gold with diamonds and paste jewels set in silver, pearls; Dial: white enamel; Movement: partly gilded brass and steel, wheel balance and cock of silver set with paste jewels，1766）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -402,7 +392,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「\"Kharrad Recognizes the \"Princess\" as being an Automaton\", Folio from a Shahnama (Book of Kings)」（Ink, watercolor, and gold on paper，dated 741 AH/1341 CE）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -440,7 +429,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Strongbox with clockwork」（Iron, steel, copper, brass, partially silvered and gilded; glass, red silk velvet，1750）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -451,8 +439,8 @@
   },
   {
     "id": "met-193606",
-    "branch": "industrial",
-    "zone": "robotics-automation",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1579,
@@ -476,13 +464,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Celestial globe with clockwork」（Case: partially gilded silver, gilded brass; movement: brass, steel，1579）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "celestial globe"
+      ]
     }
   },
   {
@@ -512,7 +501,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「New Inventions of Modern Times [Nova Reperta], The Invention of Clockwork, plate 5」（Engraving，ca. 1600）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -548,7 +536,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mechanical casket」（Burr-maple, ebony and ebonized fruitwood, mahogany, birch, gold-colored silk and green baize，1800–1810）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -586,7 +573,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mechanical table」（Oak veneered with mahogany, kingwood, and tulipwood, with marquetry of mahogany, rosewood, holly, and various other woods; gilt-bronze mounts; imitation Japanese lacquer; replaced silk，ca. 1761–63）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -624,7 +610,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mechanical table」（Oak veneered with mahogany and marquetry of bois satiné, sycamore, holly, ebonized holly fillets, and bayberry, the top with an amaranth border; gilt-bronze mounts; mirror glass; iron and brass fittings; green velvet (not original)，1781）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -662,7 +647,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mechanical watch」（Gold, enamel，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -698,7 +682,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mechanical watch」（Gold, enamel, diamonds，ca. 1810–20）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -734,7 +717,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mechanical watch」（Gold, mother-of-pearl, gold, enamel，ca. 1710）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -770,7 +752,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mechanical pencil」（Silver，1874–75）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -806,7 +787,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mechanical Rowel Spur」（Iron alloy, copper alloy，18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -844,7 +824,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mechanical Dog」（Ivory (elephant), paint，ca. 1386–1347 BCE）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -882,7 +861,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mechanical table (Table mécanique)」（Oak veneered with marquetry of bois satiné, holly, amaranth, barberry, stained sycamore, and green-lacquered wood; gilt-bronze mounts; steel, iron and brass fittings; mirror glass; velvet (not original)，1778）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -920,7 +898,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - mechanical bouquet」（Heavy card-stock, die cut card stock, chromolithography，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -956,7 +933,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mechanical table à la Bourgogne」（Oak, veneered with Japanese Nambam lacquer; rosewood, gilt-bronze mounts，ca. 1760）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -994,7 +970,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical kaleidoscope, cherubs」（Heavy card-stock, die cut card stock, chromolithography with  gilding, transparent film，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1030,7 +1005,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical wreath」（Heavy card-stock, die cut card stock, chromolithography，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1066,7 +1040,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical - elaborate fan」（Heavy die-cut card stock, chromolithography, sewing thread，1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1102,7 +1075,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical - romantic symbolism」（Heavy card stock, chromolithography, die-cut scraps，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1138,7 +1110,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical bouquet,crocus」（Heavy card-stock,  chromolithography with gilding,  die-cut chromolithigraphed scraps, silk ribbon，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1174,7 +1145,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical bouquet, holidays, wedding」（Heavy card-stock,  chromolithography with silver,  die-cut chromolithigraphed scraps, thread，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1210,7 +1180,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical, pull tab bouquet」（Heavy card-stock, die-cut scraps, chromolithography, gilding, cream silk ribbon, thread，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1246,7 +1215,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical nosegay (tussy mussy)」（Heavy die-cut card stock, gilt chromolithography, die-cut chromolithographed scraps，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1282,7 +1250,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical, layers of roses」（Heavy card-stock, die-cut scraps, chromolithography, gilding, blue silk ribbon, white silk ribbon, tiny paper lace round doily，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1318,7 +1285,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical -- armoire, family,  flowers」（Heavy card stock, chromolithography, gilding, die-cut scraps,white ribbon，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1354,7 +1320,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical -- four layers, merrymaking」（Heavy card-stock, die-cut scraps, chromolithography, white ribbon，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1390,7 +1355,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical - Cupid and Target」（Heavy card stock, chromolithography, narrow red ribbon, red string, red bead，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1426,7 +1390,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical organ grinder」（Heavy card-stock, die cut card stock, chromolithography with  gilding，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1462,7 +1425,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical bouquet, baby boy bunting」（Heavy card-stock,  chromolithography with gilding,  die-cut chromolithigraphed scrap, ink，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1498,7 +1460,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical -- a decorated armoire (chest)」（Heavy card stock, chromolithography, die-cut scraps,string，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1534,7 +1495,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical pull-down, hidden messages」（Heavy card-stock, die cut chromolithographed scraps, gilding, silk ribbon，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1570,7 +1530,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical bouquet, Bride and Groom」（Heavy card-stock, die cut chromolithographed scraps, gilding, silk thread，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1606,7 +1565,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical, four ovals, flaps, images」（Heavy card-stock, die-cut scraps, chromolithography, gilding, ink，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1642,7 +1600,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical, flowers with hidden messages, sachet」（Gilded, embossed envelope, die cut scraps, chromolithography, silk ribbon for tabs, silk fabric, sachet and contents，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1678,7 +1635,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical, Cupids with safe and money」（Heavy card stock, chromolithography, brass grommet，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1714,7 +1670,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical - flowers reveal happy messges」（Heavy lace-embossed card-stock, die cut chromolithographed scraps, white silk ribbon for tabs，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1750,7 +1705,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical - Heart opens to reveal Cupid」（Heavy die-cut card stock, chromolithography, brass grommet，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1786,7 +1740,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical - Round Birthday bouquet」（Heavy die-cut card stock, chromolithography, celluloid grommet，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1822,7 +1775,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical - pull down tassel reveals scene」（Heavy card-stock, die-cut scraps, chromolithography, gilding, embossed paper, silk tassel, ink, green silk ribbon，ca. 1875）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1858,7 +1810,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Valentine - Mechanical - elaborate Valentine, Dance Card, Baby」（Heavy card-stock, chromolithography, die-cut scraps, pink colored string, small pink pencil，1883）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Industrial"
     ],
     "_routing": {
@@ -1907,7 +1858,7 @@
   {
     "id": "smg-co8576671",
     "branch": "industrial",
-    "zone": "robotics-automation",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -1934,8 +1885,8 @@
       "Industrial"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "gear"
       ]
@@ -2462,7 +2413,7 @@
   {
     "id": "smg-co8207726",
     "branch": "industrial",
-    "zone": "robotics-automation",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1952,
@@ -2489,8 +2440,8 @@
       "Industrial"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -2832,7 +2783,7 @@
   {
     "id": "smg-co40375",
     "branch": "industrial",
-    "zone": "robotics-automation",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2859,8 +2810,8 @@
       "Industrial"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -2869,7 +2820,7 @@
   {
     "id": "smg-co8410794",
     "branch": "industrial",
-    "zone": "robotics-automation",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1975,
@@ -2896,8 +2847,8 @@
       "Industrial"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "telephone"
       ]
@@ -3853,9 +3804,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3268064）的「直角座標機器人」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3891,9 +3840,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4873834）的「维基数据工业动力档案：Baxter」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3929,9 +3876,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1128980）的「工业机器人」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3968,9 +3913,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1516542）的「通用機械手」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4006,9 +3949,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1368584）的「自动导引车」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4044,9 +3985,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1484792）的「SCARA」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4082,9 +4021,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q297769）的「ASIMO」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4120,9 +4057,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1810639）的「机器人沙基」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4159,9 +4094,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q502931）的「類人類」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4197,9 +4130,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q24911030）的「维基数据工业动力档案：Nadine Social Robot」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4235,9 +4166,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1464170）的「NAO」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4273,9 +4202,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q584529）的「類人型機器人」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4311,9 +4238,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q107105423）的「维基数据工业动力档案：Shalu Robot」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4349,9 +4274,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2447195）的「Partner (機器人)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4387,9 +4310,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3437236）的「Robonaut 2」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4425,9 +4346,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q148270）的「達文西機械人」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4463,9 +4382,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q70444906）的「维基数据工业动力档案：Ribo (robot)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4501,9 +4418,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1428288）的「维基数据工业动力档案：Snake-arm robot」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4539,9 +4454,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3180664）的「關節型機器人」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4577,9 +4490,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q63441223）的「维基数据工业动力档案：JEM Remote Manipulator System」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4616,9 +4527,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q108533091）的「维基数据工业动力档案：Hydraulic Robot Arm」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4654,9 +4563,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q123180217）的「计时仪器：Automaton clock with eagle」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4693,9 +4600,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q18327510）的「维基数据工业动力档案：fictional robot」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4731,9 +4636,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q189156）的「細胞自動機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4770,9 +4673,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2936154）的「消化鴨」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4784,8 +4685,8 @@
   },
   {
     "id": "wd-q39049837",
-    "branch": "industrial",
-    "zone": "robotics-automation",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4808,16 +4709,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q39049837）的「极端环境探测车」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "automaton",
-        "robot"
+        "rover"
       ]
     }
   },
@@ -4847,9 +4745,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q617295）的「非确定有限状态自动机」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4886,9 +4782,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q6544583）的「维基数据工业动力档案：Life-like cellular automaton」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4925,9 +4819,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116307445）的「计时仪器：Automaton in the form of a chariot pushed by a Chinese attendant and set with a clock」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4964,9 +4856,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116307454）的「维基数据工业动力档案：Automaton in the Form of a Triumphal Chariot Drawn by Four Horses」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5003,9 +4893,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11012）的「机器人」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5042,9 +4930,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q12075990）的「维基数据工业动力档案：hoax chess automaton」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5058,7 +4944,7 @@
   {
     "id": "wd-q1369967",
     "branch": "industrial",
-    "zone": "robotics-automation",
+    "zone": "print-mechanics-power",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1801,
@@ -5081,16 +4967,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1369967）的「提花織布機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "jacquard",
-        "robot"
+        "jacquard loom"
       ]
     }
   },
@@ -5120,9 +5003,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q589613）的「提花織機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5136,7 +5017,7 @@
   {
     "id": "wd-q113332860",
     "branch": "industrial",
-    "zone": "robotics-automation",
+    "zone": "print-mechanics-power",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -5159,16 +5040,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q113332860）的「维基数据工业动力档案：Jacquard loom - CnAM 7641」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "jacquard",
-        "robot"
+        "jacquard loom"
       ]
     }
   },
@@ -5198,9 +5076,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2488528）的「维基数据工业动力档案：Jacquard mechanism」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5237,9 +5113,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q78088913）的「经编贾卡组织」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5276,16 +5150,14 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16251414）的「维基数据工业动力档案：CNC router」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 6,
       "matched": [
         "cnc",
-        "robot"
+        "cnc router"
       ]
     }
   },
@@ -5315,9 +5187,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4492590）的「维基数据工业动力档案：milling machine operator」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5353,9 +5223,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q13231055）的「维基数据工业动力档案：CNC machine」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5392,9 +5260,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q623106）的「铣床」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5430,9 +5296,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q122238291）的「维基数据工业动力档案：11 Vasylia Kuka Street, Lviv」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5468,9 +5332,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q122244990）的「维基数据工业动力档案：3 Vasylia Kuka Street, Lviv」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5506,9 +5368,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q122245724）的「维基数据工业动力档案：5 Vasylia Kuka Street, Lviv」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5544,9 +5404,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q122246481）的「维基数据工业动力档案：7 Vasylia Kuka Street, Lviv」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5582,9 +5440,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q25043234）的「维基数据工业动力档案：miyar kuka」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5620,9 +5476,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q52825）的「ABB」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5658,9 +5512,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q14248859）的「Atlas机器人」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5697,9 +5549,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q852268）的「维基数据工业动力档案：Robonaut」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5735,9 +5585,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1770537）的「逗留者號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5773,9 +5621,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q403438）的「AIBO」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5811,9 +5657,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2053764）的「维基数据工业动力档案：Paro」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5825,8 +5669,8 @@
   },
   {
     "id": "wd-q484000",
-    "branch": "industrial",
-    "zone": "robotics-automation",
+    "branch": "aerospace",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -5849,13 +5693,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q484000）的「無人航空載具」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -5887,9 +5729,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17190252）的「Pepper」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5925,9 +5765,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109621203）的「送貨機器人」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5963,9 +5801,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2916098）的「自主機器人」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6001,9 +5837,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17165512）的「可自我重新配置的模組機器人」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6015,8 +5849,8 @@
   },
   {
     "id": "wd-q2323044",
-    "branch": "industrial",
-    "zone": "robotics-automation",
+    "branch": "bioscience",
+    "zone": "surgical-pharmacology",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -6039,13 +5873,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2323044）的「达芬奇外科手术系统」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "surgical",
         "外科"
@@ -6078,9 +5910,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1235833）的「軍用機器人」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6116,9 +5946,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4414810）的「农业机器人」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6155,9 +5983,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q120081153）的「维基数据工业动力档案：ROV Odysseus 6K」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6193,9 +6019,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q300117）的「维基数据工业动力档案：AUV ABYSS」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6231,9 +6055,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2496586）的「無人水下載具」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6269,9 +6091,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q81235）的「自動櫃員機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6307,9 +6127,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q455037）的「裝配線」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6345,9 +6163,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105246231）的「维基数据工业动力档案：Covid-19 and sardines in Bosnia-Herzegovina: assembly line work during the pandemic」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6383,9 +6199,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q577998）的「傳送系統」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6421,9 +6235,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q60462175）的「维基数据工业动力档案：book-conveyor」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6459,9 +6271,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q770135）的「輸送帶」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "robotics-automation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",

@@ -154,7 +154,7 @@
   {
     "id": "cma-1922-479",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1512,
@@ -178,22 +178,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Wine Press」（c. 1517–20），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-2019-33",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1586,
@@ -217,15 +216,14 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Sculptura in Aes, The Workshop of an Engraver」（c. 1591），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
@@ -256,7 +254,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Art of the Lithograph: Printing Press」（1819），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -270,7 +267,7 @@
   {
     "id": "cma-1948-303",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1890,
@@ -294,22 +291,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Dr. Gachet」（1890），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1996-6",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1766,
@@ -333,22 +329,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Head of a Woman (Mme. Deshayes?)」（c. 1771），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1936-548",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1921,
@@ -372,22 +367,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Holdup, first state」（1921），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1970-50-a",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1894,
@@ -411,22 +405,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Queen of the Fishes: Plate 1」（1894），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1970-50-c",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1894,
@@ -450,22 +443,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Queen of the Fishes: Plate 3」（1894），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1970-50-e",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1894,
@@ -489,22 +481,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Queen of the Fishes: Plate 5」（1894），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1970-50-d",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1894,
@@ -528,22 +519,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Queen of the Fishes: Plate 4」（1894），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1970-50-i",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1894,
@@ -567,22 +557,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Queen of the Fishes: Plate 9」（1894），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1970-50-g",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1894,
@@ -606,22 +595,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Queen of the Fishes: Plate 7」（1894），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1925-1204-2",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1896,
@@ -645,22 +633,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Elles: The Seated Clown, Mlle Cha-u-Ka-o」（1896），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1970-50-h",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1894,
@@ -684,22 +671,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Queen of the Fishes: Plate 8」（1894），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1970-50-k",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1894,
@@ -723,22 +709,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Queen of the Fishes: Plate 11」（1894），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1970-50-m",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1894,
@@ -762,22 +747,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Queen of the Fishes: Plate 13 (colophon)」（1894），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1970-50",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1894,
@@ -801,22 +785,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Queen of the Fishes」（1894），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1970-50-b",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1894,
@@ -840,22 +823,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Queen of the Fishes: Plate 2」（1894），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1970-50-f",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1894,
@@ -879,22 +861,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Queen of the Fishes: Plate 6」（1894），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-2000-85",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1870,
@@ -918,22 +899,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「View from the Lawn, Dennicanniby」（1870s），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1970-50-l",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1894,
@@ -957,22 +937,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Queen of the Fishes: Plate 12」（1894），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1970-50-j",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1894,
@@ -996,22 +975,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Queen of the Fishes: Plate 10」（1894），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1937-579",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1875,
@@ -1035,22 +1013,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Tulip」（1875），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1925-1204-4",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1896,
@@ -1074,22 +1051,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Elles: Woman Sleeping」（1896），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1925-1204-9",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1896,
@@ -1113,22 +1089,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Elles: Woman in Bed」（1896），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1925-1204-5",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1896,
@@ -1152,22 +1127,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Elles: Woman at the Tub」（1896），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1981-90",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1865,
@@ -1191,22 +1165,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Psyche Throwing Herself into the River」（1865–68），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1925-1204-6",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1896,
@@ -1230,22 +1203,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Elles: The Toilet」（1896），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1930-169",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1925,
@@ -1269,22 +1241,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Clio」（c. 1930），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1925-1204-11",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1896,
@@ -1308,22 +1279,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Elles: Woman Lying on Her Back」（1896），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1947-445",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1901,
@@ -1347,22 +1317,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Flight of Cupid」（1901），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1939-278",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1680,
@@ -1386,22 +1355,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Marigolds, single Anemone, Jasmine. . . .」（c. 1680–95），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1924-218",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1495,
@@ -1425,22 +1393,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Holy Family with St. Elizabeth and the Infant St. John the Baptist」（c. 1500），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1986-103",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1470,
@@ -1464,22 +1431,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「The Risen Christ Between Saints Andrew and Longinus」（early 1470s），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1948-170",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1467,
@@ -1503,22 +1469,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Madonna Enthroned with Eight Angels」（1467），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1925-1204",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1896,
@@ -1542,22 +1507,21 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Elles」（1896），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1985-309",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1765,
@@ -1581,15 +1545,14 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Courtesan and Sleeping Attendant」（late 1760s），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
@@ -1620,7 +1583,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Head of Buddha or Bodhisattva」（Stone，12th century (?)）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -1658,7 +1620,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Asakayama Hanami」（Woodblock print; ink and color on paper，ca. 1834）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -1696,7 +1657,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Shiva Embracing His Consort, Uma (Alinganamurti)」（Copper alloy，late 11th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -1735,7 +1695,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「King Dasaratha and His Retinue Proceed to Rama's Wedding:  Folio from the Shangri Ramayana Series (Style II)」（Opaque watercolor and ink on paper，ca. 1690–1710）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -1773,7 +1732,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pot with Foliate Design」（Earthenware with cream white glaze and iron-brown underglaze decoration，14th–ca. mid-16th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -1811,7 +1769,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Snuff Bottle」（Porcelain，1662）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -1850,7 +1807,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Reliquary」（Cloisonné enamel and bronze，1736）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -1889,7 +1845,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Poem Written in a Boat on the Wu River」（Handscroll; ink on paper，ca. 1095）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -1927,7 +1882,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Ewer in the Shape of a Bird」（Bronze with gold and silver inlays，16th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -1966,7 +1920,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Sutra Cover with Dragons and Phoenixes amid Floral Scrolls」（Plain weave silk with supplementary silk weft patterning，16th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -2004,7 +1957,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Covered seal box」（Nephrite，late 19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -2042,7 +1994,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Footed dish with floral pattern」（Porcelain painted in overglaze polychrome enamels (Bencharong ware for Thai market)，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -2081,7 +2032,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Knife」（Nephrite，1902）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -2788,8 +2738,8 @@
   },
   {
     "id": "smg-co101153",
-    "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "branch": "instruments",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -2817,9 +2767,11 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "flask"
+      ]
     }
   },
   {
@@ -10454,8 +10406,8 @@
   },
   {
     "id": "smg-co894",
-    "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1965,
@@ -10484,7 +10436,7 @@
     ],
     "_routing": {
       "confidence": "high",
-      "score": 3,
+      "score": 6,
       "matched": [
         "escapement",
         "su song"
@@ -10962,7 +10914,7 @@
   {
     "id": "smg-co8599384",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1860,
@@ -10990,9 +10942,11 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "magic lantern"
+      ]
     }
   },
   {
@@ -11106,7 +11060,7 @@
   {
     "id": "smg-co8864769",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1969,
@@ -11134,10 +11088,10 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "railways"
       ]
     }
   },
@@ -11290,7 +11244,7 @@
   {
     "id": "smg-co33749",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1907,
@@ -11318,8 +11272,8 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "telegraph"
       ]
@@ -12192,7 +12146,7 @@
   {
     "id": "smg-co33162",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1911,
@@ -12220,8 +12174,8 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "telegraph"
       ]
@@ -14054,7 +14008,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Embroidered sampler」（Linen embroidered with silk thread，1727）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -14092,7 +14045,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Hiratsuka; Nawate Do」（Woodblock print; ink and color on paper，ca. 1834）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -14130,7 +14082,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Finial with a Kinnari」（Bronze，ca. 9th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -14169,7 +14120,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Seated Kubera」（Bronze，11th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -14208,7 +14158,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Seated Ganesha」（Stone，mid-9th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -14246,7 +14195,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pan Box in the Shape of a Duck」（Bidri (zinc alloy with inlay of brass and silver)，ca. 1700）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -14285,7 +14233,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Imperial Portrait」（Hanging scroll; ink and color on silk，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -14324,7 +14271,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Flying Celestial Figure」（Stucco with color，6th–7th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -14362,7 +14308,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Seal」（Black jade，1621）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -14400,7 +14345,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Statuette」（Ivory，late 17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -14438,7 +14382,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Dish with flowers」（Porcelain painted in overglaze polychrome enamels (Jingdezhen ware)，late 18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -14453,7 +14396,7 @@
   {
     "id": "met-47035",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1750,
@@ -14477,15 +14420,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Bowl and Cover」（White porcelain decorated with polychrome enamels (Nabeshima ware, Kakiemon type)，1750）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "porcelain",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -14516,7 +14458,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Wine Bottle」（Clay covered with glaze (Tanba ware)，dated 1835）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -14530,7 +14471,7 @@
   {
     "id": "met-48330",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1700,
@@ -14554,15 +14495,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Bottle vase」（Porcelain with mirror black glaze (Jingdezhen ware)，18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "porcelain",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -14593,7 +14533,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Boats upon Waves」（Six-panel folding screen; ink, color, and gold on paper，mid- to late 17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -14631,7 +14570,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Ornament plaque」（Gold and semiprecious stone，3rd century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -14669,7 +14607,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Ear Ornament」（Gold，Second half of the 8th–second half of the 10th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -14707,7 +14644,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Robe」（Resist-dyed and painted (bingata) silk crepe，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -14745,7 +14681,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Procession」（Handscroll; ink and color on silk，late 19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -14783,7 +14718,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Sutra box」（Gilt bronze，1392）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -14798,7 +14732,7 @@
   {
     "id": "met-52767",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1634,
@@ -14822,15 +14756,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Covered jar with miscellious treasure symbols」（Porcelain painted in polychrome enamels over the biscuit (Jingdezhen ware)，mid-17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "porcelain",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -14861,7 +14794,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Tea Scoop (chashaku)」（Wood，probably early 17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -14899,7 +14831,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Rectangular cauldron (fangding)」（Bronze，early 10th century BCE）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -14914,7 +14845,7 @@
   {
     "id": "met-45977",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1820,
@@ -14938,14 +14869,13 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Jar with cover」（Faience with white craquelé glaze, and decoration in colored enamels (Kyoto ware)，1820）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "陶瓷"
       ]
     }
   },
@@ -14976,7 +14906,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Brick」（Terracotta，-206）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -15014,7 +14943,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「The Mad Woman of Yawata (Yawata no kyōjo) from kuchie (frontispiece) of a novel」（Woodblock print; ink and color on paper，ca. 1905）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -15052,7 +14980,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Cock Eyeing a Free-standing Screen Painted with Cock, Hen, and Chicks, from Spring Rain Surimono Album (Harusame surimono-jō), vol. 1」（Privately published woodblock prints (surimono) mounted in an album; ink and color on paper，probably 1813）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -15090,7 +15017,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Women at Takanawa Beach」（Woodblock print; ink and color on paper，ca. 1790s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -15104,7 +15030,7 @@
   {
     "id": "met-44086",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1700,
@@ -15128,14 +15054,13 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Double vase」（Rock crystal，18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -15166,7 +15091,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Surugadai in Edo (Tōto Sundai), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)」（Woodblock print; ink and color on paper，ca. 1830–32）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -15204,7 +15128,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Landscape」（Handscroll; ink and color on paper，dated 1558）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -15242,7 +15165,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Netsuke of Boy」（Porcelain painted in enamel colors，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -15257,7 +15179,7 @@
   {
     "id": "met-60131",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1700,
@@ -15281,14 +15203,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Freshwater Jar (Mizusashi) with Geometric Patterns」（Stoneware with polychrome enamels under transparent glaze (Kyoto ware); wood with black lacquer lid，first half 18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ceramic"
+        "stoneware",
+        "陶瓷"
       ]
     }
   },
@@ -15319,7 +15241,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Ceremonial Vessel」（Bronze，1736）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -15358,7 +15279,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Box (Jubako)」（Lacquer, gold and silver，18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -15396,7 +15316,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Plum Tree in Blossom」（Woodblock print (surimono); ink and color on paper，1813）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -15434,7 +15353,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Double Scroll Fertility Earring」（Gold，8th–12th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -15472,45 +15390,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Bodhisattva Guanyin」（Sandalwood with lacquer，datable to 1624）。",
     "tags": [
       "The-Met",
-      "CC0",
-      "Metallurgy-Ceramics"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ceramic"
-      ]
-    }
-  },
-  {
-    "id": "met-65651",
-    "branch": "industrial",
-    "zone": "print-mechanics-power",
-    "museumId": "met-museum",
-    "provenanceType": "authoritative",
-    "year": 1723,
-    "yearLabel": "1723",
-    "title": {
-      "zh": "大都会材质工艺：Panel for Elbow Pillow",
-      "en": "Panel for Elbow Pillow"
-    },
-    "subtitle": {
-      "zh": "纽约大都会艺术博物馆 CC0 开放馆藏",
-      "en": "Asian Art"
-    },
-    "institutionName": "The Metropolitan Museum of Art",
-    "accessionNumber": "62.97.28",
-    "mediaLayer": "native-image",
-    "image": "https://images.metmuseum.org/CRDImages/as/web-large/175099.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://www.metmuseum.org/art/collection/search/65651",
-    "license": "CC0",
-    "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Panel for Elbow Pillow」（Silk (kesi)，1723）。",
-    "tags": [
-      "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -15548,7 +15427,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Myriad Birds:A Playful Poetry Contest (Momo chidori kyōka-awase), 2 vols.」（Two volumes; woodblock printed books; ink and color on paper，1790）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -15562,7 +15440,7 @@
   {
     "id": "met-62016",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1800,
@@ -15586,14 +15464,13 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Vase」（Agate，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -15624,8 +15501,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Clymer and Dixon's patent Columbian printing press.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15662,8 +15538,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A printing press, rolling press, cider press and potash kiln with constituent parts. Engraving by A. Bell.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15700,8 +15575,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Six types of press: cheese, wine (two), printing, clothes, and rolling. Engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15736,8 +15610,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Printing: men working at a printing press, proofing copy, inking, and setting type. Wood engraving after a woodcut.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15774,8 +15647,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Printers working at a printing press, and setting type. Woodcut by J. Amman.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15812,8 +15684,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A printing press: seen from the side. Engraving by R. Benard after L.-J. Goussier.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15850,8 +15721,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A printing press: seen from the side. Engraving by R. Benard after L.-J. Goussier.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15888,8 +15758,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A printing press, for copper plates, with many details. Engraving by R. Benard after L.-J. Goussier.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15926,8 +15795,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Many types of printing press, with details of their mechanisms. Engraving by W. H. Lizars after himself, 1830.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15964,8 +15832,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A printing press: elevation, with details of the platen, etc. Engraving by R. Benard after L.-J. Goussier.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16002,8 +15869,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Men working at a printing press, proofing copy, inking, and setting type. Wood engraving. 18--, after Stradanus, ca.1580.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16040,8 +15906,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A log cabin, which housed the first printing press at the head of Lake Superior. Process print after a lithograph of 1855.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16078,8 +15943,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Printing: inking the type and operating the press (above), plan of the press (below). Engraving by R. Benard after L.-J. Goussier.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16114,8 +15978,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Printing: a three-quarter view of a press, with a composing stick beneath. Engraving, 1813.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16150,8 +16013,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Printing: a three-quarter view of a press. Engraving by W. Lowry after J. Farey, 1819.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16186,8 +16048,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Printing: The train of a press, with many details. Engraving by R. Benard after L.-J. Goussier.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16224,8 +16085,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Printing: section and details of the Bramah numerator press for banknote production (above), steam-engine (below). Engraving by J. Pass.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16262,8 +16122,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Printing: three-quarter view and details of the Bramah numerator press for banknote production. Engraving by Mutlow after J. Farey.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16300,8 +16159,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A printer's workshop: on the left a printing press, on the right and centre workmen engaged in various tasks, the scene numbered for a key. Engraving after L.J. Goussier.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16338,8 +16196,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Printing: section and three-quarter view of the Bramah numerator press for banknote production. Engraving by J. Moffat after J. Farey.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16374,8 +16231,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A printing press with a pair of legs brandishes a quill wrapped around with hissing snakes and sends all those around it flying off. Coloured etching by Paul Pry (William Heath).」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -16412,8 +16268,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Printing engravings from copper plates: two men inking the plates, another operating the press (top), equipment (below). Engraving by R. Benard after L.-J. Goussier.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16448,8 +16303,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Printing: a three-quarter view of a Bacon & Donkins press, with a detail of the eccentric gearing. Coloured engraving by W. Lowry after J. Farey, 1819.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16486,8 +16340,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Printing: a three-quarter view of a press made by Bacon & Donkins, with a detail of the eccentric gearing. Engraving by W. Lowry after J. Farey, 1819.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16524,8 +16377,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Textiles: a pair of large presses for block printing calico. Engraving by J. Carter after T. Allom, 1834.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16562,8 +16414,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Death of Sir Henry Wellcome, Printed matter, press notes etc」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16598,8 +16449,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Death of Sir Henry Wellcome, Printed matter, press notes etc」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16634,8 +16484,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Death of Sir Henry Wellcome, Printed matter, press notes etc.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16670,8 +16519,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Death of Sir Henry Wellcome, Printed matter, press notes etc」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16706,8 +16554,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A small man representing the press is holding a spoon with a gooseberry on it and feeding it to John Bull; representing worthless news stories in the British press during the summer. Process print after Ricardo Brook.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16742,8 +16589,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Tillingham : A second Virgin Mary! : from some fragmentary leaves, in the possession of Charles Clark. (Fac-simile reprint) / printed by Charles Clark, (an amateur) at his Private Press.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16778,8 +16624,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A rotary lithographic [?] printing machine, tended by workmen, some wearing paper hats. Engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16814,8 +16659,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Many types of printing machine, with details of their mechanisms. Engraving by W. H. Lizars after himself, 1830.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16852,8 +16696,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A printer's premises, with men engraving, inking plates, and operating presses, examples of their work hang on the walls. Engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16888,8 +16731,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A large belt-driven printing machine, made by Alauzet of Paris. Wood engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16924,8 +16766,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Clarendon Building, Oxford: also showing Broad Street. Line engraving by J. Le Keux, 1833, after F. Mackenzie.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16960,8 +16801,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The University Printing House, Oxford: panoramic view from the infirmary. Line engraving by J. Le Keux, 1833, after F. Mackenzie.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16996,8 +16836,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Clarendon printing house, Oxford: with a glimpse of the Sheldonian Theatre behind. Aquatint by T. Malton.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17034,8 +16873,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Observations on the Neilgherries including an account of their topography, climate, soil, & productions, and of the effects of the climate on the European constitution / By R. Baikie ... Ed. by W.H. Smoult, esq.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17072,8 +16910,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An architectural loggia of Corinthian columns and pilasters with Adam and Eve. Engraving by P. Huys after L. van Noort, 1568.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17083,8 +16920,8 @@
   },
   {
     "id": "wellcome-hcakmhv5",
-    "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -17108,12 +16945,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Dr. Darwin.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "darwin"
       ]
@@ -17146,8 +16982,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A bibliographical, antiquarian, and picturesque tour in France and Germany / By the Rev. Tho. Frognall Dibdin.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17182,8 +17017,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Prevention of food poisoning by cooling hot food quickly, shown by a roast joint on a dish. Colour lithograph, ca. 1962.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17194,7 +17028,7 @@
   {
     "id": "wellcome-k5runmyd",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1821,
@@ -17218,12 +17052,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Brickmakers: one man working at a table while others prepare a kiln and dig the earth. Lithograph by Denis Dighton, 1821.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "kiln"
       ]
@@ -17256,8 +17089,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A rich man and a workman arguing about the budget introduced by the Liberal Government in the United Kingdom. Colour lithograph after F.C. Gould, ca. 1909.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17292,8 +17124,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A rich man and a workman arguing about the budget introduced by the Liberal Government in the United Kingdom. Colour lithograph after F.C. Gould, ca. 1909.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17328,8 +17159,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A man (Edmund Cartwright?). Oil painting.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17366,8 +17196,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Sébastien Guillié. Lithograph by C. Motte after S. J. Le Gros.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17402,8 +17231,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The workings and signing of a marriage contract. Engraving by Abraham Bosse, 1633.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17438,8 +17266,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Country dance, performed by villagers. Engraving by Abraham Bosse, 1633.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17474,8 +17301,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A procession of animals carrying guns and playing music is following a standard-bearing wolf on to a market place. Colour lithograph attributed to J.F.L. Dreier.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17510,8 +17336,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Return of the prodigal son. Engraving by Abraham Bosse, 1633.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17546,8 +17371,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Procession of courtiers to the chapel of Fontainebleau, to be knighted. Engraving by Abraham Bosse, 1633.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17584,8 +17408,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Advertisement for the Inventions Exhibition, South Kensington; with groups of elegant men and women in a London street, within a frame decorated with winged boys and flowers. Engraving, 1885, after F. Bartolozzi.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17620,8 +17443,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A wine press (top) and cider mill (bottom). Engraving, c. 1747.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17656,8 +17478,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Pygopagi Twins : the greatest and most astonishing natural phenomenon in the world : opinions of the press ... daily receptions  between 2 and 5 p.m. / Egyptian Hall, Piccadilly.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17694,8 +17515,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The Pygopagi Twins : the greatest and most astonishing natural phenomenon in the world : opinions of the press ... daily receptions  between 2 and 5 p.m. Admission 2s 6d. Evenings from 7 to 9 p.m. Admission 1s. / Egyptian Hall, Piccadilly.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17732,8 +17552,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Items of farm equipment and machinery, including presses, churns and mills. Engraving by J. Hulett.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17768,8 +17587,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A man looking through a magnifying glass at a picture of a monkey, whose flatulence extinguishes the flame of a candle; representing the pleasures of the sense of sight. Engraving, 17--.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17804,8 +17622,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Spratt's \"Ovals\" : exact size : about 240 to the LB : carry a few of these dainty little biscuits for your pets / Spratt's Patent Ltd.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17842,8 +17659,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Justina of Padua: her martyrdom. Engraving by Agostino Carracci, 1582, after P. Caliari, il Veronese.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17880,8 +17696,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Beilage zu Dr. Helm's Pflanzen-Album : Inhalt: gummierte Streifen zum Befestigen der Pflanzen.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17916,8 +17731,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Now exhibiting : at the Cosmorama Rooms, No. 290, Regent Street : The Marquis of Liliput! Don Francisco Hidalgo 42 years old - 29 inches high the smallest \"man\" ever created! / Cosmorama Rooms.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17952,8 +17766,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Jerome. Engraving by Agostino Carracci, 1588, after J. Tintoretto.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17965,8 +17778,8 @@
   },
   {
     "id": "wellcome-adk5qcav",
-    "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "branch": "bioscience",
+    "zone": "surgical-pharmacology",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1800,
@@ -17990,13 +17803,14 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A vaccinated man grows horns in front of a couple with a lancet. Coloured etching, c. 1800.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "lancet"
+      ]
     }
   },
   {
@@ -18026,8 +17840,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Birth extraordinary! Patronized by royalty : Just arrived Hartley's unequalled exhibition : To be seen alive in a commodious caravan, in Broadwall, opposite the Mitre, New Cut, Lambeth : Mast. Daniel Hartley, the great Goliah of the day, or the wonder of the age ... the above youth is accompanied and contrasted by The Devonshire Dwarf! Mr Thomas Bartlett, or the man in miniature.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18062,8 +17875,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Mary and Joseph prepare to flee into Egypt with the infant Jesus. Etching by Agostino Carracci.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18098,8 +17910,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) and Saint Joseph with the Christ Child, Saint John the Baptist and Saint Michael the Archangel. Engraving by Annibale Carracci, 1582, after Lorenzino Sabbatini da Bologna.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18136,8 +17947,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Now exhibiting for a short time, at 122, Fleet Street, City, opposite Punch's office : Just arrived from America the greatest wonder of the world. The great American prize lady, Miss C. Heenan ... heaviest female living, weighing 40 stone ...」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18174,8 +17984,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) with the Christ Child. Engraving after L. Carracci.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18212,8 +18021,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Jerome. Engraving by Agostino Carracci, 1588, after Tintoretto.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18250,8 +18058,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Lying-in Hospital, Newcastle upon Tyne: perspective view. Etching.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18286,8 +18093,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Aristotle and Ptolemy discuss with Copernicus their respective views on the movements of the Sun and the Earth. Engraving, 1663, after S. Della Bella, 1632.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18324,8 +18130,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Commencing Monday, Nov. 22nd, 1880 : the smallest man and woman in the world! Frank Uffner's Midgets ... Miss Lucia Zarate, the smallest woman in the world ... General Mite, the smallest man in the world ... / Piccadilly Hall.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18362,8 +18167,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Giovanni Gabrielli (\"Sivello\") holding a mask. Etching by Agostino Carracci, ca. 1599.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18398,8 +18202,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Aphrodisiacs and anti-aphrodisiacs : three essays on the powers of reproduction : with some account of the judicial \"congress\" as practised in France during the seventeenth century / by John Davenport.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18434,8 +18237,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Jerome. Engraving by Agostino Carracci, ca. 1595, after F. Vanni.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18472,8 +18274,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The crucifixion of Christ ('The Great Crucifixion'). Engraving by Agostino Carracci, 1589, after G. Robusti, il Tintoretto.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18508,8 +18309,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Saint Mary (the Blessed Virgin) with the Christ Child and an angel. Engraving by J. Sadeler after Annibale Carracci.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18546,8 +18346,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「An Irishman looks at a poster advertising voyages to New York and resolves to emigrate. Coloured lithograph after E. Nicol, ca. 1840/1860.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18582,8 +18381,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The shepherds observe the newly-born Jesus Christ. Etching by Annibale Carracci, ca. 1606.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18618,8 +18416,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Epistolae anatomicae duodeviginti [numbered III-XX] ad scripta pertinentes celeberrimi viri Antonii Mariae Valsalvae ... / [Giambattista Morgagni].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18654,8 +18451,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Egyptian Hall, open daily from 2 till 5 : The Pygopagi Twins.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18692,8 +18488,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「\"Anxious moments\": a sick child, its grieving parents, a nursemaid and a medical practitioner. Oil painting attributed to John Whitehead Walton, 1894.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18706,7 +18501,7 @@
   {
     "id": "wellcome-m8mpkmmn",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1770,
@@ -18730,13 +18525,14 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Three marble vases. Etching by G.B. Piranesi, ca. 1770.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "陶瓷"
+      ]
     }
   },
   {
@@ -18766,8 +18562,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Sir James Wylie. Oil painting.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18804,8 +18599,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Rubber beauty masks, worn to remove wrinkles and blemishes; modelled by two women at a typewriter. Photograph, ca. 1921.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18840,8 +18634,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Helwan, Egypt; traditional Egyptian waterwheel」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18878,8 +18671,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A large waterwheel. Engraving by W. Skelton.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18916,8 +18708,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Hydraulics: different kinds of waterwheel. Lithograph by Mackay & Kirkwood, 1860.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18954,8 +18745,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Hydraulics: different kinds of waterwheel. Engraving by Lowry, 1819, after J. Farey.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -18992,8 +18782,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The large waterwheel at the waterworks on London Bridge. Engraving by T. Jefferys.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -19030,8 +18819,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Hydraulics: six different kinds of waterwheel, used for lifting weights. Engraving c.1861.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -19068,8 +18856,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Hydraulics: six different kinds of waterwheel, used for lifting weights. Engraving c.1861.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -19106,8 +18893,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Hydraulics: different kinds of waterwheel. Engraving by W. Lowry, 1817, after J. Farey.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -19144,8 +18930,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Helwan, Egypt; traditional Egyptian waterwheel. As N0022540C but position of water wheel is slightly better. Photographed January 1990.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -19182,8 +18967,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「People are gathered around the water's edge, a large vessel has arrived and people are climbing out on to the land. Coloured lithograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -19218,8 +19002,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Ship-building: plan and side elevation of a steam-driven water turbine, installed in a ship. Engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -19254,8 +19037,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A steam-powered spinning disc known as the aeolipile, or Hero's engine. Gouache.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -19290,8 +19072,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Christ heals two possessed men; in the background swine leap off a cliff. Engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -19326,8 +19107,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The personification of Rome sitting on a column, balancing the statue of Mars on her hand; next to her the river god Tiber and the she-wolf with Romulus and Remus, behind them the panorama of Rome; representing the city of Rome. Engraving after Jan van der Straet.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -19362,8 +19142,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Plate from \"Le forze d'Eolo dialogo...\" Montanari, 1694.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -19398,7 +19177,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Spoon」（Pewter，1700–1800）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -19436,7 +19214,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Blindman's Bluff: Page From a Dispersed Bhagavata Purana (Ancient Stories of Lord Vishnu)」（Ink, opaque watercolor, and gold on paper，ca. 1715–20）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -19474,7 +19251,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Asakusa Kinryusan Toshi no Ichi」（Woodblock print; ink and color on paper，ca. 1838）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -19512,7 +19288,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Toy Cart」（Terracotta，1st century BCE–1st century CE）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -19550,7 +19325,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Seated Preaching Buddha」（Andesite，9th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -19588,7 +19362,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Jain Siddha Bahubali, Entwined with Forest Vines」（Copper alloy，late 6th–7th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -19603,7 +19376,7 @@
   {
     "id": "met-39562",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1115,
@@ -19627,21 +19400,21 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Bowl」（Stoneware with green glaze (Jun ware)，12th–13th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ceramic"
+        "stoneware",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "met-40662",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1867,
@@ -19665,14 +19438,13 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mold for top of vases」（Cloisonné，late 19th–early 20th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -19703,7 +19475,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Ornament in the form of a mountain with figures」（Soapstone，late 18th–early 19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -19741,7 +19512,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Standing Beauty」（Matted painting; ink and color on paper，1618）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -19779,7 +19549,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Brush」（Green jade，1736）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -19817,7 +19586,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Plaque in the shape of a fish」（Jade (nephrite)，-1600）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -19855,7 +19623,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Hatchet」（Nephrite，1902）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -19869,7 +19636,7 @@
   {
     "id": "met-44750",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1522,
@@ -19893,15 +19660,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Footed bowl with cranes and Eight Trigrams」（Porcelain painted in underglaze cobalt blue (Jingdezhen ware)，1522）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "porcelain",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -19932,7 +19698,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Two Faceted Pale Blue Plugs」（Glass，4th–3rd century BCE）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -19946,7 +19711,7 @@
   {
     "id": "met-46378",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1700,
@@ -19970,15 +19735,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Vase」（Porcelain with coral red glaze (Jingdezhen ware)，18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "porcelain",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -20009,7 +19773,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Angling in the Autumn River」（Fan mounted as an album leaf; ink and color on silk，ca. 1370）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20023,7 +19786,7 @@
   {
     "id": "met-47168",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1820,
@@ -20047,15 +19810,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Jar」（White porcelain decorated with blue under the glaze，1820）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "porcelain",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -20086,7 +19848,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Horse and rider」（Earthenware with colored glaze (Sancai ware)，7th–8th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20124,7 +19885,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Bucket」（Porcelain decorated in blue (Koto ware)，1840）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20163,7 +19923,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Stirrup-shaped Ring with Purple Stone」（Gold with purple stone，Second half of the 8th–second half of the 10th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20201,7 +19960,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Water coupe」（Porcelain with peach-bloom glaze (Jingdezhen ware)，1662）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20240,7 +19998,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Dish with dragon, crane, and Eight Trigrams」（Porcelain painted in underglaze cobalt blue (Jingdezhen ware)，1522）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20279,7 +20036,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Sake Cup with Chrysanthemum」（Porcelain with cobalt blue under transparent glaze (Hizen ware, Arita type)，second half 18th–early 19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20318,7 +20074,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Textile」（Textiles-Woven，16th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20356,7 +20111,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Flowering Plum」（Hanging scroll; ink and color on paper，1761）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20394,7 +20148,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Rat on a Fūchin, Ornament with a Design of Egoyomi (Pictorial Calendar)」（Woodblock print (surimono); ink and color on paper，1816）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20432,7 +20185,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Chinese General \"Tiger\" from the Story \"Suikoden\"」（Woodblock print (surimono); ink and color on paper，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20470,7 +20222,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「A Wild Duck near a Snow-laden Shore」（Woodblock print; ink and color on paper，ca. 1843）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20508,7 +20259,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Young Purple」（Woodblock print; ink and color on paper，probably 1770）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20546,7 +20296,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Charcoal Basket」（Bamboo，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20584,7 +20333,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Case (Inrō) with Design of Bird on Standing on Rocks (obverse) Bird Flying above Waves (reverse)」（Lacquer, roiro, nashiji, gold, red and silver hiramakie, hirame; Interior: fundame，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20622,7 +20370,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Netsuke of The Three Wine Tasters (Confucious, Buddha, Laozi)」（Ivory with bronze disk inlaid with gold，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20661,7 +20408,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Writing Box (Suzuribako) with Woodcutter」（Black and gold lacquer on wood with gold maki-e and mother-of-pearl inlay，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20699,7 +20445,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Chime (Qing) for Linzhong (8th note in the 12-note scale)」（Jade with incised gilded design，dated 1716）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20737,7 +20482,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Wine warmer (jue) in ancient style」（Bronze with artificial patina，19th century?）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20776,7 +20520,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Page from Shi Zhu Zhai」（Polychrome woodblock print; ink and color on paper，1736）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20814,7 +20557,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Jurōjin, God of Longevity and Wisdom」（Ivory, wood，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20828,7 +20570,7 @@
   {
     "id": "met-63160",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1840,
@@ -20852,14 +20594,13 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Teabowl」（Clay with glaze (Izumo ware)，ca. 1850）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -20890,7 +20631,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Belt Plaque with Three Ibex」（Bronze，2nd–1st century BCE）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20929,7 +20669,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Rank Badge or Medallion with Silver Pheasant」（Silk, metallic thread on silk，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -20967,7 +20706,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Seat Cushion」（Textiles-Velvets，1644）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -21005,7 +20743,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Offering Tray (Talam)」（Bronze，10th–11th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -21044,7 +20781,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Tsukudajima Hatsu Hototogisu」（Woodblock print; ink and color on paper，probably 1830）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -21082,7 +20818,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Ear Ornament for a  Deity」（Gold, coral, shell, and turquoise，17th–19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -21120,7 +20855,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Rectangular box with double dragons」（Carved red, black, yellow, and green lacquer，1573）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -21158,7 +20892,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Bird-Shaped Finial」（Bronze，25）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -21197,7 +20930,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Head of a Buddha (Study Collection)」（Stone，20th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -21235,7 +20967,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Reliquary」（Cloisonné enamel and bronze，1736）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -21250,7 +20981,7 @@
   {
     "id": "met-42216",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1700,
@@ -21274,15 +21005,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Vase」（Porcelain with blue glaze (Jingdezhen ware)，18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "porcelain",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -21313,7 +21043,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Bodhidharma in meditation」（White porcelain with transparent glaze (Dehua ware)，17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -21328,7 +21057,7 @@
   {
     "id": "met-44947",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 400,
@@ -21352,15 +21081,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Bowl with Cover」（High-fired pottery; proto-porcelain，5th–7th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "porcelain",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -21391,7 +21119,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Bamboo and rock」（Hanging scroll; ink on paper，ca. 1360–67）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -21429,7 +21156,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Incense burner」（Nephrite, light greenish-grey，1736）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -21467,7 +21193,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Saucer with Thai mythical figures」（Porcelain painted in overglaze polychrome enamels (Bencharong ware for Thai market)，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -21482,7 +21207,7 @@
   {
     "id": "met-49277",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1550,
@@ -21506,14 +21231,13 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Teabowl」（Earthenware with lead glaze (Raku ware)，ca. 17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -21544,7 +21268,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Haniwa Post」（Earthenware，3rd–6th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -21558,7 +21281,7 @@
   {
     "id": "met-50043",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -21582,14 +21305,13 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Vase」（Marbled earthenware with amber glaze (jiaotai ware)，20th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "陶瓷"
       ]
     }
   },
@@ -21620,7 +21342,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Teapot」（Clay covered with a partly crackled glaze and decorated with enamels on a gold ground (Kyoto ware, Satsuma style)，1800）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -21634,7 +21355,7 @@
   {
     "id": "met-49834",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1600,
@@ -21658,22 +21379,21 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Covered bowl with figures」（Porcelain with relief and pierced decoration on the biscuit, traces of gilt (Jingdezhen ware)，17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "porcelain",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
   {
     "id": "met-52514",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1710,
@@ -21697,21 +21417,21 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Water Jar (Mizusashi) with Pine Trees」（Stoneware with underglaze iron oxide; lacquer cover，ca. 1720）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ceramic"
+        "stoneware",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "met-52251",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1660,
@@ -21735,15 +21455,15 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Large Bowl (Hachi) with Flower Medallions」（Porcelain with celadon glaze, cobalt-blue patterns under celadon glaze, and iron-painted rim (Hizen ware, Arita type)，ca. 1660s–80s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "porcelain",
-        "ceramic"
+        "celadon",
+        "陶瓷"
       ]
     }
   },
@@ -21774,7 +21494,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Lotus」（Album leaf; ink and color on silk，1368）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -21812,7 +21531,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Ono-no-Komachi Looking at Her Reflection」（Woodblock print (surimono); ink and color on paper，ca. 1815）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -21850,7 +21568,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Antennae Sword」（Copper，1500–1000 BCE）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -21888,7 +21605,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Wine warmer (Jue)」（Bronze，12th–11th century BCE）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -21927,7 +21643,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pendant」（Bronze，500 BCE–300 CE）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -21966,7 +21681,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Group before the Echigo-ya Dry-goods Shop on New Year's Day」（One of a triptych of woodblock prints (nishiki-e); ink and color on paper，ca. 1789）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -22004,7 +21718,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mountains and Houses」（Album leaf; lacquer on paper，1807）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -22042,7 +21755,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「The Cry of the Stag」（Woodblock print; ink and color on paper，ca. 1760）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -22080,7 +21792,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Chiyoda Castle (Album of Men)」（Triptych of woodblock prints; ink and color on paper，1897）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -22118,7 +21829,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Noboto Bay (Noboto no ura), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)」（Woodblock print; ink and color on paper，ca. 1830–32）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -22156,7 +21866,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「The Actor Nakamura Kiyozo」（Woodblock print; ink and color on paper，ca. 1769）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -22194,7 +21903,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Netsuke of Lion with a Cub」（Ivory，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -22232,7 +21940,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Box」（Wood with mother-of-pearl，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -22270,7 +21977,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Netsuke of Ashinaga and Tenaga with an Octopus」（Wood，18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -22308,7 +22014,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Harness and strap buckles」（Gilt bronze，200）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -22347,7 +22052,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Statuette」（Mud，17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -22385,7 +22089,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Cricket trap」（Jade, ivory，18th–19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -22423,7 +22126,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Covered Box」（Bamboo，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -22461,7 +22163,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Inscriptions from the Stele of Mount Yi」（Modern rubbings; ink on paper，date of stele: Song dynasty (960–1279)）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -22499,7 +22200,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Chrysanthemums」（Hanging scroll of polychrome woodblock print; ink and color on paper，printed 1922）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -22537,7 +22237,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Textile fragment with pattern of ships and flags」（Silk，18th–19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -22575,7 +22274,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Saddle Pommel」（Gold，7th–9th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -22696,8 +22394,8 @@
   },
   {
     "id": "smg-co26468",
-    "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1946,
@@ -22725,8 +22423,8 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "rover"
       ]
@@ -22878,8 +22576,8 @@
   },
   {
     "id": "smg-co25218",
-    "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1946,
@@ -22907,8 +22605,8 @@
       "工业机械"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "rover"
       ]
@@ -23527,7 +23225,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Hanuman Bearing the Mountaintop with Medicinal Herbs」（Ink and opaque watercolor on cloth，ca. 1800）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -23565,7 +23262,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Halberd Head with Hooked Blade」（Copper alloy，ca. second half of the 13th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -23604,7 +23300,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Standing Figure of Daoist Immortal (He Siengu)」（Amber，18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -23642,7 +23337,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Cup」（Jadeite，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -23680,7 +23374,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Plaque」（Nephrite，1736）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -23718,7 +23411,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Necklace」（Gold, coral, enamel，17th–19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -23756,7 +23448,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Carved Conch」（Shell，11th century or earlier）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -23770,7 +23461,7 @@
   {
     "id": "met-51009",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1662,
@@ -23794,15 +23485,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Vase with blossoming plums at night」（Porcelain painted in underglaze cobalt blue and copper red (Jingdezhen ware)，1662）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "porcelain",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -23833,7 +23523,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Head of a Deer Clay Tomb Sculpture (Haniwa)」（Earthenware，ca. 5th–6th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -23871,7 +23560,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Ax Blade (Celt)」（Copper，1500–1000 BCE）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -23909,7 +23597,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Cat Seen from Behind」（Album leaf; ink and color on silk，ca. 1887–92）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -23947,7 +23634,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Sake vessel (Heishi)」（Wood with layers of black and red lacquer (Negoro ware)，late 16th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -23985,7 +23671,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Harpoon head」（Bone，-1000）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -24023,7 +23708,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Bead」（Glass paste over ceramic core，-770）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -24037,7 +23721,7 @@
   {
     "id": "met-63180",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1700,
@@ -24061,21 +23745,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Red Raku Tea Bowl (Chawan)」（Earthenware with red slip under milky glaze (Raku ware, unknown workshop); gold lacquer repairs，18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "陶瓷"
       ]
     }
   },
   {
     "id": "met-72728",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1000,
@@ -24099,14 +23782,15 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Bowl with boys and aquatic animals in waves」（Stoneware with incised decoration under celadon glaze (Yaozhou ware)，11th–12th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic"
+        "stoneware",
+        "celadon",
+        "陶瓷"
       ]
     }
   },
@@ -24137,7 +23821,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Original Woodblocks for the Servants of the Dragon King of the Sea: Fish and Shells (Tatsu no miyatsuko gyokai fu) 草花略画式」（Four woodblocks for printed books，ca. 1800）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -24151,7 +23834,7 @@
   {
     "id": "met-190070",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1800,
@@ -24175,15 +23858,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pair of vase ornaments」（Gilt bronze，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "bronze",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -24214,7 +23896,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「In Honor of King Friedrich William of Wurtemburg, Known as William I (1816–64)」（Gold，1826）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -24252,7 +23933,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Chair (one of a set of six)」（Walnut, caning; velvet not original to frame，ca. 1695）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -24266,7 +23946,7 @@
   {
     "id": "met-194293",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1537,
@@ -24290,14 +23970,13 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pharmacy jar (albarello)」（Tin-glazed earthenware，probably ca. 1542）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -24328,7 +24007,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Wineglass」（Glass，1750–1800）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -24366,7 +24044,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Beaker (Apostelhumpen)」（Enameled glass，late 16th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -24404,7 +24081,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Snuffers」（Silver，1709 or 1712–14）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -24418,7 +24094,7 @@
   {
     "id": "met-200831",
     "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1740,
@@ -24442,16 +24118,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Fountain with cover and spigot」（Tin-glazed soft-paste porcelain; gilt bronze，ca. 1745–50）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "high",
-      "score": 3,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "bronze",
-        "porcelain",
-        "ceramic"
+        "porcelain"
       ]
     }
   },
@@ -24482,7 +24156,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Plate」（Tin-glazed and luster-painted earthenware，second quarter 16th–early 17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -24520,7 +24193,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「The Handkiss」（Hard-paste porcelain，1737）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -24559,7 +24231,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pietra dura table top」（Hardstones, alabaster, and marble (pietra dura); marble frame and walnut stand (replacement)，late 16th or early 17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -24597,7 +24268,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Plate (one of two)」（Hard-paste porcelain，ca. 1750–55）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -24636,7 +24306,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Monkey musician (part of a set)」（Soft-paste porcelain，ca. 1760）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -24675,7 +24344,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Christ bearing the cross」（Bronze，mid-17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -24714,7 +24382,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Souvenir spoon with child of Brussels finial」（Silver, parcel-gilt, enamel，late 19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -24752,7 +24419,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Ribbon」（Textiles-Trimmings，18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -24790,7 +24456,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Fragment」（Needle lace, point d’Alençon，late 18th or early 19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -24828,7 +24493,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Fragment」（Silk，16th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -24866,7 +24530,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Embroidery sample for a man’s suit or waistcoat」（Silk embroidery on silk，ca. 1785–1815）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -24904,7 +24567,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Piece」（Silk and metal thread，1750–75）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -24942,7 +24604,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Ribbon」（Textiles-Trimmings，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -24980,7 +24641,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Sampler」（Wool, knitted lace，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {

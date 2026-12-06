@@ -1,8 +1,8 @@
 [
   {
     "id": "smg-co8909552",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 2022,
@@ -29,8 +29,8 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "telescope"
       ]
@@ -826,8 +826,8 @@
   },
   {
     "id": "smg-co8788552",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "computing",
+    "zone": "personal-computing-retro",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -854,10 +854,10 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "航空"
+        "video game"
       ]
     }
   },
@@ -974,8 +974,8 @@
   },
   {
     "id": "smg-co431366",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1829,
@@ -1002,10 +1002,10 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "航空"
+        "telescope"
       ]
     }
   },
@@ -1201,7 +1201,7 @@
   {
     "id": "smg-co505388",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "rocketry-apollo",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1228,17 +1228,18 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "航空"
+        "apollo",
+        "阿波罗"
       ]
     }
   },
   {
     "id": "smg-co56366",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1850,
@@ -1265,10 +1266,10 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "航空"
+        "telescope"
       ]
     }
   },
@@ -1835,8 +1836,8 @@
   },
   {
     "id": "smg-co8444330",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1863,18 +1864,18 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "telescope",
-        "望远镜"
+        "refractor",
+        "telescope"
       ]
     }
   },
   {
     "id": "smg-co40218",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "rocketry-apollo",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1901,10 +1902,11 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "航空"
+        "rocket",
+        "火箭"
       ]
     }
   },
@@ -2211,8 +2213,8 @@
   },
   {
     "id": "smg-co8655095",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "computing",
+    "zone": "personal-computing-retro",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1985,
@@ -2239,9 +2241,11 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "video game"
+      ]
     }
   },
   {
@@ -3093,8 +3097,8 @@
   },
   {
     "id": "smg-co4517",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1805,
@@ -3121,10 +3125,10 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "航空"
+        "telescope"
       ]
     }
   },
@@ -3306,9 +3310,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1540619）的「太空望遠鏡科學研究所」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3344,9 +3346,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q834666）的「STS-103」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3356,8 +3356,8 @@
   },
   {
     "id": "wd-q522099",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1990,
@@ -3380,13 +3380,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q522099）的「廣域和行星照相機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -3418,9 +3416,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q910378）的「暗天體攝譜儀」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3432,8 +3428,8 @@
   },
   {
     "id": "wd-q209981",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -3456,13 +3452,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q209981）的「第三代廣域照相機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -3470,8 +3464,8 @@
   },
   {
     "id": "wd-q506269",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -3494,13 +3488,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q506269）的「先進巡天照相機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -3508,8 +3500,8 @@
   },
   {
     "id": "wd-q304932",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -3532,15 +3524,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q304932）的「暗天體照相機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "camera"
       ]
     }
   },
@@ -3570,9 +3560,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q499212）的「太空望遠鏡光軸補償校正光學」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3608,9 +3596,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q217546）的「STS-125」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3644,9 +3630,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q933358）的「太空望遠鏡影像攝譜儀」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3682,9 +3666,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q573260）的「創生之柱」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3718,9 +3700,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2513）的「哈勃空间望远镜」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -3758,9 +3738,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q595163）的「戈達德高解析攝譜儀」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3770,8 +3748,8 @@
   },
   {
     "id": "wd-q1194186",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -3794,13 +3772,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1194186）的「第二代廣域和行星照相機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -3832,9 +3808,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q773916）的「STS-109」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3868,9 +3842,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q111434212）的「WHL0137-LS」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3881,7 +3853,7 @@
   {
     "id": "wd-q30600611",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -3904,13 +3876,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q30600611）的「维基数据航空航天档案：Fine Guidance Sensor」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -3942,9 +3912,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q429670）的「哈勃超深空」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3980,9 +3948,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q113808）的「STS-61」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4016,9 +3982,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q186447）的「詹姆斯·韦伯太空望远镜」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4056,9 +4020,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q752022）的「高速光度計」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4092,9 +4054,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q842344）的「STS-82」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4128,9 +4088,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q29017855）的「望远镜：Optical Telescope Element Pathfinder」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4144,7 +4102,7 @@
   {
     "id": "wd-q29018098",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "rocketry-apollo",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4167,14 +4125,14 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q29018098）的「航天器：Spacecraft Bus」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "spacecraft"
+      ]
     }
   },
   {
@@ -4203,9 +4161,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q29598269）的「近紅外相機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4239,9 +4195,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q113493488）的「望远镜：launch and commissioning of the James Webb Space Telescope」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4280,9 +4234,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7998593）的「罗曼空间望远镜」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4319,9 +4271,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q113019754）的「韋伯的首次深空」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4355,9 +4305,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q28233321）的「综合科学仪器模块」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4391,9 +4339,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q28233367）的「太陽遮罩」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4430,9 +4376,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q28233330）的「光学望远镜组件」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4469,9 +4413,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q117545216）的「望远镜：James Webb Space Telescope Advanced Deep Extragalactic Survey」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4486,7 +4428,7 @@
   {
     "id": "wd-q28233306",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4509,13 +4451,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q28233306）的「维基数据航空航天档案：Fine Guidance Sensor and Near Infrared Imager and Slitless Spectrograph」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -4524,7 +4464,7 @@
   {
     "id": "wd-q108476255",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4547,13 +4487,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q108476255）的「维基数据航空航天档案：Ariane flight VA256」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -4562,7 +4500,7 @@
   {
     "id": "wd-q107025730",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4585,13 +4523,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q107025730）的「维基数据航空航天档案：High Resolution Camera」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -4599,8 +4535,8 @@
   },
   {
     "id": "wd-q49002",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4623,13 +4559,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q49002）的「钱德拉X射线天文台」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -4639,7 +4573,7 @@
   {
     "id": "wd-q107025907",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4662,13 +4596,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q107025907）的「维基数据航空航天档案：High Energy Transmission Grating」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -4677,7 +4609,7 @@
   {
     "id": "wd-q5973681",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4700,13 +4632,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5973681）的「维基数据航空航天档案：IRrelevant Astronomy」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -4715,7 +4645,7 @@
   {
     "id": "wd-q140201034",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4738,13 +4668,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q140201034）的「维基数据航空航天档案：Galactic Legacy Infrared Mid-Plane Survey Extraordinaire」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -4776,9 +4704,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q201953）的「史匹哲太空望遠鏡」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4814,9 +4740,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q47272）的「克卜勒太空望遠鏡」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4852,9 +4776,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17198）的「远征14」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4888,9 +4810,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17199）的「远征13」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4924,9 +4844,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17202）的「远征15」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4960,9 +4878,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q906917）的「自由号空间站」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4999,9 +4915,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106453416）的「远征66」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5035,9 +4949,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17203）的「远征16」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5071,9 +4983,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17206）的「远征18」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5107,9 +5017,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17207）的「远征19」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5143,9 +5051,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17204）的「远征17」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5179,9 +5085,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17208）的「远征20」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5215,9 +5119,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17214）的「远征23」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5251,9 +5153,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17212）的「远征21」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5287,9 +5187,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17213）的「远征22」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5323,9 +5221,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17218）的「远征25」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5359,9 +5255,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17219）的「远征26」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5395,9 +5289,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17217）的「远征24」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5431,9 +5323,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17220）的「远征27」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5467,9 +5357,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1601052）的「国际空间站第43期考察组」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5505,9 +5393,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q18625861）的「远征49」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5541,9 +5427,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q15944870）的「远征47」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5577,9 +5461,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17223）的「远征28」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5613,9 +5495,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17224）的「远征29」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5649,9 +5529,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17230）的「远征31」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5685,9 +5563,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q13427474）的「远征44」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5721,9 +5597,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17231）的「远征32」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5757,9 +5631,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17236）的「远征34」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5793,9 +5665,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q91661003）的「远征63」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5829,9 +5699,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q824359）的「和谐号节点舱」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5865,9 +5733,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q23657248）的「远征54」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5901,9 +5767,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q56036507）的「远征61」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5914,7 +5778,7 @@
   {
     "id": "wd-q3313957",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -5937,13 +5801,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3313957）的「维基数据航空航天档案：Saint Nicolas' Church  in Mir」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -5975,9 +5837,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1789155）的「晶体号实验舱」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5988,7 +5848,7 @@
   {
     "id": "wd-q23933583",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1922,
@@ -6011,13 +5871,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q23933583）的「维基数据航空航天档案：Onclet Waterwheel」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -6049,9 +5907,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2469587）的「新世界」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6062,7 +5918,7 @@
   {
     "id": "wd-q23935743",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -6085,13 +5941,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q23935743）的「维基数据航空航天档案：The New Pond」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -6100,7 +5954,7 @@
   {
     "id": "wd-q23935827",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -6123,13 +5977,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q23935827）的「维基数据航空航天档案：Thundery Sky」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -6161,9 +6013,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q754842）的「太空梭-和平号计划」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6174,7 +6024,7 @@
   {
     "id": "wd-q533568",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "rocketry-apollo",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -6197,13 +6047,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q533568）的「联盟TM-24」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "soyuz"
       ]
@@ -6212,7 +6060,7 @@
   {
     "id": "wd-q261401",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "rocketry-apollo",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -6235,13 +6083,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q261401）的「联盟TM-5」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "soyuz"
       ]
@@ -6250,7 +6096,7 @@
   {
     "id": "wd-q2889345",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -6273,13 +6119,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2889345）的「维基数据航空航天档案：Battle of Mir」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -6311,9 +6155,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q786873）的「和平号对接舱」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6347,9 +6189,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4400796）的「俄罗斯治世」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6383,9 +6223,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q161531）的「戰爭與和平」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6419,9 +6257,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1937892）的「和平號 (潛水艇)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6455,9 +6291,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3315762）的「我们想保持现状」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6468,7 +6302,7 @@
   {
     "id": "wd-q6872041",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -6491,13 +6325,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q6872041）的「维基数据航空航天档案：Mir EO-19」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -6506,7 +6338,7 @@
   {
     "id": "wd-q2060879",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -6529,13 +6361,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2060879）的「维基数据航空航天档案：Priroda」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]
@@ -6567,9 +6397,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q207132）的「蒂里杰米尔峰」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6603,9 +6431,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q720467）的「蚋科」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6615,8 +6441,8 @@
   },
   {
     "id": "wd-q2091531",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "chemistry-spectroscopy",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -6639,13 +6465,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2091531）的「光谱号」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "光谱"
       ]
@@ -6677,9 +6501,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q48604）的「和平号空间站」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6715,9 +6537,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1425138）的「艺术世界」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6751,9 +6571,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q922668）的「密尔」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6787,9 +6605,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4287951）的「米爾阿拉伯伊斯蘭學校」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6823,9 +6639,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q6871982）的「米爾-薩伊德·巴克羅姆陵墓」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6836,7 +6650,7 @@
   {
     "id": "wd-q7537777",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -6859,13 +6673,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7537777）的「维基数据航空航天档案：Skylab Medical Experiment Altitude Test」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "orbital-observatories"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "航空"
       ]

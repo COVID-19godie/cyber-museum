@@ -3935,8 +3935,8 @@
   },
   {
     "id": "smg-co8356213",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1966,
@@ -3963,8 +3963,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -4462,8 +4462,8 @@
   },
   {
     "id": "smg-co17592",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4490,8 +4490,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -5094,8 +5094,8 @@
   },
   {
     "id": "smg-co38158",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1965,
@@ -5122,15 +5122,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "typewriter"
+      ]
     }
   },
   {
     "id": "smg-co37771",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1967,
@@ -5157,10 +5159,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "magnet"
+        "typewriter"
       ]
     }
   },
@@ -7489,8 +7491,8 @@
   },
   {
     "id": "smg-co535514",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "instruments",
+    "zone": "electromagnetism-nuclear",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1975,
@@ -7517,17 +7519,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ai"
+        "cathode ray"
       ]
     }
   },
   {
     "id": "smg-co26661",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -7554,8 +7556,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "locomotive",
         "railway"
@@ -7564,8 +7566,8 @@
   },
   {
     "id": "smg-co419299",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -7592,8 +7594,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "locomotive",
         "railway"
@@ -9880,8 +9882,8 @@
   },
   {
     "id": "smg-co179154",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "surgical-pharmacology",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -9908,8 +9910,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "forceps",
         "外科"
@@ -10235,8 +10237,8 @@
   },
   {
     "id": "smg-co8207506",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1884,
@@ -10263,8 +10265,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -10272,8 +10274,8 @@
   },
   {
     "id": "smg-co18528",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1922,
@@ -10300,10 +10302,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "camera"
       ]
     }
   },
@@ -10416,8 +10418,8 @@
   },
   {
     "id": "smg-co427115",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1990,
@@ -10444,8 +10446,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "locomotive",
         "railway"
@@ -10561,8 +10563,8 @@
   },
   {
     "id": "smg-co8084789",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1923,
@@ -10589,8 +10591,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "camera",
         "kodak"
@@ -10739,8 +10741,8 @@
   },
   {
     "id": "smg-co213927",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -10767,10 +10769,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "railway"
       ]
     }
   },
@@ -11233,8 +11235,8 @@
   },
   {
     "id": "smg-co8084469",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -11261,8 +11263,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -11270,8 +11272,8 @@
   },
   {
     "id": "smg-co8205972",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1905,
@@ -11298,8 +11300,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -12328,8 +12330,8 @@
   },
   {
     "id": "smg-co8654531",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1985,
@@ -12356,9 +12358,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "typewriter"
+      ]
     }
   },
   {
@@ -13028,8 +13032,8 @@
   },
   {
     "id": "smg-co3618",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1839,
@@ -13056,8 +13060,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -16531,7 +16535,7 @@
   {
     "id": "smg-co8355735",
     "branch": "computing",
-    "zone": "personal-computing-retro",
+    "zone": "internet-protocols-ai",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1981,
@@ -16558,9 +16562,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "modem"
+      ]
     }
   },
   {
@@ -17300,8 +17306,8 @@
   },
   {
     "id": "smg-co8414574",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1984,
@@ -17328,9 +17334,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "acorn"
+      ]
     }
   },
   {
@@ -18876,7 +18884,7 @@
   {
     "id": "smg-co8792078",
     "branch": "computing",
-    "zone": "personal-computing-retro",
+    "zone": "silicon-supercomputing",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1970,
@@ -18903,8 +18911,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "transistor"
       ]
@@ -18912,8 +18920,8 @@
   },
   {
     "id": "smg-co8067248",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1941,
@@ -18940,8 +18948,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "marconi"
       ]
@@ -18984,8 +18992,8 @@
   },
   {
     "id": "smg-co8819267",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1970,
@@ -19012,8 +19020,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -19480,8 +19488,8 @@
   },
   {
     "id": "smg-co8355796",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "instruments",
+    "zone": "electromagnetism-nuclear",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -19508,15 +19516,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "transformer"
+      ]
     }
   },
   {
     "id": "smg-co35179",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1935,
@@ -19543,8 +19553,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "marconi"
       ]
@@ -20009,8 +20019,8 @@
   },
   {
     "id": "smg-co7971",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -20037,8 +20047,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -20256,8 +20266,8 @@
   },
   {
     "id": "smg-co8101672",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -20284,10 +20294,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 6,
       "matched": [
-        "camera"
+        "camera",
+        "digital camera"
       ]
     }
   },
@@ -20505,8 +20516,8 @@
   },
   {
     "id": "smg-co8398730",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1990,
@@ -20533,10 +20544,12 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 8,
       "matched": [
-        "ai"
+        "telephone",
+        "mobile phone",
+        "phone"
       ]
     }
   },
@@ -21098,43 +21111,6 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8413496/bbc-radio-manchester-audiopak",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「BBC Radio Manchester Audiopak」（1880），呈现近代科学与计算/医学仪器的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "radio"
-      ]
-    }
-  },
-  {
-    "id": "smg-co8413483",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1970,
-    "yearLabel": "1970-1972",
-    "title": {
-      "zh": "英国科学博物馆计算器物：BBC Radio Manchester Keyring",
-      "en": "BBC Radio Manchester Keyring"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "Y2005.86.17",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/477/2/large_thumbnail_smg00246171.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8413483/bbc-radio-manchester-keyring",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「BBC Radio Manchester Keyring」（1970-1972），呈现近代科学与计算/医学仪器的关键演进。",
     "tags": [
       "SMG-UK",
       "Computing"
@@ -22011,8 +21987,8 @@
   },
   {
     "id": "smg-co8361071",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 2008,
@@ -22039,9 +22015,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "smartphone"
+      ]
     }
   },
   {
@@ -22999,8 +22977,8 @@
   },
   {
     "id": "smg-co75228",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "aerospace",
+    "zone": "rocketry-apollo",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1969,
@@ -23027,8 +23005,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "apollo",
         "阿波罗"
@@ -23527,8 +23505,8 @@
   },
   {
     "id": "smg-co8208095",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1965,
@@ -23555,8 +23533,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -23564,8 +23542,8 @@
   },
   {
     "id": "smg-co193905",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -23592,10 +23570,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "seeds"
       ]
     }
   },
@@ -23811,8 +23789,8 @@
   },
   {
     "id": "smg-co53233",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1940,
@@ -23839,8 +23817,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "theodolite"
       ]
@@ -23848,8 +23826,8 @@
   },
   {
     "id": "smg-co204816",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1936,
@@ -23876,8 +23854,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -23957,8 +23935,8 @@
   },
   {
     "id": "smg-co8082126",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1964,
@@ -23985,8 +23963,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -24134,8 +24112,8 @@
   },
   {
     "id": "smg-co8208187",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -24162,8 +24140,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -24276,8 +24254,8 @@
   },
   {
     "id": "smg-co8819379",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1975,
@@ -24304,8 +24282,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -24313,8 +24291,8 @@
   },
   {
     "id": "smg-co8819377",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1969,
@@ -24341,8 +24319,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -24387,8 +24365,8 @@
   },
   {
     "id": "smg-co428600",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1901,
@@ -24415,8 +24393,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "stethoscope",
         "听诊器"
@@ -24565,8 +24543,8 @@
   },
   {
     "id": "smg-co8819231",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1945,
@@ -24593,8 +24571,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -24602,8 +24580,8 @@
   },
   {
     "id": "smg-co8538699",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1945,
@@ -24630,8 +24608,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -24709,8 +24687,8 @@
   },
   {
     "id": "smg-co8084633",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1933,
@@ -24737,8 +24715,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "camera",
         "kodak"
@@ -24747,8 +24725,8 @@
   },
   {
     "id": "smg-co15248",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1972,
@@ -24775,8 +24753,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -24784,8 +24762,8 @@
   },
   {
     "id": "smg-co156149",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1958,
@@ -24812,8 +24790,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "pasteur"
       ]
@@ -24821,8 +24799,8 @@
   },
   {
     "id": "smg-co135077",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1958,
@@ -24849,8 +24827,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "roentgen",
         "x射线"
@@ -24859,8 +24837,8 @@
   },
   {
     "id": "smg-co8208391",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -24887,8 +24865,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -24966,8 +24944,8 @@
   },
   {
     "id": "smg-co18463",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1930,
@@ -24994,8 +24972,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "projector"
       ]
@@ -25073,8 +25051,8 @@
   },
   {
     "id": "smg-co8207689",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1955,
@@ -25101,8 +25079,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "camera",
         "kodak"
@@ -25111,8 +25089,8 @@
   },
   {
     "id": "smg-co8819310",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1970,
@@ -25139,8 +25117,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -25148,8 +25126,8 @@
   },
   {
     "id": "smg-co8411705",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1930,
@@ -25176,8 +25154,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -25220,8 +25198,8 @@
   },
   {
     "id": "smg-co8092572",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1931,
@@ -25248,8 +25226,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -25329,8 +25307,8 @@
   },
   {
     "id": "smg-co15473",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1967,
@@ -25357,8 +25335,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -25366,8 +25344,8 @@
   },
   {
     "id": "smg-co8191506",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1971,
@@ -25394,8 +25372,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -25403,8 +25381,8 @@
   },
   {
     "id": "smg-co8234849",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -25431,8 +25409,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -25440,8 +25418,8 @@
   },
   {
     "id": "smg-co8191503",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1971,
@@ -25468,8 +25446,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -25477,8 +25455,8 @@
   },
   {
     "id": "smg-co8205019",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1932,
@@ -25505,8 +25483,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "camera",
         "leica"
@@ -25587,8 +25565,8 @@
   },
   {
     "id": "smg-co8191508",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1971,
@@ -25615,8 +25593,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -25624,8 +25602,8 @@
   },
   {
     "id": "smg-co8191504",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1971,
@@ -25652,8 +25630,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -25661,8 +25639,8 @@
   },
   {
     "id": "smg-co15483",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1938,
@@ -25689,8 +25667,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -25735,8 +25713,8 @@
   },
   {
     "id": "smg-co8819383",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1975,
@@ -25763,8 +25741,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -25772,8 +25750,8 @@
   },
   {
     "id": "smg-co8191517",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1973,
@@ -25800,8 +25778,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -25809,8 +25787,8 @@
   },
   {
     "id": "smg-co8191505",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1971,
@@ -25837,8 +25815,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -25881,8 +25859,8 @@
   },
   {
     "id": "smg-co8085254",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1953,
@@ -25909,8 +25887,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "camera",
         "kodak"
@@ -25919,8 +25897,8 @@
   },
   {
     "id": "smg-co8085300",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1948,
@@ -25947,8 +25925,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -25956,8 +25934,8 @@
   },
   {
     "id": "smg-co8191519",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1973,
@@ -25984,8 +25962,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -25993,8 +25971,8 @@
   },
   {
     "id": "smg-co8191520",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1973,
@@ -26021,8 +25999,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -26030,8 +26008,8 @@
   },
   {
     "id": "smg-co428588",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1901,
@@ -26058,8 +26036,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "stethoscope",
         "听诊器"
@@ -26068,8 +26046,8 @@
   },
   {
     "id": "smg-co8191518",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1973,
@@ -26096,8 +26074,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -26105,8 +26083,8 @@
   },
   {
     "id": "smg-co8084634",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -26133,8 +26111,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "camera",
         "kodak"
@@ -26318,8 +26296,8 @@
   },
   {
     "id": "smg-co8819242",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -26346,8 +26324,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -26390,8 +26368,8 @@
   },
   {
     "id": "smg-co8819277",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1975,
@@ -26418,8 +26396,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -26428,7 +26406,7 @@
   {
     "id": "smg-co433889",
     "branch": "computing",
-    "zone": "personal-computing-retro",
+    "zone": "silicon-supercomputing",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -26455,8 +26433,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "transistor"
       ]
@@ -26499,8 +26477,8 @@
   },
   {
     "id": "smg-co422129",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1980,
@@ -26527,15 +26505,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "stereoscope"
+      ]
     }
   },
   {
     "id": "smg-co8205746",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1958,
@@ -26562,8 +26542,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "camera",
         "kodak"
@@ -26642,8 +26622,8 @@
   },
   {
     "id": "smg-co8094250",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1994,
@@ -26670,10 +26650,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 6,
       "matched": [
-        "camera"
+        "camera",
+        "digital camera"
       ]
     }
   },
@@ -26714,8 +26695,8 @@
   },
   {
     "id": "smg-co8566",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1957,
@@ -26742,8 +26723,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "microscope",
         "显微镜"
@@ -26789,8 +26770,8 @@
   },
   {
     "id": "smg-co34200",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1992,
@@ -26817,8 +26798,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "telephone"
       ]
@@ -26896,8 +26877,8 @@
   },
   {
     "id": "smg-co8234986",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -26924,8 +26905,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -27040,8 +27021,8 @@
   },
   {
     "id": "smg-co15511",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1967,
@@ -27068,8 +27049,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -27112,8 +27093,8 @@
   },
   {
     "id": "smg-co8819411",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -27140,8 +27121,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -27150,7 +27131,7 @@
   {
     "id": "smg-co8929195",
     "branch": "computing",
-    "zone": "personal-computing-retro",
+    "zone": "ciphers-turing",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 2023,
@@ -27177,8 +27158,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "turing"
       ]
@@ -27746,8 +27727,8 @@
   },
   {
     "id": "smg-co15535",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1956,
@@ -27774,8 +27755,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -27783,8 +27764,8 @@
   },
   {
     "id": "smg-co8002368",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1999,
@@ -27811,10 +27792,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "vax"
+        "vaccine",
+        "疫苗"
       ]
     }
   },
@@ -27995,8 +27977,8 @@
   },
   {
     "id": "smg-co428698",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1901,
@@ -28023,8 +28005,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "stethoscope",
         "听诊器"
@@ -28033,8 +28015,8 @@
   },
   {
     "id": "smg-co428695",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1901,
@@ -28061,8 +28043,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "stethoscope",
         "听诊器"
@@ -28495,8 +28477,8 @@
   },
   {
     "id": "smg-co417326",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1951,
@@ -28523,8 +28505,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "marconi"
       ]
@@ -28602,8 +28584,8 @@
   },
   {
     "id": "smg-co8085491",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1955,
@@ -28630,8 +28612,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -29149,8 +29131,8 @@
   },
   {
     "id": "smg-co8012741",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1901,
@@ -29177,8 +29159,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "locomotive"
       ]
@@ -29221,8 +29203,8 @@
   },
   {
     "id": "smg-co530500",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "instruments",
+    "zone": "electromagnetism-nuclear",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1990,
@@ -29249,10 +29231,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "dna"
+        "transformer"
       ]
     }
   },
@@ -29330,8 +29312,8 @@
   },
   {
     "id": "smg-co416380",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1962,
@@ -29358,10 +29340,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "railway"
       ]
     }
   },
@@ -29507,8 +29489,8 @@
   },
   {
     "id": "smg-co221546",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1983,
@@ -29535,10 +29517,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 6,
       "matched": [
-        "ai"
+        "railways",
+        "british railways"
       ]
     }
   },
@@ -29581,8 +29564,8 @@
   },
   {
     "id": "smg-co221545",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -29609,10 +29592,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 6,
       "matched": [
-        "ai"
+        "railways",
+        "british railways"
       ]
     }
   },
@@ -29690,8 +29674,8 @@
   },
   {
     "id": "smg-co143416",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "surgical-pharmacology",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1929,
@@ -29718,10 +29702,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "macintosh"
+        "syringe",
+        "外科"
       ]
     }
   },
@@ -29764,8 +29749,8 @@
   },
   {
     "id": "smg-co444542",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1955,
@@ -29792,10 +29777,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 6,
       "matched": [
-        "ai"
+        "railways",
+        "british railways"
       ]
     }
   },
@@ -31388,8 +31374,8 @@
   },
   {
     "id": "smg-co8427218",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1989,
@@ -31416,15 +31402,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "satellite dish"
+      ]
     }
   },
   {
     "id": "smg-co8427217",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1989,
@@ -31451,9 +31439,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "satellite dish"
+      ]
     }
   },
   {
@@ -32298,8 +32288,8 @@
   },
   {
     "id": "smg-co68291",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1701,
@@ -32327,7 +32317,7 @@
     ],
     "_routing": {
       "confidence": "high",
-      "score": 3,
+      "score": 6,
       "matched": [
         "bronze",
         "青铜",
@@ -32337,8 +32327,8 @@
   },
   {
     "id": "smg-co8412070",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1980,
@@ -32365,15 +32355,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "acorn"
+      ]
     }
   },
   {
     "id": "smg-co8095208",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1986,
@@ -32400,15 +32392,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "acorn"
+      ]
     }
   },
   {
     "id": "smg-co147289",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1701,
@@ -32435,17 +32429,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "acorn"
       ]
     }
   },
   {
     "id": "smg-co8858329",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -32472,15 +32466,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "acorn"
+      ]
     }
   },
   {
     "id": "smg-co8210538",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -32507,15 +32503,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "acorn"
+      ]
     }
   },
   {
     "id": "smg-co31341",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -32542,15 +32540,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "acorn"
+      ]
     }
   },
   {
     "id": "smg-co31295",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -32577,15 +32577,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "acorn"
+      ]
     }
   },
   {
     "id": "smg-co8210539",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -32612,15 +32614,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "acorn"
+      ]
     }
   },
   {
     "id": "smg-co31157",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -32647,17 +32651,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "radio"
+        "acorn"
       ]
     }
   },
   {
     "id": "smg-co8362096",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1935,
@@ -32684,15 +32688,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "acorn"
+      ]
     }
   },
   {
     "id": "smg-co105233",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1871,
@@ -32719,15 +32725,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "acorn"
+      ]
     }
   },
   {
     "id": "smg-co105235",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -32754,15 +32762,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "acorn"
+      ]
     }
   },
   {
     "id": "smg-co8210537",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -32789,15 +32799,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "acorn"
+      ]
     }
   },
   {
     "id": "smg-co8823896",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1936,
@@ -32824,17 +32836,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "acorn"
       ]
     }
   },
   {
     "id": "smg-co8911161",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1945,
@@ -32861,15 +32873,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "acorn"
+      ]
     }
   },
   {
     "id": "smg-co30682",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -32896,17 +32910,18 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic"
+        "ceramic",
+        "陶瓷"
       ]
     }
   },
   {
     "id": "smg-co155670",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -32933,15 +32948,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "acorn"
+      ]
     }
   },
   {
     "id": "smg-co49424",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1850,
@@ -32968,15 +32985,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "acorn"
+      ]
     }
   },
   {
     "id": "smg-co418104",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1996,
@@ -33003,15 +33022,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "acorns"
+      ]
     }
   },
   {
     "id": "smg-co8661014",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -33038,17 +33059,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "radio"
+        "acorn"
       ]
     }
   },
   {
     "id": "smg-co102814",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1890,
@@ -33075,15 +33096,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "acorns"
+      ]
     }
   },
   {
     "id": "smg-co107905",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1925,
@@ -33110,17 +33133,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "acorn"
       ]
     }
   },
   {
     "id": "smg-co8011249",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1982,
@@ -33147,9 +33170,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "acorn"
+      ]
     }
   },
   {
@@ -33189,8 +33214,8 @@
   },
   {
     "id": "smg-co183184",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1860,
@@ -33217,15 +33242,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "acorn"
+      ]
     }
   },
   {
     "id": "smg-co186979",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -33252,17 +33279,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "陶瓷"
       ]
     }
   },
   {
     "id": "smg-co191597",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -33289,17 +33316,18 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 6,
       "matched": [
-        "specimen"
+        "specimen jar",
+        "acorns"
       ]
     }
   },
   {
     "id": "smg-co186956",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1870,
@@ -33326,17 +33354,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "陶瓷"
       ]
     }
   },
   {
     "id": "smg-co182100",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1870,
@@ -33363,17 +33391,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "specimen"
+        "acorns"
       ]
     }
   },
   {
     "id": "smg-co188656",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -33400,17 +33428,18 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 6,
       "matched": [
-        "ai"
+        "specimen jar",
+        "acorns"
       ]
     }
   },
   {
     "id": "smg-co182943",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1800,
@@ -33437,15 +33466,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "acorn"
+      ]
     }
   },
   {
     "id": "smg-co90246",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 500,
@@ -33473,7 +33504,7 @@
     ],
     "_routing": {
       "confidence": "high",
-      "score": 3,
+      "score": 6,
       "matched": [
         "bronze",
         "青铜",
@@ -33483,8 +33514,8 @@
   },
   {
     "id": "smg-co55257",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -33511,9 +33542,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "acorn"
+      ]
     }
   },
   {
@@ -33588,8 +33621,8 @@
   },
   {
     "id": "smg-co432001",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -33616,10 +33649,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "railway"
       ]
     }
   },

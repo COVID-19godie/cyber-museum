@@ -1,0 +1,64 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "chatgpt-gpt-2022",
+  "branch": "computing",
+  "zone": "internet-protocols-ai",
+  "provenanceType": "authoritative",
+  "year": 2022,
+  "yearLabel": "2022–2023",
+  "title": {
+    "zh": "ChatGPT 与对话式通用计算范式",
+    "en": "ChatGPT & The Conversational General-Purpose Computing Paradigm"
+  },
+  "subtitle": {
+    "zh": "基于 RLHF 对齐的百亿级用户自然语言交互界面，刷新人类软件增长最快纪录",
+    "en": "RLHF-Aligned Natural Language Interface That Redefined Human-Computer Interaction"
+  },
+  "institution": {
+    "name": "OpenAI",
+    "accessionNumber": "AI-CHATGPT-2022",
+    "country": "USA"
+  },
+  "license": "CC BY-SA 4.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://openai.com/blog/chatgpt",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/ChatGPT_logo.svg/600px-ChatGPT_logo.svg.png"
+  },
+  "specs": [
+    {
+      "label": "发布时间",
+      "value": "2022 年 11 月 30 日（基于 GPT-3.5 / InstructGPT，2023 年演进至 GPT-4 多模态）"
+    },
+    {
+      "label": "训练管线",
+      "value": "大规模无监督预训练 + 监督微调（SFT）+ 人类反馈强化学习（RLHF / PPO）"
+    },
+    {
+      "label": "历史纪录",
+      "value": "上线两个月月活用户突破 1 亿，开启「自然语言即编程语言」的交互新纪元"
+    }
+  ],
+  "summary": {
+    "zh": "2022 年 11 月底 OpenAI 推出 ChatGPT，通过监督微调与人类反馈强化学习（RLHF），把原本晦涩的文本续写基座模型转化为能理解意图、编写代码、推理与多轮对话的通用数字助手，成为继图形界面（GUI）与多点触控之后的第三代人机交互革命。",
+    "en": "Launched on November 30, 2022, ChatGPT combined pre-trained Transformers with RLHF alignment to turn raw next-token predictors into a conversational general-purpose computer—reaching 100M users in two months."
+  },
+  "lineage": {
+    "follows": [
+      "transformer-attention-2017"
+    ],
+    "precedes": [
+      "deepseek-r1-system-2025"
+    ]
+  },
+  "tags": [
+    "ChatGPT",
+    "LLM",
+    "RLHF",
+    "OpenAI",
+    "Human-Computer Interaction"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

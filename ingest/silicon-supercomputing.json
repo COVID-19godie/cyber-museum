@@ -26,7 +26,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3133791）的「维基数据科技档案：MetOp-B」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -64,7 +63,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q909703）的「约翰内斯·开普勒号自动运载飞船」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -102,7 +100,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q906145）的「维基数据科技档案：Discoverer 12」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -140,7 +137,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3267958）的「维基数据科技档案：Kounotori 2」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -178,7 +174,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3267962）的「维基数据科技档案：HTV-1」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -216,7 +211,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1009523）的「乔治·勒梅特号自动运载飞船」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -254,7 +248,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q6404190）的「维基数据科技档案：KickSat」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -292,7 +285,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q29017851）的「维基数据科技档案：Diwata-2」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -330,7 +322,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q18759168）的「深淵2號探測器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -368,7 +359,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10374591）的「维基数据科技档案：Luch」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -381,8 +371,8 @@
   },
   {
     "id": "wd-q11239090",
-    "branch": "aerospace",
-    "zone": "rocketry-apollo",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -406,14 +396,13 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11239090）的「维基数据科技档案：PRISM」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "rocket"
+        "prism"
       ]
     }
   },
@@ -444,7 +433,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11059867）的「希望一号」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -482,7 +470,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10304607）的「维基数据科技档案：JAWSAT」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -520,7 +507,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q12270272）的「维基数据科技档案：Cosmos 1383」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -558,7 +544,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q12379794）的「维基数据科技档案：ASUSat」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -596,7 +581,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q12493257）的「维基数据科技档案：LAPAN-A2」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -634,7 +618,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q12753278）的「维基数据科技档案：Cosmos 1447」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -672,7 +655,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q12753340）的「维基数据科技档案：Cosmos 1574」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -710,7 +692,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q12753506）的「维基数据科技档案：Cosmos 1897」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -748,7 +729,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16943286）的「维基数据科技档案：Ekran 13」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -786,7 +766,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16943287）的「维基数据科技档案：Ekran 12」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -824,7 +803,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16943285）的「维基数据科技档案：Ekran 14」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -862,7 +840,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16943290）的「维基数据科技档案：Ekran 9」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -900,7 +877,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16943291）的「维基数据科技档案：Ekran 8」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -938,7 +914,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16943288）的「维基数据科技档案：Ekran 11」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -976,7 +951,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16943289）的「维基数据科技档案：Ekran 10」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -1014,7 +988,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16943295）的「维基数据科技档案：Ekran 5」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -1052,7 +1025,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16943292）的「维基数据科技档案：Ekran 7」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -1090,7 +1062,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16943293）的「维基数据科技档案：Ekran 6」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -1128,7 +1099,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16943298）的「维基数据科技档案：Ekran 2」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -1166,7 +1136,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16943296）的「维基数据科技档案：Ekran 4」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -1204,7 +1173,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16943297）的「维基数据科技档案：Ekran 3」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -1242,7 +1210,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q18327597）的「维基数据科技档案：Dongfanghong-2A 1」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -1280,7 +1247,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q18327646）的「维基数据科技档案：Dongfanghong-2A 3」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -1318,7 +1284,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55867322）的「星盘」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -1357,7 +1322,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55867321）的「星盘」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -1396,7 +1360,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q60659544）的「星盘/浑仪：An astrolabe reworked by a European with maker's name and date obliterated」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -1436,7 +1399,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q60659550）的「星盘/浑仪：An additional plate on the astrolabe of Ḥasan ibn ʿUmar al-Naqqāsh」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -1476,7 +1438,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q60659546）的「星盘/浑仪：Astrolabe with a 'counter-ecliptic' frame on the rete」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -1516,7 +1477,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q60659549）的「星盘/浑仪：An additional plate on an unsigned Maghribi astrolabe」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -1556,7 +1516,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q60659548）的「星盘/浑仪：Two replacement plates on an astrolabe」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -1596,7 +1555,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q60659542）的「维基数据科技档案：A mater and plate」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -1632,7 +1590,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q59490299）的「星盘」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -1671,7 +1628,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q59490297）的「星盘」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -1710,7 +1666,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55867714）的「星盘」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -1749,7 +1704,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q60659576）的「星盘」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -1788,7 +1742,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55867721）的「星盘」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -1827,7 +1780,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16626855）的「维基数据科技档案：Beresovka mammoth」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -1865,7 +1817,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510866）的「维基数据科技档案：FOS.160」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -1903,7 +1854,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510867）的「维基数据科技档案：FOS.161」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -1941,7 +1891,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510870）的「维基数据科技档案：FOS.164」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -1979,7 +1928,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510871）的「维基数据科技档案：FOS.165」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2017,7 +1965,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510868）的「维基数据科技档案：FOS.162」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2055,7 +2002,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510873）的「维基数据科技档案：FOS.167」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2093,7 +2039,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510882）的「维基数据科技档案：FOS.171」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2131,7 +2076,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510881）的「维基数据科技档案：FOS.170」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2169,7 +2113,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510886）的「维基数据科技档案：FOS.174」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2207,7 +2150,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510887）的「维基数据科技档案：FOS.175」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2245,7 +2187,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510884）的「维基数据科技档案：FOS.172」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2283,7 +2224,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510885）的「维基数据科技档案：FOS.173」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2321,7 +2261,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510890）的「维基数据科技档案：FOS.178」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2359,7 +2298,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510888）的「维基数据科技档案：FOS.176」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2397,7 +2335,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510889）的「维基数据科技档案：FOS.177」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2435,7 +2372,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510898）的「维基数据科技档案：FOS.184」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2473,7 +2409,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510902）的「维基数据科技档案：FOS.188」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2511,7 +2446,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510900）的「维基数据科技档案：FOS.186」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2549,7 +2483,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510901）的「维基数据科技档案：FOS.187」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2587,7 +2520,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510904）的「维基数据科技档案：FOS.190」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2625,7 +2557,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510905）的「维基数据科技档案：FOS.191」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2663,7 +2594,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510908）的「维基数据科技档案：FOS.193」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2701,7 +2631,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510804）的「维基数据科技档案：FOS.111」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2739,7 +2668,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510805）的「维基数据科技档案：FOS.112」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2777,7 +2705,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510826）的「维基数据科技档案：FOS.116」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2815,7 +2742,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510824）的「维基数据科技档案：FOS.114」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2853,7 +2779,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510825）的「维基数据科技档案：FOS.115」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2891,7 +2816,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510830）的「维基数据科技档案：FOS.119」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2929,7 +2853,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510831）的「维基数据科技档案：FOS.120」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -2967,7 +2890,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510828）的「维基数据科技档案：FOS.117」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -3005,7 +2927,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510829）的「维基数据科技档案：FOS.118」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -3043,7 +2964,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510832）的「维基数据科技档案：FOS.121」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -3081,7 +3001,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510833）的「维基数据科技档案：FOS.122」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -3119,7 +3038,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510838）的「维基数据科技档案：FOS.127」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -3157,7 +3075,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510839）的「维基数据科技档案：FOS.128」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -3195,7 +3112,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510837）的「维基数据科技档案：FOS.126」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -3233,7 +3149,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510843）的「维基数据科技档案：FOS.132」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -3271,7 +3186,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510840）的「维基数据科技档案：FOS.129」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -3309,7 +3223,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510846）的「维基数据科技档案：FOS.135」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -3347,7 +3260,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510844）的「维基数据科技档案：FOS.133」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -3385,7 +3297,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510845）的「维基数据科技档案：FOS.134」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -3423,7 +3334,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510850）的「维基数据科技档案：FOS.139」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -3461,7 +3371,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510851）的「维基数据科技档案：FOS.140」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -3499,7 +3408,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510848）的「维基数据科技档案：FOS.137」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -3537,7 +3445,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510849）的「维基数据科技档案：FOS.138」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -3575,7 +3482,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510855）的「维基数据科技档案：FOS.143」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -3613,7 +3519,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510852）的「维基数据科技档案：FOS.141」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -3651,7 +3556,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510853）的「维基数据科技档案：FOS.142」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -3689,7 +3593,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510859）的「维基数据科技档案：FOS.147」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {

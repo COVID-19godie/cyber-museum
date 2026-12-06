@@ -3507,7 +3507,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Calipers」（1600s），呈现计算与信息技术相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Computing"
     ],
     "_routing": {
@@ -3543,7 +3542,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Inside Calipers」（1700s），呈现计算与信息技术相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Computing"
     ],
     "_routing": {
@@ -3579,7 +3577,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Inside and Outside Calipers」（1700s），呈现计算与信息技术相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Computing"
     ],
     "_routing": {
@@ -3615,7 +3612,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Dividers」（1500s），呈现计算与信息技术相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Computing"
     ],
     "_routing": {
@@ -3651,7 +3647,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Dividers」（1600s），呈现计算与信息技术相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Computing"
     ],
     "_routing": {
@@ -3687,7 +3682,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Dividers with Regulator」（1500s），呈现计算与信息技术相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Computing"
     ],
     "_routing": {
@@ -3698,8 +3692,8 @@
   },
   {
     "id": "met-8026",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1797,
@@ -3723,12 +3717,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Sundial」（Brass, mahogany，ca. 1800）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -3736,8 +3729,8 @@
   },
   {
     "id": "met-202011",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1855,
@@ -3761,12 +3754,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Sundial」（Steel，probably ca. 1860–90）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -3774,8 +3766,8 @@
   },
   {
     "id": "met-188859",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1661,
@@ -3799,12 +3791,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Portable diptych sundial」（Ivory, pewter, brass, paper，ca. 1666–80）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -3812,8 +3803,8 @@
   },
   {
     "id": "met-188849",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1593,
@@ -3837,12 +3828,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Portable diptych sundial」（Ivory, brass，ca. 1598）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -3850,8 +3840,8 @@
   },
   {
     "id": "met-188861",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1675,
@@ -3875,12 +3865,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Portable horizontal sundial」（Silver，probably before 1681）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -3888,8 +3877,8 @@
   },
   {
     "id": "met-188866",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1545,
@@ -3913,12 +3902,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Portable horizontal nocturnal sundial and altitude sundial」（Brass, water-gilt，ca. 1550–82）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -3926,8 +3914,8 @@
   },
   {
     "id": "met-188836",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1775,
@@ -3951,12 +3939,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Portable cube sundial」（Fruitwood and paper，ca. 1780–1821）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -3964,8 +3951,8 @@
   },
   {
     "id": "met-188863",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1735,
@@ -3989,12 +3976,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Portable horizontal sundial」（Brass and copper alloy，1735–57）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -4002,8 +3988,8 @@
   },
   {
     "id": "met-188833",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1715,
@@ -4027,12 +4013,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Stationary horizontal sundial」（Brass，ca. 1720）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -4040,8 +4025,8 @@
   },
   {
     "id": "met-188835",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1700,
@@ -4065,12 +4050,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Universal ring sundial」（Brass，18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -4078,8 +4062,8 @@
   },
   {
     "id": "met-188847",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1700,
@@ -4103,12 +4087,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Portable horizontal sundial」（Brass，first half 18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -4116,8 +4099,8 @@
   },
   {
     "id": "met-204833",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1775,
@@ -4141,12 +4124,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Portable diptych sundial」（Fruitwood and paper，ca. 1780–1821）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -4154,8 +4136,8 @@
   },
   {
     "id": "met-188842",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1720,
@@ -4179,12 +4161,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Portable equatorial sundial」（Brass, water-gilded and silvered; silver，ca. 1725）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -4192,8 +4173,8 @@
   },
   {
     "id": "met-188844",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1602,
@@ -4217,12 +4198,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Portable diptych sundial」（Ivory, brass，1602）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -4230,8 +4210,8 @@
   },
   {
     "id": "met-188857",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1620,
@@ -4255,12 +4235,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Portable diptych sundial」（Ivory, brass，1620）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -4268,8 +4247,8 @@
   },
   {
     "id": "met-188860",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1800,
@@ -4293,12 +4272,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Portable cube sundial」（Wood and paper，early 19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -4306,8 +4284,8 @@
   },
   {
     "id": "met-35886",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1575,
@@ -4331,12 +4309,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Priming Flask with Sundial and Compass」（Brass, gold, silver, steel，late 16th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "sundial",
         "compass"
@@ -4345,8 +4322,8 @@
   },
   {
     "id": "met-188852",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1701,
@@ -4370,12 +4347,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Portable equatorial or equinoctical sundial」（Silver，1701）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]
@@ -4383,8 +4359,8 @@
   },
   {
     "id": "met-188839",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1685,
@@ -4408,12 +4384,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Combination portable sundial and instrument for calibrating sundials」（Brass, silver，ca. 1690–1710）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sundial"
       ]

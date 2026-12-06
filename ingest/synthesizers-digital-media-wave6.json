@@ -1335,8 +1335,8 @@
   },
   {
     "id": "smg-co8817531",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1366,7 +1366,6 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -1783,8 +1782,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Acoustics: an Edison phonograph with a carbon microphone. Coloured wood engraving after J.T. Balcomb.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "PDM"
+      "Computing"
     ],
     "_routing": {
       "confidence": "low",
@@ -1819,8 +1817,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Acoustics: an electrically-powered [?] Edison-type phonograph demonstrated at an exhibition [in Paris?]. Wood engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "PDM"
+      "Computing"
     ],
     "_routing": {
       "confidence": "low",
@@ -1855,8 +1852,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Acoustics: an Edison wax cylinder recorder. Wood engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "PDM"
+      "Computing"
     ],
     "_routing": {
       "confidence": "low",
@@ -1891,8 +1887,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Shredded Wheat : no waiting, ready cooked, delightful : send for free sample / Shredded Wheat Co.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "PDM"
+      "Computing"
     ],
     "_routing": {
       "confidence": "low",
@@ -1929,8 +1924,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Sixteen French doctors with attributes of their specialties. Colour lithograph by A. Barrère, ca. 1906.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "PDM"
+      "Computing"
     ],
     "_routing": {
       "confidence": "low",
@@ -1965,8 +1959,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Discharge tubes for experiments on effects of cathode rays」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
       "confidence": "low",
@@ -1976,8 +1969,8 @@
   },
   {
     "id": "wellcome-exdvdpuq",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1895,
@@ -2001,12 +1994,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Radiograph by Roentgen: leaden cage; 1895」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "roentgen",
         "x射线"
@@ -2040,8 +2032,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Discharge tubes: aluminium disc cathode and rod anode」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
       "confidence": "low",
@@ -2076,8 +2067,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Crookes' type discharge tubes」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
       "confidence": "low",
@@ -2112,8 +2102,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Acoustics: a carbon microphone invented by D.E. Hughes. Wood engraving by Baud after Broux.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "PDM"
+      "Computing"
     ],
     "_routing": {
       "confidence": "low",
@@ -2148,8 +2137,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「The historie of foure-footed beastes. : Describing the true and liuely figure of euery beast, with a discourse of their seuerall names, conditions, kindes, vertues (both naturall and medicinall) countries of their breed, their loue and hate to mankinde, and the wonderfull worke of God in theircreation, preseruation, and destruction. Necessary for all diuines and students, because the story of euery beast is amplified with narrations out of Scriptures, fathers, phylosophers, physitians, and poets: wherein are declared diuers hyerogliphicks, emblems, epigrams, and other good histories, collected out of all the volumes of Conradus Gesner, and all other writers to this present day / By Edward Topsell.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "PDM"
+      "Computing"
     ],
     "_routing": {
       "confidence": "low",
@@ -2184,8 +2172,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「A treatise on domestic pigeons; comprehending all the different species known in England ... With observations and remarks on their diet. The distempers they are chiefly subject to, and the method of curing them ... To which is added, a ... description of ... the Almond Tumbler / Carefully compiled from the best authors.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "PDM"
+      "Computing"
     ],
     "_routing": {
       "confidence": "low",
@@ -2220,8 +2207,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Anatomical figures on a cliff by the sea, their heads illuminated by light. Line engraving and etching by B. Probst, 1735.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "PDM"
+      "Computing"
     ],
     "_routing": {
       "confidence": "low",
@@ -2231,8 +2217,8 @@
   },
   {
     "id": "wellcome-eaeqjahv",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2256,21 +2242,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Microbead 'lasers' engulfed by cells, artistic impression」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "imp"
+        "疫苗"
       ]
     }
   },
   {
     "id": "wellcome-ad97dmas",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2294,19 +2279,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Bacterial microbiome mapping, bioartistic experiment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
     "id": "wellcome-br8rjmdr",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2330,19 +2316,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Bacterial microbiome mapping, bioartistic experiment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
     "id": "wellcome-bvfhy5w5",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2366,19 +2353,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Bacterial microbiome mapping, bioartistic experiment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
     "id": "wellcome-frdcsukb",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2402,19 +2390,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Bacterial microbiome mapping, bioartistic experiment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
     "id": "wellcome-fvmaumtz",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2438,19 +2427,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Bacterial microbiome mapping, bioartistic experiment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
     "id": "wellcome-gz728sn5",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2474,19 +2464,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Bacterial microbiome mapping, bioartistic experiment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
     "id": "wellcome-h7teeqxk",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2510,19 +2501,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Bacterial microbiome mapping, bioartistic experiment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
     "id": "wellcome-jjjsm652",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2546,19 +2538,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Bacterial microbiome mapping, bioartistic experiment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
     "id": "wellcome-njpvaw7e",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2582,19 +2575,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Bacterial microbiome mapping, bioartistic experiment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
     "id": "wellcome-qt49ebry",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2618,19 +2612,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Bacterial microbiome mapping, bioartistic experiment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
     "id": "wellcome-rgvr3usw",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2654,19 +2649,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Bacterial microbiome mapping, bioartistic experiment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
     "id": "wellcome-sk5ek89r",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2690,19 +2686,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Bacterial microbiome mapping, bioartistic experiment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
     "id": "wellcome-tfe37m9z",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2726,19 +2723,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Bacterial microbiome mapping, bioartistic experiment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
     "id": "wellcome-ujhaydyc",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2762,19 +2760,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Bacterial microbiome mapping, bioartistic experiment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
     "id": "wellcome-ve4uhpbm",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2798,19 +2797,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Bacterial microbiome mapping, bioartistic experiment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
     "id": "wellcome-vu4647ye",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2834,19 +2834,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Bacterial microbiome mapping, bioartistic experiment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
     "id": "wellcome-vxvxsydg",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2870,19 +2871,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Bacterial microbiome mapping, bioartistic experiment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
     "id": "wellcome-w4h4j9sz",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2906,19 +2908,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Bacterial microbiome mapping, bioartistic experiment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
     "id": "wellcome-xca5wn5d",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2942,19 +2945,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Bacterial microbiome mapping, bioartistic experiment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
     "id": "wellcome-yb3yydha",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2978,19 +2982,20 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Bacterial microbiome mapping, bioartistic experiment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
     "id": "wellcome-zvxrgwez",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -3014,13 +3019,14 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Bacterial microbiome mapping, bioartistic experiment」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Computing",
-      "CC-BY"
+      "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
@@ -3049,9 +3055,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q426035）的「默格合成器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -3089,9 +3093,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3268757）的「模拟合成器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3128,9 +3130,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q767833）的「複音穆格」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3143,8 +3143,8 @@
   },
   {
     "id": "wd-q2696074",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -3167,13 +3167,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2696074）的「樂蘭Juno-60」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "juno"
       ]
@@ -3205,9 +3203,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1970809）的「电子合成器：ANS synthesizer」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3244,9 +3240,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q646683）的「音序器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3282,9 +3276,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7108425）的「电音蝌蚪」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3320,9 +3312,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1298934）的「合成器流行」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3359,9 +3349,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2355465）的「弦樂合成器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3398,9 +3386,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q666449）的「维基数据计算档案：Korg Triton」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3436,9 +3422,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3571431）的「维基数据计算档案：Yamaha SY77」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3474,9 +3458,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1047660）的「电子合成器：synthesizer by Casio」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3513,9 +3495,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q391640）的「模组合成器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3552,9 +3532,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q122810812）的「电子合成器：Graphics Synthesizer」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3591,9 +3569,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q23439047）的「维基数据计算档案：Yamaha EX5」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3629,9 +3605,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q550596）的「Vocaloid」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3667,9 +3641,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q954204）的「维基数据计算档案：Korg M1」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3705,9 +3677,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q956076）的「维基数据计算档案：Oberheim OB-Xa」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3743,9 +3713,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4557196）的「维基数据计算档案：Korg MS2000」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3781,9 +3749,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q21086274）的「留声机：The Gramophone Allstars」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3819,9 +3785,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q107599840）的「留声机：Urueña Gramophone Museum」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3833,8 +3797,8 @@
   },
   {
     "id": "wd-q12829820",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -3857,15 +3821,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q12829820）的「维基数据计算档案：pathéphone」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "synthesizer"
+        "phone"
       ]
     }
   },
@@ -3895,9 +3857,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q141292150）的「留声机：Horn gramophone」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3933,9 +3893,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1309739）的「维基数据计算档案：soundbox」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3971,9 +3929,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16678424）的「留声机：Museum of gramophones and phonographs (St. Petersburg)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4009,9 +3965,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5114239）的「维基数据计算档案：Chronomégaphone」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4047,9 +4001,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q64538202）的「留声机：Gramophone」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4085,9 +4037,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4673255）的「醋酸盤」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4123,9 +4073,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116434）的「留聲機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4161,9 +4109,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7322429）的「肋骨唱片」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4199,9 +4145,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16629185）的「黑膠唱片」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4237,9 +4181,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5652084）的「维基数据计算档案：33⅓ rpm record」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4275,9 +4217,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q134510764）的「维基数据计算档案：H. Weiß & Co.」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4313,9 +4253,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q869）的「泰國」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4351,9 +4289,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5678087）的「维基数据计算档案：16 RPM」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4389,9 +4325,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q78163004）的「维基数据计算档案：Tesla 512005 ZZ III」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4427,9 +4361,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4193488）的「古代金属工艺：Golden Gramophone Award」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4441,8 +4373,8 @@
   },
   {
     "id": "wd-q3050863",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1910,
@@ -4465,15 +4397,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3050863）的「维基数据计算档案：Elgéphone」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "synthesizer"
+        "phone"
       ]
     }
   },
@@ -4503,9 +4433,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10923110）的「唱针」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4517,8 +4445,8 @@
   },
   {
     "id": "wd-q61912520",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1897,
@@ -4541,15 +4469,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q61912520）的「留声机：The Gramophone & Typewriter Ltd.」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "synthesizer"
+        "typewriter"
       ]
     }
   },
@@ -4579,9 +4505,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q6787880）的「维基数据计算档案：matrix number」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4617,9 +4541,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q41254）的「格莱美奖」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4655,9 +4577,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7112808）的「電唱機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4693,9 +4613,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2642176）的「貝利納留聲機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4731,9 +4649,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q15498106）的「维基数据计算档案：Porpax reticulata」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4769,9 +4685,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116690488）的「维基数据计算档案：Klingsor」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4807,9 +4721,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105635608）的「留声机：Dog looking at and listening to a phonograph」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4845,9 +4757,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4531085）的「留声机：phonograph chassis」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4883,9 +4793,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q122441817）的「维基数据计算档案：linear-tracking turntable」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4921,9 +4829,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2860627）的「维基数据计算档案：Archéophone」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",

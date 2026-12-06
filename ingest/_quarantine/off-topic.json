@@ -1,0 +1,2027 @@
+[
+  {
+    "id": "wellcome-ezzdxh9q",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
+    "museumId": "wellcome-collection",
+    "provenanceType": "authoritative",
+    "year": 1985,
+    "yearLabel": "1985",
+    "title": {
+      "zh": "威康医学档案：Fargesia rufa T.P.Yi Poaceae. Farges bamboo. Distribution: China. Named, in 1985, after Paul Guillaume Farges (1844-1912), a French missionary and plant collector, who went in 1867 with the Missions Étrangères to north-east Szechuan. He botanised extensively and amassed 4,000 herbarium specimens which he sent back o France. He discovered and sent back seeds of the handkerchief tree, Davidia involucrata, one of which germinated after 18 months. Eighty plants have been named after him. (Cox, 1945",
+      "en": "Fargesia rufa T.P.Yi Poaceae. Farges bamboo. Distribution: China. Named, in 1985, after Paul Guillaume Farges (1844-1912), a French missionary and plant collector, who went in 1867 with the Missions Étrangères to north-east Szechuan. He botanised extensively and amassed 4,000 herbarium specimens which he sent back o France. He discovered and sent back seeds of the handkerchief tree, Davidia involucrata, one of which germinated after 18 months. Eighty plants have been named after him. (Cox, 1945"
+    },
+    "subtitle": {
+      "zh": "威康收藏馆（Wellcome Collection）开放医学影像档案",
+      "en": "Wellcome Collection Open Medical Archive"
+    },
+    "institutionName": "Wellcome Collection",
+    "accessionNumber": "ezzdxh9q",
+    "mediaLayer": "native-image",
+    "image": "https://iiif.wellcomecollection.org/image/B0009017/full/800,/0/default.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://wellcomecollection.org/works/aamaddjr",
+    "license": "Attribution 4.0 International (CC BY 4.0)",
+    "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Fargesia rufa T.P.Yi Poaceae. Farges bamboo. Distribution: China. Named, in 1985, after Paul Guillaume Farges (1844-1912), a French missionary and plant collector, who went in 1867 with the Missions Étrangères to north-east Szechuan. He botanised extensively and amassed 4,000 herbarium specimens which he sent back o France. He discovered and sent back seeds of the handkerchief tree, Davidia involucrata, one of which germinated after 18 months. Eighty plants have been named after him. (Cox, 1945」，以 CC-BY 协议开放研究。",
+    "tags": [
+      "Wellcome",
+      "Medical",
+      "CC-BY"
+    ],
+    "_routing": {
+      "confidence": "high",
+      "score": 3,
+      "matched": [
+        "herbarium",
+        "specimen",
+        "seed"
+      ]
+    },
+    "_quarantineReason": "off-topic match: handkerchief",
+    "_originalFile": "botany-natural-history.json"
+  },
+  {
+    "id": "wellcome-b3ygeak6",
+    "branch": "aerospace",
+    "zone": "early-aviation",
+    "museumId": "wellcome-collection",
+    "provenanceType": "authoritative",
+    "year": 1890,
+    "yearLabel": "1890",
+    "title": {
+      "zh": "Charlotte Corday hiding ",
+      "en": "Charlotte Corday hiding behind a curtain, Marat dead in his bath. Photogravure after Jules Aviat, ca. 1890."
+    },
+    "subtitle": {
+      "zh": "威康收藏馆（Wellcome Collection）开放医学影像档案",
+      "en": "Wellcome Collection Open Medical Archive"
+    },
+    "institutionName": "Wellcome Collection",
+    "accessionNumber": "b3ygeak6",
+    "mediaLayer": "native-image",
+    "image": "https://iiif.wellcomecollection.org/image/L0002579/full/800,/0/default.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://wellcomecollection.org/works/cy7nfw5x",
+    "license": "Attribution 4.0 International (CC BY 4.0)",
+    "summaryZh": "Wellcome Collection收藏的航空藏品「Charlotte Corday hiding behind a ",
+    "tags": [
+      "早期航空",
+      "航空史",
+      "科学博物馆"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "curta"
+      ]
+    },
+    "_quarantineReason": "off-topic match: curtain",
+    "_originalFile": "early-aviation-wave3.json"
+  },
+  {
+    "id": "wellcome-g4hgbvwv",
+    "branch": "instruments",
+    "zone": "electromagnetism-nuclear",
+    "museumId": "wellcome-collection",
+    "provenanceType": "authoritative",
+    "year": 1757,
+    "yearLabel": "1757",
+    "title": {
+      "zh": "威康科学仪器档案：Eve combined with a mermaid; a griffon combined with an eagle holding an infant between its claws; a purse combined with a heart; a skeleton holding an hourglass and an arrow. Engraving, ca. 1757.",
+      "en": "Eve combined with a mermaid; a griffon combined with an eagle holding an infant between its claws; a purse combined with a heart; a skeleton holding an hourglass and an arrow. Engraving, ca. 1757."
+    },
+    "subtitle": {
+      "zh": "威康收藏馆（Wellcome Collection）开放精密科学仪器影像档案",
+      "en": "Wellcome Collection Open Science Archive"
+    },
+    "institutionName": "Wellcome Collection",
+    "accessionNumber": "g4hgbvwv",
+    "mediaLayer": "native-image",
+    "image": "https://iiif.wellcomecollection.org/image/V0049769/full/800,/0/default.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://wellcomecollection.org/works/t9c35jc2",
+    "license": "Public Domain Mark",
+    "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Eve combined with a mermaid; a griffon combined with an eagle holding an infant between its claws; a purse combined with a heart; a skeleton holding an hourglass and an arrow. Engraving, ca. 1757.」，以 PDM 协议开放研究。",
+    "tags": [
+      "Wellcome",
+      "Instruments",
+      "PDM"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ai"
+      ]
+    },
+    "_quarantineReason": "off-topic match: purse",
+    "_originalFile": "electromagnetism-nuclear-wave7.json"
+  },
+  {
+    "id": "met-64898",
+    "branch": "instruments",
+    "zone": "horology-navigation",
+    "museumId": "met-museum",
+    "provenanceType": "authoritative",
+    "year": 690,
+    "yearLabel": "ca. 700",
+    "title": {
+      "zh": "大都会材质工艺：Pillow",
+      "en": "Pillow"
+    },
+    "subtitle": {
+      "zh": "纽约大都会艺术博物馆 CC0 开放馆藏",
+      "en": "Asian Art"
+    },
+    "institutionName": "The Metropolitan Museum of Art",
+    "accessionNumber": "2002.181",
+    "mediaLayer": "native-image",
+    "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP158762.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://www.metmuseum.org/art/collection/search/64898",
+    "license": "CC0",
+    "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pillow」（Earthenware with marbled veneer and brown glaze，ca. 700）。",
+    "tags": [
+      "The-Met",
+      "CC0",
+      "Metallurgy-Ceramics"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ceramic"
+      ]
+    },
+    "_quarantineReason": "off-topic match: Pillow",
+    "_originalFile": "horology-navigation.json"
+  },
+  {
+    "id": "smg-co8796558",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 2018,
+    "yearLabel": "2018",
+    "title": {
+      "zh": "Absolute Unit Twitter Me",
+      "en": "Absolute Unit Twitter Meme. An internet meme composed of a black and white photograph of a large ram"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2022-296",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/739/68/large_thumbnail_2022_0296.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8796558/absolute-unit-twitter-meme-an-internet-meme-composed-of-a-black-and-white-photograph-of-a-large-ram",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "「Absolute Unit Twitter Meme. An internet meme composed of a ",
+    "tags": [
+      "科技历史",
+      "互联网与人工智能",
+      "网络与AI"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    },
+    "_quarantineReason": "off-topic match: Twitter Meme",
+    "_originalFile": "internet-protocols-ai-wave4.json"
+  },
+  {
+    "id": "smg-co8864654",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 2006,
+    "yearLabel": "2006",
+    "title": {
+      "zh": "GNER PowerPoint presenta",
+      "en": "GNER PowerPoint presentation 'Wireless internet available from your seat'"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2017-7016/41",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8864654/gner-powerpoint-presentation-wireless-internet-available-from-your-seat",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "「GNER PowerPoint presentation 'Wireless internet available f",
+    "tags": [
+      "科技历史",
+      "互联网与人工智能",
+      "网络与AI"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ai"
+      ]
+    },
+    "_quarantineReason": "off-topic match: PowerPoint presentation",
+    "_originalFile": "internet-protocols-ai-wave4.json"
+  },
+  {
+    "id": "smg-co8566144",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 2016,
+    "yearLabel": "2016",
+    "title": {
+      "zh": "Fisher Price Smart Toy B",
+      "en": "Fisher Price Smart Toy Bear"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2019-212",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/720/757/large_thumbnail_2019_0212__0001_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8566144/fisher-price-smart-toy-bear",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "「Fisher Price Smart Toy Bear」（2016年）是互联网与人工智能领域的代表性实物藏品，记录了相",
+    "tags": [
+      "科技历史",
+      "互联网与人工智能",
+      "博物馆藏品"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    },
+    "_quarantineReason": "off-topic match: Smart Toy Bear",
+    "_originalFile": "internet-protocols-ai-wave4.json"
+  },
+  {
+    "id": "smg-co8537945",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1994,
+    "yearLabel": "1994",
+    "title": {
+      "zh": "Lapel Badge for First In",
+      "en": "Lapel Badge for First International World-Wide Web Conference at CERN"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2016-23",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/229/708/large_thumbnail_2016_0023__0002_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8537945/lapel-badge-for-first-international-world-wide-web-conference-at-cern",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "「Lapel Badge for First International World-Wide Web Conferen",
+    "tags": [
+      "科技历史",
+      "互联网与人工智能",
+      "博物馆藏品"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "cern"
+      ]
+    },
+    "_quarantineReason": "off-topic match: Lapel Badge",
+    "_originalFile": "internet-protocols-ai-wave4.json"
+  },
+  {
+    "id": "smg-co8192779",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 2009,
+    "yearLabel": "2009",
+    "title": {
+      "zh": "World Wide Web at 20 Tsh",
+      "en": "World Wide Web at 20 Tshirt"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2010-59",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/19/985/large_thumbnail_2010_0059__0002_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8192779/world-wide-web-at-20-tshirt",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "「World Wide Web at 20 Tshirt」（2009年）是互联网与人工智能领域的代表性实物藏品，记录了相",
+    "tags": [
+      "科技历史",
+      "互联网与人工智能",
+      "博物馆藏品"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    },
+    "_quarantineReason": "off-topic match: Tshirt",
+    "_originalFile": "internet-protocols-ai-wave4.json"
+  },
+  {
+    "id": "smg-co537281",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 2000,
+    "yearLabel": "2000",
+    "title": {
+      "zh": "Celebrate the Century",
+      "en": "Celebrate the Century"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2000-1540",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/648/340/large_thumbnail_smg00001907__0001_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co537281/celebrate-the-century",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "「Celebrate the Century」（2000年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演进历",
+    "tags": [
+      "科技历史",
+      "互联网与人工智能",
+      "博物馆藏品"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    },
+    "_quarantineReason": "off-topic match: Celebrate the Century",
+    "_originalFile": "internet-protocols-ai-wave4.json"
+  },
+  {
+    "id": "smg-co8624964",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1938,
+    "yearLabel": "07 May 1938",
+    "title": {
+      "zh": "Cleaners in Versailles H",
+      "en": "Cleaners in Versailles Hall of Mirrors"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1983-5236/30725",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/305/106/large_thumbnail_1983_5236_30725__0001_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8624964/cleaners-in-versailles-hall-of-mirrors",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "「Cleaners in Versailles Hall of Mirrors」（1938年）是互联网与人工智能领域的代",
+    "tags": [
+      "科技历史",
+      "互联网与人工智能",
+      "博物馆藏品"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ai"
+      ]
+    },
+    "_quarantineReason": "off-topic match: Hall of Mirrors",
+    "_originalFile": "internet-protocols-ai-wave4.json"
+  },
+  {
+    "id": "smg-co8656717",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1933,
+    "yearLabel": "10 January 1933",
+    "title": {
+      "zh": "Variety Theatre, Leicest",
+      "en": "Variety Theatre, Leicester Square"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1983-5236/31214",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/368/786/large_thumbnail_1983_5236_31214__0003_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8656717/variety-theatre-leicester-square",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "「Variety Theatre, Leicester Square」（1933年）是互联网与人工智能领域的代表性实物藏",
+    "tags": [
+      "科技历史",
+      "互联网与人工智能",
+      "博物馆藏品"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    },
+    "_quarantineReason": "off-topic match: Variety Theatre",
+    "_originalFile": "internet-protocols-ai-wave4.json"
+  },
+  {
+    "id": "smg-co8617153",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1938,
+    "yearLabel": "1938",
+    "title": {
+      "zh": "Photograph of Hollywood ",
+      "en": "Photograph of Hollywood film stars at Santa Monica polo game"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1983-5236/19837",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/295/181/large_thumbnail_1983_5236_19837__0001_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8617153/photograph-of-hollywood-film-stars-at-santa-monica-polo-game",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "「Photograph of Hollywood film stars at Santa Monica polo gam",
+    "tags": [
+      "科技历史",
+      "互联网与人工智能",
+      "博物馆藏品"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    },
+    "_quarantineReason": "off-topic match: polo game",
+    "_originalFile": "internet-protocols-ai-wave4.json"
+  },
+  {
+    "id": "smg-co8667216",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1880,
+    "yearLabel": "1880",
+    "title": {
+      "zh": "Cotton comber web (Nasmi",
+      "en": "Cotton comber web (Nasmith Comber)"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1958-195/8",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/438/565/large_thumbnail_smg00002214.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8667216/cotton-comber-web-nasmith-comber",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "「Cotton comber web (Nasmith Comber)」（1880年）是互联网与人工智能领域的代表性实物",
+    "tags": [
+      "科技历史",
+      "互联网与人工智能",
+      "博物馆藏品"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    },
+    "_quarantineReason": "off-topic match: Cotton comber web",
+    "_originalFile": "internet-protocols-ai-wave4.json"
+  },
+  {
+    "id": "smg-co86548",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 500,
+    "yearLabel": "500-400",
+    "title": {
+      "zh": "Wide shallow dish",
+      "en": "Wide shallow dish"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "A243441",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/391/868/large_thumbnail_smg00187685.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co86548/wide-shallow-dish",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "「Wide shallow dish」（500年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演进历程。",
+    "tags": [
+      "科技历史",
+      "互联网与人工智能",
+      "博物馆藏品"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    },
+    "_quarantineReason": "off-topic match: Wide shallow dish",
+    "_originalFile": "internet-protocols-ai-wave4.json"
+  },
+  {
+    "id": "smg-co8639710",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1937,
+    "yearLabel": "01 March 1937",
+    "title": {
+      "zh": "Clark Gable with Carole ",
+      "en": "Clark Gable with Carole Lombard at tennis match"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1983-5236/31017",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8639710/clark-gable-with-carole-lombard-at-tennis-match",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "「Clark Gable with Carole Lombard at tennis match」（1937年）是互联网",
+    "tags": [
+      "科技历史",
+      "互联网与人工智能",
+      "博物馆藏品"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    },
+    "_quarantineReason": "off-topic match: tennis match",
+    "_originalFile": "internet-protocols-ai-wave4.json"
+  },
+  {
+    "id": "smg-co433259",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1880,
+    "yearLabel": "1880",
+    "title": {
+      "zh": "Saddler's wide edging ir",
+      "en": "Saddler's wide edging iron."
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1952-354/37",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/306/98/large_thumbnail_smg00066663.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co433259/saddlers-wide-edging-iron",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "「Saddler's wide edging iron.」（1880年）是互联网与人工智能领域的代表性实物藏品，记录了相",
+    "tags": [
+      "科技历史",
+      "互联网与人工智能",
+      "博物馆藏品"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    },
+    "_quarantineReason": "off-topic match: edging iron",
+    "_originalFile": "internet-protocols-ai-wave4.json"
+  },
+  {
+    "id": "smg-co108384",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1701,
+    "yearLabel": "1701-1900",
+    "title": {
+      "zh": "Large wide-toothed comb",
+      "en": "Large wide-toothed comb"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "A38885",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/446/837/large_thumbnail_smg00170462.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co108384/large-wide-toothed-comb",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "「Large wide-toothed comb」（1701年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演",
+    "tags": [
+      "科技历史",
+      "互联网与人工智能",
+      "博物馆藏品"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    },
+    "_quarantineReason": "off-topic match: wide-toothed comb",
+    "_originalFile": "internet-protocols-ai-wave4.json"
+  },
+  {
+    "id": "smg-co87491",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1880,
+    "yearLabel": "199-500",
+    "title": {
+      "zh": "Needle, wide at eye",
+      "en": "Needle, wide at eye"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "A129101",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/354/250/large_thumbnail_smg00241711.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co87491/needle-wide-at-eye",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "「Needle, wide at eye」（1880年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演进历程。",
+    "tags": [
+      "科技历史",
+      "互联网与人工智能",
+      "博物馆藏品"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    },
+    "_quarantineReason": "off-topic match: Needle, wide at eye",
+    "_originalFile": "internet-protocols-ai-wave4.json"
+  },
+  {
+    "id": "smg-co8639709",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1938,
+    "yearLabel": "08 March 1938",
+    "title": {
+      "zh": "Clark Gable with Carole ",
+      "en": "Clark Gable with Carole Lombard at Arcadia Turf Club"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1983-5236/31016",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8639709/clark-gable-with-carole-lombard-at-arcadia-turf-club",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "「Clark Gable with Carole Lombard at Arcadia Turf Club」（1938年",
+    "tags": [
+      "科技历史",
+      "互联网与人工智能",
+      "博物馆藏品"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    },
+    "_quarantineReason": "off-topic match: Turf Club",
+    "_originalFile": "internet-protocols-ai-wave4.json"
+  },
+  {
+    "id": "smg-co8094211",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1900,
+    "yearLabel": "1900",
+    "title": {
+      "zh": "英国科学博物馆计算档案：'Telling Lives' Digital Storytelling Archive",
+      "en": "'Telling Lives' Digital Storytelling Archive"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2007-5012",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8094211/telling-lives-digital-storytelling-archive",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「'Telling Lives' Digital Storytelling Archive」（1900），呈现近代科学与计算与信息技术领域的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    },
+    "_quarantineReason": "off-topic match: Telling Lives",
+    "_originalFile": "internet-protocols-ai-wave7.json"
+  },
+  {
+    "id": "smg-co8927985",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 2022,
+    "yearLabel": "2022",
+    "title": {
+      "zh": "英国科学博物馆计算档案：LGBTQ+ Network Rail keyring",
+      "en": "LGBTQ+ Network Rail keyring"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "2025-1036",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/763/44/large_thumbnail_2025_1036.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8927985/lgbtq-network-rail-keyring",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「LGBTQ+ Network Rail keyring」（2022），呈现近代科学与计算与信息技术领域的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ai"
+      ]
+    },
+    "_quarantineReason": "off-topic match: keyring",
+    "_originalFile": "internet-protocols-ai-wave7.json"
+  },
+  {
+    "id": "smg-co154652",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1830,
+    "yearLabel": "1830-1870",
+    "title": {
+      "zh": "古代金属工艺：Miser purse made of network of cut steel beads",
+      "en": "Miser purse made of network of cut steel beads"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "A466",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/216/218/large_thumbnail_a466__0001_.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co154652/miser-purse-made-of-network-of-cut-steel-beads",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Miser purse made of network of cut steel beads」（1830-1870），呈现近代科学与计算与信息技术领域的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    },
+    "_quarantineReason": "off-topic match: Miser purse",
+    "_originalFile": "internet-protocols-ai-wave7.json"
+  },
+  {
+    "id": "cma-1939-371",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
+    "museumId": "cleveland-art",
+    "provenanceType": "authoritative",
+    "year": 1900,
+    "yearLabel": "early 1900s",
+    "title": {
+      "zh": "克利夫兰材质工艺：Napkin Ring with Cherry and Sparrow",
+      "en": "Napkin Ring with Cherry and Sparrow"
+    },
+    "subtitle": {
+      "zh": "克利夫兰艺术博物馆 CC0 开放冶金与陶瓷馆藏",
+      "en": "Japanese Art"
+    },
+    "institutionName": "Cleveland Museum of Art",
+    "accessionNumber": "1939.371",
+    "mediaLayer": "native-image",
+    "image": "https://openaccess-cdn.clevelandart.org/1939.371/1939.371_web.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://clevelandart.org/art/1939.371",
+    "license": "CC0",
+    "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Napkin Ring with Cherry and Sparrow」（early 1900s），展现古代冶金、合金铸造或陶瓷烧制工艺。",
+    "tags": [
+      "Cleveland",
+      "CC0",
+      "Metallurgy-Ceramics"
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "ceramic",
+        "冶金"
+      ]
+    },
+    "_quarantineReason": "off-topic match: Napkin",
+    "_originalFile": "materials-metallurgy-wave7.json"
+  },
+  {
+    "id": "cma-1939-367",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
+    "museumId": "cleveland-art",
+    "provenanceType": "authoritative",
+    "year": 1900,
+    "yearLabel": "early 1900s",
+    "title": {
+      "zh": "克利夫兰材质工艺：Napkin Ring with Butterflies",
+      "en": "Napkin Ring with Butterflies"
+    },
+    "subtitle": {
+      "zh": "克利夫兰艺术博物馆 CC0 开放冶金与陶瓷馆藏",
+      "en": "Japanese Art"
+    },
+    "institutionName": "Cleveland Museum of Art",
+    "accessionNumber": "1939.367",
+    "mediaLayer": "native-image",
+    "image": "https://openaccess-cdn.clevelandart.org/1939.367/1939.367_web.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://clevelandart.org/art/1939.367",
+    "license": "CC0",
+    "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Napkin Ring with Butterflies」（early 1900s），展现古代冶金、合金铸造或陶瓷烧制工艺。",
+    "tags": [
+      "Cleveland",
+      "CC0",
+      "Metallurgy-Ceramics"
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "ceramic",
+        "冶金"
+      ]
+    },
+    "_quarantineReason": "off-topic match: Napkin",
+    "_originalFile": "materials-metallurgy-wave7.json"
+  },
+  {
+    "id": "cma-1939-370",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
+    "museumId": "cleveland-art",
+    "provenanceType": "authoritative",
+    "year": 1900,
+    "yearLabel": "early 1900s",
+    "title": {
+      "zh": "克利夫兰材质工艺：Napkin Ring with Cherry and Birds",
+      "en": "Napkin Ring with Cherry and Birds"
+    },
+    "subtitle": {
+      "zh": "克利夫兰艺术博物馆 CC0 开放冶金与陶瓷馆藏",
+      "en": "Japanese Art"
+    },
+    "institutionName": "Cleveland Museum of Art",
+    "accessionNumber": "1939.370",
+    "mediaLayer": "native-image",
+    "image": "https://openaccess-cdn.clevelandart.org/1939.370/1939.370_web.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://clevelandart.org/art/1939.370",
+    "license": "CC0",
+    "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Napkin Ring with Cherry and Birds」（early 1900s），展现古代冶金、合金铸造或陶瓷烧制工艺。",
+    "tags": [
+      "Cleveland",
+      "CC0",
+      "Metallurgy-Ceramics"
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "ceramic",
+        "冶金"
+      ]
+    },
+    "_quarantineReason": "off-topic match: Napkin",
+    "_originalFile": "materials-metallurgy-wave7.json"
+  },
+  {
+    "id": "cma-1939-372",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
+    "museumId": "cleveland-art",
+    "provenanceType": "authoritative",
+    "year": 1900,
+    "yearLabel": "early 1900s",
+    "title": {
+      "zh": "克利夫兰材质工艺：Napkin Ring with Flowers",
+      "en": "Napkin Ring with Flowers"
+    },
+    "subtitle": {
+      "zh": "克利夫兰艺术博物馆 CC0 开放冶金与陶瓷馆藏",
+      "en": "Japanese Art"
+    },
+    "institutionName": "Cleveland Museum of Art",
+    "accessionNumber": "1939.372",
+    "mediaLayer": "native-image",
+    "image": "https://openaccess-cdn.clevelandart.org/1939.372/1939.372_web.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://clevelandart.org/art/1939.372",
+    "license": "CC0",
+    "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Napkin Ring with Flowers」（early 1900s），展现古代冶金、合金铸造或陶瓷烧制工艺。",
+    "tags": [
+      "Cleveland",
+      "CC0",
+      "Metallurgy-Ceramics"
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "ceramic",
+        "冶金"
+      ]
+    },
+    "_quarantineReason": "off-topic match: Napkin",
+    "_originalFile": "materials-metallurgy-wave7.json"
+  },
+  {
+    "id": "cma-1939-368",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
+    "museumId": "cleveland-art",
+    "provenanceType": "authoritative",
+    "year": 1900,
+    "yearLabel": "early 1900s",
+    "title": {
+      "zh": "克利夫兰材质工艺：Napkin Rings with Bird and Flower",
+      "en": "Napkin Rings with Bird and Flower"
+    },
+    "subtitle": {
+      "zh": "克利夫兰艺术博物馆 CC0 开放冶金与陶瓷馆藏",
+      "en": "Japanese Art"
+    },
+    "institutionName": "Cleveland Museum of Art",
+    "accessionNumber": "1939.368",
+    "mediaLayer": "native-image",
+    "image": "https://openaccess-cdn.clevelandart.org/1939.368/1939.368_web.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://clevelandart.org/art/1939.368",
+    "license": "CC0",
+    "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Napkin Rings with Bird and Flower」（early 1900s），展现古代冶金、合金铸造或陶瓷烧制工艺。",
+    "tags": [
+      "Cleveland",
+      "CC0",
+      "Metallurgy-Ceramics"
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "ceramic",
+        "冶金"
+      ]
+    },
+    "_quarantineReason": "off-topic match: Napkin",
+    "_originalFile": "materials-metallurgy-wave7.json"
+  },
+  {
+    "id": "cma-1939-368-1",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
+    "museumId": "cleveland-art",
+    "provenanceType": "authoritative",
+    "year": 1900,
+    "yearLabel": "early 1900s",
+    "title": {
+      "zh": "克利夫兰材质工艺：Napkin Ring",
+      "en": "Napkin Ring"
+    },
+    "subtitle": {
+      "zh": "克利夫兰艺术博物馆 CC0 开放冶金与陶瓷馆藏",
+      "en": "Japanese Art"
+    },
+    "institutionName": "Cleveland Museum of Art",
+    "accessionNumber": "1939.368.1",
+    "mediaLayer": "native-image",
+    "image": "https://openaccess-cdn.clevelandart.org/1939.368.1/1939.368.1_web.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://clevelandart.org/art/1939.368.1",
+    "license": "CC0",
+    "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Napkin Ring」（early 1900s），展现古代冶金、合金铸造或陶瓷烧制工艺。",
+    "tags": [
+      "Cleveland",
+      "CC0",
+      "Metallurgy-Ceramics"
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "ceramic",
+        "冶金"
+      ]
+    },
+    "_quarantineReason": "off-topic match: Napkin",
+    "_originalFile": "materials-metallurgy-wave7.json"
+  },
+  {
+    "id": "cma-1983-55",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
+    "museumId": "cleveland-art",
+    "provenanceType": "authoritative",
+    "year": 1786,
+    "yearLabel": "1786",
+    "title": {
+      "zh": "克利夫兰材质工艺：Footed Dish (soucoupe à pied)",
+      "en": "Footed Dish (soucoupe à pied)"
+    },
+    "subtitle": {
+      "zh": "克利夫兰艺术博物馆 CC0 开放冶金与陶瓷馆藏",
+      "en": "Decorative Art and Design"
+    },
+    "institutionName": "Cleveland Museum of Art",
+    "accessionNumber": "1983.55",
+    "mediaLayer": "native-image",
+    "image": "https://openaccess-cdn.clevelandart.org/1983.55/1983.55_web.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://clevelandart.org/art/1983.55",
+    "license": "CC0",
+    "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Footed Dish (soucoupe à pied)」（1786），展现古代冶金、合金铸造或陶瓷烧制工艺。",
+    "tags": [
+      "Cleveland",
+      "CC0",
+      "Metallurgy-Ceramics"
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "ceramic",
+        "冶金"
+      ]
+    },
+    "_quarantineReason": "off-topic match: Footed Dish",
+    "_originalFile": "met-cleveland-materials.json"
+  },
+  {
+    "id": "cma-2003-88",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
+    "museumId": "cleveland-art",
+    "provenanceType": "authoritative",
+    "year": 1000,
+    "yearLabel": "1000s–1100s",
+    "title": {
+      "zh": "克利夫兰材质工艺：Cloud-Collar Pillow with Waves",
+      "en": "Cloud-Collar Pillow with Waves"
+    },
+    "subtitle": {
+      "zh": "克利夫兰艺术博物馆 CC0 开放冶金与陶瓷馆藏",
+      "en": "Chinese Art"
+    },
+    "institutionName": "Cleveland Museum of Art",
+    "accessionNumber": "2003.88",
+    "mediaLayer": "native-image",
+    "image": "https://openaccess-cdn.clevelandart.org/2003.88/2003.88_web.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://clevelandart.org/art/2003.88",
+    "license": "CC0",
+    "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Cloud-Collar Pillow with Waves」（1000s–1100s），展现古代冶金、合金铸造或陶瓷烧制工艺。",
+    "tags": [
+      "Cleveland",
+      "CC0",
+      "Metallurgy-Ceramics"
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "ceramic",
+        "冶金"
+      ]
+    },
+    "_quarantineReason": "off-topic match: Pillow",
+    "_originalFile": "met-cleveland-materials.json"
+  },
+  {
+    "id": "cma-1915-663",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
+    "museumId": "cleveland-art",
+    "provenanceType": "authoritative",
+    "year": 1580,
+    "yearLabel": "c. 1590",
+    "title": {
+      "zh": "克利夫兰材质工艺：Gilded Dish with Flowers and Leaves",
+      "en": "Gilded Dish with Flowers and Leaves"
+    },
+    "subtitle": {
+      "zh": "克利夫兰艺术博物馆 CC0 开放冶金与陶瓷馆藏",
+      "en": "Islamic Art"
+    },
+    "institutionName": "Cleveland Museum of Art",
+    "accessionNumber": "1915.663",
+    "mediaLayer": "native-image",
+    "image": "https://openaccess-cdn.clevelandart.org/1915.663/1915.663_web.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://clevelandart.org/art/1915.663",
+    "license": "CC0",
+    "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Gilded Dish with Flowers and Leaves」（c. 1590），展现古代冶金、合金铸造或陶瓷烧制工艺。",
+    "tags": [
+      "Cleveland",
+      "CC0",
+      "Metallurgy-Ceramics"
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "ceramic",
+        "冶金"
+      ]
+    },
+    "_quarantineReason": "off-topic match: Dish with Flowers",
+    "_originalFile": "met-cleveland-materials.json"
+  },
+  {
+    "id": "met-70760",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
+    "museumId": "met-museum",
+    "provenanceType": "authoritative",
+    "year": 1700,
+    "yearLabel": "18th century",
+    "title": {
+      "zh": "大都会材质工艺：Quilt Cover",
+      "en": "Quilt Cover"
+    },
+    "subtitle": {
+      "zh": "纽约大都会艺术博物馆 CC0 开放馆藏",
+      "en": "Asian Art"
+    },
+    "institutionName": "The Metropolitan Museum of Art",
+    "accessionNumber": "1983.99",
+    "mediaLayer": "native-image",
+    "image": "https://images.metmuseum.org/CRDImages/as/web-large/258734.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://www.metmuseum.org/art/collection/search/70760",
+    "license": "CC0",
+    "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Quilt Cover」（Cotton，18th century）。",
+    "tags": [
+      "The-Met",
+      "CC0",
+      "Metallurgy-Ceramics"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ceramic"
+      ]
+    },
+    "_quarantineReason": "off-topic match: Quilt",
+    "_originalFile": "met-cleveland-materials.json"
+  },
+  {
+    "id": "cma-2014-20",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
+    "museumId": "cleveland-art",
+    "provenanceType": "authoritative",
+    "year": 1800,
+    "yearLabel": "1800s",
+    "title": {
+      "zh": "克利夫兰印刷与纺织机械：Chintz door curtain",
+      "en": "Chintz door curtain"
+    },
+    "subtitle": {
+      "zh": "克利夫兰艺术博物馆 CC0 开放印刷与机械馆藏",
+      "en": "Textiles"
+    },
+    "institutionName": "Cleveland Museum of Art",
+    "accessionNumber": "2014.20",
+    "mediaLayer": "native-image",
+    "image": "https://openaccess-cdn.clevelandart.org/2014.20/2014.20_web.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://clevelandart.org/art/2014.20",
+    "license": "CC0",
+    "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Chintz door curtain」（1800s），展现活字印刷、雕版印染、织机或机械动力工艺。",
+    "tags": [
+      "Cleveland",
+      "CC0",
+      "Print-Mechanics-Power",
+      "Wave2-Ingest"
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "印刷",
+        "织机"
+      ]
+    },
+    "_quarantineReason": "off-topic match: curtain",
+    "_originalFile": "met-cleveland-wave2.json"
+  },
+  {
+    "id": "smg-co8413483",
+    "branch": "computing",
+    "zone": "personal-computing-retro",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1970,
+    "yearLabel": "1970-1972",
+    "title": {
+      "zh": "英国科学博物馆计算器物：BBC Radio Manchester Keyring",
+      "en": "BBC Radio Manchester Keyring"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "Y2005.86.17",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/477/2/large_thumbnail_smg00246171.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8413483/bbc-radio-manchester-keyring",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「BBC Radio Manchester Keyring」（1970-1972），呈现近代科学与计算/医学仪器的关键演进。",
+    "tags": [
+      "SMG-UK",
+      "Computing"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "radio"
+      ]
+    },
+    "_quarantineReason": "off-topic match: Keyring",
+    "_originalFile": "personal-computing-retro-wave2.json"
+  },
+  {
+    "id": "cma-2003-294",
+    "branch": "industrial",
+    "zone": "photography-cinema",
+    "museumId": "cleveland-art",
+    "provenanceType": "authoritative",
+    "year": 1850,
+    "yearLabel": "c. 1855",
+    "title": {
+      "zh": "克利夫兰工业动力档案：Post-Mortem on Pillow",
+      "en": "Post-Mortem on Pillow"
+    },
+    "subtitle": {
+      "zh": "克利夫兰艺术博物馆 CC0 开放工业动力与机械馆藏",
+      "en": "Photography"
+    },
+    "institutionName": "Cleveland Museum of Art",
+    "accessionNumber": "2003.294",
+    "mediaLayer": "native-image",
+    "image": "https://openaccess-cdn.clevelandart.org/2003.294/2003.294_web.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://clevelandart.org/art/2003.294",
+    "license": "CC0",
+    "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Post-Mortem on Pillow」（c. 1855），呈现工业动力与机械相关的历史器物与工艺演进。",
+    "tags": [
+      "Cleveland",
+      "CC0",
+      "Industrial"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    },
+    "_quarantineReason": "off-topic match: Pillow",
+    "_originalFile": "photography-cinema-wave7.json"
+  },
+  {
+    "id": "met-65651",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
+    "museumId": "met-museum",
+    "provenanceType": "authoritative",
+    "year": 1723,
+    "yearLabel": "1723",
+    "title": {
+      "zh": "大都会材质工艺：Panel for Elbow Pillow",
+      "en": "Panel for Elbow Pillow"
+    },
+    "subtitle": {
+      "zh": "纽约大都会艺术博物馆 CC0 开放馆藏",
+      "en": "Asian Art"
+    },
+    "institutionName": "The Metropolitan Museum of Art",
+    "accessionNumber": "62.97.28",
+    "mediaLayer": "native-image",
+    "image": "https://images.metmuseum.org/CRDImages/as/web-large/175099.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://www.metmuseum.org/art/collection/search/65651",
+    "license": "CC0",
+    "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Panel for Elbow Pillow」（Silk (kesi)，1723）。",
+    "tags": [
+      "The-Met",
+      "CC0",
+      "Metallurgy-Ceramics"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ceramic"
+      ]
+    },
+    "_quarantineReason": "off-topic match: Pillow",
+    "_originalFile": "print-mechanics-power-wave2.json"
+  },
+  {
+    "id": "smg-co210979",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1880,
+    "yearLabel": "1880",
+    "title": {
+      "zh": "Enamel Advertising Sign;",
+      "en": "Enamel Advertising Sign; \"Daily News World-Wide Circulation\""
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1991-7416",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co210979/enamel-advertising-sign-daily-news-world-wide-circulation",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "「Enamel Advertising Sign; \"Daily News World-Wide Circulation",
+    "tags": [
+      "互联网与人工智能"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ai"
+      ]
+    },
+    "_quarantineReason": "off-topic match: Enamel Advertising Sign",
+    "_originalFile": "internet-protocols-ai-wave4.json"
+  },
+  {
+    "id": "smg-co57229",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "smg-uk",
+    "provenanceType": "authoritative",
+    "year": 1880,
+    "yearLabel": "1880",
+    "title": {
+      "zh": "Spider-web forks in enve",
+      "en": "Spider-web forks in envelope"
+    },
+    "subtitle": {
+      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
+      "en": "Science Museum Group UK Open Collection"
+    },
+    "institutionName": "Science Museum Group UK",
+    "accessionNumber": "1987-528/42",
+    "mediaLayer": "native-image",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/460/860/large_thumbnail_smg00173811.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co57229/spider-web-forks-in-envelope",
+    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
+    "summaryZh": "「Spider-web forks in envelope」（1880年）是互联网与人工智能领域的代表性实物藏品，记录了",
+    "tags": [
+      "互联网与人工智能"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 0,
+      "matched": []
+    },
+    "_quarantineReason": "off-topic match: Spider-web forks",
+    "_originalFile": "internet-protocols-ai-wave4.json"
+  },
+  {
+    "id": "wd-q20875527",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "wikidata",
+    "provenanceType": "authoritative",
+    "year": 1400,
+    "yearLabel": "1400",
+    "title": {
+      "zh": "维基数据计算档案：Cal Quic",
+      "en": "Cal Quic"
+    },
+    "subtitle": {
+      "zh": "Wikidata 知识图谱结构化实体（Q20875527）",
+      "en": "Wikidata Structured Heritage Entity (Q20875527)"
+    },
+    "institutionName": "Wikidata",
+    "wikidataQid": "Q20875527",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CAL%20QUIC%20DE%20GRANYENA%20DE%20SEGARRA%20-%20IB-566.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q20875527",
+    "license": "CC0 (Wikidata)",
+    "summaryZh": "收录自 Wikidata 开放知识图谱（Q20875527）的「维基数据计算档案：Cal Quic」结构化科技遗产条目，已关联多语言实体与开放知识库。",
+    "tags": [
+      "Wikidata"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ai"
+      ]
+    },
+    "_quarantineReason": "off-topic match: quic without network/protocol context",
+    "_originalFile": "internet-protocols-ai-wave7.json"
+  },
+  {
+    "id": "wd-q3414437",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "wikidata",
+    "provenanceType": "authoritative",
+    "year": 1951,
+    "yearLabel": "1951",
+    "title": {
+      "zh": "维基数据计算档案：Quic-en-Groigne",
+      "en": "Quic-en-Groigne"
+    },
+    "subtitle": {
+      "zh": "Wikidata 知识图谱结构化实体（Q3414437）",
+      "en": "Wikidata Structured Heritage Entity (Q3414437)"
+    },
+    "institutionName": "Wikidata",
+    "wikidataQid": "Q3414437",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2%20St%20Malo.JPG",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q3414437",
+    "license": "CC0 (Wikidata)",
+    "summaryZh": "收录自 Wikidata 开放知识图谱（Q3414437）的「维基数据计算档案：Quic-en-Groigne」结构化科技遗产条目，已关联多语言实体与开放知识库。",
+    "tags": [
+      "Wikidata"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ai"
+      ]
+    },
+    "_quarantineReason": "off-topic match: quic without network/protocol context",
+    "_originalFile": "internet-protocols-ai-wave7.json"
+  },
+  {
+    "id": "wd-q77931761",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "wikidata",
+    "provenanceType": "authoritative",
+    "year": 1950,
+    "yearLabel": "1950",
+    "title": {
+      "zh": "维基数据计算档案：Portrait of Mrs McCarthy, Grandmother of J.H. McCarthy",
+      "en": "Portrait of Mrs McCarthy, Grandmother of J.H. McCarthy"
+    },
+    "subtitle": {
+      "zh": "Wikidata 知识图谱结构化实体（Q77931761）",
+      "en": "Wikidata Structured Heritage Entity (Q77931761)"
+    },
+    "institutionName": "Wikidata",
+    "wikidataQid": "Q77931761",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Mrs%20McCarthy%2C%20Grandmother%20of%20J.H.%20McCarthy%20P1989.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q77931761",
+    "license": "CC0 (Wikidata)",
+    "summaryZh": "收录自 Wikidata 开放知识图谱（Q77931761）的「维基数据计算档案：Portrait of Mrs McCarthy, Grandmother of J.H. McCarthy」结构化科技遗产条目，已关联多语言实体与开放知识库。",
+    "tags": [
+      "Wikidata"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ai"
+      ]
+    },
+    "_quarantineReason": "off-topic match: portrait of non-AI McCarthy",
+    "_originalFile": "internet-protocols-ai-wave7.json"
+  },
+  {
+    "id": "wd-q4380580",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "wikidata",
+    "provenanceType": "authoritative",
+    "year": 1950,
+    "yearLabel": "1950",
+    "title": {
+      "zh": "维基数据计算档案：Prolog",
+      "en": "Prolog"
+    },
+    "subtitle": {
+      "zh": "Wikidata 知识图谱结构化实体（Q4380580）",
+      "en": "Wikidata Structured Heritage Entity (Q4380580)"
+    },
+    "institutionName": "Wikidata",
+    "wikidataQid": "Q4380580",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lobkovskiy%20Prolog%20%281262%20or%201292%2C%20GIM%29%20by%20shakko.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q4380580",
+    "license": "CC0 (Wikidata)",
+    "summaryZh": "收录自 Wikidata 开放知识图谱（Q4380580）的「维基数据计算档案：Prolog」结构化科技遗产条目，已关联多语言实体与开放知识库。",
+    "tags": [
+      "Wikidata"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ai"
+      ]
+    },
+    "_quarantineReason": "off-topic match: prolog without programming/logic context",
+    "_originalFile": "internet-protocols-ai-wave7.json"
+  },
+  {
+    "id": "wd-q11996326",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "wikidata",
+    "provenanceType": "authoritative",
+    "year": 1950,
+    "yearLabel": "1950",
+    "title": {
+      "zh": "维基数据计算档案：Prolog Stasjon",
+      "en": "Prolog Stasjon"
+    },
+    "subtitle": {
+      "zh": "Wikidata 知识图谱结构化实体（Q11996326）",
+      "en": "Wikidata Structured Heritage Entity (Q11996326)"
+    },
+    "institutionName": "Wikidata",
+    "wikidataQid": "Q11996326",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Prolog%20stasjon%20II%20-%20fra%20%C3%A5pningen.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q11996326",
+    "license": "CC0 (Wikidata)",
+    "summaryZh": "收录自 Wikidata 开放知识图谱（Q11996326）的「维基数据计算档案：Prolog Stasjon」结构化科技遗产条目，已关联多语言实体与开放知识库。",
+    "tags": [
+      "Wikidata"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ai"
+      ]
+    },
+    "_quarantineReason": "off-topic match: prolog without programming/logic context",
+    "_originalFile": "internet-protocols-ai-wave7.json"
+  },
+  {
+    "id": "wd-q122913091",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "wikidata",
+    "provenanceType": "authoritative",
+    "year": 1950,
+    "yearLabel": "1950",
+    "title": {
+      "zh": "维基数据计算档案：Der Bajazzo (Pagliacci). Oper mit einem Prolog und in zwei Akten",
+      "en": "Der Bajazzo (Pagliacci). Oper mit einem Prolog und in zwei Akten"
+    },
+    "subtitle": {
+      "zh": "Wikidata 知识图谱结构化实体（Q122913091）",
+      "en": "Wikidata Structured Heritage Entity (Q122913091)"
+    },
+    "institutionName": "Wikidata",
+    "wikidataQid": "Q122913091",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Erismann%20SAPA-A-1553-FO-250-1-DC.tif",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q122913091",
+    "license": "CC0 (Wikidata)",
+    "summaryZh": "收录自 Wikidata 开放知识图谱（Q122913091）的「维基数据计算档案：Der Bajazzo (Pagliacci). Oper mit einem Prolog und in zwei Akten」结构化科技遗产条目，已关联多语言实体与开放知识库。",
+    "tags": [
+      "Wikidata"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ai"
+      ]
+    },
+    "_quarantineReason": "off-topic match: prolog without programming/logic context",
+    "_originalFile": "internet-protocols-ai-wave7.json"
+  },
+  {
+    "id": "wd-q122913212",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "wikidata",
+    "provenanceType": "authoritative",
+    "year": 1950,
+    "yearLabel": "1950",
+    "title": {
+      "zh": "维基数据计算档案：Der Bajazzo. Drama in zwei Akten und einem Prolog",
+      "en": "Der Bajazzo. Drama in zwei Akten und einem Prolog"
+    },
+    "subtitle": {
+      "zh": "Wikidata 知识图谱结构化实体（Q122913212）",
+      "en": "Wikidata Structured Heritage Entity (Q122913212)"
+    },
+    "institutionName": "Wikidata",
+    "wikidataQid": "Q122913212",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Erismann%20SAPA-A-1553-FO-15-1-DC.tif",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q122913212",
+    "license": "CC0 (Wikidata)",
+    "summaryZh": "收录自 Wikidata 开放知识图谱（Q122913212）的「维基数据计算档案：Der Bajazzo. Drama in zwei Akten und einem Prolog」结构化科技遗产条目，已关联多语言实体与开放知识库。",
+    "tags": [
+      "Wikidata"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ai"
+      ]
+    },
+    "_quarantineReason": "off-topic match: prolog without programming/logic context",
+    "_originalFile": "internet-protocols-ai-wave7.json"
+  },
+  {
+    "id": "wd-q122913189",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "wikidata",
+    "provenanceType": "authoritative",
+    "year": 1950,
+    "yearLabel": "1950",
+    "title": {
+      "zh": "维基数据计算档案：Kleider machen Leute. Eine Komödie mit einem Prolog und in fünf Bildern",
+      "en": "Kleider machen Leute. Eine Komödie mit einem Prolog und in fünf Bildern"
+    },
+    "subtitle": {
+      "zh": "Wikidata 知识图谱结构化实体（Q122913189）",
+      "en": "Wikidata Structured Heritage Entity (Q122913189)"
+    },
+    "institutionName": "Wikidata",
+    "wikidataQid": "Q122913189",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Erismann%20SAPA-A-1553-FO-78-1-DC.tif",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q122913189",
+    "license": "CC0 (Wikidata)",
+    "summaryZh": "收录自 Wikidata 开放知识图谱（Q122913189）的「维基数据计算档案：Kleider machen Leute. Eine Komödie mit einem Prolog und in fünf Bildern」结构化科技遗产条目，已关联多语言实体与开放知识库。",
+    "tags": [
+      "Wikidata"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ai"
+      ]
+    },
+    "_quarantineReason": "off-topic match: prolog without programming/logic context",
+    "_originalFile": "internet-protocols-ai-wave7.json"
+  },
+  {
+    "id": "wd-q122913276",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "wikidata",
+    "provenanceType": "authoritative",
+    "year": 1950,
+    "yearLabel": "1950",
+    "title": {
+      "zh": "维基数据计算档案：König Nicolo. Schauspiel mit einem Prolog und in neun Bildern",
+      "en": "König Nicolo. Schauspiel mit einem Prolog und in neun Bildern"
+    },
+    "subtitle": {
+      "zh": "Wikidata 知识图谱结构化实体（Q122913276）",
+      "en": "Wikidata Structured Heritage Entity (Q122913276)"
+    },
+    "institutionName": "Wikidata",
+    "wikidataQid": "Q122913276",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Erismann%20SAPA-A-1553-FO-193-1-DC.tif",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q122913276",
+    "license": "CC0 (Wikidata)",
+    "summaryZh": "收录自 Wikidata 开放知识图谱（Q122913276）的「维基数据计算档案：König Nicolo. Schauspiel mit einem Prolog und in neun Bildern」结构化科技遗产条目，已关联多语言实体与开放知识库。",
+    "tags": [
+      "Wikidata"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ai"
+      ]
+    },
+    "_quarantineReason": "off-topic match: prolog without programming/logic context",
+    "_originalFile": "internet-protocols-ai-wave7.json"
+  },
+  {
+    "id": "wd-q122913657",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "wikidata",
+    "provenanceType": "authoritative",
+    "year": 1950,
+    "yearLabel": "1950",
+    "title": {
+      "zh": "维基数据计算档案：Der Bajazzo. Oper mit einem Prolog und in zwei Akten",
+      "en": "Der Bajazzo. Oper mit einem Prolog und in zwei Akten"
+    },
+    "subtitle": {
+      "zh": "Wikidata 知识图谱结构化实体（Q122913657）",
+      "en": "Wikidata Structured Heritage Entity (Q122913657)"
+    },
+    "institutionName": "Wikidata",
+    "wikidataQid": "Q122913657",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Erismann%20SAPA-A-1553-FO-436-1-DC.tif",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q122913657",
+    "license": "CC0 (Wikidata)",
+    "summaryZh": "收录自 Wikidata 开放知识图谱（Q122913657）的「维基数据计算档案：Der Bajazzo. Oper mit einem Prolog und in zwei Akten」结构化科技遗产条目，已关联多语言实体与开放知识库。",
+    "tags": [
+      "Wikidata"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ai"
+      ]
+    },
+    "_quarantineReason": "off-topic match: prolog without programming/logic context",
+    "_originalFile": "internet-protocols-ai-wave7.json"
+  },
+  {
+    "id": "wd-q131105337",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "wikidata",
+    "provenanceType": "authoritative",
+    "year": 1950,
+    "yearLabel": "1950",
+    "title": {
+      "zh": "维基数据计算档案：Lobkovskiy Prolog",
+      "en": "Lobkovskiy Prolog"
+    },
+    "subtitle": {
+      "zh": "Wikidata 知识图谱结构化实体（Q131105337）",
+      "en": "Wikidata Structured Heritage Entity (Q131105337)"
+    },
+    "institutionName": "Wikidata",
+    "wikidataQid": "Q131105337",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lobkovskiy%20Prolog%20%281262%20or%201292%2C%20GIM%29%20by%20shakko%20%28cropped%29.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q131105337",
+    "license": "CC0 (Wikidata)",
+    "summaryZh": "收录自 Wikidata 开放知识图谱（Q131105337）的「维基数据计算档案：Lobkovskiy Prolog」结构化科技遗产条目，已关联多语言实体与开放知识库。",
+    "tags": [
+      "Wikidata"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ai"
+      ]
+    },
+    "_quarantineReason": "off-topic match: prolog without programming/logic context",
+    "_originalFile": "internet-protocols-ai-wave7.json"
+  },
+  {
+    "id": "wd-q7918985",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "wikidata",
+    "provenanceType": "authoritative",
+    "year": 1950,
+    "yearLabel": "1950",
+    "title": {
+      "zh": "维基数据计算档案：Veliki Prolog",
+      "en": "Veliki Prolog"
+    },
+    "subtitle": {
+      "zh": "Wikidata 知识图谱结构化实体（Q7918985）",
+      "en": "Wikidata Structured Heritage Entity (Q7918985)"
+    },
+    "institutionName": "Wikidata",
+    "wikidataQid": "Q7918985",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Crkva%20Veliki%20Prolog%201.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q7918985",
+    "license": "CC0 (Wikidata)",
+    "summaryZh": "收录自 Wikidata 开放知识图谱（Q7918985）的「维基数据计算档案：Veliki Prolog」结构化科技遗产条目，已关联多语言实体与开放知识库。",
+    "tags": [
+      "Wikidata"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ai"
+      ]
+    },
+    "_quarantineReason": "off-topic match: prolog without programming/logic context",
+    "_originalFile": "internet-protocols-ai-wave7.json"
+  },
+  {
+    "id": "wd-q141896201",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "museumId": "wikidata",
+    "provenanceType": "authoritative",
+    "year": 1950,
+    "yearLabel": "1950",
+    "title": {
+      "zh": "维基数据计算档案：Runic stone of Harald Bluetooth",
+      "en": "Runic stone of Harald Bluetooth"
+    },
+    "subtitle": {
+      "zh": "Wikidata 知识图谱结构化实体（Q141896201）",
+      "en": "Wikidata Structured Heritage Entity (Q141896201)"
+    },
+    "institutionName": "Wikidata",
+    "wikidataQid": "Q141896201",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wolin%20Rynek%20runic%20stone.jpg",
+    "model3d": null,
+    "embedUrl": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q141896201",
+    "license": "CC0 (Wikidata)",
+    "summaryZh": "收录自 Wikidata 开放知识图谱（Q141896201）的「维基数据计算档案：Runic stone of Harald Bluetooth」结构化科技遗产条目，已关联多语言实体与开放知识库。",
+    "tags": [
+      "Wikidata"
+    ],
+    "_routing": {
+      "confidence": "low",
+      "score": 1,
+      "matched": [
+        "ai"
+      ]
+    },
+    "_quarantineReason": "off-topic match: runestone / Harald Bluetooth",
+    "_originalFile": "internet-protocols-ai-wave7.json"
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "$schema": "../../schemas/curation.schema.json",
+  "id": "history-of-algorithms",
+  "branch": "algorithms",
+  "title": {
+    "zh": "从坐标系到 DeepSeek R1：人类算法与数学推理长卷",
+    "en": "From Coordinates to DeepSeek R1: History of Algorithms"
+  },
+  "subtitle": {
+    "zh": "一条贯通几何、向量、微积分、电子合成音、统计机器翻译、柯洁大战 AlphaGo 与开源推理大模型的主线",
+    "en": "Coordinates, Vectors, Calculus, Synthesis, SMT, AlphaGo vs Ke Jie, Transformer & DeepSeek R1"
+  },
+  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Cartesian-coordinate-system.svg",
+  "leadCurator": "COVID-19godie",
+  "estimatedMinutes": 8,
+  "chapters": [
+    {
+      "era": "1637 – 1844 · 空间代数化与分析",
+      "headline": {
+        "zh": "空间代数化：坐标系、微积分与向量空间",
+        "en": "Coordinates, Calculus & Vector Spaces"
+      },
+      "narrative": {
+        "zh": "笛卡尔用坐标系将几何点化为数对，牛顿与莱布尼茨赋予静态曲线以瞬时变化率，而格拉斯曼与凯莱则把高维空间抽象为向量与矩阵乘法。",
+        "en": "Descartes unified geometry and algebra; calculus captured change; linear algebra formalized high-dimensional vector spaces."
+      },
+      "exhibitIds": [
+        "descartes-cartesian-coordinates",
+        "newton-leibniz-calculus",
+        "grassmann-linear-algebra-vectors"
+      ]
+    },
+    {
+      "era": "1948 – 1993 · 前 AI 时代的精确数学高峰",
+      "headline": {
+        "zh": "信息论、电子合成音、渲染方程与统计翻译",
+        "en": "Pre-AI Peaks: FFT, FM Synthesis & Statistical MT"
+      },
+      "narrative": {
+        "zh": "在深度学习尚未统治之前，人类用精确数学构造出了辉煌的工程奇迹：Cooley-Tukey FFT 加速频谱分析，Chowning FM 与 Karplus-Strong 用几个公式合成出逼真乐器音色，IBM Model 用概率对齐实现早期机器翻译。",
+        "en": "Before deep learning, FFT, FM/Karplus-Strong synthesis, RSA cryptography, and IBM Statistical Machine Translation solved real-world problems with pure math."
+      },
+      "exhibitIds": [
+        "shannon-information-theory",
+        "cooley-tukey-fft",
+        "chowning-fm-synthesis",
+        "karplus-strong-string-synthesis",
+        "ibm-statistical-machine-translation",
+        "kajiya-rendering-equation"
+      ]
+    },
+    {
+      "era": "2017 – 2025 · 乌镇一战、Transformer 与推理觉醒",
+      "headline": {
+        "zh": "柯洁大战 AlphaGo、Transformer 与 DeepSeek R1",
+        "en": "AlphaGo vs Ke Jie, Transformer & DeepSeek R1"
+      },
+      "narrative": {
+        "zh": "2017 年成为人工智能的双重分水岭：五月乌镇柯洁与 AlphaGo 展开人类顶尖棋手与蒙特卡洛树搜索的巅峰对决；六月《Attention Is All You Need》开启大模型纪元。2025 年，DeepSeek-R1 证明纯强化学习即可涌现长链自主推理并完全开源。",
+        "en": "2017 saw AlphaGo vs Ke Jie in Wuzhen and the Transformer paper; 2025 brought DeepSeek-R1's open-weight RL reasoning breakthrough."
+      },
+      "exhibitIds": [
+        "alphago-vs-kejie-2017",
+        "vaswani-transformer-2017",
+        "deepseek-r1-2025"
+      ]
+    }
+  ]
+}

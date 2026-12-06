@@ -3067,8 +3067,8 @@
   },
   {
     "id": "smg-co227237",
-    "branch": "aerospace",
-    "zone": "early-aviation",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1927,
@@ -3095,10 +3095,10 @@
       "Aerospace"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "航空"
+        "railway"
       ]
     }
   },
@@ -3461,9 +3461,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q751970）的「萊特A型飛機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3499,9 +3497,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2642573）的「萊特飛行器 II」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3537,9 +3533,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1973387）的「飛行者三號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3575,9 +3569,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q46047837）的「维基数据航空航天档案：Wright brothers' maiden flight」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3614,9 +3606,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q85868075）的「维基数据航空航天档案：WFS」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3650,9 +3640,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7931323）的「萊特Ex型飛機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3686,9 +3674,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q131372950）的「维基数据航空航天档案：Wright 1911 Model B Flyer at the Franklin Institute」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3725,9 +3711,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4021053）的「维基数据航空航天档案：Wright Model EX」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3764,9 +3748,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q688605）的「莱特飞行器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3800,9 +3782,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q887098）的「布萊里奧XI」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3836,9 +3816,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q111990114）的「维基数据航空航天档案：Blériot XI aircraft - CnAM 14272」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3874,9 +3852,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q75756832）的「维基数据航空航天档案：Sopwith Camel from Beamsville」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3912,9 +3888,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q75757768）的「维基数据航空航天档案：Sopwith Camel Looping」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3950,9 +3924,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q607651）的「駱駝式戰鬥機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3986,9 +3958,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q119179564）的「维基数据航空航天档案：'Sopwith Camel' Patrol Attacking Austrian Troops Retreating along the Road to Udine, Italy」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4024,9 +3994,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q119181690）的「维基数据航空航天档案：'Sopwith Camel' Patrol Attacking an Austrian Aerodrome near Sacile, Italy」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4062,9 +4030,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7578005）的「维基数据航空航天档案：Spirit of St. Louis Airport」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4101,9 +4067,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q59208300）的「维基数据航空航天档案：Holy Spirit Chapel」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4139,9 +4103,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q939784）的「聖路易精神號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4177,9 +4139,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1676240）的「壯志凌雲」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4215,9 +4175,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7578004）的「维基数据航空航天档案：Spirit of St. Louis」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4254,9 +4212,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1551574）的「热气球」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4292,9 +4248,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q27766041）的「维基数据航空航天档案：Ascent of a Montgolfier Balloon at Aranjuez」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4330,9 +4284,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q107984525）的「维基数据航空航天档案：Le Flesselles」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4368,9 +4320,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q557119）的「齊柏林伯爵II號飛船」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4406,9 +4356,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4562645）的「维基数据航空航天档案：1930 Graf Zeppelin stamps」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4445,9 +4393,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106654860）的「维基数据航空航天档案：Zeppelin Study Expedition to Spitsbergen 1910」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4484,9 +4430,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q19209342）的「维基数据航空航天档案：Graf Zeppelin's Reiterstück」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4523,9 +4467,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q65233589）的「维基数据航空航天档案：Visit of Graf Zeppelin in Finland, 1930」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4562,9 +4504,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q560335）的「齊柏林伯爵級航空母艦」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4601,9 +4541,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q104759247）的「维基数据航空航天档案：Graf-Zeppelin-Kaserne」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4640,9 +4578,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q156962）的「齊柏林伯爵號航空母艦」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4679,9 +4615,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q111388169）的「维基数据航空航天档案：Steigenberger Graf Zeppelin」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4718,9 +4652,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1304834）的「维基数据航空航天档案：Graf Zeppelin」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4757,9 +4689,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q721226）的「齐柏林伯爵号飞船」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4795,9 +4725,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q50937192）的「维基数据航空航天档案：Graf-Zeppelin-Haus」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4834,9 +4762,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q60965033）的「维基数据航空航天档案：Rosa 'Graf Zeppelin'」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4873,9 +4799,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1002148）的「B航艦」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4909,9 +4833,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3182723）的「興登堡號空難」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4945,9 +4867,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q217964）的「興登堡號飛船」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4981,9 +4901,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q97989204）的「维基数据航空航天档案：14-bis sendo levantado ao ar」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5019,9 +4937,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q97989196）的「维基数据航空航天档案：Modelo do 14-bis」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5057,9 +4973,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q97989479）的「维基数据航空航天档案：Preparação para o primeiro vôo do 14-bis」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5095,9 +5009,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q647341）的「桑托斯·杜蒙 14-bis」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5131,9 +5043,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q52036857）的「维基数据航空航天档案：Santos Dumont」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5169,9 +5079,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q97989274）的「维基数据航空航天档案：As primeiras experiências do 14-bis, juntamente com o Dirigível Nº14」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5207,9 +5115,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q97989510）的「维基数据航空航天档案：14-bis pousado no solo」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5245,9 +5151,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q97989370）的「维基数据航空航天档案：Experiências do 14-bis」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5283,9 +5187,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q47817409）的「维基数据航空航天档案：Santos-Dumont 14-bis replica at Parque Santos Dumont」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5321,9 +5223,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q97989421）的「维基数据航空航天档案：Santos Dumont decola com o 14-bis, Campo de Bagatelle, Paris」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5359,9 +5259,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q97989460）的「维基数据航空航天档案：Santos Dumont voa em seu 14-bis - Campo de Bagatelle」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5397,9 +5295,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q110306503）的「柯蒂斯JN-4」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5433,9 +5329,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1145746）的「柯蒂斯·珍妮-4」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5469,9 +5363,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1500082）的「倒置的珍妮」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5505,9 +5397,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q163051）的「信天翁D戰鬥機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5541,9 +5431,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q877097）的「维基数据航空航天档案：Oeffag D.III」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "early-aviation"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",

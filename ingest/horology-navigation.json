@@ -1955,8 +1955,8 @@
   },
   {
     "id": "smg-co55477",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "aerospace",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1919,
@@ -1984,10 +1984,10 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "aircraft"
       ]
     }
   },
@@ -3095,8 +3095,8 @@
   },
   {
     "id": "smg-co55867",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "aerospace",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1917,
@@ -3124,10 +3124,10 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "aircraft"
       ]
     }
   },
@@ -3361,8 +3361,8 @@
   },
   {
     "id": "smg-co55762",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "aerospace",
+    "zone": "avionics-flight-systems",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1914,
@@ -3390,10 +3390,10 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "sextant"
+        "artificial horizon"
       ]
     }
   },
@@ -4279,8 +4279,8 @@
   },
   {
     "id": "smg-co56801",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "aerospace",
+    "zone": "avionics-flight-systems",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1750,
@@ -4308,9 +4308,11 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "artificial horizon"
+      ]
     }
   },
   {
@@ -4351,8 +4353,8 @@
   },
   {
     "id": "smg-co55555",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "aerospace",
+    "zone": "avionics-flight-systems",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1790,
@@ -4380,9 +4382,11 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "artificial horizon"
+      ]
     }
   },
   {
@@ -6573,8 +6577,8 @@
   },
   {
     "id": "smg-co53178",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1890,
@@ -6605,7 +6609,6 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
@@ -6613,7 +6616,7 @@
   {
     "id": "smg-co118890",
     "branch": "instruments",
-    "zone": "horology-navigation",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1851,
@@ -6641,8 +6644,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "microscope",
         "显微镜"
@@ -6752,7 +6755,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Urn」（Porcelain，ca. 1825–35）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -6791,7 +6793,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Dekishima Hanya Seated on a Cherry Tree」（Woodblock print; ink and color on paper，ca. 1700–05）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -6829,7 +6830,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Standing Vishnu」（Bronze，18th–19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -6868,7 +6868,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「A Holy Man Seated on a Terrace」（Ink and opaque watercolor on paper，ca. 1850）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -6906,7 +6905,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Torso of a Bodhisattva」（Andesite，9th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -6944,7 +6942,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Head of a Male」（Stone，1st–2nd century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -6982,7 +6979,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Lotus-leaf formed tray with flowers and fruits」（Painted enamel on copper alloy，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -7021,7 +7017,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Snuff Bottle」（Rock crystal，1736）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -7059,7 +7054,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Landscapes」（Album of twelve leaves; ink on paper，late 17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -7097,7 +7091,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Stele Commissioned by Helian Ziyue (赫蓮子悅) and a Devotional Society of Five Hundred Individuals」（Limestone，dated 533–43）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -7135,7 +7128,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Blade with annular disk and Taoist eight trigrams (guibi)」（Jade (nephrite)，18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -7173,7 +7165,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Oracle bone fragment」（Inscribed bone，-1610）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -7186,8 +7177,8 @@
   },
   {
     "id": "met-42411",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1667,
@@ -7211,22 +7202,21 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Vase decorated with flowers and birds」（Porcelain painted in overglaze polychrome enamels, and gilded (Jingdezhen ware)，late 17th–early 18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "porcelain",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
   {
     "id": "met-44054",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1700,
@@ -7250,15 +7240,13 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Crystal Ball on a Bronze Stand in the Shape of a Fish」（a) Rock crystal; b) Bronze，18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
       "confidence": "high",
-      "score": 4,
+      "score": 6,
       "matched": [
         "bronze",
-        "ceramic",
         "青铜",
         "冶金"
       ]
@@ -7291,7 +7279,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Peach-shaped Cup with Saucer」（Jade (jadeite)，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -7304,8 +7291,8 @@
   },
   {
     "id": "met-43242",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1736,
@@ -7329,14 +7316,13 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Vase」（Nephrite，1736）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -7367,7 +7353,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Double Pin」（Silver gilt，918）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -7405,7 +7390,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「The Immortal Lü Dongbin Appearing over the Yueyang Pavilion」（Album leaf; ink on silk，15th–16th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -7443,7 +7427,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Bottle」（Clay covered with overglaze and underglaze (Mino ware, Oribe type)，18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -7481,7 +7464,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Soba cup」（Porcelain with underglaze blue (Arita ware)，late 17th–early 18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -7520,7 +7502,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Tiger Calligraphy」（Hanging scroll; ink on silver-flecked red paper，dated 1890）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -7558,7 +7539,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pair of Ear Clips with Granulate Design」（Gold，second half of the 8th–second half of the 10th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -7596,7 +7576,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Subang (Ear Plug) with Foliate Design」（Gold，Last quarter of the 10th–last quarter of the 15th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -7634,7 +7613,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Plate with warriors fighting」（Porcelain painted in underglaze cobalt blue (Jingdezhen ware)，late 17th–early 18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -7648,8 +7626,8 @@
   },
   {
     "id": "met-48552",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1700,
@@ -7673,23 +7651,22 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Jar with lion-head ornaments」（Porcelain with crackled green glaze (Jingdezhen ware), gilt bronze mounts，18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
       "confidence": "high",
-      "score": 3,
+      "score": 4,
       "matched": [
         "bronze",
         "porcelain",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
   {
     "id": "met-52610",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1368,
@@ -7713,14 +7690,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Vase」（Stoneware with green glaze，1368）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "ceramic"
+        "stoneware",
+        "陶瓷"
       ]
     }
   },
@@ -7751,7 +7728,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Portrait of a Lady」（Hanging scroll; on paper，1662）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -7789,7 +7765,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Dish」（Porcelain painted with polychrome enamels (Hizen ware, Kutani type)，1615）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -7828,7 +7803,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Hafted Ax」（Bronze，500 BCE–300 CE）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -7842,8 +7816,8 @@
   },
   {
     "id": "met-50834",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1662,
@@ -7867,15 +7841,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Vase with flowers and birds」（Porcelain painted in overglaze polychrome enamels (Jingdezhen ware)，1662）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "porcelain",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -7906,7 +7879,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Two fans with auspicious crane and long-lived turtle (minogame) motifs」（Woodblock print (surimono)，ca. 1810s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -7944,7 +7916,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Shitaku and Sansho VII in Soga Kyodai (a Kabuki Play of the Soga Brothers)」（Monochrome woodblock print; ink on paper，1769）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -7982,7 +7953,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Peacock on Pine Tree and Peonies, from the series A Triptych of Prints (Mihira no uchi)」（Part of an album of woodblock prints (surimono); ink and color on paper，mid-1810s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -8020,7 +7990,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Gyoku-kashi Eimo Preparing Calligraphy Offerings」（Woodblock print; ink and color on paper，ca. 1782）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -8058,7 +8027,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「A Courtier and His Daughter (as a Young Man) by a Pond, from the series A Tale of Gender-Swapped Siblings (Torikaebaya monogatari)」（Woodblock print (surimono); ink and color on paper，1810s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -8096,7 +8064,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Shōno, from the series The Fifty-three Stations of the Tōkaidō Road」（Woodblock print; ink and color on paper，early 20th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -8134,7 +8101,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Hinazuru of Naka Ogi-ya as an Onna Jittoku」（Woodblock print; ink and color on paper，ca. 1825）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -8172,7 +8138,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Interior, Three Figures: Sake Party」（Monochrome woodblock print; ink on paper，ca. 1730）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -8185,8 +8150,8 @@
   },
   {
     "id": "met-59975",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1750,
@@ -8210,15 +8175,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Vase」（Bronze，mid-18th–late 19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "bronze",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -8249,7 +8213,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Netsuke of Hannya Noh Mask」（Wood，mid-19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -8287,7 +8250,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「A Branch of Plum (Umegoe)」（Woodblock print; ink and color on paper，ca. 1845–46）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -8325,7 +8287,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Miniature Tripod (Ding)」（Bronze, teakwood cover，-206）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -8364,7 +8325,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Tiger Claw Jewel」（Jasper, agate, jadeite and steatite for 12.37.26–.32, .71，7th century or earlier）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -8402,7 +8362,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pieces from a Robe (Kosode) with Autumn Grasses」（Stitch- and paste-resist-dyed and painted float-patterned plain-weave silk，first half of the 18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -8415,8 +8374,8 @@
   },
   {
     "id": "met-62470",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1736,
@@ -8440,21 +8399,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Double vessel with mythical beasts (champion vase)」（Cloisonné enamel，18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
   {
     "id": "met-63071",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1820,
@@ -8478,59 +8436,20 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Small Vase」（Pottery decorated with colored enamels and gold lacquer (Izumo ware)，1820）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ceramic"
-      ]
-    }
-  },
-  {
-    "id": "met-64898",
-    "branch": "instruments",
-    "zone": "horology-navigation",
-    "museumId": "met-museum",
-    "provenanceType": "authoritative",
-    "year": 690,
-    "yearLabel": "ca. 700",
-    "title": {
-      "zh": "大都会材质工艺：Pillow",
-      "en": "Pillow"
-    },
-    "subtitle": {
-      "zh": "纽约大都会艺术博物馆 CC0 开放馆藏",
-      "en": "Asian Art"
-    },
-    "institutionName": "The Metropolitan Museum of Art",
-    "accessionNumber": "2002.181",
-    "mediaLayer": "native-image",
-    "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP158762.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://www.metmuseum.org/art/collection/search/64898",
-    "license": "CC0",
-    "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pillow」（Earthenware with marbled veneer and brown glaze，ca. 700）。",
-    "tags": [
-      "The-Met",
-      "CC0",
-      "Metallurgy-Ceramics"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
   {
     "id": "cma-1942-490",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "cleveland-art",
     "provenanceType": "authoritative",
     "year": 1700,
@@ -8554,15 +8473,14 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Butterfield Sundial」（1700s），展现古代冶金、合金铸造或陶瓷烧制工艺。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ceramic",
-        "冶金"
+        "冶金",
+        "陶瓷"
       ]
     }
   },
@@ -8593,7 +8511,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Water Well with Decoration of Animals and Waves」（Stone-slate，17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -8631,7 +8548,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Fragment of a Lower Arm and Hand」（Bronze，ca. 8th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -8670,7 +8586,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Couplet by Han Yu」（Fan mounted as an album leaf; ink on silk，1147）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -8708,7 +8623,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Vessel in the Form of a Frog」（Earthenware，14th–15th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -8746,7 +8660,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Manjushri, the Bodhisattva of Transcendent Wisdom」（Brass，10th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -8784,7 +8697,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Snuff Bottle」（Smoky quartz with coral and glass stopper，early 19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -8822,7 +8734,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Snuff Bottle」（Porcelain，1723）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -8861,7 +8772,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Sutra Cover with Lotus Scroll」（Plain-weave silk with supplementary weft patterning，16th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -8899,7 +8809,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Slab」（Jadeite，1902）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -8937,7 +8846,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Urn with cover」（Nephrite, mottled spinach-green，1736）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -8975,7 +8883,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Incense Burner」（Brass，late 17th–early 18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -9013,7 +8920,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Tripod (Li)」（Earthenware with cord impression and tooth-shaped appliqué，11th century BCE）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -9051,7 +8957,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Horse and monkey」（Jade (nephrite)，17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -9089,7 +8994,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Seal」（Bronze，1300）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -9103,8 +9007,8 @@
   },
   {
     "id": "met-42267",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1800,
@@ -9128,15 +9032,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Square vase」（Porcelain painted in polychrome enamels on the biscuit (Jingdezhen ware)，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "porcelain",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -9167,7 +9070,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Appliqué in the Form of a Dragon」（Bronze，13th–11th century BCE）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -9181,8 +9083,8 @@
   },
   {
     "id": "met-48564",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1668,
@@ -9206,15 +9108,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Bottle vase」（Porcelain with copper red glaze (Jingdezhen ware)，late 17th–early 18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "porcelain",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -9245,7 +9146,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Water Pot」（Clay covered with a white slip and a blue design under the glaze (Kiyomizu ware)，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -9258,8 +9158,8 @@
   },
   {
     "id": "met-47366",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1800,
@@ -9283,15 +9183,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Jar」（Porcelain with \"rice grain\" decoration, painted in underglaze blue (Jingdezhen ware)，first half 19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "porcelain",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -9322,7 +9221,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Monkey Showman and Porter(?) in the Snow」（Hanging scroll; ink and color on silk，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -9335,8 +9233,8 @@
   },
   {
     "id": "met-52026",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1723,
@@ -9360,22 +9258,21 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Vase」（Porcelain with copper red glaze (Jingdezhen ware)，1723）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "porcelain",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
   {
     "id": "met-49825",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1767,
@@ -9399,15 +9296,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Covered Jar」（Porcelain with relief decoration and overglaze polychrome enamels (Jingdezhen ware, enameled in Canton)，late 18th–early 19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "porcelain",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -9438,7 +9334,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Shard:  Profile of Offerer」（Painted terracotta，ca. 4th–5th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -9451,8 +9346,8 @@
   },
   {
     "id": "met-50731",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1115,
@@ -9476,15 +9371,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Lobed bowl with floral sprays」（Porcelain with molded decoration under ivory white glaze (Ding ware), metal rim，12th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "porcelain",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -9515,7 +9409,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Collection of Paintings showing Military Officials」（Set of seventeen paintings tied together; watercolor on paper，1644）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -9553,7 +9446,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Seal paste box」（Porcelain with peachbloom glaze (Jingdezhen ware)，17th–18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -9592,7 +9484,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「The Torpedo Officer (Suirai shikan), frontispiece illustration from the literary magazine Bungei kurabu, vol. 1, no. 8」（Woodblock print; ink and color on paper，ca. 1900）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -9630,7 +9521,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Man and Woman in Court Dress Looking at Young Pines for New Year Ceremony」（Woodblock print (surimono); ink and color on paper，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -9668,7 +9558,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Hollow Bangle with Applied Decoration」（Bronze，300 BCE–CE 400）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -9707,7 +9596,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Sotoori-hime (early 5th century), One of the Three Gods of Poetry\r\nFrom the Spring Rain Collection (Harusame shū), vol. 1」（Woodblock print (surimono); ink and color on paper，ca. 1820s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -9745,7 +9633,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Rejected Geisha from Passions Cooled by Springtime Snow」（Woodblock print; ink and color on paper，1824）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -9783,7 +9670,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Kurodai and Kodai Fish with Bamboo Shoots and Berries, from the series Uozukushi (Every Variety of Fish)」（Woodblock print; ink and color on paper，1830s）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -9821,7 +9707,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Bow Moon」（Woodblock print; ink and color on paper，1832）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -9859,7 +9744,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Netsuke of Cicada」（Wood，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -9872,8 +9756,8 @@
   },
   {
     "id": "met-59952",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1750,
@@ -9897,15 +9781,14 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Bowl with cover」（Bronze，mid-18th–19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "bronze",
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -9936,7 +9819,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Case (Inrō) with Design of Dragonfly Seated on Leaf of Flowering Plant」（Lacquer, kinji, gold and silver hiramakie, aogai and other inlay; Interior: nashiji and fundame，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -9974,7 +9856,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Crossbow Trigger」（Bronze，-206）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -10013,7 +9894,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Netsuke Basket」（Bamboo，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -10026,8 +9906,8 @@
   },
   {
     "id": "met-62545",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1600,
@@ -10051,14 +9931,13 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Tea Jar」（Clay with glaze (Satsuma ware)，17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ceramic"
+        "陶瓷"
       ]
     }
   },
@@ -10089,7 +9968,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Two Kosode Fragments」（Ground of purple satin damask (rinzu)，second half of the 17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -10127,7 +10005,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Female musician with a drum」（Earthenware with traces of pigment，6th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -10165,7 +10042,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Transmitting the Spirit, Revealing the Form of Things: Hokusai Sketchbooks, first volume (Denshin kaishu: Hokusai manga, shohen)」（Woodblock printed book; ink and color on paper，after 1828）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -10203,7 +10079,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pair of Ruby Earrings」（Gold, rubies，8th–12th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -10241,7 +10116,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「One of a Pair of Cushion Covers」（Silk, metallic thread;  on silk，1736）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Metallurgy-Ceramics"
     ],
     "_routing": {
@@ -10279,8 +10153,7 @@
     "summaryZh": "收录自史密森尼国家航空航天博物馆（NASM）CC0 开放馆藏的「Bond Marine Chronometer」历史实物与影像档案。",
     "tags": [
       "Smithsonian",
-      "NASM",
-      "CC0"
+      "NASM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10317,8 +10190,7 @@
     "summaryZh": "收录自史密森尼国家航空航天博物馆（NASM）CC0 开放馆藏的「chronometer case」历史实物与影像档案。",
     "tags": [
       "Smithsonian",
-      "NASM",
-      "CC0"
+      "NASM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10355,8 +10227,7 @@
     "summaryZh": "收录自史密森尼国家航空航天博物馆（NASM）CC0 开放馆藏的「chronometer cases (2)」历史实物与影像档案。",
     "tags": [
       "Smithsonian",
-      "NASM",
-      "CC0"
+      "NASM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10393,8 +10264,7 @@
     "summaryZh": "收录自史密森尼国家航空航天博物馆（NASM）CC0 开放馆藏的「box chronometer movement」历史实物与影像档案。",
     "tags": [
       "Smithsonian",
-      "NASM",
-      "CC0"
+      "NASM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10431,8 +10301,7 @@
     "summaryZh": "收录自史密森尼国家航空航天博物馆（NASM）CC0 开放馆藏的「Horology: Compensating Pendulums, from pl. XXXIX from \"A Cyclopaedia of Horology - Rees's Clocks Watches and Chronometers\"」历史实物与影像档案。",
     "tags": [
       "Smithsonian",
-      "NASM",
-      "CC0"
+      "NASM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10469,8 +10338,7 @@
     "summaryZh": "收录自史密森尼国家航空航天博物馆（NASM）CC0 开放馆藏的「Horology: Clock Tools, pl. XX from \"A Cyclopaedia of Horology - Rees's Clocks Watches and Chronometers\"」历史实物与影像档案。",
     "tags": [
       "Smithsonian",
-      "NASM",
-      "CC0"
+      "NASM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10507,8 +10375,7 @@
     "summaryZh": "收录自史密森尼国家航空航天博物馆（NASM）CC0 开放馆藏的「Horology: Dial Work, from pl. XXXIII from \"A Cyclopaedia of Horology - Rees's Clocks Watches and Chronometers\"」历史实物与影像档案。",
     "tags": [
       "Smithsonian",
-      "NASM",
-      "CC0"
+      "NASM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10545,8 +10412,7 @@
     "summaryZh": "收录自史密森尼国家航空航天博物馆（NASM）CC0 开放馆藏的「Horology: Repeating and Alarum Watches from, pl. XLVI from \"A Cyclopaedia of Horology - Rees's Clocks Watches and Chronometers\"」历史实物与影像档案。",
     "tags": [
       "Smithsonian",
-      "NASM",
-      "CC0"
+      "NASM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10583,8 +10449,7 @@
     "summaryZh": "收录自史密森尼国家航空航天博物馆（NASM）CC0 开放馆藏的「Horology: Repeating Watch, from pl. XLV from \"A Cyclopaedia of Horology - Rees's Clocks Watches and Chronometers\"」历史实物与影像档案。",
     "tags": [
       "Smithsonian",
-      "NASM",
-      "CC0"
+      "NASM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10621,8 +10486,7 @@
     "summaryZh": "收录自史密森尼国家航空航天博物馆（NASM）CC0 开放馆藏的「Horology: Compensation Balance, pl. XXIX from \"A Cyclopaedia of Horology - Rees's Clocks Watches and Chronometers\"」历史实物与影像档案。",
     "tags": [
       "Smithsonian",
-      "NASM",
-      "CC0"
+      "NASM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10659,8 +10523,7 @@
     "summaryZh": "收录自史密森尼国家航空航天博物馆（NASM）CC0 开放馆藏的「Horology, pl. I from \"A Cyclopaedia of Horology - Rees's Clocks Watches and Chronometers\"」历史实物与影像档案。",
     "tags": [
       "Smithsonian",
-      "NASM",
-      "CC0"
+      "NASM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10697,8 +10560,7 @@
     "summaryZh": "收录自史密森尼国家航空航天博物馆（NASM）CC0 开放馆藏的「Horology: Thirty Hours Clock, pl. IX from \"A Cyclopaedia of Horology - Rees's Clocks Watches and Chronometers\"」历史实物与影像档案。",
     "tags": [
       "Smithsonian",
-      "NASM",
-      "CC0"
+      "NASM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10735,8 +10597,7 @@
     "summaryZh": "收录自史密森尼国家航空航天博物馆（NASM）CC0 开放馆藏的「Horology: New Dial Work, from pl. XXXII from \"A Cyclopaedia of Horology - Rees's Clocks Watches and Chronometers\"」历史实物与影像档案。",
     "tags": [
       "Smithsonian",
-      "NASM",
-      "CC0"
+      "NASM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10773,8 +10634,7 @@
     "summaryZh": "收录自史密森尼国家航空航天博物馆（NASM）CC0 开放馆藏的「Horology: Escapements, from pl. XXXIII from \"A Cyclopaedia of Horology - Rees's Clocks Watches and Chronometers\"」历史实物与影像档案。",
     "tags": [
       "Smithsonian",
-      "NASM",
-      "CC0"
+      "NASM"
     ],
     "_routing": {
       "confidence": "medium",
@@ -10812,8 +10672,7 @@
     "summaryZh": "收录自史密森尼国家航空航天博物馆（NASM）CC0 开放馆藏的「Solar Compass」历史实物与影像档案。",
     "tags": [
       "Smithsonian",
-      "NASM",
-      "CC0"
+      "NASM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10850,8 +10709,7 @@
     "summaryZh": "收录自史密森尼国家航空航天博物馆（NASM）CC0 开放馆藏：[Commonplace book concerning science and mathematics]。A. two-part manuscript handwritten in ink. The first part is an index to the contents of the second part, arranged in alphabetical order by ...",
     "tags": [
       "Smithsonian",
-      "NASM",
-      "CC0"
+      "NASM"
     ],
     "_routing": {
       "confidence": "low",
@@ -10888,7 +10746,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q347961）的「维基数据科技档案：Kosmos 230」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -10926,7 +10783,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11836713）的「维基数据科技档案：TIROS-8」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -10964,7 +10820,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11276482）的「维基数据科技档案：Himawari 2」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11002,7 +10857,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11276483）的「维基数据科技档案：Himawari 5」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11040,7 +10894,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11276481）的「维基数据科技档案：Himawari 3」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11078,7 +10931,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11276484）的「维基数据科技档案：Himawari 4」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11116,7 +10968,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q12146186）的「维基数据科技档案：Pilot-2」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11154,7 +11005,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11276494）的「向日葵」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11192,7 +11042,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q51554）的「维基数据科技档案：Kosmos 19」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11230,7 +11079,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q51556）的「维基数据科技档案：Kosmos 196」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11268,7 +11116,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q51560）的「维基数据科技档案：Kosmos 204」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11306,7 +11153,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q51565）的「维基数据科技档案：Kosmos 219」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11344,7 +11190,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11692562）的「维基数据科技档案：DMSP Block 4A F2」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11382,7 +11227,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q9353719）的「维基数据科技档案：TIROS-4」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11420,7 +11264,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q9353717）的「维基数据科技档案：TIROS-10」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11458,7 +11301,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q9353722）的「维基数据科技档案：TIROS-7」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11496,7 +11338,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q9353720）的「维基数据科技档案：TIROS-5」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11534,7 +11375,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q9353721）的「维基数据科技档案：TIROS-6」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11572,7 +11412,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q9353725）的「维基数据科技档案：TIROS-9」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11610,7 +11449,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q346597）的「维基数据科技档案：Kosmos 166」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11648,7 +11486,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q29043279）的「维基数据科技档案：DMSP(66-026A)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11686,7 +11523,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q21406030）的「维基数据科技档案：DMSP(65-072A)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11724,7 +11560,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10639622）的「维基数据科技档案：Progress 12」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11762,7 +11597,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10639623）的「维基数据科技档案：Progress 13」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11800,7 +11634,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10639620）的「维基数据科技档案：Progress 10」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11838,7 +11671,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10639621）的「维基数据科技档案：Progress 11」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11876,7 +11708,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10639626）的「维基数据科技档案：Progress 16」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11914,7 +11745,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10639627）的「维基数据科技档案：Progress 18」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11952,7 +11782,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10639624）的「维基数据科技档案：Progress 14」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -11990,7 +11819,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10639625）的「维基数据科技档案：Progress 15」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12028,7 +11856,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10639631）的「维基数据科技档案：Progress 21」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12066,7 +11893,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10639629）的「维基数据科技档案：Progress 19」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12104,7 +11930,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10639635）的「维基数据科技档案：Progress 25」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12142,7 +11967,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10639632）的「维基数据科技档案：Progress 23」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12180,7 +12004,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10639633）的「维基数据科技档案：Progress 22」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12218,7 +12041,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10639636）的「维基数据科技档案：Progress 24」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12256,7 +12078,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10639637）的「维基数据科技档案：Progress 26」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12294,7 +12115,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q48840592）的「维基数据科技档案：NOAA-21」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12332,7 +12152,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55624492）的「维基数据科技档案：NOAA-9」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12370,7 +12189,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55625262）的「维基数据科技档案：Nimbus B」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12408,7 +12226,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4379827）的「维基数据科技档案：Progress M-32」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12446,7 +12263,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4379830）的「维基数据科技档案：Progress M-35」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12484,7 +12300,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4379831）的「维基数据科技档案：Progress M-36」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12522,7 +12337,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4379828）的「维基数据科技档案：Progress M-33」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12560,7 +12374,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4379834）的「维基数据科技档案：Progress M-38」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12598,7 +12411,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4379835）的「维基数据科技档案：Progress M-39」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12636,7 +12448,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4379833）的「维基数据科技档案：Progress M-37」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12674,7 +12485,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4379836）的「维基数据科技档案：Progress M-40」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12712,7 +12522,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4379837）的「维基数据科技档案：Progress M-34」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12750,7 +12559,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4379863）的「维基数据科技档案：Progress M1-2」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12788,7 +12596,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4379861）的「维基数据科技档案：Progress M1-1」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12826,7 +12633,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q18327611）的「维基数据科技档案：MTSat-2」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12864,7 +12670,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q22908533）的「维基数据科技档案：SCATSAT-1」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12902,7 +12707,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q48844777）的「维基数据科技档案：Weather System Follow-on Microwave 1」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12940,7 +12744,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10639628）的「进步17号」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -12978,7 +12781,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2587732）的「维基数据科技档案：Progress M1-5」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -13016,7 +12818,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q20055887）的「GOES-17」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -13054,7 +12855,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2612831）的「维基数据科技档案：Progress 1」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -13092,7 +12892,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q54933346）的「维基数据科技档案：NOAA-3」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -13130,7 +12929,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q54933347）的「维基数据科技档案：NOAA-5」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -13168,7 +12966,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q54933345）的「维基数据科技档案：NOAA-2」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -13206,7 +13003,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q46996282）的「维基数据科技档案：NOAA-20」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -13244,7 +13040,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55624482）的「维基数据科技档案：NOAA-10」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -13282,7 +13077,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55624483）的「维基数据科技档案：NOAA-11」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -13320,7 +13114,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55624480）的「维基数据科技档案：NOAA-1」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -13358,7 +13151,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55624487）的「维基数据科技档案：NOAA-13」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -13396,7 +13188,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55624485）的「维基数据科技档案：NOAA-12」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -13434,7 +13225,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55624488）的「维基数据科技档案：NOAA-14」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -13472,7 +13262,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55624489）的「维基数据科技档案：NOAA-8」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -13510,7 +13299,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q53065）的「维基数据科技档案：Kosmos 327」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -13548,7 +13336,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q53488）的「维基数据科技档案：Kosmos 348」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -13586,7 +13373,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q53498）的「维基数据科技档案：Kosmos 356」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -13624,7 +13410,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q53507）的「维基数据科技档案：Kosmos 362」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -13662,7 +13447,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q53527）的「维基数据科技档案：Kosmos 391」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -13700,7 +13484,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q53558）的「维基数据科技档案：Kosmos 440」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -13738,7 +13521,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q53580）的「维基数据科技档案：Kosmos 49」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "spacecraft-rockets"
     ],
     "_routing": {
@@ -13776,7 +13558,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55867434）的「星盘」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -13815,7 +13596,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55867322）的「星盘」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -13854,7 +13634,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55867328）的「星盘/浑仪：Astrolabe Mater」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -13894,7 +13673,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55867321）的「星盘」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -13933,7 +13711,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55867439）的「星盘」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -13972,7 +13749,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55867440）的「星盘」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -14011,7 +13787,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q60659540）的「星盘」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -14050,7 +13825,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55867327）的「星盘」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -14089,7 +13863,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q59490300）的「星盘」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -14128,7 +13901,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q60659544）的「星盘/浑仪：An astrolabe reworked by a European with maker's name and date obliterated」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -14168,7 +13940,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q60659550）的「星盘/浑仪：An additional plate on the astrolabe of Ḥasan ibn ʿUmar al-Naqqāsh」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "scientific-instruments"
     ],
     "_routing": {
@@ -14208,7 +13979,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510804）的「维基数据科技档案：FOS.111」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -14246,7 +14016,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510805）的「维基数据科技档案：FOS.112」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -14284,7 +14053,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510826）的「维基数据科技档案：FOS.116」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -14322,7 +14090,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510824）的「维基数据科技档案：FOS.114」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -14360,7 +14127,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510825）的「维基数据科技档案：FOS.115」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -14398,7 +14164,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510830）的「维基数据科技档案：FOS.119」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -14436,7 +14201,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510831）的「维基数据科技档案：FOS.120」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -14474,7 +14238,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510828）的「维基数据科技档案：FOS.117」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -14512,7 +14275,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510829）的「维基数据科技档案：FOS.118」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -14550,7 +14312,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510832）的「维基数据科技档案：FOS.121」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -14588,7 +14349,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510833）的「维基数据科技档案：FOS.122」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -14626,7 +14386,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510838）的「维基数据科技档案：FOS.127」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -14664,7 +14423,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510839）的「维基数据科技档案：FOS.128」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -14702,7 +14460,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510837）的「维基数据科技档案：FOS.126」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -14740,7 +14497,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510843）的「维基数据科技档案：FOS.132」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -14778,7 +14534,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510840）的「维基数据科技档案：FOS.129」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -14816,7 +14571,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510846）的「维基数据科技档案：FOS.135」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -14854,7 +14608,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510844）的「维基数据科技档案：FOS.133」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -14892,7 +14645,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510845）的「维基数据科技档案：FOS.134」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -14930,7 +14682,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510850）的「维基数据科技档案：FOS.139」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -14968,7 +14719,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510851）的「维基数据科技档案：FOS.140」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15006,7 +14756,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510848）的「维基数据科技档案：FOS.137」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15044,7 +14793,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510849）的「维基数据科技档案：FOS.138」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15082,7 +14830,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510855）的「维基数据科技档案：FOS.143」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15120,7 +14867,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510852）的「维基数据科技档案：FOS.141」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15158,7 +14904,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510853）的「维基数据科技档案：FOS.142」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15196,7 +14941,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510859）的「维基数据科技档案：FOS.147」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15234,7 +14978,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510856）的「维基数据科技档案：FOS.144」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15272,7 +15015,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510862）的「维基数据科技档案：FOS.156」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15310,7 +15052,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510860）的「维基数据科技档案：FOS.154」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15348,7 +15089,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510861）的「维基数据科技档案：FOS.155」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15386,7 +15126,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510866）的「维基数据科技档案：FOS.160」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15424,7 +15163,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510867）的「维基数据科技档案：FOS.161」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15462,7 +15200,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510870）的「维基数据科技档案：FOS.164」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15500,7 +15237,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510871）的「维基数据科技档案：FOS.165」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15538,7 +15274,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510868）的「维基数据科技档案：FOS.162」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15576,7 +15311,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510873）的「维基数据科技档案：FOS.167」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15614,7 +15348,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510882）的「维基数据科技档案：FOS.171」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15652,7 +15385,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510881）的「维基数据科技档案：FOS.170」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15690,7 +15422,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510886）的「维基数据科技档案：FOS.174」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15728,7 +15459,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510887）的「维基数据科技档案：FOS.175」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15766,7 +15496,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510884）的「维基数据科技档案：FOS.172」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15804,7 +15533,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510885）的「维基数据科技档案：FOS.173」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15842,7 +15570,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510890）的「维基数据科技档案：FOS.178」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15880,7 +15607,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510888）的「维基数据科技档案：FOS.176」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15918,7 +15644,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510889）的「维基数据科技档案：FOS.177」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15956,7 +15681,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510898）的「维基数据科技档案：FOS.184」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -15994,7 +15718,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510902）的「维基数据科技档案：FOS.188」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -16032,7 +15755,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510900）的「维基数据科技档案：FOS.186」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -16070,7 +15792,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510901）的「维基数据科技档案：FOS.187」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -16108,7 +15829,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510904）的「维基数据科技档案：FOS.190」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -16146,7 +15866,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510905）的「维基数据科技档案：FOS.191」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -16184,7 +15903,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510908）的「维基数据科技档案：FOS.193」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -16222,7 +15940,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510909）的「维基数据科技档案：FOS.194」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {
@@ -16260,7 +15977,6 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106510913）的「维基数据科技档案：FOS.198」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
       "fossils-paleontology"
     ],
     "_routing": {

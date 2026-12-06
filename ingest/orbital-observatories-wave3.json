@@ -193,8 +193,8 @@
   },
   {
     "id": "smg-co40325",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1967,
@@ -226,8 +226,7 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "x-ray",
-        "x射线"
+        "spectrometer"
       ]
     }
   },
@@ -386,7 +385,7 @@
   {
     "id": "smg-co56202",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "deep-space-probes",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1610,
@@ -418,8 +417,7 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
-        "望远镜"
+        "galileo"
       ]
     }
   },
@@ -545,8 +543,8 @@
   },
   {
     "id": "smg-co40119",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -578,15 +576,14 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "x-ray",
-        "x射线"
+        "telescope"
       ]
     }
   },
   {
     "id": "smg-co8087680",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "rocketry-apollo",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -615,8 +612,8 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "soyuz"
       ]
@@ -624,8 +621,8 @@
   },
   {
     "id": "smg-co4747",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -657,8 +654,7 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
-        "望远镜"
+        "telescope"
       ]
     }
   },
@@ -971,8 +967,8 @@
   },
   {
     "id": "smg-co40098",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1966,
@@ -1001,8 +997,8 @@
       "天文学"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "telescope"
       ]
@@ -1084,8 +1080,8 @@
   },
   {
     "id": "smg-co8102729",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1990,
@@ -1114,8 +1110,8 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectrometer"
       ]
@@ -1123,8 +1119,8 @@
   },
   {
     "id": "smg-co3756",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1601,
@@ -1156,15 +1152,14 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
-        "望远镜"
+        "telescope"
       ]
     }
   },
   {
     "id": "smg-co1523",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1770,
@@ -1196,8 +1191,7 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
-        "望远镜"
+        "telescope"
       ]
     }
   },
@@ -1280,8 +1274,8 @@
   },
   {
     "id": "smg-co4135",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -1310,8 +1304,8 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "telescope"
       ]
@@ -1436,8 +1430,8 @@
   },
   {
     "id": "smg-co2262",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -1469,8 +1463,7 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
-        "望远镜"
+        "telescope"
       ]
     }
   },
@@ -1516,8 +1509,8 @@
   },
   {
     "id": "smg-co434010",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1916,
@@ -1549,8 +1542,7 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
-        "望远镜"
+        "telescope"
       ]
     }
   },
@@ -1636,7 +1628,7 @@
   {
     "id": "smg-co8645938",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "rocketry-apollo",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1982,
@@ -1665,11 +1657,10 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "apollo",
-        "阿波罗"
+        "apollo"
       ]
     }
   },
@@ -2282,8 +2273,8 @@
   },
   {
     "id": "smg-co180081",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1851,
@@ -2312,10 +2303,10 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "seed"
+        "seeds"
       ]
     }
   },
@@ -2472,7 +2463,7 @@
   {
     "id": "smg-co8372011",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "deep-space-probes",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 2014,
@@ -2501,10 +2492,11 @@
       "天文学"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
-        "galileo"
+        "galileo",
+        "探测器"
       ]
     }
   },
@@ -2621,8 +2613,8 @@
   },
   {
     "id": "smg-co8398934",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "quantum-metrology",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 2002,
@@ -2651,8 +2643,8 @@
       "天文学"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "atomic clock"
       ]
@@ -2848,7 +2840,7 @@
   {
     "id": "smg-co39897",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "rocketry-apollo",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1957,
@@ -2877,8 +2869,8 @@
       "天文学"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "sputnik"
       ]
@@ -3441,8 +3433,8 @@
   },
   {
     "id": "smg-co8606105",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3471,8 +3463,8 @@
       "天文学"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "orrery"
       ]
@@ -3591,8 +3583,8 @@
   },
   {
     "id": "smg-co8190229",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 2009,
@@ -3621,9 +3613,11 @@
       "天文学"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "internet"
+      ]
     }
   },
   {
@@ -4000,8 +3994,8 @@
   },
   {
     "id": "smg-co8361092",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4030,15 +4024,17 @@
       "天文学"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "phone"
+      ]
     }
   },
   {
     "id": "smg-co8819339",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -4067,10 +4063,10 @@
       "天文学"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "imp"
+        "camera"
       ]
     }
   },
@@ -4150,8 +4146,8 @@
   },
   {
     "id": "smg-co57207",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -4180,9 +4176,11 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "光谱"
+      ]
     }
   },
   {
@@ -4261,8 +4259,8 @@
   },
   {
     "id": "smg-co13300",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -4291,15 +4289,17 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "光谱"
+      ]
     }
   },
   {
     "id": "smg-co8209621",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4328,8 +4328,8 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -4448,8 +4448,8 @@
   },
   {
     "id": "smg-co13994",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1961,
@@ -4478,9 +4478,11 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "光谱"
+      ]
     }
   },
   {
@@ -4524,8 +4526,8 @@
   },
   {
     "id": "smg-co8059709",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1930,
@@ -4557,15 +4559,14 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "x-ray",
-        "x射线"
+        "光谱"
       ]
     }
   },
   {
     "id": "smg-co117609",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1955,
@@ -4594,9 +4595,11 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "光谱"
+      ]
     }
   },
   {
@@ -4677,8 +4680,8 @@
   },
   {
     "id": "smg-co13922",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1930,
@@ -4707,9 +4710,11 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "光谱"
+      ]
     }
   },
   {
@@ -4788,8 +4793,8 @@
   },
   {
     "id": "smg-co14731",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1920,
@@ -4818,9 +4823,11 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "光谱"
+      ]
     }
   },
   {
@@ -4862,8 +4869,8 @@
   },
   {
     "id": "smg-co14046",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -4892,8 +4899,8 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "prism"
       ]
@@ -5390,8 +5397,8 @@
   },
   {
     "id": "smg-co115356",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1919,
@@ -5420,8 +5427,8 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -5540,8 +5547,8 @@
   },
   {
     "id": "smg-co14385",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1959,
@@ -5570,8 +5577,8 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -5579,8 +5586,8 @@
   },
   {
     "id": "smg-co14386",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1959,
@@ -5609,8 +5616,8 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -5879,8 +5886,8 @@
   },
   {
     "id": "smg-co8560101",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1919,
@@ -5909,8 +5916,8 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectroscope"
       ]
@@ -5918,8 +5925,8 @@
   },
   {
     "id": "smg-co8560102",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1919,
@@ -5948,8 +5955,8 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "spectrometer"
       ]
@@ -6292,8 +6299,8 @@
   },
   {
     "id": "smg-co8102820",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "quantum-metrology",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 2008,
@@ -6322,11 +6329,11 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "interferometer",
-        "ligo"
+        "laser"
       ]
     }
   },
@@ -6406,8 +6413,8 @@
   },
   {
     "id": "smg-co56134",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1884,
@@ -6439,8 +6446,7 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
-        "望远镜"
+        "telescope"
       ]
     }
   },
@@ -7125,8 +7131,8 @@
   },
   {
     "id": "smg-co56319",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1884,
@@ -7155,12 +7161,10 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "high",
-      "score": 3,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "astrolabe",
-        "星盘",
-        "浑仪"
+        "astrolabe"
       ]
     }
   },
@@ -7652,8 +7656,8 @@
   },
   {
     "id": "smg-co65811",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1935,
@@ -7682,10 +7686,10 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "railway"
       ]
     }
   },
@@ -7967,8 +7971,8 @@
   },
   {
     "id": "smg-co57001",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1964,
@@ -8000,8 +8004,7 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
-        "望远镜"
+        "telescope"
       ]
     }
   },
@@ -8044,8 +8047,8 @@
   },
   {
     "id": "smg-co56990",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1957,
@@ -8077,8 +8080,7 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
-        "望远镜"
+        "telescope"
       ]
     }
   },
@@ -8273,8 +8275,8 @@
   },
   {
     "id": "smg-co8103772",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1986,
@@ -8306,15 +8308,14 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
-        "望远镜"
+        "telescope"
       ]
     }
   },
   {
     "id": "smg-co8103773",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1986,
@@ -8346,15 +8347,14 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
-        "望远镜"
+        "telescope"
       ]
     }
   },
   {
     "id": "smg-co57244",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1986,
@@ -8386,8 +8386,7 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
-        "望远镜"
+        "telescope"
       ]
     }
   },
@@ -8509,7 +8508,7 @@
   {
     "id": "smg-co39928",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "rocketry-apollo",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1970,
@@ -8541,8 +8540,7 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "apollo",
-        "阿波罗"
+        "apollo"
       ]
     }
   },
@@ -8626,8 +8624,8 @@
   },
   {
     "id": "smg-co8356317",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -8656,17 +8654,17 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "radio"
+        "radio receiver"
       ]
     }
   },
   {
     "id": "smg-co8356314",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -8695,17 +8693,17 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "radio"
+        "radio receiver"
       ]
     }
   },
   {
     "id": "smg-co8356306",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1943,
@@ -8734,10 +8732,10 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "radio"
+        "radio receiver"
       ]
     }
   },
@@ -9086,8 +9084,8 @@
   },
   {
     "id": "wellcome-axz73hjx",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1860,
@@ -9116,19 +9114,17 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "high",
-      "score": 3,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "bronze",
-        "青铜",
-        "冶金"
+        "bronze"
       ]
     }
   },
   {
     "id": "wellcome-bkamecz7",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1860,
@@ -9157,19 +9153,17 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "high",
-      "score": 3,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "bronze",
-        "青铜",
-        "冶金"
+        "bronze"
       ]
     }
   },
   {
     "id": "wellcome-a4dbxd5j",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1860,
@@ -9198,19 +9192,17 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "high",
-      "score": 3,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "bronze",
-        "青铜",
-        "冶金"
+        "bronze"
       ]
     }
   },
   {
     "id": "wellcome-qky2qvz9",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1860,
@@ -9239,19 +9231,17 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "high",
-      "score": 3,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "bronze",
-        "青铜",
-        "冶金"
+        "bronze"
       ]
     }
   },
   {
     "id": "wellcome-knvwv5fk",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -9283,8 +9273,7 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
-        "望远镜"
+        "telescope"
       ]
     }
   },
@@ -9404,7 +9393,7 @@
   {
     "id": "wellcome-wpn5r8vk",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "deep-space-probes",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -9433,8 +9422,8 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "galileo"
       ]
@@ -10114,8 +10103,8 @@
   },
   {
     "id": "wellcome-xq7pnnpf",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "optics-astronomy",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -10144,19 +10133,17 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "high",
-      "score": 3,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "armillary",
-        "星盘",
-        "浑仪"
+        "armillary"
       ]
     }
   },
   {
     "id": "wellcome-tyacptm7",
     "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "zone": "deep-space-probes",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -10185,8 +10172,8 @@
       "航天"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "galileo"
       ]

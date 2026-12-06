@@ -108,8 +108,8 @@
   },
   {
     "id": "smg-co233849",
-    "branch": "computing",
-    "zone": "ciphers-turing",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -136,17 +136,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "railway"
       ]
     }
   },
   {
     "id": "smg-co226983",
-    "branch": "computing",
-    "zone": "ciphers-turing",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1940,
@@ -173,10 +173,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "bombe"
+        "railway"
       ]
     }
   },
@@ -278,9 +278,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q326785）的「维基数据计算档案：Enigma rotor details」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -318,9 +316,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q150758）的「恩尼格玛密码机」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -359,9 +355,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q635774）的「维基数据计算档案：Typex」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -398,9 +392,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1654691）的「炸彈機 (波蘭)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -437,9 +429,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q56605490）的「维基数据计算档案：Enigma-DEP 4509」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -477,9 +467,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116201765）的「维基数据计算档案：Evacuation du lycée Victor Hugo de Gaillac suite à une alerte à la bombe」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -517,9 +505,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q19173451）的「维基数据计算档案：Die Bombe kommt!」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -557,9 +543,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q188596）的「沙皇炸彈」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -596,9 +580,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q480476）的「炸彈 (解碼機)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -636,9 +618,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q62616949）的「维基数据计算档案：Bombe kommt!」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -676,9 +656,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4940000）的「维基数据计算档案：Boloso Bombe」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -716,9 +694,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4940616）的「维基数据计算档案：bombe glacée」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -756,9 +732,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q770597）的「巨人计算机」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -796,9 +770,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q695493）的「洛倫茲密碼機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -836,9 +808,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1121818）的「维基数据计算档案：SIGABA」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -875,9 +845,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1197850）的「紫色密码」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -914,9 +882,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q628174）的「M-209」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -953,9 +919,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q834371）的「筒蛇」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -992,9 +956,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q869360）的「密碼棒」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1031,9 +993,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q26418424）的「维基数据计算档案：Bletchley Park House」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1070,9 +1030,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q112622440）的「维基数据计算档案：Bletchley Park Veterans Memorial」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1109,9 +1067,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q112622476）的「维基数据计算档案：Bletchley Park Polish Memorial」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1148,9 +1104,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q26670728）的「维基数据计算档案：Block B, Bletchley Park」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1187,9 +1141,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q26671142）的「维基数据计算档案：Block A at Bletchley Park」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1226,9 +1178,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q26671143）的「维基数据计算档案：Hut 1 at Bletchley Park」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1265,9 +1215,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q26671144）的「维基数据计算档案：Hut 4 at Bletchley Park」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1304,9 +1252,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q26671145）的「维基数据计算档案：Hut 6 at Bletchley Park」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1343,9 +1289,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q26675690）的「维基数据计算档案：Block C, Bletchley Park」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1382,9 +1326,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q56279657）的「维基数据计算档案：Statue of Alan Turing」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1421,9 +1363,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q30644124）的「维基数据计算档案：women in Bletchley Park」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1460,9 +1400,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q155921）的「布萊切利園」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1499,9 +1437,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q59536181）的「维基数据计算档案：Bletchley Park Trust」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1538,9 +1474,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q135035）的「資料加密標準」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1577,9 +1511,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q848204）的「國際資料加密演算法」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1616,9 +1548,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q190746）的「高级加密标准」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1655,9 +1585,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q815853）的「Blowfish」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1694,9 +1622,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q747320）的「双鱼算法」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1733,9 +1659,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q846955）的「李維斯特密码4」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1748,8 +1672,8 @@
   },
   {
     "id": "wd-q16963453",
-    "branch": "computing",
-    "zone": "ciphers-turing",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -1772,16 +1696,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16963453）的「维基数据计算档案：Iranian Railways RC4」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "turing",
-        "cipher"
+        "railways"
       ]
     }
   },
@@ -1811,9 +1732,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2563030）的「Salsa20和ChaCha20」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1850,9 +1769,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q183427）的「散列函數」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1889,9 +1806,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q829915）的「波雷費密碼」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1928,9 +1843,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7723538）的「维基数据计算档案：The Clue in the Crossword Cipher」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -1967,9 +1880,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3274389）的「赫本旋轉器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2006,9 +1917,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q504976）的「维基数据计算档案：NEMA」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2045,9 +1954,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q163310）的「图灵机」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -2085,9 +1992,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q118469770）的「维基数据计算档案：Turing Machine」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2124,9 +2029,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q189223）的「图灵测试」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -2164,9 +2067,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q9394077）的「维基数据计算档案：Marian Rejewski monument in Bydgoszcz」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2203,9 +2104,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2339936）的「维基数据计算档案：Solomon's shamir」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2242,9 +2141,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4461809）的「维基数据计算档案：A Treatise on Cryptanalysis」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2281,9 +2178,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q123939109）的「维基数据计算档案：Origins of Arab Cryptography and Cryptanalysis Vol. 1」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2320,9 +2215,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q123939831）的「维基数据计算档案：Origins of Arab Cryptography and Cryptanalysis Vol. 2」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2359,9 +2252,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q201339）的「公开密钥加密」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2398,9 +2289,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q864718）的「流密码」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2437,9 +2326,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q327675）的「對稱密鑰加密」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2476,9 +2363,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2930732）的「维基数据计算档案：Cryptomeria cipher」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2515,9 +2400,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1595597）的「微型加密算法」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2554,9 +2437,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2511509）的「KL-7」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2593,9 +2474,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q682772）的「豬圈密碼」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2632,9 +2511,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q626500）的「替换式密码」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2671,9 +2548,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2454939）的「希尔密码」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2710,9 +2585,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q141090）的「加密」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2749,9 +2622,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q220849）的「數位簽章」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2788,9 +2659,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q15032）的「隐写术」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2827,9 +2696,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q798585）的「培根密碼」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2866,9 +2733,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q86253437）的「维基数据计算档案：Halle Freyssinet - Parvis Alan Turing」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2905,9 +2770,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q88537457）的「维基数据计算档案：Parvis Alan-Turing」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2944,9 +2807,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3736114）的「维基数据计算档案：Alan Turing Memorial」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2983,9 +2844,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4707938）的「艾倫·圖靈百年紀念會議」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3022,9 +2881,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q56273850）的「维基数据计算档案：Turing pattern」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3061,9 +2918,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4707939）的「艾倫圖靈大廈」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3100,9 +2955,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q124100093）的「维基数据计算档案：Place Alan Turing」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3139,9 +2992,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q185667）的「图灵奖」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -3179,9 +3030,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16826821）的「艾倫圖靈研究院」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3218,9 +3067,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q135609847）的「维基数据计算档案：avenue Alan Turing」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3257,9 +3104,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q47451142）的「维基数据计算档案：Alan Turing teddy bear」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3296,9 +3141,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q125154758）的「维基数据计算档案：commemorative plaque to Alan Turing」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3335,9 +3178,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q776823）的「馬克一號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3374,9 +3215,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q834849）的「离散变量自动电子计算机」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3413,9 +3252,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q169399）的「電子數值積分計算機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -3453,9 +3290,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q117184157）的「维基数据计算档案：ENIAC Six」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -3493,9 +3328,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5322872）的「EDSAC 2」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3532,9 +3365,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q514818）的「曼徹斯特小型實驗機器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3571,9 +3402,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q937690）的「Pilot ACE」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3610,9 +3439,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q522906）的「阿塔纳索夫-贝瑞计算机」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3649,9 +3476,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q173183）的「逻辑代数」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3688,9 +3513,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q242028）的「λ演算」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3727,9 +3550,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3125004）的「维基数据计算档案：HMS Colossus」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -3767,9 +3588,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q121132975）的「巨像秘鲁鲸」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -3807,9 +3626,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1111841）的「巨人级战列舰」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -3847,9 +3664,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1361263）的「新巨人」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -3887,9 +3702,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106678872）的「君士坦丁青銅像」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -3927,9 +3740,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q444762）的「巴列塔巨像」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -3967,9 +3778,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q75099048）的「维基数据计算档案：Twisted Colossus」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4007,9 +3816,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q968806）的「维基数据计算档案：Colossus-class battleship」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4047,9 +3854,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q41553）的「罗得岛巨像」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4087,9 +3892,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q22683776）的「维基数据计算档案：Apennine Colossus」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4127,9 +3930,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q60002）的「鋼人」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4167,9 +3968,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16947925）的「维基数据计算档案：Homalinotus colossus」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4207,9 +4006,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55604353）的「维基数据计算档案：Ateuchus colossus」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4247,9 +4044,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q14894562）的「维基数据计算档案：Heliocopris colossus」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4287,9 +4082,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1884526）的「维基数据计算档案：Magnus Colossus」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4327,9 +4120,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3883950）的「巨像行動」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4367,9 +4158,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109996853）的「维基数据计算档案：Views in the Levant: The Colossus of Barletta」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4407,9 +4196,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10502720）的「鬆芝」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4447,9 +4234,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5149136）的「维基数据计算档案：Colossus Bridge」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4487,9 +4272,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5359415）的「大象巨人」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4527,9 +4310,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2451255）的「维基数据计算档案：Euryabax colossus」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -4543,8 +4324,8 @@
   },
   {
     "id": "wd-q1111863",
-    "branch": "computing",
-    "zone": "ciphers-turing",
+    "branch": "aerospace",
+    "zone": "early-aviation",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1943,
@@ -4567,17 +4348,14 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1111863）的「1942型轻舰队航空母舰」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "ciphers-turing"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
-      "score": 3,
+      "score": 4,
       "matched": [
-        "colossus",
-        "turing",
-        "cipher"
+        "aircraft",
+        "航空"
       ]
     }
   }

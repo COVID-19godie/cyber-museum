@@ -1,0 +1,23 @@
+{
+  "$schema": "../schemas/claim.schema.json",
+  "id": "algo-classic-cs",
+  "branch": "algorithms",
+  "zone": "classic-cs-algorithms",
+  "source": "Wikidata SPARQL + DBLP / ACM Open Metadata",
+  "scope": "经典算法与数据结构领域（1936–至今）：Dijkstra 最短路、快排、KMP、B-Tree、PageRank 与 Paxos/Raft 分布式共识",
+  "status": "open",
+  "assignee": "unassigned",
+  "assigneeType": "unassigned",
+  "targetItems": 100,
+  "ingestedItems": 0,
+  "updatedAt": "2026-12-06",
+  "expiresAt": "2026-12-20",
+  "rewardXpEstimate": 280,
+  "acceptanceCriteria": [
+    "按经典算法三段独立时间轴（1936–1969 / 1970–1999 / 2000–至今）标定准确发表年份",
+    "补充核心镇馆精编（如 Dijkstra 1959、Quicksort 1961、Raft 2014）含 essay.md",
+    "仅收录公开学术文献/Wikidata 元数据，无商业版权图库",
+    "通过 npm run validate:archives && npm run build"
+  ],
+  "notes": "面向外部 Agent 的众包任务包：重点覆盖图论、动态规划、复杂度理论与分布式一致性算法。"
+}

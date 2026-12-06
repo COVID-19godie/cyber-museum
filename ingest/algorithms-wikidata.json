@@ -1,0 +1,2018 @@
+[
+  {
+    "id": "wd-q172891",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "year": -300,
+    "yearLabel": "300 BCE",
+    "title": {
+      "zh": "《几何原本》（欧几里得）",
+      "en": "Euclid's Elements"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q172891）· 数学基石与坐标系",
+      "en": "Wikidata & Wikipedia Reference (Q172891) · Mathematical treatise by Euclid"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q172891）的「《几何原本》（欧几里得）」权威算法史词条，归属「数学基石与坐标系」展区。核心定义：欧几里得的数学著作。英文百科摘要：The Elements is a mathematical treatise written c. 300 BC by the Ancient Greek mathematician Euclid.",
+      "en": "The Elements is a mathematical treatise written c. 300 BC by the Ancient Greek mathematician Euclid."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q172891"
+    },
+    "wikidataQid": "Q172891",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q172891",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/P.Penn._Museum_inv._E02748_Euclid%27s_Elements_2.5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "数学基石与坐标系"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q62912",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "year": 1637,
+    "yearLabel": "1637",
+    "title": {
+      "zh": "笛卡尔坐标系",
+      "en": "Cartesian coordinate system"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q62912）· 数学基石与坐标系",
+      "en": "Wikidata & Wikipedia Reference (Q62912) · Coordinate system using perpendicular axes"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q62912）的「笛卡尔坐标系」权威算法史词条，归属「数学基石与坐标系」展区。英文百科摘要：In geometry, a Cartesian coordinate system in a plane is a coordinate system that specifies each point uniquely by a pair of real numbers called coordinates, which are the signed distances to the point from two fixed perpendicular oriented lines, called coordinate lines, coordinate axes or just axes of the system. The …",
+      "en": "In geometry, a Cartesian coordinate system in a plane is a coordinate system that specifies each point uniquely by a pair of real numbers called coordinates, which are the signed distances to the point from two fixed perpendicular oriented lines, called coordinate lines, coordinate axes or just axes of the system. The point where the axes meet is called the origin and has (0, 0) as coordinates. The axes directions represent an orthogonal basis. The combination of origin and basis forms a coordinate frame called the Cartesian frame."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q62912"
+    },
+    "wikidataQid": "Q62912",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q62912",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Cartesian-coordinate-system.svg/960px-Cartesian-coordinate-system.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "数学基石与坐标系"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q62494",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "year": 1671,
+    "yearLabel": "1671",
+    "title": {
+      "zh": "极坐标系",
+      "en": "Polar coordinate system"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q62494）· 数学基石与坐标系",
+      "en": "Wikidata & Wikipedia Reference (Q62494) · Coordinates comprising a distance and an angle"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q62494）的「极坐标系」权威算法史词条，归属「数学基石与坐标系」展区。核心定义：在平面内由极点、极轴和极径组成的坐标系。英文百科摘要：In mathematics, the polar coordinate system specifies a given point in a plane by using a distance and an angle as its two coordinates. These arethe point's distance from a reference point called the pole, and\nthe point's direction from the pole relative to the direction of the polar axis, a ray drawn from the pole.",
+      "en": "In mathematics, the polar coordinate system specifies a given point in a plane by using a distance and an angle as its two coordinates. These arethe point's distance from a reference point called the pole, and\nthe point's direction from the pole relative to the direction of the polar axis, a ray drawn from the pole."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q62494"
+    },
+    "wikidataQid": "Q62494",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q62494",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Examples_of_Polar_Coordinates.svg/960px-Examples_of_Polar_Coordinates.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "数学基石与坐标系"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q12479",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "year": -300,
+    "yearLabel": "300 BCE",
+    "title": {
+      "zh": "数论",
+      "en": "Number theory"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q12479）· 数学基石与坐标系",
+      "en": "Wikidata & Wikipedia Reference (Q12479) · Branch of pure mathematics"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q12479）的「数论」权威算法史词条，归属「数学基石与坐标系」展区。核心定义：純數學的一個分支主要致力於整數的研究。英文百科摘要：Number theory is a branch of mathematics devoted primarily to the study of the integers and arithmetic functions. Number theorists study prime numbers as well as the properties of mathematical objects constructed from integers, or defined as generalizations of the integers.",
+      "en": "Number theory is a branch of mathematics devoted primarily to the study of the integers and arithmetic functions. Number theorists study prime numbers as well as the properties of mathematical objects constructed from integers, or defined as generalizations of the integers."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q12479"
+    },
+    "wikidataQid": "Q12479",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q12479",
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0b/A_150x150_Ulam_spiral_of_dots_with_varying_widths_%28emphasis_primes%29.svg/960px-A_150x150_Ulam_spiral_of_dots_with_varying_widths_%28emphasis_primes%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "数学基石与坐标系"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q134787",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "year": 1637,
+    "yearLabel": "1637",
+    "title": {
+      "zh": "解析几何",
+      "en": "Analytic geometry"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q134787）· 数学基石与坐标系",
+      "en": "Wikidata & Wikipedia Reference (Q134787) · Study of geometry using a coordinate system"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q134787）的「解析几何」权威算法史词条，归属「数学基石与坐标系」展区。英文百科摘要：In mathematics, analytic geometry, also known as coordinate geometry or Cartesian geometry, is the study of geometry using a coordinate system. This contrasts with synthetic geometry.",
+      "en": "In mathematics, analytic geometry, also known as coordinate geometry or Cartesian geometry, is the study of geometry using a coordinate system. This contrasts with synthetic geometry."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q134787"
+    },
+    "wikidataQid": "Q134787",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q134787",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "数学基石与坐标系"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q177898",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "year": -240,
+    "yearLabel": "240 BCE",
+    "title": {
+      "zh": "埃拉托斯特尼筛法",
+      "en": "Sieve of Eratosthenes"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q177898）· 数学基石与坐标系",
+      "en": "Wikidata & Wikipedia Reference (Q177898) · Ancient algorithm for generating prime numbers"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q177898）的「埃拉托斯特尼筛法」权威算法史词条，归属「数学基石与坐标系」展区。英文百科摘要：In mathematics, the sieve of Eratosthenes is an ancient algorithm for finding all prime numbers up to any given limit.",
+      "en": "In mathematics, the sieve of Eratosthenes is an ancient algorithm for finding all prime numbers up to any given limit."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q177898"
+    },
+    "wikidataQid": "Q177898",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q177898",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Animation_Sieve_of_Eratosth.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "数学基石与坐标系"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q11518",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "year": -500,
+    "yearLabel": "500 BCE",
+    "title": {
+      "zh": "勾股定理（毕达哥拉斯定理）",
+      "en": "Pythagorean theorem"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q11518）· 数学基石与坐标系",
+      "en": "Wikidata & Wikipedia Reference (Q11518) · Relation between sides of a right triangle"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q11518）的「勾股定理（毕达哥拉斯定理）」权威算法史词条，归属「数学基石与坐标系」展区。核心定义：几何定理。英文百科摘要：In mathematics, the Pythagorean theorem or Pythagoras's theorem is a fundamental relation in Euclidean geometry between the three sides of a right triangle. It states that the area of the square whose side is the hypotenuse is equal to the sum of the areas of the squares on the other two sides.",
+      "en": "In mathematics, the Pythagorean theorem or Pythagoras's theorem is a fundamental relation in Euclidean geometry between the three sides of a right triangle. It states that the area of the square whose side is the hypotenuse is equal to the sum of the areas of the squares on the other two sides."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q11518"
+    },
+    "wikidataQid": "Q11518",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q11518",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Pythagorean.svg/960px-Pythagorean.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "数学基石与坐标系"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q82571",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "year": 1844,
+    "yearLabel": "1844",
+    "title": {
+      "zh": "线性代数",
+      "en": "Linear algebra"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q82571）· 向量、矩阵与线性代数",
+      "en": "Wikidata & Wikipedia Reference (Q82571) · Branch of mathematics"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q82571）的「线性代数」权威算法史词条，归属「向量、矩阵与线性代数」展区。核心定义：研究向量空间与线性变换的数学分支。英文百科摘要：Linear algebra is the branch of mathematics concerning linear equations such as\n\nlinear maps such as the following:\n\nand their representations in vector spaces and through matrices.",
+      "en": "Linear algebra is the branch of mathematics concerning linear equations such as\n\nlinear maps such as the following:\n\nand their representations in vector spaces and through matrices."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q82571"
+    },
+    "wikidataQid": "Q82571",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q82571",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Linear_subspaces_with_shading.svg/330px-Linear_subspaces_with_shading.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "向量、矩阵与线性代数"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q125977",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "year": 1888,
+    "yearLabel": "1888",
+    "title": {
+      "zh": "向量空间",
+      "en": "Vector space"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q125977）· 向量、矩阵与线性代数",
+      "en": "Wikidata & Wikipedia Reference (Q125977) · Algebraic structure in linear algebra"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q125977）的「向量空间」权威算法史词条，归属「向量、矩阵与线性代数」展区。英文百科摘要：In mathematics, a vector space is a set whose elements, often called vectors, can be added together and multiplied (\"scaled\") by numbers called scalars. The operations of vector addition and scalar multiplication must satisfy certain requirements, called vector axioms. Real vector spaces and complex vector spaces are k…",
+      "en": "In mathematics, a vector space is a set whose elements, often called vectors, can be added together and multiplied (\"scaled\") by numbers called scalars. The operations of vector addition and scalar multiplication must satisfy certain requirements, called vector axioms. Real vector spaces and complex vector spaces are kinds of vector spaces based on different kinds of scalars: real numbers and complex numbers. Scalars can also be, more generally, elements of any field."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q125977"
+    },
+    "wikidataQid": "Q125977",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q125977",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Vector_add_scale.svg/960px-Vector_add_scale.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "向量、矩阵与线性代数"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q1049914",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "year": 1812,
+    "yearLabel": "1812",
+    "title": {
+      "zh": "矩阵乘法",
+      "en": "Matrix multiplication"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q1049914）· 向量、矩阵与线性代数",
+      "en": "Wikidata & Wikipedia Reference (Q1049914) · Mathematical operation in linear algebra"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q1049914）的「矩阵乘法」权威算法史词条，归属「向量、矩阵与线性代数」展区。英文百科摘要：In mathematics, specifically in linear algebra, matrix multiplication is a binary operation that produces a matrix from two matrices. For matrix multiplication, the number of columns in the first matrix must be equal to the number of rows in the second matrix. The resulting matrix, known as the matrix product, has the …",
+      "en": "In mathematics, specifically in linear algebra, matrix multiplication is a binary operation that produces a matrix from two matrices. For matrix multiplication, the number of columns in the first matrix must be equal to the number of rows in the second matrix. The resulting matrix, known as the matrix product, has the number of rows of the first and the number of columns of the second matrix. The product of matrices A and B is denoted as AB."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q1049914"
+    },
+    "wikidataQid": "Q1049914",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q1049914",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Matrix_multiplication_qtl1.svg/960px-Matrix_multiplication_qtl1.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "向量、矩阵与线性代数"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q190524",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "year": 1904,
+    "yearLabel": "1904",
+    "title": {
+      "zh": "特征值与特征向量",
+      "en": "Eigenvalues and eigenvectors"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q190524）· 向量、矩阵与线性代数",
+      "en": "Wikidata & Wikipedia Reference (Q190524) · Concepts from linear algebra"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q190524）的「特征值与特征向量」权威算法史词条，归属「向量、矩阵与线性代数」展区。核心定义：在线性代数中，线性算子或矩阵的特征向量是指经过该算子变换后，变换后的向量仍是原向量自身与标量倍数的乘积，从而保持其方向；该标量乘数被称为特征值。英文百科摘要：In linear algebra, an eigenvector or characteristic vector is a (nonzero) vector that has its direction unchanged by a given linear transformation. More precisely, an eigenvector of a linear transformation is scaled by a constant factor when the linear transformation is applied to it: ⁠⁠. The corresponding eigenvalue, …",
+      "en": "In linear algebra, an eigenvector or characteristic vector is a (nonzero) vector that has its direction unchanged by a given linear transformation. More precisely, an eigenvector of a linear transformation is scaled by a constant factor when the linear transformation is applied to it: ⁠⁠. The corresponding eigenvalue, characteristic value, or characteristic root is the multiplying factor."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q190524"
+    },
+    "wikidataQid": "Q190524",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q190524",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "向量、矩阵与线性代数"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q420904",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "year": 1873,
+    "yearLabel": "1873",
+    "title": {
+      "zh": "奇异值分解（SVD）",
+      "en": "Singular value decomposition"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q420904）· 向量、矩阵与线性代数",
+      "en": "Wikidata & Wikipedia Reference (Q420904) · Matrix decomposition"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q420904）的「奇异值分解（SVD）」权威算法史词条，归属「向量、矩阵与线性代数」展区。核心定义：一種矩陣分解方式。英文百科摘要：In linear algebra, the singular value decomposition (SVD) is a factorization of a real or complex matrix into a rotation, followed by a scaling, followed by another rotation. It generalizes the eigendecomposition of a square normal matrix with an orthonormal eigenbasis to any ⁠⁠ matrix. It is related to the polar decom…",
+      "en": "In linear algebra, the singular value decomposition (SVD) is a factorization of a real or complex matrix into a rotation, followed by a scaling, followed by another rotation. It generalizes the eigendecomposition of a square normal matrix with an orthonormal eigenbasis to any ⁠⁠ matrix. It is related to the polar decomposition, and is a common means for implementing low-rank approximation for matrices."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q420904"
+    },
+    "wikidataQid": "Q420904",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q420904",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Singular-Value-Decomposition.svg/960px-Singular-Value-Decomposition.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "向量、矩阵与线性代数"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q173853",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "year": 1843,
+    "yearLabel": "1843",
+    "title": {
+      "zh": "四元数",
+      "en": "Quaternion"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q173853）· 向量、矩阵与线性代数",
+      "en": "Wikidata & Wikipedia Reference (Q173853) · Four-dimensional number system"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q173853）的「四元数」权威算法史词条，归属「向量、矩阵与线性代数」展区。核心定义：数字类型。英文百科摘要：In mathematics, the quaternions form a number system similar to the complex numbers, with the usual arithmetical operations of addition, subtraction, multiplication, and division, but with four real-number components instead of two. Unlike with the complex numbers, quaternion multiplication is not commutative, meaning …",
+      "en": "In mathematics, the quaternions form a number system similar to the complex numbers, with the usual arithmetical operations of addition, subtraction, multiplication, and division, but with four real-number components instead of two. Unlike with the complex numbers, quaternion multiplication is not commutative, meaning that the result of multiplying two quaternions depends on their order. Quaternions can be used to represent vectors in three-dimensional space, which provides a definition of the quotient of two vectors."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q173853"
+    },
+    "wikidataQid": "Q173853",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q173853",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Cayley_Q8_multiplication_graph.svg/960px-Cayley_Q8_multiplication_graph.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "向量、矩阵与线性代数"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q2658",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "year": 1810,
+    "yearLabel": "1810",
+    "title": {
+      "zh": "高斯消元法",
+      "en": "Gaussian elimination"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q2658）· 向量、矩阵与线性代数",
+      "en": "Wikidata & Wikipedia Reference (Q2658) · Algorithm for solving systems of linear equations"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q2658）的「高斯消元法」权威算法史词条，归属「向量、矩阵与线性代数」展区。核心定义：求解线性方程组的算法。英文百科摘要：In mathematics, Gaussian elimination, also known as row reduction, is an algorithm for solving systems of linear equations. It consists of a sequence of row-wise operations performed on the corresponding matrix of coefficients. This method can also be used to compute the rank of a matrix, the determinant of a square ma…",
+      "en": "In mathematics, Gaussian elimination, also known as row reduction, is an algorithm for solving systems of linear equations. It consists of a sequence of row-wise operations performed on the corresponding matrix of coefficients. This method can also be used to compute the rank of a matrix, the determinant of a square matrix, and the inverse of an invertible matrix. The method is named after Carl Friedrich Gauss (1777–1855)."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q2658"
+    },
+    "wikidataQid": "Q2658",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q2658",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Gaussian_elimination_animated.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "向量、矩阵与线性代数"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q149972",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "year": 1684,
+    "yearLabel": "1684",
+    "title": {
+      "zh": "微积分",
+      "en": "Calculus"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q149972）· 微积分、概率与优化",
+      "en": "Wikidata & Wikipedia Reference (Q149972) · Branch of mathematics"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q149972）的「微积分」权威算法史词条，归属「微积分、概率与优化」展区。核心定义：数学分支。英文百科摘要：Calculus is the branch of mathematics that studies continuous change, and is the principal precursor of modern mathematical analysis. Originally called infinitesimal calculus or the calculus of infinitesimals, it has two major branches, differential calculus and integral calculus. Differential calculus studies instanta…",
+      "en": "Calculus is the branch of mathematics that studies continuous change, and is the principal precursor of modern mathematical analysis. Originally called infinitesimal calculus or the calculus of infinitesimals, it has two major branches, differential calculus and integral calculus. Differential calculus studies instantaneous rates of change and slopes of curves; integral calculus studies accumulation of quantities and areas under or between curves. These two branches are related to each other by the fundamental theorem of calculus. Calculus uses convergence of infinite sequences and infinite series to a well-defined mathematical limit."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q149972"
+    },
+    "wikidataQid": "Q149972",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q149972",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "微积分、概率与优化"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q11214",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "year": 1675,
+    "yearLabel": "1675",
+    "title": {
+      "zh": "微分方程",
+      "en": "Differential equation"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q11214）· 微积分、概率与优化",
+      "en": "Wikidata & Wikipedia Reference (Q11214) · Type of functional equation (mathematics)"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q11214）的「微分方程」权威算法史词条，归属「微积分、概率与优化」展区。核心定义：含有未知函数及其导数的关系式。英文百科摘要：In mathematics, a differential equation is an equation that relates one or more unknown functions and their derivatives. In applications, the functions generally represent physical quantities, the derivatives represent their rates of change, and the differential equation defines a relationship between the two. Such rel…",
+      "en": "In mathematics, a differential equation is an equation that relates one or more unknown functions and their derivatives. In applications, the functions generally represent physical quantities, the derivatives represent their rates of change, and the differential equation defines a relationship between the two. Such relations are common in mathematical models and scientific laws; therefore, differential equations play a prominent role in many disciplines including engineering, physics, economics, and biology."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q11214"
+    },
+    "wikidataQid": "Q11214",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q11214",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "微积分、概率与优化"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q182505",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "year": 1763,
+    "yearLabel": "1763",
+    "title": {
+      "zh": "贝叶斯定理",
+      "en": "Bayes' theorem"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q182505）· 微积分、概率与优化",
+      "en": "Wikidata & Wikipedia Reference (Q182505) · Mathematical rule for inverting probabilities"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q182505）的「贝叶斯定理」权威算法史词条，归属「微积分、概率与优化」展区。核心定义：概率论中的定理。英文百科摘要：In probability theory, Bayes' theorem, named after Thomas Bayes, gives a mathematical rule for inverting conditional probabilities, allowing the probability of a cause to be found given its effect. For example, with Bayes' theorem, the probability that a patient has a disease given that they tested positive for that di…",
+      "en": "In probability theory, Bayes' theorem, named after Thomas Bayes, gives a mathematical rule for inverting conditional probabilities, allowing the probability of a cause to be found given its effect. For example, with Bayes' theorem, the probability that a patient has a disease given that they tested positive for that disease can be found using the probability that the test yields a positive result when the disease is present. The theorem was developed in the 18th century by Bayes and independently by Pierre-Simon Laplace."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q182505"
+    },
+    "wikidataQid": "Q182505",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q182505",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "微积分、概率与优化"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q1199743",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "year": 1847,
+    "yearLabel": "1847",
+    "title": {
+      "zh": "梯度下降法",
+      "en": "Gradient descent"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q1199743）· 微积分、概率与优化",
+      "en": "Wikidata & Wikipedia Reference (Q1199743) · Optimization algorithm"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q1199743）的「梯度下降法」权威算法史词条，归属「微积分、概率与优化」展区。英文百科摘要：Gradient descent is a method for unconstrained mathematical optimization. It is a first-order iterative algorithm for minimizing a differentiable multivariate function.",
+      "en": "Gradient descent is a method for unconstrained mathematical optimization. It is a first-order iterative algorithm for minimizing a differentiable multivariate function."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q1199743"
+    },
+    "wikidataQid": "Q1199743",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q1199743",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Gradient_Descent_in_2D.webm/500px-Gradient_Descent_in_2D.webm.jpg"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "微积分、概率与优化"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q798503",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "year": 1986,
+    "yearLabel": "1986",
+    "title": {
+      "zh": "反向传播算法",
+      "en": "Backpropagation"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q798503）· 微积分、概率与优化",
+      "en": "Wikidata & Wikipedia Reference (Q798503) · Optimization algorithm for artificial neural networks"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q798503）的「反向传播算法」权威算法史词条，归属「微积分、概率与优化」展区。核心定义：人工神經網絡的優化算法。英文百科摘要：In machine learning, backpropagation is a gradient computation method commonly used for training a neural network in computing parameter updates.",
+      "en": "In machine learning, backpropagation is a gradient computation method commonly used for training a neural network in computing parameter updates."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q798503"
+    },
+    "wikidataQid": "Q798503",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q798503",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "微积分、概率与优化"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q463359",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "year": 1960,
+    "yearLabel": "1960",
+    "title": {
+      "zh": "凸优化",
+      "en": "Convex optimization"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q463359）· 微积分、概率与优化",
+      "en": "Wikidata & Wikipedia Reference (Q463359) · Subfield of mathematical optimization"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q463359）的「凸优化」权威算法史词条，归属「微积分、概率与优化」展区。英文百科摘要：Convex optimization is a subfield of mathematical optimization that studies the problem of minimizing convex functions over convex sets. Many classes of convex optimization problems admit polynomial-time algorithms, whereas mathematical optimization is in general NP-hard.",
+      "en": "Convex optimization is a subfield of mathematical optimization that studies the problem of minimizing convex functions over convex sets. Many classes of convex optimization problems admit polynomial-time algorithms, whereas mathematical optimization is in general NP-hard."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q463359"
+    },
+    "wikidataQid": "Q463359",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q463359",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "微积分、概率与优化"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q8548",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "year": 1959,
+    "yearLabel": "1959",
+    "title": {
+      "zh": "迪杰斯特拉最短路径算法",
+      "en": "Dijkstra's algorithm"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q8548）· 经典算法与统计机器翻译",
+      "en": "Wikidata & Wikipedia Reference (Q8548) · Algorithm for finding shortest paths"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q8548）的「迪杰斯特拉最短路径算法」权威算法史词条，归属「经典算法与统计机器翻译」展区。核心定义：一种图搜索算法，用于寻找两点间的最短路。英文百科摘要：Dijkstra's algorithm is an algorithm for finding the shortest paths between nodes in a weighted graph, which may represent, for example, a road network. It was conceived by computer scientist Edsger W. Dijkstra in 1956 and published three years later.",
+      "en": "Dijkstra's algorithm is an algorithm for finding the shortest paths between nodes in a weighted graph, which may represent, for example, a road network. It was conceived by computer scientist Edsger W. Dijkstra in 1956 and published three years later."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q8548"
+    },
+    "wikidataQid": "Q8548",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q8548",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Dijkstra_Animation.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "经典算法与统计机器翻译"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q486598",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "year": 1959,
+    "yearLabel": "1959",
+    "title": {
+      "zh": "快速排序（Quicksort）",
+      "en": "Quicksort"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q486598）· 经典算法与统计机器翻译",
+      "en": "Wikidata & Wikipedia Reference (Q486598) · Divide and conquer sorting algorithm"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q486598）的「快速排序（Quicksort）」权威算法史词条，归属「经典算法与统计机器翻译」展区。核心定义：平均情況最優分治法和比較排序算法。英文百科摘要：Quicksort is an efficient, general-purpose sorting algorithm. Quicksort was developed by British computer scientist Tony Hoare in 1959 and published in 1961. It is still a commonly used algorithm for sorting. Overall, it is slightly faster than merge sort and heapsort for randomized data, particularly on larger distrib…",
+      "en": "Quicksort is an efficient, general-purpose sorting algorithm. Quicksort was developed by British computer scientist Tony Hoare in 1959 and published in 1961. It is still a commonly used algorithm for sorting. Overall, it is slightly faster than merge sort and heapsort for randomized data, particularly on larger distributions."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q486598"
+    },
+    "wikidataQid": "Q486598",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q486598",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Sorting_quicksort_anim.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "经典算法与统计机器翻译"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q380679",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "year": 1953,
+    "yearLabel": "1953",
+    "title": {
+      "zh": "动态规划",
+      "en": "Dynamic programming"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q380679）· 经典算法与统计机器翻译",
+      "en": "Wikidata & Wikipedia Reference (Q380679) · Problem optimization method"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q380679）的「动态规划」权威算法史词条，归属「经典算法与统计机器翻译」展区。英文百科摘要：Dynamic programming (DP) is both a mathematical optimization method and an algorithmic paradigm. The method was developed by Richard Bellman in the 1950s and has found applications in numerous fields, such as aerospace engineering and economics.",
+      "en": "Dynamic programming (DP) is both a mathematical optimization method and an algorithmic paradigm. The method was developed by Richard Bellman in the 1950s and has found applications in numerous fields, such as aerospace engineering and economics."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q380679"
+    },
+    "wikidataQid": "Q380679",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q380679",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Shortest_path_optimal_substructure.svg/250px-Shortest_path_optimal_substructure.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "经典算法与统计机器翻译"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q623950",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "year": 1965,
+    "yearLabel": "1965",
+    "title": {
+      "zh": "快速傅里叶变换（FFT）",
+      "en": "Fast Fourier transform"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q623950）· 经典算法与统计机器翻译",
+      "en": "Wikidata & Wikipedia Reference (Q623950) · Discrete Fourier transform algorithm"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q623950）的「快速傅里叶变换（FFT）」权威算法史词条，归属「经典算法与统计机器翻译」展区。核心定义：快速計算序列的離散傅立葉變換或其逆變換的方法。英文百科摘要：A fast Fourier transform (FFT) is an algorithm that computes the discrete Fourier transform (DFT), or its inverse (IDFT), of a sequence. A Fourier transform converts a signal from its original domain to a representation in the frequency domain and vice versa.",
+      "en": "A fast Fourier transform (FFT) is an algorithm that computes the discrete Fourier transform (DFT), or its inverse (IDFT), of a sequence. A Fourier transform converts a signal from its original domain to a representation in the frequency domain and vice versa."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q623950"
+    },
+    "wikidataQid": "Q623950",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q623950",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/DIT-FFT-butterfly.svg/330px-DIT-FFT-butterfly.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "经典算法与统计机器翻译"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q3245113",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "year": 1988,
+    "yearLabel": "1988",
+    "title": {
+      "zh": "统计机器翻译（SMT）",
+      "en": "Statistical machine translation"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q3245113）· 经典算法与统计机器翻译",
+      "en": "Wikidata & Wikipedia Reference (Q3245113) · Machine translation paradigm"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q3245113）的「统计机器翻译（SMT）」权威算法史词条，归属「经典算法与统计机器翻译」展区。英文百科摘要：Statistical machine translation (SMT) is a machine translation approach where translations are generated on the basis of statistical models whose parameters are derived from the analysis of bilingual text corpora. The statistical approach contrasts with the rule-based approaches to machine translation as well as with e…",
+      "en": "Statistical machine translation (SMT) is a machine translation approach where translations are generated on the basis of statistical models whose parameters are derived from the analysis of bilingual text corpora. The statistical approach contrasts with the rule-based approaches to machine translation as well as with example-based machine translation, which it superseded. Rule-based approaches required explicit description of each linguistic rule, which was costly and often did not generalize to other languages."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q3245113"
+    },
+    "wikidataQid": "Q3245113",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q3245113",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "经典算法与统计机器翻译"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q41589189",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "year": 2014,
+    "yearLabel": "2014",
+    "title": {
+      "zh": "Seq2Seq 序列到序列模型",
+      "en": "Seq2seq"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q41589189）· 经典算法与统计机器翻译",
+      "en": "Wikidata & Wikipedia Reference (Q41589189) · Family of machine learning approaches"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q41589189）的「Seq2Seq 序列到序列模型」权威算法史词条，归属「经典算法与统计机器翻译」展区。核心定义：將序列映射到序列的機器學習模型。英文百科摘要：In machine learning and natural language processing, seq2seq is a family of approaches that uses sequence transformation, i.e., it turns an input sequence into an output sequence. Originally developed by Lê Viết Quốc, a Vietnamese computer scientist and a machine learning pioneer at Google Brain, this framework has bec…",
+      "en": "In machine learning and natural language processing, seq2seq is a family of approaches that uses sequence transformation, i.e., it turns an input sequence into an output sequence. Originally developed by Lê Viết Quốc, a Vietnamese computer scientist and a machine learning pioneer at Google Brain, this framework has become foundational in many modern AI systems. Applications include language translation, image captioning, conversational models, speech recognition, and text summarization."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q41589189"
+    },
+    "wikidataQid": "Q41589189",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q41589189",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Seq2seq_with_RNN_and_attention_mechanism.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "经典算法与统计机器翻译"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q131222",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "year": 1948,
+    "yearLabel": "1948",
+    "title": {
+      "zh": "信息论（香农）",
+      "en": "Information theory"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q131222）· 经典算法与统计机器翻译",
+      "en": "Wikidata & Wikipedia Reference (Q131222) · Scientific study of digital information"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q131222）的「信息论（香农）」权威算法史词条，归属「经典算法与统计机器翻译」展区。核心定义：數學理論，來自於機率論和統計學領域。英文百科摘要：Information theory is the mathematical study of the quantification, storage, and communication of a particular type of mathematically defined information. The field was established and formalized by Claude Shannon in the 1940s, though early contributions were made in the 1920s through the works of Harry Nyquist and Ral…",
+      "en": "Information theory is the mathematical study of the quantification, storage, and communication of a particular type of mathematically defined information. The field was established and formalized by Claude Shannon in the 1940s, though early contributions were made in the 1920s through the works of Harry Nyquist and Ralph Hartley."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q131222"
+    },
+    "wikidataQid": "Q131222",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q131222",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "经典算法与统计机器翻译"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q181551",
+    "branch": "algorithms",
+    "zone": "cryptography-security",
+    "year": 1977,
+    "yearLabel": "1977",
+    "title": {
+      "zh": "RSA 公钥密码体制",
+      "en": "RSA cryptosystem"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q181551）· 密码学与信息安全",
+      "en": "Wikidata & Wikipedia Reference (Q181551) · Algorithm for public-key cryptography"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q181551）的「RSA 公钥密码体制」权威算法史词条，归属「密码学与信息安全」展区。核心定义：一種被廣泛利用的加密演算法。英文百科摘要：The RSA (Rivest–Shamir–Adleman) cryptosystem is a family of public-key cryptosystems, widely used for secure data transmission. The initialism \"RSA\" comes from the last-names of Ron Rivest, Adi Shamir and Leonard Adleman, who publicly described the algorithm in 1977. An equivalent system was developed secretly in 1973 …",
+      "en": "The RSA (Rivest–Shamir–Adleman) cryptosystem is a family of public-key cryptosystems, widely used for secure data transmission. The initialism \"RSA\" comes from the last-names of Ron Rivest, Adi Shamir and Leonard Adleman, who publicly described the algorithm in 1977. An equivalent system was developed secretly in 1973 at Government Communications Headquarters (GCHQ), the British signals intelligence agency, by the English mathematician Clifford Cocks. That system was declassified in 1997."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q181551"
+    },
+    "wikidataQid": "Q181551",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q181551",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "密码学与信息安全"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q623447",
+    "branch": "algorithms",
+    "zone": "cryptography-security",
+    "year": 1976,
+    "yearLabel": "1976",
+    "title": {
+      "zh": "Diffie-Hellman 密钥交换",
+      "en": "Diffie–Hellman key exchange"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q623447）· 密码学与信息安全",
+      "en": "Wikidata & Wikipedia Reference (Q623447) · Method of exchanging cryptographic keys"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q623447）的「Diffie-Hellman 密钥交换」权威算法史词条，归属「密码学与信息安全」展区。核心定义：让双方在没有对方预先信息的条件下建立一个密钥的一种安全协议。英文百科摘要：Diffie–Hellman (DH) key exchange is a mathematical method of securely generating a symmetric cryptographic key over a public channel. It is named after Whitfield Diffie and Martin Hellman who published it in 1976. DH is one of the earliest practical examples of key exchange implemented within the field of cryptography.",
+      "en": "Diffie–Hellman (DH) key exchange is a mathematical method of securely generating a symmetric cryptographic key over a public channel. It is named after Whitfield Diffie and Martin Hellman who published it in 1976. DH is one of the earliest practical examples of key exchange implemented within the field of cryptography."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q623447"
+    },
+    "wikidataQid": "Q623447",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q623447",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/DiffieHellman.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "密码学与信息安全"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q1048911",
+    "branch": "algorithms",
+    "zone": "cryptography-security",
+    "year": 1985,
+    "yearLabel": "1985",
+    "title": {
+      "zh": "椭圆曲线密码学（ECC）",
+      "en": "Elliptic-curve cryptography"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q1048911）· 密码学与信息安全",
+      "en": "Wikidata & Wikipedia Reference (Q1048911) · Approach to public-key cryptography"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q1048911）的「椭圆曲线密码学（ECC）」权威算法史词条，归属「密码学与信息安全」展区。核心定义：基于有限域椭圆曲线代数结构的公钥密码学方法。英文百科摘要：Elliptic-curve cryptography (ECC) is an approach to public-key cryptography based on the algebraic structure of elliptic curves over finite fields. ECC allows smaller keys to provide equivalent security, compared to cryptosystems based on modular exponentiation in finite fields, such as the RSA cryptosystem and ElGamal…",
+      "en": "Elliptic-curve cryptography (ECC) is an approach to public-key cryptography based on the algebraic structure of elliptic curves over finite fields. ECC allows smaller keys to provide equivalent security, compared to cryptosystems based on modular exponentiation in finite fields, such as the RSA cryptosystem and ElGamal cryptosystem. Elliptic curves are applicable for key agreement, digital signatures, pseudo-random generators and other tasks. Indirectly, they can be used for encryption by combining the key agreement with a symmetric encryption scheme. They are also used in several integer factorization algorithms that have applications in cryptography, such as Lenstra elliptic-curve factorization."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q1048911"
+    },
+    "wikidataQid": "Q1048911",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q1048911",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Elliptic_curve_simple.svg/250px-Elliptic_curve_simple.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "密码学与信息安全"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q1968605",
+    "branch": "algorithms",
+    "zone": "cryptography-security",
+    "year": 2001,
+    "yearLabel": "2001",
+    "title": {
+      "zh": "SHA-2 / SHA-256 安全散列算法",
+      "en": "SHA-2"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q1968605）· 密码学与信息安全",
+      "en": "Wikidata & Wikipedia Reference (Q1968605) · Set of cryptographic hash functions"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q1968605）的「SHA-2 / SHA-256 安全散列算法」权威算法史词条，归属「密码学与信息安全」展区。核心定义：加密散列函數集。英文百科摘要：SHA-2 is a set of cryptographic hash functions designed by the United States National Security Agency (NSA) and first published in 2001. They are built using the Merkle–Damgård construction, from a one-way compression function itself built using the Davies–Meyer structure from a specialized block cipher.",
+      "en": "SHA-2 is a set of cryptographic hash functions designed by the United States National Security Agency (NSA) and first published in 2001. They are built using the Merkle–Damgård construction, from a one-way compression function itself built using the Davies–Meyer structure from a specialized block cipher."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q1968605"
+    },
+    "wikidataQid": "Q1968605",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q1968605",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/SHA-2.svg/960px-SHA-2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "密码学与信息安全"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q191943",
+    "branch": "algorithms",
+    "zone": "cryptography-security",
+    "year": 1985,
+    "yearLabel": "1985",
+    "title": {
+      "zh": "零知识证明",
+      "en": "Zero-knowledge proof"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q191943）· 密码学与信息安全",
+      "en": "Wikidata & Wikipedia Reference (Q191943) · Proving validity without revealing other data"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q191943）的「零知识证明」权威算法史词条，归属「密码学与信息安全」展区。英文百科摘要：In cryptography, a zero-knowledge proof is a protocol in which one party can convince another party that some given statement is true, without conveying to the verifier any information beyond the mere fact of that statement's truth. The intuition behind the nontriviality of zero-knowledge proofs is that it is trivial t…",
+      "en": "In cryptography, a zero-knowledge proof is a protocol in which one party can convince another party that some given statement is true, without conveying to the verifier any information beyond the mere fact of that statement's truth. The intuition behind the nontriviality of zero-knowledge proofs is that it is trivial to prove possession of the relevant information simply by revealing it; the hard part is to prove this possession without revealing this information."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q191943"
+    },
+    "wikidataQid": "Q191943",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q191943",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "密码学与信息安全"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q190746",
+    "branch": "algorithms",
+    "zone": "cryptography-security",
+    "year": 2001,
+    "yearLabel": "2001",
+    "title": {
+      "zh": "高级加密标准（AES）",
+      "en": "Advanced Encryption Standard"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q190746）· 密码学与信息安全",
+      "en": "Wikidata & Wikipedia Reference (Q190746) · Standard for the encryption of electronic data"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q190746）的「高级加密标准（AES）」权威算法史词条，归属「密码学与信息安全」展区。核心定义：分組密碼標準。英文百科摘要：The Advanced Encryption Standard (AES), occasionally still referred to by its original name, Rijndael, is a specification for the encryption of electronic data established by the US National Institute of Standards and Technology (NIST). The most recent incarnation of the Advanced Encryption Standard was adopted in 2001…",
+      "en": "The Advanced Encryption Standard (AES), occasionally still referred to by its original name, Rijndael, is a specification for the encryption of electronic data established by the US National Institute of Standards and Technology (NIST). The most recent incarnation of the Advanced Encryption Standard was adopted in 2001."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q190746"
+    },
+    "wikidataQid": "Q190746",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q190746",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/AES_%28Rijndael%29_Round_Function.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "密码学与信息安全"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q619942",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "year": 1980,
+    "yearLabel": "1980",
+    "title": {
+      "zh": "光线追踪（Ray Tracing）",
+      "en": "Ray tracing (graphics)"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q619942）· 计算机图形学与渲染",
+      "en": "Wikidata & Wikipedia Reference (Q619942) · Rendering method"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q619942）的「光线追踪（Ray Tracing）」权威算法史词条，归属「计算机图形学与渲染」展区。核心定义：渲染方法。英文百科摘要：In 3D computer graphics, ray tracing is a technique for modeling light transport for use in a wide variety of rendering algorithms for generating digital images.",
+      "en": "In 3D computer graphics, ray tracing is a technique for modeling light transport for use in a wide variety of rendering algorithms for generating digital images."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q619942"
+    },
+    "wikidataQid": "Q619942",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q619942",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Recursive_raytrace_of_a_sphere.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "计算机图形学与渲染"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q263369",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "year": 1986,
+    "yearLabel": "1986",
+    "title": {
+      "zh": "Kajiya 渲染方程",
+      "en": "Rendering equation"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q263369）· 计算机图形学与渲染",
+      "en": "Wikidata & Wikipedia Reference (Q263369) · Integral equation"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q263369）的「Kajiya 渲染方程」权威算法史词条，归属「计算机图形学与渲染」展区。英文百科摘要：In computer graphics, the rendering equation is an integral equation that expresses the amount of light leaving a point on a surface as the sum of emitted light and reflected light. It was independently introduced into computer graphics by David Immel et al. and James Kajiya in 1986. The equation is important in the th…",
+      "en": "In computer graphics, the rendering equation is an integral equation that expresses the amount of light leaving a point on a surface as the sum of emitted light and reflected light. It was independently introduced into computer graphics by David Immel et al. and James Kajiya in 1986. The equation is important in the theory of physically based rendering, describing the relationships between the bidirectional reflectance distribution function (BRDF) and the radiometric quantities used in rendering."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q263369"
+    },
+    "wikidataQid": "Q263369",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q263369",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Rendering_eq.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "计算机图形学与渲染"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q214728",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "year": 1962,
+    "yearLabel": "1962",
+    "title": {
+      "zh": "贝塞尔曲线（Bézier Curve）",
+      "en": "Bézier curve"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q214728）· 计算机图形学与渲染",
+      "en": "Wikidata & Wikipedia Reference (Q214728) · Curve used in computer graphics and related fields"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q214728）的「贝塞尔曲线（Bézier Curve）」权威算法史词条，归属「计算机图形学与渲染」展区。英文百科摘要：A Bézier curve is a parametric curve used in computer graphics and related fields. A sequence of discrete \"control points\" defines a smooth, continuous curve by means of a formula. Usually the curve is intended to approximate a real-world shape that otherwise has no mathematical representation or whose representation i…",
+      "en": "A Bézier curve is a parametric curve used in computer graphics and related fields. A sequence of discrete \"control points\" defines a smooth, continuous curve by means of a formula. Usually the curve is intended to approximate a real-world shape that otherwise has no mathematical representation or whose representation is unknown or too complicated. The Bézier curve is named after French engineer Pierre Bézier (1910–1999), who used it in the 1960s for designing curves for the bodywork of Renault cars. Other uses include the design of computer fonts and animation. Bézier curves can be combined to form a Bézier spline, or generalized to higher dimensions to form Bézier surfaces. The Bézier triangle is a special case of the latter."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q214728"
+    },
+    "wikidataQid": "Q214728",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q214728",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Bezier_curve.svg/960px-Bezier_curve.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "计算机图形学与渲染"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q631518",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "year": 1975,
+    "yearLabel": "1975",
+    "title": {
+      "zh": "Phong 着色模型",
+      "en": "Phong shading"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q631518）· 计算机图形学与渲染",
+      "en": "Wikidata & Wikipedia Reference (Q631518) · Interpolation technique for surface shading"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q631518）的「Phong 着色模型」权威算法史词条，归属「计算机图形学与渲染」展区。英文百科摘要：Phong shading, Phong interpolation, or normal-vector interpolation shading is an interpolation technique for surface shading invented by computer graphics pioneer Bui Tuong Phong. Phong shading interpolates surface normals across rasterized polygons and computes pixel colors based on the interpolated normals and a refl…",
+      "en": "Phong shading, Phong interpolation, or normal-vector interpolation shading is an interpolation technique for surface shading invented by computer graphics pioneer Bui Tuong Phong. Phong shading interpolates surface normals across rasterized polygons and computes pixel colors based on the interpolated normals and a reflection model. Phong shading may also refer to the specific combination of Phong interpolation and the Phong reflection model."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q631518"
+    },
+    "wikidataQid": "Q631518",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q631518",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Activemarker2.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "计算机图形学与渲染"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q1886184",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "year": 1987,
+    "yearLabel": "1987",
+    "title": {
+      "zh": "移动立方体算法（Marching Cubes）",
+      "en": "Marching cubes"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q1886184）· 计算机图形学与渲染",
+      "en": "Wikidata & Wikipedia Reference (Q1886184) · Computer graphics algorithm"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q1886184）的「移动立方体算法（Marching Cubes）」权威算法史词条，归属「计算机图形学与渲染」展区。英文百科摘要：Marching cubes is a computer graphics algorithm, published in the 1987 SIGGRAPH proceedings by Lorensen and Cline, for extracting a polygonal mesh of an isosurface from a three-dimensional discrete scalar field. The applications of this algorithm are mainly concerned with medical visualizations such as CT and MRI scan …",
+      "en": "Marching cubes is a computer graphics algorithm, published in the 1987 SIGGRAPH proceedings by Lorensen and Cline, for extracting a polygonal mesh of an isosurface from a three-dimensional discrete scalar field. The applications of this algorithm are mainly concerned with medical visualizations such as CT and MRI scan data images, and special effects or 3-D modelling with what is usually called metaballs or other metasurfaces. The marching cubes algorithm is meant to be used for 3-D; the 2-D version of this algorithm is called the marching squares algorithm."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q1886184"
+    },
+    "wikidataQid": "Q1886184",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q1886184",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Marchingcubes-head.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "计算机图形学与渲染"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q1141651",
+    "branch": "algorithms",
+    "zone": "algorithmic-music-audio",
+    "year": 1967,
+    "yearLabel": "1967",
+    "title": {
+      "zh": "FM 频率调制合成",
+      "en": "Frequency modulation synthesis"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q1141651）· 算法音乐与音频合成",
+      "en": "Wikidata & Wikipedia Reference (Q1141651) · Form of sound synthesis"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q1141651）的「FM 频率调制合成」权威算法史词条，归属「算法音乐与音频合成」展区。英文百科摘要：Frequency modulation synthesis is a form of sound synthesis whereby the frequency of a waveform is changed by modulating its frequency with a modulating source known as an operator. The (instantaneous) frequency of an oscillator is altered in accordance with the amplitude of a modulating signal.",
+      "en": "Frequency modulation synthesis is a form of sound synthesis whereby the frequency of a waveform is changed by modulating its frequency with a modulating source known as an operator. The (instantaneous) frequency of an oscillator is altered in accordance with the amplitude of a modulating signal."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q1141651"
+    },
+    "wikidataQid": "Q1141651",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q1141651",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Frequencymodulationdemo-td.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "算法音乐与音频合成"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q1734347",
+    "branch": "algorithms",
+    "zone": "algorithmic-music-audio",
+    "year": 1983,
+    "yearLabel": "1983",
+    "title": {
+      "zh": "Karplus-Strong 弦乐物理建模合成",
+      "en": "Karplus–Strong string synthesis"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q1734347）· 算法音乐与音频合成",
+      "en": "Wikidata & Wikipedia Reference (Q1734347) · Method of physical modelling synthesis"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q1734347）的「Karplus-Strong 弦乐物理建模合成」权威算法史词条，归属「算法音乐与音频合成」展区。英文百科摘要：Karplus–Strong string synthesis is a method of physical modelling synthesis that loops a short waveform through a filtered delay line to simulate the sound of a hammered or plucked string or some types of percussion.",
+      "en": "Karplus–Strong string synthesis is a method of physical modelling synthesis that loops a short waveform through a filtered delay line to simulate the sound of a hammered or plucked string or some types of percussion."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q1734347"
+    },
+    "wikidataQid": "Q1734347",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q1734347",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "算法音乐与音频合成"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q1412369",
+    "branch": "algorithms",
+    "zone": "algorithmic-music-audio",
+    "year": 1975,
+    "yearLabel": "1975",
+    "title": {
+      "zh": "波表合成（Wavetable Synthesis）",
+      "en": "Wavetable synthesis"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q1412369）· 算法音乐与音频合成",
+      "en": "Wikidata & Wikipedia Reference (Q1412369) · Digital audio synthesis technique"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q1412369）的「波表合成（Wavetable Synthesis）」权威算法史词条，归属「算法音乐与音频合成」展区。英文百科摘要：Wavetable synthesis is a sound synthesis technique used to create quasi-periodic waveforms often used in the production of musical tones or notes. It uses a series of waveforms that are digitized as a series of amplitude values. Each waveform normally consists of a single cycle of the wave. Many such digitized waves ar…",
+      "en": "Wavetable synthesis is a sound synthesis technique used to create quasi-periodic waveforms often used in the production of musical tones or notes. It uses a series of waveforms that are digitized as a series of amplitude values. Each waveform normally consists of a single cycle of the wave. Many such digitized waves are collected and stored in a table, often containing a series of slightly modified versions of an original \"pure\" tone."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q1412369"
+    },
+    "wikidataQid": "Q1412369",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q1412369",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "算法音乐与音频合成"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q908562",
+    "branch": "algorithms",
+    "zone": "algorithmic-music-audio",
+    "year": 1938,
+    "yearLabel": "1938",
+    "title": {
+      "zh": "声码器（Vocoder）",
+      "en": "Vocoder"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q908562）· 算法音乐与音频合成",
+      "en": "Wikidata & Wikipedia Reference (Q908562) · Voice encryption, transformation, and synthesis device"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q908562）的「声码器（Vocoder）」权威算法史词条，归属「算法音乐与音频合成」展区。英文百科摘要：A vocoder is a category of speech coding that analyzes and synthesizes the human voice signal for audio data compression, multiplexing, voice encryption or voice transformation.",
+      "en": "A vocoder is a category of speech coding that analyzes and synthesizes the human voice signal for audio data compression, multiplexing, voice encryption or voice transformation."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q908562"
+    },
+    "wikidataQid": "Q908562",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q908562",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Kraftwerk_Vocoder_custom_made_in_early1970s.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "算法音乐与音频合成"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q80535",
+    "branch": "algorithms",
+    "zone": "algorithmic-music-audio",
+    "year": 1983,
+    "yearLabel": "1983",
+    "title": {
+      "zh": "MIDI 乐器数字接口协议",
+      "en": "MIDI"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q80535）· 算法音乐与音频合成",
+      "en": "Wikidata & Wikipedia Reference (Q80535) · Connection standard for electronic musical instruments"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q80535）的「MIDI 乐器数字接口协议」权威算法史词条，归属「算法音乐与音频合成」展区。英文百科摘要：Musical Instrument Digital Interface is a technical standard that describes a communication protocol, digital interface, and electrical connectors that connect a wide variety of electronic musical instruments, computers, and related audio devices for playing, editing, and recording music. A single MIDI cable can carry …",
+      "en": "Musical Instrument Digital Interface is a technical standard that describes a communication protocol, digital interface, and electrical connectors that connect a wide variety of electronic musical instruments, computers, and related audio devices for playing, editing, and recording music. A single MIDI cable can carry up to sixteen channels of MIDI data, each of which can be routed to a separate device. Each interaction with a key, button, knob or slider is converted into a MIDI event, which specifies musical instructions, such as a note's pitch, timing and velocity. One common MIDI application is to play a MIDI keyboard or other controller and use it to trigger a digital sound module to generate sounds, which the audience hears produced by a keyboard amplifier. MIDI data can be transferred via MIDI or USB cable, or recorded to a sequencer or digital audio workstation for editing or playback."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q80535"
+    },
+    "wikidataQid": "Q80535",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q80535",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Synth_rack_%40_Choking_Sun_Studio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "算法音乐与音频合成"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q6520159",
+    "branch": "algorithms",
+    "zone": "algorithmic-music-audio",
+    "year": 1822,
+    "yearLabel": "1822",
+    "title": {
+      "zh": "傅里叶变换（音频频谱分析基石）",
+      "en": "Fourier transform"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q6520159）· 算法音乐与音频合成",
+      "en": "Wikidata & Wikipedia Reference (Q6520159) · Mathematical transform that expresses a function of time as a function of frequency"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q6520159）的「傅里叶变换（音频频谱分析基石）」权威算法史词条，归属「算法音乐与音频合成」展区。核心定义：線性積分轉換。英文百科摘要：In mathematics, the Fourier transform (FT) is an integral transform that takes a function as input and outputs another function that describes the extent to which various frequencies are present in the original function. The output of the transform is a complex valued function of frequency. The term Fourier transform r…",
+      "en": "In mathematics, the Fourier transform (FT) is an integral transform that takes a function as input and outputs another function that describes the extent to which various frequencies are present in the original function. The output of the transform is a complex valued function of frequency. The term Fourier transform refers to both the mathematical operation and to this complex-valued function. When a distinction needs to be made, the output of the operation is sometimes called the frequency domain representation of the original function. The Fourier transform is analogous to decomposing the sound of a musical chord into the intensities of its constituent pitches."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q6520159"
+    },
+    "wikidataQid": "Q6520159",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q6520159",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/CQT-piano-chord.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "算法音乐与音频合成"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q11785332",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "year": 2006,
+    "yearLabel": "2006",
+    "title": {
+      "zh": "蒙特卡洛树搜索（MCTS）",
+      "en": "Monte Carlo tree search"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q11785332）· 博弈树搜索与物理仿真",
+      "en": "Wikidata & Wikipedia Reference (Q11785332) · Heuristic search algorithm for evaluating game trees"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q11785332）的「蒙特卡洛树搜索（MCTS）」权威算法史词条，归属「博弈树搜索与物理仿真」展区。英文百科摘要：In computer science, Monte Carlo tree search (MCTS) is a heuristic tree search algorithm for some kinds of decision processes, most notably those employed in software that plays board games. In that context MCTS is used to solve the game tree.",
+      "en": "In computer science, Monte Carlo tree search (MCTS) is a heuristic tree search algorithm for some kinds of decision processes, most notably those employed in software that plays board games. In that context MCTS is used to solve the game tree."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q11785332"
+    },
+    "wikidataQid": "Q11785332",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q11785332",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "博弈树搜索与物理仿真"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q22329209",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "year": 2015,
+    "yearLabel": "2015",
+    "title": {
+      "zh": "AlphaGo 围棋人工智能",
+      "en": "AlphaGo"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q22329209）· 博弈树搜索与物理仿真",
+      "en": "Wikidata & Wikipedia Reference (Q22329209) · Artificial intelligence that plays Go"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q22329209）的「AlphaGo 围棋人工智能」权威算法史词条，归属「博弈树搜索与物理仿真」展区。核心定义：围棋程序。英文百科摘要：AlphaGo is a computer program that plays the board game Go. It was developed by the London-based DeepMind Technologies, an acquired subsidiary of Google. Subsequent versions of AlphaGo became increasingly powerful, including a version that competed under the name Master. After retiring from competitive play, AlphaGo Ma…",
+      "en": "AlphaGo is a computer program that plays the board game Go. It was developed by the London-based DeepMind Technologies, an acquired subsidiary of Google. Subsequent versions of AlphaGo became increasingly powerful, including a version that competed under the name Master. After retiring from competitive play, AlphaGo Master was succeeded by an even more powerful version known as AlphaGo Zero, which was completely self-taught without learning from human games. AlphaGo Zero was then generalized into a program known as AlphaZero, which played additional games, including chess and shogi. AlphaZero has in turn been succeeded by a program known as MuZero which learns without being taught the rules."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q22329209"
+    },
+    "wikidataQid": "Q22329209",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q22329209",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "博弈树搜索与物理仿真"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q30035185",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "year": 2017,
+    "yearLabel": "2017",
+    "title": {
+      "zh": "AlphaGo 对阵柯洁（乌镇人机大战）",
+      "en": "AlphaGo versus Ke Jie"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q30035185）· 博弈树搜索与物理仿真",
+      "en": "Wikidata & Wikipedia Reference (Q30035185) · Go match in May 2017"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q30035185）的「AlphaGo 对阵柯洁（乌镇人机大战）」权威算法史词条，归属「博弈树搜索与物理仿真」展区。核心定义：2017年5月围棋赛事。英文百科摘要：AlphaGo versus Ke Jie was a three-game Go match between the computer Go program AlphaGo Master and current world No. 1 ranking player Ke Jie, being part of the Future of Go Summit in Wuzhen, China, played on 23, 25, and 27 May 2017. AlphaGo defeated Ke Jie in all three games.",
+      "en": "AlphaGo versus Ke Jie was a three-game Go match between the computer Go program AlphaGo Master and current world No. 1 ranking player Ke Jie, being part of the Future of Go Summit in Wuzhen, China, played on 23, 25, and 27 May 2017. AlphaGo defeated Ke Jie in all three games."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q30035185"
+    },
+    "wikidataQid": "Q30035185",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q30035185",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "博弈树搜索与物理仿真"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q751319",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "year": 1928,
+    "yearLabel": "1928",
+    "title": {
+      "zh": "极小化极大算法（Minimax）",
+      "en": "Minimax"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q751319）· 博弈树搜索与物理仿真",
+      "en": "Wikidata & Wikipedia Reference (Q751319) · Decision rule used for minimizing the possible loss for a worst-case scenario"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q751319）的「极小化极大算法（Minimax）」权威算法史词条，归属「博弈树搜索与物理仿真」展区。核心定义：算法。英文百科摘要：Minimax is a decision rule used in artificial intelligence, decision theory, combinatorial game theory, statistics, and philosophy for minimizing the possible loss for a worst case scenario. When dealing with gains, it is referred to as \"maximin\" – to maximize the minimum gain. Originally formulated for several-player …",
+      "en": "Minimax is a decision rule used in artificial intelligence, decision theory, combinatorial game theory, statistics, and philosophy for minimizing the possible loss for a worst case scenario. When dealing with gains, it is referred to as \"maximin\" – to maximize the minimum gain. Originally formulated for several-player zero-sum game theory, covering both the cases where players take alternate moves and those where they make simultaneous moves, it has also been extended to more complex games and to general decision-making in the presence of uncertainty."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q751319"
+    },
+    "wikidataQid": "Q751319",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q751319",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "博弈树搜索与物理仿真"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q830687",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "year": 1989,
+    "yearLabel": "1989",
+    "title": {
+      "zh": "强化学习",
+      "en": "Reinforcement learning"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q830687）· 博弈树搜索与物理仿真",
+      "en": "Wikidata & Wikipedia Reference (Q830687) · Field of machine learning"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q830687）的「强化学习」权威算法史词条，归属「博弈树搜索与物理仿真」展区。核心定义：一种从动物学习、参数扰动、自适应控制等理论发展而来，利用奖惩机制的学习方法。英文百科摘要：In machine learning and optimal control, reinforcement learning (RL) is concerned with how an intelligent agent should take actions in a dynamic environment in order to maximize a reward signal. Reinforcement learning is one of the three basic machine learning paradigms, alongside supervised learning and unsupervised l…",
+      "en": "In machine learning and optimal control, reinforcement learning (RL) is concerned with how an intelligent agent should take actions in a dynamic environment in order to maximize a reward signal. Reinforcement learning is one of the three basic machine learning paradigms, alongside supervised learning and unsupervised learning."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q830687"
+    },
+    "wikidataQid": "Q830687",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q830687",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Reinforcement_learning_diagram.svg/330px-Reinforcement_learning_diagram.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "博弈树搜索与物理仿真"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q2984997",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "year": 1967,
+    "yearLabel": "1967",
+    "title": {
+      "zh": "Verlet 积分（物理引擎数值求解）",
+      "en": "Verlet integration"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q2984997）· 博弈树搜索与物理仿真",
+      "en": "Wikidata & Wikipedia Reference (Q2984997) · Numerical integration algorithm"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q2984997）的「Verlet 积分（物理引擎数值求解）」权威算法史词条，归属「博弈树搜索与物理仿真」展区。英文百科摘要：Verlet integration is a numerical method used to integrate Newton's equations of motion. It is frequently used to calculate trajectories of particles in molecular dynamics simulations and computer graphics. The algorithm was first used in 1791 by Jean Baptiste Delambre and has been rediscovered many times since then, m…",
+      "en": "Verlet integration is a numerical method used to integrate Newton's equations of motion. It is frequently used to calculate trajectories of particles in molecular dynamics simulations and computer graphics. The algorithm was first used in 1791 by Jean Baptiste Delambre and has been rediscovered many times since then, most recently by Loup Verlet in the 1960s for use in molecular dynamics. It was also used by P. H. Cowell and A. C. C. Crommelin in 1909 to compute the orbit of Halley's Comet, and by Carl Størmer in 1907 to study the trajectories of electrical particles in a magnetic field .\nThe Verlet integrator provides good numerical stability, as well as other properties that are important in physical systems such as time reversibility and preservation of the symplectic form on phase space, at no significant additional computational cost over the simple Euler method."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q2984997"
+    },
+    "wikidataQid": "Q2984997",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q2984997",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "博弈树搜索与物理仿真"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q1434937",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "year": 1999,
+    "yearLabel": "1999",
+    "title": {
+      "zh": "计算机流体模拟与动画",
+      "en": "Fluid animation"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q1434937）· 博弈树搜索与物理仿真",
+      "en": "Wikidata & Wikipedia Reference (Q1434937) · Computer graphics techniques for generating realistic animations of fluids"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q1434937）的「计算机流体模拟与动画」权威算法史词条，归属「博弈树搜索与物理仿真」展区。英文百科摘要：Fluid animation refers to computer graphics techniques for generating realistic animations of fluids such as water and smoke. Fluid animations are typically focused on emulating the qualitative visual behavior of a fluid, with less emphasis placed on rigorously correct physical results, although they often still rely o…",
+      "en": "Fluid animation refers to computer graphics techniques for generating realistic animations of fluids such as water and smoke. Fluid animations are typically focused on emulating the qualitative visual behavior of a fluid, with less emphasis placed on rigorously correct physical results, although they often still rely on approximate solutions to the Euler equations or Navier–Stokes equations that govern real fluid physics. Fluid animation can be performed with different levels of complexity, ranging from time-consuming, high-quality animations for films, or visual effects, to simple and fast animations for real-time animations like computer games."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q1434937"
+    },
+    "wikidataQid": "Q1434937",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q1434937",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Waterincup.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "博弈树搜索与物理仿真"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q85810444",
+    "branch": "algorithms",
+    "zone": "transformer-reasoning-llms",
+    "year": 2017,
+    "yearLabel": "2017",
+    "title": {
+      "zh": "Transformer 深度学习架构",
+      "en": "Transformer (deep learning)"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q85810444）· Transformer 与推理模型",
+      "en": "Wikidata & Wikipedia Reference (Q85810444) · Algorithm for modelling sequential data"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q85810444）的「Transformer 深度学习架构」权威算法史词条，归属「Transformer 与推理模型」展区。核心定义：采用注意力机制的深度学习模型。英文百科摘要：In deep learning, the transformer is a family of artificial neural network architectures based on the multi-head attention mechanism, in which input data such as text, images, or audio is converted to a sequence of numerical representations called tokens, and each token is converted into a vector through an embedding l…",
+      "en": "In deep learning, the transformer is a family of artificial neural network architectures based on the multi-head attention mechanism, in which input data such as text, images, or audio is converted to a sequence of numerical representations called tokens, and each token is converted into a vector through an embedding layer. At each layer, each token is then contextualized within the scope of the context window with other (unmasked) tokens via a parallel multi-head attention mechanism, allowing the signal for key tokens to be amplified and less important tokens to be diminished. Because self-attention is permutation-equivariant, transformers typically add static or learned positional encodings to capture token order. Causal masking also provides an implicit positional signal."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q85810444"
+    },
+    "wikidataQid": "Q85810444",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q85810444",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Transformer%2C_full_architecture.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "Transformer 与推理模型"
+    ],
+    "mediaLayer": "native-image",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q61726893",
+    "branch": "algorithms",
+    "zone": "transformer-reasoning-llms",
+    "year": 2018,
+    "yearLabel": "2018",
+    "title": {
+      "zh": "BERT 语言模型",
+      "en": "BERT (language model)"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q61726893）· Transformer 与推理模型",
+      "en": "Wikidata & Wikipedia Reference (Q61726893) · Series of language models developed by Google AI"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q61726893）的「BERT 语言模型」权威算法史词条，归属「Transformer 与推理模型」展区。英文百科摘要：Bidirectional encoder representations from transformers (BERT) is a language model introduced in October 2018 by researchers at Google. It learns to represent text as a sequence of vectors using self-supervised learning. It uses the encoder-only transformer architecture. BERT dramatically improved the state of the art …",
+      "en": "Bidirectional encoder representations from transformers (BERT) is a language model introduced in October 2018 by researchers at Google. It learns to represent text as a sequence of vectors using self-supervised learning. It uses the encoder-only transformer architecture. BERT dramatically improved the state of the art for large language models. As of 2026, BERT is a common methodological component in natural language processing (NLP) research."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q61726893"
+    },
+    "wikidataQid": "Q61726893",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q61726893",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "Transformer 与推理模型"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q95726734",
+    "branch": "algorithms",
+    "zone": "transformer-reasoning-llms",
+    "year": 2020,
+    "yearLabel": "2020",
+    "title": {
+      "zh": "GPT-3 大语言模型",
+      "en": "GPT-3"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q95726734）· Transformer 与推理模型",
+      "en": "Wikidata & Wikipedia Reference (Q95726734) · 2020 text-generating language model"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q95726734）的「GPT-3 大语言模型」权威算法史词条，归属「Transformer 与推理模型」展区。英文百科摘要：Generative Pre-trained Transformer 3 (GPT-3) was a large language model released by OpenAI in 2020 as part of the company's GPT series of models.",
+      "en": "Generative Pre-trained Transformer 3 (GPT-3) was a large language model released by OpenAI in 2020 as part of the company's GPT series of models."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q95726734"
+    },
+    "wikidataQid": "Q95726734",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q95726734",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "Transformer 与推理模型"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q30688561",
+    "branch": "algorithms",
+    "zone": "transformer-reasoning-llms",
+    "year": 1991,
+    "yearLabel": "1991",
+    "title": {
+      "zh": "混合专家模型（Mixture of Experts）",
+      "en": "Mixture of experts"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q30688561）· Transformer 与推理模型",
+      "en": "Wikidata & Wikipedia Reference (Q30688561) · Machine learning technique"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q30688561）的「混合专家模型（Mixture of Experts）」权威算法史词条，归属「Transformer 与推理模型」展区。核心定义：機器學習技術。英文百科摘要：Mixture of experts (MoE) is a machine learning technique where multiple expert networks (learners) are used to divide a problem space into homogeneous regions. MoE represents a form of ensemble learning. They were also called committee machines.",
+      "en": "Mixture of experts (MoE) is a machine learning technique where multiple expert networks (learners) are used to divide a problem space into homogeneous regions. MoE represents a form of ensemble learning. They were also called committee machines."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q30688561"
+    },
+    "wikidataQid": "Q30688561",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q30688561",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "Transformer 与推理模型"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  },
+  {
+    "id": "wd-q131577453",
+    "branch": "algorithms",
+    "zone": "transformer-reasoning-llms",
+    "year": 2024,
+    "yearLabel": "2024",
+    "title": {
+      "zh": "DeepSeek 开源推理大模型体系",
+      "en": "DeepSeek"
+    },
+    "subtitle": {
+      "zh": "Wikidata / Wikipedia 权威词条（Q131577453）· Transformer 与推理模型",
+      "en": "Wikidata & Wikipedia Reference (Q131577453) · Chinese artificial intelligence company"
+    },
+    "summary": {
+      "zh": "收录自 Wikidata（Q131577453）的「DeepSeek 开源推理大模型体系」权威算法史词条，归属「Transformer 与推理模型」展区。核心定义：中国浙江杭州的人工智能公司。英文百科摘要：Hangzhou DeepSeek Artificial Intelligence Basic Technology Research Co., Ltd., doing business as DeepSeek, is a Chinese artificial intelligence (AI) company that is known for releasing open-weight large language models (LLMs) and agentic systems designed for low-cost inference and high efficiency. Based in Hangzhou, Ch…",
+      "en": "Hangzhou DeepSeek Artificial Intelligence Basic Technology Research Co., Ltd., doing business as DeepSeek, is a Chinese artificial intelligence (AI) company that is known for releasing open-weight large language models (LLMs) and agentic systems designed for low-cost inference and high efficiency. Based in Hangzhou, China, DeepSeek is owned and funded by High-Flyer, a Chinese hedge fund."
+    },
+    "institution": {
+      "name": "Wikidata / Wikipedia",
+      "wikidataQid": "Q131577453"
+    },
+    "wikidataQid": "Q131577453",
+    "links": {
+      "officialPage": "https://www.wikidata.org/wiki/Q131577453",
+      "image": null
+    },
+    "tags": [
+      "Wikipedia",
+      "CC-BY-SA",
+      "Transformer 与推理模型"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "CC0 (Wikidata) / CC BY-SA 4.0 (Wikipedia)"
+  }
+]

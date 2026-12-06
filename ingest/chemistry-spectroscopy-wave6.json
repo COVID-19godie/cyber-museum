@@ -571,8 +571,8 @@
   },
   {
     "id": "smg-co14077",
-    "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1969,
@@ -599,8 +599,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -723,8 +723,8 @@
   },
   {
     "id": "smg-co40120",
-    "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -751,8 +751,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -837,8 +837,8 @@
   },
   {
     "id": "smg-co14395",
-    "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1965,
@@ -865,8 +865,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -875,8 +875,8 @@
   },
   {
     "id": "smg-co6778",
-    "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -903,8 +903,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -1407,8 +1407,8 @@
   },
   {
     "id": "smg-co40324",
-    "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1435,8 +1435,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -1924,8 +1924,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The chemical laboratory at Massachusetts Institute of Technology, Boston: women and men at class. Wood engraving, c. 1880.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1960,8 +1959,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A young man conducting an experiment in a chemical laboratory. Photograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -1996,8 +1994,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A surgeon removing a plaster from a man's back, with five people looking on. Oil painting attributed to Adriaen Rombouts, 16--.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2034,8 +2031,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「An episode in Dombey and son by Charles Dickens: the interior of \"The wooden midshipman\", a shop in the City of London for navigational instruments; a boy (\"Rob the Grinder\") is conversing with a pugilist known as \"The Game Chicken\". Etching by Phiz (Hablot K. Browne).」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2070,8 +2066,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Chemistry: a multi-tiered furnace for distillation. Woodcut after M. Augusti.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2106,8 +2101,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Chemistry: a multi-tiered furnace for distillation. Woodcut after M. Augusti.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2142,8 +2136,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Chemistry: equipment for distillation. Engraving by Prevost after L.J. Goussier.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2178,8 +2171,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Chemistry: multiple vessels for distillation, on a furnace. Woodcut after M. Augusti.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2214,8 +2206,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Chemistry: various vessels for distillation. Engraving by Prevost after L.J. Goussier.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2250,8 +2241,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Chemistry: a large vessel for distillation, on a furnace. Woodcut after M. Augusti.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2286,8 +2276,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Chemistry: a large vessel for distillation, on a furnace. Woodcut after M. Augusti.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2322,8 +2311,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Chemistry: burning glasses, and various vessels for distillation. Engraving by A.J. Defehrt after L.J. Goussier.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2358,8 +2346,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Chemistry: a balance (top), distillation (centre), and casting (below). Engraving by le Canu [after L.J. Goussier ?].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2396,8 +2383,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A man and a woman demonstrating the process of fermentation and distillation in alchemy. Etching, ca. 17th century.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2432,8 +2418,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The jewell house of art and nature. Conteining divers rare and profitable inventions, together with sundry new experimentes in the art of husbandry, distillation and moulding / [Sir Hugh Plat].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2468,8 +2453,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Three-tiered symbolic diagram of the art of alchemy: top level, symbols of the states of matter; middle level, cabalistic diagrams; lower level, the two techniques of alchemy: distillation and calcination. Engraving by R. Custos, 1616.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2504,8 +2488,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Chinese Materia Dietetica, Ming: Distiller's grains」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2542,8 +2525,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「One ornamental and one plain label for the French distiller, Lemoine. Etching with engraving, 19th century.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2580,8 +2562,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Text about distilling turpentine」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2616,8 +2597,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Three distillers with streams running from their noses and mouths into a tub of \"double rectified spirits\". Coloured etching, 1811, after T. Rowlandson.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2652,8 +2632,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Dr. Normandy's water-distilling apparatus, at Aden. Wood engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2688,8 +2667,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A procession of publicans and a beggar following the coffin of Madam Geneva; attacking the Act preventing distillers from retailing or selling gin to unlicensed premises. Engraving, 1751.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2726,8 +2704,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A Chinese (?) man working with distilling apparatus. Coloured engraving by A. Freschi, 1812.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2762,8 +2739,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The secretes of the reverend Maister Alexis of Piemont [pseud.? i. e. Girolamo Ruscelli?] Containing excellent remedies against divers diseases, woundes, and other accidentes, with the manner to make distillations, parfumes, confitures, dyinges, colours, fusions, and meltinges. A worke well approved, verye profitable and necessarie for everye man. Newely corrected and amended, and also somewhat enlarged in certaine places, whiche wanted in the fyrst edition / Translated oute of Frenche into Englyshe, by William Warde.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2800,8 +2776,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Three Wallachian men round a log fire with distilling apparatus nearby. Wood engraving, ca. 1870.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2836,8 +2811,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A large chemical laboratory filled with distilling apparatus and many types of glass vessel. Engraving, 177-.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2872,8 +2846,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The English house-wife. Containing the inward and outward vertues which ought to be in a compleate woman. As her skill in physicke, surgery, cookery, extraction of oyls, banqueting stuffe, ordering of great feasts, preserving of all sort of wines, conceited secrets, distillations, perfumes, ordering of wooll, hempe, flax, making cloth and dying; the knowledge of dayries, office of malting; of oates, their excellent uses in families: of brewing, baking, and all other things belonging to a household / A work generally approved, and now the fourth time much augmented. Purged, and made most profitable and necessary for all men, and the general good of this kingdome. By G.M.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2910,8 +2883,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Interior of a distilling laboratory with five people at work. Coloured engraving by M. Engelbrecht's workshop, c. 1720.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2946,8 +2918,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The chemical laboratory of Ambrose Godfrey: : the distilling room. Etching attributed to W.H. Toms after H. Gravelot.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2982,8 +2953,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The \"Hazeline\" brand of the active principles distilled from the bark of witch hazel, hamamelis virginiana... / Burroughs Wellcome and Co.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -2993,8 +2963,8 @@
   },
   {
     "id": "wellcome-zm5uk75y",
-    "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "branch": "aerospace",
+    "zone": "rocketry-apollo",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -3018,12 +2988,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A woman representing pharmacy receives gifts of materia medica from vegetable and mineral sources, and with the aid of a herbal distils them into medicines; above, Apollo gives authority to Hippocrates as other Olympians stand outside the temple of Aesculapius. Etching by R. de Hooghe.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "apollo",
         "阿波罗"
@@ -3057,8 +3026,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「St. John's Island, Singapore: the Quarantine Station, showing the jetty, goods shed and distilling plant; small islands in the background. Photograph by A. R. Wellington, 1909.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -3093,8 +3061,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「William Pitt the younger as an alchemist using a crown-shaped bellows to blow the flames of a furnace and heat a glass vessel in which the House of Commons is distilled; representing the dissolution of parliament by Pitt. Coloured etching by J. Gillray, 1796.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -3131,8 +3098,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Rosa gallica L. Rosaceae Distribution: S & C Europe, Western Asia. Culpeper: “Red roses cool, bind, strengthen both vital and animal virtue, restores such as are in consumptions, strengthen. Notes: Rose water and distilled oil of roses have been used in herbal medicine for over a thousand years, and are still used in aromatherapy. Photographed in the Medicinal Garden of the Royal College of Physicians, London.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -3167,8 +3133,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The accomplished ladies rich closet of rarities: or, the ingenius gentlewoman and servant-maids delightful companion. Containing many excellent things for the accomplishment of the female sex ... (1.) The art of distilling. (2.) Making artificial wines. (3.) Making syrups. ... (8) To make beautifying-waters, oyls, pomatums musk-balls, perfumes, &c. (9) Physical and chyrurgical receipts. (10.) The duty of a wet nurse; and to know and cure diseases in children, &c. ... (14.) The accomplished dairy-maids directions, &c. (15.) The judicious midwives directions, how women in travail before and after delivery ought to be used; as also the child; and what relates to the preservation of them both. To which is added a second part, containing directions for the guidance of a young gentlewomen. As to her behavior & seemly deportment / [J.S. (John Shirley)].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -3205,8 +3170,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Calendula officinalis L. Asteraceae. Pot marigold, common marigold, ruds or ruddles. Calendula, because it was said to flower most commonly at the first of each month - the 'calends' (Coles, 1657). officinalis indicates that it was used in the 'offices' - the clinics - of the monks in medieval times. Annual herb. Distribution: Southern Europe. The Doctrine of Signatures, indicated that as the flowers resembled the pupil of the eye (along with Arnica, Inula and the ox-eye daisy), it was good for eye disorders (Porta, 1588). Coles (1658) writes '... the distilled water ... helpeth red and watery eyes, being washed therewith, which it does by Signature, as Crollius saith'. Culpeper writes: [recommending the leaves] '... loosen the belly, the juice held in the mouth helps the toothache and takes away any inflammation, or hot swelling being bathed with it mixed with a little vinegar.' The petals are used as a saffron substitute - ‘formerly much employed as a carminative」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -3243,8 +3207,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Chemistry: various vessels, including cracking towers. Engraving by A.J. Defehrt after L.J. Goussier.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -3279,8 +3242,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A still house in a whiskey distillery. Wood engraving, late 19th century.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -3315,8 +3277,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Chemistry: an industrial distillery, in Scotland (?). Engraving, early 19th century.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -3351,7 +3312,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Imperial Barometer」（1900–1901），呈现精密科学仪器相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3389,7 +3349,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Alembic」（Glass, green; blown, applied spout，9th–11th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3427,7 +3386,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Physician's Cupping Glass or Alembic」（Glass, greenish; blown, applied spout，9th–11th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3465,7 +3423,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「New Inventions of Modern Times [Nova Reperta], The Invention of Distillation, plate 7」（Engraving，ca. 1600）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3501,7 +3458,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Barometer」（Mahogany，1760）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3537,7 +3493,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Torricellian barometer」（Walnut, with floral marquetry, veneered on oak; brass; glass; mercury，ca. 1700–1710）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3575,7 +3530,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Wall barometer-thermometer」（Oak veneered with rosewood, gilt-bronze mounts，ca. 1760）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3613,7 +3567,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Wheel barometer」（Walnut, walnut veneer，ca. 1715）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3649,7 +3602,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pillar barometer」（Brass, glass, silver, ivory, oak; mercury，17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3685,7 +3637,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Wheel barometer」（Mahogany, brass, paper, barometric mechanism, and various other materials，ca. 1841–45）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3721,7 +3672,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Portable barometer」（Walnut, gilt bronze, ivory; mercury，ca. 1695）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3759,7 +3709,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Torricellian barometer」（Walnut; mercury，ca. 1730）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3795,7 +3744,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Torricellian barometer」（Mahogany; mercury，ca. 1760）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3831,7 +3779,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Portable barometer」（Ivory, gilt bronze; mercury，ca. 1695）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3869,7 +3816,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Wheel barometer」（Mahogany，ca. 1770）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3905,7 +3851,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Torricellian barometer」（Mahogany; mercury，ca.1750）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3941,7 +3886,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Torricellian barometer」（Ebony, gilt; mercury，ca.1745）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3977,7 +3921,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Diagonal barometer and thermometer」（Wood, walnut veneer; mercury (removed)，ca. 1715）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4013,7 +3956,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Cartel barometer (one of a pair)」（Gilded bronze, inlaid with steel and blue horn，ca. 1710）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4051,7 +3993,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Wall clock-barometer (baromètre et thermomètre en cartel)」（Gilt-bronze, tortoiseshell, steel, oak，ca. 1770）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4089,7 +4030,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Wall thermometer」（Gilt bronze, enamel, glass, copper，ca. 1760–70）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4126,9 +4066,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q6042979）的「光谱分析仪器：Integrated Software for Imagers and Spectrometers」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4165,9 +4103,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q903245）的「Α粒子X射线光谱仪」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4204,9 +4140,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4026824）的「火星專用小型偵察影像頻譜儀」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4240,9 +4174,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q115751557）的「维基数据科学仪器档案：ORFEUS」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4276,9 +4208,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1024286）的「维基数据科学仪器档案：CRISTA」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4312,9 +4242,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1881516）的「中紅外線儀器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4348,9 +4276,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106512415）的「光谱分析仪器：Solar Wind Spectrometer」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4387,9 +4313,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q910414）的「近紅外線照相機和多目標分光儀」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4425,9 +4349,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q48838225）的「木卫二测绘成像光谱仪」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4464,9 +4386,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q48838349）的「木卫二行星探测质谱仪」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4502,9 +4422,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q48838592）的「表面尘埃质量分析仪」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4538,9 +4456,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5520301）的「光谱分析仪器：Gamma Ray Spectrometer」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4577,9 +4493,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106865215）的「维基数据科学仪器档案：QuikTOMS」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4613,9 +4527,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q188463）的「光谱仪」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4652,9 +4564,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q183160）的「火星侦察轨道器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4690,9 +4600,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q126371369）的「维基数据科学仪器档案：PREFIRE 1」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4726,9 +4634,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q52375950）的「维基数据科学仪器档案：TOMS-EP」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4762,9 +4668,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q605089）的「卡留管」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4798,9 +4702,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1798028）的「维基数据科学仪器档案：Low Energy Transmission Grating」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4836,9 +4738,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q180809）的「质谱法」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4872,9 +4772,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q622434）的「阿尔法磁谱仪」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4886,8 +4784,8 @@
   },
   {
     "id": "wd-q65548911",
-    "branch": "instruments",
-    "zone": "chemistry-spectroscopy",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4910,13 +4808,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q65548911）的「X射线影像：Chandrayaan-2 Large Area Soft X-ray Spectrometer」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -4949,9 +4845,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q48611）的「宇宙熱星際電漿光譜儀」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4987,9 +4881,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2007875）的「维基数据科学仪器档案：ORFEUS-SPAS II」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5023,9 +4915,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4686137）的「先進CCD成像光譜儀」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5061,9 +4951,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109231979）的「光谱分析仪器：Compton Spectrometer and Imager」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5100,9 +4988,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q107694991）的「维基数据科学仪器档案：Venus Emissivity Mapper」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5138,9 +5024,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q137592886）的「光谱分析仪器：Tenerife Microwave Spectrometer」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5177,9 +5061,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q873009）的「氣相色譜法-質譜聯用」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5213,9 +5095,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q111499023）的「维基数据科学仪器档案：CRISTA-SPAS I」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5249,9 +5129,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q221262）的「本生燈」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5287,9 +5165,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q845242）的「蒸餾器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5325,9 +5201,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116256895）的「蒸馏器皿：Physician's Cupping Glass or Alembic」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5363,9 +5237,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116273609）的「蒸馏器皿：Alembic」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5401,9 +5273,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q27084263）的「蒸馏器皿：Four Public Benches On Embankment Footpath Immediately North Of Alembic House」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5439,9 +5309,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q27085399）的「蒸馏器皿：River Wall With 28 Lamp Standards From Lambeth Bridge To West Of Alembic House」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5477,9 +5345,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q87526974）的「⚗」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5513,9 +5379,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q274959）的「蒸馏水」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5549,9 +5413,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q909808）的「矿物杂酚油」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5585,9 +5447,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q22915211）的「蒸馏器皿：Subbiya Power And Water Distillation Plant」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5621,9 +5481,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q12815731）的「维基数据科学仪器档案：palinka brewing」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5657,9 +5515,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q12673554）的「烈酒」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5693,9 +5549,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16662874）的「维基数据科学仪器档案：Marc de Provence」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5729,9 +5583,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q56139）的「蒸餾酒」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5765,9 +5617,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q865581）的「樺焦油」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5801,9 +5651,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q72460907）的「肉桂油」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5837,9 +5685,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q593181）的「共沸蒸馏」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5873,9 +5719,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3775041）的「维基数据科学仪器档案：Perkin triangle」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5909,9 +5753,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1436130）的「蒸餾器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5945,9 +5787,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q638009）的「曲颈甑」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "chemistry-spectroscopy"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",

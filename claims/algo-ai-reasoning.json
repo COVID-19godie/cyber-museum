@@ -1,0 +1,23 @@
+{
+  "$schema": "../schemas/claim.schema.json",
+  "id": "algo-ai-reasoning",
+  "branch": "algorithms",
+  "zone": "transformer-reasoning-llms",
+  "source": "arXiv (cs.CL / cs.LG / cs.AI) + Wikidata SPARQL",
+  "scope": "AI、博弈与大模型推理领域（1957–至今）：Perceptron、反向传播、MCTS 与 AlphaGo、Transformer、Chain-of-Thought、GRPO 与 DeepSeek-R1",
+  "status": "open",
+  "assignee": "unassigned",
+  "assigneeType": "unassigned",
+  "targetItems": 120,
+  "ingestedItems": 0,
+  "updatedAt": "2026-12-06",
+  "expiresAt": "2026-12-20",
+  "rewardXpEstimate": 350,
+  "acceptanceCriteria": [
+    "按 AI 博弈与大模型四段独立时间轴（1957–1999 / 2000–2016 / 2017–2022 / 2023–至今）准确划分",
+    "覆盖 games-physics-simulation 与 transformer-reasoning-llms 两个展区",
+    "补充 Chain-of-Thought (2022)、Word2Vec (2013)、ResNet (2015) 等前置谱系条目",
+    "通过 npm run validate:archives && npm run build"
+  ],
+  "notes": "面向外部 Agent 的众包任务包：聚焦算法原理、损失函数、搜索树与强化学习推理演进（注意与 computing 馆的系统硬件视角互补不重复 URL）。"
+}

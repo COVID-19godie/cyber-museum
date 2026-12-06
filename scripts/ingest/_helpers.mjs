@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { loadValidZoneSet, sanitizeArchiveItem } from '../lib/classifier.mjs';
 
 export function slugify(str, maxLen = 56) {
   return String(str || '')
@@ -25,6 +26,7 @@ export const BRANCH_META = {
   industrial: { labelZh: '工业动力与机械', tag: 'Industrial', archivePrefix: '工业动力档案' },
   instruments: { labelZh: '精密科学仪器', tag: 'Instruments', archivePrefix: '科学仪器档案' },
   bioscience: { labelZh: '生命科学与博物', tag: 'Bioscience', archivePrefix: '生命科学档案' },
+  algorithms: { labelZh: '数学与算法演进', tag: 'Algorithms', archivePrefix: '算法演进档案' },
 };
 
 export function getBranchMeta(branch) {
@@ -116,13 +118,34 @@ export async function fetchJson(url, options = {}, retries = 2) {
   }
 }
 
+export function sanitizeIngestItems(items, validZones = loadValidZoneSet('zones')) {
+  if (!Array.isArray(items)) return [];
+  const kept = [];
+  let filtered = 0;
+  for (const raw of items) {
+    const res = sanitizeArchiveItem(raw, validZones);
+    if (!res.keep) {
+      filtered++;
+      continue;
+    }
+    kept.push(res.item);
+  }
+  if (filtered > 0) {
+    console.log(`  ↳ Filtered ${filtered} off-topic items via sanitizeArchiveItem`);
+  }
+  return kept;
+}
+
+export { sanitizeArchiveItem };
+
 export function writeOutput(outPath, items, dryRun = false) {
+  const sanitized = sanitizeIngestItems(items);
   if (dryRun) {
-    console.log(`[dry-run] Would write ${items.length} items -> ${outPath}`);
+    console.log(`[dry-run] Would write ${sanitized.length} items -> ${outPath}`);
     return;
   }
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
-  fs.writeFileSync(outPath, JSON.stringify(items, null, 2));
+  fs.writeFileSync(outPath, JSON.stringify(sanitized, null, 2));
 }
 
 export function parseCliArgs(argv, defaults = {}) {

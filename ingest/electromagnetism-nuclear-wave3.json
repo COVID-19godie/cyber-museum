@@ -1864,8 +1864,8 @@
   },
   {
     "id": "smg-co5766",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "aerospace",
+    "zone": "orbital-observatories",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1955,
@@ -1896,15 +1896,14 @@
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "telescope",
         "望远镜"
       ]
     }
   },
   {
     "id": "smg-co8776605",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1965,
@@ -1932,8 +1931,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -2049,8 +2048,8 @@
   },
   {
     "id": "smg-co8776604",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1965,
@@ -2078,8 +2077,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -2231,8 +2230,8 @@
   },
   {
     "id": "smg-co486126",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -2260,8 +2259,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -2377,8 +2376,8 @@
   },
   {
     "id": "smg-co486128",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -2406,8 +2405,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -2415,8 +2414,8 @@
   },
   {
     "id": "smg-co486129",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -2444,8 +2443,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -2633,8 +2632,8 @@
   },
   {
     "id": "smg-co7850",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -2662,8 +2661,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -2671,8 +2670,8 @@
   },
   {
     "id": "smg-co6997",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1982,
@@ -2700,8 +2699,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "voyager"
       ]
@@ -2709,8 +2708,8 @@
   },
   {
     "id": "smg-co486127",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -2738,8 +2737,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -3035,8 +3034,8 @@
   },
   {
     "id": "smg-co7000",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1982,
@@ -3064,8 +3063,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "voyager"
       ]
@@ -3469,8 +3468,8 @@
   },
   {
     "id": "smg-co116279",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3498,8 +3497,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
@@ -9095,7 +9094,7 @@
   {
     "id": "smg-co5689",
     "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1991,
@@ -9123,10 +9122,10 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "accelerator"
+        "spectrometer"
       ]
     }
   },
@@ -9168,8 +9167,8 @@
   },
   {
     "id": "smg-co8411950",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1967,
@@ -9197,10 +9196,10 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "accelerator"
+        "x射线"
       ]
     }
   },
@@ -10707,7 +10706,7 @@
   {
     "id": "smg-co12123",
     "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "zone": "optics-astronomy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -10735,8 +10734,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "prism"
       ]
@@ -11315,8 +11314,8 @@
   },
   {
     "id": "smg-co72720",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1867,
@@ -11345,7 +11344,7 @@
     ],
     "_routing": {
       "confidence": "high",
-      "score": 3,
+      "score": 6,
       "matched": [
         "bronze",
         "青铜",
@@ -11813,8 +11812,8 @@
   },
   {
     "id": "smg-co134431",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1948,
@@ -11842,8 +11841,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -11852,8 +11851,8 @@
   },
   {
     "id": "smg-co135544",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1930,
@@ -11881,8 +11880,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -11891,8 +11890,8 @@
   },
   {
     "id": "smg-co32505",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1896,
@@ -11920,8 +11919,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -11930,8 +11929,8 @@
   },
   {
     "id": "smg-co134609",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1901,
@@ -11959,8 +11958,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -11969,8 +11968,8 @@
   },
   {
     "id": "smg-co134512",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1901,
@@ -11998,8 +11997,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12008,8 +12007,8 @@
   },
   {
     "id": "smg-co8591129",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1965,
@@ -12037,8 +12036,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12047,8 +12046,8 @@
   },
   {
     "id": "smg-co535035",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1914,
@@ -12076,8 +12075,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12086,8 +12085,8 @@
   },
   {
     "id": "smg-co32408",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1895,
@@ -12115,8 +12114,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12125,8 +12124,8 @@
   },
   {
     "id": "smg-co8184208",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1970,
@@ -12154,8 +12153,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12164,8 +12163,8 @@
   },
   {
     "id": "smg-co134418",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1948,
@@ -12193,8 +12192,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12203,8 +12202,8 @@
   },
   {
     "id": "smg-co8184207",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1970,
@@ -12232,8 +12231,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12242,8 +12241,8 @@
   },
   {
     "id": "smg-co134572",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1914,
@@ -12271,8 +12270,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12281,8 +12280,8 @@
   },
   {
     "id": "smg-co134416",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1910,
@@ -12310,8 +12309,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12320,8 +12319,8 @@
   },
   {
     "id": "smg-co134814",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1945,
@@ -12349,8 +12348,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12359,8 +12358,8 @@
   },
   {
     "id": "smg-co134715",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -12388,8 +12387,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12398,8 +12397,8 @@
   },
   {
     "id": "smg-co13638",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1935,
@@ -12427,8 +12426,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12437,8 +12436,8 @@
   },
   {
     "id": "smg-co8419302",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -12466,8 +12465,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12476,8 +12475,8 @@
   },
   {
     "id": "smg-co8210070",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1897,
@@ -12505,8 +12504,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12515,8 +12514,8 @@
   },
   {
     "id": "smg-co134412",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1906,
@@ -12544,8 +12543,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12554,8 +12553,8 @@
   },
   {
     "id": "smg-co134674",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1901,
@@ -12583,8 +12582,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12593,8 +12592,8 @@
   },
   {
     "id": "smg-co134417",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1897,
@@ -12622,8 +12621,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12632,8 +12631,8 @@
   },
   {
     "id": "smg-co134633",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1910,
@@ -12661,8 +12660,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12671,8 +12670,8 @@
   },
   {
     "id": "smg-co134594",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -12700,8 +12699,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12710,8 +12709,8 @@
   },
   {
     "id": "smg-co8060768",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1985,
@@ -12739,8 +12738,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12749,8 +12748,8 @@
   },
   {
     "id": "smg-co134625",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1896,
@@ -12778,8 +12777,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12788,8 +12787,8 @@
   },
   {
     "id": "smg-co134718",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -12817,8 +12816,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12827,8 +12826,8 @@
   },
   {
     "id": "smg-co134421",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -12856,8 +12855,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12866,8 +12865,8 @@
   },
   {
     "id": "smg-co134644",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -12895,8 +12894,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12905,8 +12904,8 @@
   },
   {
     "id": "smg-co134631",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1914,
@@ -12934,8 +12933,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12944,8 +12943,8 @@
   },
   {
     "id": "smg-co134615",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -12973,8 +12972,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -12983,8 +12982,8 @@
   },
   {
     "id": "smg-co134624",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1897,
@@ -13012,8 +13011,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -13022,8 +13021,8 @@
   },
   {
     "id": "smg-co32503",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -13051,8 +13050,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -13061,8 +13060,8 @@
   },
   {
     "id": "smg-co32648",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1910,
@@ -13090,8 +13089,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -13100,8 +13099,8 @@
   },
   {
     "id": "smg-co13640",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -13129,8 +13128,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -13139,8 +13138,8 @@
   },
   {
     "id": "smg-co134574",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1914,
@@ -13168,8 +13167,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -13178,8 +13177,8 @@
   },
   {
     "id": "smg-co32610",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1963,
@@ -13207,8 +13206,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -13217,8 +13216,8 @@
   },
   {
     "id": "smg-co135198",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -13246,8 +13245,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -13256,8 +13255,8 @@
   },
   {
     "id": "smg-co8210054",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -13285,8 +13284,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -13295,8 +13294,8 @@
   },
   {
     "id": "smg-co8210049",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1902,
@@ -13324,8 +13323,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -13334,8 +13333,8 @@
   },
   {
     "id": "smg-co40041",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -13363,8 +13362,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -13373,8 +13372,8 @@
   },
   {
     "id": "smg-co8210057",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -13402,8 +13401,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -13412,8 +13411,8 @@
   },
   {
     "id": "smg-co32698",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -13441,8 +13440,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -13451,8 +13450,8 @@
   },
   {
     "id": "smg-co8210071",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1906,
@@ -13480,8 +13479,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -13490,8 +13489,8 @@
   },
   {
     "id": "smg-co8452696",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1879,
@@ -13519,8 +13518,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -13529,8 +13528,8 @@
   },
   {
     "id": "smg-co134571",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1914,
@@ -13558,8 +13557,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -13568,8 +13567,8 @@
   },
   {
     "id": "smg-co135542",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1930,
@@ -13597,8 +13596,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -13607,8 +13606,8 @@
   },
   {
     "id": "smg-co134411",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -13636,8 +13635,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -13646,8 +13645,8 @@
   },
   {
     "id": "smg-co97360",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -13675,8 +13674,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -13685,8 +13684,8 @@
   },
   {
     "id": "smg-co8430604",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1890,
@@ -13714,8 +13713,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -13724,8 +13723,8 @@
   },
   {
     "id": "smg-co8210063",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1915,
@@ -13753,8 +13752,8 @@
       "科学仪器"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "x-ray",
         "x射线"
@@ -13788,8 +13787,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Portrait of Malachias Geiger」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -13826,8 +13824,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「GEIGER, M. Microcosmus hypochondriacus sive」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -13864,8 +13861,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Kelegraphia sive descriptio herniarum, cum earundem curationibus tam medicis quam chirurgicis / [Malachias Geiger].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -13877,8 +13873,8 @@
   },
   {
     "id": "wellcome-psz55th2",
-    "branch": "instruments",
-    "zone": "electromagnetism-nuclear",
+    "branch": "computing",
+    "zone": "ciphers-turing",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1829,
@@ -13902,12 +13898,11 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Philipp Lorenz Geiger. Line engraving by F. Rosmaesler after J.W.C. Roux, 1829.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "lorenz"
       ]
@@ -13940,8 +13935,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Microcosmus hypochondriacus sive de melancholia hypochondriaca tractatus ... Curatio hujus affectus, in quantum sanabilis et curabilis est, ex triplici curationis fonte, diaetetico, chirurgico, & pharmaceutico desumpta ... Quibus emblemata varia, tam Galenica quam hermetica ... cum explicationibus suis addita sunt ... / [Malachias Geiger].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -13978,8 +13972,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Photograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14016,8 +14009,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Lithograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14054,8 +14046,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Lithograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14092,8 +14083,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Lithograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14130,8 +14120,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday and Mrs M. Faraday (?). Photograph by Henry Dixon & Sons Ltd.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14168,8 +14157,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Faraday's magnetic sparking coil」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14207,8 +14195,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Wood engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14245,8 +14232,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Photograph by Barraud.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14283,8 +14269,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Photograph by John Watkins.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14321,8 +14306,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Photograph by John Watkins.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14359,8 +14343,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Photograph by Claudet, 1852.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14397,8 +14380,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Stipple engraving by H. Adlard.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14435,8 +14417,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Line engraving by F. Croll.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14473,8 +14454,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Oil painting after Henry William Pickersgill.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14511,8 +14491,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Stipple engraving, 1873, after J. Watkins.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14549,8 +14528,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Photograph by W. Walker & Sons.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14587,8 +14565,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Lithograph by T. H. Maguire, 1851.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14625,8 +14602,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Engraving by C. Cook after R. Beard.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14663,8 +14639,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Mezzotint by C. Turner, 1839, after himself.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14701,8 +14676,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Engraving by C. Cook after R. Beard.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14739,8 +14713,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Mezzotint by C. Turner, 1838, after himself.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14777,8 +14750,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Photograph by Henry Dixon & Sons Ltd.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14815,8 +14787,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Mezzotint by H. Cousins after T. Phillips, 1842.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14853,8 +14824,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Line engraving by J. Cook after H. Anelay.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14891,8 +14861,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Engraving by D. J. Pound, 1858, after J. Mayall.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14929,8 +14898,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Lithograph by W. Drummond, 1835, after E. U. Eddis.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -14967,8 +14935,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Lithograph by W. Drummond, 1835, after E. H. Baily.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15005,8 +14972,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Stipple engraving by J. Cochran, 1833, after H. W. Pickersgill, 1829.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15043,8 +15009,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday. Coloured stipple engraving by J. Cochran, 1833, after H. W. Pickersgill, 1829.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15081,8 +15046,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday (right) with John Frederick Daniell (inventor of the electrochemical cell). Copy photograph after the 1843 original.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15119,8 +15083,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Michael Faraday lecturing at the Royal Institution: Prince Albert and his sons in the audience. Wood engraving, 1856, after A. Blaikley.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15157,8 +15120,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Three Fellows of the Royal Society offering the presidency of the Society to Michael Faraday in 1857. Photogravure by Hanfstaengl after E. Armitage.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15195,8 +15157,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Micro-organisms in water : their significance, identification and removal, together with an account of the bacteriological methods employed in their investigation / ... By Percy Frankland and Mrs. Percy Frankland.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15231,8 +15192,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Ruck's improved portable medical galvanic apparatus : sold wholesale and retail / by William Ruck.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "medium",
@@ -15270,8 +15230,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Famous chemists, gathered around a table. Lithograph by Shapper after J.E. Mayall, 1850.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15306,8 +15265,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「British inventors, politicians and military men, gathered in a room at Buckingham Palace. Engraving by C.G. Lewis, 1863, after T.J. Barker.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15342,8 +15300,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「British inventors, politicians and military men: a key to the identities of the sitters. Engraving by C.G. Lewis, 1863, after T.J. Barker.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15378,8 +15335,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「The assumption of Queen Victoria. Photogravure, 1902, after A. Drummond, 1901.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15414,8 +15370,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「A surgeon using an electrical device to externally track a hidden bullet inside a patient's body. Wood engraving, ca. 1890.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15450,8 +15405,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Electro-magnet devised by Aimé Auguste Cotton, in the Académie des Sciences, Paris. Photograph.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15488,8 +15442,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Putti deprive a bird of air in a vacuum experiment, one plays at billiards, another plays with magnetised keys, while outside a storm rages: representing physics. Etching by B. Picart, 1729, after himself.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15526,8 +15479,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Electricity: seventeen figures showing apparatus related to galvanism, electro-magnetism, magneto-electricity and thermo-electricity. Engraving by J.W. Lowry, 1825/1840?.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "PDM"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15564,8 +15516,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Thermogram of normal hand」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15600,8 +15551,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15636,8 +15586,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15672,8 +15621,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15708,8 +15656,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15744,8 +15691,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15780,8 +15726,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15816,8 +15761,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15852,8 +15796,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15888,8 +15831,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15924,8 +15866,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15960,8 +15901,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -15996,8 +15936,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16032,8 +15971,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16068,8 +16006,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16104,8 +16041,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16140,8 +16076,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16176,8 +16111,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16212,8 +16146,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16248,8 +16181,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16284,8 +16216,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16320,8 +16251,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16356,8 +16286,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16392,8 +16321,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16428,8 +16356,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16464,8 +16391,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16500,8 +16426,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16536,8 +16461,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16572,8 +16496,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16608,8 +16531,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16644,8 +16566,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16680,8 +16601,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16716,8 +16636,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16752,8 +16671,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16788,8 +16706,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16824,8 +16741,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16860,8 +16776,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16896,8 +16811,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16932,8 +16846,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -16968,8 +16881,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17004,8 +16916,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17040,8 +16951,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17076,8 +16986,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17112,8 +17021,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",
@@ -17148,8 +17056,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Yoga practice illustrated with thermography」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Medical",
-      "CC-BY"
+      "Medical"
     ],
     "_routing": {
       "confidence": "low",

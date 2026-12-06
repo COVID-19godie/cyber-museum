@@ -1,0 +1,64 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "git-scm-2005",
+  "branch": "computing",
+  "zone": "internet-protocols-ai",
+  "provenanceType": "authoritative",
+  "year": 2005,
+  "yearLabel": "2005",
+  "title": {
+    "zh": "Git 分布式版本控制系统",
+    "en": "Git Distributed Version Control System"
+  },
+  "subtitle": {
+    "zh": "林纳斯·托瓦兹用十天写就的 SHA-1 内容寻址代码协作基础设施",
+    "en": "Content-Addressable Distributed Collaboration Built in Ten Days"
+  },
+  "institution": {
+    "name": "Git Open Source Project / Software Freedom Conservancy",
+    "accessionNumber": "OSS-GIT-2005",
+    "country": "USA / Global"
+  },
+  "license": "GPL-2.0 (Git) / CC BY-SA 3.0 (Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://git-scm.com/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Git-logo.svg/600px-Git-logo.svg.png"
+  },
+  "specs": [
+    {
+      "label": "核心设计",
+      "value": "基于 SHA-1 哈希的有向无环图（DAG）内容寻址文件系统，本地全量仓库克隆"
+    },
+    {
+      "label": "诞生契机",
+      "value": "2005 年 Linux 内核社区与商业软件 BitKeeper 终止免费授权"
+    },
+    {
+      "label": "生态影响",
+      "value": "奠定 GitHub / GitLab 等现代开源协作平台与 CI/CD 自动化流水线"
+    }
+  ],
+  "summary": {
+    "zh": "2005 年 4 月，为解决上万名 Linux 内核开发者的高并发代码合并难题，林纳斯·托瓦兹在十天内完成 Git 首个自举版本。它以不可变快照与廉价分支合并彻底取代了集中式版本控制，成为现代软件工程的通用语。",
+    "en": "Created by Linus Torvalds in April 2005 to coordinate thousands of Linux kernel contributors, Git replaced centralized locks with immutable SHA-1 snapshots and instant branching, becoming the universal substrate of modern software."
+  },
+  "lineage": {
+    "follows": [
+      "linux-kernel-1991"
+    ],
+    "precedes": [
+      "docker-container-2013"
+    ]
+  },
+  "tags": [
+    "Git",
+    "Version Control",
+    "Open Source",
+    "Linus Torvalds",
+    "Software Engineering"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

@@ -981,8 +981,8 @@
   },
   {
     "id": "smg-co17486",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -1009,8 +1009,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "kodak"
       ]
@@ -3159,8 +3159,8 @@
   },
   {
     "id": "smg-co202886",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "aerospace",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3187,17 +3187,17 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "aircraft"
       ]
     }
   },
   {
     "id": "smg-co202889",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "aerospace",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3224,10 +3224,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "aircraft"
       ]
     }
   },
@@ -3867,8 +3867,8 @@
   },
   {
     "id": "smg-co202887",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "aerospace",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -3895,10 +3895,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "aircraft"
       ]
     }
   },
@@ -4149,8 +4149,8 @@
   },
   {
     "id": "smg-co59674",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1930,
@@ -4177,9 +4177,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "typewriter"
+      ]
     }
   },
   {
@@ -13543,8 +13545,8 @@
   },
   {
     "id": "smg-co8405258",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1864,
@@ -13571,8 +13573,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -13650,8 +13652,8 @@
   },
   {
     "id": "smg-co8404994",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1907,
@@ -13678,8 +13680,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -13724,8 +13726,8 @@
   },
   {
     "id": "smg-co8404624",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1830,
@@ -13752,8 +13754,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -13796,8 +13798,8 @@
   },
   {
     "id": "smg-co8418831",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1860,
@@ -13824,8 +13826,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -13973,8 +13975,8 @@
   },
   {
     "id": "smg-co8093920",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1833,
@@ -14001,10 +14003,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "railway"
       ]
     }
   },
@@ -14117,8 +14119,8 @@
   },
   {
     "id": "smg-co50948",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1788,
@@ -14146,7 +14148,7 @@
     ],
     "_routing": {
       "confidence": "high",
-      "score": 3,
+      "score": 6,
       "matched": [
         "steam engine",
         "watt"
@@ -14155,8 +14157,8 @@
   },
   {
     "id": "smg-co8414737",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1846,
@@ -14183,8 +14185,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -14367,8 +14369,8 @@
   },
   {
     "id": "smg-co8404861",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1890,
@@ -14395,8 +14397,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -14474,8 +14476,8 @@
   },
   {
     "id": "smg-co30309",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "aerospace",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1903,
@@ -14502,10 +14504,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "wright"
+        "wright brothers"
       ]
     }
   },
@@ -14653,8 +14655,8 @@
   },
   {
     "id": "smg-co8404874",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1926,
@@ -14681,8 +14683,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -14762,8 +14764,8 @@
   },
   {
     "id": "smg-co30115",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "aerospace",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -14790,10 +14792,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "aircraft"
       ]
     }
   },
@@ -14836,8 +14838,8 @@
   },
   {
     "id": "smg-co8408271",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1887,
@@ -14864,8 +14866,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -15120,8 +15122,8 @@
   },
   {
     "id": "smg-co208032",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1832,
@@ -15148,10 +15150,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "railway"
       ]
     }
   },
@@ -15332,8 +15334,8 @@
   },
   {
     "id": "smg-co39664",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -15360,8 +15362,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "telegraph"
       ]
@@ -15546,8 +15548,8 @@
   },
   {
     "id": "smg-co8412446",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1870,
@@ -15574,8 +15576,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -15758,8 +15760,8 @@
   },
   {
     "id": "smg-co50987",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1884,
@@ -15786,8 +15788,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -15865,8 +15867,8 @@
   },
   {
     "id": "smg-co51001",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1898,
@@ -15894,7 +15896,7 @@
     ],
     "_routing": {
       "confidence": "high",
-      "score": 3,
+      "score": 6,
       "matched": [
         "steam engine",
         "gear"
@@ -15938,8 +15940,8 @@
   },
   {
     "id": "smg-co40009",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "aerospace",
+    "zone": "rocketry-apollo",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1929,
@@ -15966,8 +15968,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 3,
       "matched": [
         "rocket",
         "火箭"
@@ -16116,8 +16118,8 @@
   },
   {
     "id": "smg-co51048",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1891,
@@ -16144,8 +16146,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -16258,8 +16260,8 @@
   },
   {
     "id": "smg-co8457426",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -16286,8 +16288,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -16295,8 +16297,8 @@
   },
   {
     "id": "smg-co8404876",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1920,
@@ -16323,8 +16325,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -16511,8 +16513,8 @@
   },
   {
     "id": "smg-co51439",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1796,
@@ -16540,7 +16542,7 @@
     ],
     "_routing": {
       "confidence": "high",
-      "score": 3,
+      "score": 6,
       "matched": [
         "steam engine",
         "watt"
@@ -16619,8 +16621,8 @@
   },
   {
     "id": "smg-co8094050",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1856,
@@ -16647,8 +16649,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "locomotive"
       ]
@@ -16656,8 +16658,8 @@
   },
   {
     "id": "smg-co444283",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -16684,8 +16686,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -16693,8 +16695,8 @@
   },
   {
     "id": "smg-co8418941",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -16721,8 +16723,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -16765,8 +16767,8 @@
   },
   {
     "id": "smg-co65870",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1860,
@@ -16794,7 +16796,7 @@
     ],
     "_routing": {
       "confidence": "high",
-      "score": 3,
+      "score": 6,
       "matched": [
         "steam engine",
         "watt"
@@ -16908,8 +16910,8 @@
   },
   {
     "id": "smg-co8410666",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1899,
@@ -16936,8 +16938,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -17400,8 +17402,8 @@
   },
   {
     "id": "smg-co8404622",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -17428,8 +17430,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -17472,8 +17474,8 @@
   },
   {
     "id": "smg-co51054",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1924,
@@ -17500,8 +17502,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -17964,8 +17966,8 @@
   },
   {
     "id": "smg-co51461",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1825,
@@ -17992,8 +17994,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -18281,8 +18283,8 @@
   },
   {
     "id": "smg-co8465548",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -18309,8 +18311,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -18318,8 +18320,8 @@
   },
   {
     "id": "smg-co51467",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -18346,8 +18348,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -18750,8 +18752,8 @@
   },
   {
     "id": "smg-co24442",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1796,
@@ -18778,8 +18780,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "locomotive"
       ]
@@ -18892,8 +18894,8 @@
   },
   {
     "id": "smg-co51471",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -18920,8 +18922,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -19244,8 +19246,8 @@
   },
   {
     "id": "smg-co50960",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1897,
@@ -19272,8 +19274,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "watt"
       ]
@@ -19351,8 +19353,8 @@
   },
   {
     "id": "smg-co51456",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -19379,8 +19381,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "steam engine"
       ]
@@ -19388,8 +19390,8 @@
   },
   {
     "id": "smg-co202349",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "aerospace",
+    "zone": "early-aviation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -19416,10 +19418,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "aircraft"
       ]
     }
   },
@@ -19532,8 +19534,8 @@
   },
   {
     "id": "smg-co142912",
-    "branch": "computing",
-    "zone": "ancient-mechanical-calc",
+    "branch": "bioscience",
+    "zone": "surgical-pharmacology",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1865,
@@ -19560,10 +19562,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "外科"
       ]
     }
   },

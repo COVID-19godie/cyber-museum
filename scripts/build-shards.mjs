@@ -1,6 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { normalizeAccession, normalizeTitleYear, normalizeUrl } from './lib/dedup.mjs';
+import { isOffTopic, loadValidZoneSet, stripNoisyTags } from './lib/classifier.mjs';
+import { consolidateParts } from './lib/partsConsolidator.mjs';
 
 const CHUNK_SIZE = 200;
 
@@ -16,6 +18,7 @@ function walk(dir, filename) {
 }
 
 const byId = new Map();
+const flagshipIds = new Set();
 const dedupIds = {};
 const dedupUrls = {};
 const dedupAccessions = {};
@@ -59,6 +62,7 @@ for (const file of walk('archives', 'archive.json')) {
     title: a.title,
     subtitle: a.subtitle,
     institutionName: a.institution?.name || 'Museum',
+    accessionNumber: a.institution?.accessionNumber || null,
     mediaLayer: a.mediaLayer,
     image: a.links?.image || null,
     model3d: a.links?.model3d || null,
@@ -69,6 +73,7 @@ for (const file of walk('archives', 'archive.json')) {
     tags: a.tags || [],
   };
   byId.set(a.id, item);
+  flagshipIds.add(a.id);
   indexDedup(a.id, {
     officialPage: a.links?.officialPage,
     institutionName: a.institution?.name,
@@ -84,6 +89,8 @@ for (const file of walk('archives', 'archive.json')) {
 //    旗舰档案优先：同 ID 直接覆写；不同 ID 但同馆藏号/同页面同样让位给档案，
 //    否则同一件藏品会在前台出现「精编卡 + 采集卡」两张重复条目。
 const suppressedByArchive = [];
+let skippedOffTopic = 0;
+const validZones = loadValidZoneSet('zones');
 // 只在「档案层」建快照：批量条目之间可能合法共享馆藏号（同一号下的多种部件），
 // 不能互相抑制，只有档案才有资格接管批量条目。
 const flagshipBareAccessions = { ...dedupBareAccessions };
@@ -94,6 +101,11 @@ if (fs.existsSync('ingest')) {
     const list = JSON.parse(fs.readFileSync(path.join('ingest', f), 'utf-8'));
     for (const item of list) {
       if (byId.has(item.id)) continue;
+      const offTopicCheck = isOffTopic(item);
+      if (offTopicCheck.offTopic) {
+        skippedOffTopic++;
+        continue;
+      }
       const bare = normalizeBareAccession(item.accessionNumber);
       const pageUrl = normalizeUrl(item.officialPage);
       const owner = (bare && flagshipBareAccessions[bare]) || (pageUrl && flagshipUrls[pageUrl]);
@@ -101,22 +113,41 @@ if (fs.existsSync('ingest')) {
         suppressedByArchive.push(`${item.id} => ${owner}`);
         continue;
       }
-      byId.set(item.id, item);
-      indexDedup(item.id, {
-        officialPage: item.officialPage,
-        institutionName: item.institutionName,
-        accessionNumber: item.accessionNumber,
-        wikidataQid: item.wikidataQid,
-        titleEn: item.title?.en,
-        titleZh: item.title?.zh,
-        year: item.year,
+      const sanitizedItem = {
+        ...item,
+        accessionNumber: item.accessionNumber || null,
+        tags: stripNoisyTags(item.tags, validZones),
+      };
+      byId.set(sanitizedItem.id, sanitizedItem);
+      indexDedup(sanitizedItem.id, {
+        officialPage: sanitizedItem.officialPage,
+        institutionName: sanitizedItem.institutionName,
+        accessionNumber: sanitizedItem.accessionNumber,
+        wikidataQid: sanitizedItem.wikidataQid,
+        titleEn: sanitizedItem.title?.en,
+        titleZh: sanitizedItem.title?.zh,
+        year: sanitizedItem.year,
       });
     }
   }
   if (suppressedByArchive.length > 0) {
     console.log(`  ↳ ${suppressedByArchive.length} 条批量条目已由精编档案接管（同馆藏号/同页面）`);
   }
+  if (skippedOffTopic > 0) {
+    console.log(`  ↳ ${skippedOffTopic} 条离题批量条目已在构建阶段过滤`);
+  }
 }
+
+// 2.5. Consolidate parts/components into parent exhibits & quarantine orphan spare parts
+const consolidation = consolidateParts(byId, {
+  flagshipIds,
+  quarantinePath: path.join('public', 'data', 'orphan-parts-quarantine.json'),
+});
+console.log(
+  `  ↳ 部件归并完成: ${consolidation.beforeCount} -> ${consolidation.afterCount} 条` +
+    ` (馆藏号归并 ${consolidation.mergedByAccession}, 标题匹配 ${consolidation.mergedByTitle}, ` +
+    `含部件展品 ${consolidation.parentsWithParts}, 隔离零散备件 ${consolidation.quarantinedCount})`
+);
 
 // 3. Group into branch/zone shards
 const zoneBuckets = new Map();
@@ -126,6 +157,7 @@ const byBranch = {
   instruments: 0,
   industrial: 0,
   bioscience: 0,
+  algorithms: 0,
 };
 
 for (const item of byId.values()) {

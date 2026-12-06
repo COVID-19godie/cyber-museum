@@ -36,8 +36,8 @@
   },
   {
     "id": "smg-co8338758",
-    "branch": "computing",
-    "zone": "ciphers-turing",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1939,
@@ -64,10 +64,10 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "typewriter"
       ]
     }
   },
@@ -1228,8 +1228,8 @@
   },
   {
     "id": "smg-co8404875",
-    "branch": "computing",
-    "zone": "ciphers-turing",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -1256,9 +1256,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {
@@ -1474,7 +1476,7 @@
   {
     "id": "smg-co8094437",
     "branch": "computing",
-    "zone": "ciphers-turing",
+    "zone": "internet-protocols-ai",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1988,
@@ -1501,9 +1503,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "next computer"
+      ]
     }
   },
   {
@@ -1649,7 +1653,7 @@
   {
     "id": "smg-co8094436",
     "branch": "computing",
-    "zone": "ciphers-turing",
+    "zone": "personal-computing-retro",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1981,
@@ -1676,9 +1680,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "portable computer"
+      ]
     }
   },
   {
@@ -1754,7 +1760,7 @@
   {
     "id": "smg-co8384537",
     "branch": "computing",
-    "zone": "ciphers-turing",
+    "zone": "personal-computing-retro",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1977,
@@ -1781,8 +1787,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "altair"
       ]
@@ -2140,8 +2146,8 @@
   },
   {
     "id": "smg-co8410028",
-    "branch": "computing",
-    "zone": "ciphers-turing",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -2168,9 +2174,11 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "teletype"
+      ]
     }
   },
   {

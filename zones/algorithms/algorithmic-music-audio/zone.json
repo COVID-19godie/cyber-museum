@@ -1,0 +1,13 @@
+{
+  "id": "algorithmic-music-audio",
+  "branch": "algorithms",
+  "order": 7,
+  "name": {
+    "zh": "电子合成音与数字音乐",
+    "en": "Electronic Synthesis & Audio DSP"
+  },
+  "eraSpan": "1939–Present",
+  "targetCount": 400,
+  "recommendedSources": ["Wikidata", "arXiv", "CCRMA"],
+  "description": "前 AI 时代的电子合成音与声学算法：Vocoder、FM 调频合成、Karplus-Strong 拨弦、波表与 MIDI"
+}

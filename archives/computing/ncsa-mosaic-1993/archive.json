@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "ncsa-mosaic-1993",
+  "branch": "computing",
+  "zone": "internet-protocols-ai",
+  "provenanceType": "authoritative",
+  "year": 1993,
+  "yearLabel": "1993",
+  "title": {
+    "zh": "NCSA Mosaic 图形化万维网浏览器",
+    "en": "NCSA Mosaic Graphical Web Browser"
+  },
+  "subtitle": {
+    "zh": "首次将图片与超文本混排于同一窗口，引爆公众互联网时代",
+    "en": "The First Popular Graphical Browser That Brought Images Inline with Hypertext"
+  },
+  "institution": {
+    "name": "NCSA (National Center for Supercomputing Applications, UIUC)",
+    "accessionNumber": "OSS-NCSA-MOSAIC-1993",
+    "country": "USA"
+  },
+  "license": "NCSA Open Source / Public Domain Reference",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://www.ncsa.illinois.edu/about/history/"
+  },
+  "specs": [
+    {
+      "label": "核心作者",
+      "value": "Marc Andreessen、Eric Bina（伊利诺伊大学香槟分校 NCSA 团队）"
+    },
+    {
+      "label": "关键突破",
+      "value": "原生支持内嵌图像（Inline Images）、鼠标点击超链接与跨平台图形界面（X11/Windows/Mac）"
+    },
+    {
+      "label": "历史传承",
+      "value": "团队随后创立 Netscape（网景），其代码与精神演化为 Mozilla Firefox 与现代浏览器"
+    }
+  ],
+  "summary": {
+    "zh": "在 Mosaic 之前，万维网只是科研人员在终端里敲命令的纯文本超链接工具。1993 年 NCSA Mosaic 首次把文字、图片与超链接整合进同一个可视化窗口，让普通用户第一次真正「看见」了互联网。",
+    "en": "Before Mosaic, the Web was largely a text-only tool for researchers. Released in 1993 by NCSA, Mosaic displayed inline graphics alongside hypertext across Unix, Windows, and Mac, sparking the consumer Web boom."
+  },
+  "lineage": {
+    "follows": [
+      "cern-www-1990"
+    ],
+    "precedes": [
+      "google-corkboard-server-1999"
+    ]
+  },
+  "tags": [
+    "NCSA",
+    "Mosaic",
+    "Web Browser",
+    "UIUC",
+    "Netscape"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

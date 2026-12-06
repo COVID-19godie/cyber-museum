@@ -1,0 +1,13 @@
+{
+  "id": "games-physics-simulation",
+  "branch": "algorithms",
+  "order": 8,
+  "name": {
+    "zh": "博弈决策与物理仿真",
+    "en": "Games, MCTS & Physics Simulation"
+  },
+  "eraSpan": "1950–Present",
+  "targetCount": 400,
+  "recommendedSources": ["Wikidata", "arXiv"],
+  "description": "Minimax、蒙特卡洛树搜索、柯洁大战 AlphaGo（2017）、强化学习与流体/刚体物理引擎"
+}

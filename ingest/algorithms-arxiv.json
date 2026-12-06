@@ -1,0 +1,2563 @@
+[
+  {
+    "id": "arxiv-2308-04079",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "year": 2023,
+    "yearLabel": "2023",
+    "title": {
+      "zh": "3D 高斯泼溅（3D Gaussian Splatting）实时辐射场渲染",
+      "en": "3D Gaussian Splatting for Real-Time Radiance Field Rendering"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2308.04079）· Bernhard Kerbl, Georgios Kopanas, Thomas Leimkühler et al.",
+      "en": "arXiv Preprint (2308.04079) · Bernhard Kerbl, Georgios Kopanas, Thomas Leimkühler et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2308.04079，2023 年），归属「计算机图形学与渲染」展区。作者：Bernhard Kerbl, Georgios Kopanas, Thomas Leimkühler et al.。原文摘要：Radiance Field methods have recently revolutionized novel-view synthesis of scenes captured with multiple photos or videos. However, achieving high visual quality still requires neural networks that are costly to train and render, while recent faster methods inevitably trade off speed for quality. For unbounded and complete scenes (rather than isolated objects) and 1080p resolution rendering, no current method can achieve real-time display rates. We introduce three key elements that allow us to …",
+      "en": "Radiance Field methods have recently revolutionized novel-view synthesis of scenes captured with multiple photos or videos. However, achieving high visual quality still requires neural networks that are costly to train and render, while recent faster methods inevitably trade off speed for quality. For unbounded and complete scenes (rather than isolated objects) and 1080p resolution rendering, no current method can achieve real-time display rates. We introduce three key elements that allow us to …"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2308.04079"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2308.04079",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "计算机图形学与渲染",
+      "cs.GR",
+      "cs.CV"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2201-11903",
+    "branch": "algorithms",
+    "zone": "transformer-reasoning-llms",
+    "year": 2022,
+    "yearLabel": "2022",
+    "title": {
+      "zh": "思维链提示（Chain-of-Thought）激发大语言模型推理能力",
+      "en": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2201.11903）· Jason Wei, Xuezhi Wang, Dale Schuurmans et al.",
+      "en": "arXiv Preprint (2201.11903) · Jason Wei, Xuezhi Wang, Dale Schuurmans et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2201.11903，2022 年），归属「Transformer 与推理模型」展区。作者：Jason Wei, Xuezhi Wang, Dale Schuurmans et al.。原文摘要：We explore how generating a chain of thought -- a series of intermediate reasoning steps -- significantly improves the ability of large language models to perform complex reasoning. In particular, we show how such reasoning abilities emerge naturally in sufficiently large language models via a simple method called chain of thought prompting, where a few chain of thought demonstrations are provided as exemplars in prompting. Experiments on three large language models show that chain of thought pr…",
+      "en": "We explore how generating a chain of thought -- a series of intermediate reasoning steps -- significantly improves the ability of large language models to perform complex reasoning. In particular, we show how such reasoning abilities emerge naturally in sufficiently large language models via a simple method called chain of thought prompting, where a few chain of thought demonstrations are provided as exemplars in prompting. Experiments on three large language models show that chain of thought pr…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2201.11903"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2201.11903",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "Transformer 与推理模型",
+      "cs.CL",
+      "cs.AI"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1409-3215",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "year": 2014,
+    "yearLabel": "2014",
+    "title": {
+      "zh": "Seq2Seq：基于神经网络的序列到序列学习",
+      "en": "Sequence to Sequence Learning with Neural Networks"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1409.3215）· Ilya Sutskever, Oriol Vinyals, Quoc V. Le",
+      "en": "arXiv Preprint (1409.3215) · Ilya Sutskever, Oriol Vinyals, Quoc V. Le"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1409.3215，2014 年），归属「经典算法与统计机器翻译」展区。作者：Ilya Sutskever, Oriol Vinyals, Quoc V. Le。原文摘要：Deep Neural Networks (DNNs) are powerful models that have achieved excellent performance on difficult learning tasks. Although DNNs work well whenever large labeled training sets are available, they cannot be used to map sequences to sequences. In this paper, we present a general end-to-end approach to sequence learning that makes minimal assumptions on the sequence structure. Our method uses a multilayered Long Short-Term Memory (LSTM) to map the input sequence to a vector of a fixed dimensiona…",
+      "en": "Deep Neural Networks (DNNs) are powerful models that have achieved excellent performance on difficult learning tasks. Although DNNs work well whenever large labeled training sets are available, they cannot be used to map sequences to sequences. In this paper, we present a general end-to-end approach to sequence learning that makes minimal assumptions on the sequence structure. Our method uses a multilayered Long Short-Term Memory (LSTM) to map the input sequence to a vector of a fixed dimensiona…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1409.3215"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1409.3215",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "经典算法与统计机器翻译",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1706-03762",
+    "branch": "algorithms",
+    "zone": "transformer-reasoning-llms",
+    "year": 2017,
+    "yearLabel": "2017",
+    "title": {
+      "zh": "Attention Is All You Need（Transformer 架构原论文）",
+      "en": "Attention Is All You Need"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1706.03762）· Ashish Vaswani, Noam Shazeer, Niki Parmar et al.",
+      "en": "arXiv Preprint (1706.03762) · Ashish Vaswani, Noam Shazeer, Niki Parmar et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1706.03762，2017 年），归属「Transformer 与推理模型」展区。作者：Ashish Vaswani, Noam Shazeer, Niki Parmar et al.。原文摘要：The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more …",
+      "en": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more …"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1706.03762"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1706.03762",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "Transformer 与推理模型",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2003-08934",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "year": 2020,
+    "yearLabel": "2020",
+    "title": {
+      "zh": "NeRF：用于视角合成的神经辐射场表示",
+      "en": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2003.08934）· Ben Mildenhall, Pratul P. Srinivasan, Matthew Tancik et al.",
+      "en": "arXiv Preprint (2003.08934) · Ben Mildenhall, Pratul P. Srinivasan, Matthew Tancik et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2003.08934，2020 年），归属「计算机图形学与渲染」展区。作者：Ben Mildenhall, Pratul P. Srinivasan, Matthew Tancik et al.。原文摘要：We present a method that achieves state-of-the-art results for synthesizing novel views of complex scenes by optimizing an underlying continuous volumetric scene function using a sparse set of input views. Our algorithm represents a scene using a fully-connected (non-convolutional) deep network, whose input is a single continuous 5D coordinate (spatial location $(x,y,z)$ and viewing direction $(θ, φ)$) and whose output is the volume density and view-dependent emitted radiance at that spatial loc…",
+      "en": "We present a method that achieves state-of-the-art results for synthesizing novel views of complex scenes by optimizing an underlying continuous volumetric scene function using a sparse set of input views. Our algorithm represents a scene using a fully-connected (non-convolutional) deep network, whose input is a single continuous 5D coordinate (spatial location $(x,y,z)$ and viewing direction $(θ, φ)$) and whose output is the volume density and view-dependent emitted radiance at that spatial loc…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2003.08934"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2003.08934",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "计算机图形学与渲染",
+      "cs.CV",
+      "cs.GR"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2005-14165",
+    "branch": "algorithms",
+    "zone": "transformer-reasoning-llms",
+    "year": 2020,
+    "yearLabel": "2020",
+    "title": {
+      "zh": "GPT-3：语言模型即少样本学习器",
+      "en": "Language Models are Few-Shot Learners"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2005.14165）· Tom B. Brown, Benjamin Mann, Nick Ryder et al.",
+      "en": "arXiv Preprint (2005.14165) · Tom B. Brown, Benjamin Mann, Nick Ryder et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2005.14165，2020 年），归属「Transformer 与推理模型」展区。作者：Tom B. Brown, Benjamin Mann, Nick Ryder et al.。原文摘要：Recent work has demonstrated substantial gains on many NLP tasks and benchmarks by pre-training on a large corpus of text followed by fine-tuning on a specific task. While typically task-agnostic in architecture, this method still requires task-specific fine-tuning datasets of thousands or tens of thousands of examples. By contrast, humans can generally perform a new language task from only a few examples or from simple instructions - something which current NLP systems still largely struggle to…",
+      "en": "Recent work has demonstrated substantial gains on many NLP tasks and benchmarks by pre-training on a large corpus of text followed by fine-tuning on a specific task. While typically task-agnostic in architecture, this method still requires task-specific fine-tuning datasets of thousands or tens of thousands of examples. By contrast, humans can generally perform a new language task from only a few examples or from simple instructions - something which current NLP systems still largely struggle to…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2005.14165"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2005.14165",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "Transformer 与推理模型",
+      "cs.CL"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1810-04805",
+    "branch": "algorithms",
+    "zone": "transformer-reasoning-llms",
+    "year": 2018,
+    "yearLabel": "2018",
+    "title": {
+      "zh": "BERT：面向语言理解的双向 Transformer 预训练",
+      "en": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1810.04805）· Jacob Devlin, Ming-Wei Chang, Kenton Lee et al.",
+      "en": "arXiv Preprint (1810.04805) · Jacob Devlin, Ming-Wei Chang, Kenton Lee et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1810.04805，2018 年），归属「Transformer 与推理模型」展区。作者：Jacob Devlin, Ming-Wei Chang, Kenton Lee et al.。原文摘要：We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers. Unlike recent language representation models, BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers. As a result, the pre-trained BERT model can be fine-tuned with just one additional output layer to create state-of-the-art models for a wide range of tasks, such a…",
+      "en": "We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers. Unlike recent language representation models, BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers. As a result, the pre-trained BERT model can be fine-tuned with just one additional output layer to create state-of-the-art models for a wide range of tasks, such a…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1810.04805"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1810.04805",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "Transformer 与推理模型",
+      "cs.CL"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2006-11239",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "year": 2020,
+    "yearLabel": "2020",
+    "title": {
+      "zh": "去噪扩散概率模型（DDPM）",
+      "en": "Denoising Diffusion Probabilistic Models"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2006.11239）· Jonathan Ho, Ajay Jain, Pieter Abbeel",
+      "en": "arXiv Preprint (2006.11239) · Jonathan Ho, Ajay Jain, Pieter Abbeel"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2006.11239，2020 年），归属「计算机图形学与渲染」展区。作者：Jonathan Ho, Ajay Jain, Pieter Abbeel。原文摘要：We present high quality image synthesis results using diffusion probabilistic models, a class of latent variable models inspired by considerations from nonequilibrium thermodynamics. Our best results are obtained by training on a weighted variational bound designed according to a novel connection between diffusion probabilistic models and denoising score matching with Langevin dynamics, and our models naturally admit a progressive lossy decompression scheme that can be interpreted as a generaliz…",
+      "en": "We present high quality image synthesis results using diffusion probabilistic models, a class of latent variable models inspired by considerations from nonequilibrium thermodynamics. Our best results are obtained by training on a weighted variational bound designed according to a novel connection between diffusion probabilistic models and denoising score matching with Langevin dynamics, and our models naturally admit a progressive lossy decompression scheme that can be interpreted as a generaliz…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2006.11239"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2006.11239",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "计算机图形学与渲染",
+      "cs.LG",
+      "stat.ML"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1707-06347",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "year": 2017,
+    "yearLabel": "2017",
+    "title": {
+      "zh": "近端策略优化算法（PPO）",
+      "en": "Proximal Policy Optimization Algorithms"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1707.06347）· John Schulman, Filip Wolski, Prafulla Dhariwal et al.",
+      "en": "arXiv Preprint (1707.06347) · John Schulman, Filip Wolski, Prafulla Dhariwal et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1707.06347，2017 年），归属「博弈树搜索与物理仿真」展区。作者：John Schulman, Filip Wolski, Prafulla Dhariwal et al.。原文摘要：We propose a new family of policy gradient methods for reinforcement learning, which alternate between sampling data through interaction with the environment, and optimizing a \"surrogate\" objective function using stochastic gradient ascent. Whereas standard policy gradient methods perform one gradient update per data sample, we propose a novel objective function that enables multiple epochs of minibatch updates. The new methods, which we call proximal policy optimization (PPO), have some of the …",
+      "en": "We propose a new family of policy gradient methods for reinforcement learning, which alternate between sampling data through interaction with the environment, and optimizing a \"surrogate\" objective function using stochastic gradient ascent. Whereas standard policy gradient methods perform one gradient update per data sample, we propose a novel objective function that enables multiple epochs of minibatch updates. The new methods, which we call proximal policy optimization (PPO), have some of the …"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1707.06347"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1707.06347",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "博弈树搜索与物理仿真",
+      "cs.LG"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1609-04747",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "year": 2016,
+    "yearLabel": "2016",
+    "title": {
+      "zh": "梯度下降优化算法综述",
+      "en": "An overview of gradient descent optimization algorithms"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1609.04747）· Sebastian Ruder",
+      "en": "arXiv Preprint (1609.04747) · Sebastian Ruder"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1609.04747，2016 年），归属「微积分、概率与优化」展区。作者：Sebastian Ruder。原文摘要：Gradient descent optimization algorithms, while increasingly popular, are often used as black-box optimizers, as practical explanations of their strengths and weaknesses are hard to come by. This article aims to provide the reader with intuitions with regard to the behaviour of different algorithms that will allow her to put them to use. In the course of this overview, we look at different variants of gradient descent, summarize challenges, introduce the most common optimization algorithms, revi…",
+      "en": "Gradient descent optimization algorithms, while increasingly popular, are often used as black-box optimizers, as practical explanations of their strengths and weaknesses are hard to come by. This article aims to provide the reader with intuitions with regard to the behaviour of different algorithms that will allow her to put them to use. In the course of this overview, we look at different variants of gradient descent, summarize challenges, introduce the most common optimization algorithms, revi…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1609.04747"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1609.04747",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "微积分、概率与优化",
+      "cs.LG"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2501-12948",
+    "branch": "algorithms",
+    "zone": "transformer-reasoning-llms",
+    "year": 2025,
+    "yearLabel": "2025",
+    "title": {
+      "zh": "DeepSeek-R1：通过强化学习激发大语言模型推理能力",
+      "en": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2501.12948）· DeepSeek-AI, Daya Guo, Dejian Yang et al.",
+      "en": "arXiv Preprint (2501.12948) · DeepSeek-AI, Daya Guo, Dejian Yang et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2501.12948，2025 年），归属「Transformer 与推理模型」展区。作者：DeepSeek-AI, Daya Guo, Dejian Yang et al.。原文摘要：General reasoning represents a long-standing and formidable challenge in artificial intelligence. Recent breakthroughs, exemplified by large language models (LLMs) and chain-of-thought prompting, have achieved considerable success on foundational reasoning tasks. However, this success is heavily contingent upon extensive human-annotated demonstrations, and models' capabilities are still insufficient for more complex problems. Here we show that the reasoning abilities of LLMs can be incentivized …",
+      "en": "General reasoning represents a long-standing and formidable challenge in artificial intelligence. Recent breakthroughs, exemplified by large language models (LLMs) and chain-of-thought prompting, have achieved considerable success on foundational reasoning tasks. However, this success is heavily contingent upon extensive human-annotated demonstrations, and models' capabilities are still insufficient for more complex problems. Here we show that the reasoning abilities of LLMs can be incentivized …"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2501.12948"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2501.12948",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "Transformer 与推理模型",
+      "cs.CL",
+      "cs.AI"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2412-19437",
+    "branch": "algorithms",
+    "zone": "transformer-reasoning-llms",
+    "year": 2024,
+    "yearLabel": "2024",
+    "title": {
+      "zh": "DeepSeek-V3 技术报告（大规模 MoE 架构）",
+      "en": "DeepSeek-V3 Technical Report"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2412.19437）· DeepSeek-AI, Aixin Liu, Bei Feng et al.",
+      "en": "arXiv Preprint (2412.19437) · DeepSeek-AI, Aixin Liu, Bei Feng et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2412.19437，2024 年），归属「Transformer 与推理模型」展区。作者：DeepSeek-AI, Aixin Liu, Bei Feng et al.。原文摘要：We present DeepSeek-V3, a strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token. To achieve efficient inference and cost-effective training, DeepSeek-V3 adopts Multi-head Latent Attention (MLA) and DeepSeekMoE architectures, which were thoroughly validated in DeepSeek-V2. Furthermore, DeepSeek-V3 pioneers an auxiliary-loss-free strategy for load balancing and sets a multi-token prediction training objective for stronger performance. We pre-tr…",
+      "en": "We present DeepSeek-V3, a strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token. To achieve efficient inference and cost-effective training, DeepSeek-V3 adopts Multi-head Latent Attention (MLA) and DeepSeekMoE architectures, which were thoroughly validated in DeepSeek-V2. Furthermore, DeepSeek-V3 pioneers an auxiliary-loss-free strategy for load balancing and sets a multi-token prediction training objective for stronger performance. We pre-tr…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2412.19437"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2412.19437",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "Transformer 与推理模型",
+      "cs.CL",
+      "cs.AI"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1911-08265",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "year": 2019,
+    "yearLabel": "2019",
+    "title": {
+      "zh": "MuZero：通过学习模型规划掌握 Atari、围棋与棋类游戏",
+      "en": "Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1911.08265）· Julian Schrittwieser, Ioannis Antonoglou, Thomas Hubert et al.",
+      "en": "arXiv Preprint (1911.08265) · Julian Schrittwieser, Ioannis Antonoglou, Thomas Hubert et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1911.08265，2019 年），归属「博弈树搜索与物理仿真」展区。作者：Julian Schrittwieser, Ioannis Antonoglou, Thomas Hubert et al.。原文摘要：Constructing agents with planning capabilities has long been one of the main challenges in the pursuit of artificial intelligence. Tree-based planning methods have enjoyed huge success in challenging domains, such as chess and Go, where a perfect simulator is available. However, in real-world problems the dynamics governing the environment are often complex and unknown. In this work we present the MuZero algorithm which, by combining a tree-based search with a learned model, achieves superhuman …",
+      "en": "Constructing agents with planning capabilities has long been one of the main challenges in the pursuit of artificial intelligence. Tree-based planning methods have enjoyed huge success in challenging domains, such as chess and Go, where a perfect simulator is available. However, in real-world problems the dynamics governing the environment are often complex and unknown. In this work we present the MuZero algorithm which, by combining a tree-based search with a learned model, achieves superhuman …"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1911.08265"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1911.08265",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "博弈树搜索与物理仿真",
+      "cs.LG",
+      "stat.ML"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1412-6980",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "year": 2014,
+    "yearLabel": "2014",
+    "title": {
+      "zh": "Adam：一种随机优化方法",
+      "en": "Adam: A Method for Stochastic Optimization"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1412.6980）· Diederik P. Kingma, Jimmy Ba",
+      "en": "arXiv Preprint (1412.6980) · Diederik P. Kingma, Jimmy Ba"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1412.6980，2014 年），归属「微积分、概率与优化」展区。作者：Diederik P. Kingma, Jimmy Ba。原文摘要：We introduce Adam, an algorithm for first-order gradient-based optimization of stochastic objective functions, based on adaptive estimates of lower-order moments. The method is straightforward to implement, is computationally efficient, has little memory requirements, is invariant to diagonal rescaling of the gradients, and is well suited for problems that are large in terms of data and/or parameters. The method is also appropriate for non-stationary objectives and problems with very noisy and/o…",
+      "en": "We introduce Adam, an algorithm for first-order gradient-based optimization of stochastic objective functions, based on adaptive estimates of lower-order moments. The method is straightforward to implement, is computationally efficient, has little memory requirements, is invariant to diagonal rescaling of the gradients, and is well suited for problems that are large in terms of data and/or parameters. The method is also appropriate for non-stationary objectives and problems with very noisy and/o…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1412.6980"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1412.6980",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "微积分、概率与优化",
+      "cs.LG"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2106-09685",
+    "branch": "algorithms",
+    "zone": "transformer-reasoning-llms",
+    "year": 2021,
+    "yearLabel": "2021",
+    "title": {
+      "zh": "LoRA：大语言模型的低秩自适应微调",
+      "en": "LoRA: Low-Rank Adaptation of Large Language Models"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2106.09685）· Edward J. Hu, Yelong Shen, Phillip Wallis et al.",
+      "en": "arXiv Preprint (2106.09685) · Edward J. Hu, Yelong Shen, Phillip Wallis et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2106.09685，2021 年），归属「Transformer 与推理模型」展区。作者：Edward J. Hu, Yelong Shen, Phillip Wallis et al.。原文摘要：An important paradigm of natural language processing consists of large-scale pre-training on general domain data and adaptation to particular tasks or domains. As we pre-train larger models, full fine-tuning, which retrains all model parameters, becomes less feasible. Using GPT-3 175B as an example -- deploying independent instances of fine-tuned models, each with 175B parameters, is prohibitively expensive. We propose Low-Rank Adaptation, or LoRA, which freezes the pre-trained model weights and…",
+      "en": "An important paradigm of natural language processing consists of large-scale pre-training on general domain data and adaptation to particular tasks or domains. As we pre-train larger models, full fine-tuning, which retrains all model parameters, becomes less feasible. Using GPT-3 175B as an example -- deploying independent instances of fine-tuned models, each with 175B parameters, is prohibitively expensive. We propose Low-Rank Adaptation, or LoRA, which freezes the pre-trained model weights and…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2106.09685"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2106.09685",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "Transformer 与推理模型",
+      "cs.CL",
+      "cs.AI"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1609-03499",
+    "branch": "algorithms",
+    "zone": "algorithmic-music-audio",
+    "year": 2016,
+    "yearLabel": "2016",
+    "title": {
+      "zh": "WaveNet：原始音频波形生成模型",
+      "en": "WaveNet: A Generative Model for Raw Audio"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1609.03499）· Aaron van den Oord, Sander Dieleman, Heiga Zen et al.",
+      "en": "arXiv Preprint (1609.03499) · Aaron van den Oord, Sander Dieleman, Heiga Zen et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1609.03499，2016 年），归属「算法音乐与音频合成」展区。作者：Aaron van den Oord, Sander Dieleman, Heiga Zen et al.。原文摘要：This paper introduces WaveNet, a deep neural network for generating raw audio waveforms. The model is fully probabilistic and autoregressive, with the predictive distribution for each audio sample conditioned on all previous ones; nonetheless we show that it can be efficiently trained on data with tens of thousands of samples per second of audio. When applied to text-to-speech, it yields state-of-the-art performance, with human listeners rating it as significantly more natural sounding than the …",
+      "en": "This paper introduces WaveNet, a deep neural network for generating raw audio waveforms. The model is fully probabilistic and autoregressive, with the predictive distribution for each audio sample conditioned on all previous ones; nonetheless we show that it can be efficiently trained on data with tens of thousands of samples per second of audio. When applied to text-to-speech, it yields state-of-the-art performance, with human listeners rating it as significantly more natural sounding than the …"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1609.03499"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1609.03499",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "算法音乐与音频合成",
+      "cs.SD",
+      "cs.LG"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1712-01815",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "year": 2017,
+    "yearLabel": "2017",
+    "title": {
+      "zh": "AlphaZero：通用强化学习自对弈掌握国际象棋、将棋与围棋",
+      "en": "Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1712.01815）· David Silver, Thomas Hubert, Julian Schrittwieser et al.",
+      "en": "arXiv Preprint (1712.01815) · David Silver, Thomas Hubert, Julian Schrittwieser et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1712.01815，2017 年），归属「博弈树搜索与物理仿真」展区。作者：David Silver, Thomas Hubert, Julian Schrittwieser et al.。原文摘要：The game of chess is the most widely-studied domain in the history of artificial intelligence. The strongest programs are based on a combination of sophisticated search techniques, domain-specific adaptations, and handcrafted evaluation functions that have been refined by human experts over several decades. In contrast, the AlphaGo Zero program recently achieved superhuman performance in the game of Go, by tabula rasa reinforcement learning from games of self-play. In this paper, we generalise t…",
+      "en": "The game of chess is the most widely-studied domain in the history of artificial intelligence. The strongest programs are based on a combination of sophisticated search techniques, domain-specific adaptations, and handcrafted evaluation functions that have been refined by human experts over several decades. In contrast, the AlphaGo Zero program recently achieved superhuman performance in the game of Go, by tabula rasa reinforcement learning from games of self-play. In this paper, we generalise t…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1712.01815"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1712.01815",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "博弈树搜索与物理仿真",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2611-36205",
+    "branch": "algorithms",
+    "zone": "transformer-reasoning-llms",
+    "year": 2026,
+    "yearLabel": "2026",
+    "title": {
+      "zh": "Transformer 与推理模型论文：Grouped Mixture-of-Experts",
+      "en": "Grouped Mixture-of-Experts"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2611.36205）· Chao Wang, Tao Zhou, Jiaqi Zhang et al.",
+      "en": "arXiv Preprint (2611.36205) · Chao Wang, Tao Zhou, Jiaqi Zhang et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2611.36205，2026 年），归属「Transformer 与推理模型」展区。作者：Chao Wang, Tao Zhou, Jiaqi Zhang et al.。原文摘要：Fine-grained expert segmentation has become a cornerstone of modern mixture-of-experts (MoE) architectures. Extending this design along an orthogonal dimension, we introduce Grouped Mixture-of-Experts (GMoE), which projects the hidden state into multiple low-dimensional groups, each with an independent router and dedicated expert pool, before merging their outputs back into the residual stream. To integrate this grouped architecture into established fine-grained MoE training recipes, we develop …",
+      "en": "Fine-grained expert segmentation has become a cornerstone of modern mixture-of-experts (MoE) architectures. Extending this design along an orthogonal dimension, we introduce Grouped Mixture-of-Experts (GMoE), which projects the hidden state into multiple low-dimensional groups, each with an independent router and dedicated expert pool, before merging their outputs back into the residual stream. To integrate this grouped architecture into established fine-grained MoE training recipes, we develop …"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2611.36205"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2611.36205",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "Transformer 与推理模型",
+      "cs.LG",
+      "cs.CL"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2410-14198",
+    "branch": "algorithms",
+    "zone": "transformer-reasoning-llms",
+    "year": 2024,
+    "yearLabel": "2024",
+    "title": {
+      "zh": "Transformer 与推理模型论文：Supervised Chain of Thought",
+      "en": "Supervised Chain of Thought"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2410.14198）· Xiang Zhang, Dujian Ding",
+      "en": "arXiv Preprint (2410.14198) · Xiang Zhang, Dujian Ding"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2410.14198，2024 年），归属「Transformer 与推理模型」展区。作者：Xiang Zhang, Dujian Ding。原文摘要：Large Language Models (LLMs) have revolutionized natural language processing and hold immense potential for advancing Artificial Intelligence. However, the core architecture of most mainstream LLMs -- the Transformer -- has inherent limitations in computational depth, rendering them theoretically incapable of solving many reasoning tasks that demand increasingly deep computations. Chain of Thought (CoT) prompting has emerged as a technique to address these architectural limitations, as evidenced…",
+      "en": "Large Language Models (LLMs) have revolutionized natural language processing and hold immense potential for advancing Artificial Intelligence. However, the core architecture of most mainstream LLMs -- the Transformer -- has inherent limitations in computational depth, rendering them theoretically incapable of solving many reasoning tasks that demand increasingly deep computations. Chain of Thought (CoT) prompting has emerged as a technique to address these architectural limitations, as evidenced…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2410.14198"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2410.14198",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "Transformer 与推理模型",
+      "cs.CL",
+      "cs.AI"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2404-15045",
+    "branch": "algorithms",
+    "zone": "transformer-reasoning-llms",
+    "year": 2024,
+    "yearLabel": "2024",
+    "title": {
+      "zh": "Transformer 与推理模型论文：Multi-Head Mixture-of-Experts",
+      "en": "Multi-Head Mixture-of-Experts"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2404.15045）· Xun Wu, Shaohan Huang, Wenhui Wang et al.",
+      "en": "arXiv Preprint (2404.15045) · Xun Wu, Shaohan Huang, Wenhui Wang et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2404.15045，2024 年），归属「Transformer 与推理模型」展区。作者：Xun Wu, Shaohan Huang, Wenhui Wang et al.。原文摘要：Sparse Mixtures of Experts (SMoE) scales model capacity without significant increases in training and inference costs, but exhibits the following two issues: (1) Low expert activation, where only a small subset of experts are activated for optimization. (2) Lacking fine-grained analytical capabilities for multiple semantic concepts within individual tokens. We propose Multi-Head Mixture-of-Experts (MH-MoE), which employs a multi-head mechanism to split each token into multiple sub-tokens. These …",
+      "en": "Sparse Mixtures of Experts (SMoE) scales model capacity without significant increases in training and inference costs, but exhibits the following two issues: (1) Low expert activation, where only a small subset of experts are activated for optimization. (2) Lacking fine-grained analytical capabilities for multiple semantic concepts within individual tokens. We propose Multi-Head Mixture-of-Experts (MH-MoE), which employs a multi-head mechanism to split each token into multiple sub-tokens. These …"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2404.15045"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2404.15045",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "Transformer 与推理模型",
+      "cs.CL",
+      "cs.AI"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2311-09277",
+    "branch": "algorithms",
+    "zone": "transformer-reasoning-llms",
+    "year": 2023,
+    "yearLabel": "2023",
+    "title": {
+      "zh": "Transformer 与推理模型论文：Contrastive Chain-of-Thought Prompting",
+      "en": "Contrastive Chain-of-Thought Prompting"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2311.09277）· Yew Ken Chia, Guizhen Chen, Luu Anh Tuan et al.",
+      "en": "arXiv Preprint (2311.09277) · Yew Ken Chia, Guizhen Chen, Luu Anh Tuan et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2311.09277，2023 年），归属「Transformer 与推理模型」展区。作者：Yew Ken Chia, Guizhen Chen, Luu Anh Tuan et al.。原文摘要：Despite the success of chain of thought in enhancing language model reasoning, the underlying process remains less well understood. Although logically sound reasoning appears inherently crucial for chain of thought, prior studies surprisingly reveal minimal impact when using invalid demonstrations instead. Furthermore, the conventional chain of thought does not inform language models on what mistakes to avoid, which potentially leads to more errors. Hence, inspired by how humans can learn from b…",
+      "en": "Despite the success of chain of thought in enhancing language model reasoning, the underlying process remains less well understood. Although logically sound reasoning appears inherently crucial for chain of thought, prior studies surprisingly reveal minimal impact when using invalid demonstrations instead. Furthermore, the conventional chain of thought does not inform language models on what mistakes to avoid, which potentially leads to more errors. Hence, inspired by how humans can learn from b…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2311.09277"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2311.09277",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "Transformer 与推理模型",
+      "cs.CL"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2409-04057",
+    "branch": "algorithms",
+    "zone": "transformer-reasoning-llms",
+    "year": 2024,
+    "yearLabel": "2024",
+    "title": {
+      "zh": "Transformer 与推理模型论文：Self-Harmonized Chain of Thought",
+      "en": "Self-Harmonized Chain of Thought"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2409.04057）· Ziqi Jin, Wei Lu",
+      "en": "arXiv Preprint (2409.04057) · Ziqi Jin, Wei Lu"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2409.04057，2024 年），归属「Transformer 与推理模型」展区。作者：Ziqi Jin, Wei Lu。原文摘要：Chain-of-thought (CoT) prompting has demonstrated the capacity of large language models to perform complex reasoning through intermediate steps. While effective, current CoT methods face challenges: Zero-shot-CoT can lead to reasoning errors, and Few-shot-CoT requires labor-intensive manual demonstrations. Auto-CoT attempts to address these issues by automatically generating diverse demonstrations, but this diversity can lead to inconsistent reasoning patterns. We propose ECHO (Self-Harmonized C…",
+      "en": "Chain-of-thought (CoT) prompting has demonstrated the capacity of large language models to perform complex reasoning through intermediate steps. While effective, current CoT methods face challenges: Zero-shot-CoT can lead to reasoning errors, and Few-shot-CoT requires labor-intensive manual demonstrations. Auto-CoT attempts to address these issues by automatically generating diverse demonstrations, but this diversity can lead to inconsistent reasoning patterns. We propose ECHO (Self-Harmonized C…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2409.04057"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2409.04057",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "Transformer 与推理模型",
+      "cs.CL"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2301-13379",
+    "branch": "algorithms",
+    "zone": "transformer-reasoning-llms",
+    "year": 2023,
+    "yearLabel": "2023",
+    "title": {
+      "zh": "Transformer 与推理模型论文：Faithful Chain-of-Thought Reasoning",
+      "en": "Faithful Chain-of-Thought Reasoning"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2301.13379）· Qing Lyu, Shreya Havaldar, Adam Stein et al.",
+      "en": "arXiv Preprint (2301.13379) · Qing Lyu, Shreya Havaldar, Adam Stein et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2301.13379，2023 年），归属「Transformer 与推理模型」展区。作者：Qing Lyu, Shreya Havaldar, Adam Stein et al.。原文摘要：While Chain-of-Thought (CoT) prompting boosts Language Models' (LM) performance on a gamut of complex reasoning tasks, the generated reasoning chain does not necessarily reflect how the model arrives at the answer (aka. faithfulness). We propose Faithful CoT, a reasoning framework involving two stages: Translation (Natural Language query $\\rightarrow$ symbolic reasoning chain) and Problem Solving (reasoning chain $\\rightarrow$ answer), using an LM and a deterministic solver respectively. This gu…",
+      "en": "While Chain-of-Thought (CoT) prompting boosts Language Models' (LM) performance on a gamut of complex reasoning tasks, the generated reasoning chain does not necessarily reflect how the model arrives at the answer (aka. faithfulness). We propose Faithful CoT, a reasoning framework involving two stages: Translation (Natural Language query $\\rightarrow$ symbolic reasoning chain) and Problem Solving (reasoning chain $\\rightarrow$ answer), using an LM and a deterministic solver respectively. This gu…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2301.13379"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2301.13379",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "Transformer 与推理模型",
+      "cs.CL"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2404-09105",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "year": 2024,
+    "yearLabel": "2024",
+    "title": {
+      "zh": "计算机图形学与渲染论文：EGGS: Edge Guided Gaussian Splatting for Radiance Fields",
+      "en": "EGGS: Edge Guided Gaussian Splatting for Radiance Fields"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2404.09105）· Yuanhao Gong",
+      "en": "arXiv Preprint (2404.09105) · Yuanhao Gong"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2404.09105，2024 年），归属「计算机图形学与渲染」展区。作者：Yuanhao Gong。原文摘要：The Gaussian splatting methods are getting popular. However, their loss function only contains the $\\ell_1$ norm and the structural similarity between the rendered and input images, without considering the edges in these images. It is well-known that the edges in an image provide important information. Therefore, in this paper, we propose an Edge Guided Gaussian Splatting (EGGS) method that leverages the edges in the input images. More specifically, we give the edge region a higher weight than t…",
+      "en": "The Gaussian splatting methods are getting popular. However, their loss function only contains the $\\ell_1$ norm and the structural similarity between the rendered and input images, without considering the edges in these images. It is well-known that the edges in an image provide important information. Therefore, in this paper, we propose an Edge Guided Gaussian Splatting (EGGS) method that leverages the edges in the input images. More specifically, we give the edge region a higher weight than t…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2404.09105"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2404.09105",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "计算机图形学与渲染",
+      "cs.CV",
+      "cs.AI"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2403-17888",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "year": 2024,
+    "yearLabel": "2024",
+    "title": {
+      "zh": "计算机图形学与渲染论文：2D Gaussian Splatting for Geometrically Accurate Radiance Fields",
+      "en": "2D Gaussian Splatting for Geometrically Accurate Radiance Fields"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2403.17888）· Binbin Huang, Zehao Yu, Anpei Chen et al.",
+      "en": "arXiv Preprint (2403.17888) · Binbin Huang, Zehao Yu, Anpei Chen et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2403.17888，2024 年），归属「计算机图形学与渲染」展区。作者：Binbin Huang, Zehao Yu, Anpei Chen et al.。原文摘要：3D Gaussian Splatting (3DGS) has recently revolutionized radiance field reconstruction, achieving high quality novel view synthesis and fast rendering speed without baking. However, 3DGS fails to accurately represent surfaces due to the multi-view inconsistent nature of 3D Gaussians. We present 2D Gaussian Splatting (2DGS), a novel approach to model and reconstruct geometrically accurate radiance fields from multi-view images. Our key idea is to collapse the 3D volume into a set of 2D oriented p…",
+      "en": "3D Gaussian Splatting (3DGS) has recently revolutionized radiance field reconstruction, achieving high quality novel view synthesis and fast rendering speed without baking. However, 3DGS fails to accurately represent surfaces due to the multi-view inconsistent nature of 3D Gaussians. We present 2D Gaussian Splatting (2DGS), a novel approach to model and reconstruct geometrically accurate radiance fields from multi-view images. Our key idea is to collapse the 3D volume into a set of 2D oriented p…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2403.17888"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2403.17888",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "计算机图形学与渲染",
+      "cs.CV",
+      "cs.GR"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2602-19916",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "year": 2026,
+    "yearLabel": "2026",
+    "title": {
+      "zh": "计算机图形学与渲染论文：Augmented Radiance Field: A General Framework for Enhanced Gaussian Splatting",
+      "en": "Augmented Radiance Field: A General Framework for Enhanced Gaussian Splatting"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2602.19916）· Yixin Yang, Bojian Wu, Yang Zhou et al.",
+      "en": "arXiv Preprint (2602.19916) · Yixin Yang, Bojian Wu, Yang Zhou et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2602.19916，2026 年），归属「计算机图形学与渲染」展区。作者：Yixin Yang, Bojian Wu, Yang Zhou et al.。原文摘要：Due to the real-time rendering performance, 3D Gaussian Splatting (3DGS) has emerged as the leading method for radiance field reconstruction. However, its reliance on spherical harmonics for color encoding inherently limits its ability to separate diffuse and specular components, making it challenging to accurately represent complex reflections. To address this, we propose a novel enhanced Gaussian kernel that explicitly models specular effects through view-dependent opacity. Meanwhile, we intro…",
+      "en": "Due to the real-time rendering performance, 3D Gaussian Splatting (3DGS) has emerged as the leading method for radiance field reconstruction. However, its reliance on spherical harmonics for color encoding inherently limits its ability to separate diffuse and specular components, making it challenging to accurately represent complex reflections. To address this, we propose a novel enhanced Gaussian kernel that explicitly models specular effects through view-dependent opacity. Meanwhile, we intro…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2602.19916"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2602.19916",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "计算机图形学与渲染",
+      "cs.CV",
+      "cs.GR"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2405-05446",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "year": 2024,
+    "yearLabel": "2024",
+    "title": {
+      "zh": "计算机图形学与渲染论文：GDGS: Gradient Domain Gaussian Splatting for Sparse Representation of Radiance Fields",
+      "en": "GDGS: Gradient Domain Gaussian Splatting for Sparse Representation of Radiance Fields"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2405.05446）· Yuanhao Gong",
+      "en": "arXiv Preprint (2405.05446) · Yuanhao Gong"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2405.05446，2024 年），归属「计算机图形学与渲染」展区。作者：Yuanhao Gong。原文摘要：The 3D Gaussian splatting methods are getting popular. However, they work directly on the signal, leading to a dense representation of the signal. Even with some techniques such as pruning or distillation, the results are still dense. In this paper, we propose to model the gradient of the original signal. The gradients are much sparser than the original signal. Therefore, the gradients use much less Gaussian splats, leading to the more efficient storage and thus higher computational performance …",
+      "en": "The 3D Gaussian splatting methods are getting popular. However, they work directly on the signal, leading to a dense representation of the signal. Even with some techniques such as pruning or distillation, the results are still dense. In this paper, we propose to model the gradient of the original signal. The gradients are much sparser than the original signal. Therefore, the gradients use much less Gaussian splats, leading to the more efficient storage and thus higher computational performance …"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2405.05446"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2405.05446",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "计算机图形学与渲染",
+      "cs.CV",
+      "cs.AI"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2610-19847",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "year": 2026,
+    "yearLabel": "2026",
+    "title": {
+      "zh": "计算机图形学与渲染论文：VisibilitySplat: Ray-Traced Occlusion for Relighting with 3D Gaussian Splatting",
+      "en": "VisibilitySplat: Ray-Traced Occlusion for Relighting with 3D Gaussian Splatting"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2610.19847）· Sven Kluge, Oliver Staadt",
+      "en": "arXiv Preprint (2610.19847) · Sven Kluge, Oliver Staadt"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2610.19847，2026 年），归属「计算机图形学与渲染」展区。作者：Sven Kluge, Oliver Staadt。原文摘要：We address inverse rendering with 3D Gaussian Splatting (3DGS) by introducing explicit visibility modeling for relighting as well as material and light decomposition. Our approach augments the standard rasterized 3DGS pipeline with a sparse visibility oracle that estimates transmittance-weighted occlusion for Gaussian primitives from sampled lighting directions. This oracle is implemented using a point-based ray tracer accelerated by a bounding volume hierarchy (BVH) and queried sparsely within …",
+      "en": "We address inverse rendering with 3D Gaussian Splatting (3DGS) by introducing explicit visibility modeling for relighting as well as material and light decomposition. Our approach augments the standard rasterized 3DGS pipeline with a sparse visibility oracle that estimates transmittance-weighted occlusion for Gaussian primitives from sampled lighting directions. This oracle is implemented using a point-based ray tracer accelerated by a bounding volume hierarchy (BVH) and queried sparsely within …"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2610.19847"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2610.19847",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "计算机图形学与渲染",
+      "cs.CV",
+      "cs.GR"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2509-11124",
+    "branch": "algorithms",
+    "zone": "algorithmic-music-audio",
+    "year": 2025,
+    "yearLabel": "2025",
+    "title": {
+      "zh": "算法音乐与音频合成论文：STASE: A spatialized text-to-audio synthesis engine for music generation",
+      "en": "STASE: A spatialized text-to-audio synthesis engine for music generation"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2509.11124）· Tutti Chi, Letian Gao, Yixiao Zhang",
+      "en": "arXiv Preprint (2509.11124) · Tutti Chi, Letian Gao, Yixiao Zhang"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2509.11124，2025 年），归属「算法音乐与音频合成」展区。作者：Tutti Chi, Letian Gao, Yixiao Zhang。原文摘要：While many text-to-audio systems produce monophonic or fixed-stereo outputs, generating audio with user-defined spatial properties remains a challenge. Existing deep learning-based spatialization methods often rely on latent-space manipulations, which can limit direct control over psychoacoustic parameters critical to spatial perception. To address this, we introduce STASE, a system that leverages a Large Language Model (LLM) as an agent to interpret spatial cues from text. A key feature of STAS…",
+      "en": "While many text-to-audio systems produce monophonic or fixed-stereo outputs, generating audio with user-defined spatial properties remains a challenge. Existing deep learning-based spatialization methods often rely on latent-space manipulations, which can limit direct control over psychoacoustic parameters critical to spatial perception. To address this, we introduce STASE, a system that leverages a Large Language Model (LLM) as an agent to interpret spatial cues from text. A key feature of STAS…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2509.11124"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2509.11124",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "算法音乐与音频合成",
+      "cs.SD",
+      "eess.AS"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2306-00814",
+    "branch": "algorithms",
+    "zone": "algorithmic-music-audio",
+    "year": 2023,
+    "yearLabel": "2023",
+    "title": {
+      "zh": "算法音乐与音频合成论文：Vocos: Closing the gap between time-domain and Fourier-based neural vocoders for high-quality audio synthesis",
+      "en": "Vocos: Closing the gap between time-domain and Fourier-based neural vocoders for high-quality audio synthesis"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2306.00814）· Hubert Siuzdak",
+      "en": "arXiv Preprint (2306.00814) · Hubert Siuzdak"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2306.00814，2023 年），归属「算法音乐与音频合成」展区。作者：Hubert Siuzdak。原文摘要：Recent advancements in neural vocoding are predominantly driven by Generative Adversarial Networks (GANs) operating in the time-domain. While effective, this approach neglects the inductive bias offered by time-frequency representations, resulting in reduntant and computionally-intensive upsampling operations. Fourier-based time-frequency representation is an appealing alternative, aligning more accurately with human auditory perception, and benefitting from well-established fast algorithms for …",
+      "en": "Recent advancements in neural vocoding are predominantly driven by Generative Adversarial Networks (GANs) operating in the time-domain. While effective, this approach neglects the inductive bias offered by time-frequency representations, resulting in reduntant and computionally-intensive upsampling operations. Fourier-based time-frequency representation is an appealing alternative, aligning more accurately with human auditory perception, and benefitting from well-established fast algorithms for …"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2306.00814"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2306.00814",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "算法音乐与音频合成",
+      "cs.SD",
+      "cs.LG"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1802-04208",
+    "branch": "algorithms",
+    "zone": "algorithmic-music-audio",
+    "year": 2018,
+    "yearLabel": "2018",
+    "title": {
+      "zh": "算法音乐与音频合成论文：Adversarial Audio Synthesis",
+      "en": "Adversarial Audio Synthesis"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1802.04208）· Chris Donahue, Julian McAuley, Miller Puckette",
+      "en": "arXiv Preprint (1802.04208) · Chris Donahue, Julian McAuley, Miller Puckette"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1802.04208，2018 年），归属「算法音乐与音频合成」展区。作者：Chris Donahue, Julian McAuley, Miller Puckette。原文摘要：Audio signals are sampled at high temporal resolutions, and learning to synthesize audio requires capturing structure across a range of timescales. Generative adversarial networks (GANs) have seen wide success at generating images that are both locally and globally coherent, but they have seen little application to audio generation. In this paper we introduce WaveGAN, a first attempt at applying GANs to unsupervised synthesis of raw-waveform audio. WaveGAN is capable of synthesizing one second s…",
+      "en": "Audio signals are sampled at high temporal resolutions, and learning to synthesize audio requires capturing structure across a range of timescales. Generative adversarial networks (GANs) have seen wide success at generating images that are both locally and globally coherent, but they have seen little application to audio generation. In this paper we introduce WaveGAN, a first attempt at applying GANs to unsupervised synthesis of raw-waveform audio. WaveGAN is capable of synthesizing one second s…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1802.04208"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1802.04208",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "算法音乐与音频合成",
+      "cs.SD",
+      "cs.LG"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1802-08435",
+    "branch": "algorithms",
+    "zone": "algorithmic-music-audio",
+    "year": 2018,
+    "yearLabel": "2018",
+    "title": {
+      "zh": "算法音乐与音频合成论文：Efficient Neural Audio Synthesis",
+      "en": "Efficient Neural Audio Synthesis"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1802.08435）· Nal Kalchbrenner, Erich Elsen, Karen Simonyan et al.",
+      "en": "arXiv Preprint (1802.08435) · Nal Kalchbrenner, Erich Elsen, Karen Simonyan et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1802.08435，2018 年），归属「算法音乐与音频合成」展区。作者：Nal Kalchbrenner, Erich Elsen, Karen Simonyan et al.。原文摘要：Sequential models achieve state-of-the-art results in audio, visual and textual domains with respect to both estimating the data distribution and generating high-quality samples. Efficient sampling for this class of models has however remained an elusive problem. With a focus on text-to-speech synthesis, we describe a set of general techniques for reducing sampling time while maintaining high output quality. We first describe a single-layer recurrent neural network, the WaveRNN, with a dual soft…",
+      "en": "Sequential models achieve state-of-the-art results in audio, visual and textual domains with respect to both estimating the data distribution and generating high-quality samples. Efficient sampling for this class of models has however remained an elusive problem. With a focus on text-to-speech synthesis, we describe a set of general techniques for reducing sampling time while maintaining high output quality. We first describe a single-layer recurrent neural network, the WaveRNN, with a dual soft…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1802.08435"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1802.08435",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "算法音乐与音频合成",
+      "cs.SD",
+      "cs.LG"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2305-15719",
+    "branch": "algorithms",
+    "zone": "algorithmic-music-audio",
+    "year": 2023,
+    "yearLabel": "2023",
+    "title": {
+      "zh": "算法音乐与音频合成论文：Efficient Neural Music Generation",
+      "en": "Efficient Neural Music Generation"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2305.15719）· Max W. Y. Lam, Qiao Tian, Tang Li et al.",
+      "en": "arXiv Preprint (2305.15719) · Max W. Y. Lam, Qiao Tian, Tang Li et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2305.15719，2023 年），归属「算法音乐与音频合成」展区。作者：Max W. Y. Lam, Qiao Tian, Tang Li et al.。原文摘要：Recent progress in music generation has been remarkably advanced by the state-of-the-art MusicLM, which comprises a hierarchy of three LMs, respectively, for semantic, coarse acoustic, and fine acoustic modelings. Yet, sampling with the MusicLM requires processing through these LMs one by one to obtain the fine-grained acoustic tokens, making it computationally expensive and prohibitive for a real-time generation. Efficient music generation with a quality on par with MusicLM remains a significan…",
+      "en": "Recent progress in music generation has been remarkably advanced by the state-of-the-art MusicLM, which comprises a hierarchy of three LMs, respectively, for semantic, coarse acoustic, and fine acoustic modelings. Yet, sampling with the MusicLM requires processing through these LMs one by one to obtain the fine-grained acoustic tokens, making it computationally expensive and prohibitive for a real-time generation. Efficient music generation with a quality on par with MusicLM remains a significan…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2305.15719"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2305.15719",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "算法音乐与音频合成",
+      "cs.SD",
+      "cs.AI"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2512-20211",
+    "branch": "algorithms",
+    "zone": "algorithmic-music-audio",
+    "year": 2025,
+    "yearLabel": "2025",
+    "title": {
+      "zh": "算法音乐与音频合成论文：Aliasing-Free Neural Audio Synthesis",
+      "en": "Aliasing-Free Neural Audio Synthesis"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2512.20211）· Yicheng Gu, Junan Zhang, Chaoren Wang et al.",
+      "en": "arXiv Preprint (2512.20211) · Yicheng Gu, Junan Zhang, Chaoren Wang et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2512.20211，2025 年），归属「算法音乐与音频合成」展区。作者：Yicheng Gu, Junan Zhang, Chaoren Wang et al.。原文摘要：In neural audio synthesis, neural vocoders and codecs are models that reconstruct waveforms from acoustic and latent representations, which are essential to the resulting audio quality. While current models are capable of generating perceptually natural speech, they still struggle with high-fidelity music and singing voice synthesis, as severe aliasing artifacts are introduced by non-linear activation functions and upsampling layers in existing architectures. Although various anti-aliasing techn…",
+      "en": "In neural audio synthesis, neural vocoders and codecs are models that reconstruct waveforms from acoustic and latent representations, which are essential to the resulting audio quality. While current models are capable of generating perceptually natural speech, they still struggle with high-fidelity music and singing voice synthesis, as severe aliasing artifacts are introduced by non-linear activation functions and upsampling layers in existing architectures. Although various anti-aliasing techn…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2512.20211"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2512.20211",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "算法音乐与音频合成",
+      "cs.SD",
+      "eess.AS"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1809-01272",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "year": 2018,
+    "yearLabel": "2018",
+    "title": {
+      "zh": "经典算法与统计机器翻译论文：Unsupervised Statistical Machine Translation",
+      "en": "Unsupervised Statistical Machine Translation"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1809.01272）· Mikel Artetxe, Gorka Labaka, Eneko Agirre",
+      "en": "arXiv Preprint (1809.01272) · Mikel Artetxe, Gorka Labaka, Eneko Agirre"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1809.01272，2018 年），归属「经典算法与统计机器翻译」展区。作者：Mikel Artetxe, Gorka Labaka, Eneko Agirre。原文摘要：While modern machine translation has relied on large parallel corpora, a recent line of work has managed to train Neural Machine Translation (NMT) systems from monolingual corpora only (Artetxe et al., 2018c; Lample et al., 2018). Despite the potential of this approach for low-resource settings, existing systems are far behind their supervised counterparts, limiting their practical interest. In this paper, we propose an alternative approach based on phrase-based Statistical Machine Translation (…",
+      "en": "While modern machine translation has relied on large parallel corpora, a recent line of work has managed to train Neural Machine Translation (NMT) systems from monolingual corpora only (Artetxe et al., 2018c; Lample et al., 2018). Despite the potential of this approach for low-resource settings, existing systems are far behind their supervised counterparts, limiting their practical interest. In this paper, we propose an alternative approach based on phrase-based Statistical Machine Translation (…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1809.01272"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1809.01272",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "经典算法与统计机器翻译",
+      "cs.CL",
+      "cs.AI"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1510-00001",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "year": 2015,
+    "yearLabel": "2015",
+    "title": {
+      "zh": "经典算法与统计机器翻译论文：Polish to English Statistical Machine Translation",
+      "en": "Polish to English Statistical Machine Translation"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1510.00001）· Krzysztof Wołk",
+      "en": "arXiv Preprint (1510.00001) · Krzysztof Wołk"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1510.00001，2015 年），归属「经典算法与统计机器翻译」展区。作者：Krzysztof Wołk。原文摘要：This research explores the effects of various training settings on a Polish to English Statistical Machine Translation system for spoken language. Various elements of the TED, Europarl, and OPUS parallel text corpora were used as the basis for training of language models, for development, tuning and testing of the translation system. The BLEU, NIST, METEOR and TER metrics were used to evaluate the effects of the data preparations on the translation results.",
+      "en": "This research explores the effects of various training settings on a Polish to English Statistical Machine Translation system for spoken language. Various elements of the TED, Europarl, and OPUS parallel text corpora were used as the basis for training of language models, for development, tuning and testing of the translation system. The BLEU, NIST, METEOR and TER metrics were used to evaluate the effects of the data preparations on the translation results."
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1510.00001"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1510.00001",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "经典算法与统计机器翻译",
+      "cs.CL",
+      "stat.ML"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2301-00539",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "year": 2023,
+    "yearLabel": "2023",
+    "title": {
+      "zh": "经典算法与统计机器翻译论文：Statistical Machine Translation for Indic Languages",
+      "en": "Statistical Machine Translation for Indic Languages"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2301.00539）· Sudhansu Bala Das, Divyajoti Panda, Tapas Kumar Mishra et al.",
+      "en": "arXiv Preprint (2301.00539) · Sudhansu Bala Das, Divyajoti Panda, Tapas Kumar Mishra et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2301.00539，2023 年），归属「经典算法与统计机器翻译」展区。作者：Sudhansu Bala Das, Divyajoti Panda, Tapas Kumar Mishra et al.。原文摘要：Machine Translation (MT) system generally aims at automatic representation of source language into target language retaining the originality of context using various Natural Language Processing (NLP) techniques. Among various NLP methods, Statistical Machine Translation(SMT). SMT uses probabilistic and statistical techniques to analyze information and conversion. This paper canvasses about the development of bilingual SMT models for translating English to fifteen low-resource Indian Languages (I…",
+      "en": "Machine Translation (MT) system generally aims at automatic representation of source language into target language retaining the originality of context using various Natural Language Processing (NLP) techniques. Among various NLP methods, Statistical Machine Translation(SMT). SMT uses probabilistic and statistical techniques to analyze information and conversion. This paper canvasses about the development of bilingual SMT models for translating English to fifteen low-resource Indian Languages (I…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2301.00539"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2301.00539",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "经典算法与统计机器翻译",
+      "cs.CL"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-cs-0407005",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "year": 2004,
+    "yearLabel": "2004",
+    "title": {
+      "zh": "经典算法与统计机器翻译论文：Statistical Machine Translation by Generalized Parsing",
+      "en": "Statistical Machine Translation by Generalized Parsing"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（cs/0407005）· I. Dan Melamed, Wei Wang",
+      "en": "arXiv Preprint (cs/0407005) · I. Dan Melamed, Wei Wang"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（cs/0407005，2004 年），归属「经典算法与统计机器翻译」展区。作者：I. Dan Melamed, Wei Wang。原文摘要：Designers of statistical machine translation (SMT) systems have begun to employ tree-structured translation models. Systems involving tree-structured translation models tend to be complex. This article aims to reduce the conceptual complexity of such systems, in order to make them easier to design, implement, debug, use, study, understand, explain, modify, and improve. In service of this goal, the article extends the theory of semiring parsing to arrive at a novel abstract parsing algorithm with…",
+      "en": "Designers of statistical machine translation (SMT) systems have begun to employ tree-structured translation models. Systems involving tree-structured translation models tend to be complex. This article aims to reduce the conceptual complexity of such systems, in order to make them easier to design, implement, debug, use, study, understand, explain, modify, and improve. In service of this goal, the article extends the theory of semiring parsing to arrive at a novel abstract parsing algorithm with…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "cs/0407005"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/cs/0407005",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "经典算法与统计机器翻译",
+      "cs.CL"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1804-01760",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "year": 2018,
+    "yearLabel": "2018",
+    "title": {
+      "zh": "经典算法与统计机器翻译论文：Domain Adaptation for Statistical Machine Translation",
+      "en": "Domain Adaptation for Statistical Machine Translation"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1804.01760）· Longyue Wang",
+      "en": "arXiv Preprint (1804.01760) · Longyue Wang"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1804.01760，2018 年），归属「经典算法与统计机器翻译」展区。作者：Longyue Wang。原文摘要：Statistical machine translation (SMT) systems perform poorly when it is applied to new target domains. Our goal is to explore domain adaptation approaches and techniques for improving the translation quality of domain-specific SMT systems. However, translating texts from a specific domain (e.g., medicine) is full of challenges. The first challenge is ambiguity. Words or phrases contain different meanings in different contexts. The second one is language style due to the fact that texts from diff…",
+      "en": "Statistical machine translation (SMT) systems perform poorly when it is applied to new target domains. Our goal is to explore domain adaptation approaches and techniques for improving the translation quality of domain-specific SMT systems. However, translating texts from a specific domain (e.g., medicine) is full of challenges. The first challenge is ambiguity. Words or phrases contain different meanings in different contexts. The second one is language style due to the fact that texts from diff…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1804.01760"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1804.01760",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "经典算法与统计机器翻译",
+      "cs.CL"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1710-02093",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "year": 2017,
+    "yearLabel": "2017",
+    "title": {
+      "zh": "经典算法与统计机器翻译论文：Morphology Generation for Statistical Machine Translation",
+      "en": "Morphology Generation for Statistical Machine Translation"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1710.02093）· Sreelekha S, Pushpak Bhattacharyya",
+      "en": "arXiv Preprint (1710.02093) · Sreelekha S, Pushpak Bhattacharyya"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1710.02093，2017 年），归属「经典算法与统计机器翻译」展区。作者：Sreelekha S, Pushpak Bhattacharyya。原文摘要：When translating into morphologically rich languages, Statistical MT approaches face the problem of data sparsity. The severity of the sparseness problem will be high when the corpus size of morphologically richer language is less. Even though we can use factored models to correctly generate morphological forms of words, the problem of data sparseness limits their performance. In this paper, we describe a simple and effective solution which is based on enriching the input corpora with various mo…",
+      "en": "When translating into morphologically rich languages, Statistical MT approaches face the problem of data sparsity. The severity of the sparseness problem will be high when the corpus size of morphologically richer language is less. Even though we can use factored models to correctly generate morphological forms of words, the problem of data sparseness limits their performance. In this paper, we describe a simple and effective solution which is based on enriching the input corpora with various mo…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1710.02093"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1710.02093",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "经典算法与统计机器翻译",
+      "cs.CL"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2402-14193",
+    "branch": "algorithms",
+    "zone": "cryptography-security",
+    "year": 2024,
+    "yearLabel": "2024",
+    "title": {
+      "zh": "密码学与信息安全论文：Homomorphic Encryption Based on Post-Quantum Cryptography",
+      "en": "Homomorphic Encryption Based on Post-Quantum Cryptography"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2402.14193）· Abel C. H. Chen",
+      "en": "arXiv Preprint (2402.14193) · Abel C. H. Chen"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2402.14193，2024 年），归属「密码学与信息安全」展区。作者：Abel C. H. Chen。原文摘要：With the development of Shor's algorithm, some nondeterministic polynomial (NP) time problems (e.g. prime factorization problems and discrete logarithm problems) may be solved in polynomial time. In recent years, although some homomorphic encryption algorithms have been proposed based on prime factorization problems, the algorithms may be cracked by quantum computing attacks. Therefore, this study proposes a post-quantum cryptography (PQC)-based homomorphic encryption method which includes the h…",
+      "en": "With the development of Shor's algorithm, some nondeterministic polynomial (NP) time problems (e.g. prime factorization problems and discrete logarithm problems) may be solved in polynomial time. In recent years, although some homomorphic encryption algorithms have been proposed based on prime factorization problems, the algorithms may be cracked by quantum computing attacks. Therefore, this study proposes a post-quantum cryptography (PQC)-based homomorphic encryption method which includes the h…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2402.14193"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2402.14193",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "密码学与信息安全",
+      "cs.CR"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2501-03249",
+    "branch": "algorithms",
+    "zone": "cryptography-security",
+    "year": 2024,
+    "yearLabel": "2024",
+    "title": {
+      "zh": "密码学与信息安全论文：Homomorphic Encryption Based on Lattice Post-Quantum Cryptography",
+      "en": "Homomorphic Encryption Based on Lattice Post-Quantum Cryptography"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2501.03249）· Abel C. H. Chen",
+      "en": "arXiv Preprint (2501.03249) · Abel C. H. Chen"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2501.03249，2024 年），归属「密码学与信息安全」展区。作者：Abel C. H. Chen。原文摘要：As quantum computing technology continues to advance, post-quantum cryptographic methods capable of resisting quantum attacks have emerged as a critical area of focus. Given the potential vulnerability of existing homomorphic encryption methods, such as RSA, ElGamal, and Paillier, to quantum computing attacks, this study proposes a lattice-based post-quantum homomorphic encryption scheme. The approach leverages lattice cryptography to build resilience against quantum threats while enabling pract…",
+      "en": "As quantum computing technology continues to advance, post-quantum cryptographic methods capable of resisting quantum attacks have emerged as a critical area of focus. Given the potential vulnerability of existing homomorphic encryption methods, such as RSA, ElGamal, and Paillier, to quantum computing attacks, this study proposes a lattice-based post-quantum homomorphic encryption scheme. The approach leverages lattice cryptography to build resilience against quantum threats while enabling pract…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2501.03249"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2501.03249",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "密码学与信息安全",
+      "cs.CR"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2601-13031",
+    "branch": "algorithms",
+    "zone": "cryptography-security",
+    "year": 2026,
+    "yearLabel": "2026",
+    "title": {
+      "zh": "密码学与信息安全论文：Post-Quantum Secure Aggregation via Code-Based Homomorphic Encryption",
+      "en": "Post-Quantum Secure Aggregation via Code-Based Homomorphic Encryption"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2601.13031）· Sebastian Bitzer, Maximilian Egger, Mumin Liu et al.",
+      "en": "arXiv Preprint (2601.13031) · Sebastian Bitzer, Maximilian Egger, Mumin Liu et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2601.13031，2026 年），归属「密码学与信息安全」展区。作者：Sebastian Bitzer, Maximilian Egger, Mumin Liu et al.。原文摘要：Secure aggregation lets a server learn the sum of inputs from multiple users without learning individual contributions. Recent single-server protocols achieve this with key- and message-additive homomorphic encryption (KAHE), but existing instantiations rely on lattice assumptions. We instantiate a KAHE from the Learning Parity with Noise (LPN) assumption and analyze the challenges that arise with the Hamming metric. Decryption of the aggregate amounts to decoding over a q-ary symmetric channel …",
+      "en": "Secure aggregation lets a server learn the sum of inputs from multiple users without learning individual contributions. Recent single-server protocols achieve this with key- and message-additive homomorphic encryption (KAHE), but existing instantiations rely on lattice assumptions. We instantiate a KAHE from the Learning Parity with Noise (LPN) assumption and analyze the challenges that arise with the Hamming metric. Decryption of the aggregate amounts to decoding over a q-ary symmetric channel …"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2601.13031"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2601.13031",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "密码学与信息安全",
+      "cs.CR",
+      "cs.IT"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2504-16091",
+    "branch": "algorithms",
+    "zone": "cryptography-security",
+    "year": 2025,
+    "yearLabel": "2025",
+    "title": {
+      "zh": "密码学与信息安全论文：Post-Quantum Homomorphic Encryption: A Case for Code-Based Alternatives",
+      "en": "Post-Quantum Homomorphic Encryption: A Case for Code-Based Alternatives"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2504.16091）· Siddhartha Siddhiprada Bhoi, Arathi Arakala, Amy Beth Corman et al.",
+      "en": "arXiv Preprint (2504.16091) · Siddhartha Siddhiprada Bhoi, Arathi Arakala, Amy Beth Corman et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2504.16091，2025 年），归属「密码学与信息安全」展区。作者：Siddhartha Siddhiprada Bhoi, Arathi Arakala, Amy Beth Corman et al.。原文摘要：Homomorphic Encryption (HE) allows secure and privacy-protected computation on encrypted data without the need to decrypt it. Since Shor's algorithm rendered prime factorisation and discrete logarithm-based ciphers insecure with quantum computations, researchers have been working on building post-quantum homomorphic encryption (PQHE) algorithms. Most of the current PQHE algorithms are secured by Lattice-based problems and there have been limited attempts to build ciphers based on error-correctin…",
+      "en": "Homomorphic Encryption (HE) allows secure and privacy-protected computation on encrypted data without the need to decrypt it. Since Shor's algorithm rendered prime factorisation and discrete logarithm-based ciphers insecure with quantum computations, researchers have been working on building post-quantum homomorphic encryption (PQHE) algorithms. Most of the current PQHE algorithms are secured by Lattice-based problems and there have been limited attempts to build ciphers based on error-correctin…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2504.16091"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2504.16091",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "密码学与信息安全",
+      "cs.CR",
+      "math.HO"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2401-09027",
+    "branch": "algorithms",
+    "zone": "cryptography-security",
+    "year": 2024,
+    "yearLabel": "2024",
+    "title": {
+      "zh": "密码学与信息安全论文：Exact Homomorphic Encryption",
+      "en": "Exact Homomorphic Encryption"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2401.09027）· Zheng-Yao Su, Ming-Chung Tsai",
+      "en": "arXiv Preprint (2401.09027) · Zheng-Yao Su, Ming-Chung Tsai"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2401.09027，2024 年），归属「密码学与信息安全」展区。作者：Zheng-Yao Su, Ming-Chung Tsai。原文摘要：Inspired by the concept of fault tolerance quantum computation, this article proposes a framework dubbed Exact Homomorphic Encryption, EHE, enabling exact computations on encrypted data without the need for pre-decryption. The introduction of quantum gates is a critical step for constructing the message encryption and the computation encryption within the framework. Of significance is that both encryptions are respectively accomplished in a multivariate polynomial set generated by quantum gates.…",
+      "en": "Inspired by the concept of fault tolerance quantum computation, this article proposes a framework dubbed Exact Homomorphic Encryption, EHE, enabling exact computations on encrypted data without the need for pre-decryption. The introduction of quantum gates is a critical step for constructing the message encryption and the computation encryption within the framework. Of significance is that both encryptions are respectively accomplished in a multivariate polynomial set generated by quantum gates.…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2401.09027"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2401.09027",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "密码学与信息安全",
+      "quant-ph",
+      "cs.CR"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1912-04769",
+    "branch": "algorithms",
+    "zone": "cryptography-security",
+    "year": 2019,
+    "yearLabel": "2019",
+    "title": {
+      "zh": "密码学与信息安全论文：Post-quantum Zero Knowledge in Constant Rounds",
+      "en": "Post-quantum Zero Knowledge in Constant Rounds"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1912.04769）· Nir Bitansky, Omri Shmueli",
+      "en": "arXiv Preprint (1912.04769) · Nir Bitansky, Omri Shmueli"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1912.04769，2019 年），归属「密码学与信息安全」展区。作者：Nir Bitansky, Omri Shmueli。原文摘要：We construct a constant-round zero-knowledge classical argument for NP secure against quantum attacks. We assume the existence of Quantum Fully-Homomorphic Encryption and other standard primitives, known based on the Learning with Errors Assumption for quantum algorithms. As a corollary, we also obtain a constant-round zero-knowledge quantum argument for QMA. At the heart of our protocol is a new no-cloning non-black-box simulation technique.",
+      "en": "We construct a constant-round zero-knowledge classical argument for NP secure against quantum attacks. We assume the existence of Quantum Fully-Homomorphic Encryption and other standard primitives, known based on the Learning with Errors Assumption for quantum algorithms. As a corollary, we also obtain a constant-round zero-knowledge quantum argument for QMA. At the heart of our protocol is a new no-cloning non-black-box simulation technique."
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1912.04769"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1912.04769",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "密码学与信息安全",
+      "quant-ph",
+      "cs.CR"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2103-11517",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "year": 2021,
+    "yearLabel": "2021",
+    "title": {
+      "zh": "博弈树搜索与物理仿真论文：Dual Monte Carlo Tree Search",
+      "en": "Dual Monte Carlo Tree Search"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2103.11517）· Prashank Kadam, Ruiyang Xu, Karl Lieberherr",
+      "en": "arXiv Preprint (2103.11517) · Prashank Kadam, Ruiyang Xu, Karl Lieberherr"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2103.11517，2021 年），归属「博弈树搜索与物理仿真」展区。作者：Prashank Kadam, Ruiyang Xu, Karl Lieberherr。原文摘要：AlphaZero, using a combination of Deep Neural Networks and Monte Carlo Tree Search (MCTS), has successfully trained reinforcement learning agents in a tabula-rasa way. The neural MCTS algorithm has been successful in finding near-optimal strategies for games through self-play. However, the AlphaZero algorithm has a significant drawback; it takes a long time to converge and requires high computational power due to complex neural networks for solving games like Chess, Go, Shogi, etc. Owing to this…",
+      "en": "AlphaZero, using a combination of Deep Neural Networks and Monte Carlo Tree Search (MCTS), has successfully trained reinforcement learning agents in a tabula-rasa way. The neural MCTS algorithm has been successful in finding near-optimal strategies for games through self-play. However, the AlphaZero algorithm has a significant drawback; it takes a long time to converge and requires high computational power due to complex neural networks for solving games like Chess, Go, Shogi, etc. Owing to this…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2103.11517"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2103.11517",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "博弈树搜索与物理仿真",
+      "cs.AI",
+      "cs.MA"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2210-13455",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "year": 2022,
+    "yearLabel": "2022",
+    "title": {
+      "zh": "博弈树搜索与物理仿真论文：Epistemic Monte Carlo Tree Search",
+      "en": "Epistemic Monte Carlo Tree Search"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2210.13455）· Yaniv Oren, Viliam Vadocz, Matthijs T. J. Spaan et al.",
+      "en": "arXiv Preprint (2210.13455) · Yaniv Oren, Viliam Vadocz, Matthijs T. J. Spaan et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2210.13455，2022 年），归属「博弈树搜索与物理仿真」展区。作者：Yaniv Oren, Viliam Vadocz, Matthijs T. J. Spaan et al.。原文摘要：The AlphaZero/MuZero (A/MZ) family of algorithms has achieved remarkable success across various challenging domains by integrating Monte Carlo Tree Search (MCTS) with learned models. Learned models introduce epistemic uncertainty, which is caused by learning from limited data and is useful for exploration in sparse reward environments. MCTS does not account for the propagation of this uncertainty however. To address this, we introduce Epistemic MCTS (EMCTS): a theoretically motivated approach to…",
+      "en": "The AlphaZero/MuZero (A/MZ) family of algorithms has achieved remarkable success across various challenging domains by integrating Monte Carlo Tree Search (MCTS) with learned models. Learned models introduce epistemic uncertainty, which is caused by learning from limited data and is useful for exploration in sparse reward environments. MCTS does not account for the propagation of this uncertainty however. To address this, we introduce Epistemic MCTS (EMCTS): a theoretically motivated approach to…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2210.13455"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2210.13455",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "博弈树搜索与物理仿真",
+      "cs.LG",
+      "cs.AI"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1901-04274",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "year": 2019,
+    "yearLabel": "2019",
+    "title": {
+      "zh": "博弈树搜索与物理仿真论文：Ordinal Monte Carlo Tree Search",
+      "en": "Ordinal Monte Carlo Tree Search"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1901.04274）· Tobias Joppen, Johannes Fürnkranz",
+      "en": "arXiv Preprint (1901.04274) · Tobias Joppen, Johannes Fürnkranz"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1901.04274，2019 年），归属「博弈树搜索与物理仿真」展区。作者：Tobias Joppen, Johannes Fürnkranz。原文摘要：In many problem settings, most notably in game playing, an agent receives a possibly delayed reward for its actions. Often, those rewards are handcrafted and not naturally given. Even simple terminal-only rewards, like winning equals 1 and losing equals -1, can not be seen as an unbiased statement, since these values are chosen arbitrarily, and the behavior of the learner may change with different encodings, such as setting the value of a loss to -0:5, which is often done in practice to encourag…",
+      "en": "In many problem settings, most notably in game playing, an agent receives a possibly delayed reward for its actions. Often, those rewards are handcrafted and not naturally given. Even simple terminal-only rewards, like winning equals 1 and losing equals -1, can not be seen as an unbiased statement, since these values are chosen arbitrarily, and the behavior of the learner may change with different encodings, such as setting the value of a loss to -0:5, which is often done in practice to encourag…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1901.04274"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1901.04274",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "博弈树搜索与物理仿真",
+      "cs.AI"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2101-10670",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "year": 2021,
+    "yearLabel": "2021",
+    "title": {
+      "zh": "博弈树搜索与物理仿真论文：Ordinal Monte Carlo Tree Search",
+      "en": "Ordinal Monte Carlo Tree Search"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2101.10670）· Tobias Joppen, Johannes Fürnkranz",
+      "en": "arXiv Preprint (2101.10670) · Tobias Joppen, Johannes Fürnkranz"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2101.10670，2021 年），归属「博弈树搜索与物理仿真」展区。作者：Tobias Joppen, Johannes Fürnkranz。原文摘要：In many problem settings, most notably in game playing, an agent receives a possibly delayed reward for its actions. Often, those rewards are handcrafted and not naturally given. Even simple terminal-only rewards, like winning equals one and losing equals minus one, can not be seen as an unbiased statement, since these values are chosen arbitrarily, and the behavior of the learner may change with different encodings. It is hard to argue about good rewards and the performance of an agent often de…",
+      "en": "In many problem settings, most notably in game playing, an agent receives a possibly delayed reward for its actions. Often, those rewards are handcrafted and not naturally given. Even simple terminal-only rewards, like winning equals one and losing equals minus one, can not be seen as an unbiased statement, since these values are chosen arbitrarily, and the behavior of the learner may change with different encodings. It is hard to argue about good rewards and the performance of an agent often de…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2101.10670"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2101.10670",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "博弈树搜索与物理仿真",
+      "cs.AI"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2104-04278",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "year": 2021,
+    "yearLabel": "2021",
+    "title": {
+      "zh": "博弈树搜索与物理仿真论文：Batch Monte Carlo Tree Search",
+      "en": "Batch Monte Carlo Tree Search"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2104.04278）· Tristan Cazenave",
+      "en": "arXiv Preprint (2104.04278) · Tristan Cazenave"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2104.04278，2021 年），归属「博弈树搜索与物理仿真」展区。作者：Tristan Cazenave。原文摘要：Making inferences with a deep neural network on a batch of states is much faster with a GPU than making inferences on one state after another. We build on this property to propose Monte Carlo Tree Search algorithms using batched inferences. Instead of using either a search tree or a transposition table we propose to use both in the same algorithm. The transposition table contains the results of the inferences while the search tree contains the statistics of Monte Carlo Tree Search. We also propo…",
+      "en": "Making inferences with a deep neural network on a batch of states is much faster with a GPU than making inferences on one state after another. We build on this property to propose Monte Carlo Tree Search algorithms using batched inferences. Instead of using either a search tree or a transposition table we propose to use both in the same algorithm. The transposition table contains the results of the inferences while the search tree contains the statistics of Monte Carlo Tree Search. We also propo…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2104.04278"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2104.04278",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "博弈树搜索与物理仿真",
+      "cs.AI"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2502-01672",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "year": 2025,
+    "yearLabel": "2025",
+    "title": {
+      "zh": "博弈树搜索与物理仿真论文：Doubly Robust Monte Carlo Tree Search",
+      "en": "Doubly Robust Monte Carlo Tree Search"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2502.01672）· Manqing Liu, Andrew L. Beam",
+      "en": "arXiv Preprint (2502.01672) · Manqing Liu, Andrew L. Beam"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2502.01672，2025 年），归属「博弈树搜索与物理仿真」展区。作者：Manqing Liu, Andrew L. Beam。原文摘要：We present Doubly Robust Monte Carlo Tree Search (DR-MCTS), a novel algorithm that integrates Doubly Robust (DR) off-policy estimation into Monte Carlo Tree Search (MCTS) to enhance sample efficiency and decision quality in complex environments. Our approach introduces a hybrid estimator that combines MCTS rollouts with DR estimation, offering theoretical guarantees of unbiasedness and variance reduction under specified conditions. Empirical evaluations in Tic-Tac-Toe and the partially observabl…",
+      "en": "We present Doubly Robust Monte Carlo Tree Search (DR-MCTS), a novel algorithm that integrates Doubly Robust (DR) off-policy estimation into Monte Carlo Tree Search (MCTS) to enhance sample efficiency and decision quality in complex environments. Our approach introduces a hybrid estimator that combines MCTS rollouts with DR estimation, offering theoretical guarantees of unbiasedness and variance reduction under specified conditions. Empirical evaluations in Tic-Tac-Toe and the partially observabl…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2502.01672"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2502.01672",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "博弈树搜索与物理仿真",
+      "stat.ML",
+      "cs.AI"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2606-07496",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "year": 2026,
+    "yearLabel": "2026",
+    "title": {
+      "zh": "微积分、概率与优化论文：Accelerated Decentralized Stochastic Gradient Descent for Strongly Convex Optimization",
+      "en": "Accelerated Decentralized Stochastic Gradient Descent for Strongly Convex Optimization"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2606.07496）· Ming Sun, Kun Yuan",
+      "en": "arXiv Preprint (2606.07496) · Ming Sun, Kun Yuan"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2606.07496，2026 年），归属「微积分、概率与优化」展区。作者：Ming Sun, Kun Yuan。原文摘要：Decentralized stochastic optimization is a fundamental paradigm for large-scale learning over networks, where agents communicate only with their neighbors and no central coordinator is required. For strongly convex problems, communication efficiency is mainly determined by the condition number \\(κ=L/μ\\) and the network spectral gap \\(1-β\\). Although deterministic decentralized methods can simultaneously achieve accelerated \\(\\sqrtκ\\) and \\(1/\\sqrt{1-β}\\) dependences, no existing stochastic metho…",
+      "en": "Decentralized stochastic optimization is a fundamental paradigm for large-scale learning over networks, where agents communicate only with their neighbors and no central coordinator is required. For strongly convex problems, communication efficiency is mainly determined by the condition number \\(κ=L/μ\\) and the network spectral gap \\(1-β\\). Although deterministic decentralized methods can simultaneously achieve accelerated \\(\\sqrtκ\\) and \\(1/\\sqrt{1-β}\\) dependences, no existing stochastic metho…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2606.07496"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2606.07496",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "微积分、概率与优化",
+      "cs.LG",
+      "math.OC"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1604-03584",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "year": 2016,
+    "yearLabel": "2016",
+    "title": {
+      "zh": "微积分、概率与优化论文：Asynchronous Stochastic Gradient Descent with Variance Reduction for Non-Convex Optimization",
+      "en": "Asynchronous Stochastic Gradient Descent with Variance Reduction for Non-Convex Optimization"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1604.03584）· Zhouyuan Huo, Heng Huang",
+      "en": "arXiv Preprint (1604.03584) · Zhouyuan Huo, Heng Huang"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1604.03584，2016 年），归属「微积分、概率与优化」展区。作者：Zhouyuan Huo, Heng Huang。原文摘要：We provide the first theoretical analysis on the convergence rate of the asynchronous stochastic variance reduced gradient (SVRG) descent algorithm on non-convex optimization. Recent studies have shown that the asynchronous stochastic gradient descent (SGD) based algorithms with variance reduction converge with a linear convergent rate on convex problems. However, there is no work to analyze asynchronous SGD with variance reduction technique on non-convex problem. In this paper, we study two asy…",
+      "en": "We provide the first theoretical analysis on the convergence rate of the asynchronous stochastic variance reduced gradient (SVRG) descent algorithm on non-convex optimization. Recent studies have shown that the asynchronous stochastic gradient descent (SGD) based algorithms with variance reduction converge with a linear convergent rate on convex problems. However, there is no work to analyze asynchronous SGD with variance reduction technique on non-convex problem. In this paper, we study two asy…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1604.03584"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1604.03584",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "微积分、概率与优化",
+      "cs.LG",
+      "math.OC"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1908-07023",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "year": 2019,
+    "yearLabel": "2019",
+    "title": {
+      "zh": "微积分、概率与优化论文：Second-Order Guarantees of Stochastic Gradient Descent in Non-Convex Optimization",
+      "en": "Second-Order Guarantees of Stochastic Gradient Descent in Non-Convex Optimization"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1908.07023）· Stefan Vlaski, Ali H. Sayed",
+      "en": "arXiv Preprint (1908.07023) · Stefan Vlaski, Ali H. Sayed"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1908.07023，2019 年），归属「微积分、概率与优化」展区。作者：Stefan Vlaski, Ali H. Sayed。原文摘要：Recent years have seen increased interest in performance guarantees of gradient descent algorithms for non-convex optimization. A number of works have uncovered that gradient noise plays a critical role in the ability of gradient descent recursions to efficiently escape saddle-points and reach second-order stationary points. Most available works limit the gradient noise component to be bounded with probability one or sub-Gaussian and leverage concentration inequalities to arrive at high-probabil…",
+      "en": "Recent years have seen increased interest in performance guarantees of gradient descent algorithms for non-convex optimization. A number of works have uncovered that gradient noise plays a critical role in the ability of gradient descent recursions to efficiently escape saddle-points and reach second-order stationary points. Most available works limit the gradient noise component to be bounded with probability one or sub-Gaussian and leverage concentration inequalities to arrive at high-probabil…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1908.07023"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1908.07023",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "微积分、概率与优化",
+      "math.OC",
+      "cs.LG"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2611-07406",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "year": 2026,
+    "yearLabel": "2026",
+    "title": {
+      "zh": "微积分、概率与优化论文：Random Reshuffling for Smooth Convex Optimization: Dominates Stochastic Gradient Descent",
+      "en": "Random Reshuffling for Smooth Convex Optimization: Dominates Stochastic Gradient Descent"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2611.07406）· Zijian Liu",
+      "en": "arXiv Preprint (2611.07406) · Zijian Liu"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2611.07406，2026 年），归属「微积分、概率与优化」展区。作者：Zijian Liu。原文摘要：Stochastic Gradient Descent (SGD) is one of the most classical optimization algorithms with favorable theoretical guarantees, yet its practical implementation differs subtly from its well-known form and is often referred to as Shuffling Stochastic Gradient Descent (Shuffling SGD). A particularly popular strategy in Shuffling SGD is Random Reshuffling (RR), which has achieved great empirical success. Despite its strong performance, RR has long been considered a heuristic due to a lack of theoreti…",
+      "en": "Stochastic Gradient Descent (SGD) is one of the most classical optimization algorithms with favorable theoretical guarantees, yet its practical implementation differs subtly from its well-known form and is often referred to as Shuffling Stochastic Gradient Descent (Shuffling SGD). A particularly popular strategy in Shuffling SGD is Random Reshuffling (RR), which has achieved great empirical success. Despite its strong performance, RR has long been considered a heuristic due to a lack of theoreti…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2611.07406"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2611.07406",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "微积分、概率与优化",
+      "math.OC"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2505-02985",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "year": 2025,
+    "yearLabel": "2025",
+    "title": {
+      "zh": "微积分、概率与优化论文：More Optimal Fractional-Order Stochastic Gradient Descent for Non-Convex Optimization Problems",
+      "en": "More Optimal Fractional-Order Stochastic Gradient Descent for Non-Convex Optimization Problems"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2505.02985）· Mohammad Partohaghighi, Roummel Marcia, YangQuan Chen",
+      "en": "arXiv Preprint (2505.02985) · Mohammad Partohaghighi, Roummel Marcia, YangQuan Chen"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2505.02985，2025 年），归属「微积分、概率与优化」展区。作者：Mohammad Partohaghighi, Roummel Marcia, YangQuan Chen。原文摘要：Fractional-order stochastic gradient descent (FOSGD) leverages fractional exponents to capture long-memory effects in optimization. However, its utility is often limited by the difficulty of tuning and stabilizing these exponents. We propose 2SED Fractional-Order Stochastic Gradient Descent (2SEDFOSGD), which integrates the Two-Scale Effective Dimension (2SED) algorithm with FOSGD to adapt the fractional exponent in a data-driven manner. By tracking model sensitivity and effective dimensionality…",
+      "en": "Fractional-order stochastic gradient descent (FOSGD) leverages fractional exponents to capture long-memory effects in optimization. However, its utility is often limited by the difficulty of tuning and stabilizing these exponents. We propose 2SED Fractional-Order Stochastic Gradient Descent (2SEDFOSGD), which integrates the Two-Scale Effective Dimension (2SED) algorithm with FOSGD to adapt the fractional exponent in a data-driven manner. By tracking model sensitivity and effective dimensionality…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2505.02985"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2505.02985",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "微积分、概率与优化",
+      "cs.LG",
+      "math.OC"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2505-08306",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "year": 2025,
+    "yearLabel": "2025",
+    "title": {
+      "zh": "微积分、概率与优化论文：Rapid Overfitting of Multi-Pass Stochastic Gradient Descent in Stochastic Convex Optimization",
+      "en": "Rapid Overfitting of Multi-Pass Stochastic Gradient Descent in Stochastic Convex Optimization"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2505.08306）· Shira Vansover-Hager, Tomer Koren, Roi Livni",
+      "en": "arXiv Preprint (2505.08306) · Shira Vansover-Hager, Tomer Koren, Roi Livni"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2505.08306，2025 年），归属「微积分、概率与优化」展区。作者：Shira Vansover-Hager, Tomer Koren, Roi Livni。原文摘要：We study the out-of-sample performance of multi-pass stochastic gradient descent (SGD) in the fundamental stochastic convex optimization (SCO) model. While one-pass SGD is known to achieve an optimal $Θ(1/\\sqrt{n})$ excess population loss given a sample of size $n$, much less is understood about the multi-pass version of the algorithm which is widely used in practice. Somewhat surprisingly, we show that in the general non-smooth case of SCO, just a few epochs of SGD can already hurt its out-of-s…",
+      "en": "We study the out-of-sample performance of multi-pass stochastic gradient descent (SGD) in the fundamental stochastic convex optimization (SCO) model. While one-pass SGD is known to achieve an optimal $Θ(1/\\sqrt{n})$ excess population loss given a sample of size $n$, much less is understood about the multi-pass version of the algorithm which is widely used in practice. Somewhat surprisingly, we show that in the general non-smooth case of SCO, just a few epochs of SGD can already hurt its out-of-s…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2505.08306"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2505.08306",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "微积分、概率与优化",
+      "cs.LG",
+      "math.OC"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2011-03368",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "year": 2020,
+    "yearLabel": "2020",
+    "title": {
+      "zh": "向量、矩阵与线性代数论文：Randomized Quaternion Singular Value Decomposition for Low-Rank Approximation",
+      "en": "Randomized Quaternion Singular Value Decomposition for Low-Rank Approximation"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2011.03368）· Qiaohua Liu, Sitao Ling, Zhigang Jia",
+      "en": "arXiv Preprint (2011.03368) · Qiaohua Liu, Sitao Ling, Zhigang Jia"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2011.03368，2020 年），归属「向量、矩阵与线性代数」展区。作者：Qiaohua Liu, Sitao Ling, Zhigang Jia。原文摘要：This paper presents a randomized quaternion singular value decomposition (QSVD) algorithm for low-rank matrix approximation problems, which are widely used in color face recognition, video compression, and signal processing problems. With quaternion normal distribution based random sampling, the randomized QSVD algorithm projects a high-dimensional data to a low-dimensional subspace and then identifies an approximate range subspace of the quaternion matrix. The key statistical properties of quat…",
+      "en": "This paper presents a randomized quaternion singular value decomposition (QSVD) algorithm for low-rank matrix approximation problems, which are widely used in color face recognition, video compression, and signal processing problems. With quaternion normal distribution based random sampling, the randomized QSVD algorithm projects a high-dimensional data to a low-dimensional subspace and then identifies an approximate range subspace of the quaternion matrix. The key statistical properties of quat…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2011.03368"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2011.03368",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "向量、矩阵与线性代数",
+      "math.NA"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2309-05211",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "year": 2023,
+    "yearLabel": "2023",
+    "title": {
+      "zh": "向量、矩阵与线性代数论文：A Parallelizable Quaternion Higher-Order Singular Value Decomposition with Applications",
+      "en": "A Parallelizable Quaternion Higher-Order Singular Value Decomposition with Applications"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2309.05211）· Hanxin Ya, Yuning Yang",
+      "en": "arXiv Preprint (2309.05211) · Hanxin Ya, Yuning Yang"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2309.05211，2023 年），归属「向量、矩阵与线性代数」展区。作者：Hanxin Ya, Yuning Yang。原文摘要：Higher-order singular value decomposition (HOSVD) is a celebrated tool for tensor data analysis. The sequential HOSVD was recently generalized to the quaternion domain, while a naive quaternion extension of the classical HOSVD% by De Lathauwer et al., which can be excecuted in parallel, incurs issues. To leverage the power of parallel computing, this work introduces a two-sided quaternion HOSVD (TS-QHOSVD) that can be parallelized on two processors. It is proved that TS-QHOSVD (i) preserves the …",
+      "en": "Higher-order singular value decomposition (HOSVD) is a celebrated tool for tensor data analysis. The sequential HOSVD was recently generalized to the quaternion domain, while a naive quaternion extension of the classical HOSVD% by De Lathauwer et al., which can be excecuted in parallel, incurs issues. To leverage the power of parallel computing, this work introduces a two-sided quaternion HOSVD (TS-QHOSVD) that can be parallelized on two processors. It is proved that TS-QHOSVD (i) preserves the …"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2309.05211"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2309.05211",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "向量、矩阵与线性代数",
+      "math.NA",
+      "math.OC"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2112-08921",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "year": 2021,
+    "yearLabel": "2021",
+    "title": {
+      "zh": "向量、矩阵与线性代数论文：Quaternion tensor singular value decomposition using a flexible transform-based approach",
+      "en": "Quaternion tensor singular value decomposition using a flexible transform-based approach"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2112.08921）· Jifei Miao, Kit Ian Kou",
+      "en": "arXiv Preprint (2112.08921) · Jifei Miao, Kit Ian Kou"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2112.08921，2021 年），归属「向量、矩阵与线性代数」展区。作者：Jifei Miao, Kit Ian Kou。原文摘要：A flexible transform-based tensor product named $\\star_{\\rm{QT}}$-product for $L$th-order ($L\\geq 3$) quaternion tensors is proposed. Based on the $\\star_{\\rm{QT}}$-product, we define the corresponding singular value decomposition named TQt-SVD and the rank named TQt-rank of the $L$th-order ($L\\geq 3$) quaternion tensor. Furthermore, with orthogonal quaternion transformations, the TQt-SVD can provide the best TQt-rank-$s$ approximation of any $L$th-order ($L\\geq 3$) quaternion tensor. In the exp…",
+      "en": "A flexible transform-based tensor product named $\\star_{\\rm{QT}}$-product for $L$th-order ($L\\geq 3$) quaternion tensors is proposed. Based on the $\\star_{\\rm{QT}}$-product, we define the corresponding singular value decomposition named TQt-SVD and the rank named TQt-rank of the $L$th-order ($L\\geq 3$) quaternion tensor. Furthermore, with orthogonal quaternion transformations, the TQt-SVD can provide the best TQt-rank-$s$ approximation of any $L$th-order ($L\\geq 3$) quaternion tensor. In the exp…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2112.08921"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2112.08921",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "向量、矩阵与线性代数",
+      "math.NA"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-math-0603251",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "year": 2006,
+    "yearLabel": "2006",
+    "title": {
+      "zh": "向量、矩阵与线性代数论文：Quaternion Singular Value Decomposition based on Bidiagonalization to a Real Matrix using Quaternion Householder Transformations",
+      "en": "Quaternion Singular Value Decomposition based on Bidiagonalization to a Real Matrix using Quaternion Householder Transformations"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（math/0603251）· Stephen J. Sangwine, Nicolas Le Bihan",
+      "en": "arXiv Preprint (math/0603251) · Stephen J. Sangwine, Nicolas Le Bihan"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（math/0603251，2006 年），归属「向量、矩阵与线性代数」展区。作者：Stephen J. Sangwine, Nicolas Le Bihan。原文摘要：We present a practical and efficient means to compute the singular value decomposition (svd) of a quaternion matrix A based on bidiagonalization of A to a real bidiagonal matrix B using quaternionic Householder transformations. Computation of the svd of B using an existing subroutine library such as lapack provides the singular values of A. The singular vectors of A are obtained trivially from the product of the Householder transformations and the real singular vectors of B. We show in the paper…",
+      "en": "We present a practical and efficient means to compute the singular value decomposition (svd) of a quaternion matrix A based on bidiagonalization of A to a real bidiagonal matrix B using quaternionic Householder transformations. Computation of the svd of B using an existing subroutine library such as lapack provides the singular values of A. The singular vectors of A are obtained trivially from the product of the Householder transformations and the real singular vectors of B. We show in the paper…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "math/0603251"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/math/0603251",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "向量、矩阵与线性代数",
+      "math.NA"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2511-08885",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "year": 2025,
+    "yearLabel": "2025",
+    "title": {
+      "zh": "向量、矩阵与线性代数论文：Generalized Singular Value Decompositions of Dual Quaternion Matrix Triplets",
+      "en": "Generalized Singular Value Decompositions of Dual Quaternion Matrix Triplets"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2511.08885）· Sitao Ling, Wenxuan Ma, Musheng Wei",
+      "en": "arXiv Preprint (2511.08885) · Sitao Ling, Wenxuan Ma, Musheng Wei"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2511.08885，2025 年），归属「向量、矩阵与线性代数」展区。作者：Sitao Ling, Wenxuan Ma, Musheng Wei。原文摘要：In signal processing and identification, generalized singular value decomposition (GSVD), related to a sequence of matrices in product/quotient form are essential numerical linear algebra tools. On behalf of the growing demand for efficient processing of coupled rotation-translation signals in modern engineering, we introduce the restricted SVD of a dual quaternion matrix triplet $(\\boldsymbol{A},\\boldsymbol{B},\\boldsymbol{C})$ with $\\boldsymbol{A}\\in {\\bf \\mathbb{DQ}}^{m \\times n}$, $\\boldsymbo…",
+      "en": "In signal processing and identification, generalized singular value decomposition (GSVD), related to a sequence of matrices in product/quotient form are essential numerical linear algebra tools. On behalf of the growing demand for efficient processing of coupled rotation-translation signals in modern engineering, we introduce the restricted SVD of a dual quaternion matrix triplet $(\\boldsymbol{A},\\boldsymbol{B},\\boldsymbol{C})$ with $\\boldsymbol{A}\\in {\\bf \\mathbb{DQ}}^{m \\times n}$, $\\boldsymbo…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2511.08885"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2511.08885",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "向量、矩阵与线性代数",
+      "math.NA"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2511-00761",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "year": 2025,
+    "yearLabel": "2025",
+    "title": {
+      "zh": "向量、矩阵与线性代数论文：Generalized singular value decompositions of dual quaternion matrices and beyond",
+      "en": "Generalized singular value decompositions of dual quaternion matrices and beyond"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2511.00761）· Sitao Ling, Wenxuan Ma, Musheng Wei",
+      "en": "arXiv Preprint (2511.00761) · Sitao Ling, Wenxuan Ma, Musheng Wei"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2511.00761，2025 年），归属「向量、矩阵与线性代数」展区。作者：Sitao Ling, Wenxuan Ma, Musheng Wei。原文摘要：In high-dimensional data processing and data analysis related to dual quaternion statistics, generalized singular value decomposition (GSVD) of a dual quaternion matrix pair is an essential numerical linear algebra tool for an elegant problem formulation and numerical implementation. In this paper, building upon the existing singular value decomposition (SVD) of a dual quaternion matrix, we put forward several types of GSVD of dual quaternion data matrices in accordance with their dimensions. Ex…",
+      "en": "In high-dimensional data processing and data analysis related to dual quaternion statistics, generalized singular value decomposition (GSVD) of a dual quaternion matrix pair is an essential numerical linear algebra tool for an elegant problem formulation and numerical implementation. In this paper, building upon the existing singular value decomposition (SVD) of a dual quaternion matrix, we put forward several types of GSVD of dual quaternion data matrices in accordance with their dimensions. Ex…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2511.00761"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2511.00761",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "向量、矩阵与线性代数",
+      "math.NA"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1202-3408",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "year": 2012,
+    "yearLabel": "2012",
+    "title": {
+      "zh": "数学基石与坐标系论文：Comparative prime number theory: A survey",
+      "en": "Comparative prime number theory: A survey"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1202.3408）· Greg Martin, Justin Scarfy",
+      "en": "arXiv Preprint (1202.3408) · Greg Martin, Justin Scarfy"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1202.3408，2012 年），归属「数学基石与坐标系」展区。作者：Greg Martin, Justin Scarfy。原文摘要：Comparative prime number theory is the study of the {\\em{discrepancies}} of distributions when we compare the number of primes in different residue classes. This work presents a list of the problems being investigated in comparative prime number theory, their generalizations, and an extensive list of references on both historical and current progresses.",
+      "en": "Comparative prime number theory is the study of the {\\em{discrepancies}} of distributions when we compare the number of primes in different residue classes. This work presents a list of the problems being investigated in comparative prime number theory, their generalizations, and an extensive list of references on both historical and current progresses."
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1202.3408"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1202.3408",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "数学基石与坐标系",
+      "math.NT"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-2407-03530",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "year": 2024,
+    "yearLabel": "2024",
+    "title": {
+      "zh": "数学基石与坐标系论文：Comparative Prime Number Theory Problem List",
+      "en": "Comparative Prime Number Theory Problem List"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（2407.03530）· Alia Hamieh, Habiba Kadiri, Greg Martin et al.",
+      "en": "arXiv Preprint (2407.03530) · Alia Hamieh, Habiba Kadiri, Greg Martin et al."
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（2407.03530，2024 年），归属「数学基石与坐标系」展区。作者：Alia Hamieh, Habiba Kadiri, Greg Martin et al.。原文摘要：This is a list of problems that were collected from participants at the Comparative Prime Number Theory Symposium held at UBC from June 17 to June 21, 2024. Its goal is to stimulate research and future collaborations in this growing field. This event was part of the PIMS (Pacific Institute of Mathematical Sciences) Collaborative Research Group L-functions in Analytic Number Theory: 2022- 2025.",
+      "en": "This is a list of problems that were collected from participants at the Comparative Prime Number Theory Symposium held at UBC from June 17 to June 21, 2024. Its goal is to stimulate research and future collaborations in this growing field. This event was part of the PIMS (Pacific Institute of Mathematical Sciences) Collaborative Research Group L-functions in Analytic Number Theory: 2022- 2025."
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "2407.03530"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/2407.03530",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "数学基石与坐标系",
+      "math.NT"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-math-0412220",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "year": 2004,
+    "yearLabel": "2004",
+    "title": {
+      "zh": "数学基石与坐标系论文：An invitation to additive prime number theory",
+      "en": "An invitation to additive prime number theory"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（math/0412220）· A. V. Kumchev, D. I. Tolev",
+      "en": "arXiv Preprint (math/0412220) · A. V. Kumchev, D. I. Tolev"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（math/0412220，2004 年），归属「数学基石与坐标系」展区。作者：A. V. Kumchev, D. I. Tolev。原文摘要：The main purpose of this survey is to introduce an inexperienced reader to additive prime number theory and some related branches of analytic number theory. We state the main problems in the field, sketch their history and the basic machinery used to study them, and try to give a representative sample of the directions of current research.",
+      "en": "The main purpose of this survey is to introduce an inexperienced reader to additive prime number theory and some related branches of analytic number theory. We state the main problems in the field, sketch their history and the basic machinery used to study them, and try to give a representative sample of the directions of current research."
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "math/0412220"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/math/0412220",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "数学基石与坐标系",
+      "math.NT"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1811-01711",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "year": 2018,
+    "yearLabel": "2018",
+    "title": {
+      "zh": "数学基石与坐标系论文：Some remarks in elementary prime number theory",
+      "en": "Some remarks in elementary prime number theory"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1811.01711）· Raffaele Marcovecchio",
+      "en": "arXiv Preprint (1811.01711) · Raffaele Marcovecchio"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1811.01711，2018 年），归属「数学基石与坐标系」展区。作者：Raffaele Marcovecchio。原文摘要：We give an outline of a generalization of the Gelfond-Schnirelmann method in elementary number theory. It is related to an integral of Selberg (1944) generalizing the Euler beta integral. The result we explain was obtained by Nair and Chudnovsky independently in the early eighties.",
+      "en": "We give an outline of a generalization of the Gelfond-Schnirelmann method in elementary number theory. It is related to an integral of Selberg (1944) generalizing the Euler beta integral. The result we explain was obtained by Nair and Chudnovsky independently in the early eighties."
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1811.01711"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1811.01711",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "数学基石与坐标系",
+      "math.NT"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-0710-0823",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "year": 2007,
+    "yearLabel": "2007",
+    "title": {
+      "zh": "数学基石与坐标系论文：Three topics in additive prime number theory",
+      "en": "Three topics in additive prime number theory"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（0710.0823）· Ben Green",
+      "en": "arXiv Preprint (0710.0823) · Ben Green"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（0710.0823，2007 年），归属「数学基石与坐标系」展区。作者：Ben Green。原文摘要：This is an expository article to accompany my two lectures at the CDM conference. I have used this an excuse to make public two sets of notes I had lying around, and also to put together a short reader's guide to some recent joint work with T.Tao. Contents: 1. An exposition, without much detail, of the work of Goldston, Pintz and Yildirim on gaps between primes; 2. A detailed discussion of the work of Mauduit and Rivat establishing that 50 percent of the primes have odd digit sum when written in…",
+      "en": "This is an expository article to accompany my two lectures at the CDM conference. I have used this an excuse to make public two sets of notes I had lying around, and also to put together a short reader's guide to some recent joint work with T.Tao. Contents: 1. An exposition, without much detail, of the work of Goldston, Pintz and Yildirim on gaps between primes; 2. A detailed discussion of the work of Mauduit and Rivat establishing that 50 percent of the primes have odd digit sum when written in…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "0710.0823"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/0710.0823",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "数学基石与坐标系",
+      "math.NT"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  },
+  {
+    "id": "arxiv-1307-5361",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "year": 2013,
+    "yearLabel": "2013",
+    "title": {
+      "zh": "数学基石与坐标系论文：The Gelfond-Schnirelman method in prime number theory",
+      "en": "The Gelfond-Schnirelman method in prime number theory"
+    },
+    "subtitle": {
+      "zh": "arXiv 预印本（1307.5361）· Igor E. Pritsker",
+      "en": "arXiv Preprint (1307.5361) · Igor E. Pritsker"
+    },
+    "summary": {
+      "zh": "收录自 arXiv 开放获取预印本库（1307.5361，2013 年），归属「数学基石与坐标系」展区。作者：Igor E. Pritsker。原文摘要：The original Gelfond-Schnirelman method, proposed in 1936, uses polynomials with integer coefficients and small norms on $[0,1]$ to give a Chebyshev-type lower bound in prime number theory. We study a generalization of this method for polynomials in many variables. Our main result is a lower bound for the integral of Chebyshev's $ψ$-function, expressed in terms of the weighted capacity. This extends previous work of Nair and Chudnovsky, and connects the subject to the potential theory with exter…",
+      "en": "The original Gelfond-Schnirelman method, proposed in 1936, uses polynomials with integer coefficients and small norms on $[0,1]$ to give a Chebyshev-type lower bound in prime number theory. We study a generalization of this method for polynomials in many variables. Our main result is a lower bound for the integral of Chebyshev's $ψ$-function, expressed in terms of the weighted capacity. This extends previous work of Nair and Chudnovsky, and connects the subject to the potential theory with exter…"
+    },
+    "institution": {
+      "name": "arXiv (Cornell University)",
+      "arxivId": "1307.5361"
+    },
+    "links": {
+      "officialPage": "https://arxiv.org/abs/1307.5361",
+      "image": null
+    },
+    "tags": [
+      "arXiv",
+      "Open-Access",
+      "数学基石与坐标系",
+      "math.NT"
+    ],
+    "mediaLayer": "external-dossier",
+    "provenanceType": "authoritative",
+    "license": "arXiv.org perpetual, non-exclusive license"
+  }
+]

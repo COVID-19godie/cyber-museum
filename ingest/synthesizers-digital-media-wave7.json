@@ -26,7 +26,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Music Box」（1800s），呈现计算与信息技术相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Computing"
     ],
     "_routing": {
@@ -62,7 +61,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Music Box」（Various materials，ca. 1820）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
@@ -98,7 +96,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Music Box」（Various materials，1823）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
@@ -134,7 +131,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Music Box」（Various materials，ca. 1800）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
@@ -170,7 +166,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Music Box」（Various materials，ca. 1840）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
@@ -206,7 +201,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Music Box」（Various materials，early 19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
@@ -242,7 +236,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Putti with a Small Keyboard Instrument and Music Books」（Pen and brown ink，1597–1630）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
@@ -278,7 +271,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Man Seated at a Keyboard Instrument」（Pen and brown ink, brush and brown wash，1774）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Computing"
     ],
     "_routing": {
@@ -1273,8 +1265,8 @@
   },
   {
     "id": "smg-co8068418",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1301,8 +1293,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "pioneer"
       ]
@@ -1629,8 +1621,8 @@
   },
   {
     "id": "smg-co8413274",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "aerospace",
+    "zone": "avionics-flight-systems",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -1657,8 +1649,8 @@
       "Computing"
     ],
     "_routing": {
-      "confidence": "medium",
-      "score": 2,
+      "confidence": "high",
+      "score": 4,
       "matched": [
         "flight recorder"
       ]
@@ -2324,9 +2316,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q18634896）的「维基数据计算档案：Moog Theremini」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -2364,9 +2354,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3256715）的「维基数据计算档案：Moog Little Phatty」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2403,9 +2391,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q56274779）的「维基数据计算档案：Moog Grandmother」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2442,9 +2428,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17145154）的「维基数据计算档案：Moog Sonic Six」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2481,9 +2465,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q6907270）的「维基数据计算档案：Moog Rogue」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2496,8 +2478,8 @@
   },
   {
     "id": "wd-q1946637",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 2002,
@@ -2520,16 +2502,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1946637）的「维基数据计算档案：Minimoog Voyager」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
       "score": 2,
       "matched": [
-        "moog",
-        "synthesizer"
+        "voyager"
       ]
     }
   },
@@ -2559,9 +2538,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q56275651）的「维基数据计算档案：Moog Mother-32」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2598,9 +2575,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1650528）的「穆格音樂」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2637,9 +2612,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q734687）的「迷你穆格」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2676,9 +2649,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q30894627）的「航天器：Moog Satellite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2715,9 +2686,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2790815）的「维基数据计算档案：Moog Prodigy」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2754,9 +2723,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1414221）的「罗兰TR-808」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2793,9 +2760,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q139300）的「雅马哈DX7」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2831,9 +2796,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q512222）的「費爾萊特CMI」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2869,9 +2832,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q212483）的「美樂特朗」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2907,9 +2868,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q131564886）的「维基数据计算档案：Theremin performance Culiarsi during Wikimania 2016」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2946,9 +2905,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2419480）的「维基数据计算档案：theremin cello」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -2985,9 +2942,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q207691）的「特雷門」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3024,9 +2979,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q862501）的「馬特諾音波琴」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3062,9 +3015,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4676716）的「布奇拉」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3100,9 +3051,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q111854222）的「维基数据计算档案：Prophet Elijas and the Angel in the Desert, 1626-1628」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3138,9 +3087,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q56708736）的「维基数据计算档案：Church of Elijah the Prophet」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3176,9 +3123,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105475978）的「维基数据计算档案：The Prophet Outcast: Trotsky, 1929–1940」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3214,9 +3159,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q21725226）的「维基数据计算档案：Landscape with the Prophet Elijah in the Desert」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3252,9 +3195,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1061541）的「大獄言家」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3290,9 +3231,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q21614270）的「维基数据计算档案：The prophet  Elijah awakened by the angel on Mount Horeb (I Kings 19:5-6)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3328,9 +3267,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q74069587）的「维基数据计算档案：The Prophet Joel」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3366,9 +3303,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q111363892）的「维基数据计算档案：The Prophet Elijah and the Angel」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3404,9 +3339,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q64562089）的「维基数据计算档案：Seated Prophet」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3442,9 +3375,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3826926）的「维基数据计算档案：Young Prophet」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3480,9 +3411,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q27980993）的「维基数据计算档案：The prophet  Elijah awakened by the angel on Mount Horeb (I Kings 19:5-6)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3518,9 +3447,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q121502729）的「维基数据计算档案：The prophet Elijah fed by the angel on Mount Horeb (I Kings 19:5-6)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3556,9 +3483,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1784412）的「维基数据计算档案：Korg MS-20」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3594,9 +3519,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3241627）的「维基数据计算档案：LinnDrum」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3632,9 +3555,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q21041406）的「维基数据计算档案：LinnDrum Midistudio」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -3671,9 +3592,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1557633）的「维基数据计算档案：Synclavier」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3709,9 +3628,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3440279）的「维基数据计算档案：Roland VP-330」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3747,9 +3664,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q908562）的「聲碼器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3761,8 +3676,8 @@
   },
   {
     "id": "wd-q1719004",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -3785,13 +3700,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1719004）的「维基数据计算档案：Roland Juno-106」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "juno"
       ]
@@ -3823,9 +3736,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2536440）的「维基数据计算档案：Roland Jupiter-8」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3861,9 +3772,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q744418）的「维基数据计算档案：Roland D-50」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3899,9 +3808,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2055092）的「维基数据计算档案：Roland SH-101」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3937,9 +3844,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1274997）的「维基数据计算档案：Korg Poly-800」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3975,9 +3880,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q366063）的「山葉CS-80合成器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4014,9 +3917,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q641534）的「维基数据计算档案：EMS Synthi A」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4052,9 +3953,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q514109）的「维基数据计算档案：EMS VCS 3」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4090,9 +3989,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1638169）的「ARP奥德赛」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4128,9 +4025,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q6815765）的「维基数据计算档案：Memorymoog」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4167,9 +4062,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q366336）的「维基数据计算档案：Ensoniq Mirage」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4205,9 +4098,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q415308）的「维基数据计算档案：Akai MPC60」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4243,9 +4134,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2828910）的「维基数据计算档案：Akai S1000」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4281,9 +4170,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1273175）的「维基数据计算档案：E-mu Emulator II」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4319,9 +4206,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1273173）的「维基数据计算档案：E-mu Emulator」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4357,9 +4242,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5048910）的「卡西欧CZ合成器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4396,9 +4279,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q368491）的「雅馬哈XG」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4434,9 +4315,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3365121）的「巴黎午報」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -4473,9 +4352,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7360238）的「维基数据计算档案：Roland GS」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4511,9 +4388,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1143514）的「维基数据计算档案：S1 MP3 player」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4549,9 +4424,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q654117）的「调音台」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4587,9 +4460,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7360330）的「维基数据计算档案：Roland MKS-80」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4625,9 +4496,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2819385）的「维基数据计算档案：ARP Chroma」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4663,9 +4532,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q8047705）的「维基数据计算档案：Yamaha GX-1」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4701,9 +4568,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2386573）的「维基数据计算档案：Roland JX-3P」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4739,9 +4604,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q21843262）的「维基数据计算档案：Roland JD-XA」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4777,9 +4640,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q968127）的「维基数据计算档案：Roland SH-1000」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4815,9 +4676,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2410029）的「维基数据计算档案：ARP 2500」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4853,9 +4712,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q39046452）的「维基数据计算档案：Korg Monologue」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4867,8 +4724,8 @@
   },
   {
     "id": "wd-q2329151",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -4891,13 +4748,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2329151）的「维基数据计算档案：Roland Juno-6」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "juno"
       ]
@@ -4929,9 +4784,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55638028）的「维基数据计算档案：Yamaha DX21」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -4967,9 +4820,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1486846）的「维基数据计算档案：Yamaha GS1」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5005,9 +4856,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5276177）的「數位合成器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5044,9 +4893,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1173690）的「维基数据计算档案：Korg Trinity」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5082,9 +4929,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2631135）的「维基数据计算档案：Yamaha YM2151」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5120,9 +4965,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1192638）的「维基数据计算档案：Yamaha YM2413」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5158,9 +5001,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q6432225）的「维基数据计算档案：Korg Mini Pops」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5196,9 +5037,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4504803）的「维基数据计算档案：Oberheim DMX」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5234,9 +5073,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q978134）的「罗兰TR-909」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5272,9 +5109,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1424143）的「维基数据计算档案：Roland TR-606」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5310,9 +5145,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q831698）的「鼓機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -5349,9 +5182,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q60745591）的「维基数据计算档案：Korg DDD-1」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5387,9 +5218,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3440268）的「维基数据计算档案：Roland TR-707」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5425,9 +5254,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q140385899）的「维基数据计算档案：Roland CR-8000 CompuRhythm」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -5463,9 +5290,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3305902）的「维基数据计算档案：La Grée à Midi menhir」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5502,9 +5327,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q60740292）的「福田迷迪」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5541,9 +5364,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16393）的「南部-比利牛斯」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5580,9 +5401,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q669610）的「维基数据计算档案：MIDI controller」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5619,9 +5438,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1880607）的「牧神的午後」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5658,9 +5475,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2806529）的「维基数据计算档案：Midi 5001 to 5047」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5697,9 +5512,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2807689）的「维基数据计算档案：Midi 4001 to 4018」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5736,9 +5549,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q6553634）的「维基数据计算档案：TER Midi-Pyrénées」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5775,9 +5586,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2404622）的「南翼」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5814,9 +5623,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q378181）的「南方鐵路」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5853,9 +5660,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2862949）的「维基数据计算档案：Army of Le Midi」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5892,9 +5697,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q112630923）的「维基数据计算档案：Midi 312 → PO-Midi 032-312 → SNCF 4-032.TA.312」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5931,9 +5734,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q112632346）的「维基数据计算档案：Midi 1314 → PO-Midi 230-614 → SNCF 4-230.B.614」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -5970,9 +5771,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3452448）的「维基数据计算档案：rue du Midi」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6009,9 +5808,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1465340）的「自由南方」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6048,9 +5845,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2876819）的「维基数据计算档案：Midi E.4101 to E.4190」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6087,9 +5882,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3541079）的「南部特吕克山」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6126,9 +5919,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3348333）的「南部-比利牛斯天文台」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6165,9 +5956,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q65070663）的「维基数据计算档案：Black Midi」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6204,9 +5993,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q83667661）的「维基数据计算档案：Rosa 'Gloire du Midi'」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6243,9 +6030,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2374180）的「维基数据计算档案：Rocher du Midi」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6282,9 +6067,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1025457）的「维基数据计算档案：Grand Prix du Midi Libre」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6321,9 +6104,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3098217）的「南站站_(布鲁塞尔地铁)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6360,9 +6141,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2935865）的「维基数据计算档案：Canal du Midi」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6399,9 +6178,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3001064）的「维基数据计算档案：cour du Midi」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6438,9 +6215,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116741901）的「维基数据计算档案：Midi Ufr 1874–2553」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -6477,9 +6252,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1060750）的「數位音訊工作站」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "synthesizers-digital-media"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",

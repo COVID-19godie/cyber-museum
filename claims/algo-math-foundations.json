@@ -1,0 +1,23 @@
+{
+  "$schema": "../schemas/claim.schema.json",
+  "id": "algo-math-foundations",
+  "branch": "algorithms",
+  "zone": "math-foundations-coordinates",
+  "source": "Wikidata SPARQL + arXiv API",
+  "scope": "数学底座领域（古代–至今）：欧几里得几何、笛卡尔坐标系、线性代数向量空间、牛顿-莱布尼茨微积分、高斯消元与凸优化",
+  "status": "open",
+  "assignee": "unassigned",
+  "assigneeType": "unassigned",
+  "targetItems": 120,
+  "ingestedItems": 0,
+  "updatedAt": "2026-12-06",
+  "expiresAt": "2026-12-20",
+  "rewardXpEstimate": 320,
+  "acceptanceCriteria": [
+    "按数学底座三段独立时间轴（古代–1699 / 1700–1899 / 1900–至今）补全准确年份",
+    "覆盖 math-foundations-coordinates、vectors-linear-algebra、calculus-optimization 三个展区",
+    "仅收录 CC0 / Public Domain / arXiv 开放元数据并含有效 officialPage 与中文展签",
+    "通过 npm run validate:archives && npm run build"
+  ],
+  "notes": "面向外部 Agent 的众包任务包：请优先补充欧拉公式、高斯消元、奇异值分解 SVD、拉格朗日乘数法与梯度下降等里程碑。"
+}

@@ -1190,8 +1190,8 @@
   },
   {
     "id": "nasa3d-chandra-x-ray-observatory",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "nasa-jpl",
     "provenanceType": "authoritative",
     "year": 2000,
@@ -1215,7 +1215,14 @@
     "tags": [
       "NASA",
       "3D-GLB"
-    ]
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "x-ray"
+      ]
+    }
   },
   {
     "id": "nasa3d-clementine",
@@ -2061,7 +2068,7 @@
   {
     "id": "nasa3d-explorer-jupiter-c-rocket",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "rocketry-apollo",
     "museumId": "nasa-jpl",
     "provenanceType": "authoritative",
     "year": 2000,
@@ -2085,7 +2092,15 @@
     "tags": [
       "NASA",
       "3D-GLB"
-    ]
+    ],
+    "_routing": {
+      "confidence": "high",
+      "score": 3,
+      "matched": [
+        "rocket",
+        "spacecraft"
+      ]
+    }
   },
   {
     "id": "nasa3d-extravehicular-mobility-unit",
@@ -3076,7 +3091,7 @@
   {
     "id": "nasa3d-insight-cruise-lander-arm-deployed",
     "branch": "aerospace",
-    "zone": "rocketry-apollo",
+    "zone": "deep-space-probes",
     "museumId": "nasa-jpl",
     "provenanceType": "authoritative",
     "year": 2000,
@@ -3100,12 +3115,19 @@
     "tags": [
       "NASA",
       "3D-GLB"
-    ]
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "lander"
+      ]
+    }
   },
   {
     "id": "nasa3d-insight-cruise-lander-panels-deployed",
     "branch": "aerospace",
-    "zone": "rocketry-apollo",
+    "zone": "deep-space-probes",
     "museumId": "nasa-jpl",
     "provenanceType": "authoritative",
     "year": 2000,
@@ -3129,12 +3151,19 @@
     "tags": [
       "NASA",
       "3D-GLB"
-    ]
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "lander"
+      ]
+    }
   },
   {
     "id": "nasa3d-insight-cruise-lander-panels-stowed",
     "branch": "aerospace",
-    "zone": "rocketry-apollo",
+    "zone": "deep-space-probes",
     "museumId": "nasa-jpl",
     "provenanceType": "authoritative",
     "year": 2000,
@@ -3158,12 +3187,19 @@
     "tags": [
       "NASA",
       "3D-GLB"
-    ]
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "lander"
+      ]
+    }
   },
   {
     "id": "nasa3d-insight-cruise-lander-stowed",
     "branch": "aerospace",
-    "zone": "rocketry-apollo",
+    "zone": "deep-space-probes",
     "museumId": "nasa-jpl",
     "provenanceType": "authoritative",
     "year": 2000,
@@ -3187,12 +3223,19 @@
     "tags": [
       "NASA",
       "3D-GLB"
-    ]
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "lander"
+      ]
+    }
   },
   {
     "id": "nasa3d-infrared-camera",
-    "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "nasa-jpl",
     "provenanceType": "authoritative",
     "year": 2000,
@@ -3216,7 +3259,14 @@
     "tags": [
       "NASA",
       "3D-GLB"
-    ]
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "camera"
+      ]
+    }
   },
   {
     "id": "nasa3d-ingenuity-mars-helicopter",
@@ -3336,8 +3386,8 @@
   },
   {
     "id": "nasa3d-international-x-ray-observatory",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "nasa-jpl",
     "provenanceType": "authoritative",
     "year": 2000,
@@ -3361,7 +3411,14 @@
     "tags": [
       "NASA",
       "3D-GLB"
-    ]
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "x-ray"
+      ]
+    }
   },
   {
     "id": "nasa3d-interstellar-boundary-explorer-ibex",
@@ -3800,8 +3857,8 @@
   },
   {
     "id": "nasa3d-laser-interferometer-space-antenna-lisa-2006",
-    "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "branch": "instruments",
+    "zone": "quantum-metrology",
     "museumId": "nasa-jpl",
     "provenanceType": "authoritative",
     "year": 2000,
@@ -3825,7 +3882,15 @@
     "tags": [
       "NASA",
       "3D-GLB"
-    ]
+    ],
+    "_routing": {
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "interferometer",
+        "laser"
+      ]
+    }
   },
   {
     "id": "nasa3d-lunar-atmosphere-and-dust-environment-explorer-ladee",
@@ -3858,8 +3923,8 @@
   },
   {
     "id": "nasa3d-lunar-laser-communications-demonstration-llcd",
-    "branch": "aerospace",
-    "zone": "rocketry-apollo",
+    "branch": "instruments",
+    "zone": "quantum-metrology",
     "museumId": "nasa-jpl",
     "provenanceType": "authoritative",
     "year": 2000,
@@ -3883,7 +3948,14 @@
     "tags": [
       "NASA",
       "3D-GLB"
-    ]
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "laser"
+      ]
+    }
   },
   {
     "id": "nasa3d-lunar-reconnaissance-orbiter-a",
@@ -5047,8 +5119,8 @@
   },
   {
     "id": "nasa3d-regolith-advanced-surface-systems-operations-robot-rassor",
-    "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "branch": "industrial",
+    "zone": "robotics-automation",
     "museumId": "nasa-jpl",
     "provenanceType": "authoritative",
     "year": 2000,
@@ -5072,7 +5144,14 @@
     "tags": [
       "NASA",
       "3D-GLB"
-    ]
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "robot"
+      ]
+    }
   },
   {
     "id": "nasa3d-robonaut-2",
@@ -5483,7 +5562,7 @@
   {
     "id": "nasa3d-skylab",
     "branch": "aerospace",
-    "zone": "rocketry-apollo",
+    "zone": "orbital-observatories",
     "museumId": "nasa-jpl",
     "provenanceType": "authoritative",
     "year": 2000,
@@ -5507,7 +5586,14 @@
     "tags": [
       "NASA",
       "3D-GLB"
-    ]
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "skylab"
+      ]
+    }
   },
   {
     "id": "nasa3d-solar-dynamics-observatory",
@@ -6034,7 +6120,7 @@
   {
     "id": "nasa3d-solid-rocket-booster",
     "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "zone": "rocketry-apollo",
     "museumId": "nasa-jpl",
     "provenanceType": "authoritative",
     "year": 2000,
@@ -6058,7 +6144,15 @@
     "tags": [
       "NASA",
       "3D-GLB"
-    ]
+    ],
+    "_routing": {
+      "confidence": "high",
+      "score": 3,
+      "matched": [
+        "rocket",
+        "spacecraft"
+      ]
+    }
   },
   {
     "id": "nasa3d-space-shuttle-remote-manipulator-system-canadarm",
@@ -6294,8 +6388,8 @@
   },
   {
     "id": "nasa3d-station-explorer-for-x-ray-timing-and-navigation-sextant",
-    "branch": "aerospace",
-    "zone": "orbital-observatories",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "nasa-jpl",
     "provenanceType": "authoritative",
     "year": 2000,
@@ -6319,7 +6413,14 @@
     "tags": [
       "NASA",
       "3D-GLB"
-    ]
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "sextant"
+      ]
+    }
   },
   {
     "id": "nasa3d-submillimeter-wave-astronomy-satellite-swas",
@@ -6671,8 +6772,8 @@
   },
   {
     "id": "nasa3d-total-ozone-mapping-spectrometer-toms",
-    "branch": "aerospace",
-    "zone": "deep-space-probes",
+    "branch": "instruments",
+    "zone": "chemistry-spectroscopy",
     "museumId": "nasa-jpl",
     "provenanceType": "authoritative",
     "year": 2000,
@@ -6696,7 +6797,14 @@
     "tags": [
       "NASA",
       "3D-GLB"
-    ]
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "spectrometer"
+      ]
+    }
   },
   {
     "id": "nasa3d-tracking-and-data-relay-satellites-tdrs-a",
@@ -7107,7 +7215,7 @@
   {
     "id": "nasa3d-viking-lander",
     "branch": "aerospace",
-    "zone": "rocketry-apollo",
+    "zone": "deep-space-probes",
     "museumId": "nasa-jpl",
     "provenanceType": "authoritative",
     "year": 2000,
@@ -7131,7 +7239,15 @@
     "tags": [
       "NASA",
       "3D-GLB"
-    ]
+    ],
+    "_routing": {
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "viking",
+        "lander"
+      ]
+    }
   },
   {
     "id": "nasa3d-voyager-probe-a",
@@ -7222,8 +7338,8 @@
   },
   {
     "id": "nasa3d-wide-field-planetary-camera",
-    "branch": "aerospace",
-    "zone": "early-aviation",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "nasa-jpl",
     "provenanceType": "authoritative",
     "year": 2000,
@@ -7247,7 +7363,14 @@
     "tags": [
       "NASA",
       "3D-GLB"
-    ]
+    ],
+    "_routing": {
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "camera"
+      ]
+    }
   },
   {
     "id": "nasa3d-wide-field-infrared-explorer-wire",

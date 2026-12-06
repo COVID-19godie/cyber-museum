@@ -36,8 +36,8 @@
   },
   {
     "id": "smg-co5723",
-    "branch": "instruments",
-    "zone": "quantum-metrology",
+    "branch": "aerospace",
+    "zone": "rocketry-apollo",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1978,
@@ -64,8 +64,8 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "火箭"
       ]
@@ -167,9 +167,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q25304292）的「深空原子鐘樣本」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -206,9 +204,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q227467）的「原子鐘」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -245,9 +241,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q51792451）的「维基数据科学仪器档案：LIGO Hanford Observatory」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -284,9 +278,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q18461808）的「维基数据科学仪器档案：Ligo」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -323,9 +315,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1359945）的「法布里－珀罗干涉仪」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -362,9 +352,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q733088）的「迈克耳孙干涉仪」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -401,9 +389,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q27203）的「基布尔秤」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -439,9 +425,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7835639）的「俘获离子量子计算机」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -478,9 +462,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17995793）的「量子计算」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -517,9 +499,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q176555）的「量子计算机」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -556,9 +536,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q234881）的「量子電動力學」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -595,9 +573,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3332147）的「相对论量子力学」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -634,9 +610,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2623817）的「量子算法」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -673,9 +647,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7233576）的「后量子密码学」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -712,9 +684,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q78045330）的「悬铃木处理器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -750,9 +720,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q841982）的「激光干涉空间天线」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -789,9 +757,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2063130）的「處女座干涉儀」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -827,9 +793,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q725081）的「KAGRA」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -865,9 +829,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q697906）的「维基数据科学仪器档案：GEO600」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -903,9 +865,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q40605）的「大型強子對撞機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -941,9 +901,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q944533）的「兆電子伏特加速器」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -956,7 +914,7 @@
   {
     "id": "wd-q361466",
     "branch": "instruments",
-    "zone": "quantum-metrology",
+    "zone": "optics-astronomy",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -979,13 +937,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q361466）的「歐洲核子研究中心軸子太陽望遠鏡」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "telescope"
       ]
@@ -994,7 +950,7 @@
   {
     "id": "wd-q2946692",
     "branch": "instruments",
-    "zone": "quantum-metrology",
+    "zone": "electromagnetism-nuclear",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -1017,13 +973,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2946692）的「维基数据科学仪器档案：Cern」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "cern"
       ]
@@ -1055,9 +1009,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1967606）的「英国国家物理实验室」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1093,9 +1045,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q27085252）的「维基数据科学仪器档案：Brick Boundary Walls Along Park Road And Between National Physical Laboratory And Admiralty Research Laboratory」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1131,9 +1081,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3630533）的「印度國家物理實驗室」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1169,9 +1117,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q229478）的「國際度量衡局」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "quantum-metrology"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",

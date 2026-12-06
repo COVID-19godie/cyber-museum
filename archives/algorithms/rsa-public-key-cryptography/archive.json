@@ -1,0 +1,57 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "rsa-public-key-cryptography",
+  "branch": "algorithms",
+  "zone": "cryptography-security",
+  "provenanceType": "authoritative",
+  "year": 1977,
+  "yearLabel": "1977",
+  "title": {
+    "zh": "RSA 非对称公钥加密算法",
+    "en": "RSA Public-Key Cryptosystem"
+  },
+  "subtitle": {
+    "zh": "基于大整数质因数分解单向难度的现代互联网信任与数字签名基石",
+    "en": "Asymmetric Encryption and Digital Signatures Built on Integer Factorization Hardness"
+  },
+  "institution": {
+    "name": "MIT Laboratory for Computer Science / CACM",
+    "accessionNumber": "MIT-LCS-TM-82-RSA-1977",
+    "country": "USA"
+  },
+  "license": "Public Domain (Historical Paper)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://people.csail.mit.edu/rivest/Rsapaper.pdf",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Public-key-cryptography.svg"
+  },
+  "specs": [
+    {
+      "label": "数学基础",
+      "value": "欧拉定理 m^{e·d} ≡ m (mod p·q) 与大数分解单向陷门"
+    },
+    {
+      "label": "提出者",
+      "value": "Ron Rivest, Adi Shamir, Leonard Adleman (MIT, 1977)"
+    }
+  ],
+  "summary": {
+    "zh": "1977 年 MIT 三位学者里维斯特、沙米尔与阿德尔曼发明 RSA 算法，首次给出可同时实现公钥加密与数字签名的非对称密码体制，支撑起 HTTPS、TLS 与电子商务的安全底座。",
+    "en": "Invented in 1977 by Ron Rivest, Adi Shamir, and Leonard Adleman at MIT, RSA provided the first practical asymmetric cryptosystem for both encryption and digital signatures, underpinning HTTPS and modern internet security."
+  },
+  "lineage": {
+    "follows": [
+      "shannon-information-theory"
+    ]
+  },
+  "tags": [
+    "RSA",
+    "Public-Key Cryptography",
+    "Number Theory",
+    "Digital Signature",
+    "MIT"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

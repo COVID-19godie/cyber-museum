@@ -2058,8 +2058,8 @@
   },
   {
     "id": "smg-co224222",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1900,
@@ -2086,10 +2086,11 @@
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 6,
       "matched": [
-        "ai"
+        "railways",
+        "british railways"
       ]
     }
   },
@@ -3470,7 +3471,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Kremlin Tower Clock」（c. 1913），呈现精密科学仪器相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3506,7 +3506,6 @@
     "summaryZh": "收录自克利夫兰艺术博物馆（CMA）CC0 开放馆藏的「Dressing Table Mirror」（c. 1900–1902），呈现精密科学仪器相关的历史器物与工艺演进。",
     "tags": [
       "Cleveland",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3542,7 +3541,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pocket watch」（Case: gold; Dial: gold with gold and steel hands; Movement: partly gilded brass, partly blued steel, and diamond，1820–21）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3578,7 +3576,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pocket watch」（Gold, enamel，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3614,7 +3611,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pocket watch」（Gold, enamel, gilded brass and steel，ca. 1900）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3650,7 +3646,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Repeater pocket watch」（Gold, silver, enamel，early 19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3686,7 +3681,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「[Middle-aged Man with Glasses Holding Pocket Watch]」（Daguerreotype with applied color，1844–59）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3724,7 +3718,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pocket watch, from the Novelties series (N228, Type 3) issued by Kinney Bros.」（Commercial color lithograph，1889）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3762,7 +3755,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Watch」（Case: enameled gold; Movement: gilded brass and steel with ruby endstones，ca. 1826–31）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3798,7 +3790,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Watch」（Case and dial of enameled gold; hand of steel; movement of brass, partly gilded, and steel，ca. 1645–48）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3834,7 +3825,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pocket Watch, from the Miniature Novelties series (N120) issued by Duke Sons & Co. to promote Honest Long Cut Tobacco」（Commercial color lithograph，1891）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3872,7 +3862,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Watch stand」（Soft-paste porcelain，ca. 1750–60）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3910,7 +3899,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Western Pocket Watch\r\nFrom the Spring Rain Collection (Harusame shū), vol. 3」（Part of an album of woodblock prints (surimono); ink and color on paper，dated 1823）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3948,7 +3936,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pocket chronometer」（Case: partly enameled gold; Dial: white enamel with gold hands; Movement: gilded brass and steel，ca. 1850–55）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -3986,7 +3973,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pair-case watch」（Outer case, inner case, and champlevé dial: silver and blued steel hands; Movement: gilded brass, steel, and diamond endstone，ca. 1715–19）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4024,7 +4010,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Watch stand」（Ivory，1800–1820）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4060,7 +4045,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Midday. A Lady Setting Her Watch」（Etching and engraving，1694）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4096,7 +4080,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Watch and chatelaine」（Case: gold, enamel, diamonds; Dial: enamel, silver hands, set with diamonds; Movement: with diamond endstone，18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4134,7 +4117,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Watch」（Case: silver; Movement: gilded brass and steel, partly blued，ca. 1640–50）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4170,7 +4152,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Watch」（Case: gold, pearls, enamel, silver set with diamonds and opal; Movement: with diamond endstone，ca. 1790）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4206,7 +4187,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pair-case watch」（Outer case: red tortoiseshell with silver inlay; Inner case and champlevé dial: silver，1685–86）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4244,7 +4224,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Watch」（Case: rock crystal and gold; Movement: gilded brass and steel, partly blued，ca. 1630–40）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4280,7 +4259,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Triple-cased watch」（Outer case: brass and shagreen, piqué; middle case: gold; dial: white enamel; movement: gilded brass and steel with silver dust cover，ca. 1720）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4291,8 +4269,8 @@
   },
   {
     "id": "met-187200",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "robotics-automation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1715,
@@ -4316,12 +4294,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Watch with automaton」（Case: gold and silver; Dial: champlevé gold，ca. 1720）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "automaton"
       ]
@@ -4354,7 +4331,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Pair-case watch and key」（Silver; painted enamel;  brass and steel，1770）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4392,7 +4368,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Table clock」（Case: gilt brass; Movement: iron stackfreed mechanism，case 1554, movement ca. 1680）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4428,7 +4403,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Table clock」（Case: engraved, chased, and gilded brass; dial: silver; movement: brass and steel，1580–85）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4464,7 +4438,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Table clock」（Brass, silver，17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4500,7 +4473,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Table clock」（Gilt bronze，late 16th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4538,7 +4510,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Table clock」（Copper gilt，ca. 1600）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4574,7 +4545,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Astronomical table clock」（Case and dials: gilded brass; Movement: iron，1568）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4610,7 +4580,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Astronomical table clock」（Case: gilded brass and gilded copper; Dials: gilded brass and silver; Movement: brass, gilded brass, and steel，second quarter 17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4646,7 +4615,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Table clock-watch」（Brass，16th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4682,7 +4650,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Table clock with calendar」（Case: silver, partly enameled gold, hardstones, rock crystal, amethysts, and diamonds; movement: brass and steel，1881）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4718,7 +4685,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Table clock with skeleton movement」（Case and dial: gilded brass; Movement: skeleton-type, iron; gilt bronze，mid-16th century or earlier）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4756,7 +4722,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Table-Clock and Kakemono of a Treasure Boat」（Woodblock print (surimono); ink and color on paper，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4792,7 +4757,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Table Clock Cases, in Chippendale Drawings, Vol. I」（Black ink, gray wash，1754）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4828,7 +4792,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Musical bracket or table clock with calendar and repeating work」（Tortoiseshell veneer and engraved crystal, gilt-bronze mounts; painted dial，ca. 1780–94）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4866,7 +4829,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Table or bracket clock」（Case: ebony veneered on oak with gilded- and silvered-brass fittings; Movement: brass and steel，ca. 1696）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4902,7 +4864,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Table or bracket clock with calendar」（Case: walnut, oak veneered with walnut and burl walnut; stained wooden moldings; and brass fittings; Dial: gilded and silvered brass; Movement: brass and steel，probably ca. 1720）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4940,7 +4901,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Table or bracket clock」（Gilded brass and steel; Case: walnut, walnut veneer, and gilded brass，1690）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -4976,7 +4936,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Table or bracket clock」（Case: walnut veneered on oak, with brass hardware; Dial: gilded and silvered brass; Movement: brass and steel，ca. 1720）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5012,7 +4971,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Table or bracket clock」（Case: ebonized fruitwood and rosewood with ebony moldings; Dial: gilded brass and silver; Movement: brass and steel，ca. 1665）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5048,7 +5006,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Table or bracket clock」（Scagliola, gilt bronze，ca. 1780）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5086,7 +5043,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Table or bracket clock」（Walnut, walnut veneer, gilt bronze，ca. 1700）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5124,7 +5080,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Table or bracket clock」（Pinchbeck metal, mahogany case，ca. 1775）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5160,7 +5115,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mirror clock」（Case: gilded brass and gilded copper; Dial: gilded brass; Movement: plated frame of iron, iron wheels，ca. 1565–70）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5196,7 +5150,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Card table」（Mahogany, maple, chestnut, tulip poplar，ca. 1786）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5232,7 +5185,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「New Inventions of Modern Times [Nova Reperta], The Invention of the Clockwork, plate 5」（Engraving，ca. 1600）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5268,7 +5220,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「The Toilette of Venus」（Case: gilded bronze and marble; Dial: gilded bronze and white enamel; Movement: brass and steel，last quarter 18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5306,7 +5257,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Mantel clock with alarm」（Case: tortoiseshell backed with brass leaf, pearwood veneered with rosewood; and partly gilded silver; Movement: gilded brass and steel，case ca. 1710, movement ca. 1760–70）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5342,7 +5292,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Obelisk clock with a Franklin movement」（Oak, thuya burl wood, gilded bronze, silver, and steel，ca. 1785–90）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5380,7 +5329,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Design for Two Round Pedestal Tables and Square Rococo-style Table Supporting a Clock under Glass」（Pen and ink, brush and wash，early 19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5391,8 +5339,8 @@
   },
   {
     "id": "met-679525",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "robotics-automation",
     "museumId": "met-museum",
     "provenanceType": "authoritative",
     "year": 1615,
@@ -5416,12 +5364,11 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Automaton clock in the form of Urania, Muse of Astronomy」（Case: partly gilded and partly silvered brass, copper with traces of silver, ebony, and ebony veneer; Movement: gilded brass and partly blued steel，ca. 1620–30）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "automaton"
       ]
@@ -5454,7 +5401,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Clock watch with astronomical dial and sundial」（Case: gilded brass; Dial: gilded brass, silver, and copper; Movement: gilded brass, partly blued steel, and silver，ca. 1605–10）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5492,7 +5438,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Clock」（Case: ebony veneered on fruitwood, and gilded brass; Movement: iron and brass, back plate of brass, front plate of steel，probably second quarter 17th century, with later additions）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5528,7 +5473,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Bracket clock」（Mahogany，1755）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5564,7 +5508,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Bracket Clock」（Brass and wood，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5600,7 +5543,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Balloon bracket clock」（Satinwood, mahogany，ca. 1790）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5636,7 +5578,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Balloon bracket clock」（Satinwood veneer inlaid with marquetry woods, gilt bronze，ca. 1795）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5674,7 +5615,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Musical bracket clock with calendar」（Case and bracket: mahogany, with gilded-brass mounts; Dial: silvered brass，ca. 1770 or later）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5710,7 +5650,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Clock bracket」（Wood，1690–1700）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5746,7 +5685,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「\"Balloon\" Shelf Clock」（Mahogany, pine; brass, iron, steel, lead, synthetic cord (modern)，1780–90）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5782,7 +5720,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Clock with bracket」（Wood, brass, enamel，mid-18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5818,7 +5755,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Longcase clock」（Case: oak veneered with maple, burl woods, holly, and hornbeam (all partly stained), and other woods; mother-of-pearl; gilded bronze; and brass; Dial: partly gilded and partly silvered brass and enameled and painted copper; Movement: brass and steel，ca. 1774–75）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5856,7 +5792,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Lantern clock」（Brass，ca. 1685）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5892,7 +5827,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Lantern clock」（Brass，ca. 1685）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5928,7 +5862,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Lantern clock」（Brass，ca. 1675）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -5964,7 +5897,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Lantern clock」（Brass, iron, bronze; rope (modern), lead，1691–1702）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -6002,7 +5934,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Hooded wall clock with calendar」（Case: ebony and oak veneered with ebony, ebonized wood, gilded brass; Dial: gilded brass with silvered-brass chapter ring; Movement: brass, steel，ca. 1660–65）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -6038,7 +5969,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Lantern clock」（Brass，ca. 1660）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -6074,7 +6004,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Lantern clock」（Brass, steel，early 18th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -6110,7 +6039,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Traveling clock watch with alarm」（Case and dial: silver; Movement: gilded brass, partly blued steel, silver，ca. 1680）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -6146,7 +6074,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Miniature Tall Clock」（Mahogany, white pine, spruce，1755–65）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -6182,7 +6109,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Wall Clock」（Mahogany，1772–82）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -6218,7 +6144,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Dwarf tall clock」（Cherry, brass with white pine，ca. 1780）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -6254,7 +6179,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Longcase clock」（Mahogany，1775）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -6290,7 +6214,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Miniature Tall Clock」（Mahogany, oak, maple, white pine，1785–90）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -6326,7 +6249,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Tall Clock」（Mahogany, maple, white pine，ca. 1825）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -6362,7 +6284,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Wall-bracket (console d'applique)」（Terracotta, gilded; marble top，ca. 1715–20）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -6398,7 +6319,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Shelf Clock」（Mahogany, mahogany veneer, white pine，1792–1800）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -6434,7 +6354,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Tall Clock」（Walnut, pine，ca. 1800）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -6470,7 +6389,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Tall Clock」（Mahogany, cherry, white pine，1772）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -6506,7 +6424,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Tall clock」（Mahogany, cherry, chestnut, oak，1789）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -6542,7 +6459,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Vertical sundial」（Gilded brass，19th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -6580,7 +6496,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Sundial」（Brass，1731）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -6618,7 +6533,6 @@
     "summaryZh": "收录自纽约大都会艺术博物馆（The Met）CC0 开放馆藏的「Portable diptych sundial」（Ivory, pewter, brass，second half 17th century）。",
     "tags": [
       "The-Met",
-      "CC0",
       "Instruments"
     ],
     "_routing": {
@@ -6656,8 +6570,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Navigation: the engraved titlepage to the Mariners Magazine. Engraving by T. Cross 1669 [after S. Sturmy?].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -6694,8 +6607,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Navigation: a man using a Jacob's staff (cross staff), various other measuring devices at his feet. Woodcut, 16--.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -6730,8 +6642,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Navigation: a cross-staff or cross-bow, and a sailor using the device. Drawing after Edmund Gunter, 1624.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -6768,8 +6679,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The personification of the Republic of Holland is surrounded by representations of religion, liberty, peace, navigation, commerce, fortune and abundance, as well as Asia, Africa and America; representing the glory of the Republic of Holland. Engraving by B. Picart.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -6804,8 +6714,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A collection of voyages and travels, some now first printed from original manuscripts, others now first published in English. To which is prefixed, an introductory discourse (supposed to be written by the celebrated Mr. Locke) intitled, the whole history of navigation from its original to this time / Illustrated with maps and cuts, curiously engraved.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -6840,8 +6749,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Histoire dún voyage fait en la terre du Bresil, autrement dite Amerique. Contenant la navigation et choses remarquables veues sur mer / par l'autheur. Le comportement de Villegagnon en ce pays-là. Les moeurs et façons de viure estranges des sauuages ameriquains: auec vn colloque de leur langage. Ensemble la description de plusieurs animaux, arbres, herbes et autres choses singulières ... Reveve, corrigée et bien augmentee en ceste troisieme edition, tant de figures.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -6878,8 +6786,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Manuscript map of Ceylon (Sri Lanka) drawn using black, blue and red ink, contained in a journal by Barton mainly written while a medical officer in the service of the Peninsular and Oriental Steam Navigation Company. Journal record the completion of the expedition to China, return to Shanhai and subsequent embarkation on the P and O steamer Aden (3 August) for Ceylon, via Singapore, with later entries on hunting expeditions in Ceylon.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -6916,8 +6823,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Six sailing boats navigate choppy seas. Wood engraving by G.H. Andrews.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -6954,8 +6860,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A man using a raft of inflated skins to navigate the River Tigris. Wood engraving.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -6990,8 +6895,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A man presenting a votive offering to Saint Fermina as protector of navigators. Oil painting by an Italian painter.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7028,8 +6932,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The Lachine Rapids, St. Lawrence River, Canada: Big John Canadien, a Mohawk, navigates the rapids with a party of men in a nine metre boat. Photograph by Notman & Sandham, 1878.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7064,8 +6967,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Wisdom shows Britannia the measurements of the globe; figures representing other continents stand watching. Engraving by W. Swift after W.M. Craig.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7102,8 +7004,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Astronomy: a diagram showing how to determine latitude. Coloured engraving by J. Emslie, 1851, after himself.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7138,8 +7039,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Civil engineering: a plan to improve the silted-up harbour at Rye, Kent. Engraving by Mutlow.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7176,8 +7076,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Astronomy: a diagram showing how to determine longitude. Coloured engraving by J. Emslie, 1851, after himself.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7212,8 +7111,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Ship-building: logarithmic equipment and tables. Coloured engraving by Stead, 1813.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7248,8 +7146,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Straw from a cart being loaded onto a ship as other men work at baskets and nets on the ground, Aquatint with etching by W.H. Pyne, 1802.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7284,8 +7181,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Description of an artificial hand / By Sir George Cayley.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7320,8 +7216,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Zebrafish posterior lateral line development」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7356,8 +7251,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Zebrafish sensory neuromasts」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7392,8 +7286,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Brazil: Tupinamba Indian shamans (caraibes) wearing feather head-dresses surrounded by men dancing in a circle. Engraving by T. de Bry after J. de Léry, 1592.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7405,8 +7298,8 @@
   },
   {
     "id": "wellcome-cpgc9t5x",
-    "branch": "instruments",
-    "zone": "horology-navigation",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "wellcome-collection",
     "provenanceType": "authoritative",
     "year": 1878,
@@ -7430,14 +7323,13 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The Lachine Rapids, St. Lawrence River, Canada: a paddle steamer negotiates the waters. Photograph by Notman & Sandham, 1878.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "paddle"
+        "paddle steamer"
       ]
     }
   },
@@ -7468,8 +7360,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A bear wearing a crown and holding a sword is about to attack a lion lying on a sheet of paper inscribed \"Treaty obligation\". Pencil drawing.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7504,8 +7395,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Fifteen stages in the production and consumption of milk from the Laiterie des Propriétaires Réunis. Colour lithograph, 190-.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7542,8 +7432,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「William Whiston. Line engraving by G. Vertue, 1720.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7578,8 +7467,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The Thames as a gateway to foreign trade routes. Etching by J. Barry, 1791.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7614,8 +7502,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Civil engineering: diagrams of canal locks. Coloured engraving by J. Pass, 1800.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7650,8 +7537,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Civil engineering: diagrams of canal slides and dragging mechanisms. Coloured engraving by J. Pass, 1800.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7686,8 +7572,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Civil engineering: three diagrams of canal slides and dragging mechanisms. Coloured engraving by J. Pass, 1800.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7722,8 +7607,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Christopher Columbus receiving from Queen Isabella of Spain his nomination as Viceroy of the territories he will discover on his voyages. Coloured lithograph, ca. 1850.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7760,8 +7644,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The Earth: map, showing the voyages of La Pérouse. Engraving, 1800.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7796,8 +7679,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Mount Everest; Khumbu region, eastern Nepal, 1986」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7832,8 +7714,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「L'antiquité expliquée, et représentée en figures / [Bernard de Montfaucon].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7868,8 +7749,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A boy has cut his finger which is being treated by his mother, two other siblings hold him back while he resists. Line engraving after D. Wilkie.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7904,8 +7784,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A boy has cut his finger which is being treated by his mother; two other siblings hold him back while he resists. Coloured etching (?) after D. Wilkie, 18--.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7940,8 +7819,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A boy has cut his finger which is being treated by his mother, two other siblings hold him back while he resists. Mezzotint by H. Blundell after D. Wilkie.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -7976,8 +7854,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A boy with a cut finger is treated by his mother, while two other siblings hold him as he resists. Line engraving by F.S. Goulu after D. Wilkie.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -8012,8 +7889,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Colombia: a shed on the banks of a lagoon of the River Cienega. Coloured etching by C. Empson, 1836.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -8048,8 +7924,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「H.M.S. Dreadnought, a hospital ship, being towed from Greenwich to Chatham by tugs. Wood engraving by J. Greenaway, with letterpress and view of St Paul's Cathedral in title area, 1872.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -8084,8 +7959,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A procession of historical figures accompanying a car on which Time sits measuring the globe; representing the triumph of Time. Engraving by S. Pomarede, 1748, after G. Buti after Bonifacio de' Pitati.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -8120,8 +7994,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「CROKER: Dictionary of Arts and Sciences」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -8156,8 +8029,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The planets and signs of the zodiac send down their influence on to the body of a man on earth; women representing nature (?) and medicine stand on the left, while scholars watch and dispute on the right. Engraving, 16--.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -8192,8 +8064,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A drunken party with sailors and their women drinking, smoking, and dancing wildly as a band plays. Reproduction of an etching by C. H., c. 1825, after G. Cruikshank.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -8230,8 +8101,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「The Physic Garden, Chelsea: a plan view. Engraving by John Haynes, 1751.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -8266,8 +8136,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Magnes siue de arte magnetica opvs tripartitvm. Quo praeterqvam qvod vniversa magnetis natura, eiusque in omnibus artibus et scientijs vsus noua methodo explicetur, è viribus quoque et prodigiosis effectibus magneticarum, aliarumque abditarum naturae motionum in elementis, lapidibus, plantis et animalibus elucescentium, multa hucusque incognita naturæ arcana per physica, medica, chymica et mathematica omnis generis experimenta recluduntur / [Athanasius Kircher].」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -8304,8 +8173,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「Meteorology: the sun in Baffin Bay disperses thick fog in the shape of a semicircle. Coloured etching by P. Fumagalli, 1827, after B. O'Reilly.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "PDM"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",
@@ -8340,8 +8208,7 @@
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放精密科学仪器数字档案的「A piece of small intestine showing typhoid lesions: two figures. Watercolour.」，以 CC-BY 协议开放研究。",
     "tags": [
       "Wellcome",
-      "Instruments",
-      "CC-BY"
+      "Instruments"
     ],
     "_routing": {
       "confidence": "low",

@@ -25,10 +25,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q894659）的「维基数据生命科学档案：Reykjavík Botanic Garden」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -38,8 +35,8 @@
   },
   {
     "id": "wd-q1799639",
-    "branch": "bioscience",
-    "zone": "botany-natural-history",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -62,15 +59,14 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1799639）的「陶瓷工艺器物：Jardín de Cactus」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "陶瓷"
+      ]
     }
   },
   {
@@ -99,10 +95,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1840963）的「奧斯陸大學自然史博物館」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -136,10 +129,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2842754）的「北海道大學植物園」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -175,10 +165,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2843476）的「维基数据生命科学档案：Rio Grande Botanic Garden」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -212,10 +199,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2843537）的「维基数据生命科学档案：Henry Foundation for Botanical Research」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -251,10 +235,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1848855）的「美國植物園」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -288,10 +269,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2859691）的「维基数据生命科学档案：Arboretum Gaston Allard」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -325,10 +303,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2859694）的「维基数据生命科学档案：Arboretum Saint-Antoine」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -364,10 +339,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2859692）的「维基数据生命科学档案：Arboretum Robert Ruffier-Lanche」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -401,10 +373,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2859697）的「维基数据生命科学档案：Arboretum Vilmorin」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -438,10 +407,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2859700）的「维基数据生命科学档案：Arboretum d'Harcourt」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -475,10 +441,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2859706）的「维基数据生命科学档案：Arboretum de Puéchagut」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -512,10 +475,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2859707）的「维基数据生命科学档案：Arboretum de Grignon」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -549,10 +509,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2859705）的「维基数据生命科学档案：Arboretum de La Roche-Guyon」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -586,10 +543,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2859711）的「维基数据生命科学档案：Arboretum de la Fosse」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -623,10 +577,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2859709）的「维基数据生命科学档案：Arboretum de l'Hort de Dieu」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -660,10 +611,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2859714）的「维基数据生命科学档案：Arboretum des Grands Murcins」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -697,10 +645,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2859715）的「维基数据生命科学档案：Arboretum du Chêne-Vert」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -734,10 +679,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2859712）的「维基数据生命科学档案：Arboretum de la Foux」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -771,10 +713,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2859718）的「维基数据生命科学档案：Arboretum de l'École du Breuil」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -808,10 +747,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2859713）的「维基数据生命科学档案：Arboretum de la Hutte」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -845,10 +781,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2859716）的「维基数据生命科学档案：Arboretum de la Vallée-aux-Loups」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -882,10 +815,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2859717）的「维基数据生命科学档案：Poërop Arboretum」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -919,10 +849,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q894656）的「维基数据生命科学档案：Orto botanico di Palermo」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -956,10 +883,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1970601）的「维基数据生命科学档案：Tallinn Botanic Garden」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -993,10 +917,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q894657）的「国家植物园（北园）」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1032,10 +953,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1852803）的「密蘇里植物園」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1071,10 +989,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1807521）的「愛丁堡皇家植物園」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1108,10 +1023,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1872824）的「维基数据生命科学档案：Arboretum Trompenburg」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1145,10 +1057,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1867975）的「维基数据生命科学档案：Butterfly World」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1182,10 +1091,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q894658）的「维基数据生命科学档案：Botanical Gardens of Tirana」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1221,10 +1127,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1890779）的「维基数据生命科学档案：The Arboretum at Flagstaff」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1258,10 +1161,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1907213）的「维基数据生命科学档案：Zürich Zoo Masoala Hall」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1295,10 +1195,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1794620）的「维基数据生命科学档案：Botanical garden in Łódź」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1310,8 +1207,8 @@
   },
   {
     "id": "wd-q1771324",
-    "branch": "bioscience",
-    "zone": "botany-natural-history",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1989,
@@ -1334,15 +1231,14 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1771324）的「陶瓷工艺器物：Jardin zoologique tropical」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "陶瓷"
+      ]
     }
   },
   {
@@ -1371,10 +1267,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q894653）的「莫斯科总植物园」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1410,10 +1303,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1923740）的「维基数据生命科学档案：Fairchild Tropical Botanic Garden」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1449,10 +1339,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1952871）的「维基数据生命科学档案：Hortus Nijmegen」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1486,10 +1373,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1957821）的「维基数据生命科学档案：Botanical gardens Wageningen」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1525,10 +1409,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1890086）的「维基数据生命科学档案：Limahuli Garden and Preserve」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1562,10 +1443,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1970380）的「维基数据生命科学档案：Chișinău Botanical Garden」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1601,10 +1479,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1817736）的「维基数据生命科学档案：Alan Bible Visitor Center」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1638,10 +1513,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2859693）的「维基数据生命科学档案：Arboretum Marcel Kroenlein」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1675,10 +1547,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1795487）的「德鲁大学」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1712,10 +1581,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q894654）的「尼基塔植物园」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1751,10 +1617,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1937407）的「维基数据生命科学档案：Minnetrista」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1788,10 +1651,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2859701）的「维基数据生命科学档案：Arboretum d'Amance」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1825,10 +1685,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1794858）的「马德里皇家植物园」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1862,10 +1719,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1946237）的「聖地牙哥海洋世界」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1899,10 +1753,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2859708）的「维基数据生命科学档案：Arboretum de Ripaille」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1938,10 +1789,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2836812）的「维基数据生命科学档案：Orto Botanico Comunale di Lucca」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -1975,10 +1823,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1875558）的「维基数据生命科学档案：Botanical Garden of Florence」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2014,10 +1859,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1779489）的「维基数据生命科学档案：Arctic-alpine Botanic Garden」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2051,10 +1893,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q894652）的「蒙特利尔植物园」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2090,10 +1929,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q632716）的「维基数据生命科学档案：Domaine du Rayol」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2129,10 +1965,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2035053）的「维基数据生命科学档案：Giardino Botanico Fondazione André Heller」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2166,10 +1999,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1985977）的「草本植物庭院植物园」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2203,10 +2033,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q630118）的「尼斯植物园」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2240,10 +2067,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1099139）的「北卡罗莱纳植物园」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2279,10 +2103,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1976703）的「福斯特植物園」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2318,10 +2139,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q663149）的「法兰克福棕榈园」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2355,10 +2173,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1069148）的「切爾西草藥園」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2392,10 +2207,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1082578）的「洛伦佐·罗塔贝加莫植物园」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2431,10 +2243,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1990013）的「聖彼得堡植物園」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2470,10 +2279,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1064892）的「東京大學大學院理學系研究科附屬植物園」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2509,10 +2315,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2066407）的「维基数据生命科学档案：Cheekwood Botanical Garden and Museum of Art」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2548,10 +2351,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1971774）的「达威克植物园」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2585,10 +2385,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2610973）的「阿姆斯特丹自由大学植物园」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2622,10 +2419,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1119013）的「范度森植物園」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2661,10 +2455,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q894660）的「格鲁吉亚国家植物园」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2700,10 +2491,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2606130）的「维基数据生命科学档案：McBryde Garden」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2737,10 +2525,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q894670）的「比薩植物園」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2774,10 +2559,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1980263）的「哈伦植物园」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2811,10 +2593,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q894661）的「维基数据生命科学档案：Zagreb Botanical Garden」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2850,10 +2629,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3115229）的「贝尔法斯特植物园」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2887,10 +2663,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2563728）的「维基数据生命科学档案：Bali Botanic Garden」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2924,10 +2697,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q633365）的「维基数据生命科学档案：Japanese Friendship Garden」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -2961,10 +2731,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1971949）的「维基数据生命科学档案：Passiflorahoeve」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3000,10 +2767,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q636275）的「纽约植物园」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3039,10 +2803,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1995650）的「维基数据生命科学档案：Arboretum du Haut Jacques」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3076,10 +2837,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2572243）的「愛麗絲泉沙漠公園」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3113,10 +2871,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2539422）的「维基数据生命科学档案：North Carolina Arboretum」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3150,10 +2905,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2585168）的「溫特瑟花園博物館」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3187,10 +2939,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q628828）的「维基数据生命科学档案：Stanford University Arboretum」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3224,10 +2973,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q629949）的「维基数据生命科学档案：Cape Fear Botanical Garden」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3263,10 +3009,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q630419）的「维基数据生命科学档案：Arboretum Kirchberg」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3300,10 +3043,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q630447）的「维基数据生命科学档案：Arboretum Main-Taunus」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3315,8 +3055,8 @@
   },
   {
     "id": "wd-q894664",
-    "branch": "bioscience",
-    "zone": "botany-natural-history",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1995,
@@ -3339,15 +3079,14 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q894664）的「陶瓷工艺器物：Jardin botanique de la Ville de Paris」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "陶瓷"
+      ]
     }
   },
   {
@@ -3376,10 +3115,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1072277）的「维基数据生命科学档案：Orto Botanico dell'Università di Roma \"La Sapienza\"」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3413,10 +3149,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q632833）的「维基数据生命科学档案：Lancetilla Botanical Garden」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3452,10 +3185,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1054097）的「维基数据生命科学档案：Giardino botanico Clelia Durazzo Grimaldi」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3489,10 +3219,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q894663）的「维基数据生命科学档案：botanical garden, Linz」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3528,10 +3255,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q894668）的「维基数据生命科学档案：Botanischer Obstgarten Heilbronn」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3565,10 +3289,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1996071）的「维基数据生命科学档案：Botanic Garden of the Irkutsk State University」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3602,10 +3323,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2494098）的「瞻园」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3639,10 +3357,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q623333）的「辛辛那提動物和植物園」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3678,10 +3393,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1055404）的「维基数据生命科学档案：Royal garden of medical plants」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "botany-natural-history",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -3716,9 +3428,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q23783806）的「维基数据生命科学档案：Bustee meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -3755,9 +3465,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4340357）的「维基数据生命科学档案：Ochansk」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -3792,9 +3500,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q23758123）的「维基数据生命科学档案：Dayton meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -3831,9 +3537,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q23758129）的「维基数据生命科学档案：Tucson ring meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -3870,9 +3574,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q23779722）的「维基数据生命科学档案：Youndegin meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -3909,9 +3611,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4053207）的「维基数据生命科学档案：Wold Cottage」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -3946,9 +3646,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q23783059）的「维基数据生命科学档案：Carlton meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -3985,9 +3683,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q20160397）的「维基数据生命科学档案：Opava」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4022,9 +3718,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q24120927）的「维基数据生命科学档案：Vigarano meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4061,9 +3755,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4382614）的「维基数据生命科学档案：Mbosi meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4100,9 +3792,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q12062643）的「维基数据生命科学档案：Bondoc」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4137,9 +3827,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q12062647）的「维基数据生命科学档案：Boxhole」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4174,9 +3862,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q897277）的「维基数据生命科学档案：Brahin」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4211,9 +3897,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4049389）的「谢尔特岛陨石」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4250,9 +3934,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q12072579）的「维基数据生命科学档案：Sukhoj Liman」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4287,9 +3969,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q18354908）的「维基数据生命科学档案：Santa Rosa de Viterbo Meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4326,9 +4006,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q23783784）的「维基数据生命科学档案：Indarch meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4365,9 +4043,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4042512）的「维基数据生命科学档案：La Criolla」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4402,9 +4078,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q818268）的「维基数据生命科学档案：Benthullen Meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4441,9 +4115,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4044292）的「维基数据生命科学档案：Mincy」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4478,9 +4150,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q15132969）的「维基数据生命科学档案：Khatyrka meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4492,8 +4162,8 @@
   },
   {
     "id": "wd-q427535",
-    "branch": "bioscience",
-    "zone": "earth-paleontology",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1749,
@@ -4517,14 +4187,14 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q427535）的「陶瓷工艺器物：Krasnojarsk」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "陶瓷"
+      ]
     }
   },
   {
@@ -4554,9 +4224,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q728624）的「维基数据生命科学档案：Hraschina meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4593,9 +4261,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4040725）的「维基数据生命科学档案：Homestead」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4630,9 +4296,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4045713）的「老婦人隕石」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4669,9 +4333,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q15264763）的「维基数据生命科学档案：Ourique (meteorite)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4708,9 +4370,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16579208）的「维基数据生命科学档案：Morasko」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4745,9 +4405,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q738516）的「维基数据生命科学档案：Bassikounou Meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4784,9 +4442,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4096315）的「维基数据生命科学档案：Brenham」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4821,9 +4477,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16715207）的「维基数据生命科学档案：Tsarev」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4858,9 +4512,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q724594）的「维基数据生命科学档案：Ash Creek」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4895,9 +4547,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4039603）的「鵝湖隕石」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4934,9 +4584,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q610553）的「隔熱罩岩」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -4971,9 +4619,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q25393024）的「维基数据生命科学档案：Stubenberg」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5008,9 +4654,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q19934076）的「维基数据生命科学档案：Ivuna」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5045,9 +4689,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4053060）的「维基数据生命科学档案：Weston meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5084,9 +4726,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4162207）的「西北非7325」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5121,9 +4761,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q176241）的「维基数据生命科学档案：Gao-Guenie meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5160,9 +4798,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4039558）的「古代金属工艺：Gold Basin」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5197,9 +4833,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4041947）的「维基数据生命科学档案：Juvinas」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5234,9 +4868,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4044178）的「维基数据生命科学档案：Mezö-Madaras meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5273,9 +4905,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4044516）的「维基数据生命科学档案：Moorabie」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5310,9 +4940,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4045478）的「维基数据生命科学档案：North Chile」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5347,9 +4975,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4045484）的「维基数据生命科学档案：Norton County meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5386,9 +5012,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4043551）的「麦基诺岛陨石」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5425,9 +5049,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4089872）的「维基数据生命科学档案：Boguslavka」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5462,9 +5084,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q15807481）的「维基数据生命科学档案：Eichstädt」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5499,9 +5119,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4049972）的「维基数据生命科学档案：Springwater meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5538,9 +5156,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q614594）的「维基数据生命科学档案：Chinga meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5577,9 +5193,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4045289）的「维基数据生命科学档案：New Concord」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5614,9 +5228,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4247113）的「维基数据生命科学档案：Kunashak」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5651,9 +5263,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4292728）的「维基数据生命科学档案：Mighei」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5688,9 +5298,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q657038）的「维基数据生命科学档案：Almahata Sitta」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5725,9 +5333,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4043852）的「维基数据生命科学档案：Mbale」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5762,9 +5368,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11739186）的「维基数据生命科学档案：Kilabo」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5799,9 +5403,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q9179097）的「维基数据生命科学档案：Braunau」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5836,9 +5438,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q962600）的「威拉姆特隕石」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5875,9 +5475,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3607897）的「维基数据生命科学档案：Albareto meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5914,9 +5512,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4033702）的「维基数据生命科学档案：Alfianello」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5951,9 +5547,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1213164）的「维基数据生命科学档案：Mócs meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -5990,9 +5584,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3583079）的「维基数据生命科学档案：Pavlovka」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6027,9 +5619,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1625058）的「维基数据生命科学档案：Toluca meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6066,9 +5656,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1981433）的「维基数据生命科学档案：Neuschwanstein」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6103,9 +5691,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5596601）的「维基数据生命科学档案：Grant meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6142,9 +5728,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q9378854）的「维基数据生命科学档案：Wuan」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6179,9 +5763,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2275869）的「维基数据生命科学档案：Seymchan」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6216,9 +5798,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q6937085）的「维基数据生命科学档案：Muonionalusta」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6253,9 +5833,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1240766）的「维基数据生命科学档案：Northwest Africa 3009」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6290,9 +5868,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1532797）的「维基数据生命科学档案：Tamdakht meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6329,9 +5905,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5529550）的「维基数据生命科学档案：Gebel Kamil」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6366,9 +5940,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3195407）的「维基数据生命科学档案：Kernouve」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6403,9 +5975,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1930079）的「阿連達隕石」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6442,9 +6012,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4037970）的「维基数据生命科学档案：Elbogen」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6479,9 +6047,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1865079）的「维基数据生命科学档案：Mont Dieu」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6516,9 +6082,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3583039）的「奧胡斯隕石」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6553,9 +6117,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5756223）的「维基数据生命科学档案：High Possil meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6592,9 +6154,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7103521）的「奧爾南隕石」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6629,9 +6189,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1477392）的「皮克斯基爾隕石」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6668,9 +6226,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1114384）的「维基数据生命科学档案：Knyahinyai meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6707,9 +6263,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7699844）的「维基数据生命科学档案：Tenham meteorite」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6746,9 +6300,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11762646）的「维基数据生命科学档案：Lost City」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6783,9 +6335,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q6004059）的「维基数据生命科学档案：Imilac」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6820,9 +6370,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2248274）的「维基数据生命科学档案：Glanerbrug」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6857,9 +6405,7 @@
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5928087）的「维基数据生命科学档案：Huckitta」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
       "Wikidata",
-      "CC0",
-      "earth-paleontology-wave2",
-      "Batch-Ingest"
+      "earth-paleontology-wave2"
     ],
     "_routing": {
       "confidence": "low",
@@ -6893,10 +6439,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q8047675）的「维基数据计算档案：Yamaha CX5-M」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6930,10 +6473,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q10295190）的「维基数据计算档案：VC50」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -6967,10 +6507,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q42294616）的「维基数据计算档案：ZX Spectrum +3」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7006,10 +6543,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q42294620）的「维基数据计算档案：ZX Spectrum +2A」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -7045,10 +6579,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q138947352）的「维基数据计算档案：Copilot+ PC」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7082,10 +6613,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1713750）的「维基数据计算档案：Jupiter Ace」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7119,10 +6647,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q125845614）的「维基数据计算档案：AI-PC」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7158,10 +6683,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q9556047）的「维基数据计算档案：AS-1000」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7195,10 +6717,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1710149）的「维基数据计算档案：Power Macintosh 8200」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7234,10 +6753,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q20828899）的「维基数据计算档案：Spectral」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7271,10 +6787,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2401658）的「维基数据计算档案：TK 85」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7308,10 +6821,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4271001）的「维基数据计算档案：Lviv PK-01」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7345,10 +6855,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1315930）的「维基数据计算档案：PC-1512」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7382,10 +6889,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2318886）的「维基数据计算档案：Commodore Educator 64」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7421,10 +6925,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q256646）的「维基数据计算档案：Daewoo CPC-300」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7458,10 +6959,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2396098）的「维基数据计算档案：Comx-35」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7495,10 +6993,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2398325）的「维基数据计算档案：Mera-Elzab Meritum」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7532,10 +7027,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11239139）的「维基数据计算档案：IBM Personal System/55」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7545,8 +7037,8 @@
   },
   {
     "id": "wd-q724174",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
+    "branch": "bioscience",
+    "zone": "medical-genetics",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -7569,15 +7061,14 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q724174）的「微生物与疫苗：MicroBee」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "疫苗"
+      ]
     }
   },
   {
@@ -7606,10 +7097,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q139807052）的「早期计算机：Windows computer」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7643,10 +7131,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q471051）的「维基数据计算档案：AmigaOne」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7682,10 +7167,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q773844）的「维基数据计算档案：C-One」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7719,10 +7201,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1188778）的「维基数据计算档案：SAM Coupé」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7756,10 +7235,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3300214）的「维基数据计算档案：Kenbak-1」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7793,10 +7269,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1759524）的「维基数据计算档案：Tatung Einstein」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7830,10 +7303,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4533475）的「维基数据计算档案：UT-88」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7867,10 +7337,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2175706）的「维基数据计算档案：Exidy Sorcerer」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7904,10 +7371,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7669935）的「维基数据计算档案：TEC-1」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7941,10 +7405,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2936463）的「维基数据计算档案：Canon X-07」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -7978,10 +7439,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5919617）的「维基数据计算档案：Investrónica Inves Spectrum +」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8015,10 +7473,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2608878）的「维基数据计算档案：TK 90X」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8052,10 +7507,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4336464）的「维基数据计算档案：Orion-128」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8089,10 +7541,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2087966）的「维基数据计算档案：NMS-8250」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8126,10 +7575,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7927777）的「早期计算机：VideoBrain Family Computer」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8165,10 +7611,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5271655）的「维基数据计算档案：Commodore 64 Web.it」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8204,10 +7647,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3881828）的「维基数据计算档案：Olivetti M4 454 S」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8241,10 +7681,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q126079）的「维基数据计算档案：NorthStar Horizon」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8278,10 +7715,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5384021）的「维基数据计算档案：Epson QX-10」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8317,10 +7751,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4293105）的「维基数据计算档案：Micro-80」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8354,10 +7785,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3108233）的「维基数据计算档案：Camputers Lynx」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8391,10 +7819,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1664141）的「维基数据计算档案：MUPID」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "personal-computing-retro",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8428,10 +7853,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q97365384）的「维基数据工业动力档案：Akeley motion picture camera」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8467,10 +7889,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q115617927）的「维基数据工业动力档案：Concord Le Clic LC17」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8504,10 +7923,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q137261085）的「维基数据工业动力档案：Lumière Super ELJY」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8541,10 +7957,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7036542）的「维基数据工业动力档案：Nikon S3」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8578,10 +7991,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q209892）的「旁轴相机」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8618,10 +8028,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q48839382）的「木卫二成像系统」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8655,10 +8062,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55389764）的「维基数据工业动力档案：Photoret spy camera」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8694,10 +8098,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4692166）的「维基数据工业动力档案：Agfa Optima 1535 Sensor」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8731,10 +8132,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1108979）的「熱輻射成像系統」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8770,10 +8168,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55206669）的「维基数据工业动力档案：OPL Foca」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8807,10 +8202,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7036548）的「维基数据工业动力档案：Nikon SP」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8844,10 +8236,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q113335672）的「维基数据工业动力档案：Daguerreotype camera - CnAM 9553-7」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -8884,10 +8273,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1088166）的「维基数据工业动力档案：photographic guns」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8921,10 +8307,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105064091）的「维基数据工业动力档案：\"Photosphère\" stereoscopic camera」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8960,10 +8343,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q19573445）的「维基数据工业动力档案：Olympus Air」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -8999,10 +8379,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55221197）的「维基数据工业动力档案：Nicour binoculars」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9036,10 +8413,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q130562349）的「维基数据工业动力档案：Polaroid 35mm AF」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9073,10 +8447,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5356830）的「维基数据工业动力档案：Yashica Electro 35」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9110,10 +8481,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q104865694）的「维基数据工业动力档案：Mandel Photo Postcard Machine」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9147,10 +8515,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q6745700）的「维基数据工业动力档案：Mamiya C」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9184,10 +8549,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1617823）的「高解析度立體相機」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9223,10 +8585,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3341820）的「尼康 F-601」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9260,10 +8619,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q120645180）的「维基数据工业动力档案：Canon camera」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9299,10 +8655,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105064275）的「维基数据工业动力档案：\"Leica I (A)\" camera, 1926」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -9339,10 +8692,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55399415）的「维基数据工业动力档案：Kodak Disc 4000」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9378,10 +8728,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q6869013）的「维基数据工业动力档案：Minolta AL-F」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9415,10 +8762,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q104978255）的「维基数据工业动力档案：\"Stereo Block Notes\" stereoscopic camera - CnAM 16941」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9454,10 +8798,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q117233390）的「维基数据工业动力档案：Camera of the Italian Archaeological Mission (with tripod)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9493,10 +8834,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5033258）的「维基数据工业动力档案：Canon P」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9530,10 +8868,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5033273）的「维基数据工业动力档案：Canon VT」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9567,10 +8902,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q92911468）的「维基数据工业动力档案：Sagem Osiris」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9604,10 +8936,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55205985）的「维基数据工业动力档案：Chronophotographic gun-CnAM 16955」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9641,10 +8970,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55362358）的「维基数据工业动力档案：Beaulieu 2008S-CnAM 43134」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9678,10 +9004,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q73170415）的「维基数据工业动力档案：Agfa Click」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9715,10 +9038,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105067185）的「维基数据工业动力档案：\"Carmen\" camera, circa 1930」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9754,10 +9074,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q137712838）的「维基数据工业动力档案：Panasonic Lumix DC-G100」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9791,10 +9108,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q127605195）的「维基数据工业动力档案：AFA 39 aerial camera (Russia)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9830,10 +9144,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55220291）的「维基数据工业动力档案：Aiglon-CnAM 43095」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9869,10 +9180,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q183998）的「暗箱」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9908,10 +9216,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105064152）的「维基数据工业动力档案：\"Summum stereoscopic camera\" by Louis Leullier, 1925」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9947,10 +9252,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q30921605）的「维基数据工业动力档案：Casio Exilim EX-H15」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -9984,10 +9286,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3341539）的「维基数据工业动力档案：Nikkorex」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10021,10 +9320,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q104978400）的「维基数据工业动力档案：\"Stéréo-Panoramique\" stereoscopic camera - CnAM 18454」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10060,10 +9356,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55190151）的「维基数据工业动力档案：Escopette camera-CNAM 16484」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10099,10 +9392,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55400556）的「维基数据工业动力档案：Beaulieu 5008S-CnAM 43173」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10136,10 +9426,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105973037）的「维基数据工业动力档案：Fujifilm Instax Wide 300」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10173,10 +9460,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q105064260）的「维基数据工业动力档案：\"Stérélux\" stereoscopic camera, circa 1920」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10212,10 +9496,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q55395179）的「维基数据工业动力档案：Kodak Instamatic M2」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10251,10 +9532,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3503360）的「维基数据工业动力档案：Argus C3」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10288,10 +9566,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q141154480）的「维基数据工业动力档案：OM System OM-5 Mark II + M.Zuiko 14-150mm F4.0-5.6 II kit」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10325,10 +9600,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1036092）的「高解析度成像科學設備」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10362,10 +9634,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q334415）的「监控镜头」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "photography-cinema",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10401,10 +9670,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3588141）的「维基数据工业动力档案：Steam Elephant」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10440,10 +9706,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q16240986）的「维基数据工业动力档案：Bradyll」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10479,10 +9742,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q99640158）的「蒸汽动力机械：Ballaarat (locomotive)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10518,10 +9778,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2207979）的「维基数据工业动力档案：SStB – Vindobona」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10557,10 +9814,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11762476）的「蒸汽动力机械：Pen-y-Darren locomotive」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10596,10 +9850,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q115675447）的「蒸汽动力机械：locomotive monument ÖBB 95.112」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10635,10 +9886,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q51291921）的「维基数据工业动力档案：Central Paulista 821」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10674,10 +9922,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q138748225）的「维基数据工业动力档案：Kenya & Uganda Railway No. 327」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10713,10 +9958,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3032225）的「薩拉曼卡號」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10752,10 +9994,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11832163）的「维基数据工业动力档案：PKP Px38」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10791,10 +10030,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11854181）的「维基数据工业动力档案：Best Friend of Charleston」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10830,10 +10066,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q440620）的「维基数据工业动力档案：Catch Me Who Can」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10869,10 +10102,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3257764）的「蒸汽动力机械：Locomotive Seguin」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10908,10 +10138,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q136401560）的「维基数据工业动力档案：RTM Class 56」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10947,10 +10174,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q136401557）的「维基数据工业动力档案：RTM Class 51」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -10986,10 +10210,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q136401555）的「维基数据工业动力档案：RTM Class 47」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11025,10 +10246,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q136401553）的「维基数据工业动力档案：RTM Class 35」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11064,10 +10282,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q48482379）的「蒸汽动力机械：Armstrong Whitworth braking locomotives, Paranapiacaba」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11080,7 +10295,7 @@
   {
     "id": "wd-q358107",
     "branch": "industrial",
-    "zone": "rail-maritime-transport",
+    "zone": "print-mechanics-power",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -11103,16 +10318,13 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q358107）的「鹰型蒸汽机车」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
-        "ai"
+        "蒸汽机"
       ]
     }
   },
@@ -11142,10 +10354,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7798723）的「蒸汽动力机械：Thuile locomotive」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11157,8 +10366,8 @@
   },
   {
     "id": "wd-q7170146",
-    "branch": "industrial",
-    "zone": "rail-maritime-transport",
+    "branch": "aerospace",
+    "zone": "deep-space-probes",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -11181,14 +10390,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7170146）的「维基数据工业动力档案：Perseverance」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "perseverance"
       ]
@@ -11220,10 +10426,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q86661754）的「维基数据工业动力档案：Twin Sisters」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11259,10 +10462,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5962997）的「维基数据工业动力档案：Copiapó」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11298,10 +10498,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116250131）的「维基数据工业动力档案：Nowy Staw Sugar Factory Ty1-15506」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11337,10 +10534,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109359564）的「蒸汽动力机械：South Manchuria Railway Mikaku type steam locomotive」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -11377,10 +10571,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q112522177）的「维基数据工业动力档案：Best Friend of Charleston (1970 replica)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11416,10 +10607,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5421088）的「维基数据工业动力档案：Experiment」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11455,10 +10643,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116419707）的「维基数据工业动力档案：Zbiersk Sugar Factory 4」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11494,10 +10679,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109616495）的「维基数据工业动力档案：Petra」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11533,10 +10715,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q49169208）的「蒸汽动力机械：Sharp, Stewart and Company 0-6-0 locomotive in Paranapiacaba」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11572,10 +10751,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q141526726）的「维基数据工业动力档案：Soo Line 2442」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11611,10 +10787,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q98732913）的「蒸汽动力机械：Marc Seguin (replica locomotive)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11650,10 +10823,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q33126329）的「三峽炭礦A0型蒸汽機車」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11689,10 +10859,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q19614644）的「维基数据工业动力档案：Csingervölgy」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11728,10 +10895,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116780290）的「维基数据工业动力档案：Chittaprat」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11767,10 +10931,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116838365）的「维基数据工业动力档案：Black, Hawthorn 0-4-0ST 304 (Bauxite No. 2)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11806,10 +10967,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116838429）的「维基数据工业动力档案：BR rebuilt Merchant Navy class 35011 General Steam Navigation」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11845,10 +11003,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116854664）的「维基数据工业动力档案：GWR Firefly replica」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11884,10 +11039,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q141952600）的「维基数据工业动力档案：Norte 580」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11923,10 +11075,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106225095）的「维基数据工业动力档案：Taliesin III」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -11962,10 +11111,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q114210069）的「维基数据工业动力档案：Orenstein & Koppel 4115 Lovcen」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12001,10 +11147,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116960688）的「维基数据工业动力档案：R&ER No. 3 “River Irt”」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12040,10 +11183,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q139912929）的「维基数据工业动力档案：Dampflokomotive 1851」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12079,10 +11219,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4345735）的「蒸汽动力机械：Cherepanov steam locomotive」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12118,10 +11255,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q994213）的「蒸汽马鐵路机车」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -12158,10 +11292,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116995118）的「维基数据工业动力档案：HK 96 → NWE 41 → DR 99 5906-5」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12197,10 +11328,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q18450556）的「维基数据工业动力档案：Fryckstad」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12236,10 +11364,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2393776）的「维基数据工业动力档案：Novelty」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12275,10 +11400,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q108167694）的「维基数据工业动力档案：Grafton AHV 554」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12314,10 +11436,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q735464）的「维基数据工业动力档案：Puffing Billy」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12353,10 +11472,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5515039）的「蒸汽动力机械：GWR Hurricane locomotive」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12392,10 +11508,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q4816269）的「维基数据工业动力档案：Atlantic」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12431,10 +11544,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q1342286）的「蒸汽动力机械：Engerth locomotive」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12470,10 +11580,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2437663）的「维基数据工业动力档案：Arend」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12509,10 +11616,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2123438）的「無敵號蒸汽機車」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12548,10 +11652,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5515059）的「蒸汽动力机械：GWR Thunderer locomotive」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12587,10 +11688,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q136650198）的「维基数据工业动力档案：Carlsund」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12626,10 +11724,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3257767）的「蒸汽动力机械：Coalbrookdale locomotive」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12665,10 +11760,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q3257766）的「蒸汽动力机械：Wylam locomotive」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12704,10 +11796,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q11545835）的「维基数据工业动力档案：Amemiya 21-go」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12743,10 +11832,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q23710199）的「维基数据工业动力档案：Agenoria」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12782,10 +11868,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q17214493）的「维基数据工业动力档案：SL Kudakō Benkei」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12821,10 +11904,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q649094）的「维基数据工业动力档案：Tom Thumb」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12860,10 +11940,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q6457925）的「维基数据工业动力档案：Stourbridge Lion」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12899,10 +11976,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7101291）的「维基数据工业动力档案：Oregon Pony」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12938,10 +12012,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q114836468）的「蒸汽动力机械：Silukah Steam Locomotive」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -12977,10 +12048,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q833953）的「维基数据工业动力档案：Beuth」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13016,10 +12084,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q114870081）的「蒸汽动力机械：Jonesboro, Lake City & Eastern Railroad Steam Locomotive #34 and Associated Rolling Stock」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13055,10 +12120,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q9325160）的「维基数据工业动力档案：Ryś」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13094,10 +12156,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q79844967）的「维基数据工业动力档案：Tom Thumb (1927 replica)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13133,10 +12192,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q111939385）的「维基数据工业动力档案：Brooklyn Eastern District Terminal 15」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13172,10 +12228,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q97009680）的「维基数据工业动力档案：Pavilhão da Maria Fumaça」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13211,10 +12264,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q12624970）的「蒸汽动力机械：Hyegi steam locomotives」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13250,10 +12300,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q8039889）的「维基数据工业动力档案：Wylam Dilly」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13289,10 +12336,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7410354）的「维基数据工业动力档案：Samson」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13328,10 +12372,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q18019845）的「维基数据工业动力档案：FR “Earl of Merioneth”」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13367,10 +12408,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q9353738）的「维基数据工业动力档案：TKb 129」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13406,10 +12444,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q9363434）的「维基数据工业动力档案：PKP class Tyb4」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13445,10 +12480,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q106205992）的「维基数据工业动力档案：Dampfeisenbahn von Pairi Daiza」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13484,10 +12516,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q124651360）的「蒸汽动力机械：Baldwin locomotive at Dom Pedro Station, Cunha」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13523,10 +12552,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q117018259）的「维基数据工业动力档案：DRB 52 360 → DR 52 360 → DR 52 1360-8」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13562,10 +12588,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q136400712）的「维基数据工业动力档案：RTM Class 7」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13601,10 +12624,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q136401552）的「维基数据工业动力档案：RTM Class 1」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13640,10 +12660,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q122272854）的「维基数据工业动力档案：SNCB 2096」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13679,10 +12696,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q125181861）的「维基数据工业动力档案：Nikolaev Railway class Д」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13718,10 +12732,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q119921519）的「维基数据工业动力档案：Welsh Pony (Ffestiniog Railway)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13757,10 +12768,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q130343804）的「维基数据工业动力档案：Ruislip Lido Railway No. 6 Mad Bess」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13796,10 +12804,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q130426189）的「蒸汽动力机械：Dunrobin locomotives」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13835,10 +12840,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q130721607）的「维基数据工业动力档案：Ffestiniog Railway 8 “James Spooner”」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13874,10 +12876,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q117743678）的「维基数据工业动力档案：Ffestiniog Railway 3 “Livingston Thompson”」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13913,10 +12912,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q123597404）的「蒸汽动力机械：King Arthur (locomotive)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13952,10 +12948,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q123597502）的「蒸汽动力机械：Nelly (locomotive)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -13991,10 +12984,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q123597456）的「蒸汽动力机械：Victoria (locomotive)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14030,10 +13020,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q123597475）的「蒸汽动力机械：Waverley (locomotive)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14069,10 +13056,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116995133）的「维基数据工业动力档案：Berlin 1808 → 6146 → DR 89 6009」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14108,10 +13092,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116995330）的「维基数据工业动力档案：5-030.TB.2」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14147,10 +13128,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116995124）的「维基数据工业动力档案：NWE 11 → DR 99 5901-6」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14186,10 +13164,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q116995522）的「维基数据工业动力档案：K.Sächs.Sts.E. 1806 → DRG 75 515 → DR 75 1515-8」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "rail-maritime-transport",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14225,10 +13200,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831990）的「维基数据工业动力档案：L.C. Smith & Corona typewriter, model 8, 1926」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14262,10 +13234,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831942）的「维基数据工业动力档案：Munson typewriter, c.1889」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14299,10 +13268,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109864412）的「维基数据工业动力档案：Keystone typewriter, No.8, 1899.   Model number 33496.」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14336,10 +13302,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109862473）的「维基数据工业动力档案：Blikensderfer typewriter (Blick Universal, portable), c. 1920」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14373,10 +13336,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109864424）的「维基数据工业动力档案：Hermes Ambassador typewriter, circa 1960, (made in Switzerland)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14410,10 +13370,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109862466）的「维基数据工业动力档案：Imperial typewriter, model 50, serial no. 91141, c」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14449,10 +13406,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q113171398）的「维基数据工业动力档案：Corona typewriter - CnAM 40796」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14486,10 +13440,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q113171380）的「维基数据工业动力档案：Grandjean stenographier - CnAM 16378」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14523,10 +13474,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831969）的「维基数据工业动力档案：Hood typewriter, c. 1857」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14560,10 +13508,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q97573207）的「维基数据工业动力档案：Kaćura's Printing Press in Pančevo」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -14599,10 +13544,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831948）的「维基数据工业动力档案：Imperial standard manual no. 50 typewriter, c. 1946 (serial no」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14638,10 +13580,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109864405）的「维基数据工业动力档案：Hammond 'Ideal' typewriter with case」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14675,10 +13614,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q2330869）的「维基数据工业动力档案：Stanhope press」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14712,10 +13648,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q107395489）的「维基数据工业动力档案：H. Jullien printer at Museo de Almería」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14749,10 +13682,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109864418）的「维基数据工业动力档案：Maskelyne \"Victoria\" typewriter (series A no.8), 1897 model. No」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14786,10 +13716,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109864410）的「维基数据工业动力档案：Bar Let typewriter, no. 2 portable, c. 1925, serial no. 5869」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14823,10 +13750,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831955）的「维基数据工业动力档案：Corona folding portable typewriter, 1922」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14860,10 +13784,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q124218686）的「维基数据工业动力档案：Robotron S 6007」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14899,10 +13820,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109864429）的「维基数据工业动力档案：Mercedes Prima portable typewriter, c. 1936 (serial no. 33496)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14936,10 +13854,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109864401）的「维基数据工业动力档案：Mignon typewriter, model 2, c. 1905」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -14973,10 +13888,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q656515）的「印刷品日益增加」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "high",
@@ -15013,10 +13925,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831964）的「维基数据工业动力档案：Ford typewriter, machine serial no. 618, c. 1895」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15050,10 +13959,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109835212）的「维基数据工业动力档案：Densmore no.5 typewriter, c. 1891」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15087,10 +13993,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831953）的「维基数据工业动力档案：Taurus pocket typewriter, c. 1908」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15124,10 +14027,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109862471）的「维基数据工业动力档案：Hammond typewriter, c. 1895, with braille markings on keys」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15163,10 +14063,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109862475）的「维基数据工业动力档案：Waverley typewriter, Higgins & Jenkins patent」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15200,10 +14097,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109835209）的「维基数据工业动力档案：IBM electric typewriter (with golf ball head), c. 1965」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15237,10 +14131,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831952）的「维基数据工业动力档案：Underwood standard noiseless typewriter, type-bar action」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15274,10 +14165,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831949）的「维基数据工业动力档案：Bar-Lock Typewriter serial no. 503838, model 20, circa 1939」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15311,10 +14199,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831980）的「维基数据工业动力档案：AMC standard typewriter serial no.76752」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15348,10 +14233,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831984）的「维基数据工业动力档案：Case for 'National' portable typewriter No 5」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15385,10 +14267,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831954）的「维基数据工业动力档案：Early portable typewriter, the Postal, serial no. 4835, c. 1904」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15422,10 +14301,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831968）的「维基数据工业动力档案：Empire typewriter no. 111619, c. 1923」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15459,10 +14335,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831960）的「维基数据工业动力档案：Imperial typewriter model 58, serial number 356365X, c. 1951」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15498,10 +14371,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831991）的「维基数据工业动力档案：Corona folding portable no.3 typewriter in wooden case」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15535,10 +14405,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831961）的「维基数据工业动力档案：Imperial typewriter model 60, serial number 6A 25075, c. 1951」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15574,10 +14441,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831975）的「维基数据工业动力档案：Imperial Standard typewriter, model D, No」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15613,10 +14477,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831946）的「维基数据工业动力档案：Salter standard visible typewriter, c. 1913」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15650,10 +14511,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831986）的「维基数据工业动力档案：Hammonia typewriter no. 435, index type, c. 1884」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15687,10 +14545,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831977）的「维基数据工业动力档案：Imperial Pavey' musigraph music typewriter'」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15726,10 +14581,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831944）的「维基数据工业动力档案：Smith Premier Model 10A typewriter manufactured by Remington」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15763,10 +14615,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831987）的「维基数据工业动力档案：Imperial 66 typewriter M no. 6F33013, c. 1960」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15802,10 +14651,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831959）的「维基数据工业动力档案：Remington No. 5 typewriter, c. 1888」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15839,10 +14685,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831956）的「维基数据工业动力档案：Remington typewriter, No.10」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15876,10 +14719,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831981）的「维基数据工业动力档案：Monarch No. 3 typewriter, c. 1906/8, serial no. 108873」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15913,10 +14753,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831965）的「维基数据工业动力档案：Senta typewriter, c. 1913-1930, by Frista and Rossman」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15950,10 +14787,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831985）的「维基数据工业动力档案：Mignon typewriter, model 2, c. 1905」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -15987,10 +14821,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831971）的「维基数据工业动力档案：Sholes and Glidden typewriter, serial no.2906, 1874-76」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16024,10 +14855,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831992）的「维基数据工业动力档案：Smith Premier No.10 typewriter」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16061,10 +14889,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831988）的「维基数据工业动力档案：Olivetti standard manual typewriter, model M40/3, c」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16098,10 +14923,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831982）的「维基数据工业动力档案：Moya visible typewriter, no. 2, c. 1903, serial no. 1737」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16135,10 +14957,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q5575616）的「维基数据工业动力档案：Gocco」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16172,10 +14991,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831978）的「维基数据工业动力档案：Hall typewriter no」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16209,10 +15025,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109862468）的「维基数据工业动力档案：Early noiseless typewriter No.492 (Noiseless Typewriter Co」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16246,10 +15059,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109862474）的「维基数据工业动力档案：Williams typewriter, double-type bar machine, no. 3986, c. 1890」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16283,10 +15093,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831945）的「维基数据工业动力档案：Royal typewriter, model 6, with pica type and 15 carriage, c」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16320,10 +15127,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109862477）的「维基数据工业动力档案：Cookson typewriter」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16357,10 +15161,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109862469）的「维基数据工业动力档案：Merritt single key typewriter, late 19th century」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16394,10 +15195,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831950）的「维基数据工业动力档案：Hammond typewriter with 2-row curved keyboard and braille strip」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16433,10 +15231,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109864399）的「维基数据工业动力档案：Salter Improved No.6 typewriter 1895-1900」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16472,10 +15267,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109864414）的「维基数据工业动力档案：Correspondent typewriter model no. 4, c. 1912」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16509,10 +15301,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109864413）的「维基数据工业动力档案：Empire no.1 typewriter, 1892」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16546,10 +15335,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109864421）的「维基数据工业动力档案：Continental' portable typewriter'」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16583,10 +15369,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109864423）的「维基数据工业动力档案：Ideal typewriter, c. 1900」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16620,10 +15403,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109864427）的「维基数据工业动力档案：Royal Bar-lock typewriter model 15, serial no. 157426, c」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16657,10 +15437,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109864434）的「维基数据工业动力档案：Fay Sholes typewriter, c. 1894」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16694,10 +15471,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109864428）的「维基数据工业动力档案：Smith Premier No.5 Typewriter, U.S.A, c. 1898」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16731,10 +15505,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109864437）的「维基数据工业动力档案：Cox typewriter, c. 1860-1870」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16768,10 +15539,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109864435）的「维基数据工业动力档案：Smith Premier typewriter, No」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16805,10 +15573,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109864432）的「维基数据工业动力档案：Wheatstone typewriter, third and final design, 1855-1860」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16842,10 +15607,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109864397）的「维基数据工业动力档案：Graphic typewriter by C.F. Kindermann Company, 1895, machine no」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16879,10 +15641,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831951）的「维基数据工业动力档案：Remington portable typewriter 1920, serial no. NO 43413」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16916,10 +15675,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831931）的「维基数据工业动力档案：Brother BP30 colour graphic typewriter with ballpen writing」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16953,10 +15709,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q108811015）的「维基数据工业动力档案：Virotype typewriter, c. 1914」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -16990,10 +15743,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831926）的「维基数据工业动力档案：Bar-lock typewriter 1889, Pattern No.7, Machine No.21826」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -17027,10 +15777,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q108811021）的「维基数据工业动力档案：Edelmann typewriter」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -17064,10 +15811,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q108866844）的「维基数据工业动力档案：Armstrong typewriter, model No. 8, c. 1902」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -17101,10 +15845,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q108866855）的「维基数据工业动力档案：Early noiseless typewriter No.492 (Noiseless Typewriter)」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -17138,10 +15879,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q108866841）的「维基数据工业动力档案：Orga typewriter No. 9539」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -17175,10 +15913,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q108866832）的「维基数据工业动力档案：Yost No.10 typewriter, c. 1905」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -17212,10 +15947,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q97603752）的「维基数据工业动力档案：Máquina de vapor Fives-Lilles, monumento del Paseo de la Bomba」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -17249,10 +15981,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q63183589）的「维基数据工业动力档案：Erika」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -17286,10 +16015,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831930）的「维基数据工业动力档案：Typewriter, c.1950, modified to type music, Musikriter''」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",
@@ -17299,8 +16025,8 @@
   },
   {
     "id": "wd-q7544485",
-    "branch": "industrial",
-    "zone": "print-mechanics-power",
+    "branch": "aerospace",
+    "zone": "rocketry-apollo",
     "museumId": "wikidata",
     "provenanceType": "authoritative",
     "year": 1950,
@@ -17323,14 +16049,11 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q7544485）的「火箭推进器：Smethwick Engine」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "火箭"
       ]
@@ -17362,10 +16085,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q118493998）的「火箭推进器：Senffabrik Leman steam engine」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "medium",
@@ -17401,10 +16121,7 @@
     "license": "CC0 (Wikidata)",
     "summaryZh": "收录自 Wikidata 开放知识图谱（Q109831935）的「维基数据工业动力档案：Densmore typewriter, No. 2 model, serial no. 5238, c. 1897」结构化科技遗产条目，已关联多语言实体与开放知识库。",
     "tags": [
-      "Wikidata",
-      "CC0",
-      "print-mechanics-power",
-      "Batch-Ingest"
+      "Wikidata"
     ],
     "_routing": {
       "confidence": "low",

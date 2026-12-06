@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "nvidia-h100-cluster-2022",
+  "branch": "computing",
+  "zone": "silicon-supercomputing",
+  "provenanceType": "authoritative",
+  "year": 2022,
+  "yearLabel": "2022–2024",
+  "title": {
+    "zh": "NVIDIA H100 Hopper 架构与万卡 AI 算力集群",
+    "en": "NVIDIA H100 Hopper GPU & Hyperscale AI Supercomputing Clusters"
+  },
+  "subtitle": {
+    "zh": "专为 Transformer FP8 张量运算打造的硅基巨兽，支撑万亿参数大模型预训练",
+    "en": "FP8 Transformer-Engine Silicon Powering Trillion-Parameter Foundation Models"
+  },
+  "institution": {
+    "name": "NVIDIA Corporation",
+    "accessionNumber": "GPU-NVIDIA-H100-2022",
+    "country": "USA"
+  },
+  "license": "Public Historical Reference",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://www.nvidia.com/en-us/data-center/h100/"
+  },
+  "specs": [
+    {
+      "label": "芯片规格",
+      "value": "TSMC 4N 定制工艺，800 亿晶体管，80GB HBM3 显存（3.35 TB/s 带宽）"
+    },
+    {
+      "label": "核心引擎",
+      "value": "第四代 Tensor Core + Transformer Engine（动态 FP8/FP16 混合精度调度）"
+    },
+    {
+      "label": "集群互联",
+      "value": "第四代 NVLink（900 GB/s）+ InfiniBand / RoCE 万卡级全互连分布式训练"
+    }
+  ],
+  "summary": {
+    "zh": "2022 年发布的 NVIDIA H100（Hopper 架构）首次在芯片硬件层原生集成「Transformer Engine」与 FP8 混合精度张量核心，并通过 900 GB/s NVLink 与 InfiniBand 将数万块 GPU 编织成一台统一超级计算机，成为大模型时代的算力度量衡。",
+    "en": "Introduced in 2022, the NVIDIA H100 (Hopper) embedded a hardware Transformer Engine with native FP8 precision and 900 GB/s NVLink interconnects—binding tens of thousands of GPUs into a single distributed AI supercomputer."
+  },
+  "lineage": {
+    "follows": [
+      "nvidia-cuda-2006",
+      "alphago-tpu-2016",
+      "docker-container-2013"
+    ],
+    "precedes": [
+      "deepseek-r1-system-2025"
+    ]
+  },
+  "tags": [
+    "NVIDIA",
+    "H100",
+    "Hopper",
+    "AI Cluster",
+    "FP8",
+    "Supercomputing"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

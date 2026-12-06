@@ -25,7 +25,6 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Fiberoptic internet cable」（2014年）是互联网与人工智能领域的代表性实物藏品，记录了相关技",
     "tags": [
-      "科技历史",
       "互联网与人工智能",
       "网络与AI"
     ],
@@ -61,9 +60,7 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Internet switch」（1996年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演进历程。",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
+      "互联网与人工智能"
     ],
     "_routing": {
       "confidence": "low",
@@ -97,7 +94,6 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Bush internet TV and wireless keyboard」（2001年）是互联网与人工智能领域的代",
     "tags": [
-      "科技历史",
       "互联网与人工智能",
       "网络与AI"
     ],
@@ -133,9 +129,7 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Cisco AGS+ Internet Router」（1990年）是互联网与人工智能领域的代表性实物藏品，记录了相关",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
+      "互联网与人工智能"
     ],
     "_routing": {
       "confidence": "low",
@@ -169,9 +163,7 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Bush Internet Surf Set」（2000年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演进",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
+      "互联网与人工智能"
     ],
     "_routing": {
       "confidence": "low",
@@ -205,9 +197,7 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「The GMIC Award (Global Mobile Internet Conference)」（2017年）是",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
+      "互联网与人工智能"
     ],
     "_routing": {
       "confidence": "low",
@@ -217,8 +207,8 @@
   },
   {
     "id": "smg-co8360764",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -240,15 +230,15 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8360764/nokia-3510i-mobile-phone-with-gprs-mobile-internet-capabability-2002",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Nokia 3510i mobile phone, with GPRS mobile internet capabab",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "网络与AI"
-    ],
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 8,
+      "matched": [
+        "mobile phone",
+        "phone",
+        "gprs"
+      ]
     }
   },
   {
@@ -277,43 +267,6 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Going Further - stay connected with wireless internet」（2005",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "网络与AI"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
-    "id": "smg-co8796558",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 2018,
-    "yearLabel": "2018",
-    "title": {
-      "zh": "Absolute Unit Twitter Me",
-      "en": "Absolute Unit Twitter Meme. An internet meme composed of a black and white photograph of a large ram"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2022-296",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/739/68/large_thumbnail_2022_0296.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8796558/absolute-unit-twitter-meme-an-internet-meme-composed-of-a-black-and-white-photograph-of-a-large-ram",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Absolute Unit Twitter Meme. An internet meme composed of a ",
-    "tags": [
-      "科技历史",
       "互联网与人工智能",
       "网络与AI"
     ],
@@ -349,7 +302,6 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Get on board - we've pioneered the delivery of wireless int",
     "tags": [
-      "科技历史",
       "互联网与人工智能",
       "网络与AI"
     ],
@@ -367,8 +319,8 @@
     "zone": "internet-protocols-ai",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
-    "year": 1880,
-    "yearLabel": "1880",
+    "year": 1995,
+    "yearLabel": "1995",
     "title": {
       "zh": "Turnpike internet softwa",
       "en": "Turnpike internet software in original packaging"
@@ -387,7 +339,6 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Turnpike internet software in original packaging」（1880年）是互联",
     "tags": [
-      "科技历史",
       "互联网与人工智能",
       "网络与AI"
     ],
@@ -395,44 +346,6 @@
       "confidence": "low",
       "score": 0,
       "matched": []
-    }
-  },
-  {
-    "id": "smg-co8864654",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 2006,
-    "yearLabel": "2006",
-    "title": {
-      "zh": "GNER PowerPoint presenta",
-      "en": "GNER PowerPoint presentation 'Wireless internet available from your seat'"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2017-7016/41",
-    "mediaLayer": "external-dossier",
-    "image": null,
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8864654/gner-powerpoint-presentation-wireless-internet-available-from-your-seat",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「GNER PowerPoint presentation 'Wireless internet available f",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "网络与AI"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
     }
   },
   {
@@ -461,9 +374,7 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Cisco Catalyst 1200 switch」（1994年）是互联网与人工智能领域的代表性实物藏品，记录了相关",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
+      "互联网与人工智能"
     ],
     "_routing": {
       "confidence": "low",
@@ -473,8 +384,8 @@
   },
   {
     "id": "smg-co8442911",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1999,
@@ -496,15 +407,14 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8442911/message-cam-mobile-phone-accessory-with-connector-cable-1999-2001",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「'Message Cam' mobile phone accessory with connector cable, ",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 6,
+      "matched": [
+        "mobile phone",
+        "phone"
+      ]
     }
   },
   {
@@ -533,9 +443,7 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「ONdigital television set top box」（2000年）是互联网与人工智能领域的代表性实物藏品",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
+      "互联网与人工智能"
     ],
     "_routing": {
       "confidence": "low",
@@ -545,8 +453,8 @@
   },
   {
     "id": "smg-co8442766",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 2004,
@@ -567,16 +475,15 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8442766/motorola-a1000-mobile-phone",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Motorola A1000 mobile phone」（2004年）是互联网与人工智能领域的代表性实物藏品，记录了相",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "summaryZh": "「Motorola A1000 mobile phone」（2004年）是科技与工业史领域的代表性实物藏品，记录了相",
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 6,
+      "matched": [
+        "mobile phone",
+        "phone"
+      ]
     }
   },
   {
@@ -605,9 +512,7 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「'YouView' set top television box, 2010-2013」（2010年）是互联网与人工智",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
+      "互联网与人工智能"
     ],
     "_routing": {
       "confidence": "low",
@@ -617,8 +522,8 @@
   },
   {
     "id": "smg-co8067297",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 2001,
@@ -640,23 +545,20 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8067297/kyocera-finecam-s3-zoom-digital-camera",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Kyocera Finecam S3 Zoom Digital Camera」（2001年）是互联网与人工智能领域的代",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 6,
       "matched": [
-        "camera"
+        "camera",
+        "digital camera"
       ]
     }
   },
   {
     "id": "smg-co8442768",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 2004,
@@ -678,21 +580,20 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8442768/charger-for-motorola-a1000-mobile-phone",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Charger for Motorola A1000 mobile phone」（2004年）是互联网与人工智能领域的",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 6,
+      "matched": [
+        "mobile phone",
+        "phone"
+      ]
     }
   },
   {
     "id": "smg-co8442767",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 2004,
@@ -714,51 +615,14 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8442767/battery-for-motorola-a1000-mobile-phone",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Battery for Motorola A1000 mobile phone」（2004年）是互联网与人工智能领域的",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
-    "id": "smg-co8566144",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 2016,
-    "yearLabel": "2016",
-    "title": {
-      "zh": "Fisher Price Smart Toy B",
-      "en": "Fisher Price Smart Toy Bear"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2019-212",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/720/757/large_thumbnail_2019_0212__0001_.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8566144/fisher-price-smart-toy-bear",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Fisher Price Smart Toy Bear」（2016年）是互联网与人工智能领域的代表性实物藏品，记录了相",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 6,
+      "matched": [
+        "mobile phone",
+        "phone"
+      ]
     }
   },
   {
@@ -787,7 +651,6 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Video Networks Limited (HomeChoice) set top box, 2000-2006」",
     "tags": [
-      "科技历史",
       "互联网与人工智能",
       "网络与AI"
     ],
@@ -799,8 +662,8 @@
   },
   {
     "id": "smg-co8442912",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1999,
@@ -822,21 +685,20 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8442912/packaging-and-user-manual-for-message-cam-mobile-phone-accessory-1999-2001",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「packaging and user manual for 'Message Cam' mobile phone ac",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 6,
+      "matched": [
+        "mobile phone",
+        "phone"
+      ]
     }
   },
   {
     "id": "smg-co8083377",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "instruments",
+    "zone": "electromagnetism-nuclear",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 2005,
@@ -857,22 +719,20 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8083377/ve100-v3-fuel-cell-system",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「VE100 v3 Fuel Cell System」（2005年）是互联网与人工智能领域的代表性实物藏品，记录了相关技",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "summaryZh": "「VE100 v3 Fuel Cell System」（2005年）是科技与工业史领域的代表性实物藏品，记录了相关技",
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "fuel cell"
+      ]
     }
   },
   {
     "id": "smg-co8561190",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -893,24 +753,21 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8561190/bt-converse-220-desk-telephone",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「BT Converse 220 desk telephone」（1880年）是互联网与人工智能领域的代表性实物藏品，记",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "summaryZh": "「BT Converse 220 desk telephone」（1880年）是科技与工业史领域的代表性实物藏品，记",
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 6,
       "matched": [
-        "telephone"
+        "telephone",
+        "desk telephone"
       ]
     }
   },
   {
     "id": "smg-co8561193",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -931,24 +788,21 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8561193/titan-100-desk-telephone",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Titan 100 desk telephone」（1880年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "summaryZh": "「Titan 100 desk telephone」（1880年）是科技与工业史领域的代表性实物藏品，记录了相关技术",
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 6,
       "matched": [
-        "telephone"
+        "telephone",
+        "desk telephone"
       ]
     }
   },
   {
     "id": "smg-co8561198",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -970,23 +824,20 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8561198/mitel-superset-4025-desk-telephone-with-liquid-crystal-display",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Mitel Superset 4025 desk telephone with liquid crystal disp",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 6,
       "matched": [
-        "telephone"
+        "telephone",
+        "desk telephone"
       ]
     }
   },
   {
     "id": "smg-co8561197",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1995,
@@ -1008,23 +859,20 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8561197/ascom-berkshire-sd-desk-telephone",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Ascom Berkshire SD desk telephone」（1995年）是互联网与人工智能领域的代表性实物藏",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 6,
       "matched": [
-        "telephone"
+        "telephone",
+        "desk telephone"
       ]
     }
   },
   {
     "id": "smg-co8561194",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -1045,16 +893,14 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8561194/gemini-basic-phone-model-9330",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Gemini Basic Phone model 9330」（1880年）是互联网与人工智能领域的代表性实物藏品，记录",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "summaryZh": "「Gemini Basic Phone model 9330」（1880年）是科技与工业史领域的代表性实物藏品，记录",
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "phone"
+      ]
     }
   },
   {
@@ -1083,9 +929,7 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「HEXEN 2.0 historical or alchemical diagram」（2009年）是互联网与人工智能",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
+      "互联网与人工智能"
     ],
     "_routing": {
       "confidence": "low",
@@ -1119,9 +963,7 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Jetway 56000 external modem」（1990年）是互联网与人工智能领域的代表性实物藏品，记录了相",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
+      "互联网与人工智能"
     ],
     "_routing": {
       "confidence": "low",
@@ -1131,8 +973,8 @@
   },
   {
     "id": "smg-co8561192",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -1154,23 +996,20 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8561192/bt-converse-2100-corded-telephone",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「BT Converse 2100 corded telephone」（1880年）是互联网与人工智能领域的代表性实物藏",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 6,
       "matched": [
-        "telephone"
+        "telephone",
+        "corded telephone"
       ]
     }
   },
   {
     "id": "smg-co8561191",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -1192,23 +1031,20 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8561191/bt-converse-1100-corded-telephone",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「BT Converse 1100 corded telephone」（1880年）是互联网与人工智能领域的代表性实物藏",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 6,
       "matched": [
-        "telephone"
+        "telephone",
+        "corded telephone"
       ]
     }
   },
   {
     "id": "smg-co8561196",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -1229,17 +1065,14 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8561196/atl-berkshire-400-desk-telephone",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「ATL Berkshire 400 desk telephone」（1880年）是互联网与人工智能领域的代表性实物藏品",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "summaryZh": "「ATL Berkshire 400 desk telephone」（1880年）是科技与工业史领域的代表性实物藏品",
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 6,
       "matched": [
-        "telephone"
+        "telephone",
+        "desk telephone"
       ]
     }
   },
@@ -1269,9 +1102,7 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Standing on the Shoulders of Giants」（1997年）是互联网与人工智能领域的代表性实",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
+      "互联网与人工智能"
     ],
     "_routing": {
       "confidence": "low",
@@ -1282,7 +1113,7 @@
   {
     "id": "smg-co526239",
     "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "zone": "synthesizers-digital-media",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1999,
@@ -1304,15 +1135,13 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co526239/musicstore-and-soulmate-personal-mp3-players-1999",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「MusicStore and SoulMate personal MP3 players」（1999年）是互联网与人工",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "mp3"
+      ]
     }
   },
   {
@@ -1341,9 +1170,7 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Tornado WebJet 128k external modem」（1998年）是互联网与人工智能领域的代表性实物",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
+      "互联网与人工智能"
     ],
     "_routing": {
       "confidence": "low",
@@ -1377,9 +1204,7 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Cisco AGS router」（1986年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演进历程。",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
+      "互联网与人工智能"
     ],
     "_routing": {
       "confidence": "low",
@@ -1413,9 +1238,7 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Alcatel Minitel communication terminal, France」（1983年）是互联网与",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
+      "互联网与人工智能"
     ],
     "_routing": {
       "confidence": "low",
@@ -1426,7 +1249,7 @@
   {
     "id": "smg-co117145",
     "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "zone": "synthesizers-digital-media",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1983,
@@ -1448,23 +1271,19 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co117145/first-compact-disc-made-in-britain",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「First compact disc made in Britain」（1983年）是互联网与人工智能领域的代表性实物",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "ai"
+        "compact disc"
       ]
     }
   },
   {
     "id": "smg-co8226928",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 2002,
@@ -1486,21 +1305,20 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8226928/nokia-3510-mobile-phone-2002-2005",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Nokia 3510 mobile phone, 2002-2005」（2002年）是互联网与人工智能领域的代表性实物",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 6,
+      "matched": [
+        "mobile phone",
+        "phone"
+      ]
     }
   },
   {
     "id": "smg-co8400668",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "telegraph-wireless",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 2000,
@@ -1522,15 +1340,15 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8400668/siemens-c35i-wap-mobile-phone-2000-2003",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Siemens C35i WAP mobile phone, 2000-2003」（2000年）是互联网与人工智能领域",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 8,
+      "matched": [
+        "mobile phone",
+        "phone",
+        "wap"
+      ]
     }
   },
   {
@@ -1559,83 +1377,7 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Advance Proceedings of First International World-Wide Web C",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
-    "id": "smg-co8537945",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1994,
-    "yearLabel": "1994",
-    "title": {
-      "zh": "Lapel Badge for First In",
-      "en": "Lapel Badge for First International World-Wide Web Conference at CERN"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2016-23",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/229/708/large_thumbnail_2016_0023__0002_.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8537945/lapel-badge-for-first-international-world-wide-web-conference-at-cern",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Lapel Badge for First International World-Wide Web Conferen",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "cern"
-      ]
-    }
-  },
-  {
-    "id": "smg-co8192779",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 2009,
-    "yearLabel": "2009",
-    "title": {
-      "zh": "World Wide Web at 20 Tsh",
-      "en": "World Wide Web at 20 Tshirt"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2010-59",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/19/985/large_thumbnail_2010_0059__0002_.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8192779/world-wide-web-at-20-tshirt",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「World Wide Web at 20 Tshirt」（2009年）是互联网与人工智能领域的代表性实物藏品，记录了相",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
+      "互联网与人工智能"
     ],
     "_routing": {
       "confidence": "low",
@@ -1669,45 +1411,7 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Two archives relating to early use and development of the W",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
-    "id": "smg-co537281",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 2000,
-    "yearLabel": "2000",
-    "title": {
-      "zh": "Celebrate the Century",
-      "en": "Celebrate the Century"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2000-1540",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/648/340/large_thumbnail_smg00001907__0001_.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co537281/celebrate-the-century",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Celebrate the Century」（2000年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演进历",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
+      "互联网与人工智能"
     ],
     "_routing": {
       "confidence": "low",
@@ -1741,9 +1445,7 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「NeXT Computer」（1988年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演进历程。",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
+      "互联网与人工智能"
     ],
     "_routing": {
       "confidence": "low",
@@ -1777,9 +1479,7 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「2013 Queen Elizabeth Prize for Engineering trophy」（2023年）是互",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
+      "互联网与人工智能"
     ],
     "_routing": {
       "confidence": "low",
@@ -1789,8 +1489,8 @@
   },
   {
     "id": "smg-co8835267",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1933,
@@ -1812,127 +1512,13 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8835267/photograph-of-a-man-using-a-miniature-camera",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Photograph of a man using a miniature camera」（1933年）是互联网与人工",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "medium",
+      "score": 2,
       "matched": [
         "camera"
       ]
-    }
-  },
-  {
-    "id": "smg-co8624964",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1938,
-    "yearLabel": "07 May 1938",
-    "title": {
-      "zh": "Cleaners in Versailles H",
-      "en": "Cleaners in Versailles Hall of Mirrors"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "1983-5236/30725",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/305/106/large_thumbnail_1983_5236_30725__0001_.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8624964/cleaners-in-versailles-hall-of-mirrors",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Cleaners in Versailles Hall of Mirrors」（1938年）是互联网与人工智能领域的代",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "smg-co8656717",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1933,
-    "yearLabel": "10 January 1933",
-    "title": {
-      "zh": "Variety Theatre, Leicest",
-      "en": "Variety Theatre, Leicester Square"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "1983-5236/31214",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/368/786/large_thumbnail_1983_5236_31214__0003_.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8656717/variety-theatre-leicester-square",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Variety Theatre, Leicester Square」（1933年）是互联网与人工智能领域的代表性实物藏",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
-    "id": "smg-co8617153",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1938,
-    "yearLabel": "1938",
-    "title": {
-      "zh": "Photograph of Hollywood ",
-      "en": "Photograph of Hollywood film stars at Santa Monica polo game"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "1983-5236/19837",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/295/181/large_thumbnail_1983_5236_19837__0001_.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8617153/photograph-of-hollywood-film-stars-at-santa-monica-polo-game",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Photograph of Hollywood film stars at Santa Monica polo gam",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
     }
   },
   {
@@ -1961,9 +1547,7 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「This Wide World」（1986年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演进历程。",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
+      "互联网与人工智能"
     ],
     "_routing": {
       "confidence": "low",
@@ -1973,8 +1557,8 @@
   },
   {
     "id": "smg-co8719091",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "instruments",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -1996,21 +1580,20 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8719091/round-bottomed-flask-with-long-wide-neck",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Round bottomed flask with long wide neck」（1880年）是互联网与人工智能领域",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 6,
+      "matched": [
+        "flask",
+        "round bottomed flask"
+      ]
     }
   },
   {
     "id": "smg-co8719273",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "bioscience",
+    "zone": "botany-natural-history",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -2032,16 +1615,12 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8719273/specimen-jar-with-foot-and-wide-ground-glass-mouth",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Specimen jar with foot and wide ground glass mouth」（1880年）是",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "specimen"
+        "specimen jar"
       ]
     }
   },
@@ -2071,9 +1650,7 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Text Panel for 'The Wide World'」（1986年）是互联网与人工智能领域的代表性实物藏品，",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
+      "互联网与人工智能"
     ],
     "_routing": {
       "confidence": "low",
@@ -2083,8 +1660,8 @@
   },
   {
     "id": "smg-co8719299",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "instruments",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -2106,52 +1683,13 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8719299/three-necked-flask-with-wide-middle-neck-and-ground-glass-necks-all-parallel",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Three-necked flask with wide middle neck and ground glass n",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
-    "id": "smg-co210979",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1880,
-    "yearLabel": "1880",
-    "title": {
-      "zh": "Enamel Advertising Sign;",
-      "en": "Enamel Advertising Sign; \"Daily News World-Wide Circulation\""
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "1991-7416",
-    "mediaLayer": "external-dossier",
-    "image": null,
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co210979/enamel-advertising-sign-daily-news-world-wide-circulation",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Enamel Advertising Sign; \"Daily News World-Wide Circulation",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 6,
       "matched": [
-        "ai"
+        "flask",
+        "three-necked flask"
       ]
     }
   },
@@ -2181,81 +1719,7 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「This Wide World - Panaramic Photographs by A.H.Robinson 190",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
-    "id": "smg-co57229",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1880,
-    "yearLabel": "1880",
-    "title": {
-      "zh": "Spider-web forks in enve",
-      "en": "Spider-web forks in envelope"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "1987-528/42",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/460/860/large_thumbnail_smg00173811.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co57229/spider-web-forks-in-envelope",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Spider-web forks in envelope」（1880年）是互联网与人工智能领域的代表性实物藏品，记录了",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
-    "id": "smg-co8667216",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1880,
-    "yearLabel": "1880",
-    "title": {
-      "zh": "Cotton comber web (Nasmi",
-      "en": "Cotton comber web (Nasmith Comber)"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "1958-195/8",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/438/565/large_thumbnail_smg00002214.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8667216/cotton-comber-web-nasmith-comber",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Cotton comber web (Nasmith Comber)」（1880年）是互联网与人工智能领域的代表性实物",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
+      "互联网与人工智能"
     ],
     "_routing": {
       "confidence": "low",
@@ -2265,8 +1729,8 @@
   },
   {
     "id": "smg-co548",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "instruments",
+    "zone": "horology-navigation",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1929,
@@ -2287,22 +1751,20 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co548/willis-world-clock-1929-1935",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Willis world clock, 1929-1935」（1929年）是互联网与人工智能领域的代表性实物藏品，记录",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "summaryZh": "「Willis world clock, 1929-1935」（1929年）是科技与工业史领域的代表性实物藏品，记录",
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "world clock"
+      ]
     }
   },
   {
     "id": "smg-co41394",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "rail-maritime-transport",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -2324,21 +1786,19 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co41394/half-section-model-of-web-frame-ship-construction",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Half section model, of  'Web Frame' ship construction」（1880",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "ship construction"
+      ]
     }
   },
   {
     "id": "smg-co129676",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1601,
@@ -2359,26 +1819,21 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co129676/wide-bronze-mortar",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Wide bronze mortar」（1601年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演进历程。",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "summaryZh": "「Wide bronze mortar」（1601年）是科技与工业史领域的代表性实物藏品，记录了相关技术演进历程。",
+    "tags": [],
     "_routing": {
       "confidence": "high",
-      "score": 3,
+      "score": 6,
       "matched": [
         "bronze",
-        "青铜",
-        "冶金"
+        "bronze mortar"
       ]
     }
   },
   {
     "id": "smg-co37987",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "print-mechanics-power",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1970,
@@ -2400,59 +1855,19 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co37987/model-of-gemini-web-offset-press-1970-1975",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Model of Gemini web offset press,1970-1975」（1970年）是互联网与人工智能",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 1,
+      "confidence": "high",
+      "score": 4,
       "matched": [
-        "gemini"
+        "offset press"
       ]
     }
   },
   {
-    "id": "smg-co86548",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 500,
-    "yearLabel": "500-400",
-    "title": {
-      "zh": "Wide shallow dish",
-      "en": "Wide shallow dish"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "A243441",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/391/868/large_thumbnail_smg00187685.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co86548/wide-shallow-dish",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Wide shallow dish」（500年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演进历程。",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
     "id": "smg-co129719",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1501,
@@ -2473,26 +1888,21 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co129719/wide-bronze-mortar",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Wide bronze mortar」（1501年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演进历程。",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "summaryZh": "「Wide bronze mortar」（1501年）是科技与工业史领域的代表性实物藏品，记录了相关技术演进历程。",
+    "tags": [],
     "_routing": {
       "confidence": "high",
-      "score": 3,
+      "score": 6,
       "matched": [
         "bronze",
-        "青铜",
-        "冶金"
+        "bronze mortar"
       ]
     }
   },
   {
     "id": "smg-co8092656",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1905,
@@ -2513,58 +1923,20 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8092656/wide-angle-rectilinear-lens",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「wide angle Rectilinear lens」（1905年）是互联网与人工智能领域的代表性实物藏品，记录了相",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "summaryZh": "「wide angle Rectilinear lens」（1905年）是科技与工业史领域的代表性实物藏品，记录了相",
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
-    "id": "smg-co8639710",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1937,
-    "yearLabel": "01 March 1937",
-    "title": {
-      "zh": "Clark Gable with Carole ",
-      "en": "Clark Gable with Carole Lombard at tennis match"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "1983-5236/31017",
-    "mediaLayer": "external-dossier",
-    "image": null,
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8639710/clark-gable-with-carole-lombard-at-tennis-match",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Clark Gable with Carole Lombard at tennis match」（1937年）是互联网",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "rectilinear lens"
+      ]
     }
   },
   {
     "id": "smg-co95695",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "bioscience",
+    "zone": "surgical-pharmacology",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1851,
@@ -2585,22 +1957,20 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co95695/collyers-pelvimeter-with-wide",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Collyer's pelvimeter with wide」（1851年）是互联网与人工智能领域的代表性实物藏品，记",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "summaryZh": "「Collyer's pelvimeter with wide」（1851年）是科技与工业史领域的代表性实物藏品，记",
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "pelvimeter"
+      ]
     }
   },
   {
     "id": "smg-co8974796",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1910,
@@ -2621,22 +1991,20 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8974796/wide-angle-rectilinear-lens",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Wide Angle Rectilinear Lens」（1910年）是互联网与人工智能领域的代表性实物藏品，记录了相",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "summaryZh": "「Wide Angle Rectilinear Lens」（1910年）是科技与工业史领域的代表性实物藏品，记录了相",
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "rectilinear lens"
+      ]
     }
   },
   {
     "id": "smg-co424228",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "instruments",
+    "zone": "electromagnetism-nuclear",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1960,
@@ -2657,22 +2025,20 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co424228/wide-range-rc-oscillator",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Wide range RC oscillator」（1960年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "summaryZh": "「Wide range RC oscillator」（1960年）是科技与工业史领域的代表性实物藏品，记录了相关技术",
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "medium",
+      "score": 2,
+      "matched": [
+        "oscillator"
+      ]
     }
   },
   {
     "id": "smg-co15825",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -2693,22 +2059,20 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co15825/cooke-wide-angle-lens",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Cooke Wide-Angle Lens」（1880年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演进历",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "summaryZh": "「Cooke Wide-Angle Lens」（1880年）是科技与工业史领域的代表性实物藏品，记录了相关技术演进历",
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "wide-angle lens"
+      ]
     }
   },
   {
     "id": "smg-co129562",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "materials-metallurgy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1601,
@@ -2729,26 +2093,21 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co129562/wide-squat-bronze-mortar",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Wide squat bronze mortar」（1601年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "summaryZh": "「Wide squat bronze mortar」（1601年）是科技与工业史领域的代表性实物藏品，记录了相关技术",
+    "tags": [],
     "_routing": {
       "confidence": "high",
-      "score": 3,
+      "score": 6,
       "matched": [
         "bronze",
-        "青铜",
-        "冶金"
+        "bronze mortar"
       ]
     }
   },
   {
     "id": "smg-co8022371",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1933,
@@ -2769,22 +2128,20 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8022371/elmar-wide-angle-lens",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Elmar Wide Angle Lens」（1933年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演进历",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "summaryZh": "「Elmar Wide Angle Lens」（1933年）是科技与工业史领域的代表性实物藏品，记录了相关技术演进历",
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "wide angle lens"
+      ]
     }
   },
   {
     "id": "smg-co8978612",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "industrial",
+    "zone": "photography-cinema",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1875,
@@ -2805,88 +2162,14 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8978612/symmetrical-wide-angle-lens",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Symmetrical Wide Angle Lens」（1875年）是互联网与人工智能领域的代表性实物藏品，记录了相",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "summaryZh": "「Symmetrical Wide Angle Lens」（1875年）是科技与工业史领域的代表性实物藏品，记录了相",
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
-    "id": "smg-co433259",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1880,
-    "yearLabel": "1880",
-    "title": {
-      "zh": "Saddler's wide edging ir",
-      "en": "Saddler's wide edging iron."
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "1952-354/37",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/306/98/large_thumbnail_smg00066663.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co433259/saddlers-wide-edging-iron",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Saddler's wide edging iron.」（1880年）是互联网与人工智能领域的代表性实物藏品，记录了相",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
-    "id": "smg-co108384",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1701,
-    "yearLabel": "1701-1900",
-    "title": {
-      "zh": "Large wide-toothed comb",
-      "en": "Large wide-toothed comb"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "A38885",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/446/837/large_thumbnail_smg00170462.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co108384/large-wide-toothed-comb",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Large wide-toothed comb」（1701年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "wide angle lens"
+      ]
     }
   },
   {
@@ -2915,9 +2198,7 @@
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "「Technical script for 'Our World' television broadcast」（1967",
     "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
+      "互联网与人工智能"
     ],
     "_routing": {
       "confidence": "low",
@@ -2928,7 +2209,7 @@
   {
     "id": "smg-co8786088",
     "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "zone": "personal-computing-retro",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1880,
@@ -2949,58 +2230,20 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8786088/jackle-wide-video-game",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Jackle & Wide video game」（1880年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "summaryZh": "「Jackle & Wide video game」（1880年）是科技与工业史领域的代表性实物藏品，记录了相关技术",
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
-    "id": "smg-co87491",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1880,
-    "yearLabel": "199-500",
-    "title": {
-      "zh": "Needle, wide at eye",
-      "en": "Needle, wide at eye"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "A129101",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/354/250/large_thumbnail_smg00241711.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co87491/needle-wide-at-eye",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Needle, wide at eye」（1880年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演进历程。",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "video game"
+      ]
     }
   },
   {
     "id": "smg-co116850",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
+    "branch": "instruments",
+    "zone": "chemistry-spectroscopy",
     "museumId": "smg-uk",
     "provenanceType": "authoritative",
     "year": 1910,
@@ -3021,52 +2264,14 @@
     "embedUrl": null,
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co116850/wide-bore-tube-adaptor",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Wide-bore tube adaptor」（1910年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演进",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
+    "summaryZh": "「Wide-bore tube adaptor」（1910年）是科技与工业史领域的代表性实物藏品，记录了相关技术演进",
+    "tags": [],
     "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
-    "id": "smg-co8639709",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1938,
-    "yearLabel": "08 March 1938",
-    "title": {
-      "zh": "Clark Gable with Carole ",
-      "en": "Clark Gable with Carole Lombard at Arcadia Turf Club"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "1983-5236/31016",
-    "mediaLayer": "external-dossier",
-    "image": null,
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8639709/clark-gable-with-carole-lombard-at-arcadia-turf-club",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Clark Gable with Carole Lombard at Arcadia Turf Club」（1938年",
-    "tags": [
-      "科技历史",
-      "互联网与人工智能",
-      "博物馆藏品"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
+      "confidence": "high",
+      "score": 4,
+      "matched": [
+        "tube adaptor"
+      ]
     }
   }
 ]

@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "cern-www-1990",
+  "branch": "computing",
+  "zone": "internet-protocols-ai",
+  "provenanceType": "authoritative",
+  "year": 1990,
+  "yearLabel": "1990–1991",
+  "title": {
+    "zh": "WorldWideWeb 首个浏览器与 HTTP/HTML 原型",
+    "en": "WorldWideWeb (Nexus) & First HTTP/HTML Server at CERN"
+  },
+  "subtitle": {
+    "zh": "蒂姆·伯纳斯-李在 NeXTcube 上写下的全球超文本信息高速公路起点",
+    "en": "The Hypertext Information Highway Born on a NeXTcube at CERN"
+  },
+  "institution": {
+    "name": "CERN (European Organization for Nuclear Research)",
+    "accessionNumber": "CERN-WWW-1990",
+    "country": "Switzerland"
+  },
+  "license": "CC BY-SA 4.0 (Wikimedia Commons) / Public Domain (CERN 1993)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://info.cern.ch/hypertext/WWW/TheProject.html",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/First_Web_Server.jpg/800px-First_Web_Server.jpg"
+  },
+  "specs": [
+    {
+      "label": "核心协议",
+      "value": "HTTP/0.9（无状态请求响应）、HTML（超文本标记语言）、URI/URL 统一定位"
+    },
+    {
+      "label": "宿主硬件",
+      "value": "NeXT Computer (The Cube)，Motorola 68030 @ 25 MHz，运行 NeXTSTEP OS"
+    },
+    {
+      "label": "历史意义",
+      "value": "1993 年 4 月 CERN 宣布万维网技术免版税向全人类免费开放"
+    }
+  ],
+  "summary": {
+    "zh": "1990 年底，CERN 科学家蒂姆·伯纳斯-李在一台贴着「This machine is a server. DO NOT POWER IT DOWN!!」手写便签的 NeXTcube 上，完成了世界第一个网页浏览器兼编辑器 WorldWideWeb 与第一台 Web 服务器 httpd，将超文本与 TCP/IP 结合，开启了万维网纪元。",
+    "en": "In late 1990 at CERN, Tim Berners-Lee built WorldWideWeb—the first web browser and editor—alongside the first httpd server on a NeXTcube bearing the sticker 'This machine is a server. DO NOT POWER IT DOWN!!', uniting hypertext with TCP/IP."
+  },
+  "lineage": {
+    "follows": [
+      "tcp-ip-arpanet-1974",
+      "next-cube-1988"
+    ],
+    "precedes": [
+      "ncsa-mosaic-1993",
+      "google-corkboard-server-1999"
+    ]
+  },
+  "tags": [
+    "CERN",
+    "HTTP",
+    "HTML",
+    "World Wide Web",
+    "Open Standards"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

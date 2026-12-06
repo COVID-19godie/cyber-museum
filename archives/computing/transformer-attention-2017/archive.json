@@ -1,0 +1,67 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "transformer-attention-2017",
+  "branch": "computing",
+  "zone": "internet-protocols-ai",
+  "provenanceType": "authoritative",
+  "year": 2017,
+  "yearLabel": "2017",
+  "title": {
+    "zh": "Transformer 并行自注意力架构（计算系统里程碑）",
+    "en": "Transformer Architecture: Parallel Self-Attention Computing Paradigm"
+  },
+  "subtitle": {
+    "zh": "彻底抛弃循环神经网络串行瓶颈，释放万卡 GPU 并行训练 Scaling Law 的架构基石",
+    "en": "Eliminating Sequential RNN Bottlenecks to Unlock Massively Parallel GPU Scaling"
+  },
+  "institution": {
+    "name": "Google Brain / Google Research",
+    "accessionNumber": "ARXIV-1706.03762-COMP",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0 (arXiv / Wikimedia Commons)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://research.google/pubs/attention-is-all-you-need/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/The-Transformer-model-architecture.png/600px-The-Transformer-model-architecture.png"
+  },
+  "specs": [
+    {
+      "label": "核心论文",
+      "value": "Attention Is All You Need (Vaswani et al., NeurIPS 2017, arXiv:1706.03762)"
+    },
+    {
+      "label": "计算优势",
+      "value": "序列长度内 O(1) 并行路径，彻底适配 GPU/TPU 高吞吐矩阵乘单元"
+    },
+    {
+      "label": "跨馆关联",
+      "value": "与算法馆「Attention Is All You Need 原论文」形成「理论数学 ↔ 算力系统」双视角"
+    }
+  ],
+  "summary": {
+    "zh": "2017 年 Google 团队发表 Transformer 架构，不仅在数学上用缩放点积自注意力取代了循环神经网络（RNN/LSTM），更在计算工程上消除了时间步之间的串行依赖，使序列建模第一次得以在数千张 GPU 上高效率并行扩展，直接催生了随后的大语言模型与生成式 AI 浪潮。",
+    "en": "Introduced in 2017 by Google researchers, the Transformer replaced sequential recurrence with parallelizable self-attention—allowing sequence models to saturate modern GPU/TPU clusters and unlocking the Scaling Laws of foundation models."
+  },
+  "lineage": {
+    "follows": [
+      "alexnet-imagenet-2012",
+      "alphago-tpu-2016"
+    ],
+    "precedes": [
+      "chatgpt-gpt-2022",
+      "nvidia-h100-cluster-2022",
+      "deepseek-r1-system-2025"
+    ]
+  },
+  "tags": [
+    "Transformer",
+    "Self-Attention",
+    "Scaling Law",
+    "Parallel Computing",
+    "arXiv"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

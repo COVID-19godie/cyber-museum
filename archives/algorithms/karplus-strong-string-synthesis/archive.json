@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "karplus-strong-string-synthesis",
+  "branch": "algorithms",
+  "zone": "algorithmic-music-audio",
+  "provenanceType": "authoritative",
+  "year": 1983,
+  "yearLabel": "1983",
+  "title": {
+    "zh": "Karplus-Strong 物理建模拨弦合成音",
+    "en": "Karplus–Strong Plucked-String Synthesis"
+  },
+  "subtitle": {
+    "zh": "用白噪声环形延迟线与两点平均低通滤波模拟真实琴弦振动的数字波导先驱",
+    "en": "Physical Modeling of Plucked Strings via Noise Ring Buffer & Low-Pass Averaging"
+  },
+  "institution": {
+    "name": "Stanford University / Computer Music Journal",
+    "accessionNumber": "CMJ-1983-KARPLUS-STRONG",
+    "country": "USA"
+  },
+  "license": "Public Domain (Historical Paper)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://ccrma.stanford.edu/~jos/pasp/Karplus_Strong_Algorithm.html",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Karplus-strong-schematic.svg"
+  },
+  "specs": [
+    {
+      "label": "核心结构",
+      "value": "长度为 L = f_s / f_0 的延迟环 + 两点移动平均滤波器"
+    },
+    {
+      "label": "关键文献",
+      "value": "Computer Music Journal, Vol. 7, No. 2 (1983)"
+    }
+  ],
+  "summary": {
+    "zh": "1983 年凯文·卡普拉斯与亚历克斯·斯特朗提出著名的拨弦合成算法：向长度对应音高的延迟环注入一段白噪声，并在每次循环中执行邻域均值滤波，即可自然演化出逼真的吉他、古筝与竖琴拨弦音色。",
+    "en": "Introduced in 1983 by Kevin Karplus and Alex Strong, this algorithm excites a pitch-length delay loop with white noise and applies a simple two-point averaging filter, yielding remarkably realistic plucked string and drum sounds."
+  },
+  "lineage": {
+    "follows": [
+      "cooley-tukey-fft",
+      "chowning-fm-synthesis"
+    ]
+  },
+  "tags": [
+    "Karplus-Strong",
+    "Physical Modeling",
+    "Plucked String",
+    "Digital Waveguide",
+    "1983"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

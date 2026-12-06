@@ -104,6 +104,15 @@ export interface ArchiveVideo {
   embedUrl?: string | null;
 }
 
+export interface ExhibitPart {
+  id: string;
+  title: BilingualText;
+  yearLabel?: string;
+  accessionNumber?: string | null;
+  image?: string | null;
+  officialPage?: string;
+}
+
 export interface ArchiveManifest {
   id: string;
   branch: ScienceBranchId;
@@ -138,6 +147,7 @@ export interface ArchiveManifest {
   };
   legacyReplicaId?: string | null;
   tags?: string[];
+  parts?: ExhibitPart[];
   contributors: string[];
 }
 
@@ -170,6 +180,7 @@ export interface ShardItemSummary {
   license: string;
   summaryZh: string;
   tags: string[];
+  parts?: ExhibitPart[];
 }
 
 export interface ShardZoneManifest {
@@ -263,6 +274,16 @@ export const SCIENCE_BRANCHES: BranchMeta[] = [
     tagline: {
       zh: 'X 射线摄影、巴斯德鹅颈瓶、DNA 51 号衍射图、地动仪与深海潜器',
       en: 'X-Ray, Pasteur Flask, DNA Photo 51, Seismoscope & Deep-Sea Submersibles',
+    },
+  },
+  {
+    id: 'algorithms',
+    code: 'ALGO',
+    name: { zh: '数学与算法', en: 'Mathematics & Algorithms' },
+    accent: '#0891b2',
+    tagline: {
+      zh: '从坐标系、向量与微积分、电子合成音与统计机器翻译，到柯洁大战 AlphaGo 与 DeepSeek R1',
+      en: 'Coordinates, Linear Algebra, Calculus, Synthesis, SMT, AlphaGo & DeepSeek R1',
     },
   },
 ];

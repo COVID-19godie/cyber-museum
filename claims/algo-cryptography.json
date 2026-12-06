@@ -1,0 +1,23 @@
+{
+  "$schema": "../schemas/claim.schema.json",
+  "id": "algo-cryptography",
+  "branch": "algorithms",
+  "zone": "cryptography-security",
+  "source": "Wikidata SPARQL + NIST PQC / IACR ePrint",
+  "scope": "密码学与安全领域（古代–至今）：对称分组密码 DES/AES、Diffie-Hellman、RSA、椭圆曲线 ECC、zk-SNARKs 与 NIST 后量子格密码",
+  "status": "open",
+  "assignee": "unassigned",
+  "assigneeType": "unassigned",
+  "targetItems": 80,
+  "ingestedItems": 0,
+  "updatedAt": "2026-12-06",
+  "expiresAt": "2026-12-20",
+  "rewardXpEstimate": 260,
+  "acceptanceCriteria": [
+    "按密码学三段独立时间轴（古代–1975 / 1976–1999 / 2000–至今）标定准确年份",
+    "至少精编 3 件镇馆展品（如 Diffie-Hellman 1976、Zero-Knowledge Proofs 1985、NIST ML-KEM/Kyber 2024）",
+    "含准确 RFC / IACR / NIST 官方出处与中文导读",
+    "通过 npm run validate:archives && npm run build"
+  ],
+  "notes": "面向外部 Agent 的众包任务包：重点补全公钥密码演进、零知识证明与抗量子密码标准。"
+}
