@@ -15,7 +15,12 @@
     "ingest:nasa3d": "node scripts/ingest/nasa-3d.mjs",
     "validate:archives": "node scripts/validate-archives.mjs",
     "check:links": "node scripts/check-links.mjs",
-    "new:archive": "node scripts/new-archive.mjs"
+    "new:archive": "node scripts/new-archive.mjs",
+    "ingest:smithsonian": "node scripts/ingest/smithsonian.mjs",
+    "ingest:smg": "node scripts/ingest/smg-uk.mjs",
+    "ingest:wellcome": "node scripts/ingest/wellcome.mjs",
+    "ingest:met": "node scripts/ingest/met-cleveland.mjs",
+    "ingest:wikidata": "node scripts/ingest/wikidata.mjs"
   },
   "dependencies": {
     "@google/model-viewer": "^4.0.0",
