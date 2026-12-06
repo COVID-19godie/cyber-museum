@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "marine-timekeeper-sully-1724",
+  "branch": "instruments",
+  "zone": "horology-navigation",
+  "provenanceType": "authoritative",
+  "year": 1724,
+  "yearLabel": "1724 年制于巴黎；外壳为十八世纪后期胡桃木瘤疤壳（后配）",
+  "title": {
+    "zh": "苏利航海时计（原型）",
+    "en": "Marine Timekeeper Prototype by Henry Sully"
+  },
+  "subtitle": {
+    "zh": "在海上，摆钟会晕船：1724 年的一次失败，划出了此后六十年的难题",
+    "en": "Clocks Get Seasick: a 1724 Failure That Defined the Next Sixty Years"
+  },
+  "institution": {
+    "name": "Science Museum Group (Clockmakers' Museum, London)",
+    "accessionNumber": "L2015-3478",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8558017",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/486/907/large_l2015_3478__0001_.jpg"
+  },
+  "specs": [
+    {
+      "label": "制造者",
+      "value": "亨利·苏利（Henry Sully），巴黎，1724 年；铭文「Henricus Sully Inuenit & Fecit」"
+    },
+    {
+      "label": "擒纵",
+      "value": "摩擦式静止擒纵（源自惠更斯设计），摆轮轴架在减摩滚轮上以减少摩擦"
+    },
+    {
+      "label": "等时性尝试",
+      "value": "摆轮带动一对摆线颊板（cycloidal cheeks），丝线挂在颊板上、底端接一支可枢转的水平摆——想用几何形状补偿摆幅变化"
+    },
+    {
+      "label": "测试与结局",
+      "value": "曾在巴黎皇家科学院演示；在陆地上被装进马车、在石板路上反复颠簸测试；装船后失败"
+    },
+    {
+      "label": "外壳与编号",
+      "value": "十八世纪后期胡桃木瘤疤外壳（非原件）；钟表匠博物馆藏品 No. 597"
+    }
+  ],
+  "summary": {
+    "zh": "一台用丝线和摆线颊板追求等时性的航海时计原型。它在巴黎的学会里被称赞，被装进马车在石板路上颠过，然后上了船——失败了。它失败的方式定义了此后六十年的问题：船在动，摆也在动。海上的钟必须换掉摆，而不是修好摆。",
+    "en": "A prototype marine timekeeper that chased isochronism with a silk cord and cycloidal cheeks. Praised at the Paris academy, rattled over cobblestones in a carriage, then taken to sea — and it failed. The way it failed defined the next sixty years: on a moving ship the pendulum itself is moving. Sea clocks had to lose the pendulum, not have it repaired."
+  },
+  "lineage": {
+    "follows": [],
+    "precedes": [
+      "marine-timekeeper-harrison-h5-1770"
+    ]
+  },
+  "tags": [
+    "Science Museum Group",
+    "Clockmakers' Museum",
+    "Marine Timekeeper",
+    "Henry Sully",
+    "Longitude",
+    "18th Century",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

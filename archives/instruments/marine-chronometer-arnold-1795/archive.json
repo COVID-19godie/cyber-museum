@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "marine-chronometer-arnold-1795",
+  "branch": "instruments",
+  "zone": "horology-navigation",
+  "provenanceType": "authoritative",
+  "year": 1795,
+  "yearLabel": "约 1795 年制于伦敦",
+  "title": {
+    "zh": "阿诺德父子航海天文钟（No. 92）",
+    "en": "Marine Chronometer No. 92 by John Arnold & Son"
+  },
+  "subtitle": {
+    "zh": "让擒纵不再需要润滑油：海上的一小步，抵消了油在船上变质的全部麻烦",
+    "en": "An Escapement That Needs No Oil: One Small Change That Cancelled a Whole Class of Failure"
+  },
+  "institution": {
+    "name": "Science Museum Group (Clockmakers' Museum, London)",
+    "accessionNumber": "L2015-3486",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8558024",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/486/918/large_l2015_3486__0001_.jpg"
+  },
+  "specs": [
+    {
+      "label": "制造者",
+      "value": "约翰·阿诺德父子（John Arnold & Son），伦敦，约 1795 年；签「John Arnold & Son, London No. 92 Invt. et Fecit」"
+    },
+    {
+      "label": "擒纵",
+      "value": "弹簧片擒纵（spring detent escapement）——擒纵轮只在解锁瞬间受力，几乎不需要润滑"
+    },
+    {
+      "label": "调速",
+      "value": "螺旋游丝，两端带端曲线（terminal curves）；OZ 型双金属补偿摆轮"
+    },
+    {
+      "label": "外壳",
+      "value": "八角木盒，无万向架；4 英寸镀银面盘；90 × 220 × 160 mm"
+    },
+    {
+      "label": "编号",
+      "value": "钟表匠博物馆藏品 No. 604（原属钟表匠行会博物馆旧藏）"
+    }
+  ],
+  "summary": {
+    "zh": "阿诺德的弹簧片擒纵让航海钟第一次不必依赖润滑油——而在海上，油会变质，变质就意味着停摆。他同时把游丝做成螺旋、两端加端曲线，让摆动的等时性更好。这套东西后来被恩肖以几乎相同的形式做出来并主张优先权，两人为此争执了半辈子。",
+    "en": "Arnold's spring detent freed the marine chronometer from dependence on oil — and at sea oil spoils, and spoiling means stopping. He also made the balance spring helical with terminal curves for better isochronism. Earnshaw produced almost the same thing and claimed priority, and the two men spent the rest of their lives arguing about it."
+  },
+  "lineage": {
+    "follows": [
+      "marine-timekeeper-harrison-h5-1770"
+    ],
+    "precedes": [
+      "marine-chronometer-earnshaw-1800"
+    ]
+  },
+  "tags": [
+    "Science Museum Group",
+    "Clockmakers' Museum",
+    "John Arnold",
+    "Marine Chronometer",
+    "Spring Detent",
+    "Navigation",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

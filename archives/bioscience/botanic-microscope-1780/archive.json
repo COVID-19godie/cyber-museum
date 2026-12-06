@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "botanic-microscope-1780",
+  "branch": "bioscience",
+  "zone": "botany-natural-history",
+  "provenanceType": "authoritative",
+  "year": 1780,
+  "yearLabel": "约 18 世纪中后期（馆方未系年，按形制判断）",
+  "title": {
+    "zh": "植物学显微镜（早期型，无反射镜）",
+    "en": "Botanical Microscope, Early Form Without Mirror"
+  },
+  "subtitle": {
+    "zh": "一朵花可以被拆开：为解剖而生的单透镜仪器",
+    "en": "A Flower Can Be Taken Apart: a Single-Lens Instrument Built for Dissection"
+  },
+  "institution": {
+    "name": "Science Museum Group (Science Museum, London)",
+    "accessionNumber": "1918-56",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8091",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/309/451/large_smg00025621.jpg"
+  },
+  "specs": [
+    {
+      "label": "类型",
+      "value": "植物学显微镜（botanic microscope），早期形制，无反射镜，配鱼皮盒"
+    },
+    {
+      "label": "结构",
+      "value": "深色圆形底座 + 黄铜立柱 + 可转动的黄铜载物环 + 装在可翻转臂上的单枚短焦透镜"
+    },
+    {
+      "label": "附件",
+      "value": "三片象牙载玻片（各开数个圆孔，用于卡放花蕊、花粉与小昆虫），另有一枚带黄铜框的备用透镜"
+    },
+    {
+      "label": "光路",
+      "value": "无反射镜，全靠自然光从侧后方照；载物环可翻转，便于从不同角度更换镜片与标本"
+    },
+    {
+      "label": "为什么叫「植物学」",
+      "value": "十八世纪的植物分类主要依据花蕊的数目、着生方式与排列；这类仪器就是为拆花、数蕊而设计的"
+    }
+  ],
+  "summary": {
+    "zh": "这台仪器只有一枚透镜，没有镜筒，也没有反射镜。它的载物台是一只可以翻转的铜环，环上放一片开孔的象牙片，把花蕊或小虫卡在孔里，再从侧后方借自然光看。它卖的不是放大倍率，而是一个很具体的动作：把花拆开。十八世纪的植物分类要靠花蕊的数目与排列，而数花蕊正需要这样一台东西。",
+    "en": "One lens, no tube, no mirror. The stage is a brass ring you can flip over; a slotted ivory slide holds a stamen or an insect in one of its holes, and daylight comes in from the side. What this instrument sold was not magnification but a specific gesture: taking a flower apart. Eighteenth-century plant classification rested on counting and arranging stamens, and counting stamens required exactly this kind of object."
+  },
+  "lineage": {
+    "follows": [
+      "cinchona-bark-1650"
+    ],
+    "precedes": [
+      "herbarium-lister-1883"
+    ]
+  },
+  "tags": [
+    "Science Museum Group",
+    "Botanical Microscope",
+    "Plant Anatomy",
+    "Ivory Slides",
+    "18th Century",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

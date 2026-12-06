@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "octant-watkins-1800",
+  "branch": "instruments",
+  "zone": "horology-navigation",
+  "provenanceType": "authoritative",
+  "year": 1800,
+  "yearLabel": "约 1800 年制（馆方系年范围 1777–1810）",
+  "title": {
+    "zh": "沃特金斯八分仪（带「缠锚」戳记）",
+    "en": "Watkins Octant with the Fouled-Anchor Stamp"
+  },
+  "subtitle": {
+    "zh": "刻度不是手刻的：一枚小戳记，证明这台仪器的角度来自伦敦那十来台机器",
+    "en": "The Scale Was Not Cut by Hand: a Small Stamp Proving the Angles Came from One of London's Ten Engines"
+  },
+  "institution": {
+    "name": "Science Museum Group (Science Museum, London)",
+    "accessionNumber": "1918-102",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co56586",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/290/504/large_1918_0102__0001_.jpg"
+  },
+  "specs": [
+    {
+      "label": "制造者",
+      "value": "弗朗西斯·沃特金斯（Francis Watkins），伦敦查令十字；签字「Watkins Charing Cross London」"
+    },
+    {
+      "label": "材料与尺寸",
+      "value": "乌木框架与弧尺、黄铜指标臂与配件、横杆与框架背面嵌象牙片；350 × 295 × 81 mm"
+    },
+    {
+      "label": "关键标记",
+      "value": "背面盖「缠锚」（fouled anchor）戳记——凡在分度机上分度的仪器都盖此章；本例字母为 IR（拉姆斯登）或 EP（其学徒 Edward Pritchard）"
+    },
+    {
+      "label": "结构",
+      "value": "指标臂正面装切线螺旋、背面装夹紧螺旋；三片滤光片（两红一绿）；地平镜由螺旋、杠杆与蝶形螺母调整；瞄准器开两个针孔，横杆上卡一支象牙帽铅笔"
+    },
+    {
+      "label": "测量原理",
+      "value": "八分仪弧尺为 45°（八分之一圆），光路两次反射使读数为角度的两倍，故实际可测 90°"
+    }
+  ],
+  "summary": {
+    "zh": "这台八分仪最值得看的不是正面，是背面那个小小的「缠锚」戳记。它是一枚产地证明：刻度不是手刻的，是在拉姆斯登或普里查德的分度机上刻出来的。1770 年代以后，航海仪器的精度不再取决于某位师傅的手感，而取决于伦敦那十来台机器排不排得上队。",
+    "en": "The most telling part of this octant is not the front but the small fouled-anchor stamp on the back: a certificate of origin for the scale. It was not cut by hand but on a dividing engine — Ramsden's or his apprentice Pritchard's. After the 1770s the accuracy of a navigation instrument no longer depended on one craftsman's feel but on how long the queue was at one of London's ten or twelve machines."
+  },
+  "lineage": {
+    "follows": [
+      "marine-timekeeper-harrison-h5-1770"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Science Museum Group",
+    "Octant",
+    "Francis Watkins",
+    "Dividing Engine",
+    "Ramsden",
+    "Navigation",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

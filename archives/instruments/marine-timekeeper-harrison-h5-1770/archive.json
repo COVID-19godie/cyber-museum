@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "marine-timekeeper-harrison-h5-1770",
+  "branch": "instruments",
+  "zone": "horology-navigation",
+  "provenanceType": "authoritative",
+  "year": 1770,
+  "yearLabel": "1770 年制于伦敦；表壳印记为 1768–1769 年",
+  "title": {
+    "zh": "哈里森 H5 航海时计",
+    "en": "Marine Timekeeper 'H5' by John Harrison & Son"
+  },
+  "subtitle": {
+    "zh": "第五台，也是最后一台：把「经度」压进一只可以揣起来的银壳",
+    "en": "The Fifth and Last: Squeezing Longitude into a Silver Case You Could Carry"
+  },
+  "institution": {
+    "name": "Science Museum Group (Clockmakers' Museum, London)",
+    "accessionNumber": "L2015-3480",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8448183",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/486/909/large_l2015_3480__0002_.jpg"
+  },
+  "specs": [
+    {
+      "label": "制造者",
+      "value": "约翰·哈里森父子（John Harrison & Son），伦敦，1770 年；签「John Harrison & Son London 1770 No. 2」"
+    },
+    {
+      "label": "擒纵",
+      "value": "维尔日（verge）擒纵，配哈里森特制的钻石擒纵瓦"
+    },
+    {
+      "label": "走时机构",
+      "value": "弗吉斯（fusee）+ 维持动力；第 4 轮上有 7.5 秒的恒力装置（remontoir）"
+    },
+    {
+      "label": "补偿",
+      "value": "钢摆轮与游丝；长双金属补偿条装在可调框架上"
+    },
+    {
+      "label": "外观与配件",
+      "value": "银质双套壳；白色珐琅面盘，中央金星用于调针；原件配红木携带箱与三只丝绒垫；壳上戳记 HT（可能为 1746 年获自由钟表匠资格的 Henry Taylor）"
+    },
+    {
+      "label": "型制关系",
+      "value": "机械上与哈里森的获奖时计 H4（藏于皇家格林尼治博物馆）高度相似；为「经度奖」所造五台时计中的最后一台"
+    }
+  ],
+  "summary": {
+    "zh": "H4 赢了奖，H5 才是可复制的那个。1770 年，哈里森父子把 H4 的设计压进一只银壳怀表大小的壳里，编号 No. 2，配红木箱与三只丝绒垫——一件可以交到船长手里的东西。它证明的不再是「一个人能做到」，而是「这件事能被做第二遍」。",
+    "en": "H4 won the prize; H5 is the one that could be copied. In 1770 Harrison and his son compressed the H4 design into a silver case the size of a pocket watch, numbered No. 2, with a mahogany box and three silk cushions — something you could hand to a ship's captain. What it proved was no longer that one man could do it, but that it could be done a second time."
+  },
+  "lineage": {
+    "follows": [
+      "marine-timekeeper-sully-1724"
+    ],
+    "precedes": [
+      "octant-watkins-1800",
+      "marine-chronometer-arnold-1795"
+    ]
+  },
+  "tags": [
+    "Science Museum Group",
+    "Clockmakers' Museum",
+    "John Harrison",
+    "Longitude",
+    "H5",
+    "18th Century",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

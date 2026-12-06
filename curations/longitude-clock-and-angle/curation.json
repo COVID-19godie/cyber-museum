@@ -1,0 +1,66 @@
+{
+  "$schema": "../../schemas/curation.schema.json",
+  "id": "longitude-clock-and-angle",
+  "branch": "instruments",
+  "title": {
+    "zh": "经度的两条答案：一只钟，与一条弧",
+    "en": "Two Answers to Longitude: a Clock, and an Arc"
+  },
+  "subtitle": {
+    "zh": "纬度量角度就够了，经度必须知道时间——于是有人造钟，有人把角度做到极致",
+    "en": "Latitude Only Needs an Angle; Longitude Needs the Time — So Some Built Clocks and Others Perfected Angles"
+  },
+  "coverImage": "https://coimages.sciencemuseumgroup.org.uk/486/909/large_l2015_3480__0002_.jpg",
+  "leadCurator": "COVID-19godie",
+  "estimatedMinutes": 9,
+  "chapters": [
+    {
+      "era": "1724 – 1770 · 第一步：把摆从船上拿掉",
+      "headline": {
+        "zh": "摆钟会晕船，所以海上的钟不能有摆",
+        "en": "Pendulums Get Seasick, So a Sea Clock Cannot Have One"
+      },
+      "narrative": {
+        "zh": "苏利 1724 年在巴黎用摆线颊板与丝线追求等时性，在马车里模拟颠簸，上船后失败。失败的方式比成功更有信息量：船在动，摆也在动，摆的周期取决于支点不动。于是真正的解法不是修摆，而是废摆——哈里森改用摆轮与双金属补偿条，用恒力装置把发条力矩的波动切掉。1770 年，他把 H4 的原理压进一只银壳，编号 No. 2：H4 证明一个人能做到，H5 证明这件事能被做第二遍。",
+        "en": "In 1724 Sully chased isochronism with cycloidal cheeks and a silk cord, simulated the sea in a carriage, and failed aboard ship. The failure is more instructive than a success: a pendulum's period assumes a fixed pivot, and on a ship the pivot moves. The answer was not to fix the pendulum but to abolish it — Harrison switched to a balance with a bimetallic compensator and a remontoir that cut the mainspring's torque ripple. In 1770 he compressed the H4 principle into a silver case numbered No. 2: H4 proved one man could do it; H5 proved it could be done twice."
+      },
+      "exhibitIds": [
+        "marine-timekeeper-sully-1724",
+        "marine-timekeeper-harrison-h5-1770"
+      ],
+      "highlightId": "marine-timekeeper-harrison-h5-1770"
+    },
+    {
+      "era": "约 1800 · 另一条路：量角度，换纬度",
+      "headline": {
+        "zh": "八分仪的背面，盖着一枚关于精度的章",
+        "en": "On the Back of an Octant, a Stamp About Accuracy"
+      },
+      "narrative": {
+        "zh": "经度靠时间，纬度靠角度——所以航海仪器有两条独立的技术路线。八分仪用两面镜子把角度放大一倍来量太阳高度，读数差 1 角分，位置就差 1 海里。而这台沃特金斯八分仪的背面盖着一枚「缠锚」戳记：凡在分度机上分过度的仪器才有此章，字母是 IR（拉姆斯登）或 EP（其学徒普里查德）。它证明的是，精度的来源已经从师傅的手感换成了伦敦那十来台机器。",
+        "en": "Longitude needs time; latitude needs an angle — so navigation instrument making split into two independent lines. An octant doubles the measured angle with two mirrors to read the Sun's altitude, and one minute of arc is one nautical mile of position. On the back of this Watkins octant is a fouled-anchor stamp, applied only to instruments divided on a dividing engine, lettered IR (Ramsden) or EP (his apprentice Pritchard). It certifies that accuracy now came not from a craftsman's feel but from one of London's ten or twelve machines."
+      },
+      "exhibitIds": [
+        "octant-watkins-1800",
+        "dividing-engine-ramsden-type-1800"
+      ],
+      "highlightId": "octant-watkins-1800"
+    },
+    {
+      "era": "1795 – 1805 · 时间的路：擒纵与价格",
+      "headline": {
+        "zh": "一场关于「谁先想到」与「谁做得便宜」的竞争",
+        "en": "A Race About Who Thought of It First, and Who Made It Cheap"
+      },
+      "narrative": {
+        "zh": "阿诺德的弹簧片擒纵让航海钟不必依赖润滑油——在海上，油会变质，变质就意味着某一天开始莫名漂移。他把游丝做成螺旋、两端加端曲线，把等时性误差压下去。恩肖做出结构近乎相同的擒纵并主张优先权，两人争了半辈子，仲裁承认双方贡献而无判定。但恩肖做了另一件事：快轮传动、双臂补偿摆轮、可批量装配的工序，让一台航海钟从贵族的仪器变成船东的常备件。发明与普及是两件事，普及往往要等有人把价格当成指标。",
+        "en": "Arnold's spring detent freed the chronometer from oil — and at sea oil spoils, and spoiling means drifting for no visible reason. He made the balance spring helical with terminal curves to suppress isochronism error. Earnshaw produced a near-identical escapement and claimed priority; they argued for decades and arbitration credited both without naming one inventor. But Earnshaw did something else: quick trains, two-arm compensation balances, processes that could be assembled in batches — turning a chronometer from an aristocrat's instrument into a shipowner's standard fitting. Invention and diffusion are two different jobs."
+      },
+      "exhibitIds": [
+        "marine-chronometer-arnold-1795",
+        "marine-chronometer-earnshaw-1800"
+      ],
+      "highlightId": "marine-chronometer-earnshaw-1800"
+    }
+  ]
+}

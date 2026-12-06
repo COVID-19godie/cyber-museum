@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "cotton-specimen-jar-1850",
+  "branch": "bioscience",
+  "zone": "botany-natural-history",
+  "provenanceType": "authoritative",
+  "year": 1850,
+  "yearLabel": "1830–1900 年间装瓶于英格兰（标本产自毛里求斯）",
+  "title": {
+    "zh": "海岛棉标本瓶",
+    "en": "Specimen Jar of Gossypium herbaceum"
+  },
+  "subtitle": {
+    "zh": "一只玻璃筒里的帝国：产地毛里求斯，装瓶英格兰",
+    "en": "An Empire in a Glass Tube: Grown in Mauritius, Bottled in England"
+  },
+  "institution": {
+    "name": "Science Museum Group (Science Museum, London)",
+    "accessionNumber": "A656521",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co182676",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/292/646/large_a656521__0001_.jpg"
+  },
+  "specs": [
+    {
+      "label": "内容",
+      "value": "草棉（Gossypium herbaceum）的棉铃、干叶与纤维，产地为毛里求斯"
+    },
+    {
+      "label": "装瓶",
+      "value": "英格兰，1830–1900 年；制作者不详；瓶口以纸封口，瓶底贴印刷标签「GOSSYPIUM HERBACEUM」"
+    },
+    {
+      "label": "尺寸",
+      "value": "高 305 mm，底径 55 mm，口径 62 mm；细长圆筒玻璃瓶，标本干装、不加保存液"
+    },
+    {
+      "label": "收藏语境",
+      "value": "十九世纪「经济植物学」与殖民地物产样本的常规做法：把有商业价值的植物做成可陈列、可交换、可比较的标准件"
+    },
+    {
+      "label": "物种背景",
+      "value": "草棉是旧大陆最早栽培的棉种之一，与后来主导全球贸易的海岛棉、陆地棉不同种"
+    }
+  ],
+  "summary": {
+    "zh": "一只三十厘米高的玻璃筒，塞着干叶、棉铃和几团白棉花，瓶口糊一张纸，瓶底贴着印刷标签。它长在毛里求斯，装瓶在英格兰。这类瓶子在十九世纪是标准配置：把殖民地有商业价值的植物做成可陈列、可寄送、可互相比较的样本。在这类收藏里，植物不是研究对象，是物产。",
+    "en": "A thirty-centimetre glass tube stuffed with dry leaves, bolls and a few white tufts, its mouth sealed with paper and a printed label at the base. It grew in Mauritius and was bottled in England. Jars like this were standard nineteenth-century equipment for turning colonial cash plants into specimens that could be displayed, posted and compared. In such collections the plant is not an object of study; it is a commodity."
+  },
+  "lineage": {
+    "follows": [
+      "cinchona-bark-1650"
+    ],
+    "precedes": [
+      "herbarium-lister-1883"
+    ]
+  },
+  "tags": [
+    "Science Museum Group",
+    "Cotton",
+    "Gossypium",
+    "Economic Botany",
+    "Mauritius",
+    "Specimen Jar",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}

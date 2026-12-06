@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "brendel-birch-model-1890",
+  "branch": "bioscience",
+  "zone": "botany-natural-history",
+  "provenanceType": "authoritative",
+  "year": 1890,
+  "yearLabel": "1875–1900 年制于柏林",
+  "title": {
+    "zh": "布伦德尔桦木模型",
+    "en": "Brendel Botanical Model of Birch (Betula)"
+  },
+  "subtitle": {
+    "zh": "用纸浆做的花：把「等一个季节」换成「随时可以拆开」",
+    "en": "Flowers Made of Papier-mâché: Trading a Season's Wait for Something You Can Take Apart Any Day"
+  },
+  "institution": {
+    "name": "Science Museum Group (Science Museum, London)",
+    "accessionNumber": "2006-172",
+    "country": "UK"
+  },
+  "license": "CC BY-NC-SA 4.0 (© The Board of Trustees of the Science Museum)",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8080461",
+    "image": "https://coimages.sciencemuseumgroup.org.uk/390/74/large_smg00154625.jpg"
+  },
+  "specs": [
+    {
+      "label": "制造者",
+      "value": "罗伯特·布伦德尔（Robert Brendel, 约 1821–1898）与赖因霍尔德·布伦德尔（Reinhold Brendel, 约 1861–1927），柏林"
+    },
+    {
+      "label": "内容",
+      "value": "桦木（Betula）的雌花序、苞鳞与带翅种子，放大展示，用于讲解桦树如何繁殖"
+    },
+    {
+      "label": "材料与尺寸",
+      "value": "纸浆（papier-mâché）成形并着色，装于双柱木底座；345 × 160 × 190 mm，重 0.619 kg"
+    },
+    {
+      "label": "市场",
+      "value": "成套供应欧洲及世界各地的大学、学院与中学；布伦德尔父子是十九世纪末最重要的「教学模型」制造商之一"
+    },
+    {
+      "label": "为什么需要模型",
+      "value": "桦树的花极小、花期短，教室无法随课程进度等到实物；模型可反复拆解、跨季节使用、并且能做得比实物大得多"
+    }
+  ],
+  "summary": {
+    "zh": "两枝插在木座上的东西：一枝是绿色的柔荑花序，一枚苞鳞被翻开，露出紫红色的种子；另一枝是带翅的小坚果。它们不是植物，是纸浆做的。布伦德尔父子在柏林做这类教学模型卖到各地学校，解决的其实是一个教学排期问题——花太小、季节太短，教室里等不到，那就做一个随时可以拆开的。",
+    "en": "Two stalks on a wooden base: a green catkin with one bract folded back to reveal a purple-brown seed, and a small winged nutlet. They are not plants but papier-mâché. The Brendels in Berlin sold such teaching models to schools across Europe and beyond, solving a scheduling problem: the flowers are tiny and the season is short, so the classroom cannot wait for them. Make one you can take apart on any afternoon."
+  },
+  "lineage": {
+    "follows": [
+      "herbarium-lister-1883"
+    ],
+    "precedes": []
+  },
+  "tags": [
+    "Science Museum Group",
+    "Brendel",
+    "Botanical Model",
+    "Papier-mâché",
+    "Science Teaching",
+    "Berlin",
+    "CC BY-NC-SA"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ],
+  "museumId": "science-museum-london"
+}
