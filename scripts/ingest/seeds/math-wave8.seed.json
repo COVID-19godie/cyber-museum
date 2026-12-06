@@ -892,5 +892,11 @@
       "qid": "Q1045555",
       "summary": "费希尔1922年系统提出以观测数据的似然函数取极大来估计参数，并给出充分统计量与信息量理论，是统计学与机器学习参数估计的主流方法。"
     }
-  ]
+  ],
+  "tagLabel": "Mathematics",
+  "zoneTags": {
+    "math-foundations-coordinates": "数学基石",
+    "vectors-linear-algebra": "线性代数",
+    "calculus-optimization": "微积分与优化"
+  }
 }

@@ -19,5 +19,5 @@
     "仅收录 CC0 / Public Domain / arXiv 开放元数据并含有效 officialPage 与中文展签",
     "通过 npm run validate:archives && npm run build"
   ],
-  "notes": "Phase B 数学 wave8 已完成：120 件净新增（foundations 44 / vectors 34 / calculus 42），QID 经英文标签强制校验后落库，4 条与前批重复项自动跳过。种子与工具见 scripts/ingest/seeds/math-wave8.seed.json 与 scripts/ingest/math-wave8.mjs（resolve → emit 两段式，可复现）。"
+  "notes": "Phase B 数学 wave8 已完成：120 件净新增（foundations 44 / vectors 34 / calculus 42），QID 经英文标签强制校验后落库，4 条与前批重复项自动跳过。种子与工具见 scripts/ingest/seeds/math-wave8.seed.json 与 scripts/ingest/seed-wave.mjs（resolve → emit 两段式，可复现）。"
 }

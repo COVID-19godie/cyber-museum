@@ -1,40 +1,64 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { normalizeTitleYear as sharedTitleYear, normalizeUrl as sharedUrl } from '../lib/dedup.mjs';
 
 /**
- * Math wave8 collector for the three math zones.
+ * Generic seed-wave collector for any pluggable zone.
  *
- *   node scripts/ingest/math-wave8.mjs resolve   # 检索并校验 Wikidata 实体，产出复核清单
- *   node scripts/ingest/math-wave8.mjs emit      # 依据复核结果生成 ingest/*-wave8.json
+ *   node scripts/ingest/seed-wave.mjs resolve --seed scripts/ingest/seeds/<name>.seed.json
+ *   node scripts/ingest/seed-wave.mjs emit    --seed scripts/ingest/seeds/<name>.seed.json
  *
  * 设计原则：种子里的英文标签是不可信的输入，QID 必须经标签校验；
  * 校验不通过（< 0.9）一律不落库，只进复核清单，严禁像旧批量那样静默错配。
+ * 落盘文件名为 ingest/<zone>-<wave>.json，wave 取自种子文件的 wave 字段。
  */
 
-const SEED_PATH = 'scripts/ingest/seeds/math-wave8.seed.json';
-const RESOLVED_PATH = 'scripts/ingest/seeds/math-wave8.resolved.json';
+const argv = process.argv.slice(2);
+const COMMAND = argv[0];
+const seedArgIdx = argv.indexOf('--seed');
+const SEED_PATH = seedArgIdx !== -1 ? argv[seedArgIdx + 1] : null;
+if (!COMMAND || !SEED_PATH) {
+  console.log('Usage: node scripts/ingest/seed-wave.mjs resolve|emit --seed scripts/ingest/seeds/<name>.seed.json');
+  process.exit(1);
+}
+const SEED = JSON.parse(fs.readFileSync(SEED_PATH, 'utf-8'));
+const WAVE = SEED.wave || 'wave8';
+const BRANCH = SEED.branch || 'algorithms';
+const RESOLVED_PATH = SEED_PATH.replace(/\.seed\.json$/, '.resolved.json');
 const DEDUP_PATH = 'public/data/dedup-index.json';
-const UA = 'cyber-museum-math-collector/1.0 (https://github.com/COVID-19godie/cyber-museum)';
+const UA = 'cyber-museum-seed-collector/1.0 (https://github.com/COVID-19godie/cyber-museum)';
 
 const ACCEPT_THRESHOLD = 0.9;
 
-const ZONE_OUTPUT = {
-  'math-foundations-coordinates': {
-    file: 'ingest/math-foundations-coordinates-wave8.json',
-    tag: '数学基石',
-    unit: '数学基石与坐标系',
-  },
-  'vectors-linear-algebra': {
-    file: 'ingest/vectors-linear-algebra-wave8.json',
-    tag: '线性代数',
-    unit: '向量与线性代数',
-  },
-  'calculus-optimization': {
-    file: 'ingest/calculus-optimization-wave8.json',
-    tag: '微积分与优化',
-    unit: '微积分、概率与最优化',
-  },
-};
+function zoneUnit(branch, zone) {
+  const p = path.join('zones', branch, zone, 'zone.json');
+  if (!fs.existsSync(p)) return { unit: zone, tag: zone, file: `ingest/${zone}-${WAVE}.json` };
+  const z = JSON.parse(fs.readFileSync(p, 'utf-8'));
+  return {
+    unit: z.name?.zh || zone,
+    tag: z.name?.zh || zone,
+    file: `ingest/${zone}-${WAVE}.json`,
+  };
+}
+
+function resolveZoneOutput(seedItems) {
+  const map = {};
+  const zones = [...new Set(seedItems.map((i) => i.zone))];
+  for (const zone of zones) {
+    const meta = zoneUnit(BRANCH, zone);
+    if (!fs.existsSync(path.join('zones', BRANCH, zone, 'zone.json'))) {
+      console.error(`未知展区 ${BRANCH}/${zone}`);
+      process.exit(1);
+    }
+    map[zone] = meta;
+  }
+  return map;
+}
+
+const ZONE_OUTPUT = resolveZoneOutput(SEED.items || []);
+for (const [zone, tag] of Object.entries(SEED.zoneTags || {})) {
+  if (ZONE_OUTPUT[zone]) ZONE_OUTPUT[zone].tag = tag;
+}
 
 function normalize(text) {
   return String(text || '')
@@ -97,7 +121,7 @@ async function verifyPinned(item) {
   return {
     ...item,
     candidates: [{ qid: item.qid, label, description, score }],
-    qid: ok ? item.qid : null,
+    qid: item.qid,
     status: ok ? 'ok' : 'needs-review',
     score: Number(score.toFixed(2)),
   };
@@ -211,18 +235,13 @@ function loadDedup() {
   return JSON.parse(fs.readFileSync(DEDUP_PATH, 'utf-8'));
 }
 
-function normalizeUrl(u) {
-  return String(u || '')
-    .toLowerCase()
-    .replace(/[?#].*$/, '')
-    .replace(/^https?:\/\//, '')
-    .replace(/^www\./, '')
-    .replace(/\/+$/, '');
-}
+// 与 build-shards 共用同一套归一化，避免「本批内部」与「跨批」判定口径不一致
+const normalizeUrl = (u) => {
+  const s = sharedUrl(u);
+  return s || String(u || '').toLowerCase().replace(/[?#].*$/, '').replace(/^https?:\/\//, '').replace(/^www\./, '').replace(/\/+$/, '');
+};
 
-function normalizeTitleYear(title, year) {
-  return `${normalize(title).replace(/\s+/g, '')}|${year ?? ''}`;
-}
+const normalizeTitleYear = (title, year) => sharedTitleYear(title, year);
 
 function loadOwnedIds() {
   const owned = new Set();
@@ -250,7 +269,7 @@ async function emit() {
   const seenUrls = new Set(Object.keys(dedup.urls || {}));
   const seenTitleYears = new Set(Object.keys(dedup.titleYears || {}));
 
-  const buckets = { 'math-foundations-coordinates': [], 'vectors-linear-algebra': [], 'calculus-optimization': [] };
+  const buckets = Object.fromEntries(Object.keys(ZONE_OUTPUT).map((z) => [z, []]));
   const skipped = [];
 
   for (const r of accepted) {
@@ -301,7 +320,7 @@ async function emit() {
       officialPage,
       license: 'CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)',
       summaryZh: r.summary,
-      tags: ['Wikidata', 'Mathematics', meta.tag, meta.unit],
+      tags: ['Wikidata', SEED.tagLabel || 'Mathematics', meta.tag],
     };
     buckets[r.zone].push(item);
     seenQids.add(r.qid);
@@ -325,10 +344,9 @@ async function emit() {
   console.log(`\n合计落库 ${total} 条`);
 }
 
-const command = process.argv[2];
-if (command === 'resolve') await resolveAll();
-else if (command === 'emit') await emit();
+if (COMMAND === 'resolve') await resolveAll();
+else if (COMMAND === 'emit') await emit();
 else {
-  console.log('Usage: node scripts/ingest/math-wave8.mjs resolve|emit');
+  console.log('Usage: node scripts/ingest/seed-wave.mjs resolve|emit --seed <path>');
   process.exit(1);
 }

@@ -1,0 +1,2931 @@
+[
+  {
+    "id": "wd-q309157",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1936,
+    "yearLabel": "1936",
+    "title": {
+      "zh": "丘奇-图灵论题",
+      "en": "Church–Turing thesis"
+    },
+    "subtitle": {
+      "zh": "thesis about the nature of computable functions（Wikidata Q309157）",
+      "en": "thesis about the nature of computable functions"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q309157",
+    "wikidataQid": "Q309157",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q309157",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "丘奇与图灵论证「可有效计算」等价于 λ 演算与图灵机可计算，为计算划定边界；此后所有通用编程语言都被视为等价的计算模型。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q622849",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1936,
+    "yearLabel": "1936",
+    "title": {
+      "zh": "停机问题",
+      "en": "Halting problem"
+    },
+    "subtitle": {
+      "zh": "判断给定程序是会结束运行还是死循环的问题（Wikidata Q622849）",
+      "en": "problem of determining whether a given program will finish running or continue forever"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q622849",
+    "wikidataQid": "Q622849",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q622849",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "图灵证明不存在能判定任意程序是否停机的通用算法，给出第一个不可判定问题，揭示程序验证的根本极限，并引出对角线与自指论证范式。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q176452",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1943,
+    "yearLabel": "1943",
+    "title": {
+      "zh": "有限状态机",
+      "en": "Finite-state machine"
+    },
+    "subtitle": {
+      "zh": "數學計算模型; 抽像機器可以在任何給定時間恰好處於有限數量的狀態之一中（Wikidata Q176452）",
+      "en": "mathematical model of computation; abstract machine that can be in exactly one of a finite number of states at any given time"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q176452",
+    "wikidataQid": "Q176452",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q176452",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "麦卡洛克与皮茨以阈值神经元抽象出有限状态自动机，后成为正则语言识别、协议状态机与词法分析的理论模型。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q189057",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1945,
+    "yearLabel": "1945",
+    "title": {
+      "zh": "归并排序",
+      "en": "Merge sort"
+    },
+    "subtitle": {
+      "zh": "worst-case optimal stable divide and conquer comparison sorting algorithm（Wikidata Q189057）",
+      "en": "worst-case optimal stable divide and conquer comparison sorting algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q189057",
+    "wikidataQid": "Q189057",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Merge-sort-example-300px.gif",
+    "officialPage": "https://www.wikidata.org/wiki/Q189057",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "冯·诺依曼提出分治归并的排序法：递归排序两半再线性合并，最坏仍为 O(n log n) 且稳定，是外部排序与并行排序的经典范式。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q243754",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1946,
+    "yearLabel": "1946",
+    "title": {
+      "zh": "二分查找",
+      "en": "Binary search"
+    },
+    "subtitle": {
+      "zh": "有序列表的搜索算法，每次搜索过程将范围缩小一半（Wikidata Q243754）",
+      "en": "search algorithm in sorted lists that operates by decreasing the search space by half each pass"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q243754",
+    "wikidataQid": "Q243754",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Binary%20Search%20Depiction.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q243754",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "在有序序列上反复折半定位，仅需 O(log n) 次比较；其边界与不变式的正确性至今仍是算法教学中的经典案例。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q185612",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1951,
+    "yearLabel": "1951",
+    "title": {
+      "zh": "正则表达式",
+      "en": "Regular expression"
+    },
+    "subtitle": {
+      "zh": "形成搜索模式的字符序列（Wikidata Q185612）",
+      "en": "sequence of characters that forms a search pattern"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q185612",
+    "wikidataQid": "Q185612",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q185612",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "克林以代数记法刻画正则语言，证明正则式与有限自动机等价，成为文本处理、词法分析与形式验证的通用语言。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q1071612",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1951,
+    "yearLabel": "1951",
+    "title": {
+      "zh": "最近邻分类（k-NN）",
+      "en": "k-nearest neighbors algorithm"
+    },
+    "subtitle": {
+      "zh": "classification algorithm（Wikidata Q1071612）",
+      "en": "classification algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1071612",
+    "wikidataQid": "Q1071612",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1071612",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以距离最近的 k 个样本投票决定类别，无需训练即可分类，是最早的非参数学习方法，至今仍是模式识别与推荐系统的基线。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q2647",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1952,
+    "yearLabel": "1952",
+    "title": {
+      "zh": "哈夫曼编码",
+      "en": "Huffman coding"
+    },
+    "subtitle": {
+      "zh": "用于无损压缩的熵编码算法（Wikidata Q2647）",
+      "en": "entropy encoding algorithm used for lossless data compression"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2647",
+    "wikidataQid": "Q2647",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2647",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以字符频次构造最优前缀码，平均码长达到熵下界，是熵编码与文件压缩（DEFLATE、JPEG）的基础。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q207440",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1953,
+    "yearLabel": "1953",
+    "title": {
+      "zh": "哈希表",
+      "en": "Hash table"
+    },
+    "subtitle": {
+      "zh": "associates data values with key values - a lookup table（Wikidata Q207440）",
+      "en": "associates data values with key values - a lookup table"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q207440",
+    "wikidataQid": "Q207440",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/HASHTB12.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q207440",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以哈希函数把键映射到桶，实现均摊 O(1) 的查找与插入；开放寻址与链地址两种冲突策略沿用至今，是字典结构的默认实现。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q830223",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1954,
+    "yearLabel": "1954",
+    "title": {
+      "zh": "基数排序",
+      "en": "Radix sort"
+    },
+    "subtitle": {
+      "zh": "non-comparative sorting algorithm（Wikidata Q830223）",
+      "en": "non-comparative sorting algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q830223",
+    "wikidataQid": "Q830223",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q830223",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "按数位分桶、逐位稳定排序，作为非比较排序可绕开 O(n log n) 下界，是整数键与定长串的高效排序手段。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q1259393",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1955,
+    "yearLabel": "1955",
+    "title": {
+      "zh": "并查集",
+      "en": "Disjoint-set data structure"
+    },
+    "subtitle": {
+      "zh": "data structure that keeps track of a set of elements partitioned into a number of disjoint (nonoverlapping) subsets（Wikidata Q1259393）",
+      "en": "data structure that keeps track of a set of elements partitioned into a number of disjoint (nonoverlapping) subsets"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1259393",
+    "wikidataQid": "Q1259393",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1259393",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以父指针、按秩合并与路径压缩维护等价类，均摊代价近似常数，是 Kruskal 最小生成树与连通性判定的核心结构。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q281922",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1955,
+    "yearLabel": "1955",
+    "title": {
+      "zh": "匈牙利算法",
+      "en": "Hungarian algorithm"
+    },
+    "subtitle": {
+      "zh": "combinatorial optimization algorithm for the assignment problem（Wikidata Q281922）",
+      "en": "combinatorial optimization algorithm for the assignment problem"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q281922",
+    "wikidataQid": "Q281922",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q281922",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "库恩以增广路求二分图最大匹配，后推广为带权指派问题的最优解算法，是任务分配、资源调度与组合优化的经典方法。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q284695",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1956,
+    "yearLabel": "1956",
+    "title": {
+      "zh": "最大流算法（Ford–Fulkerson）",
+      "en": "Ford–Fulkerson algorithm"
+    },
+    "subtitle": {
+      "zh": "algorithm（Wikidata Q284695）",
+      "en": "algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q284695",
+    "wikidataQid": "Q284695",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q284695",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以残余网络与增广路求网络最大流，并证明最大流等于最小割，奠定网络流理论，是运筹学与网络设计的基石。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q797860",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1956,
+    "yearLabel": "1956",
+    "title": {
+      "zh": "克鲁斯卡尔最小生成树算法",
+      "en": "Kruskal's algorithm"
+    },
+    "subtitle": {
+      "zh": "一种最小生成树算法，每次找到一条最小的可能边加入已有森林中。（Wikidata Q797860）",
+      "en": "minimum spanning forest algorithm that greedily adds edges"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q797860",
+    "wikidataQid": "Q797860",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MST%20kruskal%20en.gif",
+    "officialPage": "https://www.wikidata.org/wiki/Q797860",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "按边权升序加边并用并查集避免成环，构造最小生成树；与 Prim 算法并列为图论两大贪心范式。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q190913",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1956,
+    "yearLabel": "1956",
+    "title": {
+      "zh": "乔姆斯基形式语言层级",
+      "en": "Chomsky hierarchy"
+    },
+    "subtitle": {
+      "zh": "containment hierarchy of classes of formal grammars（Wikidata Q190913）",
+      "en": "containment hierarchy of classes of formal grammars"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q190913",
+    "wikidataQid": "Q190913",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q190913",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把形式语言分为 0–3 型，分别对应图灵机、线性有界自动机、下推自动机与有限自动机，确立编译原理与语言理论的坐标系。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q504353",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1956,
+    "yearLabel": "1956",
+    "title": {
+      "zh": "贪心算法",
+      "en": "Greedy algorithm"
+    },
+    "subtitle": {
+      "zh": "营销行为法则（Wikidata Q504353）",
+      "en": "algorithm that makes locally optimal choices in a sequence of steps with the goal of reaching a global optimum"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q504353",
+    "wikidataQid": "Q504353",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q504353",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "每步取局部最优的算法范式，在拟阵与次模结构上可证全局最优；霍夫曼编码与区间调度是经典应用。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q470813",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1957,
+    "yearLabel": "1957",
+    "title": {
+      "zh": "普里姆最小生成树算法",
+      "en": "Prim's algorithm"
+    },
+    "subtitle": {
+      "zh": "algorithm for finding the minimum spanning tree for weighted undirected graphs（Wikidata Q470813）",
+      "en": "algorithm for finding the minimum spanning tree for weighted undirected graphs"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q470813",
+    "wikidataQid": "Q470813",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q470813",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "从单点出发，每次并入距离最近的顶点，逐步生长最小生成树，适合稠密图；是网络布线、聚类与近似算法的常用构件。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q690207",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1958,
+    "yearLabel": "1958",
+    "title": {
+      "zh": "感知机",
+      "en": "Perceptron"
+    },
+    "subtitle": {
+      "zh": "algorithm for supervised learning of binary classifiers（Wikidata Q690207）",
+      "en": "algorithm for supervised learning of binary classifiers"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q690207",
+    "wikidataQid": "Q690207",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q690207",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "罗森布拉特以可学习的线性阈值单元实现模式分类，并给出收敛定理；其局限性（异或不可分）直接引发神经网络第一次寒冬。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q6042592",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1958,
+    "yearLabel": "1958",
+    "title": {
+      "zh": "整数规划与割平面法",
+      "en": "Integer programming"
+    },
+    "subtitle": {
+      "zh": "mathematical optimization problem in which variables are restricted to be integers（Wikidata Q6042592）",
+      "en": "mathematical optimization problem in which variables are restricted to be integers"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q6042592",
+    "wikidataQid": "Q6042592",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/IP%20polytope%20with%20LP%20relaxation.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q6042592",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "戈莫里提出割平面法，把含整数约束的线性规划化为可解问题，成为排班、选址与物流建模的主力工具。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q211577",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1959,
+    "yearLabel": "1959",
+    "title": {
+      "zh": "巴科斯范式（BNF）",
+      "en": "Backus–Naur form"
+    },
+    "subtitle": {
+      "zh": "metasyntax notation for context-free grammars, developed by John Backus and Peter Naur for the ALGOL 60 report (1963); foundational to formal language specification in computer science（Wikidata Q211577）",
+      "en": "metasyntax notation for context-free grammars, developed by John Backus and Peter Naur for the ALGOL 60 report (1963); foundational to formal language specification in computer science"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q211577",
+    "wikidataQid": "Q211577",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q211577",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以递归产生式描述语法，使语言规范可被机械解析，直接催生语法分析器生成器与编译器前端工程。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q1209759",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1960,
+    "yearLabel": "1960",
+    "title": {
+      "zh": "ALGOL 60",
+      "en": "ALGOL 60"
+    },
+    "subtitle": {
+      "zh": "member of the ALGOL family of computer programming languages（Wikidata Q1209759）",
+      "en": "member of the ALGOL family of computer programming languages"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1209759",
+    "wikidataQid": "Q1209759",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1209759",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "首个以 BNF 形式化定义语法的编程语言，引入块结构、递归与按名调用，深刻影响 Pascal、C 与后世语言设计。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q671298",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1960,
+    "yearLabel": "1960",
+    "title": {
+      "zh": "分治算法",
+      "en": "Divide-and-conquer algorithm"
+    },
+    "subtitle": {
+      "zh": "algorithm design paradigm based on multi-branched recursion（Wikidata Q671298）",
+      "en": "algorithm design paradigm based on multi-branched recursion"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q671298",
+    "wikidataQid": "Q671298",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q671298",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把问题递归拆为同类子问题再合并结果，归并排序、快速幂与大整数乘法皆属此范式，其复杂度由主定理统一刻画。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q897659",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1960,
+    "yearLabel": "1960",
+    "title": {
+      "zh": "分支限界法",
+      "en": "Branch and bound"
+    },
+    "subtitle": {
+      "zh": "分枝界限法(Branch and Bound Method)（Wikidata Q897659）",
+      "en": "algorithm for optimization problems"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q897659",
+    "wikidataQid": "Q897659",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q897659",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以界限函数剪除不可能更优的分支，系统枚举解空间，是整数规划与旅行商问题求解器的通用框架。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q623818",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1960,
+    "yearLabel": "1960",
+    "title": {
+      "zh": "二叉搜索树",
+      "en": "Binary search tree"
+    },
+    "subtitle": {
+      "zh": "二叉树数据结构，经排序以便快速查找（Wikidata Q623818）",
+      "en": "data structure in tree form with 0, 1, or 2 children per node, sorted for fast lookup"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q623818",
+    "wikidataQid": "Q623818",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Binary%20search%20tree.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q623818",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以左小右大的有序性质支持 O(h) 查找、插入与删除，是符号表、数据库索引与平衡树家族的共同原型。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q3927837",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1961,
+    "yearLabel": "1961",
+    "title": {
+      "zh": "快速选择",
+      "en": "Quickselect"
+    },
+    "subtitle": {
+      "zh": "selection algorithm to find the kth smallest element in an unordered list（Wikidata Q3927837）",
+      "en": "selection algorithm to find the kth smallest element in an unordered list"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q3927837",
+    "wikidataQid": "Q3927837",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Selecting%20quickselect%20frames.gif",
+    "officialPage": "https://www.wikidata.org/wiki/Q3927837",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "霍尔以快速排序的分区思想只递归含目标的一侧，平均 O(n) 求第 k 小元素，是选择问题的实用解法。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q629940",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1962,
+    "yearLabel": "1962",
+    "title": {
+      "zh": "卡拉楚巴乘法",
+      "en": "Karatsuba algorithm"
+    },
+    "subtitle": {
+      "zh": "algorithm for integer multiplication（Wikidata Q629940）",
+      "en": "algorithm for integer multiplication"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q629940",
+    "wikidataQid": "Q629940",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q629940",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以三次半长乘法替代四次，把大整数乘法从 O(n²) 降到 O(n^1.585)，首次打破「乘法必须平方复杂度」的直觉。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q300159",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1962,
+    "yearLabel": "1962",
+    "title": {
+      "zh": "AVL 树",
+      "en": "AVL tree"
+    },
+    "subtitle": {
+      "zh": "one kind of self-balancing binary search tree（Wikidata Q300159）",
+      "en": "one kind of self-balancing binary search tree"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q300159",
+    "wikidataQid": "Q300159",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/AVLtreef.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q300159",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "阿德尔森-韦尔斯基与兰迪斯提出首个自平衡二叉搜索树，用旋转维持高度差不超过 1，保证 O(log n) 查找与更新。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q65123731",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1962,
+    "yearLabel": "1962",
+    "title": {
+      "zh": "稳定匹配（Gale–Shapley）",
+      "en": "Gale–Shapley algorithm"
+    },
+    "subtitle": {
+      "zh": "algorithm for solving the stable matching problem（Wikidata Q65123731）",
+      "en": "algorithm for solving the stable matching problem"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q65123731",
+    "wikidataQid": "Q65123731",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q65123731",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以延迟接受求稳定匹配，保证不存在互相更偏好的配对；用于住院医师分配与肾脏交换，2012 年获诺贝尔经济学奖。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q1047576",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1962,
+    "yearLabel": "1962",
+    "title": {
+      "zh": "弗洛伊德-沃舍尔算法",
+      "en": "Floyd–Warshall algorithm"
+    },
+    "subtitle": {
+      "zh": "algorithm for finding all-pairs shortest paths in graphs, allowing some edge weights to be negative（Wikidata Q1047576）",
+      "en": "algorithm for finding all-pairs shortest paths in graphs, allowing some edge weights to be negative"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1047576",
+    "wikidataQid": "Q1047576",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Floyd-Warshall-Algorithm-Problem.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q1047576",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以三重循环做动态规划，一次求出全源最短路径，代码仅四行却蕴含最优子结构思想，是图算法的教学经典。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q753127",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1962,
+    "yearLabel": "1962",
+    "title": {
+      "zh": "拓扑排序",
+      "en": "Topological sorting"
+    },
+    "subtitle": {
+      "zh": "an ordering of the vertices of the directed graph for which each edge is directed from earlier to later in the ordering（Wikidata Q753127）",
+      "en": "an ordering of the vertices of the directed graph for which each edge is directed from earlier to later in the ordering"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q753127",
+    "wikidataQid": "Q753127",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q753127",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "为有向无环图给出线性序，使所有边由前指向后；用于依赖解析、构建系统与课程安排，并可用于环检测。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q1671754",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1963,
+    "yearLabel": "1963",
+    "title": {
+      "zh": "倒排索引",
+      "en": "Inverted index"
+    },
+    "subtitle": {
+      "zh": "specialized database index to accelerate full-text search（Wikidata Q1671754）",
+      "en": "specialized database index to accelerate full-text search"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1671754",
+    "wikidataQid": "Q1671754",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1671754",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以「词项 → 文档列表」反向组织文本，把检索从全文扫描变为列表求交，是搜索引擎与全文数据库的核心数据结构。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q474095",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1964,
+    "yearLabel": "1964",
+    "title": {
+      "zh": "堆排序与二叉堆",
+      "en": "Heapsort"
+    },
+    "subtitle": {
+      "zh": "worst-case optimal in-place comparison sorting algorithm based on the heap data structure（Wikidata Q474095）",
+      "en": "worst-case optimal in-place comparison sorting algorithm based on the heap data structure"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q474095",
+    "wikidataQid": "Q474095",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Binary%20heap%20bottomup%20vs%20topdown.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q474095",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "威廉姆斯以二叉堆实现原地 O(n log n) 排序，并首次提出堆结构，成为优先队列、调度器与图算法的共同基础。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q221682",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1965,
+    "yearLabel": "1965",
+    "title": {
+      "zh": "信号量与 P/V 原语",
+      "en": "Semaphore (programming)"
+    },
+    "subtitle": {
+      "zh": "variable that is changed (e.g., incremented, decremented, toggled) depending on programmer-defined conditions, used to control access to a common resource by multiple processes in a concurrent system（Wikidata Q221682）",
+      "en": "variable that is changed (e.g., incremented, decremented, toggled) depending on programmer-defined conditions, used to control access to a common resource by multiple processes in a concurrent system"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q221682",
+    "wikidataQid": "Q221682",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q221682",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "迪杰斯特拉以 P/V 原语抽象进程同步与互斥，首次把并发控制写成可证明的算法，是操作系统与并发编程的起点。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q1756442",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1965,
+    "yearLabel": "1965",
+    "title": {
+      "zh": "LR 语法分析",
+      "en": "LR parser"
+    },
+    "subtitle": {
+      "zh": "type of parser（Wikidata Q1756442）",
+      "en": "type of parser"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1756442",
+    "wikidataQid": "Q1756442",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1756442",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "克努特提出自底向上、可处理最广确定文法类的 LR 分析法，成为 yacc、bison 与工业级编译器前端的核心。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q496939",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1965,
+    "yearLabel": "1965",
+    "title": {
+      "zh": "编辑距离（Levenshtein）",
+      "en": "Levenshtein distance"
+    },
+    "subtitle": {
+      "zh": "computer science metric for string similarity（Wikidata Q496939）",
+      "en": "computer science metric for string similarity"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q496939",
+    "wikidataQid": "Q496939",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q496939",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以插入、删除、替换三种操作的最少次数度量字符串差异，用动态规划在 O(nm) 求解，是拼写纠错、模糊检索与 diff 的基础。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q205084",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1965,
+    "yearLabel": "1965",
+    "title": {
+      "zh": "计算复杂性理论",
+      "en": "Computational complexity theory"
+    },
+    "subtitle": {
+      "zh": "數學理論（Wikidata Q205084）",
+      "en": "theoretical computer science and mathematics theory that classifies problems according to their inherent difficulty, and relates those classes to each other"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q205084",
+    "wikidataQid": "Q205084",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q205084",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以时间与空间资源度量问题难度，建立 P、NP、PSPACE 等复杂度类与多项式归约，使「难易」成为可证明的数学对象。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q386678",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1965,
+    "yearLabel": "1965",
+    "title": {
+      "zh": "银行家算法",
+      "en": "Banker's algorithm"
+    },
+    "subtitle": {
+      "zh": "resource allocation and deadlock avoidance algorithm（Wikidata Q386678）",
+      "en": "resource allocation and deadlock avoidance algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q386678",
+    "wikidataQid": "Q386678",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q386678",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "迪杰斯特拉在分配资源前先模拟「安全状态」，保证系统不会进入死锁，是操作系统死锁避免策略的经典解。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q83886",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1967,
+    "yearLabel": "1967",
+    "title": {
+      "zh": "维特比算法",
+      "en": "Viterbi algorithm"
+    },
+    "subtitle": {
+      "zh": "algorithm（Wikidata Q83886）",
+      "en": "algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q83886",
+    "wikidataQid": "Q83886",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q83886",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以动态规划在隐马尔可夫模型中求最可能状态序列，复杂度随长度线性增长，是语音识别、通信解调与生物序列分析的通用解码器。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q310401",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1967,
+    "yearLabel": "1967",
+    "title": {
+      "zh": "k-means 聚类",
+      "en": "k-means clustering"
+    },
+    "subtitle": {
+      "zh": "Vector quantization algorithm that minimizes the sum of squared deviations between points and their nearest mean（Wikidata Q310401）",
+      "en": "Vector quantization algorithm that minimizes the sum of squared deviations between points and their nearest mean"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q310401",
+    "wikidataQid": "Q310401",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/K%20Means%20Example%20Step%201.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q310401",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "麦克奎因提出交替「分配—更新中心」的迭代聚类，目标是最小化簇内平方误差；简单高效，是数据挖掘与矢量量化的标准方法。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q223335",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1968,
+    "yearLabel": "1968",
+    "title": {
+      "zh": "结构化程序设计",
+      "en": "Structured programming"
+    },
+    "subtitle": {
+      "zh": "programming paradigm aimed at improving clarity, quality, and development time by using control structures（Wikidata Q223335）",
+      "en": "programming paradigm aimed at improving clarity, quality, and development time by using control structures"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q223335",
+    "wikidataQid": "Q223335",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Structured%20program%20patterns.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q223335",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "迪杰斯特拉主张仅用顺序、选择、循环三种结构组织程序并废除 goto，奠定现代控制流、程序正确性论证与代码审查文化。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q277680",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1968,
+    "yearLabel": "1968",
+    "title": {
+      "zh": "A* 搜索算法",
+      "en": "A* search algorithm"
+    },
+    "subtitle": {
+      "zh": "algorithm used for pathfinding and graph traversal（Wikidata Q277680）",
+      "en": "algorithm used for pathfinding and graph traversal"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q277680",
+    "wikidataQid": "Q277680",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pathfinding%20A%20Star.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q277680",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "哈特、尼尔森与拉斐尔以 f=g+h 的启发式估价引导搜索，在启发函数可采纳时保证最优，是路径规划与游戏 AI 的标准算法。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q82438",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1968,
+    "yearLabel": "1968",
+    "title": {
+      "zh": "《计算机程序设计艺术》",
+      "en": "The Art of Computer Programming"
+    },
+    "subtitle": {
+      "zh": "高德纳系列书籍（Wikidata Q82438）",
+      "en": "books about algorithms by Donald Knuth"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q82438",
+    "wikidataQid": "Q82438",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ArtOfComputerProgramming.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q82438",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "克努特的多卷本巨著，以 MIX 汇编与严格数学分析系统整理基本算法，并催生 TeX 排版系统；被誉为算法领域的「圣经」。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q646477",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1968,
+    "yearLabel": "1968",
+    "title": {
+      "zh": "排序网络",
+      "en": "Sorting network"
+    },
+    "subtitle": {
+      "zh": "abstract network that sorts a fixed number of values, made of wires carrying values and comparators connecting pairs of wires, swapping wrongly ordered pairs of values（Wikidata Q646477）",
+      "en": "abstract network that sorts a fixed number of values, made of wires carrying values and comparators connecting pairs of wires, swapping wrongly ordered pairs of values"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q646477",
+    "wikidataQid": "Q646477",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/SimpleSortingNetwork2.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q646477",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以固定的比较器网络排序，与输入数据无关故可硬件并行，双调排序是经典构造，用于 GPU 与专用电路。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q728507",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1969,
+    "yearLabel": "1969",
+    "title": {
+      "zh": "Strassen 矩阵乘法",
+      "en": "Strassen algorithm"
+    },
+    "subtitle": {
+      "zh": "first subcubic matrix multiplication algorithm（Wikidata Q728507）",
+      "en": "first subcubic matrix multiplication algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q728507",
+    "wikidataQid": "Q728507",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q728507",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以 7 次子矩阵乘法替代 8 次，把矩阵乘法降到 O(n^2.807)，开启「矩阵乘法指数」这一长达数十年的研究竞赛。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q885373",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1970,
+    "yearLabel": "1970",
+    "title": {
+      "zh": "布隆过滤器",
+      "en": "Bloom filter"
+    },
+    "subtitle": {
+      "zh": "基于散列函数生成的数据结构（Wikidata Q885373）",
+      "en": "hashing-based data structure for maintaining a set of items in limited memory, allowing false positives but no false negatives"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q885373",
+    "wikidataQid": "Q885373",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bloom%20filter.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q885373",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "布隆以位数组与多个哈希实现空间极省的存在性判定，允许假阳性但绝不漏判，广泛用于缓存穿透防护、数据库与区块链。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q755662",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1970,
+    "yearLabel": "1970",
+    "title": {
+      "zh": "关系模型",
+      "en": "Relational model"
+    },
+    "subtitle": {
+      "zh": "数据模型（Wikidata Q755662）",
+      "en": "database model"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q755662",
+    "wikidataQid": "Q755662",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q755662",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "科德以关系与集合运算定义数据模型，取代层次与网状模型，成为 SQL 数据库、查询优化与数据独立性的理论基础。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q583546",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1970,
+    "yearLabel": "1970",
+    "title": {
+      "zh": "Needleman–Wunsch 序列比对",
+      "en": "Needleman–Wunsch algorithm"
+    },
+    "subtitle": {
+      "zh": "algorithm（Wikidata Q583546）",
+      "en": "algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q583546",
+    "wikidataQid": "Q583546",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Needleman-Wunsch%20pairwise%20sequence%20alignment.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q583546",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以动态规划求两条序列的全局最优比对，是生物信息学的奠基算法；其打分矩阵与回溯思想延伸至 diff、语音对齐等领域。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q811478",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1970,
+    "yearLabel": "1970",
+    "title": {
+      "zh": "鲍姆-韦尔奇算法",
+      "en": "Baum–Welch algorithm"
+    },
+    "subtitle": {
+      "zh": "algorithm（Wikidata Q811478）",
+      "en": "algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q811478",
+    "wikidataQid": "Q811478",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q811478",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以期望最大化迭代估计隐马尔可夫模型参数，是 EM 思想最早的成功应用，支撑了统计语音识别与序列标注二十年。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q215206",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1971,
+    "yearLabel": "1971",
+    "title": {
+      "zh": "NP 完全性",
+      "en": "NP-completeness"
+    },
+    "subtitle": {
+      "zh": "複雜度類別（Wikidata Q215206）",
+      "en": "complexity class"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q215206",
+    "wikidataQid": "Q215206",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/P%20np%20np-complete%20np-hard.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q215206",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "库克证明 SAT 是 NP 完全问题，莱文独立得到同一结论；此后数千问题被归约归类，成为算法设计者判断「该求近似还是求精确」的地图。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q377276",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1971,
+    "yearLabel": "1971",
+    "title": {
+      "zh": "库克-莱文定理",
+      "en": "Cook–Levin theorem"
+    },
+    "subtitle": {
+      "zh": "theorem that Boolean satisfiability is NP-complete and therefore that NP-complete problems exist（Wikidata Q377276）",
+      "en": "theorem that Boolean satisfiability is NP-complete and therefore that NP-complete problems exist"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q377276",
+    "wikidataQid": "Q377276",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q377276",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以图灵机计算步数编码为布尔公式，证明 SAT ∈ NP 且 NP 中一切问题可多项式归约到 SAT，奠定了 NP 完全性理论的技术核心。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q677051",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1972,
+    "yearLabel": "1972",
+    "title": {
+      "zh": "B 树",
+      "en": "B-tree"
+    },
+    "subtitle": {
+      "zh": "a self-balancing, tree-based data structure, that allows read/write access in logarithmic time（Wikidata Q677051）",
+      "en": "a self-balancing, tree-based data structure, that allows read/write access in logarithmic time"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q677051",
+    "wikidataQid": "Q677051",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/B-tree.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q677051",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "拜尔与麦凯特为磁盘索引设计多路平衡搜索树，以高扇出把树高压到常数级、显著减少磁盘 I/O，成为数据库与文件系统的索引标准。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q506496",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1972,
+    "yearLabel": "1972",
+    "title": {
+      "zh": "红黑树",
+      "en": "Red–black tree"
+    },
+    "subtitle": {
+      "zh": "self-balancing binary search tree data structure（Wikidata Q506496）",
+      "en": "self-balancing binary search tree data structure"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q506496",
+    "wikidataQid": "Q506496",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Red-black%20tree%20example%20with%20NIL.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q506496",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "拜尔提出、吉巴斯与塞奇威克完善的近似平衡二叉搜索树，以颜色约束维持 O(log n) 操作，广泛用于标准库的有序容器。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q1972285",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1972,
+    "yearLabel": "1972",
+    "title": {
+      "zh": "塔扬强连通分量算法",
+      "en": "Tarjan's strongly connected components algorithm"
+    },
+    "subtitle": {
+      "zh": "graph theory algorithm（Wikidata Q1972285）",
+      "en": "graph theory algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1972285",
+    "wikidataQid": "Q1972285",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tarjan%27s%20Algorithm%20Animation.gif",
+    "officialPage": "https://www.wikidata.org/wiki/Q1972285",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以一次深度优先搜索配合 low-link 与栈求强连通分量，线性时间完成，是编译器数据流分析、2-SAT 与依赖环检测的基础。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q1192100",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1972,
+    "yearLabel": "1972",
+    "title": {
+      "zh": "集合覆盖问题",
+      "en": "Set cover problem"
+    },
+    "subtitle": {
+      "zh": "classical problem in combinatorics（Wikidata Q1192100）",
+      "en": "classical problem in combinatorics"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1192100",
+    "wikidataQid": "Q1192100",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1192100",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用最少集合覆盖全集，是 NP 难的经典组合问题；贪心给出 ln n 近似比，用于布点、测试选择与传感器部署。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q285861",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1972,
+    "yearLabel": "1972",
+    "title": {
+      "zh": "B+ 树",
+      "en": "B+ tree"
+    },
+    "subtitle": {
+      "zh": "B-tree in which each node contains only keys (not key–value pairs), and to which an additional level is added at the bottom with linked leaves（Wikidata Q285861）",
+      "en": "B-tree in which each node contains only keys (not key–value pairs), and to which an additional level is added at the bottom with linked leaves"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q285861",
+    "wikidataQid": "Q285861",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q285861",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "数据全部放在叶层、内部只存索引键并以链表串联叶子，使范围查询与顺序扫描高效，是 MySQL、PostgreSQL 索引的实现结构。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q1516988",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1973,
+    "yearLabel": "1973",
+    "title": {
+      "zh": "Hopcroft–Karp 算法",
+      "en": "Hopcroft–Karp algorithm"
+    },
+    "subtitle": {
+      "zh": "algorithm for maximum cardinality matching in bipartite graphs（Wikidata Q1516988）",
+      "en": "algorithm for maximum cardinality matching in bipartite graphs"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1516988",
+    "wikidataQid": "Q1516988",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1516988",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以分层增广路批量推进，把二分图最大匹配降到 O(E√V)，是匹配理论中「批量增广」思想的经典范例。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q1426863",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1973,
+    "yearLabel": "1973",
+    "title": {
+      "zh": "后缀树",
+      "en": "Suffix tree"
+    },
+    "subtitle": {
+      "zh": "computer science term: compressed trie containing all the suffixes of the given text（Wikidata Q1426863）",
+      "en": "computer science term: compressed trie containing all the suffixes of the given text"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1426863",
+    "wikidataQid": "Q1426863",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1426863",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以压缩后缀 trie 支持 O(m) 模式匹配与重复子串查询，是全文索引、基因序列比对与压缩算法的经典结构。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q3631803",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1973,
+    "yearLabel": "1973",
+    "title": {
+      "zh": "中位数的中位数",
+      "en": "Median of medians"
+    },
+    "subtitle": {
+      "zh": "selection algorithm（Wikidata Q3631803）",
+      "en": "selection algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q3631803",
+    "wikidataQid": "Q3631803",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q3631803",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以五分组取中位递归选枢轴，保证最坏 O(n) 的选择算法，证明「线性时间选择」在理论上可行。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q141001",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1974,
+    "yearLabel": "1974",
+    "title": {
+      "zh": "最长公共子序列",
+      "en": "Longest common subsequence"
+    },
+    "subtitle": {
+      "zh": "the problem of finding a sequence that is a subsequence of each of a given set of sequences and is as long as possible（Wikidata Q141001）",
+      "en": "the problem of finding a sequence that is a subsequence of each of a given set of sequences and is as long as possible"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q141001",
+    "wikidataQid": "Q141001",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q141001",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以二维动态规划求两序列的最长公共子序列，是 diff、版本合并与生物序列相似度的基础。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q934791",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1974,
+    "yearLabel": "1974",
+    "title": {
+      "zh": "四叉树",
+      "en": "Quadtree"
+    },
+    "subtitle": {
+      "zh": "tree data structure in which each internal node has exactly four children（Wikidata Q934791）",
+      "en": "tree data structure in which each internal node has exactly four children"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q934791",
+    "wikidataQid": "Q934791",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Point%20quadtree.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q934791",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把平面递归四分以组织空间数据，支持区域查询与碰撞检测，广泛用于 GIS、图像压缩与游戏引擎。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q837274",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1975,
+    "yearLabel": "1975",
+    "title": {
+      "zh": "van Emde Boas 树",
+      "en": "Van Emde Boas tree"
+    },
+    "subtitle": {
+      "zh": "tree data structure which implements an associative array with m-bit integer keys（Wikidata Q837274）",
+      "en": "tree data structure which implements an associative array with m-bit integer keys"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q837274",
+    "wikidataQid": "Q837274",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/VebDiagram.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q837274",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以位串分层递归实现 O(log log U) 的整数集合操作，是「突破 O(log n)」的经典构造，影响后续 y-fast trie 等结构。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q583461",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1976,
+    "yearLabel": "1976",
+    "title": {
+      "zh": "随机化算法",
+      "en": "Randomized algorithm"
+    },
+    "subtitle": {
+      "zh": "algorithm designed to use randomness from auxiliary inputs as part of its logic（Wikidata Q583461）",
+      "en": "algorithm designed to use randomness from auxiliary inputs as part of its logic"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q583461",
+    "wikidataQid": "Q583461",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q583461",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以随机数指导选择（如 Miller–Rabin 素性检验、随机快排），换取更简单或更快的算法，并催生「概率正确」这一新的正确性标准。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q45285",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1977,
+    "yearLabel": "1977",
+    "title": {
+      "zh": "KMP 字符串匹配",
+      "en": "Knuth–Morris–Pratt algorithm"
+    },
+    "subtitle": {
+      "zh": "string searching algorithm（Wikidata Q45285）",
+      "en": "string searching algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q45285",
+    "wikidataQid": "Q45285",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q45285",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以失配函数复用已匹配前缀信息，把匹配降到 O(n+m)，是首个线性时间字符串匹配算法，也是「用预处理换时间」的范式。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q895984",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1977,
+    "yearLabel": "1977",
+    "title": {
+      "zh": "Boyer–Moore 字符串匹配",
+      "en": "Boyer–Moore string-search algorithm"
+    },
+    "subtitle": {
+      "zh": "string searching algorithm（Wikidata Q895984）",
+      "en": "string searching algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q895984",
+    "wikidataQid": "Q895984",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q895984",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "从模式尾部比较并利用坏字符与好后缀规则大步跳跃，实际速度常优于 KMP，是 grep 等工具匹配内核的重要组成。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q22670963",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1977,
+    "yearLabel": "1977",
+    "title": {
+      "zh": "LZ77 与 LZ78 字典压缩",
+      "en": "LZ77 and LZ78"
+    },
+    "subtitle": {
+      "zh": "lossless data compression algorithms（Wikidata Q22670963）",
+      "en": "lossless data compression algorithms"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q22670963",
+    "wikidataQid": "Q22670963",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q22670963",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "齐夫与伦佩尔以「指向已出现串」的字典压缩替代统计编码，成为 gzip、zip、PNG 等格式的算法内核。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q1801707",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1978,
+    "yearLabel": "1978",
+    "title": {
+      "zh": "Lamport 逻辑时钟",
+      "en": "Lamport timestamp"
+    },
+    "subtitle": {
+      "zh": "algorithm used to determine the order of events in a distributed computer system（Wikidata Q1801707）",
+      "en": "algorithm used to determine the order of events in a distributed computer system"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1801707",
+    "wikidataQid": "Q1801707",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1801707",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "兰波特以单调计数器刻画分布式事件的先后关系，提出「happens-before」，为分布式系统建立因果序。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q2651",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1979,
+    "yearLabel": "1979",
+    "title": {
+      "zh": "算术编码",
+      "en": "Arithmetic coding"
+    },
+    "subtitle": {
+      "zh": "一种无损数据压缩方法（Wikidata Q2651）",
+      "en": "form of entropy encoding used in lossless data compression"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2651",
+    "wikidataQid": "Q2651",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2651",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把整条消息映射为 [0,1) 区间内的一个数，突破整数比特限制、逼近熵极限，用于 JPEG2000、H.264 与 PAQ。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q1143237",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1980,
+    "yearLabel": "1980",
+    "title": {
+      "zh": "八叉树",
+      "en": "Octree"
+    },
+    "subtitle": {
+      "zh": "tree data structure in which each internal node has exactly eight children;most often used to partition a three-dimensional space by recursively subdividing it into eight octants; the three-dimensional analog of quadtrees（Wikidata Q1143237）",
+      "en": "tree data structure in which each internal node has exactly eight children;most often used to partition a three-dimensional space by recursively subdividing it into eight octants; the three-dimensional analog of quadtrees"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1143237",
+    "wikidataQid": "Q1143237",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Octree2.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q1143237",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把三维空间递归八分，用于体素存储、光线追踪加速与点云处理，是四叉树在三维空间中的推广。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q1683352",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1981,
+    "yearLabel": "1981",
+    "title": {
+      "zh": "Smith–Waterman 局部比对",
+      "en": "Smith–Waterman algorithm"
+    },
+    "subtitle": {
+      "zh": "algorithm performs local sequence alignment（Wikidata Q1683352）",
+      "en": "algorithm performs local sequence alignment"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1683352",
+    "wikidataQid": "Q1683352",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Smith-Waterman.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q1683352",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以动态规划求两序列的最优局部比对，允许跳过无关片段，是基因同源搜索与序列基序发现的经典算法。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q1353446",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1982,
+    "yearLabel": "1982",
+    "title": {
+      "zh": "拜占庭容错",
+      "en": "Byzantine fault"
+    },
+    "subtitle": {
+      "zh": "Fault in a computer system that presents different symptoms to different observers（Wikidata Q1353446）",
+      "en": "Fault in a computer system that presents different symptoms to different observers"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1353446",
+    "wikidataQid": "Q1353446",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1353446",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "兰波特等以「拜占庭将军」刻画含恶意节点的分布式一致问题，证明 3f+1 节点的容错下界，是区块链共识的理论源头。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q288435",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1983,
+    "yearLabel": "1983",
+    "title": {
+      "zh": "ACID 事务四性质",
+      "en": "ACID"
+    },
+    "subtitle": {
+      "zh": "数据库交易特性（Wikidata Q288435）",
+      "en": "set of properties of database transactions intended to guarantee validity even in the event of errors, power failures, etc."
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q288435",
+    "wikidataQid": "Q288435",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q288435",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "哈德与里德提出原子性、一致性、隔离性、持久性四条事务性质，成为关系数据库正确性的基本契约。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q1198051",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1984,
+    "yearLabel": "1984",
+    "title": {
+      "zh": "R 树",
+      "en": "R-tree"
+    },
+    "subtitle": {
+      "zh": "tree-based data structure, used to index spatial information（Wikidata Q1198051）",
+      "en": "tree-based data structure, used to index spatial information"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1198051",
+    "wikidataQid": "Q1198051",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1198051",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "古特曼以最小外接矩形组织空间对象，支持范围查询与最近邻搜索，是 PostGIS 与空间数据库的索引标准。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q2681",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1984,
+    "yearLabel": "1984",
+    "title": {
+      "zh": "LZW 压缩",
+      "en": "Lempel–Ziv–Welch"
+    },
+    "subtitle": {
+      "zh": "无损数据压缩算法（Wikidata Q2681）",
+      "en": "universal lossless data compression algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2681",
+    "wikidataQid": "Q2681",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2681",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "韦尔奇把 LZ78 字典编码工程化，无需传输字典即可自适应构建，成为 GIF、TIFF 与 Unix compress 的算法。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q331716",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1985,
+    "yearLabel": "1985",
+    "title": {
+      "zh": "摊还分析",
+      "en": "Amortized analysis"
+    },
+    "subtitle": {
+      "zh": "method for algorithm analysis in computer science（Wikidata Q331716）",
+      "en": "method for algorithm analysis in computer science"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q331716",
+    "wikidataQid": "Q331716",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q331716",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "斯利托与塔扬提出以操作序列的平均代价评估数据结构，使「偶尔昂贵、整体廉价」的动态数组与并查集得以严格分析。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q2247012",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1985,
+    "yearLabel": "1985",
+    "title": {
+      "zh": "Chandy–Lamport 快照",
+      "en": "Chandy–Lamport algorithm"
+    },
+    "subtitle": {
+      "zh": "Algorithm to record the global state of a distributed system（Wikidata Q2247012）",
+      "en": "Algorithm to record the global state of a distributed system"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2247012",
+    "wikidataQid": "Q2247012",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2247012",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以标记消息在无全局时钟的系统中捕获一致的全局快照，是分布式检查点、垃圾回收与死锁检测的基础。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q80729",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1985,
+    "yearLabel": "1985",
+    "title": {
+      "zh": "伸展树（Splay Tree）",
+      "en": "splay tree"
+    },
+    "subtitle": {
+      "zh": "self-adjusting binary search tree with the additional property that recently accessed elements are quick to access again（Wikidata Q80729）",
+      "en": "self-adjusting binary search tree with the additional property that recently accessed elements are quick to access again"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q80729",
+    "wikidataQid": "Q80729",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q80729",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "斯利托与塔扬以「访问即旋转到根」的自调整策略实现均摊 O(log n)，无需额外平衡信息，是摊还分析与缓存友好结构的经典范例。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q1424540",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1986,
+    "yearLabel": "1986",
+    "title": {
+      "zh": "禁忌搜索",
+      "en": "Tabu search"
+    },
+    "subtitle": {
+      "zh": "一种现代启发式算法（Wikidata Q1424540）",
+      "en": "search method used for mathematical optimization"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1424540",
+    "wikidataQid": "Q1424540",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1424540",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "格洛弗以禁忌表记录近期访问解、避免循环，配合藐视准则跳出局部最优，是组合优化与调度问题的实用启发式方法。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q1410737",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1987,
+    "yearLabel": "1987",
+    "title": {
+      "zh": "斐波那契堆",
+      "en": "Fibonacci heap"
+    },
+    "subtitle": {
+      "zh": "堆数据结构由树林组成（Wikidata Q1410737）",
+      "en": "heap data structure made of a forest of trees"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1410737",
+    "wikidataQid": "Q1410737",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1410737",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "弗雷德曼与塔扬以松弛的堆序结构实现均摊 O(1) 插入与减键，从理论上改进了 Dijkstra 与 Prim 的复杂度。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q1384131",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1987,
+    "yearLabel": "1987",
+    "title": {
+      "zh": "Rabin–Karp 算法",
+      "en": "Rabin–Karp algorithm"
+    },
+    "subtitle": {
+      "zh": "字符串匹配（Wikidata Q1384131）",
+      "en": "string searching algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1384131",
+    "wikidataQid": "Q1384131",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1384131",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以滚动哈希做多模式匹配，平均 O(n+m)，其哈希思想延伸至内容指纹、抄袭检测与文件同步（rsync）。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q1413349",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1988,
+    "yearLabel": "1988",
+    "title": {
+      "zh": "向量时钟",
+      "en": "Vector clock"
+    },
+    "subtitle": {
+      "zh": "algorithm for partial ordering of events and detecting causality in distributed systems（Wikidata Q1413349）",
+      "en": "algorithm for partial ordering of events and detecting causality in distributed systems"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1413349",
+    "wikidataQid": "Q1413349",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1413349",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以各节点计数器向量刻画事件的因果关系，可判定并发与因果，是版本向量、Dynamo 与 CRDT 冲突检测的核心。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q2005893",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1989,
+    "yearLabel": "1989",
+    "title": {
+      "zh": "跳表",
+      "en": "Skip list"
+    },
+    "subtitle": {
+      "zh": "data structure that allows fast search within an ordered sequence of elements（Wikidata Q2005893）",
+      "en": "data structure that allows fast search within an ordered sequence of elements"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2005893",
+    "wikidataQid": "Q2005893",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2005893",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "普格以多层链表实现期望 O(log n) 的有序查找，比平衡树更易实现且天然支持并发，被 Redis 有序集合等系统采用。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q281472",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1990,
+    "yearLabel": "1990",
+    "title": {
+      "zh": "后缀数组",
+      "en": "Suffix array"
+    },
+    "subtitle": {
+      "zh": "computer science term: sorted array of all suffixes of a string（Wikidata Q281472）",
+      "en": "computer science term: sorted array of all suffixes of a string"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q281472",
+    "wikidataQid": "Q281472",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q281472",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "曼伯与迈尔斯以排序后的后缀起始位置替代后缀树，空间更省且可线性构造，是全文检索与基因组比对的主力索引。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q1141518",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1990,
+    "yearLabel": "1990",
+    "title": {
+      "zh": "《算法导论》（CLRS）",
+      "en": "Introduction to Algorithms"
+    },
+    "subtitle": {
+      "zh": "演算法教科書（Wikidata Q1141518）",
+      "en": "book on computer programming"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1141518",
+    "wikidataQid": "Q1141518",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1141518",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "科曼、莱瑟森、里维斯特与斯坦因合著的教科书，以统一记号与严格证明覆盖算法设计与分析，是全球算法课程的标准教材。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q460851",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1992,
+    "yearLabel": "1992",
+    "title": {
+      "zh": "蚁群优化算法",
+      "en": "Ant colony optimization algorithms"
+    },
+    "subtitle": {
+      "zh": "probabilistic techniques for solving computational problems that can be reduced to finding good paths through graphs（Wikidata Q460851）",
+      "en": "probabilistic techniques for solving computational problems that can be reduced to finding good paths through graphs"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q460851",
+    "wikidataQid": "Q460851",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Artificial%20ants.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q460851",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "多里戈以信息素正反馈模拟蚁群觅食，求解旅行商与路径规划问题，开创「群体智能」这一启发式优化分支。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q2806",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1994,
+    "yearLabel": "1994",
+    "title": {
+      "zh": "Burrows–Wheeler 变换",
+      "en": "Burrows–Wheeler transform"
+    },
+    "subtitle": {
+      "zh": "algorithm used in data compression techniques（Wikidata Q2806）",
+      "en": "algorithm used in data compression techniques"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2806",
+    "wikidataQid": "Q2806",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2806",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以可逆的块排序把相同上下文聚拢，配合游程与熵编码成为 bzip2 的核心，也是短读段比对工具 BWA 的关键步骤。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q2072794",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1995,
+    "yearLabel": "1995",
+    "title": {
+      "zh": "粒子群优化",
+      "en": "Particle swarm optimization"
+    },
+    "subtitle": {
+      "zh": "optimization method using a set of candidate solutions moving around in the search-space（Wikidata Q2072794）",
+      "en": "optimization method using a set of candidate solutions moving around in the search-space"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2072794",
+    "wikidataQid": "Q2072794",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2072794",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "肯尼迪与埃伯哈特以个体最优与群体最优引导粒子飞行，无需梯度即可搜索连续空间，广泛用于参数调优与工程反问题。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q621751",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1995,
+    "yearLabel": "1995",
+    "title": {
+      "zh": "近似算法",
+      "en": "Approximation algorithm"
+    },
+    "subtitle": {
+      "zh": "用來計算某個常數的近似值的演算法（Wikidata Q621751）",
+      "en": "class of algorithms that find approximate solutions to optimization problems"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q621751",
+    "wikidataQid": "Q621751",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q621751",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "对 NP 难问题给出有可证近似比的解（如顶点覆盖、集合覆盖的贪心近似），使「算不快但算得准」成为可承诺的工程选择。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q6666764",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1996,
+    "yearLabel": "1996",
+    "title": {
+      "zh": "LSM 树",
+      "en": "Log-structured merge-tree"
+    },
+    "subtitle": {
+      "zh": "data structure（Wikidata Q6666764）",
+      "en": "data structure"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q6666764",
+    "wikidataQid": "Q6666764",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q6666764",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "奥尼尔等提出以内存有序表与多层合并取代原地更新，把随机写转为顺序写，成为 LevelDB、RocksDB 与 HBase 的存储引擎核心。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q2662197",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1997,
+    "yearLabel": "1997",
+    "title": {
+      "zh": "差分进化算法",
+      "en": "Differential evolution"
+    },
+    "subtitle": {
+      "zh": "method of mathematical optimization（Wikidata Q2662197）",
+      "en": "method of mathematical optimization"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2662197",
+    "wikidataQid": "Q2662197",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2662197",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "斯托恩与普赖斯以种群差分向量做变异与交叉，参数少、鲁棒性强，是连续优化竞赛与工程标定的常用演化算法。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q1757218",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1997,
+    "yearLabel": "1997",
+    "title": {
+      "zh": "一致性哈希",
+      "en": "Consistent hashing"
+    },
+    "subtitle": {
+      "zh": "hashing technique（Wikidata Q1757218）",
+      "en": "hashing technique"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1757218",
+    "wikidataQid": "Q1757218",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1757218",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "卡格尔等把节点与键映射到同一环上，节点增删仅影响邻近区间，最小化数据迁移，是分布式缓存与分片路由的基础。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q184316",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1998,
+    "yearLabel": "1998",
+    "title": {
+      "zh": "PageRank",
+      "en": "PageRank"
+    },
+    "subtitle": {
+      "zh": "网页排序算法（Wikidata Q184316）",
+      "en": "Algorithm used by Google Search to rank web pages"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q184316",
+    "wikidataQid": "Q184316",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/PageRanks-Example.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q184316",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "佩奇与布林以随机游走的稳态分布为网页排序，把链接结构转化为特征向量问题，直接催生 Google 与图排序算法族。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q987969",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1998,
+    "yearLabel": "1998",
+    "title": {
+      "zh": "Paxos 共识协议",
+      "en": "Paxos (computer science)"
+    },
+    "subtitle": {
+      "zh": "family of protocols for solving consensus in a network of unreliable processors（Wikidata Q987969）",
+      "en": "family of protocols for solving consensus in a network of unreliable processors"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q987969",
+    "wikidataQid": "Q987969",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q987969",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "兰波特提出在不可靠网络中达成一致的协议，经 Google Chubby 等工程验证后，成为分布式数据库与共识系统的理论基石。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q5015938",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 1999,
+    "yearLabel": "1999",
+    "title": {
+      "zh": "缓存无关算法",
+      "en": "Cache-oblivious algorithm"
+    },
+    "subtitle": {
+      "zh": "i/O-efficient algorithm regardless of cache size（Wikidata Q5015938）",
+      "en": "i/O-efficient algorithm regardless of cache size"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q5015938",
+    "wikidataQid": "Q5015938",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q5015938",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "Frigo 等设计无需知道缓存大小即可达到最优 I/O 界的算法（如缓存无关矩阵转置与 FFT），把存储层次纳入算法分析。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q961691",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 2002,
+    "yearLabel": "2002",
+    "title": {
+      "zh": "Kademlia 分布式哈希表",
+      "en": "Kademlia"
+    },
+    "subtitle": {
+      "zh": "distributed hash table for decentralized peer-to-peer computer networks（Wikidata Q961691）",
+      "en": "distributed hash table for decentralized peer-to-peer computer networks"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q961691",
+    "wikidataQid": "Q961691",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q961691",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以异或距离度量与路由表实现 O(log n) 跳数的节点定位，是 BitTorrent DHT、IPFS 与以太坊发现协议的共同基础。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q5176629",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 2003,
+    "yearLabel": "2003",
+    "title": {
+      "zh": "Count–Min 概要",
+      "en": "Count–Min sketch"
+    },
+    "subtitle": {
+      "zh": "probabilistic data structure in computer science（Wikidata Q5176629）",
+      "en": "probabilistic data structure in computer science"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q5176629",
+    "wikidataQid": "Q5176629",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q5176629",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以多行计数器与哈希估计数据流频次，空间远小于精确统计，用于热点检测、流量分析与数据库查询优化。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q567759",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 2004,
+    "yearLabel": "2004",
+    "title": {
+      "zh": "MapReduce",
+      "en": "MapReduce"
+    },
+    "subtitle": {
+      "zh": "软件架构（Wikidata Q567759）",
+      "en": "programming model for efficient queries over huge datasets, introduced by Google"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q567759",
+    "wikidataQid": "Q567759",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q567759",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "迪恩与格马瓦特把大规模计算抽象为 map 与 reduce 两阶段，由运行时负责分片、容错与调度，开启大数据处理的工业化时代。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q2665459",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 2006,
+    "yearLabel": "2006",
+    "title": {
+      "zh": "压缩感知",
+      "en": "Compressed sensing"
+    },
+    "subtitle": {
+      "zh": "signal processing technique for efficiently acquiring and reconstructing a signal, by finding solutions to underdetermined linear systems（Wikidata Q2665459）",
+      "en": "signal processing technique for efficiently acquiring and reconstructing a signal, by finding solutions to underdetermined linear systems"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2665459",
+    "wikidataQid": "Q2665459",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2665459",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "陶哲轩、坎德斯与罗姆伯格证明稀疏信号可由远少于奈奎斯特要求的线性测量精确重建，改写采样定理并革新医学成像。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q5275358",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 2006,
+    "yearLabel": "2006",
+    "title": {
+      "zh": "差分隐私",
+      "en": "Differential privacy"
+    },
+    "subtitle": {
+      "zh": "statistical privacy protection mechanism（Wikidata Q5275358）",
+      "en": "statistical privacy protection mechanism"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q5275358",
+    "wikidataQid": "Q5275358",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q5275358",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "迪沃克以「单条记录是否参与不显著改变输出分布」定义隐私，使统计发布可量化隐私损失，成为苹果、谷歌与人口普查的合规框架。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q17092118",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 2007,
+    "yearLabel": "2007",
+    "title": {
+      "zh": "HyperLogLog",
+      "en": "HyperLogLog"
+    },
+    "subtitle": {
+      "zh": "approximate distinct counting algorithm（Wikidata Q17092118）",
+      "en": "approximate distinct counting algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q17092118",
+    "wikidataQid": "Q17092118",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q17092118",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以哈希前导零长度估计基数，仅用 KB 级内存即可统计亿级不同元素，误差约 2%，是 Redis、Presto 的基数统计标准算法。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q20031945",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 2011,
+    "yearLabel": "2011",
+    "title": {
+      "zh": "无冲突复制数据类型（CRDT）",
+      "en": "Conflict-free replicated data type"
+    },
+    "subtitle": {
+      "zh": "data structure replicated across a network such that any replica is updatable independently, concurrently and without coordination, and any inconcistencies are algorithmically resolved with replicas’ states guaranteed to eventually converge（Wikidata Q20031945）",
+      "en": "data structure replicated across a network such that any replica is updatable independently, concurrently and without coordination, and any inconcistencies are algorithmically resolved with replicas’ states guaranteed to eventually converge"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q20031945",
+    "wikidataQid": "Q20031945",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q20031945",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "香农等定义可在副本间无协调合并的数据类型，保证最终一致，是协同编辑（如 Yjs）与本地优先软件的基础。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  },
+  {
+    "id": "wd-q17100313",
+    "branch": "algorithms",
+    "zone": "classic-cs-algorithms",
+    "provenanceType": "authoritative",
+    "year": 2014,
+    "yearLabel": "2014",
+    "title": {
+      "zh": "Raft 共识算法",
+      "en": "Raft (algorithm)"
+    },
+    "subtitle": {
+      "zh": "一種分布式一致性算法（Wikidata Q17100313）",
+      "en": "consensus algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q17100313",
+    "wikidataQid": "Q17100313",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q17100313",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "翁吉等以强领导者、日志复制与任期把一致性问题拆解为可理解的三块，凭借可读性迅速取代 Paxos 成为工程实现首选。",
+    "tags": [
+      "Wikidata",
+      "Computer Science",
+      "经典算法"
+    ]
+  }
+]

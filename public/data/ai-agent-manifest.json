@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-06T11:31:20.372Z",
+  "generatedAt": "2026-12-06T13:05:30.574Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
-  "totalIndexedExhibits": 22104,
+  "totalIndexedExhibits": 22205,
   "totalZones": 37,
   "openClaims": [
     {
@@ -19,22 +19,6 @@
         "按 AI 博弈与大模型四段独立时间轴（1957–1999 / 2000–2016 / 2017–2022 / 2023–至今）准确划分",
         "覆盖 games-physics-simulation 与 transformer-reasoning-llms 两个展区",
         "补充 Chain-of-Thought (2022)、Word2Vec (2013)、ResNet (2015) 等前置谱系条目",
-        "通过 npm run validate:archives && npm run build"
-      ]
-    },
-    {
-      "id": "algo-classic-cs",
-      "branch": "algorithms",
-      "zone": "classic-cs-algorithms",
-      "source": "Wikidata SPARQL + DBLP / ACM Open Metadata",
-      "scope": "经典算法与数据结构领域（1936–至今）：Dijkstra 最短路、快排、KMP、B-Tree、PageRank 与 Paxos/Raft 分布式共识",
-      "targetItems": 100,
-      "rewardXpEstimate": 280,
-      "expiresAt": "2026-12-20",
-      "acceptanceCriteria": [
-        "按经典算法三段独立时间轴（1936–1969 / 1970–1999 / 2000–至今）标定准确发表年份",
-        "补充核心镇馆精编（如 Dijkstra 1959、Quicksort 1961、Raft 2014）含 essay.md",
-        "仅收录公开学术文献/Wikidata 元数据，无商业版权图库",
         "通过 npm run validate:archives && npm run build"
       ]
     },

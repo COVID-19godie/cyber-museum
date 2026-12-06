@@ -1,0 +1,747 @@
+{
+  "wave": "wave8",
+  "branch": "algorithms",
+  "tagLabel": "Computer Science",
+  "zoneTags": {
+    "classic-cs-algorithms": "经典算法"
+  },
+  "note": "经典算法与数据结构策展种子：人工标定发表年份与中文展签，实体 QID 由 seed-wave.mjs 按英文标签强制校验；三段年代照应认领任务（1936–1969 / 1970–1999 / 2000–）。",
+  "items": [
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "图灵机",
+      "en": "Turing machine",
+      "year": 1936,
+      "summary": "图灵在《论可计算数》中以纸带、读写头与状态表定义抽象机器，为「可计算」给出精确数学模型，成为通用计算机与计算复杂性理论的原型。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "丘奇-图灵论题",
+      "en": "Church–Turing thesis",
+      "year": 1936,
+      "summary": "丘奇与图灵论证「可有效计算」等价于 λ 演算与图灵机可计算，为计算划定边界；此后所有通用编程语言都被视为等价的计算模型。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "λ 演算",
+      "en": "Lambda calculus",
+      "year": 1936,
+      "summary": "丘奇只用变量、函数抽象与函数应用三条规则构造的形式系统，可表达一切可计算函数，是函数式编程与类型论的思想源头。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "停机问题",
+      "en": "Halting problem",
+      "year": 1936,
+      "summary": "图灵证明不存在能判定任意程序是否停机的通用算法，给出第一个不可判定问题，揭示程序验证的根本极限，并引出对角线与自指论证范式。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "有限状态机",
+      "en": "Finite-state machine",
+      "year": 1943,
+      "summary": "麦卡洛克与皮茨以阈值神经元抽象出有限状态自动机，后成为正则语言识别、协议状态机与词法分析的理论模型。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "归并排序",
+      "en": "Merge sort",
+      "year": 1945,
+      "summary": "冯·诺依曼提出分治归并的排序法：递归排序两半再线性合并，最坏仍为 O(n log n) 且稳定，是外部排序与并行排序的经典范式。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "二分查找",
+      "en": "Binary search",
+      "year": 1946,
+      "summary": "在有序序列上反复折半定位，仅需 O(log n) 次比较；其边界与不变式的正确性至今仍是算法教学中的经典案例。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "正则表达式",
+      "en": "Regular expression",
+      "year": 1951,
+      "summary": "克林以代数记法刻画正则语言，证明正则式与有限自动机等价，成为文本处理、词法分析与形式验证的通用语言。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "最近邻分类（k-NN）",
+      "en": "k-nearest neighbors algorithm",
+      "year": 1951,
+      "summary": "以距离最近的 k 个样本投票决定类别，无需训练即可分类，是最早的非参数学习方法，至今仍是模式识别与推荐系统的基线。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "哈希表",
+      "en": "Hash table",
+      "year": 1953,
+      "summary": "以哈希函数把键映射到桶，实现均摊 O(1) 的查找与插入；开放寻址与链地址两种冲突策略沿用至今，是字典结构的默认实现。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "基数排序",
+      "en": "Radix sort",
+      "year": 1954,
+      "summary": "按数位分桶、逐位稳定排序，作为非比较排序可绕开 O(n log n) 下界，是整数键与定长串的高效排序手段。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "并查集",
+      "en": "Disjoint-set data structure",
+      "year": 1955,
+      "summary": "以父指针、按秩合并与路径压缩维护等价类，均摊代价近似常数，是 Kruskal 最小生成树与连通性判定的核心结构。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "匈牙利算法",
+      "en": "Hungarian algorithm",
+      "year": 1955,
+      "summary": "库恩以增广路求二分图最大匹配，后推广为带权指派问题的最优解算法，是任务分配、资源调度与组合优化的经典方法。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "最大流算法（Ford–Fulkerson）",
+      "en": "Ford–Fulkerson algorithm",
+      "year": 1956,
+      "summary": "以残余网络与增广路求网络最大流，并证明最大流等于最小割，奠定网络流理论，是运筹学与网络设计的基石。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "克鲁斯卡尔最小生成树算法",
+      "en": "Kruskal's algorithm",
+      "year": 1956,
+      "summary": "按边权升序加边并用并查集避免成环，构造最小生成树；与 Prim 算法并列为图论两大贪心范式。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "普里姆最小生成树算法",
+      "en": "Prim's algorithm",
+      "year": 1957,
+      "summary": "从单点出发，每次并入距离最近的顶点，逐步生长最小生成树，适合稠密图；是网络布线、聚类与近似算法的常用构件。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "乔姆斯基形式语言层级",
+      "en": "Chomsky hierarchy",
+      "year": 1956,
+      "summary": "把形式语言分为 0–3 型，分别对应图灵机、线性有界自动机、下推自动机与有限自动机，确立编译原理与语言理论的坐标系。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "感知机",
+      "en": "Perceptron",
+      "year": 1958,
+      "summary": "罗森布拉特以可学习的线性阈值单元实现模式分类，并给出收敛定理；其局限性（异或不可分）直接引发神经网络第一次寒冬。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "整数规划与割平面法",
+      "en": "Integer programming",
+      "year": 1958,
+      "summary": "戈莫里提出割平面法，把含整数约束的线性规划化为可解问题，成为排班、选址与物流建模的主力工具。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "巴科斯范式（BNF）",
+      "en": "Backus–Naur form",
+      "year": 1959,
+      "summary": "以递归产生式描述语法，使语言规范可被机械解析，直接催生语法分析器生成器与编译器前端工程。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "ALGOL 60",
+      "en": "ALGOL 60",
+      "year": 1960,
+      "summary": "首个以 BNF 形式化定义语法的编程语言，引入块结构、递归与按名调用，深刻影响 Pascal、C 与后世语言设计。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "分治算法",
+      "en": "Divide-and-conquer algorithm",
+      "year": 1960,
+      "summary": "把问题递归拆为同类子问题再合并结果，归并排序、快速幂与大整数乘法皆属此范式，其复杂度由主定理统一刻画。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "分支限界法",
+      "en": "Branch and bound",
+      "year": 1960,
+      "summary": "以界限函数剪除不可能更优的分支，系统枚举解空间，是整数规划与旅行商问题求解器的通用框架。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "卡拉楚巴乘法",
+      "en": "Karatsuba algorithm",
+      "year": 1962,
+      "summary": "以三次半长乘法替代四次，把大整数乘法从 O(n²) 降到 O(n^1.585)，首次打破「乘法必须平方复杂度」的直觉。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "AVL 树",
+      "en": "AVL tree",
+      "year": 1962,
+      "summary": "阿德尔森-韦尔斯基与兰迪斯提出首个自平衡二叉搜索树，用旋转维持高度差不超过 1，保证 O(log n) 查找与更新。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "稳定匹配（Gale–Shapley）",
+      "en": "Gale–Shapley algorithm",
+      "year": 1962,
+      "summary": "以延迟接受求稳定匹配，保证不存在互相更偏好的配对；用于住院医师分配与肾脏交换，2012 年获诺贝尔经济学奖。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "弗洛伊德-沃舍尔算法",
+      "en": "Floyd–Warshall algorithm",
+      "year": 1962,
+      "summary": "以三重循环做动态规划，一次求出全源最短路径，代码仅四行却蕴含最优子结构思想，是图算法的教学经典。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "拓扑排序",
+      "en": "Topological sorting",
+      "year": 1962,
+      "summary": "为有向无环图给出线性序，使所有边由前指向后；用于依赖解析、构建系统与课程安排，并可用于环检测。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "倒排索引",
+      "en": "Inverted index",
+      "year": 1963,
+      "summary": "以「词项 → 文档列表」反向组织文本，把检索从全文扫描变为列表求交，是搜索引擎与全文数据库的核心数据结构。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "堆排序与二叉堆",
+      "en": "Heapsort",
+      "year": 1964,
+      "summary": "威廉姆斯以二叉堆实现原地 O(n log n) 排序，并首次提出堆结构，成为优先队列、调度器与图算法的共同基础。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "信号量与 P/V 原语",
+      "en": "Semaphore (programming)",
+      "year": 1965,
+      "summary": "迪杰斯特拉以 P/V 原语抽象进程同步与互斥，首次把并发控制写成可证明的算法，是操作系统与并发编程的起点。",
+      "qid": "Q221682"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "LR 语法分析",
+      "en": "LR parser",
+      "year": 1965,
+      "summary": "克努特提出自底向上、可处理最广确定文法类的 LR 分析法，成为 yacc、bison 与工业级编译器前端的核心。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "编辑距离（Levenshtein）",
+      "en": "Levenshtein distance",
+      "year": 1965,
+      "summary": "以插入、删除、替换三种操作的最少次数度量字符串差异，用动态规划在 O(nm) 求解，是拼写纠错、模糊检索与 diff 的基础。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "计算复杂性理论",
+      "en": "Computational complexity theory",
+      "year": 1965,
+      "summary": "以时间与空间资源度量问题难度，建立 P、NP、PSPACE 等复杂度类与多项式归约，使「难易」成为可证明的数学对象。",
+      "qid": "Q205084",
+      "accept": true
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "银行家算法",
+      "en": "Banker's algorithm",
+      "year": 1965,
+      "summary": "迪杰斯特拉在分配资源前先模拟「安全状态」，保证系统不会进入死锁，是操作系统死锁避免策略的经典解。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "维特比算法",
+      "en": "Viterbi algorithm",
+      "year": 1967,
+      "summary": "以动态规划在隐马尔可夫模型中求最可能状态序列，复杂度随长度线性增长，是语音识别、通信解调与生物序列分析的通用解码器。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "k-means 聚类",
+      "en": "k-means clustering",
+      "year": 1967,
+      "summary": "麦克奎因提出交替「分配—更新中心」的迭代聚类，目标是最小化簇内平方误差；简单高效，是数据挖掘与矢量量化的标准方法。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "结构化程序设计",
+      "en": "Structured programming",
+      "year": 1968,
+      "summary": "迪杰斯特拉主张仅用顺序、选择、循环三种结构组织程序并废除 goto，奠定现代控制流、程序正确性论证与代码审查文化。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "A* 搜索算法",
+      "en": "A* search algorithm",
+      "year": 1968,
+      "summary": "哈特、尼尔森与拉斐尔以 f=g+h 的启发式估价引导搜索，在启发函数可采纳时保证最优，是路径规划与游戏 AI 的标准算法。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "《计算机程序设计艺术》",
+      "en": "The Art of Computer Programming",
+      "year": 1968,
+      "summary": "克努特的多卷本巨著，以 MIX 汇编与严格数学分析系统整理基本算法，并催生 TeX 排版系统；被誉为算法领域的「圣经」。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "Strassen 矩阵乘法",
+      "en": "Strassen algorithm",
+      "year": 1969,
+      "summary": "以 7 次子矩阵乘法替代 8 次，把矩阵乘法降到 O(n^2.807)，开启「矩阵乘法指数」这一长达数十年的研究竞赛。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "布隆过滤器",
+      "en": "Bloom filter",
+      "year": 1970,
+      "summary": "布隆以位数组与多个哈希实现空间极省的存在性判定，允许假阳性但绝不漏判，广泛用于缓存穿透防护、数据库与区块链。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "关系模型",
+      "en": "Relational model",
+      "year": 1970,
+      "summary": "科德以关系与集合运算定义数据模型，取代层次与网状模型，成为 SQL 数据库、查询优化与数据独立性的理论基础。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "Needleman–Wunsch 序列比对",
+      "en": "Needleman–Wunsch algorithm",
+      "year": 1970,
+      "summary": "以动态规划求两条序列的全局最优比对，是生物信息学的奠基算法；其打分矩阵与回溯思想延伸至 diff、语音对齐等领域。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "鲍姆-韦尔奇算法",
+      "en": "Baum–Welch algorithm",
+      "year": 1970,
+      "summary": "以期望最大化迭代估计隐马尔可夫模型参数，是 EM 思想最早的成功应用，支撑了统计语音识别与序列标注二十年。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "NP 完全性",
+      "en": "NP-completeness",
+      "year": 1971,
+      "summary": "库克证明 SAT 是 NP 完全问题，莱文独立得到同一结论；此后数千问题被归约归类，成为算法设计者判断「该求近似还是求精确」的地图。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "库克-莱文定理",
+      "en": "Cook–Levin theorem",
+      "year": 1971,
+      "summary": "以图灵机计算步数编码为布尔公式，证明 SAT ∈ NP 且 NP 中一切问题可多项式归约到 SAT，奠定了 NP 完全性理论的技术核心。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "B 树",
+      "en": "B-tree",
+      "year": 1972,
+      "summary": "拜尔与麦凯特为磁盘索引设计多路平衡搜索树，以高扇出把树高压到常数级、显著减少磁盘 I/O，成为数据库与文件系统的索引标准。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "红黑树",
+      "en": "Red–black tree",
+      "year": 1972,
+      "summary": "拜尔提出、吉巴斯与塞奇威克完善的近似平衡二叉搜索树，以颜色约束维持 O(log n) 操作，广泛用于标准库的有序容器。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "塔扬强连通分量算法",
+      "en": "Tarjan's strongly connected components algorithm",
+      "year": 1972,
+      "summary": "以一次深度优先搜索配合 low-link 与栈求强连通分量，线性时间完成，是编译器数据流分析、2-SAT 与依赖环检测的基础。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "Hopcroft–Karp 算法",
+      "en": "Hopcroft–Karp algorithm",
+      "year": 1973,
+      "summary": "以分层增广路批量推进，把二分图最大匹配降到 O(E√V)，是匹配理论中「批量增广」思想的经典范例。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "后缀树",
+      "en": "Suffix tree",
+      "year": 1973,
+      "summary": "以压缩后缀 trie 支持 O(m) 模式匹配与重复子串查询，是全文索引、基因序列比对与压缩算法的经典结构。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "随机化算法",
+      "en": "Randomized algorithm",
+      "year": 1976,
+      "summary": "以随机数指导选择（如 Miller–Rabin 素性检验、随机快排），换取更简单或更快的算法，并催生「概率正确」这一新的正确性标准。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "KMP 字符串匹配",
+      "en": "Knuth–Morris–Pratt algorithm",
+      "year": 1977,
+      "summary": "以失配函数复用已匹配前缀信息，把匹配降到 O(n+m)，是首个线性时间字符串匹配算法，也是「用预处理换时间」的范式。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "Boyer–Moore 字符串匹配",
+      "en": "Boyer–Moore string-search algorithm",
+      "year": 1977,
+      "summary": "从模式尾部比较并利用坏字符与好后缀规则大步跳跃，实际速度常优于 KMP，是 grep 等工具匹配内核的重要组成。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "Smith–Waterman 局部比对",
+      "en": "Smith–Waterman algorithm",
+      "year": 1981,
+      "summary": "以动态规划求两序列的最优局部比对，允许跳过无关片段，是基因同源搜索与序列基序发现的经典算法。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "拜占庭容错",
+      "en": "Byzantine fault",
+      "year": 1982,
+      "summary": "兰波特等以「拜占庭将军」刻画含恶意节点的分布式一致问题，证明 3f+1 节点的容错下界，是区块链共识的理论源头。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "摊还分析",
+      "en": "Amortized analysis",
+      "year": 1985,
+      "summary": "斯利托与塔扬提出以操作序列的平均代价评估数据结构，使「偶尔昂贵、整体廉价」的动态数组与并查集得以严格分析。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "禁忌搜索",
+      "en": "Tabu search",
+      "year": 1986,
+      "summary": "格洛弗以禁忌表记录近期访问解、避免循环，配合藐视准则跳出局部最优，是组合优化与调度问题的实用启发式方法。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "斐波那契堆",
+      "en": "Fibonacci heap",
+      "year": 1987,
+      "summary": "弗雷德曼与塔扬以松弛的堆序结构实现均摊 O(1) 插入与减键，从理论上改进了 Dijkstra 与 Prim 的复杂度。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "Rabin–Karp 算法",
+      "en": "Rabin–Karp algorithm",
+      "year": 1987,
+      "summary": "以滚动哈希做多模式匹配，平均 O(n+m)，其哈希思想延伸至内容指纹、抄袭检测与文件同步（rsync）。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "跳表",
+      "en": "Skip list",
+      "year": 1989,
+      "summary": "普格以多层链表实现期望 O(log n) 的有序查找，比平衡树更易实现且天然支持并发，被 Redis 有序集合等系统采用。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "后缀数组",
+      "en": "Suffix array",
+      "year": 1990,
+      "summary": "曼伯与迈尔斯以排序后的后缀起始位置替代后缀树，空间更省且可线性构造，是全文检索与基因组比对的主力索引。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "《算法导论》（CLRS）",
+      "en": "Introduction to Algorithms",
+      "year": 1990,
+      "summary": "科曼、莱瑟森、里维斯特与斯坦因合著的教科书，以统一记号与严格证明覆盖算法设计与分析，是全球算法课程的标准教材。",
+      "qid": "Q1141518",
+      "accept": true
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "蚁群优化算法",
+      "en": "Ant colony optimization algorithms",
+      "year": 1992,
+      "summary": "多里戈以信息素正反馈模拟蚁群觅食，求解旅行商与路径规划问题，开创「群体智能」这一启发式优化分支。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "Burrows–Wheeler 变换",
+      "en": "Burrows–Wheeler transform",
+      "year": 1994,
+      "summary": "以可逆的块排序把相同上下文聚拢，配合游程与熵编码成为 bzip2 的核心，也是短读段比对工具 BWA 的关键步骤。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "粒子群优化",
+      "en": "Particle swarm optimization",
+      "year": 1995,
+      "summary": "肯尼迪与埃伯哈特以个体最优与群体最优引导粒子飞行，无需梯度即可搜索连续空间，广泛用于参数调优与工程反问题。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "近似算法",
+      "en": "Approximation algorithm",
+      "year": 1995,
+      "summary": "对 NP 难问题给出有可证近似比的解（如顶点覆盖、集合覆盖的贪心近似），使「算不快但算得准」成为可承诺的工程选择。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "LSM 树",
+      "en": "Log-structured merge-tree",
+      "year": 1996,
+      "summary": "奥尼尔等提出以内存有序表与多层合并取代原地更新，把随机写转为顺序写，成为 LevelDB、RocksDB 与 HBase 的存储引擎核心。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "差分进化算法",
+      "en": "Differential evolution",
+      "year": 1997,
+      "summary": "斯托恩与普赖斯以种群差分向量做变异与交叉，参数少、鲁棒性强，是连续优化竞赛与工程标定的常用演化算法。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "一致性哈希",
+      "en": "Consistent hashing",
+      "year": 1997,
+      "summary": "卡格尔等把节点与键映射到同一环上，节点增删仅影响邻近区间，最小化数据迁移，是分布式缓存与分片路由的基础。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "PageRank",
+      "en": "PageRank",
+      "year": 1998,
+      "summary": "佩奇与布林以随机游走的稳态分布为网页排序，把链接结构转化为特征向量问题，直接催生 Google 与图排序算法族。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "Paxos 共识协议",
+      "en": "Paxos (computer science)",
+      "year": 1998,
+      "summary": "兰波特提出在不可靠网络中达成一致的协议，经 Google Chubby 等工程验证后，成为分布式数据库与共识系统的理论基石。",
+      "qid": "Q987969"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "Kademlia 分布式哈希表",
+      "en": "Kademlia",
+      "year": 2002,
+      "summary": "以异或距离度量与路由表实现 O(log n) 跳数的节点定位，是 BitTorrent DHT、IPFS 与以太坊发现协议的共同基础。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "Count–Min 概要",
+      "en": "Count–Min sketch",
+      "year": 2003,
+      "summary": "以多行计数器与哈希估计数据流频次，空间远小于精确统计，用于热点检测、流量分析与数据库查询优化。",
+      "qid": "Q5176629"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "MapReduce",
+      "en": "MapReduce",
+      "year": 2004,
+      "summary": "迪恩与格马瓦特把大规模计算抽象为 map 与 reduce 两阶段，由运行时负责分片、容错与调度，开启大数据处理的工业化时代。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "压缩感知",
+      "en": "Compressed sensing",
+      "year": 2006,
+      "summary": "陶哲轩、坎德斯与罗姆伯格证明稀疏信号可由远少于奈奎斯特要求的线性测量精确重建，改写采样定理并革新医学成像。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "差分隐私",
+      "en": "Differential privacy",
+      "year": 2006,
+      "summary": "迪沃克以「单条记录是否参与不显著改变输出分布」定义隐私，使统计发布可量化隐私损失，成为苹果、谷歌与人口普查的合规框架。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "HyperLogLog",
+      "en": "HyperLogLog",
+      "year": 2007,
+      "summary": "以哈希前导零长度估计基数，仅用 KB 级内存即可统计亿级不同元素，误差约 2%，是 Redis、Presto 的基数统计标准算法。",
+      "qid": "Q17092118"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "Raft 共识算法",
+      "en": "Raft (algorithm)",
+      "year": 2014,
+      "summary": "翁吉等以强领导者、日志复制与任期把一致性问题拆解为可理解的三块，凭借可读性迅速取代 Paxos 成为工程实现首选。",
+      "qid": "Q17100313"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "哈夫曼编码",
+      "en": "Huffman coding",
+      "year": 1952,
+      "summary": "以字符频次构造最优前缀码，平均码长达到熵下界，是熵编码与文件压缩（DEFLATE、JPEG）的基础。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "贪心算法",
+      "en": "Greedy algorithm",
+      "year": 1956,
+      "summary": "每步取局部最优的算法范式，在拟阵与次模结构上可证全局最优；霍夫曼编码与区间调度是经典应用。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "二叉搜索树",
+      "en": "Binary search tree",
+      "year": 1960,
+      "summary": "以左小右大的有序性质支持 O(h) 查找、插入与删除，是符号表、数据库索引与平衡树家族的共同原型。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "快速选择",
+      "en": "Quickselect",
+      "year": 1961,
+      "summary": "霍尔以快速排序的分区思想只递归含目标的一侧，平均 O(n) 求第 k 小元素，是选择问题的实用解法。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "排序网络",
+      "en": "Sorting network",
+      "year": 1968,
+      "summary": "以固定的比较器网络排序，与输入数据无关故可硬件并行，双调排序是经典构造，用于 GPU 与专用电路。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "集合覆盖问题",
+      "en": "Set cover problem",
+      "year": 1972,
+      "summary": "用最少集合覆盖全集，是 NP 难的经典组合问题；贪心给出 ln n 近似比，用于布点、测试选择与传感器部署。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "B+ 树",
+      "en": "B+ tree",
+      "year": 1972,
+      "summary": "数据全部放在叶层、内部只存索引键并以链表串联叶子，使范围查询与顺序扫描高效，是 MySQL、PostgreSQL 索引的实现结构。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "中位数的中位数",
+      "en": "Median of medians",
+      "year": 1973,
+      "summary": "以五分组取中位递归选枢轴，保证最坏 O(n) 的选择算法，证明「线性时间选择」在理论上可行。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "最长公共子序列",
+      "en": "Longest common subsequence",
+      "year": 1974,
+      "summary": "以二维动态规划求两序列的最长公共子序列，是 diff、版本合并与生物序列相似度的基础。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "四叉树",
+      "en": "Quadtree",
+      "year": 1974,
+      "summary": "把平面递归四分以组织空间数据，支持区域查询与碰撞检测，广泛用于 GIS、图像压缩与游戏引擎。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "LZ77 与 LZ78 字典压缩",
+      "en": "LZ77 and LZ78",
+      "year": 1977,
+      "summary": "齐夫与伦佩尔以「指向已出现串」的字典压缩替代统计编码，成为 gzip、zip、PNG 等格式的算法内核。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "Lamport 逻辑时钟",
+      "en": "Lamport timestamp",
+      "year": 1978,
+      "summary": "兰波特以单调计数器刻画分布式事件的先后关系，提出「happens-before」，为分布式系统建立因果序。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "算术编码",
+      "en": "Arithmetic coding",
+      "year": 1979,
+      "summary": "把整条消息映射为 [0,1) 区间内的一个数，突破整数比特限制、逼近熵极限，用于 JPEG2000、H.264 与 PAQ。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "八叉树",
+      "en": "Octree",
+      "year": 1980,
+      "summary": "把三维空间递归八分，用于体素存储、光线追踪加速与点云处理，是四叉树在三维空间中的推广。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "ACID 事务四性质",
+      "en": "ACID",
+      "year": 1983,
+      "summary": "哈德与里德提出原子性、一致性、隔离性、持久性四条事务性质，成为关系数据库正确性的基本契约。",
+      "qid": "Q288435",
+      "accept": true
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "R 树",
+      "en": "R-tree",
+      "year": 1984,
+      "summary": "古特曼以最小外接矩形组织空间对象，支持范围查询与最近邻搜索，是 PostGIS 与空间数据库的索引标准。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "LZW 压缩",
+      "en": "Lempel–Ziv–Welch",
+      "year": 1984,
+      "summary": "韦尔奇把 LZ78 字典编码工程化，无需传输字典即可自适应构建，成为 GIF、TIFF 与 Unix compress 的算法。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "Chandy–Lamport 快照",
+      "en": "Chandy–Lamport algorithm",
+      "year": 1985,
+      "summary": "以标记消息在无全局时钟的系统中捕获一致的全局快照，是分布式检查点、垃圾回收与死锁检测的基础。",
+      "qid": "Q2247012"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "向量时钟",
+      "en": "Vector clock",
+      "year": 1988,
+      "summary": "以各节点计数器向量刻画事件的因果关系，可判定并发与因果，是版本向量、Dynamo 与 CRDT 冲突检测的核心。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "无冲突复制数据类型（CRDT）",
+      "en": "Conflict-free replicated data type",
+      "year": 2011,
+      "summary": "香农等定义可在副本间无协调合并的数据类型，保证最终一致，是协同编辑（如 Yjs）与本地优先软件的基础。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "伸展树（Splay Tree）",
+      "en": "splay tree",
+      "year": 1985,
+      "qid": "Q80729",
+      "summary": "斯利托与塔扬以「访问即旋转到根」的自调整策略实现均摊 O(log n)，无需额外平衡信息，是摊还分析与缓存友好结构的经典范例。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "van Emde Boas 树",
+      "en": "Van Emde Boas tree",
+      "year": 1975,
+      "qid": "Q837274",
+      "summary": "以位串分层递归实现 O(log log U) 的整数集合操作，是「突破 O(log n)」的经典构造，影响后续 y-fast trie 等结构。"
+    },
+    {
+      "zone": "classic-cs-algorithms",
+      "zh": "缓存无关算法",
+      "en": "Cache-oblivious algorithm",
+      "year": 1999,
+      "qid": "Q5015938",
+      "summary": "Frigo 等设计无需知道缓存大小即可达到最优 I/O 界的算法（如缓存无关矩阵转置与 FFT），把存储层次纳入算法分析。"
+    }
+  ]
+}

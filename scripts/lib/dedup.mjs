@@ -24,7 +24,8 @@ export function normalizeAccession(institutionName, accessionNumber) {
 export function normalizeTitleYear(titleEnOrZh, year) {
   const t = (titleEnOrZh || '')
     .toLowerCase()
-    .replace(/[^a-z0-9\u4e00-\u9fa5]+/g, ' ')
+    // 保留 + / # 等符号位，避免 B+ tree 与 B-tree、C++ 与 C 被误判为同一标题
+    .replace(/[^a-z0-9+#\u4e00-\u9fa5]+/g, ' ')
     .trim();
   if (!t) return '';
   return `${t}::${year ?? 'na'}`;

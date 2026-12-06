@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-06T11:31:20.219Z",
-  "totalCount": 22104,
+  "generatedAt": "2026-12-06T13:05:30.391Z",
+  "totalCount": 22205,
   "byBranch": {
     "aerospace": 3018,
     "computing": 2795,
     "instruments": 3498,
     "industrial": 5804,
     "bioscience": 6729,
-    "algorithms": 260
+    "algorithms": 361
   },
   "zones": [
     {
@@ -97,7 +97,7 @@
     {
       "branch": "algorithms",
       "zone": "classic-cs-algorithms",
-      "count": 17,
+      "count": 118,
       "chunks": [
         "./data/shards/algorithms/classic-cs-algorithms/chunk-000.json"
       ]
