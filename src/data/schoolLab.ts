@@ -1,14 +1,46 @@
-export type SchoolSubject = 'mechanics' | 'electricity' | 'astrophysics' | 'acoustics' | 'chemistry';
+export type SchoolSubject =
+  | 'mechanics'
+  | 'electricity'
+  | 'astrophysics'
+  | 'acoustics'
+  | 'thermal'
+  | 'chemistry';
 
-export type SchoolStage = '初中' | '高中' | '拓展';
+export type SchoolStage = '初中' | '高中' | '选修';
+
+/** 教材册别（高中为人教版 2019 版；初中为人教版八上/八下/九年级） */
+export type SchoolBook =
+  | '初中八上'
+  | '初中八下'
+  | '初中九'
+  | '九年级化学'
+  | '必修第一册'
+  | '必修第二册'
+  | '必修第三册'
+  | '选择性必修第一册'
+  | '选择性必修第二册'
+  | '选择性必修第三册'
+  | '拓展';
+
+export type SchoolSource = 'zmg' | 'phet';
+
+/** core = 教材中有明确对应章节；extend = 超出课标范围的科普拓展 */
+export type SchoolScope = 'core' | 'extend';
 
 export interface SchoolLabItem {
   id: string;
   title: string;
   subtitle: string;
-  entry: string;
+  source: SchoolSource;
+  /** ZMG 自托管实验的相对入口；PhET 项无此字段 */
+  entry?: string;
+  /** PhET 官方 HTML5 仿真地址（中文界面） */
+  embedUrl?: string;
   subject: SchoolSubject;
   stage: SchoolStage;
+  scope: SchoolScope;
+  book: SchoolBook;
+  chapter: string;
   blurb: string;
   concepts: string[];
   interaction: string;
@@ -19,18 +51,48 @@ export const SCHOOL_SUBJECTS: Record<SchoolSubject, { label: string; color: stri
   mechanics: { label: '力学', color: '#2f6fed', en: 'Mechanics' },
   electricity: { label: '电磁学', color: '#c98a00', en: 'Electricity & Magnetism' },
   astrophysics: { label: '天体与宇宙', color: '#0e8f9e', en: 'Astrophysics' },
-  acoustics: { label: '声与波', color: '#c2417f', en: 'Sound & Waves' },
+  acoustics: { label: '声与光', color: '#c2417f', en: 'Sound & Light' },
+  thermal: { label: '热学', color: '#b45309', en: 'Thermal Physics' },
   chemistry: { label: '化学', color: '#5c7a1f', en: 'Chemistry' },
 };
 
-export const SCHOOL_LAB: SchoolLabItem[] = [
+export const SCHOOL_SOURCES: Record<SchoolSource, { label: string; hint: string }> = {
+  zmg: { label: 'ZMG Lab', hint: '站内自托管仿真，原样内嵌、不改源码' },
+  phet: { label: 'PhET', hint: '科罗拉多大学 PhET 互动仿真 · CC BY 4.0 · 官方页面内嵌' },
+};
+
+export const SCHOOL_BOOKS: SchoolBook[] = [
+  '初中八上',
+  '初中八下',
+  '初中九',
+  '九年级化学',
+  '必修第一册',
+  '必修第二册',
+  '必修第三册',
+  '选择性必修第一册',
+  '选择性必修第二册',
+  '选择性必修第三册',
+  '拓展',
+];
+
+const PHET_BASE = 'https://phet.colorado.edu/sims/html';
+const phet = (slug: string, locale = 'zh_CN') => `${PHET_BASE}/${slug}/latest/${slug}_${locale}.html`;
+
+/* ------------------------------------------------------------------ *
+ *  一、ZMG Lab 自托管仿真（源自 ~/Downloads/网站，20 个，原样内嵌）
+ * ------------------------------------------------------------------ */
+const ZMG_LAB: SchoolLabItem[] = [
   {
     id: 'pendulum',
     title: '交互式单摆',
-    subtitle: 'Pendulum: period, damping, gravity',
+    subtitle: 'Pendulum: period, damping, gravity · ZMG Lab',
+    source: 'zmg',
     entry: 'pendulum/index.html',
     subject: 'mechanics',
     stage: '高中',
+    scope: 'core',
+    book: '选择性必修第一册',
+    chapter: '第二章 机械振动',
     blurb:
       '摆长、重力、质量、阻尼、初始角度全部可调，摆球轨迹与受力矢量实时叠加。用来验证「周期只与摆长和重力有关」这句话到底在什么条件下成立。',
     concepts: ['单摆周期 T = 2π√(L/g)', '简谐运动的条件', '阻尼振动与能量耗散', '矢量分解'],
@@ -40,10 +102,14 @@ export const SCHOOL_LAB: SchoolLabItem[] = [
   {
     id: 'Angular_Frequency',
     title: '角频率演示',
-    subtitle: 'From circular motion to SHM',
+    subtitle: 'From circular motion to SHM · ZMG Lab',
+    source: 'zmg',
     entry: 'Angular_Frequency/index.html',
     subject: 'mechanics',
     stage: '高中',
+    scope: 'core',
+    book: '选择性必修第一册',
+    chapter: '第二章 机械振动',
     blurb:
       '把匀速圆周运动投影到一条直线上，就得到简谐运动。这个演示把「参考圆」这个抽象说法变成了屏幕上同时发生的两件事。',
     concepts: ['角频率 ω 与周期 T 的关系', '参考圆法', '相位与初相', '正弦式交变的来源'],
@@ -53,10 +119,14 @@ export const SCHOOL_LAB: SchoolLabItem[] = [
   {
     id: 'conveyor',
     title: '传送带模型',
-    subtitle: 'Block on a moving belt',
+    subtitle: 'Block on a moving belt · ZMG Lab',
+    source: 'zmg',
     entry: 'conveyor/index.html',
     subject: 'mechanics',
     stage: '高中',
+    scope: 'core',
+    book: '必修第一册',
+    chapter: '第四章 运动和力的关系',
     blurb:
       '传送带问题是摩擦力方向判断的经典陷阱：物块速度与带速谁大，摩擦力就指向另一边。这里可以一项一项改，直到把「相对滑动方向」看清。',
     concepts: ['滑动摩擦力方向由相对速度决定', '牛顿第二定律分段列式', '共速时刻的临界判断', 'v–t 图像与位移'],
@@ -66,10 +136,14 @@ export const SCHOOL_LAB: SchoolLabItem[] = [
   {
     id: 'block_system',
     title: '板块模型',
-    subtitle: 'Two-body friction & relative motion',
+    subtitle: 'Two-body friction & relative motion · ZMG Lab',
+    source: 'zmg',
     entry: 'block_system/index.html',
     subject: 'mechanics',
-    stage: '拓展',
+    stage: '选修',
+    scope: 'core',
+    book: '必修第一册',
+    chapter: '第四章 运动和力的关系（压轴题型）',
     blurb:
       '一个滑块放在一块木板上，两者都可能动——这是高中力学最难写清的一类题。界面把两块物体的受力分开画，把「各自的加速度」和「相对位移」摊开给你看。',
     concepts: ['多体系统受力分析', '摩擦力在系统内的传递', '相对位移与相对滑动', '板块共速与打滑条件'],
@@ -79,10 +153,14 @@ export const SCHOOL_LAB: SchoolLabItem[] = [
   {
     id: 'pursuit',
     title: '追及相遇',
-    subtitle: 'Chase problems, five scenarios',
+    subtitle: 'Chase problems, five scenarios · ZMG Lab',
+    source: 'zmg',
     entry: 'pursuit/index.html',
     subject: 'mechanics',
     stage: '高中',
+    scope: 'core',
+    book: '必修第一册',
+    chapter: '第二章 匀变速直线运动的研究',
     blurb:
       '内置五种经典设定：匀加速追匀速、双加速追击、匀加速追减速、匀速追减速、刹车问题。同一套运动学方程，换一种初速度组合就变成另一道题。',
     concepts: ['位移相等即相遇', '追及中的临界距离', 'v–t 图像面积法', '刹车陷阱（停止后不再运动）'],
@@ -92,10 +170,14 @@ export const SCHOOL_LAB: SchoolLabItem[] = [
   {
     id: 'energy',
     title: '机械能守恒',
-    subtitle: 'Energy conversion, live charts',
+    subtitle: 'Energy conversion, live charts · ZMG Lab',
+    source: 'zmg',
     entry: 'energy/index.html',
     subject: 'mechanics',
     stage: '高中',
+    scope: 'core',
+    book: '必修第二册',
+    chapter: '第八章 机械能守恒定律',
     blurb:
       '势能与动能此消彼长，总量在图上是一条水平线——除非有摩擦。把摩擦打开，那条线就往下掉，掉多少就是摩擦生热。',
     concepts: ['动能定理', '重力势能与弹性势能', '机械能守恒的条件', '摩擦生热 Q = f·Δs相对'],
@@ -105,10 +187,14 @@ export const SCHOOL_LAB: SchoolLabItem[] = [
   {
     id: 'electrodynamics_1',
     title: '电场运动基础',
-    subtitle: 'Charged particle in a field',
+    subtitle: 'Charged particle in a field · ZMG Lab',
+    source: 'zmg',
     entry: 'electrodynamics_1/index.html',
     subject: 'electricity',
     stage: '高中',
+    scope: 'core',
+    book: '必修第三册',
+    chapter: '第十章 静电场中的能量',
     blurb:
       '单个带电体在匀强电场里怎么走，取决于初速度与场的方向夹角：平行加速、垂直偏转、斜射走抛物线。这是一切「复合场」题的地基。',
     concepts: ['电场力 F = qE', '类平抛运动的分解', '加速度与荷质比', '偏转位移与出场速度'],
@@ -118,10 +204,14 @@ export const SCHOOL_LAB: SchoolLabItem[] = [
   {
     id: 'electrodynamics_2D',
     title: '带电粒子运动（2D 复合场）',
-    subtitle: 'Particle trajectories in combined fields',
+    subtitle: 'Particle trajectories in combined fields · ZMG Lab',
+    source: 'zmg',
     entry: 'electrodynamics_2D/index.html',
     subject: 'electricity',
     stage: '高中',
+    scope: 'core',
+    book: '选择性必修第二册',
+    chapter: '第一章 安培力与洛伦兹力',
     blurb:
       '电场与磁场同时存在时，粒子可能走摆线、螺旋线或直线——这正是速度选择器与质谱仪的原理。全屏仿真，可同时开多个对象对照。',
     concepts: ['洛伦兹力 f = qvB', '电场力与磁场力的平衡（速度选择器）', '圆周运动半径 r = mv/qB', '复合场中的轨迹判定'],
@@ -131,12 +221,16 @@ export const SCHOOL_LAB: SchoolLabItem[] = [
   {
     id: 'electrodynamics_3D',
     title: '带电粒子（3D 螺旋）',
-    subtitle: 'Helical motion in three dimensions',
+    subtitle: 'Helical motion in three dimensions · ZMG Lab',
+    source: 'zmg',
     entry: 'electrodynamics_3D/index.html',
     subject: 'electricity',
-    stage: '拓展',
+    stage: '选修',
+    scope: 'core',
+    book: '选择性必修第二册',
+    chapter: '第一章 安培力与洛伦兹力',
     blurb:
-      '速度与磁场不垂直时会走螺旋线：垂直分量负责转圈，平行分量负责前进。三维视图里这条螺旋线看得最清楚——它也是回旋加速器与托卡马克约束的基础图像。',
+      '速度与磁场不垂直时会走螺旋线：垂直分量负责转圈，平行分量负责前进。三维视图里这条螺旋线看得最清楚——它也是回旋加速器约束的基础图像。',
     concepts: ['速度分解：v⊥ 与 v∥', '螺距 p = v∥T', '磁聚焦', '三维矢量与坐标系'],
     interaction: '拖动旋转视角，调节速度分量与磁感应强度，观察螺旋半径与螺距的变化。',
     relatedIds: ['cern-lhc', 'faraday-electric-field-lines'],
@@ -144,10 +238,14 @@ export const SCHOOL_LAB: SchoolLabItem[] = [
   {
     id: 'generator',
     title: '交流发电机',
-    subtitle: 'Flux change → induced EMF',
+    subtitle: 'Flux change → induced EMF · ZMG Lab',
+    source: 'zmg',
     entry: 'generator/index.html',
     subject: 'electricity',
     stage: '高中',
+    scope: 'core',
+    book: '选择性必修第二册',
+    chapter: '第三章 交变电流',
     blurb:
       '线圈转一圈，磁通量按余弦变化，感应电动势按正弦变化——「最大值在什么位置」这个问题，看一遍比背十遍有用。',
     concepts: ['法拉第电磁感应定律 e = −nΔΦ/Δt', '峰值 E₀ = nBSω', '中性面与峰值面', '正弦交流电的有效值'],
@@ -157,10 +255,14 @@ export const SCHOOL_LAB: SchoolLabItem[] = [
   {
     id: 'Moving_rod_problem_1',
     title: '动杆问题 I：单杆切割',
-    subtitle: 'Single rod cutting flux',
+    subtitle: 'Single rod cutting flux · ZMG Lab',
+    source: 'zmg',
     entry: 'Moving_rod_problem_1/index.html',
     subject: 'electricity',
     stage: '高中',
+    scope: 'core',
+    book: '选择性必修第二册',
+    chapter: '第二章 电磁感应',
     blurb:
       '一根导体棒在导轨上滑过磁场，就是一台最简发电机：电动势正比于速度，电流再由欧姆定律定，安培力反过来又阻碍运动——三个定律在一根杆上闭环。',
     concepts: ['动生电动势 E = BLv', '闭合电路欧姆定律', '安培力的阻碍作用', '收尾速度与能量转化'],
@@ -170,10 +272,14 @@ export const SCHOOL_LAB: SchoolLabItem[] = [
   {
     id: 'Moving_rod_problem_2',
     title: '动杆问题 II：双杆模型',
-    subtitle: 'Two rods, one circuit',
+    subtitle: 'Two rods, one circuit · ZMG Lab',
+    source: 'zmg',
     entry: 'Moving_rod_problem_2/index.html',
     subject: 'electricity',
-    stage: '拓展',
+    stage: '选修',
+    scope: 'core',
+    book: '选择性必修第二册',
+    chapter: '第二章 电磁感应',
     blurb:
       '两根杆共用一套回路，谁快谁就是电源，另一根变成电动机。双杆题之所以难，是因为「电源」和「负载」的身份会随速度互换。',
     concepts: ['双杆电动势的代数和', '动量守恒在双杆系统中的应用', '身份互换（电源/负载）', '最终共速与焦耳热'],
@@ -183,10 +289,14 @@ export const SCHOOL_LAB: SchoolLabItem[] = [
   {
     id: 'Subpoint',
     title: '卫星轨道与星下点',
-    subtitle: 'Orbital parameters & ground track',
+    subtitle: 'Orbital parameters & ground track · ZMG Lab',
+    source: 'zmg',
     entry: 'Subpoint/index.html',
     subject: 'astrophysics',
-    stage: '拓展',
+    stage: '选修',
+    scope: 'core',
+    book: '必修第二册',
+    chapter: '第七章 万有引力与宇宙航行',
     blurb:
       '改变轨道半径与倾角，看卫星在地面上的投影怎么画出一条 S 形轨迹。同步轨道为什么「停在天上一点」，倾角为什么决定覆盖范围，这里都能试出来。',
     concepts: ['万有引力提供向心力', '第一宇宙速度与轨道半径', '同步轨道条件', '倾角与星下点轨迹'],
@@ -196,10 +306,14 @@ export const SCHOOL_LAB: SchoolLabItem[] = [
   {
     id: 'black_hole',
     title: '黑洞与引力透镜',
-    subtitle: 'Light bending around a mass',
+    subtitle: 'Light bending around a mass · ZMG Lab',
+    source: 'zmg',
     entry: 'black_hole/index.html',
     subject: 'astrophysics',
-    stage: '拓展',
+    stage: '选修',
+    scope: 'extend',
+    book: '拓展',
+    chapter: '天体物理专题（超出课标）',
     blurb:
       '光沿直线走是近似。靠近强引力场时，光线会弯——弯到一定程度，连往回走都出不来。这个渲染把「事件视界」画成了一个能看见的边界。',
     concepts: ['引力透镜', '事件视界与史瓦西半径', '光线在弯曲时空中的路径', '观测证据：爱因斯坦环'],
@@ -209,10 +323,14 @@ export const SCHOOL_LAB: SchoolLabItem[] = [
   {
     id: 'star_evolution_low',
     title: '恒星演化：低质量',
-    subtitle: 'Red dwarf → white dwarf',
+    subtitle: 'Red dwarf → white dwarf · ZMG Lab',
+    source: 'zmg',
     entry: 'star_evolution_low/index.html',
     subject: 'astrophysics',
-    stage: '拓展',
+    stage: '选修',
+    scope: 'extend',
+    book: '拓展',
+    chapter: '天体物理专题（超出课标）',
     blurb:
       '小质量恒星烧得慢、活得久，结局也安静：外层慢慢散掉，留下一颗白矮星。它们的寿命比宇宙年龄还长，所以至今没有一颗「自然死亡」的低质量恒星。',
     concepts: ['主序星的能量来源', '质量—光度关系', '红巨星与行星状星云', '白矮星与钱德拉塞卡极限'],
@@ -222,10 +340,14 @@ export const SCHOOL_LAB: SchoolLabItem[] = [
   {
     id: 'star_evolution_mid',
     title: '恒星演化：中等质量（类太阳）',
-    subtitle: 'Sun-like star life cycle',
+    subtitle: 'Sun-like star life cycle · ZMG Lab',
+    source: 'zmg',
     entry: 'star_evolution_mid/mid.html',
     subject: 'astrophysics',
-    stage: '拓展',
+    stage: '选修',
+    scope: 'extend',
+    book: '拓展',
+    chapter: '天体物理专题（超出课标）',
     blurb:
       '太阳的一生：主序、红巨星、氦闪、行星状星云、白矮星。三步之后，它不再产生能量，只靠电子简并压撑住自己。',
     concepts: ['氢核聚变与氦核聚变', '赫罗图上的演化路径', '行星状星云', '简并压'],
@@ -235,10 +357,14 @@ export const SCHOOL_LAB: SchoolLabItem[] = [
   {
     id: 'star_evolution_high',
     title: '恒星演化：高质量',
-    subtitle: 'Supernova → neutron star / black hole',
+    subtitle: 'Supernova → neutron star / black hole · ZMG Lab',
+    source: 'zmg',
     entry: 'star_evolution_high/index.html',
     subject: 'astrophysics',
-    stage: '拓展',
+    stage: '选修',
+    scope: 'extend',
+    book: '拓展',
+    chapter: '天体物理专题（超出课标）',
     blurb:
       '大质量恒星一层层烧到铁，铁核聚变不再放能，核心瞬间坍缩——超新星爆发，留下的要么是中子星，要么是黑洞。宇宙里比铁重的元素，大多是在这一刻造出来的。',
     concepts: ['核聚变到铁为止', '核心坍缩与超新星', '中子星与脉冲星', '重元素的来源'],
@@ -248,10 +374,14 @@ export const SCHOOL_LAB: SchoolLabItem[] = [
   {
     id: 'audio',
     title: '物理声音实验室',
-    subtitle: 'Waveforms, spectrum, virtual instruments',
+    subtitle: 'Waveforms, spectrum, virtual instruments · ZMG Lab',
+    source: 'zmg',
     entry: 'audio/index.html',
     subject: 'acoustics',
     stage: '初中',
+    scope: 'core',
+    book: '初中八上',
+    chapter: '第二章 声现象',
     blurb:
       '声音的三要素在这里可以拆开：频率决定音调，振幅决定响度，波形决定音色。还能打开麦克风，把自己吹的口哨变成一条看得见的频谱。',
     concepts: ['频率与音调', '振幅与响度', '波形与音色', '频谱与谐波', '声波的产生与传播'],
@@ -261,10 +391,14 @@ export const SCHOOL_LAB: SchoolLabItem[] = [
   {
     id: '8bit_vs_piano',
     title: '8-Bit vs 钢琴',
-    subtitle: 'Same pitch, different waveform',
+    subtitle: 'Same pitch, different waveform · ZMG Lab',
+    source: 'zmg',
     entry: '8bit_vs_piano/index.html',
     subject: 'acoustics',
     stage: '初中',
+    scope: 'core',
+    book: '初中八上',
+    chapter: '第二章 声现象（音色）',
     blurb:
       '同一个音高，方波听起来像计算器，钢琴听起来像钢琴——差别不在频率，在谐波。附带「傅里叶显微镜」，直接把两种音色的频谱摆在一起对比。',
     concepts: ['基频与谐波', '傅里叶分解', '音色由频谱包络决定', '方波与复合波'],
@@ -274,16 +408,613 @@ export const SCHOOL_LAB: SchoolLabItem[] = [
   {
     id: 'Metal-Acid',
     title: '多金属与酸反应',
-    subtitle: 'ChemSim Pro: metal + acid / salt',
+    subtitle: 'ChemSim Pro: metal + acid / salt · ZMG Lab',
+    source: 'zmg',
     entry: 'Metal-Acid/index.html',
     subject: 'chemistry',
     stage: '初中',
+    scope: 'core',
+    book: '九年级化学',
+    chapter: '第八单元 金属和金属材料',
     blurb:
       '把金属放进酸或盐溶液，看气泡从表面冒出来、溶液颜色慢慢变。反应快慢取决于金属活动性顺序——这套顺序表在屏幕上变成了可以逐个试的对照实验。',
     concepts: ['金属活动性顺序', '置换反应', '离子反应与电子转移', '反应速率的影响因素'],
     interaction: '分别在酸溶液、盐溶液、金属单质三栏选择对象，观察反应监测区的现象与产物。',
     relatedIds: ['voltaic-pile-1800', 'dalton-atomic-model-1808'],
   },
+  {
+    id: 'phet-reactants-products',
+    title: '化学反应：反应物与生成物',
+    subtitle: 'PhET · Reactants, Products and Leftovers',
+    source: 'phet',
+    embedUrl: phet('reactants-products-and-leftovers'),
+    subject: 'chemistry',
+    stage: '初中',
+    scope: 'core',
+    book: '九年级化学',
+    chapter: '第五单元 化学方程式',
+    blurb:
+      '做三明治、再换成做水分子：配料用完了、产物多了，屏幕上剩下的「零头」就是过量。配平不是数学游戏，是「原子一个都不能多、也不能少」的记账。',
+    concepts: ['质量守恒定律', '化学方程式的配平', '过量与限量', '原子守恒'],
+    interaction: '在「三明治 / 水分子 / 真实反应」三种模式里增减反应物，观察产物数量与剩余量。',
+    relatedIds: ['dalton-atomic-model-1808'],
+  },
+  {
+    id: 'phet-acid-base',
+    title: '酸与碱的溶液',
+    subtitle: 'PhET · Acid-Base Solutions',
+    source: 'phet',
+    embedUrl: phet('acid-base-solutions'),
+    subject: 'chemistry',
+    stage: '初中',
+    scope: 'core',
+    book: '九年级化学',
+    chapter: '第十单元 酸和碱',
+    blurb:
+      '同一杯水，换成盐酸、醋酸、氢氧化钠，pH 读数与电导率全都不一样。同样是酸，「酸得强弱」取决于电离出了多少离子——这一点在粒子视图里看得见。',
+    concepts: ['pH 与酸碱性强弱', '酸碱指示剂变色', '溶液导电性与离子', '浓酸与稀酸的区别'],
+    interaction: '选择溶液种类与浓度，切换「pH / 电导率 / 粒子视图」，观察离子浓度与平衡移动。',
+    relatedIds: ['dalton-atomic-model-1808'],
+  },
+  {
+    id: 'phet-build-atom',
+    title: '搭原子',
+    subtitle: 'PhET · Build an Atom',
+    source: 'phet',
+    embedUrl: phet('build-an-atom'),
+    subject: 'chemistry',
+    stage: '初中',
+    scope: 'core',
+    book: '九年级化学',
+    chapter: '第三单元 物质构成的奥秘',
+    blurb:
+      '往里加质子、中子、电子，元素名称、电荷、质量数会随之变化——加一个质子就换一种元素，减一个电子就变成一个离子。',
+    concepts: ['原子结构与元素', '质子数决定元素种类', '离子与电荷', '同位素与质量数'],
+    interaction: '向原子模型中加入质子 / 中子 / 电子，观察元素名称、电荷与质量数的变化，可进入游戏模式。',
+    relatedIds: ['dalton-atomic-model-1808'],
+  },
 ];
 
+/* ------------------------------------------------------------------ *
+ *  二、PhET 精选（全部限定在中学物理/化学课标范围内，逐个实测可内嵌）
+ * ------------------------------------------------------------------ */
+const PHET_PICKS: SchoolLabItem[] = [
+  {
+    id: 'phet-friction',
+    title: '摩擦力：微观视角',
+    subtitle: 'PhET · Friction',
+    source: 'phet',
+    embedUrl: phet('friction'),
+    subject: 'mechanics',
+    stage: '高中',
+    scope: 'core',
+    book: '必修第一册',
+    chapter: '第三章 相互作用——力',
+    blurb:
+      '把木块推过桌面，同时看到接触面的微观凸起被磨平、温度上升。宏观的「摩擦因数」在显微镜下变成一条条互相咬合的齿。',
+    concepts: ['静摩擦与滑动摩擦', '摩擦因数的物理意义', 'f = μN', '摩擦生热'],
+    interaction: '选材料、调质量与推力，观察摩擦力矢量、温度与微观表面。',
+    relatedIds: ['galileo-projectile-motion-1638'],
+  },
+  {
+    id: 'phet-vector-addition',
+    title: '力的合成与分解',
+    subtitle: 'PhET · Vector Addition',
+    source: 'phet',
+    embedUrl: phet('vector-addition'),
+    subject: 'mechanics',
+    stage: '高中',
+    scope: 'core',
+    book: '必修第一册',
+    chapter: '第三章 相互作用——力',
+    blurb:
+      '拖箭头做平行四边形，或用分量方式把一支箭头拆成两肢。合力大小与夹角的关系，用眼睛看比用余弦定理算更直接。',
+    concepts: ['平行四边形定则', '正交分解', '合力与分力的关系', '矢量与标量'],
+    interaction: '拖动两枚矢量改变长度与方向，切换「合成 / 分解 / 直角坐标」三种视图。',
+    relatedIds: ['coulomb-torsion-balance-1785'],
+  },
+  {
+    id: 'phet-forces-motion',
+    title: '力和运动：基础',
+    subtitle: 'PhET · Forces and Motion: Basics',
+    source: 'phet',
+    embedUrl: phet('forces-and-motion-basics'),
+    subject: 'mechanics',
+    stage: '初中',
+    scope: 'core',
+    book: '初中八下',
+    chapter: '第八章 运动和力',
+    blurb:
+      '推箱子、拔河、拉小车：净力为零会怎样，净力不为零又怎样。四个小场景把「力改变运动状态」这句话拆成可操作的实验。',
+    concepts: ['二力平衡', '净力与加速度', '惯性', '摩擦力对运动的影响'],
+    interaction: '在「平衡 / 运动 / 摩擦 / 加速」四个场景中施加力，观察速度表与净力箭头。',
+    relatedIds: ['galileo-projectile-motion-1638', 'newton-universal-gravitation-1687'],
+  },
+  {
+    id: 'phet-projectile',
+    title: '抛体运动',
+    subtitle: 'PhET · Projectile Motion',
+    source: 'phet',
+    embedUrl: phet('projectile-motion'),
+    subject: 'mechanics',
+    stage: '高中',
+    scope: 'core',
+    book: '必修第二册',
+    chapter: '第五章 抛体运动',
+    blurb:
+      '调初速、角度、质量、空气阻力，射出去的球同时留下轨迹与速度分量箭头。45° 最远这件事，在有无空气阻力时会变得不一样。',
+    concepts: ['运动的合成与分解', '水平匀速、竖直匀变速', '射程与最大高度', '空气阻力的影响'],
+    interaction: '设定初速、发射角、质量、直径与空气阻力，发射后对照轨迹与速度矢量，可切换「分量 / 加速度」显示。',
+    relatedIds: ['galileo-projectile-motion-1638', 'galileo-telescope'],
+  },
+  {
+    id: 'phet-gravity-orbits',
+    title: '重力和轨道',
+    subtitle: 'PhET · Gravity and Orbits',
+    source: 'phet',
+    embedUrl: phet('gravity-and-orbits'),
+    subject: 'astrophysics',
+    stage: '高中',
+    scope: 'core',
+    book: '必修第二册',
+    chapter: '第七章 万有引力与宇宙航行',
+    blurb:
+      '把地球、月球、卫星摆在一起，调质量与速度，看轨道什么时候变成圆、什么时候变成椭圆、什么时候直接撞上去。',
+    concepts: ['万有引力定律', '向心力与轨道速度', '第一宇宙速度', '轨道形状与逃逸'],
+    interaction: '开/关引力与速度矢量，拖动天体改变位置，调质量与初速后放行。',
+    relatedIds: ['kepler-planetary-laws-1609', 'newton-universal-gravitation-1687', 'lagrange-three-body-orbits'],
+  },
+  {
+    id: 'phet-energy-skate',
+    title: '能量滑板公园：基础',
+    subtitle: 'PhET · Energy Skate Park: Basics',
+    source: 'phet',
+    embedUrl: phet('energy-skate-park-basics'),
+    subject: 'mechanics',
+    stage: '高中',
+    scope: 'core',
+    book: '必修第二册',
+    chapter: '第八章 机械能守恒定律',
+    blurb:
+      '滑板少年在 U 型池里来回，动能与势能的柱状图同步跳动；打开摩擦，总量开始缩水——缩掉的那部分就是热。',
+    concepts: ['动能与重力势能的转化', '机械能守恒条件', '摩擦对机械能的影响', '能量守恒'],
+    interaction: '搭轨道、调质量与摩擦，观察能量柱状图与速度表；可切换到「能量—位置」曲线。',
+    relatedIds: ['galileo-projectile-motion-1638'],
+  },
+  {
+    id: 'phet-collision-lab',
+    title: '碰撞实验室',
+    subtitle: 'PhET · Collision Lab',
+    source: 'phet',
+    embedUrl: phet('collision-lab'),
+    subject: 'mechanics',
+    stage: '高中',
+    scope: 'core',
+    book: '选择性必修第一册',
+    chapter: '第一章 动量守恒定律',
+    blurb:
+      '两球相撞，动量条形图始终守恒，动能条形图在弹性碰撞里守恒、在非弹性碰撞里少一截。少了多少，就是碰撞里「跑掉」的那部分。',
+    concepts: ['动量守恒定律', '弹性与非弹性碰撞', '恢复系数', '动量与动能的区别'],
+    interaction: '设置两球质量、初速与弹性系数，观察碰撞前后的动量/动能条形图与总动量读数。',
+    relatedIds: ['newton-gravity-cavendish-1798'],
+  },
+  {
+    id: 'phet-masses-springs',
+    title: '质量与弹簧',
+    subtitle: 'PhET · Masses and Springs',
+    source: 'phet',
+    embedUrl: phet('masses-and-springs'),
+    subject: 'mechanics',
+    stage: '高中',
+    scope: 'core',
+    book: '选择性必修第一册',
+    chapter: '第二章 机械振动',
+    blurb:
+      '挂在弹簧上的物块被拉开后放手，周期只由质量和劲度决定，与振幅无关——这是简谐运动最反直觉的一条性质。这里能顺手把能量也画出来。',
+    concepts: ['胡克定律 F = kx', '简谐运动的周期', '弹性势能与动能转化', '阻尼'],
+    interaction: '更换物块质量、弹簧劲度与重力，观察振动周期、能量饼图与位移曲线。',
+    relatedIds: ['marine-timekeeper-sully-1724'],
+  },
+  {
+    id: 'phet-pendulum-lab',
+    title: '单摆实验室',
+    subtitle: 'PhET · Pendulum Lab',
+    source: 'phet',
+    embedUrl: phet('pendulum-lab'),
+    subject: 'mechanics',
+    stage: '高中',
+    scope: 'core',
+    book: '选择性必修第一册',
+    chapter: '第二章 机械振动（单摆）',
+    blurb:
+      '同一套实验，两种用法：验证 T = 2π√(L/g)，或者把摆放到月球、木星上，看「秒摆」怎么变。还能用内置光电门实测周期。',
+    concepts: ['单摆周期公式', '摆长与重力加速度', '小角度近似', '计时与测量误差'],
+    interaction: '调摆长、质量、重力与摩擦，用内置秒表/光电门测周期，可同时摆多根摆做对照。',
+    relatedIds: ['marine-timekeeper-sully-1724', 'dividing-engine-ramsden-type-1800'],
+  },
+  {
+    id: 'phet-wave-string',
+    title: '绳波',
+    subtitle: 'PhET · Wave on a String',
+    source: 'phet',
+    embedUrl: phet('wave-on-a-string'),
+    subject: 'acoustics',
+    stage: '高中',
+    scope: 'core',
+    book: '选择性必修第一册',
+    chapter: '第三章 机械波',
+    blurb:
+      '手抖一下，波就沿着绳子跑出去。固定端反射回来是倒的，自由端反射回来是正的——这一条用文字讲很难，用眼睛看一秒就懂。',
+    concepts: ['横波的传播', '波长、频率与波速 v = λf', '固定端与自由端反射', '驻波与叠加'],
+    interaction: '选择手动/自动振源、固定端或自由端、有无阻尼，调频率与振幅，可显示波峰标记与标尺。',
+    relatedIds: ['young-wave-string-1801'],
+  },
+  {
+    id: 'phet-wave-interference',
+    title: '波的干涉',
+    subtitle: 'PhET · Wave Interference',
+    source: 'phet',
+    embedUrl: phet('wave-interference'),
+    subject: 'acoustics',
+    stage: '高中',
+    scope: 'core',
+    book: '选择性必修第一册',
+    chapter: '第三章 机械波（干涉）',
+    blurb:
+      '两个水波源同时振动，屏幕上出现明暗相间的干涉图样。把频率、间距改一改，条纹就会挪位置——双缝干涉的「条纹间距公式」在这里先长出直觉。',
+    concepts: ['波的叠加原理', '干涉加强与减弱条件', '波程差', '双缝干涉条纹间距'],
+    interaction: '切换水波/声波/光波场景，调频率、振幅与源间距，观察干涉图样与强度曲线。',
+    relatedIds: ['young-double-slit-1801', 'young-wave-string-1801'],
+  },
+  {
+    id: 'phet-sound-waves',
+    title: '声波',
+    subtitle: 'PhET · Sound Waves',
+    source: 'phet',
+    embedUrl: phet('sound-waves'),
+    subject: 'acoustics',
+    stage: '初中',
+    scope: 'core',
+    book: '初中八上',
+    chapter: '第二章 声现象',
+    blurb:
+      '按下琴键，看空气被压成一圈圈疏密波；把耳朵放到不同位置，能听出声音的强弱变化。声波的「看不见」被画成了可以看的波纹。',
+    concepts: ['声波是疏密波', '频率与音调', '振幅与响度', '声波的传播介质'],
+    interaction: '在「单源 / 双源 / 干涉」模式间切换，调频率与振幅，用听筒与测量工具观察。',
+    relatedIds: ['young-wave-string-1801'],
+  },
+  {
+    id: 'phet-geometric-optics',
+    title: '几何光学：透镜与成像',
+    subtitle: 'PhET · Geometric Optics',
+    source: 'phet',
+    embedUrl: phet('geometric-optics'),
+    subject: 'acoustics',
+    stage: '高中',
+    scope: 'core',
+    book: '选择性必修第一册',
+    chapter: '第四章 光（透镜成像）',
+    blurb:
+      '拖动蜡烛、移动透镜，像的位置与大小实时算出来。凸透镜成实像、凹透镜成虚像，两条特殊光线的交点在哪，一眼就能定位。',
+    concepts: ['凸透镜与凹透镜', '成像公式 1/f = 1/u + 1/v', '实像与虚像', '三条特殊光线'],
+    interaction: '选择透镜类型与焦距，拖动物体与光屏，显示主光轴、焦点与成像光线。',
+    relatedIds: ['newton-reflecting-telescope-1668', 'dollond-achromatic-telescope-1758', 'box-camera-obscura-1800'],
+  },
+  {
+    id: 'phet-bending-light',
+    title: '光的折射与全反射',
+    subtitle: 'PhET · Bending Light',
+    source: 'phet',
+    embedUrl: phet('bending-light'),
+    subject: 'acoustics',
+    stage: '高中',
+    scope: 'core',
+    book: '选择性必修第一册',
+    chapter: '第四章 光（折射与全反射）',
+    blurb:
+      '激光从空气射进水里，折射角随入射角变化；角度再大一点，光就出不来了——全反射的临界角是可以调出来的，不是背出来的。',
+    concepts: ['折射定律 n₁sinθ₁ = n₂sinθ₂', '折射率与光速', '全反射与临界角', '光路可逆'],
+    interaction: '选择两侧介质（空气/水/玻璃/自定义折射率），调入射角，切换「光线 / 波前」显示。',
+    relatedIds: ['snell-refraction-prism-1621', 'newton-reflecting-telescope-1668'],
+  },
+  {
+    id: 'phet-color-vision',
+    title: '色光与颜色',
+    subtitle: 'PhET · Color Vision',
+    source: 'phet',
+    embedUrl: phet('color-vision'),
+    subject: 'acoustics',
+    stage: '初中',
+    scope: 'core',
+    book: '初中八上',
+    chapter: '第四章 光现象',
+    blurb:
+      '红、绿、蓝三束光叠在一起变白，颜料混在一起却变黑——加色与减色的差别，用两个滑块就能玩明白。',
+    concepts: ['光的三原色', '加色混合与减色混合', '物体的颜色', '滤光片'],
+    interaction: '调节 RGB 三个光源强度与滤光片，观察光斑颜色与被照物体的颜色。',
+    relatedIds: ['snell-refraction-prism-1621'],
+  },
+  {
+    id: 'phet-static-balloons',
+    title: '气球和静电',
+    subtitle: 'PhET · Balloons and Static Electricity',
+    source: 'phet',
+    embedUrl: phet('balloons-and-static-electricity'),
+    subject: 'electricity',
+    stage: '初中',
+    scope: 'core',
+    book: '初中九',
+    chapter: '第十五章 电流和电路（静电）',
+    blurb:
+      '气球在毛衣上蹭两下，就能把中性纸屑吸起来。电荷是「转移」而不是「产生」的，这个演示把电子画成了可以数的小符号。',
+    concepts: ['摩擦起电', '电荷守恒', '同种电荷相斥、异种相吸', '感应起电'],
+    interaction: '拖动气球在毛衣/墙上摩擦，观察正负电荷分布与吸引/排斥效果。',
+    relatedIds: ['franklin-static-electricity-1752', 'leyden-jar-capacitor-1745'],
+  },
+  {
+    id: 'phet-coulombs-law',
+    title: '库仑定律',
+    subtitle: 'PhET · Coulomb’s Law',
+    source: 'phet',
+    embedUrl: phet('coulombs-law'),
+    subject: 'electricity',
+    stage: '高中',
+    scope: 'core',
+    book: '必修第三册',
+    chapter: '第九章 静电场及其应用',
+    blurb:
+      '两个点电荷之间的力，随距离平方反比衰减。把距离加倍，力变成四分之一——用数值表和力的箭头同时验证。',
+    concepts: ['库仑定律 F = kq₁q₂/r²', '点电荷模型', '电荷量与距离的定量关系', '力的矢量叠加'],
+    interaction: '拖动电荷改变距离，调电量大小与正负，观察力的大小、方向与数值表。',
+    relatedIds: ['coulomb-torsion-balance-1785'],
+  },
+  {
+    id: 'phet-charges-fields',
+    title: '电荷与电场',
+    subtitle: 'PhET · Charges and Fields',
+    source: 'phet',
+    embedUrl: phet('charges-and-fields'),
+    subject: 'electricity',
+    stage: '高中',
+    scope: 'core',
+    book: '必修第三册',
+    chapter: '第九章 静电场及其应用',
+    blurb:
+      '摆几个正负电荷，电场线自动生成，再用「电场传感器」逐点测方向与大小。等势线与电场线垂直这件事，是测出来的。',
+    concepts: ['电场强度 E = F/q', '电场线的画法', '等势面与电场线垂直', '场的叠加'],
+    interaction: '放置正负电荷，打开电场线/等势面/传感器，拖动传感器读数值。',
+    relatedIds: ['faraday-electric-field-lines', 'coulomb-torsion-balance-1785'],
+  },
+  {
+    id: 'phet-circuit-dc',
+    title: '电路组装（直流）',
+    subtitle: 'PhET · Circuit Construction Kit: DC',
+    source: 'phet',
+    embedUrl: phet('circuit-construction-kit-dc'),
+    subject: 'electricity',
+    stage: '高中',
+    scope: 'core',
+    book: '必修第三册',
+    chapter: '第十一章 电路及其应用',
+    blurb:
+      '从一根导线、一个电池、一个灯泡开始搭电路。串并联的电流电压关系不需要背，接上电压表和电流表读一遍就成立了。',
+    concepts: ['欧姆定律', '串联与并联', '电压表/电流表接法', '电功率与焦耳定律'],
+    interaction: '拖拽电池、电阻、灯泡、开关、电表搭电路，读数实时更新；可显示电子流动动画。',
+    relatedIds: ['ohm-resistance-law-1827', 'voltaic-pile-1800'],
+  },
+  {
+    id: 'phet-magnets',
+    title: '磁铁和电磁铁',
+    subtitle: 'PhET · Magnets and Electromagnets',
+    source: 'phet',
+    embedUrl: phet('magnets-and-electromagnets'),
+    subject: 'electricity',
+    stage: '初中',
+    scope: 'core',
+    book: '初中九',
+    chapter: '第二十章 电与磁',
+    blurb:
+      '条形磁铁的磁感线看得见；给线圈通电，铁芯立刻变成磁铁，调电流方向磁极就翻面——电流的磁效应在这里是可逆、可调、可看的。',
+    concepts: ['磁场与磁感线', '电流的磁效应', '电磁铁极性与电流方向', '磁化'],
+    interaction: '拖动指南针探测磁场，给线圈通电并调电流大小与方向，切换电池极性。',
+    relatedIds: ['faraday-induction-ring', 'faraday-electric-field-lines'],
+  },
+  {
+    id: 'phet-faraday',
+    title: '法拉第定律',
+    subtitle: 'PhET · Faraday’s Law',
+    source: 'phet',
+    embedUrl: phet('faradays-law'),
+    subject: 'electricity',
+    stage: '高中',
+    scope: 'core',
+    book: '选择性必修第二册',
+    chapter: '第二章 电磁感应',
+    blurb:
+      '磁铁动得越快，检流计偏得越多；磁铁停住，电流立刻归零。感应电动势取决于磁通量的变化率，而不是磁通量本身——这是最容易搞反的一条。',
+    concepts: ['磁通量 Φ = BS', '法拉第电磁感应定律', '楞次定律', '感应电流的条件'],
+    interaction: '拖动磁铁穿过线圈，调匝数与磁铁强度，观察检流计指针与磁感线。',
+    relatedIds: ['faraday-induction-ring'],
+  },
+  {
+    id: 'phet-generator',
+    title: '发电机',
+    subtitle: 'PhET · Generator',
+    source: 'phet',
+    embedUrl: phet('generator'),
+    subject: 'electricity',
+    stage: '高中',
+    scope: 'core',
+    book: '选择性必修第二册',
+    chapter: '第三章 交变电流',
+    blurb:
+      '水龙头带动线圈转动，灯泡就亮了。转得越快越亮，线圈经过中性面时灯会暗一下——交流电的零点被画成了可见的闪烁。',
+    concepts: ['电磁感应发电', '交变电流的产生', '峰值与有效值', '中性面'],
+    interaction: '打开水龙头带动涡轮，调水流与灯泡电阻，观察线圈转动、灯泡亮度与电流曲线。',
+    relatedIds: ['faraday-induction-ring'],
+  },
+  {
+    id: 'phet-circuit-ac',
+    title: '电路组装（交流）',
+    subtitle: 'PhET · Circuit Construction Kit: AC',
+    source: 'phet',
+    embedUrl: phet('circuit-construction-kit-ac'),
+    subject: 'electricity',
+    stage: '选修',
+    scope: 'core',
+    book: '选择性必修第二册',
+    chapter: '第三章 交变电流（电感与电容）',
+    blurb:
+      '把电容、电感接进交流电路，电流与电压不再同步——一个超前、一个滞后。这是「交流电路」最抽象的一段，用波形图看得最清楚。',
+    concepts: ['交流电的相位', '电容与电感的容抗/感抗', 'RLC 串联电路', '相位差'],
+    interaction: '搭交流电路并接入电容/电感，观察电压与电流波形及相位差。',
+    relatedIds: ['faraday-induction-ring', 'ohm-resistance-law-1827'],
+  },
+  {
+    id: 'phet-gas-properties',
+    title: '气体性质',
+    subtitle: 'PhET · Gas Properties',
+    source: 'phet',
+    embedUrl: phet('gas-properties'),
+    subject: 'thermal',
+    stage: '高中',
+    scope: 'core',
+    book: '选择性必修第三册',
+    chapter: '第二章 气体、固体和液体',
+    blurb:
+      '往容器里打气、加热、压缩，看粒子撞壁的频率怎么变。玻意耳定律与查理定律，本质上就是「撞得多不多、撞得狠不狠」。',
+    concepts: ['气体压强的微观解释', '玻意耳定律', '查理定律', '理想气体状态方程'],
+    interaction: '调粒子数、温度与体积，观察压强表、粒子速度分布与碰撞次数。',
+    relatedIds: ['dalton-atomic-model-1808'],
+  },
+  {
+    id: 'phet-rutherford',
+    title: '卢瑟福散射',
+    subtitle: 'PhET · Rutherford Scattering',
+    source: 'phet',
+    embedUrl: phet('rutherford-scattering'),
+    subject: 'astrophysics',
+    stage: '高中',
+    scope: 'core',
+    book: '选择性必修第三册',
+    chapter: '第五章 原子核（原子结构）',
+    blurb:
+      'α 粒子打向金箔，绝大多数直穿而过，极少数被弹回——「原子核很小、很重、带正电」这个结论，就是从这极少数里读出来的。',
+    concepts: ['α 粒子散射实验', '原子的核式结构', '库仑力与偏转', '散射角分布'],
+    interaction: '选择原子模型（汤姆孙/卢瑟福），发射 α 粒子，统计不同角度的偏转数量。',
+    relatedIds: ['coulomb-torsion-balance-1785'],
+  },
+  {
+    id: 'phet-hydrogen-atom',
+    title: '氢原子模型与光谱',
+    subtitle: 'PhET · Models of the Hydrogen Atom',
+    source: 'phet',
+    embedUrl: phet('models-of-the-hydrogen-atom'),
+    subject: 'astrophysics',
+    stage: '高中',
+    scope: 'core',
+    book: '选择性必修第三册',
+    chapter: '第四章 原子结构和波粒二象性',
+    blurb:
+      '用四种模型轮流解释氢原子的光谱：只有玻尔模型能对上那几条谱线。物理模型的更替，在这里变成「谁的预测对得上实验」。',
+    concepts: ['氢原子光谱', '玻尔能级与跃迁', '光子能量 hν', '模型的检验'],
+    interaction: '切换汤姆孙/卢瑟福/玻尔/量子模型，发射光子，观察电子跃迁与光谱线是否吻合。',
+    relatedIds: ['planck-blackbody-1900'],
+  },
+  {
+    id: 'phet-density',
+    title: '密度',
+    subtitle: 'PhET · Density',
+    source: 'phet',
+    embedUrl: phet('density'),
+    subject: 'mechanics',
+    stage: '初中',
+    scope: 'core',
+    book: '初中八上',
+    chapter: '第六章 质量与密度',
+    blurb:
+      '同一块木头、同一块铁，体积一样但质量差很多。把物体丢进水里，浮与沉由密度决定，不由「轻重」决定。',
+    concepts: ['密度 ρ = m/V', '质量与体积的测量', '浮沉条件', '物质的鉴别'],
+    interaction: '自定义材质与体积，读取质量与密度，观察物体在水中的浮沉。',
+    relatedIds: ['newton-gravity-cavendish-1798'],
+  },
+  {
+    id: 'phet-under-pressure',
+    title: '压强',
+    subtitle: 'PhET · Under Pressure',
+    source: 'phet',
+    embedUrl: phet('under-pressure'),
+    subject: 'mechanics',
+    stage: '初中',
+    scope: 'core',
+    book: '初中八下',
+    chapter: '第九章 压强',
+    blurb:
+      '同一重力，受力面积越小压强越大——把砖平放、侧放、立放，看地面被压出的痕迹。液体压强随深度增加也能在这里量出来。',
+    concepts: ['压强 p = F/S', '增大/减小压强的方法', '液体压强与深度', '连通器'],
+    interaction: '改变物体摆放方式、液体深度与密度，观察压强计读数与压力分布。',
+    relatedIds: ['newton-gravity-cavendish-1798'],
+  },
+  {
+    id: 'phet-states-matter',
+    title: '物质状态：基础',
+    subtitle: 'PhET · States of Matter: Basics',
+    source: 'phet',
+    embedUrl: phet('states-of-matter-basics'),
+    subject: 'thermal',
+    stage: '初中',
+    scope: 'core',
+    book: '初中八上',
+    chapter: '第三章 物态变化',
+    blurb:
+      '加热、冷却、压缩，粒子从整齐排列变成乱跑——熔化、汽化、凝固在粒子层面只是「跑得快慢」和「挨得紧不紧」的差别。',
+    concepts: ['固液气三态的微观模型', '物态变化与吸放热', '分子热运动', '压强对状态的影响'],
+    interaction: '选择物质（氖/氩/氧/水），调温度与压强，观察粒子排布与相变。',
+    relatedIds: ['dalton-atomic-model-1808'],
+  },
+  {
+    id: 'phet-balancing-act',
+    title: '杠杆与力矩平衡',
+    subtitle: 'PhET · Balancing Act',
+    source: 'phet',
+    embedUrl: phet('balancing-act'),
+    subject: 'mechanics',
+    stage: '初中',
+    scope: 'core',
+    book: '初中八下',
+    chapter: '第十二章 简单机械',
+    blurb:
+      '在跷跷板上放人、放砖，什么时候平衡？力矩（力 × 力臂）相等就平衡——把小孩放远一点，能翘起大人。',
+    concepts: ['杠杆平衡条件 F₁L₁ = F₂L₂', '力臂的概念', '力矩', '重心'],
+    interaction: '在跷跷板上放置不同质量与位置的物体，观察倾斜与力矩数值。',
+    relatedIds: ['newton-gravity-cavendish-1798'],
+  },
+];
+
+export const SCHOOL_LAB: SchoolLabItem[] = [...ZMG_LAB, ...PHET_PICKS];
+
 export const SCHOOL_LAB_BY_ID = new Map(SCHOOL_LAB.map((item) => [item.id, item]));
+
+/** 原 ZMG 清单里 4 个缺文件的模块，现在各自由哪一项覆盖 */
+export const GAP_FILLERS: Array<{ gap: string; coveredBy: string; note: string }> = [
+  {
+    gap: '碰撞实验 collision',
+    coveredBy: 'phet-collision-lab',
+    note: '源文件夹没有 collision/ 目录 → 用 PhET 碰撞实验室覆盖动量守恒',
+  },
+  {
+    gap: '简谐运动与能量 shm',
+    coveredBy: 'phet-masses-springs',
+    note: 'shm/index.html 为 0 字节 → 用 PhET 质量与弹簧覆盖',
+  },
+  {
+    gap: '振子与波 vibrator',
+    coveredBy: 'phet-wave-string',
+    note: '源文件夹没有 vibrator/ 目录 → 用 PhET 绳波覆盖',
+  },
+  {
+    gap: '卫星星下点 1_6_7',
+    coveredBy: 'Subpoint',
+    note: '同主题已由 ZMG 的 Subpoint 覆盖，不重复收录',
+  },
+];

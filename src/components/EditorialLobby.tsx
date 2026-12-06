@@ -12,6 +12,11 @@ import {
   getOnThisDay,
   getPersonalizedFeed,
 } from '../lib/recommender';
+import { SCHOOL_LAB } from '../data/schoolLab';
+
+const SCHOOL_TOTAL = SCHOOL_LAB.length;
+const SCHOOL_CORE = SCHOOL_LAB.filter((item) => item.scope === 'core').length;
+const SCHOOL_BOOKS = new Set(SCHOOL_LAB.map((item) => item.book)).size;
 
 interface EditorialLobbyProps {
   archives: ResolvedArchive[];
@@ -156,13 +161,14 @@ export function EditorialLobby({
             style={{ fontSize: 11, color: 'var(--accent)', display: 'flex', alignItems: 'center', gap: 6 }}
           >
             <Compass size={13} />
-            SECONDARY SCHOOL TRACK · 中学专项 · 20 个可交互实验
+            SECONDARY SCHOOL TRACK · 中学专项 · {SCHOOL_TOTAL} 个可交互实验
           </div>
           <h2>先玩坏公式，再看人类怎么把仪器做出来</h2>
           <p>
-            力学、电磁、天体、声波、化学五条线共 <strong>20 个可交互仿真实验</strong>，每个实验都挂着馆内对应的那件真仪器：
-            单摆对着苏利的航海时计，交流发电机对着法拉第的感应铁环，金属与酸对着伏打电堆。适合初中、高中与选修拓展，
-            支持在馆内直接操作，也可全屏投屏上课。
+            力学、电磁、天体、声光、热学、化学六条线共 <strong>{SCHOOL_TOTAL} 个可交互仿真实验</strong>，每一项都标好了教材册别与章节
+            ——其中 <strong>{SCHOOL_CORE} 项</strong>落在人教版教材的对应章节内，其余标为「拓展」（黑洞、恒星演化之类超出课标的部分），
+            覆盖 {SCHOOL_BOOKS} 册教材。每个实验都挂着馆内对应的那件真仪器：单摆对着苏利的航海时计，交流发电机对着法拉第的感应铁环，
+            金属与酸对着伏打电堆。支持在馆内直接操作、按教材章节总览，以及导出教师索引表。
           </p>
         </div>
         <div className="lobby-provenance-actions">
