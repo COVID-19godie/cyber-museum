@@ -247,7 +247,7 @@ export function SchoolTrackView({ exhibitTitleById, onOpenExhibit, initialLabId 
             ——「教材内」指的是该项在人教版初中 / 高中教材里有明确对应的一节，「拓展」指的是超出课标、只作科普延伸的部分（黑洞、恒星演化）。 每个实验旁边都挂着博物馆里对应的那件真仪器：先用滑杆把公式玩坏，再去看人类怎么用真铁真玻璃把它做出来。
             站内 {counts.zmg} 项来自「ZMG Lab · 虚拟仿真实验室」的开源教学仿真集（南阳一中 张铭戈，公众号「戈悟志理琢瑷成器」），原样内嵌、未改一行源码；{counts.phet} 项来自科罗拉多大学 PhET
             互动仿真（CC BY 4.0），以官方中文页面内嵌；{counts.duffy} 项来自波士顿大学物理系 Andrew Duffy 的 HTML5
-            仿真，<strong style={{ color: 'var(--ink)' }}>界面为英文</strong>，用来补 PhET 中文缺页的压强与浮力。
+            仿真，<strong style={{ color: 'var(--ink)' }}>界面为英文</strong>，用来补 PhET 中文缺页的部分（压强与浮力、动量、热力学、原子核、电磁振荡）。
           </p>
         </div>
       </div>
