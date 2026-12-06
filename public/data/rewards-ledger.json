@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:50:13.734Z",
+  "generatedAt": "2026-12-06T01:40:08.727Z",
   "levels": [
     {
       "level": 1,
@@ -32,17 +32,17 @@
       "minXp": 3000
     }
   ],
-  "totalCurators": 6,
+  "totalCurators": 10,
   "curators": [
     {
       "id": "COVID-19godie",
       "kind": "human",
-      "curationXp": 11765,
+      "curationXp": 13010,
       "ingestXp": 0,
-      "totalXp": 11765,
-      "archivesCount": 168,
-      "essaysCount": 168,
-      "widgetsCount": 1,
+      "totalXp": 13010,
+      "archivesCount": 186,
+      "essaysCount": 186,
+      "widgetsCount": 2,
       "curationsCount": 0,
       "ingestedItemsCount": 0,
       "claimsCompleted": 0,
@@ -96,17 +96,74 @@
     {
       "id": "museum-core",
       "kind": "human",
-      "curationXp": 700,
+      "curationXp": 1100,
       "ingestXp": 0,
-      "totalXp": 700,
+      "totalXp": 1100,
       "archivesCount": 0,
       "essaysCount": 0,
       "widgetsCount": 0,
-      "curationsCount": 7,
+      "curationsCount": 11,
       "ingestedItemsCount": 0,
       "claimsCompleted": 0,
       "badges": [
         "专题策展大师"
+      ],
+      "level": 4,
+      "rankTitle": "首席研究员",
+      "nextLevelXp": 1600
+    },
+    {
+      "id": "smithsonian-ingest-agent",
+      "kind": "agent",
+      "curationXp": 0,
+      "ingestXp": 588,
+      "totalXp": 588,
+      "archivesCount": 0,
+      "essaysCount": 0,
+      "widgetsCount": 0,
+      "curationsCount": 0,
+      "ingestedItemsCount": 1374,
+      "claimsCompleted": 1,
+      "badges": [
+        "万件开拓者"
+      ],
+      "level": 3,
+      "rankTitle": "展区策展人",
+      "nextLevelXp": 800
+    },
+    {
+      "id": "met-cleveland-ingest-agent",
+      "kind": "agent",
+      "curationXp": 0,
+      "ingestXp": 565,
+      "totalXp": 565,
+      "archivesCount": 0,
+      "essaysCount": 0,
+      "widgetsCount": 0,
+      "curationsCount": 0,
+      "ingestedItemsCount": 570,
+      "claimsCompleted": 1,
+      "badges": [
+        "万件开拓者"
+      ],
+      "level": 3,
+      "rankTitle": "展区策展人",
+      "nextLevelXp": 800
+    },
+    {
+      "id": "wikidata-ingest-agent",
+      "kind": "agent",
+      "curationXp": 0,
+      "ingestXp": 560,
+      "totalXp": 560,
+      "archivesCount": 0,
+      "essaysCount": 0,
+      "widgetsCount": 0,
+      "curationsCount": 0,
+      "ingestedItemsCount": 459,
+      "claimsCompleted": 1,
+      "badges": [
+        "万件开拓者"
       ],
       "level": 3,
       "rankTitle": "展区策展人",
@@ -130,6 +187,25 @@
       "level": 3,
       "rankTitle": "展区策展人",
       "nextLevelXp": 800
+    },
+    {
+      "id": "Antigravity",
+      "kind": "human",
+      "curationXp": 165,
+      "ingestXp": 0,
+      "totalXp": 165,
+      "archivesCount": 2,
+      "essaysCount": 2,
+      "widgetsCount": 2,
+      "curationsCount": 0,
+      "ingestedItemsCount": 0,
+      "claimsCompleted": 0,
+      "badges": [
+        "交互工匠"
+      ],
+      "level": 2,
+      "rankTitle": "档案修复师",
+      "nextLevelXp": 350
     },
     {
       "id": "Caleb0796",

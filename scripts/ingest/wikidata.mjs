@@ -2,6 +2,7 @@ import { fetchJson, getBranchMeta, loadKnownDedupIds, parseCliArgs, parseYear, t
 
 const cli = parseCliArgs(process.argv.slice(2), {
   out: 'ingest/raw-wikidata-heritage.json',
+  mode: 'default',
   limit: 500,
   branch: 'instruments',
   zone: 'optics-astronomy',
@@ -71,6 +72,104 @@ const DEFAULT_SPARQL_QUERIES = [
   },
 ];
 
+const WAVE2_SPARQL_QUERIES = [
+  {
+    name: 'botany-natural-history',
+    branch: 'bioscience',
+    zone: 'botany-natural-history',
+    sparql: `
+      SELECT DISTINCT ?item ?itemLabelEn ?itemLabelZh ?inception ?image WHERE {
+        VALUES ?type { wd:Q167346 wd:Q181916 }
+        ?item wdt:P31 ?type .
+        ?item wdt:P18 ?image .
+        OPTIONAL { ?item wdt:P571 ?inception . }
+        ?item rdfs:label ?itemLabelEn . FILTER(LANG(?itemLabelEn) = "en")
+        OPTIONAL { ?item rdfs:label ?itemLabelZh . FILTER(LANG(?itemLabelZh) = "zh") }
+      } LIMIT 100
+    `,
+  },
+  {
+    name: 'earth-paleontology-wave2',
+    branch: 'bioscience',
+    zone: 'earth-paleontology',
+    sparql: `
+      SELECT DISTINCT ?item ?itemLabelEn ?itemLabelZh ?inception ?image WHERE {
+        VALUES ?type { wd:Q60186 wd:Q1121149 wd:Q213250 }
+        ?item wdt:P31 ?type .
+        ?item wdt:P18 ?image .
+        OPTIONAL { ?item wdt:P575 ?inception . }
+        OPTIONAL { ?item wdt:P571 ?inception . }
+        ?item rdfs:label ?itemLabelEn . FILTER(LANG(?itemLabelEn) = "en")
+        OPTIONAL { ?item rdfs:label ?itemLabelZh . FILTER(LANG(?itemLabelZh) = "zh") }
+      } LIMIT 100
+    `,
+  },
+  {
+    name: 'personal-computing-retro',
+    branch: 'computing',
+    zone: 'personal-computing-retro',
+    sparql: `
+      SELECT DISTINCT ?item ?itemLabelEn ?itemLabelZh ?inception ?image WHERE {
+        VALUES ?type { wd:Q473708 wd:Q16338 }
+        ?item wdt:P31 ?type .
+        ?item wdt:P18 ?image .
+        OPTIONAL { ?item wdt:P571 ?inception . }
+        OPTIONAL { ?item wdt:P577 ?inception . }
+        ?item rdfs:label ?itemLabelEn . FILTER(LANG(?itemLabelEn) = "en")
+        OPTIONAL { ?item rdfs:label ?itemLabelZh . FILTER(LANG(?itemLabelZh) = "zh") }
+      } LIMIT 100
+    `,
+  },
+  {
+    name: 'photography-cinema',
+    branch: 'industrial',
+    zone: 'photography-cinema',
+    sparql: `
+      SELECT DISTINCT ?item ?itemLabelEn ?itemLabelZh ?inception ?image WHERE {
+        VALUES ?type { wd:Q15328 wd:Q161408 wd:Q313600 }
+        ?item wdt:P31 ?type .
+        ?item wdt:P18 ?image .
+        OPTIONAL { ?item wdt:P571 ?inception . }
+        OPTIONAL { ?item wdt:P577 ?inception . }
+        ?item rdfs:label ?itemLabelEn . FILTER(LANG(?itemLabelEn) = "en")
+        OPTIONAL { ?item rdfs:label ?itemLabelZh . FILTER(LANG(?itemLabelZh) = "zh") }
+      } LIMIT 100
+    `,
+  },
+  {
+    name: 'rail-maritime-transport',
+    branch: 'industrial',
+    zone: 'rail-maritime-transport',
+    sparql: `
+      SELECT DISTINCT ?item ?itemLabelEn ?itemLabelZh ?inception ?image WHERE {
+        VALUES ?type { wd:Q171043 wd:Q128529 wd:Q178540 }
+        ?item wdt:P31 ?type .
+        ?item wdt:P18 ?image .
+        OPTIONAL { ?item wdt:P571 ?inception . }
+        OPTIONAL { ?item wdt:P729 ?inception . }
+        ?item rdfs:label ?itemLabelEn . FILTER(LANG(?itemLabelEn) = "en")
+        OPTIONAL { ?item rdfs:label ?itemLabelZh . FILTER(LANG(?itemLabelZh) = "zh") }
+      } LIMIT 100
+    `,
+  },
+  {
+    name: 'print-mechanics-power',
+    branch: 'industrial',
+    zone: 'print-mechanics-power',
+    sparql: `
+      SELECT DISTINCT ?item ?itemLabelEn ?itemLabelZh ?inception ?image WHERE {
+        VALUES ?type { wd:Q144334 wd:Q12760 wd:Q46335 }
+        ?item wdt:P31 ?type .
+        ?item wdt:P18 ?image .
+        OPTIONAL { ?item wdt:P571 ?inception . }
+        OPTIONAL { ?item wdt:P577 ?inception . }
+        ?item rdfs:label ?itemLabelEn . FILTER(LANG(?itemLabelEn) = "en")
+        OPTIONAL { ?item rdfs:label ?itemLabelZh . FILTER(LANG(?itemLabelZh) = "zh") }
+      } LIMIT 100
+    `,
+  },
+];
+
 const SPARQL_QUERIES = cli.query
   ? cli.query
       .split(',')
@@ -102,7 +201,9 @@ const SPARQL_QUERIES = cli.query
           `,
         };
       })
-  : DEFAULT_SPARQL_QUERIES;
+  : cli.mode === 'wave2'
+    ? WAVE2_SPARQL_QUERIES
+    : DEFAULT_SPARQL_QUERIES;
 
 const items = [];
 const seenQids = new Set();

@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T14:50:13.780Z",
+  "generatedAt": "2026-12-06T01:40:08.790Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
-  "totalIndexedExhibits": 22004,
+  "totalIndexedExhibits": 23815,
   "totalZones": 28,
   "openClaims": [],
   "topNeededZones": [
@@ -14,30 +14,14 @@
         "zh": "本草图谱、植物标本与博物学",
         "en": "Botany & Natural History"
       },
-      "currentCount": 1606,
+      "currentCount": 1910,
       "targetCount": 4000,
-      "gap": 2394,
+      "gap": 2090,
       "recommendedSources": [
         "Smithsonian NMNH",
         "Kew Gardens",
         "Rijksmuseum",
         "BHL"
-      ]
-    },
-    {
-      "branch": "bioscience",
-      "zone": "earth-paleontology",
-      "name": {
-        "zh": "地球物理、深海与古生物",
-        "en": "Earth, Ocean & Fossils"
-      },
-      "currentCount": 1902,
-      "targetCount": 4000,
-      "gap": 2098,
-      "recommendedSources": [
-        "Smithsonian NMNH",
-        "Natural History Museum UK",
-        "Wikidata"
       ]
     },
     {
@@ -63,9 +47,9 @@
         "zh": "个人微机与图形界面黎明",
         "en": "Personal Computing & GUI"
       },
-      "currentCount": 1104,
+      "currentCount": 1146,
       "targetCount": 3000,
-      "gap": 1896,
+      "gap": 1854,
       "recommendedSources": [
         "CHM",
         "Living Computers",
@@ -103,6 +87,22 @@
         "NASA 3D",
         "Smithsonian NASM",
         "Wikidata"
+      ]
+    },
+    {
+      "branch": "instruments",
+      "zone": "electromagnetism-nuclear",
+      "name": {
+        "zh": "电磁学、核物理与高能粒子",
+        "en": "Electromagnetism & Particle Physics"
+      },
+      "currentCount": 774,
+      "targetCount": 2500,
+      "gap": 1726,
+      "recommendedSources": [
+        "Science Museum Group UK",
+        "CERN Open Data",
+        "Smithsonian NMAH"
       ]
     }
   ],

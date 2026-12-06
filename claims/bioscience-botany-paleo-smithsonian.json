@@ -1,0 +1,14 @@
+{
+  "id": "bioscience-botany-paleo-smithsonian",
+  "branch": "bioscience",
+  "zone": "botany-natural-history",
+  "source": "Smithsonian Open Access (NMNHBOTANY, NMNHPALEO, NMNHMINSCI)",
+  "scope": "Ingest Smithsonian NMNH botany (botany-natural-history) and paleontology/mineralogy (earth-paleontology) records with online image media.",
+  "status": "completed",
+  "assignee": "smithsonian-ingest-agent",
+  "assigneeType": "agent",
+  "targetItems": 1600,
+  "ingestedItems": 1374,
+  "updatedAt": "2026-12-06",
+  "notes": "Reconciled 800 items in ingest/smithsonian-nmnh-botany.json and 574 items in ingest/smithsonian-nmnh-paleo.json (paleo query hit DEMO_KEY HTTP 429 at start=1000)."
+}

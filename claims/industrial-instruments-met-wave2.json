@@ -1,0 +1,19 @@
+{
+  "id": "industrial-instruments-met-wave2",
+  "branch": "industrial",
+  "zone": "photography-cinema",
+  "source": "Cleveland Museum of Art & The Met Open Access",
+  "scope": "Wave 2 CC0 ingestion across industrial/photography-cinema (138), instruments/horology-navigation (182), and industrial/print-mechanics-power (250)",
+  "status": "completed",
+  "assignee": "met-cleveland-ingest-agent",
+  "assigneeType": "agent",
+  "targetItems": 1000,
+  "ingestedItems": 570,
+  "updatedAt": "2026-12-06",
+  "notes": "Wave 2 ingested 570 unique CC0 items (559 Cleveland Museum of Art, 11 The Met; 734 raw -> 570 reconciled, 164 conflicts skipped) via scripts/ingest/met-cleveland.mjs --mode wave2 -> ingest/met-cleveland-wave2.json",
+  "acceptanceCriteria": [
+    "CC0 Open Access",
+    "含有效 officialPage 与非空中文标题",
+    "通过 reconcile.mjs 0-Token 查重且显式设置 branch/zone"
+  ]
+}

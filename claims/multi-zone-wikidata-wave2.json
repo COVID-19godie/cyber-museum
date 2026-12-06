@@ -1,0 +1,14 @@
+{
+  "id": "multi-zone-wikidata-wave2",
+  "branch": "industrial",
+  "zone": "rail-maritime-transport",
+  "source": "Wikidata SPARQL (mode=wave2)",
+  "scope": "Multi-zone Wikidata SPARQL wave2 ingestion covering bioscience/botany-natural-history, bioscience/earth-paleontology, computing/personal-computing-retro, industrial/photography-cinema, industrial/rail-maritime-transport, and industrial/print-mechanics-power",
+  "status": "completed",
+  "assignee": "wikidata-ingest-agent",
+  "assigneeType": "agent",
+  "targetItems": 459,
+  "ingestedItems": 459,
+  "updatedAt": "2026-12-06",
+  "notes": "Reconciled 473 raw Wikidata SPARQL candidates -> 459 unique items (14 conflicts skipped, 0 low-confidence) into ingest/wikidata-wave2.json."
+}
