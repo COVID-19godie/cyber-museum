@@ -129,6 +129,26 @@ export function App() {
   }, []);
 
   useEffect(() => {
+    const onAgentMsg = (ev: MessageEvent) => {
+      const data = ev.data;
+      if (!data || data.type !== 'MUSEUM_AGENT_CMD') return;
+      const { cmd, payload = {} } = data;
+      if (cmd === 'goExhibit' && payload.id) {
+        window.location.hash = `#/exhibit/${payload.id}`;
+      } else if (cmd === 'goStory' && payload.id) {
+        window.location.hash = `#/story/${payload.id}`;
+      } else if (cmd === 'goPavilion' && payload.branch) {
+        const mode = payload.mode ? `/${payload.mode}` : '';
+        window.location.hash = `#/pavilion/${payload.branch}${mode}`;
+      } else if (cmd === 'goLobby') {
+        window.location.hash = '#/';
+      }
+    };
+    window.addEventListener('message', onAgentMsg);
+    return () => window.removeEventListener('message', onAgentMsg);
+  }, []);
+
+  useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
@@ -161,24 +181,37 @@ export function App() {
         (transientExhibit?.id === route.exhibitId ? transientExhibit : undefined)
       : undefined;
 
+  const isEmbed = new URLSearchParams(window.location.search).get('embed') === '1';
+
   return (
     <>
-      <TopNav
-        route={route}
-        theme={theme}
-        archiveCounts={archiveCounts}
-        museumCount={museums.length}
-        replicaCount={LEGACY_REPLICAS.length}
-        schoolCount={SCHOOL_LAB.length}
-        onNavigate={(r) => {
-          setReplicaFocus(undefined);
-          navigate(r);
-        }}
-        onToggleTheme={() => setTheme((t) => (t === 'daylight' ? 'space' : 'daylight'))}
-        onOpenTimeline={() => setTimelineOpen(true)}
-        onOpenSearch={() => setSearchOpen(true)}
-        repoUrl={REPO_URL}
-      />
+      {isEmbed && (
+        <style>{`
+          .stage-shell { padding: 0 !important; margin: 0 !important; max-width: none !important; height: 100vh !important; }
+          .stage-shell > :not(.stage-layout) { display: none !important; }
+          .stage-layout { display: block !important; height: 100vh !important; padding: 0 !important; margin: 0 !important; }
+          .stage-plaque { display: none !important; }
+          .stage-viewport { width: 100vw !important; height: 100vh !important; min-height: 100vh !important; border-radius: 0 !important; border: 0 !important; }
+        `}</style>
+      )}
+      {!isEmbed && (
+        <TopNav
+          route={route}
+          theme={theme}
+          archiveCounts={archiveCounts}
+          museumCount={museums.length}
+          replicaCount={LEGACY_REPLICAS.length}
+          schoolCount={SCHOOL_LAB.length}
+          onNavigate={(r) => {
+            setReplicaFocus(undefined);
+            navigate(r);
+          }}
+          onToggleTheme={() => setTheme((t) => (t === 'daylight' ? 'space' : 'daylight'))}
+          onOpenTimeline={() => setTimelineOpen(true)}
+          onOpenSearch={() => setSearchOpen(true)}
+          repoUrl={REPO_URL}
+        />
+      )}
 
       {route.view === 'lobby' && (
         <EditorialLobby

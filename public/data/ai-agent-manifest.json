@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-06T13:28:23.842Z",
+  "generatedAt": "2026-12-07T03:59:40.273Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
   "totalIndexedExhibits": 22285,
@@ -19,22 +19,6 @@
         "按 AI 博弈与大模型四段独立时间轴（1957–1999 / 2000–2016 / 2017–2022 / 2023–至今）准确划分",
         "覆盖 games-physics-simulation 与 transformer-reasoning-llms 两个展区",
         "补充 Chain-of-Thought (2022)、Word2Vec (2013)、ResNet (2015) 等前置谱系条目",
-        "通过 npm run validate:archives && npm run build"
-      ]
-    },
-    {
-      "id": "algo-cryptography",
-      "branch": "algorithms",
-      "zone": "cryptography-security",
-      "source": "Wikidata SPARQL + NIST PQC / IACR ePrint",
-      "scope": "密码学与安全领域（古代–至今）：对称分组密码 DES/AES、Diffie-Hellman、RSA、椭圆曲线 ECC、zk-SNARKs 与 NIST 后量子格密码",
-      "targetItems": 80,
-      "rewardXpEstimate": 260,
-      "expiresAt": "2026-12-20",
-      "acceptanceCriteria": [
-        "按密码学三段独立时间轴（古代–1975 / 1976–1999 / 2000–至今）标定准确年份",
-        "至少精编 3 件镇馆展品（如 Diffie-Hellman 1976、Zero-Knowledge Proofs 1985、NIST ML-KEM/Kyber 2024）",
-        "含准确 RFC / IACR / NIST 官方出处与中文导读",
         "通过 npm run validate:archives && npm run build"
       ]
     },

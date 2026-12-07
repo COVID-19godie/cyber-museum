@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:28:23.773Z",
+  "generatedAt": "2026-12-07T03:59:39.869Z",
   "levels": [
     {
       "level": 1,
@@ -113,6 +113,25 @@
       "nextLevelXp": 1600
     },
     {
+      "id": "scripts/ingest/seed-wave.mjs",
+      "kind": "agent",
+      "curationXp": 0,
+      "ingestXp": 596,
+      "totalXp": 596,
+      "archivesCount": 0,
+      "essaysCount": 0,
+      "widgetsCount": 0,
+      "curationsCount": 0,
+      "ingestedItemsCount": 181,
+      "claimsCompleted": 1,
+      "badges": [
+        "万件开拓者"
+      ],
+      "level": 3,
+      "rankTitle": "展区策展人",
+      "nextLevelXp": 800
+    },
+    {
       "id": "smithsonian-ingest-agent",
       "kind": "agent",
       "curationXp": 0,
@@ -206,25 +225,6 @@
       "level": 3,
       "rankTitle": "展区策展人",
       "nextLevelXp": 800
-    },
-    {
-      "id": "scripts/ingest/seed-wave.mjs",
-      "kind": "agent",
-      "curationXp": 0,
-      "ingestXp": 322,
-      "totalXp": 322,
-      "archivesCount": 0,
-      "essaysCount": 0,
-      "widgetsCount": 0,
-      "curationsCount": 0,
-      "ingestedItemsCount": 101,
-      "claimsCompleted": 1,
-      "badges": [
-        "万件开拓者"
-      ],
-      "level": 2,
-      "rankTitle": "档案修复师",
-      "nextLevelXp": 350
     },
     {
       "id": "Antigravity",
