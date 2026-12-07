@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <title>传送带模型：动力学与能量仿真实验室 (物理修正版)</title>
     
-    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/KaTeX/0.16.9/katex.min.css">
-    <script src="https://cdn.bootcdn.net/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-    <script src="https://cdn.bootcdn.net/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+    <link rel="stylesheet" href="../_vendor/katex-0.16.9/katex.min.css">
+    <script src="../_vendor/katex-0.16.9/katex.min.js"></script>
+    <script src="../_vendor/katex-0.16.9/auto-render.min.js"></script>
 
     <style>
         :root { --primary: #2c3e50; --accent: #e67e22; --bg: #f8f9fa; }
@@ -114,7 +114,9 @@
 
     function refreshMath() {
         if (typeof renderMathInElement === 'function') {
-            renderMathInElement(document.getElementById('formula-box'), {
+            // 原来只渲染 #formula-box，导致统计卡片与参数面板里的 $v$、$\theta$、$\mu$ 原样漏成源码；
+            // 改为整页渲染（KaTeX 自带 ignoredTags，会跳过 script/style/textarea/pre/code）。
+            renderMathInElement(document.body, {
                 delimiters: [ {left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false} ],
                 throwOnError: false
             });

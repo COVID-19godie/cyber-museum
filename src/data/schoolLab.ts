@@ -62,7 +62,11 @@ export const SCHOOL_SUBJECTS: Record<SchoolSubject, { label: string; color: stri
 };
 
 export const SCHOOL_SOURCES: Record<SchoolSource, { label: string; hint: string; license: string }> = {
-  zmg: { label: 'ZMG Lab', hint: '站内自托管仿真，原样内嵌、不改源码', license: '作者授权站内托管' },
+  zmg: {
+    label: 'ZMG Lab',
+    hint: '站内自托管仿真 · 原样内嵌不改源码 · 依赖已本地化，断网可运行',
+    license: '作者授权站内托管',
+  },
   phet: {
     label: 'PhET',
     hint: '科罗拉多大学 PhET 互动仿真 · CC BY 4.0 · 官方中文页面内嵌',
@@ -197,23 +201,6 @@ const ZMG_LAB: SchoolLabItem[] = [
     concepts: ['动能定理', '重力势能与弹性势能', '机械能守恒的条件', '摩擦生热 Q = f·Δs相对'],
     interaction: '调节质量、高度、摩擦与初速，对照实时能量柱状图与总量曲线。',
     relatedIds: ['galileo-projectile-motion-1638', 'newton-gravity-cavendish-1798'],
-  },
-  {
-    id: 'electrodynamics_1',
-    title: '电场运动基础',
-    subtitle: 'Charged particle in a field · ZMG Lab',
-    source: 'zmg',
-    entry: 'electrodynamics_1/index.html',
-    subject: 'electricity',
-    stage: '高中',
-    scope: 'core',
-    book: '必修第三册',
-    chapter: '第十章 静电场中的能量',
-    blurb:
-      '单个带电体在匀强电场里怎么走，取决于初速度与场的方向夹角：平行加速、垂直偏转、斜射走抛物线。这是一切「复合场」题的地基。',
-    concepts: ['电场力 F = qE', '类平抛运动的分解', '加速度与荷质比', '偏转位移与出场速度'],
-    interaction: '设定场强、电量、质量与初速度方向，观察轨迹与速度分解。',
-    relatedIds: ['coulomb-torsion-balance-1785', 'faraday-electric-field-lines'],
   },
   {
     id: 'electrodynamics_2D',

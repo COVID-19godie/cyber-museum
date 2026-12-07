@@ -23,7 +23,23 @@
   - `external-dossier`：无 `iframe` 黑屏的原生馆藏档案与溯源直达。
 - **双层观展体验**：编辑策展杂志流首页 + 侧边时间轴抽屉 + Scrollytelling 专题演进长卷 + 单品舞台因果链与同台对比。
 - **数字复刻与开源模拟特区**：完整保留 72 件 GitHub 开源拟物硬件与算法沙箱，重型资产独立托管于 [cyber-museum-assets](https://github.com/COVID-19godie/cyber-museum-assets)。
-- **中学专项（可交互教学仿真）**：**87 个**物理/化学/热学仿真实验，每一项都标注了**教材册别与章节**（人教版初中八上/八下/九年级、高中必修一至三、选择性必修一至三、九年级化学），并用 `scope: core | extend` 严格区分**教材内**（83 项，教材有明确对应章节）与**拓展**（4 项，黑洞与恒星演化等超出课标内容），页面上可一键切换。每个实验都与馆内对应仪器档案互相链接（单摆 ↔ 苏利航海时计、交流发电机 ↔ 法拉第感应铁环、金属与酸 ↔ 伏打电堆……）；提供**按教材章节总览**与**教师索引表**（可导出 CSV / 复制 Markdown）。来源分三处并逐个实测：**20 项**原样内嵌自「ZMG Lab · 虚拟仿真实验室」开源教学仿真集，**55 项**内嵌科罗拉多大学 **PhET** 官方中文页面（CC BY 4.0），**12 项**内嵌波士顿大学物理系 Andrew Duffy 的 HTML5 仿真（英文界面，补 PhET 中文缺页的压强浮力、动量、热力学、原子核与电磁振荡，卡片标注 `EN`）。全部条目均实测 HTTP 200 且无 `X-Frame-Options` / `CSP frame-ancestors`；原清单 4 个缺文件的模块由 PhET 顶替，缺口与替换关系在页面上明示。
+- **中学专项（可交互教学仿真）**：**86 个**物理/化学/热学仿真实验，每一项都标注了**教材册别与章节**（人教版初中八上/八下/九年级、高中必修一至三、选择性必修一至三、九年级化学），并用 `scope: core | extend` 严格区分**教材内**（82 项，教材有明确对应章节）与**拓展**（4 项，黑洞与恒星演化等超出课标内容），页面上可一键切换。每个实验都与馆内对应仪器档案互相链接（单摆 ↔ 苏利航海时计、交流发电机 ↔ 法拉第感应铁环、金属与酸 ↔ 伏打电堆……）；提供**按教材章节总览**与**教师索引表**（可导出 CSV / 复制 Markdown）。来源分三处并逐个实测：**19 项**原样内嵌自「ZMG Lab · 虚拟仿真实验室」开源教学仿真集，**55 项**内嵌科罗拉多大学 **PhET** 官方中文页面（CC BY 4.0），**12 项**内嵌波士顿大学物理系 Andrew Duffy 的 HTML5 仿真（英文界面，补 PhET 中文缺页的压强浮力、动量、热力学、原子核与电磁振荡，卡片标注 `EN`）。全部条目均实测 HTTP 200 且无 `X-Frame-Options` / `CSP frame-ancestors`；原清单 4 个缺文件的模块由 PhET 顶替，缺口与替换关系在页面上明示。站内那 19 项的外链依赖（three.js、Chart.js、MathJax、KaTeX）已全部下载到 `public/school-lab/_vendor/` 并改写为相对路径，**断网也能完整运行**。这 20 项逐一体检的过程、移除的两项与四处修法见 [`docs/SCHOOL_LAB_AUDIT.md`](docs/SCHOOL_LAB_AUDIT.md)。
+
+> 本地验收这些仿真**必须走 HTTP**（`python3 -m http.server` 之类），不能直接双击 `file://` 打开——`file://` 下 ES module 与 importmap 会被 CORS 拦死，`black_hole` 与 `star_evolution_high` 会永久停在「正在初始化物理引擎…」，看着像坏页其实不是。
+
+### 把外部仿真集收进仓库
+
+`scripts/harvest-aiphysophil.mjs` 负责把 aiphysophil 平台（`/api/runtime/webapps/<id>/index.html` 那套）的仿真整批收进 `ingest/aiphysophil/`，产出 `manifest.json`（id / 入口 / 体积 / sha256 / 资源清单），只搬文件不改源码：
+
+```bash
+# 站点在线时直接抓（探测 id，只跟同源资源，外链域名单独列出待人工确认）
+node scripts/harvest-aiphysophil.mjs --crawl https://www.aiphysophil.tech --max 400
+
+# 站点离线时，从跑 docker compose 的宿主机把存储卷导出来再导入
+docker cp "$(docker compose -f docker-compose.deploy.yml ps -q backend)":/app/storage ./aiphysophil-storage
+node scripts/harvest-aiphysophil.mjs --from-dir ./aiphysophil-storage
+```
+
 
 ## 策展与交互资源规范（重要）
 - **保留互动仿真接口，但严格分级准入**：
