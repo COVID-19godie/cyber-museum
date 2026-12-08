@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "nerf-2020",
+  "branch": "algorithms",
+  "zone": "computer-graphics-rendering",
+  "provenanceType": "authoritative",
+  "wikidataQid": "Q121362472",
+  "year": 2020,
+  "yearLabel": "2020",
+  "title": {
+    "zh": "NeRF：神经辐射场与可微体渲染",
+    "en": "NeRF: Neural Radiance Fields for View Synthesis"
+  },
+  "subtitle": {
+    "zh": "用一个 MLP 记住整个场景的密度与颜色，从几十张照片合成任意新视角",
+    "en": "Encoding a scene's density and colour in a single MLP for photorealistic novel-view synthesis"
+  },
+  "institution": {
+    "name": "UC Berkeley / Google Research · ECCV 2020",
+    "accessionNumber": "ECCV-2020-NERF",
+    "country": "USA"
+  },
+  "license": "MIT（论文配图，作者发布于 Wikimedia Commons）",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://arxiv.org/abs/2003.08934",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Neural_radiance_fields_nerf_pipeline.jpg"
+  },
+  "specs": [
+    {
+      "label": "发表出处",
+      "value": "ECCV 2020；arXiv:2003.08934（2020 年 3 月 19 日提交）"
+    },
+    {
+      "label": "场景表示",
+      "value": "MLP F_Θ: (x, y, z, θ, φ) → (RGB, σ)，位置编码 γ(p) 取 L = 10 个频带、方向取 L = 4 个"
+    },
+    {
+      "label": "渲染方式",
+      "value": "沿相机射线做体渲染积分 C = ∫ T(t) σ(t) c(t) dt 的分层数值求积，粗网络 + 细网络两阶段重要性采样"
+    },
+    {
+      "label": "输入规模",
+      "value": "每个场景约 100–300 张带位姿照片，单场景训练数小时（2020 年 V100）"
+    }
+  ],
+  "summary": {
+    "zh": "2020 年，UC Berkeley 与 Google Research 的 Ben Mildenhall 等人提出 NeRF：不再用网格、点云或体素表示场景，而是训练一个多层感知机，把空间坐标与视线方向映射为颜色和体密度，再用可微体渲染把 3D 表示与 2D 图像端到端连起来。仅凭几十张照片，就能合成出连镜面反光与半透明烟雾都正确的视角，把「从照片重建三维」从几何难题改写成了优化问题。",
+    "en": "NeRF (ECCV 2020) represents a scene as a continuous volumetric radiance field regressed by an MLP and rendered differentiably, enabling photorealistic novel-view synthesis from a few dozen photographs and launching the neural-rendering era."
+  },
+  "lineage": {
+    "follows": ["kajiya-rendering-equation"],
+    "precedes": ["3d-gaussian-splatting-2023"]
+  },
+  "tags": [
+    "NeRF",
+    "Neural Rendering",
+    "Volume Rendering",
+    "Novel View Synthesis",
+    "ECCV"
+  ],
+  "contributors": ["COVID-19godie"]
+}

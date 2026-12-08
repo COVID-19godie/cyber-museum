@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-08T08:33:19.673Z",
-  "totalCount": 22393,
+  "generatedAt": "2026-12-08T11:16:34.183Z",
+  "totalCount": 22391,
   "byBranch": {
     "aerospace": 3018,
     "computing": 2795,
     "instruments": 3498,
     "industrial": 5804,
     "bioscience": 6729,
-    "algorithms": 549
+    "algorithms": 547
   },
   "zones": [
     {
@@ -72,6 +72,14 @@
     },
     {
       "branch": "algorithms",
+      "zone": "computer-graphics-rendering",
+      "count": 120,
+      "chunks": [
+        "./data/shards/algorithms/computer-graphics-rendering/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "algorithms",
       "zone": "games-physics-simulation",
       "count": 17,
       "chunks": [
@@ -120,26 +128,18 @@
     },
     {
       "branch": "algorithms",
-      "zone": "vectors-linear-algebra",
-      "count": 48,
-      "chunks": [
-        "./data/shards/algorithms/vectors-linear-algebra/chunk-000.json"
-      ]
-    },
-    {
-      "branch": "algorithms",
-      "zone": "computer-graphics-rendering",
-      "count": 122,
-      "chunks": [
-        "./data/shards/algorithms/computer-graphics-rendering/chunk-000.json"
-      ]
-    },
-    {
-      "branch": "algorithms",
       "zone": "cryptography-security",
       "count": 93,
       "chunks": [
         "./data/shards/algorithms/cryptography-security/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "algorithms",
+      "zone": "vectors-linear-algebra",
+      "count": 48,
+      "chunks": [
+        "./data/shards/algorithms/vectors-linear-algebra/chunk-000.json"
       ]
     },
     {

@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "3d-gaussian-splatting-2023",
+  "branch": "algorithms",
+  "zone": "computer-graphics-rendering",
+  "provenanceType": "authoritative",
+  "wikidataQid": "Q130711495",
+  "year": 2023,
+  "yearLabel": "2023",
+  "title": {
+    "zh": "3D 高斯泼溅：显式辐射场的实时渲染",
+    "en": "3D Gaussian Splatting for Real-Time Radiance Field Rendering"
+  },
+  "subtitle": {
+    "zh": "用数百万颗各向异性高斯球替代神经网络，把神经渲染从「秒级出帧」推到 1080p 实时",
+    "en": "Millions of anisotropic Gaussians replace the MLP, bringing radiance fields to real-time 1080p"
+  },
+  "institution": {
+    "name": "Inria / Université Côte d'Azur · ACM SIGGRAPH 2023",
+    "accessionNumber": "SIGGRAPH-2023-3DGS",
+    "country": "France"
+  },
+  "license": "CC BY 4.0（论文配图，作者发布于 Wikimedia Commons）",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://arxiv.org/abs/2308.04079",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/3D_Gaussian_Splatting_Methodology.svg"
+  },
+  "specs": [
+    {
+      "label": "发表出处",
+      "value": "ACM Transactions on Graphics 42(4)，SIGGRAPH 2023；arXiv:2308.04079（2023 年 8 月 8 日）"
+    },
+    {
+      "label": "场景表示",
+      "value": "数百万个各向异性 3D 高斯：位置 μ、协方差 Σ（由缩放 s 与旋转四元数 q 参数化）、不透明度 α、球谐系数（视角相关颜色）"
+    },
+    {
+      "label": "初始化与生长",
+      "value": "以 SfM 稀疏点云初始化；自适应密度控制按视空间梯度克隆小高斯、分裂大高斯，并剔除近乎透明者"
+    },
+    {
+      "label": "渲染",
+      "value": "按深度排序后做 16×16 瓦片光栅化，逐像素前向 alpha 混合，可微；1080p 下 30 fps 以上"
+    },
+    {
+      "label": "训练成本",
+      "value": "单场景约 30–60 分钟（A6000），训练完即为可实时交互的显式资产"
+    }
+  ],
+  "summary": {
+    "zh": "2023 年，Inria 的 Bernhard Kerbl、Georgios Kopanas、Thomas Leimkühler 与 George Drettakis 在 SIGGRAPH 发表 3D Gaussian Splatting：放弃 NeRF 的隐式 MLP，改用数百万颗带位置、协方差、不透明度与球谐颜色的 3D 高斯显式表示场景，配合可微瓦片光栅化，在 1080p 下达到 30 fps 以上的实时渲染，同时把训练时间从小时压到半小时。它让「照片级三维重建」第一次成为可以交互的产品体验。",
+    "en": "3D Gaussian Splatting (SIGGRAPH 2023) replaces NeRF's implicit MLP with millions of anisotropic Gaussians rasterized in a differentiable tile-based pass, achieving real-time 1080p rendering of radiance fields with 30-minute training."
+  },
+  "lineage": {
+    "follows": ["nerf-2020", "kajiya-rendering-equation"]
+  },
+  "tags": [
+    "3D Gaussian Splatting",
+    "Radiance Field",
+    "Real-Time Rendering",
+    "SIGGRAPH",
+    "Novel View Synthesis"
+  ],
+  "contributors": ["COVID-19godie"]
+}

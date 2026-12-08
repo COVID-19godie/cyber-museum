@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:33:19.820Z",
+  "generatedAt": "2026-12-08T11:16:34.308Z",
   "levels": [
     {
       "level": 1,
@@ -37,11 +37,11 @@
     {
       "id": "COVID-19godie",
       "kind": "human",
-      "curationXp": 15110,
+      "curationXp": 15460,
       "ingestXp": 0,
-      "totalXp": 15110,
-      "archivesCount": 216,
-      "essaysCount": 216,
+      "totalXp": 15460,
+      "archivesCount": 221,
+      "essaysCount": 221,
       "widgetsCount": 2,
       "curationsCount": 0,
       "ingestedItemsCount": 0,
@@ -123,7 +123,7 @@
       "widgetsCount": 0,
       "curationsCount": 0,
       "ingestedItemsCount": 289,
-      "claimsCompleted": 1,
+      "claimsCompleted": 3,
       "badges": [
         "万件开拓者"
       ],

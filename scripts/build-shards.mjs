@@ -95,6 +95,9 @@ const validZones = loadValidZoneSet('zones');
 // 不能互相抑制，只有档案才有资格接管批量条目。
 const flagshipBareAccessions = { ...dedupBareAccessions };
 const flagshipUrls = { ...dedupUrls };
+// 同一个 Wikidata QID 同样代表同一件藏品：精编档案声明 wikidataQid 后，
+// 采集批里指向同一实体的桩条目（官方页往往是 wikidata.org，与档案的期刊/arXiv 页不同）也要让位。
+const flagshipQids = { ...dedupQids };
 if (fs.existsSync('ingest')) {
   for (const f of fs.readdirSync('ingest')) {
     if (!f.endsWith('.json')) continue;
@@ -108,7 +111,10 @@ if (fs.existsSync('ingest')) {
       }
       const bare = normalizeBareAccession(item.accessionNumber);
       const pageUrl = normalizeUrl(item.officialPage);
-      const owner = (bare && flagshipBareAccessions[bare]) || (pageUrl && flagshipUrls[pageUrl]);
+      const owner =
+        (bare && flagshipBareAccessions[bare]) ||
+        (pageUrl && flagshipUrls[pageUrl]) ||
+        (item.wikidataQid && flagshipQids[item.wikidataQid]);
       if (owner) {
         suppressedByArchive.push(`${item.id} => ${owner}`);
         continue;

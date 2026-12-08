@@ -1,0 +1,62 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "zero-knowledge-proof-1985",
+  "branch": "algorithms",
+  "zone": "cryptography-security",
+  "provenanceType": "authoritative",
+  "wikidataQid": "Q191943",
+  "year": 1985,
+  "yearLabel": "1985",
+  "title": {
+    "zh": "零知识证明与交互式证明系统",
+    "en": "Zero-Knowledge Proofs & Interactive Proof Systems"
+  },
+  "subtitle": {
+    "zh": "《The Knowledge Complexity of Interactive Proof-Systems》：证明一件事，而不泄露这件事之外的任何信息",
+    "en": "Proving a statement while releasing nothing beyond its truth"
+  },
+  "institution": {
+    "name": "ACM Symposium on Theory of Computing (STOC)",
+    "accessionNumber": "STOC-1985-GMR",
+    "country": "USA"
+  },
+  "license": "论文原文 © ACM，仅作外链引用",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://doi.org/10.1145/22145.22178",
+    "image": null
+  },
+  "specs": [
+    {
+      "label": "发表出处",
+      "value": "Proceedings of the 17th ACM Symposium on Theory of Computing (STOC '85), pp. 291–304；期刊版 SIAM J. Comput. 18(1), 1989"
+    },
+    {
+      "label": "三条定义",
+      "value": "完备性（真命题可被说服）、可靠性（假命题无法被说服）、零知识性（验证者除「命题为真」外学不到任何东西）"
+    },
+    {
+      "label": "知识复杂度",
+      "value": "论文首次定义「证明过程中泄露的知识量」，零知识即知识复杂度为零的极端情形"
+    },
+    {
+      "label": "荣誉",
+      "value": "Goldwasser 与 Micali 因这一体系获 2012 年图灵奖"
+    }
+  ],
+  "summary": {
+    "zh": "1985 年 STOC 会议上，MIT 的 Shafi Goldwasser、Silvio Micali 与 UC Berkeley 的 Charles Rackoff 发表《The Knowledge Complexity of Interactive Proof-Systems》，把「证明」从静态的纸面验证改写为交互过程：证明者与验证者来回通信，验证者被说服，却学不到命题为真之外的任何信息。这篇论文定义了交互式证明系统、知识复杂度与零知识性，三十多年后长成 ZK-SNARK、ZK-Rollup 与可验证计算整条产业链。",
+    "en": "At STOC 1985, Goldwasser, Micali and Rackoff redefined proofs as interactive processes and introduced knowledge complexity, giving birth to zero-knowledge proofs — the foundation of modern zk-SNARKs and verifiable computation."
+  },
+  "lineage": {
+    "follows": ["diffie-hellman-1976", "rsa-public-key-cryptography"]
+  },
+  "tags": [
+    "Zero-Knowledge Proof",
+    "Interactive Proof",
+    "Complexity Theory",
+    "zk-SNARK",
+    "Cryptography"
+  ],
+  "contributors": ["COVID-19godie"]
+}

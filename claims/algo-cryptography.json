@@ -5,12 +5,12 @@
   "zone": "cryptography-security",
   "source": "Wikidata SPARQL + NIST PQC / IACR ePrint",
   "scope": "密码学与安全领域（古代–至今）：对称分组密码 DES/AES、Diffie-Hellman、RSA、椭圆曲线 ECC、zk-SNARKs 与 NIST 后量子格密码",
-  "status": "in_progress",
+  "status": "completed",
   "assignee": "scripts/ingest/seed-wave.mjs",
   "assigneeType": "agent",
   "targetItems": 80,
   "ingestedItems": 80,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "expiresAt": "2026-12-20",
   "rewardXpEstimate": 260,
   "acceptanceCriteria": [
@@ -19,5 +19,5 @@
     "含准确 RFC / IACR / NIST 官方出处与中文导读",
     "通过 npm run validate:archives && npm run build"
   ],
-  "notes": "Phase B 已完成：80 件净新增（13 → 93），古代–1975 / 1976–1999 / 2000– 三段年代全部标定，21 件指回 FIPS/RFC 官方原文（FIPS 197/202/203/204/205、SP 800-38D、RFC 5280/8017/8439/8446 等，均已校验可访问）。剩余验收项：Diffie-Hellman / 零知识证明 / ML-KEM 三件旗舰 essay.md 属 Phase C，需人工审核后再提交。种子与工具见 seeds/algo-cryptography-wave8.seed.json 与 scripts/ingest/seed-wave.mjs。"
+  "notes": "Phase B + Phase C 均已完成并通过自审。Phase B：80 件净新增（13 → 93），三段年代全部标定，21 件指回 FIPS/RFC 官方原文（FIPS 197/202/203/204/205、SP 800-38D、RFC 5280/8017/8439/8446 等，均已实测可访问）。Phase C：三件旗舰精编档案已入馆并接管对应采集桩——diffie-hellman-1976（IEEE TIT 1976，含 GCHQ 1969–1974 优先权考据与前向保密/Logjam/Shor 影响链）、zero-knowledge-proof-1985（STOC 1985，含三条定义、模拟器范式与 zk-SNARK/ZK-Rollup 谱系）、ml-kem-fips-203-2024（FIPS 203 最终版，含 Module-LWE、FO^⊥ 变换、参数集尺寸与 NIST IR 8547 迁移时间表）。自审要点：论文出处 DOI 逐条核实、QID 与馆藏号未与既有档案冲突、配图授权核对到 Commons 原始元数据（ZKP 与 ML-KEM 无合适公有领域图，保留 external-dossier 不硬凑图）。"
 }

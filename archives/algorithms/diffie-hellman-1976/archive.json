@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "diffie-hellman-1976",
+  "branch": "algorithms",
+  "zone": "cryptography-security",
+  "provenanceType": "authoritative",
+  "wikidataQid": "Q623447",
+  "year": 1976,
+  "yearLabel": "1976",
+  "title": {
+    "zh": "Diffie–Hellman 公钥密钥交换",
+    "en": "Diffie–Hellman Public-Key Key Exchange"
+  },
+  "subtitle": {
+    "zh": "《New Directions in Cryptography》：让两个从未谋面的人在不安全信道上协商出同一把密钥",
+    "en": "New Directions in Cryptography — agreeing on a shared secret over an open channel"
+  },
+  "institution": {
+    "name": "IEEE Transactions on Information Theory",
+    "accessionNumber": "IEEE-TIT-1976-DH",
+    "country": "USA"
+  },
+  "license": "CC BY-SA 4.0（混色示意图）/ 论文原文 © IEEE，仅作外链引用",
+  "mediaLayer": "native-image",
+  "links": {
+    "officialPage": "https://doi.org/10.1109/TIT.1976.1055638",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Diffie%E2%80%93Hellman-colours.png"
+  },
+  "specs": [
+    {
+      "label": "发表出处",
+      "value": "IEEE Transactions on Information Theory, Vol. IT-22, No. 6, pp. 644–654, 1976 年 11 月"
+    },
+    {
+      "label": "核心运算",
+      "value": "公开大素数 p 与本原根 g；Alice 发 A = g^a mod p，Bob 发 B = g^b mod p，双方各自算出 K = B^a = A^b mod p"
+    },
+    {
+      "label": "安全假设",
+      "value": "有限域上的离散对数问题（DLP）难解；窃听者只能看到 p、g、A、B"
+    },
+    {
+      "label": "后续史实",
+      "value": "英国 GCHQ 的 Ellis（1969）、Cocks（1973）与 Williamson（1974）更早做出等价成果，1997 年才解密公开"
+    }
+  ],
+  "summary": {
+    "zh": "1976 年 11 月，斯坦福的 Whitfield Diffie 与 Martin Hellman 在《IEEE 信息论汇刊》发表《New Directions in Cryptography》，提出公钥密码学这一全新范式，并给出第一个可用协议：双方各自保管私钥、公开公钥，即可在不安全信道上协商出同一把会话密钥。它把密码学从「共享密钥」的对称牢笼中解放出来，成为今天每一次 HTTPS 握手的起点。",
+    "en": "Published in IEEE Transactions on Information Theory in November 1976, Diffie and Hellman's 'New Directions in Cryptography' introduced public-key cryptography and the first practical key-exchange protocol, letting two parties derive a shared secret over an open channel."
+  },
+  "lineage": {
+    "follows": ["shannon-information-theory"],
+    "precedes": ["rsa-public-key-cryptography", "zero-knowledge-proof-1985"]
+  },
+  "tags": [
+    "Public-Key Cryptography",
+    "Key Exchange",
+    "Discrete Logarithm",
+    "Cryptography",
+    "TLS"
+  ],
+  "contributors": ["COVID-19godie"]
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "ml-kem-fips-203-2024",
+  "branch": "algorithms",
+  "zone": "cryptography-security",
+  "provenanceType": "authoritative",
+  "wikidataQid": "Q131368678",
+  "year": 2024,
+  "yearLabel": "2024",
+  "title": {
+    "zh": "ML-KEM 与 FIPS 203：第一个后量子加密标准",
+    "en": "ML-KEM / FIPS 203 — The First Post-Quantum Encryption Standard"
+  },
+  "subtitle": {
+    "zh": "以模格上的 LWE 问题取代离散对数，为量子时代的密钥交换立下联邦标准",
+    "en": "Replacing discrete logarithms with module-lattice LWE as the federal standard for a quantum era"
+  },
+  "institution": {
+    "name": "NIST (National Institute of Standards and Technology)",
+    "accessionNumber": "NIST-FIPS-203-2024",
+    "country": "USA"
+  },
+  "license": "Public Domain (US Government Work) / 标准原文公开可读",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://csrc.nist.gov/pubs/fips/203/final",
+    "image": null
+  },
+  "specs": [
+    {
+      "label": "标准生效",
+      "value": "FIPS 203 于 2024 年 8 月 13 日定稿发布，是 NIST 首批三项后量子标准之一（另两项为 FIPS 204 ML-DSA、FIPS 205 SLH-DSA）"
+    },
+    {
+      "label": "数学基础",
+      "value": "Module-LWE：环 Z_q[X]/(X^256 + 1) 上 q = 3329、n = 256 的模格问题"
+    },
+    {
+      "label": "参数集",
+      "value": "ML-KEM-512（k=2，NIST 1 级）、ML-KEM-768（k=3，3 级）、ML-KEM-1024（k=4，5 级）"
+    },
+    {
+      "label": "ML-KEM-768 尺寸",
+      "value": "封装公钥 1184 B / 私钥 2400 B / 密文 1088 B / 共享密钥 32 B"
+    },
+    {
+      "label": "构造方式",
+      "value": "IND-CPA 的 K-PKE 加密 + Fujisaki–Okamoto（FO^⊥）变换，得到 IND-CCA2 的 KEM"
+    }
+  ],
+  "summary": {
+    "zh": "2024 年 8 月 13 日，NIST 发布 FIPS 203，把 2022 年入选的 CRYSTALS-Kyber 正式标准化为 ML-KEM——第一个被国家级标准采纳的抗量子密钥封装机制。它以模格上的带错学习问题（Module-LWE）取代有限域离散对数，在公钥仅 1184 字节的体量下提供 NIST 3 级安全强度，并成为 TLS、SSH、VPN 在「先收集、后解密」威胁下的替代方案。",
+    "en": "Finalized on 13 August 2024, FIPS 203 standardizes CRYSTALS-Kyber as ML-KEM: the first nationally standardized post-quantum key-encapsulation mechanism, built on module-lattice LWE and already deployed in TLS and SSH hybrid handshakes."
+  },
+  "lineage": {
+    "follows": ["diffie-hellman-1976", "rsa-public-key-cryptography"],
+    "precedes": []
+  },
+  "tags": [
+    "Post-Quantum Cryptography",
+    "Lattice Cryptography",
+    "ML-KEM",
+    "NIST FIPS 203",
+    "Key Encapsulation"
+  ],
+  "contributors": ["COVID-19godie"]
+}
