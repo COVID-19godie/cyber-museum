@@ -1,0 +1,798 @@
+{
+  "wave": "wave8",
+  "branch": "algorithms",
+  "tagLabel": "Computer Graphics",
+  "zoneTags": {
+    "computer-graphics-rendering": "图形学"
+  },
+  "note": "计算机图形学策展种子：三段年代（1963–1985 / 1986–2015 / 2016–），逐条人工标定年份与中文展签；QID 由 seed-wave.mjs 按英文标签强制校验。",
+  "items": [
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "Sketchpad：交互式图形系统的起点",
+      "en": "Sketchpad",
+      "year": 1963,
+      "summary": "萨瑟兰的博士系统首次让人用光笔直接在屏幕上画图并约束几何，奠定 CAD、GUI 与「人机共绘」范式，1963 年被称为图形学元年。",
+      "qid": "Q1370184",
+      "accept": true
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "Bresenham 直线算法",
+      "en": "Bresenham's line algorithm",
+      "year": 1962,
+      "summary": "仅用整数加减与位移决定像素落点，无需浮点与乘除，是光栅化直线的经典算法，至今仍在嵌入式显示与绘图库中使用。",
+      "qid": "Q549860",
+      "accept": true
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "光线投射（Ray Casting）",
+      "en": "Ray casting",
+      "year": 1968,
+      "summary": "从视点向场景发射射线求最近交点，把三维求交化为逐像素计算，是体绘制、拾取与早期第一人称游戏（如 Wolfenstein 3D）的基础。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "扫描线渲染",
+      "en": "Scanline rendering",
+      "year": 1967,
+      "summary": "按屏幕逐行处理多边形与边表，把二维连贯性转化为增量计算，是软件光栅化器与早期工作站图形管线的核心策略。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "画家算法",
+      "en": "Painter's algorithm",
+      "year": 1972,
+      "summary": "按深度从远到近绘制多边形、以覆盖实现消隐，思想直观但难以处理循环遮挡，是深度缓冲普及前的主流可见性方案。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "Gouraud 着色",
+      "en": "Gouraud shading",
+      "year": 1971,
+      "summary": "在顶点计算光照强度并沿多边形线性插值，用极低代价获得平滑外观，是实时渲染中「逐顶点光照」的经典范式。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "深度缓冲（Z-buffer）",
+      "en": "Z-buffering",
+      "year": 1974,
+      "summary": "为每个像素保存最近深度并按像素比较取舍，把可见性判定变成常数代价的硬件操作，是今日 GPU 光栅化管线不可替代的一环。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "纹理映射",
+      "en": "Texture mapping",
+      "year": 1974,
+      "summary": "把二维图像按 (u,v) 坐标贴到三维表面，用纹理细节替代几何细节，是实时渲染最划算的「以贴图换多边形」手段。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "LOD 细节层次",
+      "en": "Level of detail",
+      "year": 1976,
+      "summary": "克拉克提出按视距切换不同精度的模型，把有限算力优先分配给近处物体，是开放世界游戏与大规模场景管理的基石。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "阴影体",
+      "en": "Shadow volume",
+      "year": 1977,
+      "summary": "以物体轮廓相对光源拉伸出的体与视线求交判定阴影，可得到硬边精确阴影，是模板缓冲时代实时阴影的主流算法。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "阴影贴图",
+      "en": "Shadow mapping",
+      "year": 1978,
+      "summary": "先从光源视角渲染深度图、再在相机视角比较深度生成阴影，实现简单且与几何复杂度解耦，是实时渲染最通用的阴影技术。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "凹凸贴图",
+      "en": "Bump mapping",
+      "year": 1978,
+      "summary": "布林以扰动法线而非改变几何来伪造表面起伏，用极低开销获得凹凸质感，是法线贴图与位移贴图的思想源头。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "Catmull-Clark 细分曲面",
+      "en": "Catmull–Clark subdivision surface",
+      "year": 1978,
+      "summary": "以面点、边点、顶点的加权规则反复细分任意多边形网格，得到处处光滑的极限曲面，是动画与工业建模的标准曲面表示。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "辐射度方法",
+      "en": "Radiosity",
+      "year": 1984,
+      "summary": "把场景离散为面片并求解能量交换线性系统，首次在图形学中给出漫反射全局光照的物理正确解，奠定「渲染即解方程」的思路。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "粒子系统",
+      "en": "Particle system",
+      "year": 1982,
+      "summary": "里夫斯以大量受随机力驱动的粒子模拟火焰、云与瀑布，用统计行为替代精确物理，是 VFX 与游戏特效的基本构件。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "Perlin 噪声",
+      "en": "Perlin noise",
+      "year": 1985,
+      "summary": "柏林以格点梯度插值生成连续可重复的自然随机场，用几行代码造出云、石、木纹，是程序化纹理与地形生成的通用基底。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "程序化纹理",
+      "en": "Procedural texture",
+      "year": 1985,
+      "summary": "用数学函数而非位图生成材质，纹理可无限放大、可按参数变化，是离线渲染中大理石、木材与锈迹的经典做法。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "Mandelbrot 集与分形图形学",
+      "en": "Mandelbrot set",
+      "year": 1980,
+      "summary": "曼德博以复数迭代 z→z²+c 给出无穷细节的自相似边界，使分形从数学概念变为可视艺术，也推动了对浮点精度与并行渲染的研究。",
+      "qid": "Q257",
+      "accept": true
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "NURBS 非均匀有理 B 样条",
+      "en": "Non-uniform rational B-spline",
+      "year": 1980,
+      "summary": "以有理基函数精确表示圆锥曲线与自由曲面，成为 CAD/CAE 交换的标准几何表达，IGES 与 STEP 文件的核心。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "B 样条曲线",
+      "en": "B-spline",
+      "year": 1972,
+      "summary": "以分段多项式基函数实现局部控制的自由曲线，兼顾光滑性与稳定性，是贝塞尔曲线之后的工业曲线标准。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "隐面消除",
+      "en": "Hidden-surface determination",
+      "year": 1967,
+      "summary": "判定场景中哪些表面被遮挡、不应绘制，是图形学最早的核心问题之一，画家算法、Z 缓冲与 BSP 树都是其解法。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "抗锯齿",
+      "en": "Anti-aliasing",
+      "year": 1972,
+      "summary": "以超采样、多重采样或解析覆盖率平滑几何边缘的阶梯，是「像素网格 vs 连续世界」这一根本矛盾的标准缓解手段。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "运动捕捉",
+      "en": "Motion capture",
+      "year": 1980,
+      "summary": "以光学标记或惯性传感器记录真人动作并驱动数字角色，把表演细节带入动画，是《阿凡达》等虚拟制作流程的核心环节。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "多边形网格",
+      "en": "Polygon mesh",
+      "year": 1970,
+      "summary": "以顶点、边、面组织三维表面，是实时渲染唯一被硬件原生支持的几何表示，其拓扑质量直接影响光照与形变效果。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "BSP 树与空间划分",
+      "en": "Binary space partitioning",
+      "year": 1969,
+      "summary": "以平面递归切分空间并预排序面片，使任意视点下的可见性可在线性时间输出，是《毁灭战士》等早期 3D 引擎的关键技术。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "双缓冲与垂直同步",
+      "en": "Multiple buffering",
+      "year": 1970,
+      "summary": "在显存中维护前后两块画布、切换而非覆盖，消除绘制过程中的闪烁与撕裂，是显示子系统最基本的工程约束。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "关键帧动画",
+      "en": "Key frame",
+      "year": 1970,
+      "summary": "只在关键姿态上打点、中间帧由插值生成，把动画从逐帧绘制变为曲线编辑，是三维动画软件与动捕清理的通用范式。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "路径追踪",
+      "en": "Path tracing",
+      "year": 1986,
+      "summary": "以蒙特卡洛方法随机采样光线路径求解渲染方程，随样本数增加收敛到物理正确解，是离线电影渲染与实时降噪研究的基准算法。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "全局光照",
+      "en": "Global illumination",
+      "year": 1986,
+      "summary": "同时考虑直接光与面片间间接反射的光传输模型，使角落有柔和补光、色彩会相互渗染，是「照片级真实」的分水岭。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "光子映射",
+      "en": "Photon mapping",
+      "year": 1996,
+      "summary": "从光源发射并存储光子、再做密度估计，擅长焦散与复杂间接光，是路径追踪难以收敛场景的经典补充方案。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "Metropolis 光传输",
+      "en": "Metropolis light transport",
+      "year": 1997,
+      "summary": "以马尔可夫链在路径空间中做自适应采样，把样本集中在难算的焦散与狭窄光路，是 MCMC 进入渲染领域的标志。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "着色器（Shader）",
+      "en": "shader",
+      "year": 1988,
+      "summary": "把光照与材质计算写成可替换程序，使渲染器与外观解耦；从离线着色语言演进为 GPU 上可编程的顶点/像素/计算着色器。",
+      "qid": "Q633182",
+      "accept": true
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "OpenGL 图形 API",
+      "en": "OpenGL",
+      "year": 1992,
+      "summary": "SGI 发起的跨平台图形接口，把光栅化管线标准化为状态机调用，是九十年代工作站、游戏与 CAD 的共同底座。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "Direct3D",
+      "en": "Direct3D",
+      "year": 1995,
+      "summary": "微软为 Windows 提供的三维图形接口，与 DirectX 一同把游戏图形从 DOS 专有驱动推向统一 API，成为 PC 游戏的事实标准。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "图形管线",
+      "en": "Graphics pipeline",
+      "year": 1990,
+      "summary": "把「顶点变换—图元装配—光栅化—片元着色—混合」固化为流水线阶段，使 GPU 可以大规模并行，是实时渲染的性能骨架。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "GLSL 着色语言",
+      "en": "OpenGL Shading Language",
+      "year": 2004,
+      "summary": "随 OpenGL 2.0 标准化的类 C 着色语言，让开发者直接编写 GPU 程序，是 WebGL、Unity 与移动图形开发的共同语言基础。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "WebGL 浏览器三维",
+      "en": "WebGL",
+      "year": 2011,
+      "summary": "把 OpenGL ES 暴露给 JavaScript，使浏览器无需插件即可硬件加速三维，直接催生 Three.js、在线 CAD 与 Web 游戏生态。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "延迟着色",
+      "en": "Deferred shading",
+      "year": 1988,
+      "summary": "先渲染几何属性到 G-buffer、再统一做光照，避免被遮挡像素的重复计算，是大量动态光源场景（如战地系列）的关键优化。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "环境光遮蔽（AO）",
+      "en": "Ambient occlusion",
+      "year": 2002,
+      "summary": "以半球可见度近似间接光遮挡，让缝隙与接触处自然变暗；SSAO 变体以屏幕深度重建，成为实时渲染廉价而有效的体积感来源。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "法线贴图",
+      "en": "Normal mapping",
+      "year": 1998,
+      "summary": "以 RGB 编码切线空间法线，在低模上伪造高模细节，是次世代游戏「高模烘焙低模」工作流的标志性技术。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "置换贴图",
+      "en": "Displacement mapping",
+      "year": 1984,
+      "summary": "以纹理真实推动顶点位置而非仅扰法线，产生真实轮廓与自遮挡，需高密度网格或硬件细分支持。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "视差贴图",
+      "en": "Parallax mapping",
+      "year": 2001,
+      "summary": "按视线方向偏移纹理坐标模拟视差，用极低代价在平面上伪造凹槽深度，是砖墙、地板等材质增强的常用技巧。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "高动态范围成像（HDR）",
+      "en": "High dynamic range",
+      "year": 1997,
+      "summary": "以浮点记录远超显示范围的亮度，保留窗边与阴影细节，是物理光照、曝光模拟与电影调色的前提。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "色调映射",
+      "en": "Tone mapping",
+      "year": 1993,
+      "summary": "把高动态范围亮度压缩到显示器可呈现区间，兼顾对比与色彩，是 HDR 渲染链路中「看得见」的最后一步。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "BRDF 双向反射分布函数",
+      "en": "Bidirectional reflectance distribution function",
+      "year": 1980,
+      "summary": "以入射与出射方向的比值刻画表面反射特性，把材质外观变成可测量、可积分的函数，是物理渲染与测量材质的语言。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "基于物理的渲染（PBR）",
+      "en": "Physically based rendering",
+      "year": 1997,
+      "summary": "以能量守恒的 BRDF、线性光照与真实相机参数统一材质与光照描述，使资产可跨引擎复用，是当代实时渲染的工业标准。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "体积渲染",
+      "en": "Volume rendering",
+      "year": 1988,
+      "summary": "对三维标量场做光线积分与传递函数映射，用于 CT/MRI 医学可视化、云雾与火焰，是「看穿内部」的标准手段。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "光线步进",
+      "en": "Ray marching",
+      "year": 1985,
+      "summary": "沿射线以固定或自适应步长采样距离场/体积，无需解析求交即可绘制分形、云与 SDF 场景，是 Shadertoy 文化的技术基础。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "水平集方法",
+      "en": "Level-set method",
+      "year": 1988,
+      "summary": "以高维函数的零等值面表示运动界面，可自然处理拓扑变化，用于流体、火焰与医学图像分割。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "Loop 细分曲面",
+      "en": "Loop subdivision surface",
+      "year": 1987,
+      "summary": "面向三角网格的逼近型细分规则，产生 C² 连续极限曲面，与 Catmull-Clark 并列为两种主流细分方案。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "碰撞检测",
+      "en": "Collision detection",
+      "year": 1990,
+      "summary": "以包围体层次、GJK/EPA 或空间哈希快速判定物体相交，是物理引擎、机器人规划与游戏交互的性能瓶颈所在。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "反向运动学",
+      "en": "Inverse kinematics",
+      "year": 1985,
+      "summary": "由末端位置反解关节角度，使角色手脚能贴合地面与道具，是动画绑定、机器人控制与 VR 化身的基础数学。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "光场渲染",
+      "en": "Light field",
+      "year": 1996,
+      "summary": "莱沃伊以四维函数记录空间中各方向光线，实现拍后对焦与视角微移，是光场相机与裸眼立体显示的理论基础。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "纹理合成",
+      "en": "Texture synthesis",
+      "year": 2001,
+      "summary": "以样例纹理生成无缝大图（如 Efros-Leung 的非参数方法），解决贴图重复感，也是图像修复与神经风格迁移的前身。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "图像拼接与全景",
+      "en": "Image stitching",
+      "year": 2000,
+      "summary": "以特征匹配、单应变换与多频段融合把多张照片缝成全景，是手机全景模式与地图街景的算法核心。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "次表面散射",
+      "en": "Subsurface scattering",
+      "year": 2001,
+      "summary": "描述光在皮肤、玉石、蜡等半透明介质中的多次散射，是「蜡感」与「肉感」的关键，电影级角色渲染的必修项。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "预计算辐射传输（PRT）",
+      "en": "Precomputed radiance transfer",
+      "year": 2002,
+      "summary": "把场景的多次反射预积分为传输矩阵，运行时只需与光照向量相乘，首次让复杂全局光照在实时中可切换环境光。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "球谐光照",
+      "en": "Spherical harmonic lighting",
+      "year": 2001,
+      "summary": "以球谐基函数低阶逼近环境光与可见度，用少量系数表达全方向光照，是 PRT 与光照探针的数学基础。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "光照贴图",
+      "en": "Lightmap",
+      "year": 1996,
+      "summary": "把静态场景的全局光照烘焙到纹理上，运行时仅采样不做光传输，是九十年代至今室内场景「廉价全 GI」的主力方案。",
+      "qid": "Q2360820",
+      "accept": true
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "屏幕空间环境光遮蔽（SSAO）",
+      "en": "Screen space ambient occlusion",
+      "year": 2007,
+      "summary": "只用深度缓冲在屏幕空间估计遮蔽，几乎零成本为实时画面增加接触阴影，是第七世代主机画面的标志性技术。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "骨骼动画",
+      "en": "Skeletal animation",
+      "year": 1987,
+      "summary": "以骨架驱动蒙皮顶点形变，把角色动作抽象为关节旋转曲线，是游戏与影视角色动画的标准表示。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "生成对抗网络（GAN）",
+      "en": "Generative adversarial network",
+      "year": 2014,
+      "summary": "古德费洛以生成器与判别器对抗训练逼近数据分布，首次生成逼真人脸与纹理，为神经渲染与 3D 生成铺路。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "神经风格迁移",
+      "en": "Neural style transfer",
+      "year": 2015,
+      "summary": "加蒂斯以 VGG 特征统计分离内容与风格，把名画笔触迁移到照片，是深度学习进入图形学的标志性作品。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "Instant NGP 多分辨率哈希编码",
+      "en": "Instant neural graphics primitives",
+      "year": 2022,
+      "summary": "以多分辨率哈希网格编码空间特征，把 NeRF 训练从数小时压到数秒，是神经图形学走向实时实用化的关键工程突破。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "硬件光线追踪",
+      "en": "Ray tracing hardware",
+      "year": 2018,
+      "summary": "NVIDIA RTX 以专用 RT 核心加速 BVH 遍历与求交，使实时光线追踪首次进入消费级显卡，推动混合渲染管线普及。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "注视点渲染",
+      "en": "Foveated rendering",
+      "year": 2016,
+      "summary": "按眼动追踪结果只在视线中心高分辨率渲染、周边降采样，用人类视觉特性换取 VR 头显的算力与带宽节省。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "Vulkan 图形 API",
+      "en": "Vulkan",
+      "year": 2016,
+      "summary": "Khronos 推出的显式低开销图形接口，把内存与同步交给开发者管理，支撑移动端、PC 与云游戏的跨平台高性能渲染。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "3D 高斯泼溅",
+      "en": "3D Gaussian splatting",
+      "year": 2023,
+      "summary": "以百万级各向异性高斯椭球显式表示场景并光栅化，训练几分钟即可实时高保真渲染，成为 NeRF 之后的主流替代。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "光栅化",
+      "en": "Rasterisation",
+      "year": 1969,
+      "summary": "把点、线、三角形等连续图元离散为像素并填充颜色，是实时渲染与显示硬件共同的基础步骤，也决定了锯齿与采样问题的根源。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "抖动（Dithering）",
+      "en": "Dithering",
+      "year": 1975,
+      "summary": "以规则或随机点阵在有限色阶上模拟更多颜色，是早期 8 位显示与印刷半调的经典技巧，今日仍用于色彩量化与噪声抖动。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "伽马校正",
+      "en": "Gamma correction",
+      "year": 1990,
+      "summary": "以幂函数补偿显示器的非线性亮度响应，使光照计算在线性空间进行、输出正确，是渲染管线中最容易被忽略却最影响观感的一步。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "环境贴图",
+      "en": "reflection mapping",
+      "year": 1983,
+      "summary": "以预捕的方向纹理近似远处环境反射，用一次查表替代光线追踪，是金属与玻璃材质实时渲染的标准手段。",
+      "qid": "Q444148",
+      "accept": true
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "Mipmap 多级纹理",
+      "en": "Mipmap",
+      "year": 1983,
+      "summary": "威廉姆斯预生成逐级减半的纹理金字塔，按屏幕覆盖率选择层级，以极低代价消除远处纹理的闪烁与摩尔纹。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "精灵图（Sprite）",
+      "en": "sprite",
+      "year": 1975,
+      "summary": "以独立小图块叠加到背景并由硬件负责移动与合成，是街机时代二维游戏的基本图元，也演化为粒子与 UI 的贴图单元。",
+      "qid": "Q1333015",
+      "accept": true
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "体素",
+      "en": "Voxel",
+      "year": 1986,
+      "summary": "以三维网格单元表示实体，天然支持布尔运算与内部结构，是《我的世界》、医学体数据与体积渲染的基本表示。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "点云",
+      "en": "Point cloud",
+      "year": 1990,
+      "summary": "以离散三维点集合表示表面，由激光扫描与多视重建直接产生，是三维扫描、自动驾驶与高斯泼溅的共同数据形式。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "运动模糊",
+      "en": "motion blur",
+      "year": 1984,
+      "summary": "在快门时间内对光线时间采样累积，产生与真实相机一致的拖影，既是物理正确的成像效应，也是提升帧率观感的手段。",
+      "qid": "Q852589",
+      "accept": true
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "景深",
+      "en": "Depth of field",
+      "year": 1984,
+      "summary": "以光圈与焦距决定弥散圆，模拟镜头虚化，是电影感渲染与摄影测量的核心参数。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "泛光（Bloom）",
+      "en": "bloom",
+      "year": 2000,
+      "summary": "提取高亮区域并多次模糊叠加，模拟镜头与眼球的散射光晕，是 HDR 渲染中最常见的后处理效果。",
+      "qid": "Q2987425",
+      "accept": true
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "纹理压缩",
+      "en": "Texture compression",
+      "year": 1999,
+      "summary": "以块截断编码（如 S3TC/DXT、ASTC、ETC）在固定比特率下压缩纹理，使显存带宽与容量可控，是移动 GPU 的关键技术。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "各向异性过滤",
+      "en": "Anisotropic filtering",
+      "year": 1999,
+      "summary": "沿视线投影方向做非正方形采样核，使斜视地面保持清晰，解决各向同性 mipmap 在掠射角下的模糊。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "形态键",
+      "en": "Morph target",
+      "year": 1993,
+      "summary": "以若干目标形状的线性组合驱动表情与肌肉，是面部动画与游戏角色表情的标准技术。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "屏幕空间反射（SSR）",
+      "en": "Screen space reflections",
+      "year": 2011,
+      "summary": "以屏幕深度与法线做光线步进求反射，无需额外场景数据即可获得局部镜面反射，代价是无法反射屏幕外内容。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "层次包围盒（BVH）",
+      "en": "Bounding volume hierarchy",
+      "year": 1986,
+      "summary": "以树状包围体组织几何，使射线求交从线性降为对数，是光线追踪与碰撞检测的通用加速结构。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "k-d 树",
+      "en": "k-d tree",
+      "year": 1975,
+      "summary": "以交替维度切分空间组织点集，支持最近邻与范围查询，是光子映射、点云处理与光线追踪的经典加速结构。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "立体视觉",
+      "en": "Computer stereo vision",
+      "year": 1980,
+      "summary": "由两幅视差图恢复深度，是双目相机、自动驾驶与三维重建的基础几何问题。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "结构光三维扫描",
+      "en": "Structured light",
+      "year": 1984,
+      "summary": "投射已知图案并由形变反解表面深度，精度可达亚毫米，是工业检测与面部扫描的主流方案。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "运动恢复结构（SfM）",
+      "en": "Structure from motion",
+      "year": 1992,
+      "summary": "由多视角图像的特征匹配同时恢复相机位姿与稀疏三维点，是摄影测量与三维重建流水线的第一步。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "图像修复",
+      "en": "Inpainting",
+      "year": 2000,
+      "summary": "以邻域扩散或生成模型填补缺失区域，用于去水印、老照片修复与物体移除，是图像编辑的常用能力。",
+      "qid": "Q117021514"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "面部动作捕捉",
+      "en": "Facial motion capture",
+      "year": 2008,
+      "summary": "以标记点或深度学习从视频恢复表情系数，驱动数字人脸，是虚拟人与影视角色表演捕捉的核心。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "地形渲染",
+      "en": "Terrain rendering",
+      "year": 1990,
+      "summary": "以高度场、四叉树 LOD 与几何裁剪绘制大规模地貌，是开放世界与飞行模拟的基础系统。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "立方体贴图",
+      "en": "Cube mapping",
+      "year": 1999,
+      "summary": "以六个面构成全方向环境纹理，用于天空盒、反射与光照探针采样，是环境光表示的事实标准。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "天空盒",
+      "en": "Skybox",
+      "year": 1996,
+      "summary": "以包裹相机的远景立方体或球体伪造无限远背景，是三维场景「补天」的通用做法。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "立体显示",
+      "en": "Stereoscopy",
+      "year": 1838,
+      "summary": "以左右眼视差呈现深度，从立体镜到偏振/光场显示，是 VR/AR 显示技术的源头。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "色彩管理",
+      "en": "Color management",
+      "year": 1993,
+      "summary": "以 ICC 配置文件在设备间转换色域，保证「所见即所得」，是影视、印刷与网页色彩一致性的基础。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "纹理图集",
+      "en": "Texture atlas",
+      "year": 2000,
+      "summary": "把多个小纹理合并为一张大图以减少状态切换与绘制调用，是 UI 与精灵渲染的标准优化。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "摄影测量",
+      "en": "Photogrammetry",
+      "year": 1867,
+      "summary": "由多张照片的几何关系反推物体尺寸与三维坐标，是 SfM、无人机测绘与三维重建的测量学源头。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "三维扫描",
+      "en": "3D scanning",
+      "year": 1995,
+      "summary": "以激光三角、结构光或摄影测量获取物体表面点云，把真实世界数字化为可编辑模型，是文物建档与逆向工程的入口。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "科学可视化",
+      "en": "Scientific visualization",
+      "year": 1987,
+      "summary": "把数值模拟结果（流场、温度、应力）映射为可观察图像，是超级计算与医学影像「看懂数据」的桥梁。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "数据可视化",
+      "en": "Data visualization",
+      "year": 1987,
+      "summary": "以图形编码呈现抽象数据关系，从统计图表到交互式仪表盘，是图形学与信息设计的交叉领域。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "镜面高光",
+      "en": "Specular highlight",
+      "year": 1980,
+      "summary": "描述光滑表面对光源的定向反射亮斑，其形状由微表面法线分布决定，是判断材质「干湿、软硬」的关键视觉线索。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "glTF 三维资产格式",
+      "en": "glTF",
+      "year": 2014,
+      "qid": "Q28135989",
+      "summary": "以 JSON 描述场景图、以二进制缓冲承载几何与材质，被称为「3D 界的 JPEG」，成为 WebGL、AR 与实时引擎之间的事实交换格式。",
+      "accept": true,
+      "note": "Q28135989 在 Wikidata 上无 labels（仅 description「3D scene and model file format」），标签校验无法自动通过，已人工核对后置 accept=true"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "时序抗锯齿（TAA）",
+      "en": "Temporal anti-aliasing",
+      "year": 2011,
+      "summary": "把历史帧与当前帧按运动向量对齐后累积，用时间维度换取亚像素采样，是现代实时渲染默认的抗锯齿方案。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "MegaTexture 虚拟纹理",
+      "en": "MegaTexture",
+      "year": 2007,
+      "summary": "把整张超大地表烘成一张唯一的巨型纹理，再按视野流式取样，让 id Tech 5 时代的《狂怒》在有限显存里跑出十亿像素级贴图。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "StyleGAN",
+      "en": "StyleGAN",
+      "year": 2019,
+      "summary": "以解耦的风格层级与噪声注入生成高分辨率人脸，使「换风格、调细节」可控，成为生成式视觉的里程碑架构。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "Stable Diffusion",
+      "en": "Stable Diffusion",
+      "year": 2022,
+      "summary": "把扩散过程放到潜空间并以文本条件引导，使高质量图像生成可在消费级显卡运行，推动生成式图形学普及。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "通用场景描述（USD）",
+      "en": "Universal Scene Description",
+      "year": 2016,
+      "qid": "Q60997373",
+      "summary": "皮克斯开源的场景描述与协作层，用分层叠加（layer/opinion）让建模、材质、灯光在同一资产上并行工作，成为影视与实时管线的中枢。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "神经辐射场（NeRF）",
+      "en": "Neural radiance field",
+      "year": 2020,
+      "summary": "用多层感知机把场景隐式编码成沿视线积分出的颜色与密度，仅凭几十张照片即可合成新视角，开启神经渲染的五年主线。"
+    },
+    {
+      "zone": "computer-graphics-rendering",
+      "zh": "文本生成图像模型",
+      "en": "text-to-image model",
+      "year": 2022,
+      "qid": "Q113940039",
+      "summary": "以扩散或自回归模型把自然语言提示直接映射为图像，让「渲染」的输入从几何与材质扩展到语言，成为生成式图形学的分水岭。"
+    }
+  ]
+}

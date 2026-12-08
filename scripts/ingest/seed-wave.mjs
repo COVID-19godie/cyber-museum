@@ -117,7 +117,11 @@ async function verifyPinned(item) {
   const label = ent.labels?.en?.value || ent.labels?.zh?.value || '';
   const description = ent.descriptions?.en?.value || ent.descriptions?.zh?.value || '';
   const score = scoreCandidate(item.en, label);
-  const ok = score >= ACCEPT_THRESHOLD;
+  // 极少数条目在 Wikidata 上只有 description、没有 labels（如 glTF Q28135989），
+  // 标签校验必然为 0；种子可显式 accept=true 表示「已人工逐条核对」，仍须留下 note 说明理由。
+  const manual = item.accept === true && !label;
+  const ok = score >= ACCEPT_THRESHOLD || manual;
+  if (manual) console.log(`[人工确认] ${item.qid} ${item.zh} —— 该条目无 labels，按 accept=true 落库`);
   return {
     ...item,
     candidates: [{ qid: item.qid, label, description, score }],
@@ -153,9 +157,29 @@ async function resolveOne(item) {
 
 async function resolveAll() {
   const seed = JSON.parse(fs.readFileSync(SEED_PATH, 'utf-8'));
+  const force = argv.includes('--force');
+  const prev = new Map();
+  if (!force && fs.existsSync(RESOLVED_PATH)) {
+    for (const r of JSON.parse(fs.readFileSync(RESOLVED_PATH, 'utf-8')).items || []) {
+      prev.set(`${r.zh}|${r.en}|${r.year}`, r);
+    }
+  }
   const resolved = [];
   for (const item of seed.items) {
-    const r = await resolveOne(item);
+    const cached = prev.get(`${item.zh}|${item.en}|${item.year}`);
+    if (cached && cached.status === 'ok' && cached.qid) {
+      resolved.push({ ...cached, ...item, candidates: cached.candidates, qid: cached.qid, status: 'ok' });
+      console.log(`--- 复用 ${cached.qid}  ${item.zh}`);
+      continue;
+    }
+    let r;
+    try {
+      r = await resolveOne(item);
+    } catch (err) {
+      console.log(`!!  ${item.zh} 解析失败：${err.message}`);
+      resolved.push({ ...item, candidates: [], qid: null, status: 'error' });
+      continue;
+    }
     resolved.push(r);
     const mark = r.status === 'ok' ? 'ok ' : '?? ';
     console.log(

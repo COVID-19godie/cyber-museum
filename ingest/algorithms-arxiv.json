@@ -849,7 +849,7 @@
     "year": 2024,
     "yearLabel": "2024",
     "title": {
-      "zh": "计算机图形学与渲染论文：EGGS: Edge Guided Gaussian Splatting for Radiance Fields",
+      "zh": "EGGS：边缘引导的高斯泼溅辐射场",
       "en": "EGGS: Edge Guided Gaussian Splatting for Radiance Fields"
     },
     "subtitle": {
@@ -886,7 +886,7 @@
     "year": 2024,
     "yearLabel": "2024",
     "title": {
-      "zh": "计算机图形学与渲染论文：2D Gaussian Splatting for Geometrically Accurate Radiance Fields",
+      "zh": "二维高斯泼溅：几何精确的辐射场",
       "en": "2D Gaussian Splatting for Geometrically Accurate Radiance Fields"
     },
     "subtitle": {
@@ -923,7 +923,7 @@
     "year": 2026,
     "yearLabel": "2026",
     "title": {
-      "zh": "计算机图形学与渲染论文：Augmented Radiance Field: A General Framework for Enhanced Gaussian Splatting",
+      "zh": "增强辐射场：强化高斯泼溅的通用框架",
       "en": "Augmented Radiance Field: A General Framework for Enhanced Gaussian Splatting"
     },
     "subtitle": {
@@ -960,7 +960,7 @@
     "year": 2024,
     "yearLabel": "2024",
     "title": {
-      "zh": "计算机图形学与渲染论文：GDGS: Gradient Domain Gaussian Splatting for Sparse Representation of Radiance Fields",
+      "zh": "GDGS：梯度域高斯泼溅的稀疏辐射场表示",
       "en": "GDGS: Gradient Domain Gaussian Splatting for Sparse Representation of Radiance Fields"
     },
     "subtitle": {
@@ -997,7 +997,7 @@
     "year": 2026,
     "yearLabel": "2026",
     "title": {
-      "zh": "计算机图形学与渲染论文：VisibilitySplat: Ray-Traced Occlusion for Relighting with 3D Gaussian Splatting",
+      "zh": "VisibilitySplat：光线追踪遮蔽下的高斯泼溅重打光",
       "en": "VisibilitySplat: Ray-Traced Occlusion for Relighting with 3D Gaussian Splatting"
     },
     "subtitle": {

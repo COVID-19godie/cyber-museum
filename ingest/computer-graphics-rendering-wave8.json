@@ -1,0 +1,3134 @@
+[
+  {
+    "id": "wd-q35158",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1838,
+    "yearLabel": "1838",
+    "title": {
+      "zh": "立体显示",
+      "en": "Stereoscopy"
+    },
+    "subtitle": {
+      "zh": "technique for creating or enhancing the illusion of depth in an image（Wikidata Q35158）",
+      "en": "technique for creating or enhancing the illusion of depth in an image"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q35158",
+    "wikidataQid": "Q35158",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q35158",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以左右眼视差呈现深度，从立体镜到偏振/光场显示，是 VR/AR 显示技术的源头。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q190149",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1867,
+    "yearLabel": "1867",
+    "title": {
+      "zh": "摄影测量",
+      "en": "Photogrammetry"
+    },
+    "subtitle": {
+      "zh": "science of making measurements from photographs（Wikidata Q190149）",
+      "en": "science of making measurements from photographs"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q190149",
+    "wikidataQid": "Q190149",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sede%20da%20Fazenda%20do%20Pinhal%20%2853%29%2C%20N.ELAC.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q190149",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "由多张照片的几何关系反推物体尺寸与三维坐标，是 SfM、无人机测绘与三维重建的测量学源头。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q549860",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1962,
+    "yearLabel": "1962",
+    "title": {
+      "zh": "Bresenham 直线算法",
+      "en": "Bresenham's line algorithm"
+    },
+    "subtitle": {
+      "zh": "algorithm for rasterizing a straight line（Wikidata Q549860）",
+      "en": "algorithm for rasterizing a straight line"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q549860",
+    "wikidataQid": "Q549860",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bresenham.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q549860",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "仅用整数加减与位移决定像素落点，无需浮点与乘除，是光栅化直线的经典算法，至今仍在嵌入式显示与绘图库中使用。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1370184",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1963,
+    "yearLabel": "1963",
+    "title": {
+      "zh": "Sketchpad：交互式图形系统的起点",
+      "en": "Sketchpad"
+    },
+    "subtitle": {
+      "zh": "電腦程序（Wikidata Q1370184）",
+      "en": "1963 computer program written by Ivan Sutherland"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1370184",
+    "wikidataQid": "Q1370184",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/SketchpadDissertation-Fig4-1.tif",
+    "officialPage": "https://www.wikidata.org/wiki/Q1370184",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "萨瑟兰的博士系统首次让人用光笔直接在屏幕上画图并约束几何，奠定 CAD、GUI 与「人机共绘」范式，1963 年被称为图形学元年。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q947544",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1967,
+    "yearLabel": "1967",
+    "title": {
+      "zh": "扫描线渲染",
+      "en": "Scanline rendering"
+    },
+    "subtitle": {
+      "zh": "rendering method（Wikidata Q947544）",
+      "en": "rendering method"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q947544",
+    "wikidataQid": "Q947544",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q947544",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "按屏幕逐行处理多边形与边表，把二维连贯性转化为增量计算，是软件光栅化器与早期工作站图形管线的核心策略。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1421323",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1967,
+    "yearLabel": "1967",
+    "title": {
+      "zh": "隐面消除",
+      "en": "Hidden-surface determination"
+    },
+    "subtitle": {
+      "zh": "visibility in 3D computer graphics（Wikidata Q1421323）",
+      "en": "visibility in 3D computer graphics"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1421323",
+    "wikidataQid": "Q1421323",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1421323",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "判定场景中哪些表面被遮挡、不应绘制，是图形学最早的核心问题之一，画家算法、Z 缓冲与 BSP 树都是其解法。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1940131",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1968,
+    "yearLabel": "1968",
+    "title": {
+      "zh": "光线投射（Ray Casting）",
+      "en": "Ray casting"
+    },
+    "subtitle": {
+      "zh": "use of ray–surface intersection tests to solve a variety of problems in computer graphics and computational geometry（Wikidata Q1940131）",
+      "en": "use of ray–surface intersection tests to solve a variety of problems in computer graphics and computational geometry"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1940131",
+    "wikidataQid": "Q1940131",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Advanced%20raycasting%20demo%202.gif",
+    "officialPage": "https://www.wikidata.org/wiki/Q1940131",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "从视点向场景发射射线求最近交点，把三维求交化为逐像素计算，是体绘制、拾取与早期第一人称游戏（如 Wolfenstein 3D）的基础。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q863513",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1969,
+    "yearLabel": "1969",
+    "title": {
+      "zh": "BSP 树与空间划分",
+      "en": "Binary space partitioning"
+    },
+    "subtitle": {
+      "zh": "一种通过将超平面作为分割，递归细分空间为两 凸集的算法（Wikidata Q863513）",
+      "en": "method for recursively subdividing a space into two subsets using hyperplanes"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q863513",
+    "wikidataQid": "Q863513",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q863513",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以平面递归切分空间并预排序面片，使任意视点下的可见性可在线性时间输出，是《毁灭战士》等早期 3D 引擎的关键技术。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q14524612",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1969,
+    "yearLabel": "1969",
+    "title": {
+      "zh": "光栅化",
+      "en": "Rasterisation"
+    },
+    "subtitle": {
+      "zh": "process of describing an image in terms of a pixel or voxel grid (named after the Latin word for rake, as the picture/volumetric elements are usually arranged in lines like those produced by a rake)（Wikidata Q14524612）",
+      "en": "process of describing an image in terms of a pixel or voxel grid (named after the Latin word for rake, as the picture/volumetric elements are usually arranged in lines like those produced by a rake)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q14524612",
+    "wikidataQid": "Q14524612",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Raster%20graphic%20fish%2020x23squares%20sdtv-example.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q14524612",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把点、线、三角形等连续图元离散为像素并填充颜色，是实时渲染与显示硬件共同的基础步骤，也决定了锯齿与采样问题的根源。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1154597",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1970,
+    "yearLabel": "1970",
+    "title": {
+      "zh": "多边形网格",
+      "en": "Polygon mesh"
+    },
+    "subtitle": {
+      "zh": "set of edges, vertices, and polygons which define a 3D model's shape（Wikidata Q1154597）",
+      "en": "set of edges, vertices, and polygons which define a 3D model's shape"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1154597",
+    "wikidataQid": "Q1154597",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dolphin%20triangle%20mesh.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q1154597",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以顶点、边、面组织三维表面，是实时渲染唯一被硬件原生支持的几何表示，其拓扑质量直接影响光照与形变效果。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q869598",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1970,
+    "yearLabel": "1970",
+    "title": {
+      "zh": "双缓冲与垂直同步",
+      "en": "Multiple buffering"
+    },
+    "subtitle": {
+      "zh": "data buffering technique used to avoid reading of incomplete data（Wikidata Q869598）",
+      "en": "data buffering technique used to avoid reading of incomplete data"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q869598",
+    "wikidataQid": "Q869598",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q869598",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "在显存中维护前后两块画布、切换而非覆盖，消除绘制过程中的闪烁与撕裂，是显示子系统最基本的工程约束。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1493902",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1970,
+    "yearLabel": "1970",
+    "title": {
+      "zh": "关键帧动画",
+      "en": "Key frame"
+    },
+    "subtitle": {
+      "zh": "drawing that defines the starting and ending points of a smooth animated transition（Wikidata Q1493902）",
+      "en": "drawing that defines the starting and ending points of a smooth animated transition"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1493902",
+    "wikidataQid": "Q1493902",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1493902",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "只在关键姿态上打点、中间帧由插值生成，把动画从逐帧绘制变为曲线编辑，是三维动画软件与动捕清理的通用范式。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q141529",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1971,
+    "yearLabel": "1971",
+    "title": {
+      "zh": "Gouraud 着色",
+      "en": "Gouraud shading"
+    },
+    "subtitle": {
+      "zh": "shading algorithm invented by the computer scientist Henri Gouraud（Wikidata Q141529）",
+      "en": "shading algorithm invented by the computer scientist Henri Gouraud"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q141529",
+    "wikidataQid": "Q141529",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/D3D%20Shading%20Modes.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q141529",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "在顶点计算光照强度并沿多边形线性插值，用极低代价获得平滑外观，是实时渲染中「逐顶点光照」的经典范式。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q936719",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1972,
+    "yearLabel": "1972",
+    "title": {
+      "zh": "画家算法",
+      "en": "Painter's algorithm"
+    },
+    "subtitle": {
+      "zh": "graphics algorithm in which polygons in a scene are sorted by depth and painted in this order, farthest to closest（Wikidata Q936719）",
+      "en": "graphics algorithm in which polygons in a scene are sorted by depth and painted in this order, farthest to closest"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q936719",
+    "wikidataQid": "Q936719",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Painter%27s%20algorithm.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q936719",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "按深度从远到近绘制多边形、以覆盖实现消隐，思想直观但难以处理循环遮挡，是深度缓冲普及前的主流可见性方案。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q2083109",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1972,
+    "yearLabel": "1972",
+    "title": {
+      "zh": "B 样条曲线",
+      "en": "B-spline"
+    },
+    "subtitle": {
+      "zh": "a spline function（Wikidata Q2083109）",
+      "en": "a spline function"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2083109",
+    "wikidataQid": "Q2083109",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2083109",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以分段多项式基函数实现局部控制的自由曲线，兼顾光滑性与稳定性，是贝塞尔曲线之后的工业曲线标准。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q858325",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1972,
+    "yearLabel": "1972",
+    "title": {
+      "zh": "抗锯齿",
+      "en": "Anti-aliasing"
+    },
+    "subtitle": {
+      "zh": "proces used before a signal sampler to prevent aliasing（Wikidata Q858325）",
+      "en": "proces used before a signal sampler to prevent aliasing"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q858325",
+    "wikidataQid": "Q858325",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Anti-aliased%20curve.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q858325",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以超采样、多重采样或解析覆盖率平滑几何边缘的阶梯，是「像素网格 vs 连续世界」这一根本矛盾的标准缓解手段。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q135743",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1974,
+    "yearLabel": "1974",
+    "title": {
+      "zh": "深度缓冲（Z-buffer）",
+      "en": "Z-buffering"
+    },
+    "subtitle": {
+      "zh": "data buffer used in computer graphics used to represent depth information of objects in 3D space from a particular perspective（Wikidata Q135743）",
+      "en": "data buffer used in computer graphics used to represent depth information of objects in 3D space from a particular perspective"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q135743",
+    "wikidataQid": "Q135743",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Z%20buffer.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q135743",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "为每个像素保存最近深度并按像素比较取舍，把可见性判定变成常数代价的硬件操作，是今日 GPU 光栅化管线不可替代的一环。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q752176",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1974,
+    "yearLabel": "1974",
+    "title": {
+      "zh": "纹理映射",
+      "en": "Texture mapping"
+    },
+    "subtitle": {
+      "zh": "method of defining surface detail on a computer-generated graphic or 3D model（Wikidata Q752176）",
+      "en": "method of defining surface detail on a computer-generated graphic or 3D model"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q752176",
+    "wikidataQid": "Q752176",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q752176",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把二维图像按 (u,v) 坐标贴到三维表面，用纹理细节替代几何细节，是实时渲染最划算的「以贴图换多边形」手段。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q376493",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1975,
+    "yearLabel": "1975",
+    "title": {
+      "zh": "抖动（Dithering）",
+      "en": "Dithering"
+    },
+    "subtitle": {
+      "zh": "减少量化误差的噪音（Wikidata Q376493）",
+      "en": "noise that reduces quantization error"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q376493",
+    "wikidataQid": "Q376493",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q376493",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以规则或随机点阵在有限色阶上模拟更多颜色，是早期 8 位显示与印刷半调的经典技巧，今日仍用于色彩量化与噪声抖动。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1333015",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1975,
+    "yearLabel": "1975",
+    "title": {
+      "zh": "精灵图（Sprite）",
+      "en": "sprite"
+    },
+    "subtitle": {
+      "zh": "two-dimensional image or animation in computer graphics（Wikidata Q1333015）",
+      "en": "two-dimensional image or animation in computer graphics"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1333015",
+    "wikidataQid": "Q1333015",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fido%20character%20from%20Don%27t%20Buy%20This.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q1333015",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以独立小图块叠加到背景并由硬件负责移动与合成，是街机时代二维游戏的基本图元，也演化为粒子与 UI 的贴图单元。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q309949",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1975,
+    "yearLabel": "1975",
+    "title": {
+      "zh": "k-d 树",
+      "en": "k-d tree"
+    },
+    "subtitle": {
+      "zh": "一種用於搜尋多維空間當中的點的二元空間分割樹（Wikidata Q309949）",
+      "en": "multidimensional search tree for points in k dimensional space"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q309949",
+    "wikidataQid": "Q309949",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q309949",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以交替维度切分空间组织点集，支持最近邻与范围查询，是光子映射、点云处理与光线追踪的经典加速结构。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1821756",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1976,
+    "yearLabel": "1976",
+    "title": {
+      "zh": "LOD 细节层次",
+      "en": "Level of detail"
+    },
+    "subtitle": {
+      "zh": "adjusting the complexity of a 3D model representation to save storage and computation（Wikidata Q1821756）",
+      "en": "adjusting the complexity of a 3D model representation to save storage and computation"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1821756",
+    "wikidataQid": "Q1821756",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Imago3D.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q1821756",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "克拉克提出按视距切换不同精度的模型，把有限算力优先分配给近处物体，是开放世界游戏与大规模场景管理的基石。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1933828",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1977,
+    "yearLabel": "1977",
+    "title": {
+      "zh": "阴影体",
+      "en": "Shadow volume"
+    },
+    "subtitle": {
+      "zh": "technique in computer graphics（Wikidata Q1933828）",
+      "en": "technique in computer graphics"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1933828",
+    "wikidataQid": "Q1933828",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1933828",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以物体轮廓相对光源拉伸出的体与视线求交判定阴影，可得到硬边精确阴影，是模板缓冲时代实时阴影的主流算法。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1478122",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1978,
+    "yearLabel": "1978",
+    "title": {
+      "zh": "阴影贴图",
+      "en": "Shadow mapping"
+    },
+    "subtitle": {
+      "zh": "method to draw shadows in computer graphic images（Wikidata Q1478122）",
+      "en": "method to draw shadows in computer graphic images"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1478122",
+    "wikidataQid": "Q1478122",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1478122",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "先从光源视角渲染深度图、再在相机视角比较深度生成阴影，实现简单且与几何复杂度解耦，是实时渲染最通用的阴影技术。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q851953",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1978,
+    "yearLabel": "1978",
+    "title": {
+      "zh": "凹凸贴图",
+      "en": "Bump mapping"
+    },
+    "subtitle": {
+      "zh": "texturing technique for bumps/wrinkles in computer graphics（Wikidata Q851953）",
+      "en": "texturing technique for bumps/wrinkles in computer graphics"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q851953",
+    "wikidataQid": "Q851953",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q851953",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "布林以扰动法线而非改变几何来伪造表面起伏，用极低开销获得凹凸质感，是法线贴图与位移贴图的思想源头。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1051211",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1978,
+    "yearLabel": "1978",
+    "title": {
+      "zh": "Catmull-Clark 细分曲面",
+      "en": "Catmull–Clark subdivision surface"
+    },
+    "subtitle": {
+      "zh": "technique in 3D computer graphics（Wikidata Q1051211）",
+      "en": "technique in 3D computer graphics"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1051211",
+    "wikidataQid": "Q1051211",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1051211",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以面点、边点、顶点的加权规则反复细分任意多边形网格，得到处处光滑的极限曲面，是动画与工业建模的标准曲面表示。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q257",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1980,
+    "yearLabel": "1980",
+    "title": {
+      "zh": "Mandelbrot 集与分形图形学",
+      "en": "Mandelbrot set"
+    },
+    "subtitle": {
+      "zh": "在复平面上组成分形的点的集合（Wikidata Q257）",
+      "en": "fractal-like set that plays a significant role in chaos research"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q257",
+    "wikidataQid": "Q257",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mandelbrot20210909%20ABC02%2065535x65535.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q257",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "曼德博以复数迭代 z→z²+c 给出无穷细节的自相似边界，使分形从数学概念变为可视艺术，也推动了对浮点精度与并行渲染的研究。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q734737",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1980,
+    "yearLabel": "1980",
+    "title": {
+      "zh": "NURBS 非均匀有理 B 样条",
+      "en": "Non-uniform rational B-spline"
+    },
+    "subtitle": {
+      "zh": "mathematical model（Wikidata Q734737）",
+      "en": "mathematical model"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q734737",
+    "wikidataQid": "Q734737",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q734737",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以有理基函数精确表示圆锥曲线与自由曲面，成为 CAD/CAE 交换的标准几何表达，IGES 与 STEP 文件的核心。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q676252",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1980,
+    "yearLabel": "1980",
+    "title": {
+      "zh": "运动捕捉",
+      "en": "Motion capture"
+    },
+    "subtitle": {
+      "zh": "技术（Wikidata Q676252）",
+      "en": "tracking procedure which makes it possible to detect any type of movement and convert it to a digital format"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q676252",
+    "wikidataQid": "Q676252",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MotionCapture.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q676252",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以光学标记或惯性传感器记录真人动作并驱动数字角色，把表演细节带入动画，是《阿凡达》等虚拟制作流程的核心环节。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q856980",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1980,
+    "yearLabel": "1980",
+    "title": {
+      "zh": "BRDF 双向反射分布函数",
+      "en": "Bidirectional reflectance distribution function"
+    },
+    "subtitle": {
+      "zh": "function of four real variables that defines how light is reflected at an opaque surface（Wikidata Q856980）",
+      "en": "function of four real variables that defines how light is reflected at an opaque surface"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q856980",
+    "wikidataQid": "Q856980",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q856980",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以入射与出射方向的比值刻画表面反射特性，把材质外观变成可测量、可积分的函数，是物理渲染与测量材质的语言。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q5157586",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1980,
+    "yearLabel": "1980",
+    "title": {
+      "zh": "立体视觉",
+      "en": "Computer stereo vision"
+    },
+    "subtitle": {
+      "zh": "extraction of 3D data from digital images（Wikidata Q5157586）",
+      "en": "extraction of 3D data from digital images"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q5157586",
+    "wikidataQid": "Q5157586",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q5157586",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "由两幅视差图恢复深度，是双目相机、自动驾驶与三维重建的基础几何问题。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q7575328",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1980,
+    "yearLabel": "1980",
+    "title": {
+      "zh": "镜面高光",
+      "en": "Specular highlight"
+    },
+    "subtitle": {
+      "zh": "bright spot of light that appears on shiny objects when illuminated（Wikidata Q7575328）",
+      "en": "bright spot of light that appears on shiny objects when illuminated"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q7575328",
+    "wikidataQid": "Q7575328",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q7575328",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "描述光滑表面对光源的定向反射亮斑，其形状由微表面法线分布决定，是判断材质「干湿、软硬」的关键视觉线索。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1757458",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1982,
+    "yearLabel": "1982",
+    "title": {
+      "zh": "粒子系统",
+      "en": "Particle system"
+    },
+    "subtitle": {
+      "zh": "technique in game physics, motion graphics, and computer graphics; uses very many very small graphic objects to simulate certain “fuzzy” phenomena (e.g. highly chaotic systems, natural phenomena, or processes caused by chemical reactions)（Wikidata Q1757458）",
+      "en": "technique in game physics, motion graphics, and computer graphics; uses very many very small graphic objects to simulate certain “fuzzy” phenomena (e.g. highly chaotic systems, natural phenomena, or processes caused by chemical reactions)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1757458",
+    "wikidataQid": "Q1757458",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1757458",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "里夫斯以大量受随机力驱动的粒子模拟火焰、云与瀑布，用统计行为替代精确物理，是 VFX 与游戏特效的基本构件。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q444148",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1983,
+    "yearLabel": "1983",
+    "title": {
+      "zh": "环境贴图",
+      "en": "reflection mapping"
+    },
+    "subtitle": {
+      "zh": "technique in computer graphics to represent reflective surfaces（Wikidata Q444148）",
+      "en": "technique in computer graphics to represent reflective surfaces"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q444148",
+    "wikidataQid": "Q444148",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q444148",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以预捕的方向纹理近似远处环境反射，用一次查表替代光线追踪，是金属与玻璃材质实时渲染的标准手段。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q652419",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1983,
+    "yearLabel": "1983",
+    "title": {
+      "zh": "Mipmap 多级纹理",
+      "en": "Mipmap"
+    },
+    "subtitle": {
+      "zh": "memory-saving rendering technique in which resolution of farther-away images is lowered（Wikidata Q652419）",
+      "en": "memory-saving rendering technique in which resolution of farther-away images is lowered"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q652419",
+    "wikidataQid": "Q652419",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MipMap%20Example%20STS101.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q652419",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "威廉姆斯预生成逐级减半的纹理金字塔，按屏幕覆盖率选择层级，以极低代价消除远处纹理的闪烁与摩尔纹。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1068239",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1984,
+    "yearLabel": "1984",
+    "title": {
+      "zh": "辐射度方法",
+      "en": "Radiosity"
+    },
+    "subtitle": {
+      "zh": "computer graphics rendering method using diffuse reflection（Wikidata Q1068239）",
+      "en": "computer graphics rendering method using diffuse reflection"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1068239",
+    "wikidataQid": "Q1068239",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1068239",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把场景离散为面片并求解能量交换线性系统，首次在图形学中给出漫反射全局光照的物理正确解，奠定「渲染即解方程」的思路。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1229184",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1984,
+    "yearLabel": "1984",
+    "title": {
+      "zh": "置换贴图",
+      "en": "Displacement mapping"
+    },
+    "subtitle": {
+      "zh": "Texturing technique in computer graphics（Wikidata Q1229184）",
+      "en": "Texturing technique in computer graphics"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1229184",
+    "wikidataQid": "Q1229184",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1229184",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以纹理真实推动顶点位置而非仅扰法线，产生真实轮廓与自遮挡，需高密度网格或硬件细分支持。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q852589",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1984,
+    "yearLabel": "1984",
+    "title": {
+      "zh": "运动模糊",
+      "en": "motion blur"
+    },
+    "subtitle": {
+      "zh": "apparent streaking of moving objects in a photograph or a sequence of frames, such as a film or animation（Wikidata Q852589）",
+      "en": "apparent streaking of moving objects in a photograph or a sequence of frames, such as a film or animation"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q852589",
+    "wikidataQid": "Q852589",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C3%BClmen%2C%20Viktorkirmes%20auf%20dem%20Overbergplatz%20--%202014%20--%203738.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q852589",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "在快门时间内对光线时间采样累积，产生与真实相机一致的拖影，既是物理正确的成像效应，也是提升帧率观感的手段。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q215932",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1984,
+    "yearLabel": "1984",
+    "title": {
+      "zh": "景深",
+      "en": "Depth of field"
+    },
+    "subtitle": {
+      "zh": "distance between the nearest and the furthest objects that are in focus in an image（Wikidata Q215932）",
+      "en": "distance between the nearest and the furthest objects that are in focus in an image"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q215932",
+    "wikidataQid": "Q215932",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Depth%20of%20field%20flowers.JPG",
+    "officialPage": "https://www.wikidata.org/wiki/Q215932",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以光圈与焦距决定弥散圆，模拟镜头虚化，是电影感渲染与摄影测量的核心参数。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q683778",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1984,
+    "yearLabel": "1984",
+    "title": {
+      "zh": "结构光三维扫描",
+      "en": "Structured light"
+    },
+    "subtitle": {
+      "zh": "process of projecting a known pattern (often grids or horizontal bars) on to a scene（Wikidata Q683778）",
+      "en": "process of projecting a known pattern (often grids or horizontal bars) on to a scene"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q683778",
+    "wikidataQid": "Q683778",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/AutomatixSeamtrackerDev.agr.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q683778",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "投射已知图案并由形变反解表面深度，精度可达亚毫米，是工业检测与面部扫描的主流方案。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1404167",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1985,
+    "yearLabel": "1985",
+    "title": {
+      "zh": "Perlin 噪声",
+      "en": "Perlin noise"
+    },
+    "subtitle": {
+      "zh": "type of gradient noise in computer graphics（Wikidata Q1404167）",
+      "en": "type of gradient noise in computer graphics"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1404167",
+    "wikidataQid": "Q1404167",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perlin%20noise%20example.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q1404167",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "柏林以格点梯度插值生成连续可重复的自然随机场，用几行代码造出云、石、木纹，是程序化纹理与地形生成的通用基底。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q3519388",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1985,
+    "yearLabel": "1985",
+    "title": {
+      "zh": "程序化纹理",
+      "en": "Procedural texture"
+    },
+    "subtitle": {
+      "zh": "computer graphics textures that are generated procedurally（Wikidata Q3519388）",
+      "en": "computer graphics textures that are generated procedurally"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q3519388",
+    "wikidataQid": "Q3519388",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q3519388",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用数学函数而非位图生成材质，纹理可无限放大、可按参数变化，是离线渲染中大理石、木材与锈迹的经典做法。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q113002860",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1985,
+    "yearLabel": "1985",
+    "title": {
+      "zh": "光线步进",
+      "en": "Ray marching"
+    },
+    "subtitle": {
+      "zh": "3D computer graphics rendering method（Wikidata Q113002860）",
+      "en": "3D computer graphics rendering method"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q113002860",
+    "wikidataQid": "Q113002860",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q113002860",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "沿射线以固定或自适应步长采样距离场/体积，无需解析求交即可绘制分形、云与 SDF 场景，是 Shadertoy 文化的技术基础。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1501872",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1985,
+    "yearLabel": "1985",
+    "title": {
+      "zh": "反向运动学",
+      "en": "Inverse kinematics"
+    },
+    "subtitle": {
+      "zh": "计算机模拟（Wikidata Q1501872）",
+      "en": "computing motion to reach a desired position"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1501872",
+    "wikidataQid": "Q1501872",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1501872",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "由末端位置反解关节角度，使角色手脚能贴合地面与道具，是动画绑定、机器人控制与 VR 化身的基础数学。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q72948",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1986,
+    "yearLabel": "1986",
+    "title": {
+      "zh": "路径追踪",
+      "en": "Path tracing"
+    },
+    "subtitle": {
+      "zh": "computer graphics method（Wikidata Q72948）",
+      "en": "computer graphics method"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q72948",
+    "wikidataQid": "Q72948",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pathtrace3.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q72948",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以蒙特卡洛方法随机采样光线路径求解渲染方程，随样本数增加收敛到物理正确解，是离线电影渲染与实时降噪研究的基准算法。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1531701",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1986,
+    "yearLabel": "1986",
+    "title": {
+      "zh": "全局光照",
+      "en": "Global illumination"
+    },
+    "subtitle": {
+      "zh": "algorithms used in 3D computer graphics（Wikidata Q1531701）",
+      "en": "algorithms used in 3D computer graphics"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1531701",
+    "wikidataQid": "Q1531701",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1531701",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "同时考虑直接光与面片间间接反射的光传输模型，使角落有柔和补光、色彩会相互渗染，是「照片级真实」的分水岭。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q663554",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1986,
+    "yearLabel": "1986",
+    "title": {
+      "zh": "体素",
+      "en": "Voxel"
+    },
+    "subtitle": {
+      "zh": "element representing a value on a grid in three dimensional space（Wikidata Q663554）",
+      "en": "element representing a value on a grid in three dimensional space"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q663554",
+    "wikidataQid": "Q663554",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Voxels.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q663554",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以三维网格单元表示实体，天然支持布尔运算与内部结构，是《我的世界》、医学体数据与体积渲染的基本表示。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q4950000",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1986,
+    "yearLabel": "1986",
+    "title": {
+      "zh": "层次包围盒（BVH）",
+      "en": "Bounding volume hierarchy"
+    },
+    "subtitle": {
+      "zh": "overview about the hierarchy of bounding volume hierarchy（Wikidata Q4950000）",
+      "en": "overview about the hierarchy of bounding volume hierarchy"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q4950000",
+    "wikidataQid": "Q4950000",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q4950000",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以树状包围体组织几何，使射线求交从线性降为对数，是光线追踪与碰撞检测的通用加速结构。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q729249",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1987,
+    "yearLabel": "1987",
+    "title": {
+      "zh": "Loop 细分曲面",
+      "en": "Loop subdivision surface"
+    },
+    "subtitle": {
+      "zh": "subdivision surface derived from a triangular mesh（Wikidata Q729249）",
+      "en": "subdivision surface derived from a triangular mesh"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q729249",
+    "wikidataQid": "Q729249",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q729249",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "面向三角网格的逼近型细分规则，产生 C² 连续极限曲面，与 Catmull-Clark 并列为两种主流细分方案。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1813564",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1987,
+    "yearLabel": "1987",
+    "title": {
+      "zh": "骨骼动画",
+      "en": "Skeletal animation"
+    },
+    "subtitle": {
+      "zh": "Skeletal animation also known as rigging is used in 3D animation.（Wikidata Q1813564）",
+      "en": "Skeletal animation also known as rigging is used in 3D animation."
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1813564",
+    "wikidataQid": "Q1813564",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sintel-hand.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q1813564",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以骨架驱动蒙皮顶点形变，把角色动作抽象为关节旋转曲线，是游戏与影视角色动画的标准表示。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q2737866",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1987,
+    "yearLabel": "1987",
+    "title": {
+      "zh": "科学可视化",
+      "en": "Scientific visualization"
+    },
+    "subtitle": {
+      "zh": "interdisciplinary branch of science concerned with presenting scientific data visually（Wikidata Q2737866）",
+      "en": "interdisciplinary branch of science concerned with presenting scientific data visually"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2737866",
+    "wikidataQid": "Q2737866",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2737866",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把数值模拟结果（流场、温度、应力）映射为可观察图像，是超级计算与医学影像「看懂数据」的桥梁。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q6504956",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1987,
+    "yearLabel": "1987",
+    "title": {
+      "zh": "数据可视化",
+      "en": "Data visualization"
+    },
+    "subtitle": {
+      "zh": "与视觉传达含义相同的现代概念（Wikidata Q6504956）",
+      "en": "creation and study of the visual representation of data"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q6504956",
+    "wikidataQid": "Q6504956",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q6504956",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以图形编码呈现抽象数据关系，从统计图表到交互式仪表盘，是图形学与信息设计的交叉领域。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q633182",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1988,
+    "yearLabel": "1988",
+    "title": {
+      "zh": "着色器（Shader）",
+      "en": "shader"
+    },
+    "subtitle": {
+      "zh": "computer program used to describe the appearance or visual properties of objects in a 3D scene（Wikidata Q633182）",
+      "en": "computer program used to describe the appearance or visual properties of objects in a 3D scene"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q633182",
+    "wikidataQid": "Q633182",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q633182",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把光照与材质计算写成可替换程序，使渲染器与外观解耦；从离线着色语言演进为 GPU 上可编程的顶点/像素/计算着色器。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q516879",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1988,
+    "yearLabel": "1988",
+    "title": {
+      "zh": "延迟着色",
+      "en": "Deferred shading"
+    },
+    "subtitle": {
+      "zh": "screen-space shading technique（Wikidata Q516879）",
+      "en": "screen-space shading technique"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q516879",
+    "wikidataQid": "Q516879",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q516879",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "先渲染几何属性到 G-buffer、再统一做光照，避免被遮挡像素的重复计算，是大量动态光源场景（如战地系列）的关键优化。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q2165951",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1988,
+    "yearLabel": "1988",
+    "title": {
+      "zh": "体积渲染",
+      "en": "Volume rendering"
+    },
+    "subtitle": {
+      "zh": "3D rendering techniques（Wikidata Q2165951）",
+      "en": "3D rendering techniques"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2165951",
+    "wikidataQid": "Q2165951",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2165951",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "对三维标量场做光线积分与传递函数映射，用于 CT/MRI 医学可视化、云雾与火焰，是「看穿内部」的标准手段。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1751397",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1988,
+    "yearLabel": "1988",
+    "title": {
+      "zh": "水平集方法",
+      "en": "Level-set method"
+    },
+    "subtitle": {
+      "zh": "conceptual framework for using level sets as a tool for numerical analysis of surfaces and shapes（Wikidata Q1751397）",
+      "en": "conceptual framework for using level sets as a tool for numerical analysis of surfaces and shapes"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1751397",
+    "wikidataQid": "Q1751397",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1751397",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以高维函数的零等值面表示运动界面，可自然处理拓扑变化，用于流体、火焰与医学图像分割。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1366289",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1990,
+    "yearLabel": "1990",
+    "title": {
+      "zh": "图形管线",
+      "en": "Graphics pipeline"
+    },
+    "subtitle": {
+      "zh": "data pipeline for rendering computer graphics（Wikidata Q1366289）",
+      "en": "data pipeline for rendering computer graphics"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1366289",
+    "wikidataQid": "Q1366289",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1366289",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把「顶点变换—图元装配—光栅化—片元着色—混合」固化为流水线阶段，使 GPU 可以大规模并行，是实时渲染的性能骨架。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1550329",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1990,
+    "yearLabel": "1990",
+    "title": {
+      "zh": "碰撞检测",
+      "en": "Collision detection"
+    },
+    "subtitle": {
+      "zh": "term in computer science（Wikidata Q1550329）",
+      "en": "term in computer science"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1550329",
+    "wikidataQid": "Q1550329",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1550329",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以包围体层次、GJK/EPA 或空间哈希快速判定物体相交，是物理引擎、机器人规划与游戏交互的性能瓶颈所在。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1144257",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1990,
+    "yearLabel": "1990",
+    "title": {
+      "zh": "伽马校正",
+      "en": "Gamma correction"
+    },
+    "subtitle": {
+      "zh": "technical term（Wikidata Q1144257）",
+      "en": "technical term"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1144257",
+    "wikidataQid": "Q1144257",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1144257",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以幂函数补偿显示器的非线性亮度响应，使光照计算在线性空间进行、输出正确，是渲染管线中最容易被忽略却最影响观感的一步。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1899648",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1990,
+    "yearLabel": "1990",
+    "title": {
+      "zh": "点云",
+      "en": "Point cloud"
+    },
+    "subtitle": {
+      "zh": "set of data points in three-dimensional space（Wikidata Q1899648）",
+      "en": "set of data points in three-dimensional space"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1899648",
+    "wikidataQid": "Q1899648",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1899648",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以离散三维点集合表示表面，由激光扫描与多视重建直接产生，是三维扫描、自动驾驶与高斯泼溅的共同数据形式。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q7703229",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1990,
+    "yearLabel": "1990",
+    "title": {
+      "zh": "地形渲染",
+      "en": "Terrain rendering"
+    },
+    "subtitle": {
+      "zh": "Wikidata 权威词条 Q7703229 · 计算机图形学与渲染",
+      "en": "Terrain rendering"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q7703229",
+    "wikidataQid": "Q7703229",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q7703229",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以高度场、四叉树 LOD 与几何裁剪绘制大规模地貌，是开放世界与飞行模拟的基础系统。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q178570",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1992,
+    "yearLabel": "1992",
+    "title": {
+      "zh": "OpenGL 图形 API",
+      "en": "OpenGL"
+    },
+    "subtitle": {
+      "zh": "應用程序編程接口，用於渲染2維和3維矢量圖形（Wikidata Q178570）",
+      "en": "cross-platform graphics API"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q178570",
+    "wikidataQid": "Q178570",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Glxinfo%20with%20glxgears%20screenshot.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q178570",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "SGI 发起的跨平台图形接口，把光栅化管线标准化为状态机调用，是九十年代工作站、游戏与 CAD 的共同底座。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q7625099",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1992,
+    "yearLabel": "1992",
+    "title": {
+      "zh": "运动恢复结构（SfM）",
+      "en": "Structure from motion"
+    },
+    "subtitle": {
+      "zh": "a photogrammetric range imaging technique（Wikidata Q7625099）",
+      "en": "a photogrammetric range imaging technique"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q7625099",
+    "wikidataQid": "Q7625099",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q7625099",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "由多视角图像的特征匹配同时恢复相机位姿与稀疏三维点，是摄影测量与三维重建流水线的第一步。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1030958",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1993,
+    "yearLabel": "1993",
+    "title": {
+      "zh": "色调映射",
+      "en": "Tone mapping"
+    },
+    "subtitle": {
+      "zh": "image processing technique（Wikidata Q1030958）",
+      "en": "image processing technique"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1030958",
+    "wikidataQid": "Q1030958",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lueneburg%20town%20hall%20illuminated%20in%20Ukrainian%20colours.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q1030958",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把高动态范围亮度压缩到显示器可呈现区间，兼顾对比与色彩，是 HDR 渲染链路中「看得见」的最后一步。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q3821178",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1993,
+    "yearLabel": "1993",
+    "title": {
+      "zh": "形态键",
+      "en": "Morph target"
+    },
+    "subtitle": {
+      "zh": "method of animating computer generated imagery（Wikidata Q3821178）",
+      "en": "method of animating computer generated imagery"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q3821178",
+    "wikidataQid": "Q3821178",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q3821178",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以若干目标形状的线性组合驱动表情与肌肉，是面部动画与游戏角色表情的标准技术。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q166760",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1993,
+    "yearLabel": "1993",
+    "title": {
+      "zh": "色彩管理",
+      "en": "Color management"
+    },
+    "subtitle": {
+      "zh": "在數位影像設備之間控制和轉換色彩的技術系統（Wikidata Q166760）",
+      "en": "controlled conversion between the color representations of various devices"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q166760",
+    "wikidataQid": "Q166760",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Colour%20profile%20viewer%20on%20KDE%20Plasma%20screenshot.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q166760",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以 ICC 配置文件在设备间转换色域，保证「所见即所得」，是影视、印刷与网页色彩一致性的基础。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q939208",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1995,
+    "yearLabel": "1995",
+    "title": {
+      "zh": "Direct3D",
+      "en": "Direct3D"
+    },
+    "subtitle": {
+      "zh": "微软DirectX中用于3D渲染的API（Wikidata Q939208）",
+      "en": "API used in Microsoft DirectX for 3D rendering"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q939208",
+    "wikidataQid": "Q939208",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/D3D%20Alpha-Blending.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q939208",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "微软为 Windows 提供的三维图形接口，与 DirectX 一同把游戏图形从 DOS 专有驱动推向统一 API，成为 PC 游戏的事实标准。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q94701573",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1995,
+    "yearLabel": "1995",
+    "title": {
+      "zh": "三维扫描",
+      "en": "3D scanning"
+    },
+    "subtitle": {
+      "zh": "analyzing a real-world object or environment to collect data on its shape and possibly its appearance (e.g. colour)（Wikidata Q94701573）",
+      "en": "analyzing a real-world object or environment to collect data on its shape and possibly its appearance (e.g. colour)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q94701573",
+    "wikidataQid": "Q94701573",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q94701573",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以激光三角、结构光或摄影测量获取物体表面点云，把真实世界数字化为可编辑模型，是文物建档与逆向工程的入口。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1659515",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1996,
+    "yearLabel": "1996",
+    "title": {
+      "zh": "光子映射",
+      "en": "Photon mapping"
+    },
+    "subtitle": {
+      "zh": "algorithm in rendering（Wikidata Q1659515）",
+      "en": "algorithm in rendering"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1659515",
+    "wikidataQid": "Q1659515",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1659515",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "从光源发射并存储光子、再做密度估计，擅长焦散与复杂间接光，是路径追踪难以收敛场景的经典补充方案。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q593161",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1996,
+    "yearLabel": "1996",
+    "title": {
+      "zh": "光场渲染",
+      "en": "Light field"
+    },
+    "subtitle": {
+      "zh": "vector function that describes the amount of light flowing in every direction through every point in space（Wikidata Q593161）",
+      "en": "vector function that describes the amount of light flowing in every direction through every point in space"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q593161",
+    "wikidataQid": "Q593161",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q593161",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "莱沃伊以四维函数记录空间中各方向光线，实现拍后对焦与视角微移，是光场相机与裸眼立体显示的理论基础。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q2360820",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1996,
+    "yearLabel": "1996",
+    "title": {
+      "zh": "光照贴图",
+      "en": "Lightmap"
+    },
+    "subtitle": {
+      "zh": "data structure used in lightmapping（Wikidata Q2360820）",
+      "en": "data structure used in lightmapping"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2360820",
+    "wikidataQid": "Q2360820",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2360820",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把静态场景的全局光照烘焙到纹理上，运行时仅采样不做光传输，是九十年代至今室内场景「廉价全 GI」的主力方案。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q2088598",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1996,
+    "yearLabel": "1996",
+    "title": {
+      "zh": "天空盒",
+      "en": "Skybox"
+    },
+    "subtitle": {
+      "zh": "concept in 3D video game graphics（Wikidata Q2088598）",
+      "en": "concept in 3D video game graphics"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2088598",
+    "wikidataQid": "Q2088598",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2088598",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以包裹相机的远景立方体或球体伪造无限远背景，是三维场景「补天」的通用做法。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q6824946",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1997,
+    "yearLabel": "1997",
+    "title": {
+      "zh": "Metropolis 光传输",
+      "en": "Metropolis light transport"
+    },
+    "subtitle": {
+      "zh": "application of the Monte Carlo method to image rendering（Wikidata Q6824946）",
+      "en": "application of the Monte Carlo method to image rendering"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q6824946",
+    "wikidataQid": "Q6824946",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q6824946",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以马尔可夫链在路径空间中做自适应采样，把样本集中在难算的焦散与狭窄光路，是 MCMC 进入渲染领域的标志。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q106239881",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1997,
+    "yearLabel": "1997",
+    "title": {
+      "zh": "高动态范围成像（HDR）",
+      "en": "High dynamic range"
+    },
+    "subtitle": {
+      "zh": "enhanced signal representation in images, videos, audio, or radio（Wikidata Q106239881）",
+      "en": "enhanced signal representation in images, videos, audio, or radio"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q106239881",
+    "wikidataQid": "Q106239881",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q106239881",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以浮点记录远超显示范围的亮度，保留窗边与阴影细节，是物理光照、曝光模拟与电影调色的前提。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q28456226",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1997,
+    "yearLabel": "1997",
+    "title": {
+      "zh": "基于物理的渲染（PBR）",
+      "en": "Physically based rendering"
+    },
+    "subtitle": {
+      "zh": "渲染類型（Wikidata Q28456226）",
+      "en": "type of rendering"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q28456226",
+    "wikidataQid": "Q28456226",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q28456226",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以能量守恒的 BRDF、线性光照与真实相机参数统一材质与光照描述，使资产可跨引擎复用，是当代实时渲染的工业标准。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q494750",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1998,
+    "yearLabel": "1998",
+    "title": {
+      "zh": "法线贴图",
+      "en": "Normal mapping"
+    },
+    "subtitle": {
+      "zh": "一种通常用表现模型表面凹凸信息的贴图。（Wikidata Q494750）",
+      "en": "Texturing technique for bumps/dents in computer graphics"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q494750",
+    "wikidataQid": "Q494750",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q494750",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以 RGB 编码切线空间法线，在低模上伪造高模细节，是次世代游戏「高模烘焙低模」工作流的标志性技术。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q39333",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1999,
+    "yearLabel": "1999",
+    "title": {
+      "zh": "纹理压缩",
+      "en": "Texture compression"
+    },
+    "subtitle": {
+      "zh": "Type of data compression（Wikidata Q39333）",
+      "en": "Type of data compression"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q39333",
+    "wikidataQid": "Q39333",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q39333",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以块截断编码（如 S3TC/DXT、ASTC、ETC）在固定比特率下压缩纹理，使显存带宽与容量可控，是移动 GPU 的关键技术。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q549215",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1999,
+    "yearLabel": "1999",
+    "title": {
+      "zh": "各向异性过滤",
+      "en": "Anisotropic filtering"
+    },
+    "subtitle": {
+      "zh": "method of enhancing the image quality of textures on surfaces of computer graphics（Wikidata Q549215）",
+      "en": "method of enhancing the image quality of textures on surfaces of computer graphics"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q549215",
+    "wikidataQid": "Q549215",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q549215",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "沿视线投影方向做非正方形采样核，使斜视地面保持清晰，解决各向同性 mipmap 在掠射角下的模糊。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q4243637",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 1999,
+    "yearLabel": "1999",
+    "title": {
+      "zh": "立方体贴图",
+      "en": "Cube mapping"
+    },
+    "subtitle": {
+      "zh": "method of environment mapping in computer graphics（Wikidata Q4243637）",
+      "en": "method of environment mapping in computer graphics"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q4243637",
+    "wikidataQid": "Q4243637",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q4243637",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以六个面构成全方向环境纹理，用于天空盒、反射与光照探针采样，是环境光表示的事实标准。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1364242",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2000,
+    "yearLabel": "2000",
+    "title": {
+      "zh": "图像拼接与全景",
+      "en": "Image stitching"
+    },
+    "subtitle": {
+      "zh": "combining multiple photographic images with overlapping fields of view（Wikidata Q1364242）",
+      "en": "combining multiple photographic images with overlapping fields of view"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1364242",
+    "wikidataQid": "Q1364242",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1364242",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以特征匹配、单应变换与多频段融合把多张照片缝成全景，是手机全景模式与地图街景的算法核心。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q2987425",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2000,
+    "yearLabel": "2000",
+    "title": {
+      "zh": "泛光（Bloom）",
+      "en": "bloom"
+    },
+    "subtitle": {
+      "zh": "computer graphics effect（Wikidata Q2987425）",
+      "en": "computer graphics effect"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2987425",
+    "wikidataQid": "Q2987425",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2987425",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "提取高亮区域并多次模糊叠加，模拟镜头与眼球的散射光晕，是 HDR 渲染中最常见的后处理效果。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q117021514",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2000,
+    "yearLabel": "2000",
+    "title": {
+      "zh": "图像修复",
+      "en": "Inpainting"
+    },
+    "subtitle": {
+      "zh": "way to fill erased or missing regions of an image（Wikidata Q117021514）",
+      "en": "way to fill erased or missing regions of an image"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q117021514",
+    "wikidataQid": "Q117021514",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q117021514",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以邻域扩散或生成模型填补缺失区域，用于去水印、老照片修复与物体移除，是图像编辑的常用能力。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q7708528",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2000,
+    "yearLabel": "2000",
+    "title": {
+      "zh": "纹理图集",
+      "en": "Texture atlas"
+    },
+    "subtitle": {
+      "zh": "large image containing an atlas of sub-images（Wikidata Q7708528）",
+      "en": "large image containing an atlas of sub-images"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q7708528",
+    "wikidataQid": "Q7708528",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q7708528",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把多个小纹理合并为一张大图以减少状态切换与绘制调用，是 UI 与精灵渲染的标准优化。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q383629",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2001,
+    "yearLabel": "2001",
+    "title": {
+      "zh": "视差贴图",
+      "en": "Parallax mapping"
+    },
+    "subtitle": {
+      "zh": "demo effect（Wikidata Q383629）",
+      "en": "demo effect"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q383629",
+    "wikidataQid": "Q383629",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q383629",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "按视线方向偏移纹理坐标模拟视差，用极低代价在平面上伪造凹槽深度，是砖墙、地板等材质增强的常用技巧。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q658467",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2001,
+    "yearLabel": "2001",
+    "title": {
+      "zh": "纹理合成",
+      "en": "Texture synthesis"
+    },
+    "subtitle": {
+      "zh": "algorithmic production of digital images（Wikidata Q658467）",
+      "en": "algorithmic production of digital images"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q658467",
+    "wikidataQid": "Q658467",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Texture%20spectrum.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q658467",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以样例纹理生成无缝大图（如 Efros-Leung 的非参数方法），解决贴图重复感，也是图像修复与神经风格迁移的前身。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q766108",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2001,
+    "yearLabel": "2001",
+    "title": {
+      "zh": "次表面散射",
+      "en": "Subsurface scattering"
+    },
+    "subtitle": {
+      "zh": "mechanism of light transport（Wikidata Q766108）",
+      "en": "mechanism of light transport"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q766108",
+    "wikidataQid": "Q766108",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Skin%20Subsurface%20Scattering.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q766108",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "描述光在皮肤、玉石、蜡等半透明介质中的多次散射，是「蜡感」与「肉感」的关键，电影级角色渲染的必修项。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q7576707",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2001,
+    "yearLabel": "2001",
+    "title": {
+      "zh": "球谐光照",
+      "en": "Spherical harmonic lighting"
+    },
+    "subtitle": {
+      "zh": "real-time rendering technique（Wikidata Q7576707）",
+      "en": "real-time rendering technique"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q7576707",
+    "wikidataQid": "Q7576707",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q7576707",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以球谐基函数低阶逼近环境光与可见度，用少量系数表达全方向光照，是 PRT 与光照探针的数学基础。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1801300",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2002,
+    "yearLabel": "2002",
+    "title": {
+      "zh": "环境光遮蔽（AO）",
+      "en": "Ambient occlusion"
+    },
+    "subtitle": {
+      "zh": "computer graphics shading and rendering technique（Wikidata Q1801300）",
+      "en": "computer graphics shading and rendering technique"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1801300",
+    "wikidataQid": "Q1801300",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1801300",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以半球可见度近似间接光遮挡，让缝隙与接触处自然变暗；SSAO 变体以屏幕深度重建，成为实时渲染廉价而有效的体积感来源。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q205593",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2002,
+    "yearLabel": "2002",
+    "title": {
+      "zh": "预计算辐射传输（PRT）",
+      "en": "Precomputed radiance transfer"
+    },
+    "subtitle": {
+      "zh": "technique for computer graphics（Wikidata Q205593）",
+      "en": "technique for computer graphics"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q205593",
+    "wikidataQid": "Q205593",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q205593",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把场景的多次反射预积分为传输矩阵，运行时只需与光照向量相乘，首次让复杂全局光照在实时中可切换环境光。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q779819",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2004,
+    "yearLabel": "2004",
+    "title": {
+      "zh": "GLSL 着色语言",
+      "en": "OpenGL Shading Language"
+    },
+    "subtitle": {
+      "zh": "shading language（Wikidata Q779819）",
+      "en": "shading language"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q779819",
+    "wikidataQid": "Q779819",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q779819",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "随 OpenGL 2.0 标准化的类 C 着色语言，让开发者直接编写 GPU 程序，是 WebGL、Unity 与移动图形开发的共同语言基础。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q799462",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2007,
+    "yearLabel": "2007",
+    "title": {
+      "zh": "屏幕空间环境光遮蔽（SSAO）",
+      "en": "Screen space ambient occlusion"
+    },
+    "subtitle": {
+      "zh": "implementation of an ambient occlusion illumination in computer graphics（Wikidata Q799462）",
+      "en": "implementation of an ambient occlusion illumination in computer graphics"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q799462",
+    "wikidataQid": "Q799462",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q799462",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "只用深度缓冲在屏幕空间估计遮蔽，几乎零成本为实时画面增加接触阴影，是第七世代主机画面的标志性技术。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q1051259",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2007,
+    "yearLabel": "2007",
+    "title": {
+      "zh": "MegaTexture 虚拟纹理",
+      "en": "MegaTexture"
+    },
+    "subtitle": {
+      "zh": "rendering technique（Wikidata Q1051259）",
+      "en": "rendering technique"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1051259",
+    "wikidataQid": "Q1051259",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1051259",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把整张超大地表烘成一张唯一的巨型纹理，再按视野流式取样，让 id Tech 5 时代的《狂怒》在有限显存里跑出十亿像素级贴图。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q5428562",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2008,
+    "yearLabel": "2008",
+    "title": {
+      "zh": "面部动作捕捉",
+      "en": "Facial motion capture"
+    },
+    "subtitle": {
+      "zh": "computer vision technology（Wikidata Q5428562）",
+      "en": "computer vision technology"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q5428562",
+    "wikidataQid": "Q5428562",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q5428562",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以标记点或深度学习从视频恢复表情系数，驱动数字人脸，是虚拟人与影视角色表演捕捉的核心。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q375913",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2011,
+    "yearLabel": "2011",
+    "title": {
+      "zh": "WebGL 浏览器三维",
+      "en": "WebGL"
+    },
+    "subtitle": {
+      "zh": "Web浏览器中OpenGL的JavaScript绑定（Wikidata Q375913）",
+      "en": "JavaScript bindings for OpenGL in web browsers"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q375913",
+    "wikidataQid": "Q375913",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q375913",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把 OpenGL ES 暴露给 JavaScript，使浏览器无需插件即可硬件加速三维，直接催生 Three.js、在线 CAD 与 Web 游戏生态。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q97380052",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2011,
+    "yearLabel": "2011",
+    "title": {
+      "zh": "屏幕空间反射（SSR）",
+      "en": "Screen space reflections"
+    },
+    "subtitle": {
+      "zh": "reflections that are reduced to the viewer's cone of vision（Wikidata Q97380052）",
+      "en": "reflections that are reduced to the viewer's cone of vision"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q97380052",
+    "wikidataQid": "Q97380052",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q97380052",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以屏幕深度与法线做光线步进求反射，无需额外场景数据即可获得局部镜面反射，代价是无法反射屏幕外内容。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q4050823",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2011,
+    "yearLabel": "2011",
+    "title": {
+      "zh": "时序抗锯齿（TAA）",
+      "en": "Temporal anti-aliasing"
+    },
+    "subtitle": {
+      "zh": "spatial anti-aliasing technique（Wikidata Q4050823）",
+      "en": "spatial anti-aliasing technique"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q4050823",
+    "wikidataQid": "Q4050823",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q4050823",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把历史帧与当前帧按运动向量对齐后累积，用时间维度换取亚像素采样，是现代实时渲染默认的抗锯齿方案。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q28135989",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2014,
+    "yearLabel": "2014",
+    "title": {
+      "zh": "glTF 三维资产格式",
+      "en": "glTF"
+    },
+    "subtitle": {
+      "zh": "3D scene and model file format（Wikidata Q28135989）",
+      "en": "3D scene and model file format"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q28135989",
+    "wikidataQid": "Q28135989",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q28135989",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以 JSON 描述场景图、以二进制缓冲承载几何与材质，被称为「3D 界的 JPEG」，成为 WebGL、AR 与实时引擎之间的事实交换格式。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q64711817",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2015,
+    "yearLabel": "2015",
+    "title": {
+      "zh": "神经风格迁移",
+      "en": "Neural style transfer"
+    },
+    "subtitle": {
+      "zh": "type of software algorithm for image manipulation（Wikidata Q64711817）",
+      "en": "type of software algorithm for image manipulation"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q64711817",
+    "wikidataQid": "Q64711817",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q64711817",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "加蒂斯以 VGG 特征统计分离内容与风格，把名画笔触迁移到照片，是深度学习进入图形学的标志性作品。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q30590644",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2016,
+    "yearLabel": "2016",
+    "title": {
+      "zh": "注视点渲染",
+      "en": "Foveated rendering"
+    },
+    "subtitle": {
+      "zh": "rendering technique in which image quality is reduced in the peripheral vision（Wikidata Q30590644）",
+      "en": "rendering technique in which image quality is reduced in the peripheral vision"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q30590644",
+    "wikidataQid": "Q30590644",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q30590644",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "按眼动追踪结果只在视线中心高分辨率渲染、周边降采样，用人类视觉特性换取 VR 头显的算力与带宽节省。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q19407678",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2016,
+    "yearLabel": "2016",
+    "title": {
+      "zh": "Vulkan 图形 API",
+      "en": "Vulkan"
+    },
+    "subtitle": {
+      "zh": "跨平台的3D圖形與電腦程式介面（Wikidata Q19407678）",
+      "en": "cross-platform 3D graphics and computing programming interface"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q19407678",
+    "wikidataQid": "Q19407678",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vulkaninfo%20with%20vkcube%20screenshot.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q19407678",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "Khronos 推出的显式低开销图形接口，把内存与同步交给开发者管理，支撑移动端、PC 与云游戏的跨平台高性能渲染。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q60997373",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2016,
+    "yearLabel": "2016",
+    "title": {
+      "zh": "通用场景描述（USD）",
+      "en": "Universal Scene Description"
+    },
+    "subtitle": {
+      "zh": "3D computer graphics standard created by Pixar（Wikidata Q60997373）",
+      "en": "3D computer graphics standard created by Pixar"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q60997373",
+    "wikidataQid": "Q60997373",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q60997373",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "皮克斯开源的场景描述与协作层，用分层叠加（layer/opinion）让建模、材质、灯光在同一资产上并行工作，成为影视与实时管线的中枢。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q7298345",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2018,
+    "yearLabel": "2018",
+    "title": {
+      "zh": "硬件光线追踪",
+      "en": "Ray tracing hardware"
+    },
+    "subtitle": {
+      "zh": "type of 3D graphics accelerator（Wikidata Q7298345）",
+      "en": "type of 3D graphics accelerator"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q7298345",
+    "wikidataQid": "Q7298345",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q7298345",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "NVIDIA RTX 以专用 RT 核心加速 BVH 遍历与求交，使实时光线追踪首次进入消费级显卡，推动混合渲染管线普及。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q96623369",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2019,
+    "yearLabel": "2019",
+    "title": {
+      "zh": "StyleGAN",
+      "en": "StyleGAN"
+    },
+    "subtitle": {
+      "zh": "generative adversarial network introduced by Nvidia researchers in December 2018（Wikidata Q96623369）",
+      "en": "generative adversarial network introduced by Nvidia researchers in December 2018"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q96623369",
+    "wikidataQid": "Q96623369",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q96623369",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以解耦的风格层级与噪声注入生成高分辨率人脸，使「换风格、调细节」可控，成为生成式视觉的里程碑架构。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q121362472",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2020,
+    "yearLabel": "2020",
+    "title": {
+      "zh": "神经辐射场（NeRF）",
+      "en": "Neural radiance field"
+    },
+    "subtitle": {
+      "zh": "3D reconstruction technique using machine-learning（Wikidata Q121362472）",
+      "en": "3D reconstruction technique using machine-learning"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q121362472",
+    "wikidataQid": "Q121362472",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q121362472",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用多层感知机把场景隐式编码成沿视线积分出的颜色与密度，仅凭几十张照片即可合成新视角，开启神经渲染的五年主线。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q131120203",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2022,
+    "yearLabel": "2022",
+    "title": {
+      "zh": "Instant NGP 多分辨率哈希编码",
+      "en": "Instant neural graphics primitives"
+    },
+    "subtitle": {
+      "zh": "Wikidata 权威词条 Q131120203 · 计算机图形学与渲染",
+      "en": "Instant neural graphics primitives"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q131120203",
+    "wikidataQid": "Q131120203",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q131120203",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以多分辨率哈希网格编码空间特征，把 NeRF 训练从数小时压到数秒，是神经图形学走向实时实用化的关键工程突破。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q113660857",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2022,
+    "yearLabel": "2022",
+    "title": {
+      "zh": "Stable Diffusion",
+      "en": "Stable Diffusion"
+    },
+    "subtitle": {
+      "zh": "用于图像生成的机器学习模型（Wikidata Q113660857）",
+      "en": "image-generating machine learning model"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q113660857",
+    "wikidataQid": "Q113660857",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Astronaut%20Riding%20a%20Horse%20%28SD3.5%29.webp",
+    "officialPage": "https://www.wikidata.org/wiki/Q113660857",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把扩散过程放到潜空间并以文本条件引导，使高质量图像生成可在消费级显卡运行，推动生成式图形学普及。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q113940039",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2022,
+    "yearLabel": "2022",
+    "title": {
+      "zh": "文本生成图像模型",
+      "en": "text-to-image model"
+    },
+    "subtitle": {
+      "zh": "machine-learning model（Wikidata Q113940039）",
+      "en": "machine-learning model"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q113940039",
+    "wikidataQid": "Q113940039",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Astronaut%20Riding%20a%20Horse%20Hiroshige%20%28SD3.5%29.webp",
+    "officialPage": "https://www.wikidata.org/wiki/Q113940039",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以扩散或自回归模型把自然语言提示直接映射为图像，让「渲染」的输入从几何与材质扩展到语言，成为生成式图形学的分水岭。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  },
+  {
+    "id": "wd-q130711495",
+    "branch": "algorithms",
+    "zone": "computer-graphics-rendering",
+    "provenanceType": "authoritative",
+    "year": 2023,
+    "yearLabel": "2023",
+    "title": {
+      "zh": "3D 高斯泼溅",
+      "en": "3D Gaussian splatting"
+    },
+    "subtitle": {
+      "zh": "Wikidata 权威词条 Q130711495 · 计算机图形学与渲染",
+      "en": "3D Gaussian splatting"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q130711495",
+    "wikidataQid": "Q130711495",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q130711495",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以百万级各向异性高斯椭球显式表示场景并光栅化，训练几分钟即可实时高保真渲染，成为 NeRF 之后的主流替代。",
+    "tags": [
+      "Wikidata",
+      "Computer Graphics",
+      "图形学"
+    ]
+  }
+]

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T03:59:39.553Z",
-  "totalCount": 22285,
+  "generatedAt": "2026-12-08T08:31:06.671Z",
+  "totalCount": 22393,
   "byBranch": {
     "aerospace": 3018,
     "computing": 2795,
     "instruments": 3498,
     "industrial": 5804,
     "bioscience": 6729,
-    "algorithms": 441
+    "algorithms": 549
   },
   "zones": [
     {
@@ -129,7 +129,7 @@
     {
       "branch": "algorithms",
       "zone": "computer-graphics-rendering",
-      "count": 14,
+      "count": 122,
       "chunks": [
         "./data/shards/algorithms/computer-graphics-rendering/chunk-000.json"
       ]

@@ -3,13 +3,13 @@
   "id": "algo-graphics-rendering",
   "branch": "algorithms",
   "zone": "computer-graphics-rendering",
-  "source": "arXiv (cs.GR) + Wikidata SPARQL",
-  "scope": "计算机图形学领域（1963–至今）：Phong 着色、Whitted 光线追踪、Kajiya 渲染方程、Marching Cubes、NeRF 与 3D Gaussian Splatting",
-  "status": "open",
-  "assignee": "unassigned",
-  "assigneeType": "unassigned",
+  "source": "Wikidata SPARQL + arXiv (cs.GR)",
+  "scope": "计算机图形学领域（1838–至今）：Bresenham 直线、Z-buffer、Whitted 光线追踪、渲染方程、Catmull-Clark 细分、NeRF 与 3D Gaussian Splatting",
+  "status": "in_progress",
+  "assignee": "scripts/ingest/seed-wave.mjs",
+  "assigneeType": "agent",
   "targetItems": 100,
-  "ingestedItems": 0,
+  "ingestedItems": 108,
   "updatedAt": "2026-12-06",
   "expiresAt": "2026-12-20",
   "rewardXpEstimate": 300,
@@ -19,5 +19,5 @@
     "arXiv 论文直接引用 https://arxiv.org/abs/<id> 与 CC-BY/开源图解",
     "通过 npm run validate:archives && npm run build"
   ],
-  "notes": "面向外部 Agent 的众包任务包：可调用 arXiv API 搜索 cs.GR 经典与神经渲染里程碑。"
+  "notes": "Phase B 已完成：108 件净新增（14 → 122），三段年代分布 44 / 54 / 10，31 件带 Wikimedia Commons 配图。全批经 Wikidata 标签校验（阈值 0.9）逐条核对并拦截同名词条错配：Mandelbrot set→Jonathan Coulton 歌曲（改 Q257）、Lightmap→播客（改 Q2360820）、Inpainting→油画修复（改 Q117021514）、Irradiance volume→美国专利（换成 glTF Q28135989）、Sora→意大利市镇 Sora（换成 USD Q60997373）、Virtual texturing 无实体（换成 MegaTexture Q1051259）；另清理 5 条「计算机图形学与渲染论文：<英文标题>」样板中文标题。glTF Q28135989 在 Wikidata 上无 labels，人工核对后以 accept=true 落库。剩余验收项：NeRF / 3D Gaussian Splatting 两件镇馆精编档案与 essay.md 属 Phase C，需人工审核后再提交。种子与工具见 seeds/algo-graphics-wave8.seed.json 与 scripts/ingest/seed-wave.mjs。"
 }
