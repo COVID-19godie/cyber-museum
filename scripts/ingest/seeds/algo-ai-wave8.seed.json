@@ -1,0 +1,1042 @@
+{
+  "wave": "wave8",
+  "branch": "algorithms",
+  "tagLabel": "AI & Reasoning",
+  "zoneTags": {
+    "transformer-reasoning-llms": "Transformer 与推理模型",
+    "games-physics-simulation": "博弈决策与物理仿真"
+  },
+  "note": "algo-ai-reasoning 批次：AI 谱系（感知机→Transformer→CoT→R1）与博弈/物理仿真两条线。所有条目须经 Wikidata 标签校验；同名条目（歌曲/市镇/专利/球队）一律拦截。",
+  "items": [
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "N-gram 语言模型",
+      "en": "N-gram",
+      "year": 1948,
+      "summary": "以连续 n 个词的出现频次估计语言概率，是统计自然语言处理四十年的底座，也是「上下文窗口」概念的原型。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "感知机",
+      "en": "Perceptron",
+      "year": 1957,
+      "summary": "Rosenblatt 的单层线性分类器，第一次用可学习的权重模拟神经元；它的局限引发了第一次神经网络寒冬。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "ELIZA 对话程序",
+      "en": "ELIZA",
+      "year": 1966,
+      "summary": "Weizenbaum 用模式匹配扮演心理治疗师，人们却对它倾诉心事——第一次暴露「拟人化错觉」这一 AI 伦理议题。",
+      "qid": "Q580318"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "隐马尔可夫模型",
+      "en": "Hidden Markov model",
+      "year": 1966,
+      "summary": "用不可观测的状态链解释观测序列，统治语音识别与词性标注三十年，直到神经序列模型接棒。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "反向传播",
+      "en": "Backpropagation",
+      "year": 1986,
+      "summary": "用链式法则把误差逐层回传，让多层网络真正可训练，是今日所有深度模型共用的求导引擎。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "循环神经网络",
+      "en": "Recurrent neural network",
+      "year": 1986,
+      "summary": "在时间轴上共享参数以处理变长序列，梯度消失与爆炸问题催生了 LSTM 与后来的注意力机制。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "长短期记忆网络（LSTM）",
+      "en": "Long short-term memory",
+      "year": 1997,
+      "summary": "Hochreiter 与 Schmidhuber 用门控与细胞状态解决长程依赖，称霸语音识别与机器翻译近二十年。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "词嵌入",
+      "en": "Word embedding",
+      "year": 2003,
+      "summary": "Bengio 等人把词映射为稠密向量并联合训练语言模型，开启「语义即几何」的分布式表示路线。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "word2vec",
+      "en": "Word2vec",
+      "year": 2013,
+      "summary": "用 Skip-gram 与负采样把「国王−男人+女人≈女王」变成可计算事实，词向量由此进入工业界。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "GloVe 词向量",
+      "en": "GloVe",
+      "year": 2014,
+      "summary": "以全局共现矩阵分解得到词向量，把 count-based 与 prediction-based 两条路线统一起来。",
+      "qid": "Q22826110"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "序列到序列模型",
+      "en": "Seq2seq",
+      "year": 2014,
+      "summary": "编码器把源句压成向量、解码器逐词生成，机器翻译从此摆脱短语对齐，也埋下了注意力机制的伏笔。",
+      "qid": "Q41589189",
+      "accept": true,
+      "note": "Q41589189 的英文标签是「sequence-to-sequence learning」，与种子缩写不同，人工核对后接受"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "神经图灵机",
+      "en": "Neural Turing machine",
+      "year": 2014,
+      "summary": "给神经网络外挂可微的读写记忆，是「让模型学会算法」这条路线最早的完整尝试。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "残差网络（ResNet）",
+      "en": "Residual neural network",
+      "year": 2015,
+      "summary": "用恒等跳跃连接让梯度直达浅层，把网络深度从 20 层推到 152 层，ImageNet 错误率首次低于人类。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "批归一化",
+      "en": "Batch normalization",
+      "year": 2015,
+      "summary": "按小批量统计量归一化每层输入，使超深网络可用更大学习率稳定收敛，成为深度学习的默认配置。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "梯度消失问题",
+      "en": "Vanishing gradient problem",
+      "year": 1991,
+      "summary": "揭示深层网络因连乘小导数而无法学习长程依赖，直接推动了 ReLU、残差与门控结构的出现。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "Transformer 架构",
+      "en": "Transformer",
+      "year": 2017,
+      "summary": "以自注意力替代循环，实现全序列并行训练；八年之内成为语言、视觉、语音乃至蛋白质结构的统一骨架。",
+      "qid": "Q85810444"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "字节对编码（BPE）",
+      "en": "Byte pair encoding",
+      "year": 1994,
+      "summary": "最初的通用数据压缩算法，被借用为子词切分方案，解决未登录词与词表膨胀的矛盾，是今日所有大模型分词器的祖先。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "层归一化",
+      "en": "Layer normalization",
+      "year": 2016,
+      "summary": "在特征维而非批量维归一化，使变长序列与小批量训练稳定，成为 Transformer 的标配组件。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "生成式预训练 Transformer（GPT）",
+      "en": "Generative pre-trained transformer",
+      "year": 2018,
+      "summary": "「无标注预训练 + 下游微调」两段式范式，把 NLP 从任务专用模型推向通用底座。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "BERT 预训练模型",
+      "en": "BERT",
+      "year": 2018,
+      "summary": "用掩码语言模型做双向预训练，一年内刷新 11 项 NLP 榜单，确立「预训练 + 微调」的工业标准。",
+      "qid": "Q61726893",
+      "accept": true,
+      "note": "Q61726893 的英文标签是「bidirectional encoder representations from transformers」，与缩写 BERT 不同，人工核对后接受"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "大语言模型",
+      "en": "Large language model",
+      "year": 2020,
+      "summary": "以千亿参数与海量语料训练出的通用文本模型，涌现出上下文学习与指令遵循，成为 AI 的新基础设施。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "基础模型",
+      "en": "Foundation model",
+      "year": 2021,
+      "summary": "在海量无标注数据上预训练、可适配大量下游任务的模型范式，重塑了 AI 的研发与交付方式。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "GPT-2",
+      "en": "GPT-2",
+      "year": 2019,
+      "summary": "15 亿参数、零样本多任务，因「太危险」而分阶段放出的模型，第一次让公众感知到规模化预训练的威力。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "GPT-3",
+      "en": "GPT-3",
+      "year": 2020,
+      "summary": "1750 亿参数，用少样本提示就能完成翻译与算术，「上下文学习」由此成为独立的研究对象。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "InstructGPT 与 RLHF",
+      "en": "InstructGPT",
+      "year": 2022,
+      "summary": "用人类偏好训练奖励模型再做强化学习，把「会写」的模型变成「听话」的助手，ChatGPT 的直接前身。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "PaLM",
+      "en": "PaLM",
+      "year": 2022,
+      "summary": "5400 亿参数的稠密模型，用 Pathways 系统跨 TPU 训练，验证了规模律在超大规模下的延续性。",
+      "qid": "Q117232125"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "BLOOM 开放大模型",
+      "en": "BLOOM",
+      "year": 2022,
+      "summary": "由 BigScience 协作训练的 1760 亿参数多语言开源模型，第一次完整公开训练数据与流程。",
+      "qid": "Q113013356"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "LLaMA 开放权重模型",
+      "en": "LLaMA",
+      "year": 2023,
+      "summary": "用「小模型 + 多数据」证明 130 亿参数可媲美十倍规模模型，直接引爆开源大模型生态。",
+      "qid": "Q116894231"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "GPT-4",
+      "en": "GPT-4",
+      "year": 2023,
+      "summary": "多模态输入、专家混合架构（未公开细节）、人类模拟律师考试进入前 10%，把「通用助手」变成产品常态。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "Gemini 多模态模型",
+      "en": "Gemini (chatbot)",
+      "year": 2023,
+      "summary": "Google DeepMind 的原生多模态模型族，从端侧 Nano 到 Ultra 同源训练，是 Gemini 应用的底座。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "Claude 对话模型",
+      "en": "Claude (language model)",
+      "year": 2023,
+      "summary": "Anthropic 以「宪法式 AI」对齐的助手模型，长上下文与拒答边界的设计影响了行业对齐实践。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "DeepSeek 开源模型族",
+      "en": "DeepSeek",
+      "year": 2023,
+      "summary": "以 MoE 与极致工程效率把训练成本压到同级的十分之一，改写了「大模型必须烧钱」的假设。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "DeepSeek-R1 推理模型",
+      "en": "DeepSeek-R1",
+      "year": 2025,
+      "summary": "用纯强化学习（GRPO）激发长链推理，无需人工标注思维链即可自发生成反思与验证行为，并把权重开源。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "OpenAI o1",
+      "en": "OpenAI o1",
+      "year": 2024,
+      "summary": "以强化学习训练的长思考模型，在数学与竞赛编程上大幅超越同代基座，开启「推理时扩展」竞赛。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "Mamba 状态空间模型",
+      "en": "Mamba (deep learning architecture)",
+      "year": 2023,
+      "summary": "用选择性状态空间替代注意力，实现线性时间序列建模，是 Transformer 之外最受关注的架构挑战者。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "知识蒸馏",
+      "en": "Knowledge distillation",
+      "year": 2015,
+      "summary": "让学生模型拟合教师的软标签分布，把大模型能力压缩进可部署的小模型，是端侧 AI 的关键工艺。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "迁移学习",
+      "en": "Transfer learning",
+      "year": 1993,
+      "summary": "把源任务学到的表示迁移到目标任务，使小数据场景也能用上大模型，是预训练范式的理论前身。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "提示工程",
+      "en": "Prompt engineering",
+      "year": 2021,
+      "summary": "通过设计输入文本引导模型行为，无需改权重即可定制输出，是大模型时代最廉价也最脆弱的适配手段。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "少样本学习",
+      "en": "Few-shot learning",
+      "year": 2016,
+      "summary": "让模型仅凭少量样例完成新任务，GPT-3 之后演化为「提示里放几个例子」的上下文学习。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "上下文学习",
+      "en": "In-context learning",
+      "year": 2020,
+      "summary": "模型不改参数、仅凭提示中的示例即可推断任务，这一涌现能力是大模型通用性的核心谜题。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "思维链提示（CoT）",
+      "en": "Chain-of-thought prompting",
+      "year": 2022,
+      "summary": "让模型先写推理步骤再给答案，在数学与符号推理上大幅提升；「Let's think step by step」由此成为经典。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "思维树（ToT）",
+      "en": "Tree of thoughts",
+      "year": 2023,
+      "summary": "把推理展开为可回溯搜索的树，配合自评估剪枝，将「一次性生成」变为「搜索式思考」。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "检索增强生成（RAG）",
+      "en": "Retrieval-augmented generation",
+      "year": 2020,
+      "summary": "把外部检索结果拼进上下文，用「查得到」弥补「记不住」，成为企业落地大模型的主流架构。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "基于人类反馈的强化学习（RLHF）",
+      "en": "Reinforcement learning from human feedback",
+      "year": 2017,
+      "summary": "用人类偏好训练奖励模型再优化策略，是把「有用、无害、诚实」工程化的核心手段。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "直接偏好优化（DPO）",
+      "en": "Direct preference optimization",
+      "year": 2023,
+      "summary": "把 RLHF 的两阶段流程化简为一个分类损失，跳过奖励模型与强化学习，大幅降低对齐成本。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "神经缩放定律",
+      "en": "Neural scaling law",
+      "year": 2020,
+      "summary": "Kaplan 等人发现损失随参数、数据、算力呈幂律下降，让「堆规模」从赌博变成可预测的工程决策。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "视觉 Transformer（ViT）",
+      "en": "Vision transformer",
+      "year": 2020,
+      "summary": "把图像切成 patch 当词元喂给 Transformer，证明卷积并非视觉必需，统一了多模态架构。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "对比学习",
+      "en": "Contrastive learning",
+      "year": 2020,
+      "summary": "通过拉近正样本、推远负样本学习表示，SimCLR 与 MoCo 让无监督预训练在视觉上追平有监督。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "Whisper 语音识别",
+      "en": "Whisper (speech recognition system)",
+      "year": 2022,
+      "summary": "用 68 万小时弱监督多语种音频训练编码器-解码器，把语音识别变成又一个「规模化即通用」的案例。",
+      "qid": "Q120759195"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "向量数据库",
+      "en": "Vector database",
+      "year": 2023,
+      "summary": "为高维嵌入提供近似最近邻检索与元数据过滤，是 RAG 与语义搜索的基础设施。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "AI 幻觉",
+      "en": "Hallucination (artificial intelligence)",
+      "year": 2023,
+      "summary": "模型生成看似合理却与事实不符的内容，源于下一词预测目标本身，是大模型落地最顽固的可靠性问题。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "BLEU 机器翻译评测",
+      "en": "BLEU",
+      "year": 2002,
+      "summary": "用 n-gram 精确率衡量机器译文与参考译文的接近程度，统治机器翻译评测近二十年。",
+      "qid": "Q3500773"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "GLUE 基准",
+      "en": "GLUE",
+      "year": 2018,
+      "summary": "九项自然语言理解任务的统一评测集，两年内被刷爆，直接催生更难的第二代基准。",
+      "qid": "Q64711428",
+      "accept": true,
+      "note": "Q64711428 的英文标签是「General Language Understanding Evaluation benchmark」，缩写形式无法通过标签校验，人工核对后接受"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "MMLU 评测集",
+      "en": "MMLU",
+      "year": 2020,
+      "summary": "覆盖 57 个学科的多选题基准，成为衡量大模型通用知识广度的行业事实标准。",
+      "qid": "Q123721276",
+      "accept": true,
+      "note": "Q123721276 的英文标签是「Massive Multitask Language Understanding」，缩写形式无法通过标签校验，人工核对后接受"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "博弈论",
+      "en": "Game theory",
+      "year": 1944,
+      "summary": "冯·诺依曼与摩根斯坦用数学刻画理性主体的策略互动，为经济学、拍卖与多智能体 AI 提供统一语言。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "纳什均衡",
+      "en": "Nash equilibrium",
+      "year": 1950,
+      "summary": "在给定他人策略时无人有动机单方面改变策略的稳定状态，是分析竞争与对抗系统的默认解概念。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "囚徒困境",
+      "en": "Prisoner's dilemma",
+      "year": 1950,
+      "summary": "个体理性导致集体次优的经典模型，奠定了合作演化、机制设计与多智能体博弈的讨论基础。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "极小化极大定理",
+      "en": "Minimax theorem",
+      "year": 1928,
+      "summary": "冯·诺依曼证明零和有限博弈存在混合策略鞍点，为一切对抗搜索算法提供了存在性保证。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "Alpha-beta 剪枝",
+      "en": "Alpha-beta pruning",
+      "year": 1958,
+      "summary": "在极小极大搜索中剪掉不可能影响决策的分支，把国际象棋的可搜索深度提升数倍，深蓝的算法核心。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "Q 学习",
+      "en": "Q-learning",
+      "year": 1989,
+      "summary": "无模型的离策略算法，用贝尔曼最优方程迭代动作价值，收敛性证明使其成为 RL 教科书的第一课。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "深度 Q 网络（DQN）",
+      "en": "Deep Q-network",
+      "year": 2013,
+      "summary": "用卷积网络逼近 Q 值并引入经验回放与目标网络，仅凭像素在 Atari 上超越人类，开启深度强化学习时代。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "策略梯度方法",
+      "en": "Policy gradient method",
+      "year": 1992,
+      "summary": "直接对策略参数求期望回报的梯度，摆脱值函数间接优化，是 PPO、GRPO 等现代算法的共同祖先。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "TD-Gammon",
+      "en": "TD-Gammon",
+      "year": 1992,
+      "summary": "Tesauro 用自我对弈的时序差分学习把西洋双陆棋下到人类冠军水平，证明「自我对弈 + 学习」可行。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "深蓝",
+      "en": "Deep Blue",
+      "year": 1997,
+      "summary": "IBM 以专用芯片 + alpha-beta 搜索击败卡斯帕罗夫，第一次在标准棋类上让机器胜过在位世界冠军。",
+      "qid": "Q187899"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "Chinook 西洋跳棋",
+      "en": "Chinook (computer program)",
+      "year": 1994,
+      "summary": "用 retrograde 搜索与残局库完整求解西洋跳棋，成为第一个「被证明最优」的被解棋类程序。",
+      "qid": "Q537261"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "反推分析",
+      "en": "Retrograde analysis",
+      "year": 1970,
+      "summary": "从终局倒推计算每个局面的胜负，是残局库与「棋类已被解」结论的计算基础。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "Libratus 无限注扑克 AI",
+      "en": "Libratus",
+      "year": 2017,
+      "summary": "在无限制德州扑克中击败四位顶尖职业选手，展示了不完全信息博弈中抽象与反制策略的威力。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "AlphaGo",
+      "en": "AlphaGo",
+      "year": 2016,
+      "summary": "策略网络 + 价值网络 + MCTS 击败李世石，第二局第 37 手成为人类棋谱之外的第一手「AI 定式」。",
+      "qid": "Q22329209"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "AlphaGo 对战柯洁",
+      "en": "AlphaGo versus Ke Jie",
+      "year": 2017,
+      "summary": "乌镇三番棋 3:0，把「机器超越人类直觉」从实验室推到公众视野，也终结了围棋 AI 的悬念。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "AlphaZero",
+      "en": "AlphaZero",
+      "year": 2017,
+      "summary": "去掉人类棋谱，仅凭自我对弈与蒙特卡洛树搜索从零掌握国际象棋、将棋与围棋，统一了三大棋类。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "AlphaStar",
+      "en": "AlphaStar",
+      "year": 2019,
+      "summary": "在《星际争霸 II》达到宗师段位，用联盟训练解决多智能体非传递博弈，攻克实时策略游戏。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "OpenAI Five",
+      "en": "OpenAI Five",
+      "year": 2018,
+      "summary": "用 PPO 大规模分布式自我对弈在 Dota 2 中击败顶尖战队，验证了「算力规模化」在复杂博弈中的威力。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "蒙特卡洛树搜索（MCTS）",
+      "en": "Monte Carlo tree search",
+      "year": 2006,
+      "summary": "用随机模拟评估节点价值并按 UCT 平衡探索与利用，是 AlphaGo 之后所有博弈 AI 的搜索骨架。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "演化博弈论",
+      "en": "Evolutionary game theory",
+      "year": 1973,
+      "summary": "把策略演化看作种群动力学，用进化稳定策略解释合作、利他与 signalling 的自发出现。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "帕累托最优",
+      "en": "Pareto efficiency",
+      "year": 1906,
+      "summary": "在无人受损的前提下无人能再获益的配置，是评估多目标系统与机制设计的基本标尺。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "蒙特卡洛方法",
+      "en": "Monte Carlo method",
+      "year": 1946,
+      "summary": "用随机采样估计确定性积分，从曼哈顿计划走向渲染、仿真与强化学习的通用工具。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "刚体动力学",
+      "en": "Rigid body dynamics",
+      "year": 1980,
+      "summary": "用牛顿-欧拉方程描述刚体的平动与转动，配合约束求解器构成所有游戏物理引擎的内核。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "物理引擎",
+      "en": "Physics engine",
+      "year": 2000,
+      "summary": "把碰撞检测、约束求解与数值积分封装为可复用中间件，让游戏与仿真不必重写牛顿力学。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "光滑粒子流体动力学（SPH）",
+      "en": "Smoothed-particle hydrodynamics",
+      "year": 1977,
+      "summary": "用带核函数的粒子离散 Navier-Stokes 方程，从天体物理借来后成为影视流体特效的主流方法。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "有限元方法",
+      "en": "Finite element method",
+      "year": 1943,
+      "summary": "把连续体剖分为单元并求解弱形式方程，是结构力学、软体仿真与工程 CAE 的通用离散框架。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "Navier-Stokes 方程",
+      "en": "Navier–Stokes equations",
+      "year": 1845,
+      "summary": "描述黏性流体动量守恒的非线性偏微分方程，既是流体仿真的出发点，也是千禧年大奖难题之一。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "格子玻尔兹曼方法",
+      "en": "Lattice Boltzmann methods",
+      "year": 1988,
+      "summary": "在格点上模拟粒子分布函数演化，天然并行、边界处理简单，广泛用于流体仿真与多孔介质。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "有限体积法",
+      "en": "Finite volume method",
+      "year": 1970,
+      "summary": "以控制体守恒律离散偏微分方程，保证通量守恒，是 CFD 商业软件的主流离散方式。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "计算流体力学（CFD）",
+      "en": "Computational fluid dynamics",
+      "year": 1960,
+      "summary": "用数值方法求解流体控制方程，从飞机气动到影视烟雾，把风洞搬进计算机。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "PhysX 物理引擎",
+      "en": "PhysX",
+      "year": 2005,
+      "summary": "NVIDIA 的 GPU 加速物理中间件，把刚体、布料与流体仿真带进实时游戏与机器人训练环境。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "Havok 物理引擎",
+      "en": "Havok (software)",
+      "year": 2000,
+      "summary": "以稳定高效的刚体与破坏仿真成为 3A 游戏标配，2015 年后由微软开源部分组件。",
+      "qid": "Q616957"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "Bullet 物理引擎",
+      "en": "Bullet (software)",
+      "year": 2008,
+      "summary": "开源刚体/软体物理库，既是游戏与影视的常用后端，也是强化学习仿真环境的事实标准。",
+      "qid": "Q1114626"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "Box2D 二维物理引擎",
+      "en": "Box2D",
+      "year": 2007,
+      "summary": "轻量开源 2D 刚体引擎，因《愤怒的小鸟》而普及，是独立游戏与物理教学的首选。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "Verlet 积分",
+      "en": "Verlet integration",
+      "year": 1967,
+      "summary": "用位置差分更新速度，无需显式存储速度即可保持长时间能量稳定，是分子动力学与游戏物理的常用积分器。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "专家系统",
+      "en": "Expert system",
+      "year": 1970,
+      "summary": "把领域知识写成 if-then 规则、用推理机演绎结论，是 1980 年代 AI 商业化的主角，也因知识获取瓶颈而退潮。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "卷积神经网络",
+      "en": "Convolutional neural network",
+      "year": 1989,
+      "summary": "用局部感受野与权重共享提取图像特征，LeNet 到 AlexNet 一路把计算机视觉从手工特征推向端到端学习。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "随机梯度下降",
+      "en": "Stochastic gradient descent",
+      "year": 1951,
+      "summary": "每次只用一小批样本估计梯度，用噪声换速度，是今天一切大模型训练循环的心跳。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "自编码器",
+      "en": "Autoencoder",
+      "year": 1985,
+      "summary": "用编码-解码的瓶颈结构学习压缩表示，是降维、去噪与现代生成模型共用的骨架。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "变分自编码器（VAE）",
+      "en": "Variational autoencoder",
+      "year": 2013,
+      "summary": "用变分下界把潜变量模型变得可训练，与 GAN 并列成为生成模型的两大源头。",
+      "qid": "Q97311562",
+      "accept": true,
+      "note": "Q97311562 的英文标签写作「variational auto-encoder」（带连字符），与种子的 autoencoder 拼写不同导致字面校验仅 0.05，人工核对为同一概念"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "图神经网络",
+      "en": "Graph neural network",
+      "year": 2005,
+      "summary": "在图的边与节点上做消息传递，把深度学习扩展到非欧结构，是分子、推荐与知识图谱的通用工具。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "元学习",
+      "en": "Meta-learning",
+      "year": 1990,
+      "summary": "让模型「学会学习」，用任务分布训练可快速适配的初始化或更新规则，few-shot 设定的理论支柱。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "联邦学习",
+      "en": "Federated learning",
+      "year": 2016,
+      "summary": "把训练搬到数据所在的设备、只上传梯度或参数，在隐私合规与数据孤岛之间开出一条工程路径。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "差分隐私",
+      "en": "Differential privacy",
+      "year": 2006,
+      "summary": "用可控噪声保证「包含某条记录与否」在统计上不可分辨，成为隐私保护的数学标准与法规定量依据。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "知识图谱",
+      "en": "Knowledge graph",
+      "year": 2012,
+      "summary": "把实体与关系组织成图，为搜索、问答与推荐提供结构化事实，也是 RAG 中「可信来源」的一种形态。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "语义网",
+      "en": "Semantic Web",
+      "year": 1999,
+      "summary": "用 RDF/OWL 让机器理解网页含义的宏大构想，虽未全面实现，却留下了链接数据与本体工程的方法论。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "机器翻译",
+      "en": "Machine translation",
+      "year": 1954,
+      "summary": "从冷战时期的规则翻译到统计、再到神经翻译，是 NLP 六十年里最早也最持久的「杀手级」任务。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "命名实体识别",
+      "en": "Named-entity recognition",
+      "year": 1996,
+      "summary": "从文本中识别人名、机构、地点与时间，是信息抽取流水线的第一道工序。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "情感分析",
+      "en": "Sentiment analysis",
+      "year": 2000,
+      "summary": "判定文本的情绪倾向与立场，是社交媒体时代最广泛落地的 NLP 应用之一。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "问答系统",
+      "en": "Question answering",
+      "year": 1961,
+      "summary": "从结构化知识或文档中直接给出答案，从 BASEBALL 程序到今天的检索增强对话，始终是衡量「理解」的试金石。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "语音识别",
+      "en": "Speech recognition",
+      "year": 1952,
+      "summary": "把声波转成文字，历经 HMM-GMM 到端到端神经模型，是最早进入日常生活的 AI 技术。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "语言模型",
+      "en": "Language model",
+      "year": 1980,
+      "summary": "估计词序列概率的模型，从 n-gram 计数到神经自回归，最终长出大模型这一通用接口。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "词性标注",
+      "en": "Part-of-speech tagging",
+      "year": 1960,
+      "summary": "为每个词判定语法类别，是句法分析与信息抽取的基础标注任务，也是序列模型的经典试验场。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "自动摘要",
+      "en": "Automatic summarization",
+      "year": 1958,
+      "summary": "把长文压缩成要点，抽取式与生成式两条路线之争延续至今，Rouge 分数则长期背锅。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "马尔可夫决策过程",
+      "en": "Markov decision process",
+      "year": 1957,
+      "summary": "用状态、动作、转移与奖励刻画序贯决策，是强化学习全部理论的公理起点。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "贝尔曼方程",
+      "en": "Bellman equation",
+      "year": 1957,
+      "summary": "把长期回报拆解为「即时奖励 + 未来价值」，用递归把一个难解的最优化问题变成可迭代的不动点问题。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "动态规划",
+      "en": "Dynamic programming",
+      "year": 1953,
+      "summary": "以最优子结构与重叠子问题换取多项式时间，从最短路径到序列比对再到强化学习规划无处不在。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "多智能体系统",
+      "en": "Multi-agent system",
+      "year": 1980,
+      "summary": "由多个自主主体协作或竞争构成的系统，涉及通信、协商与联盟形成，是分布式 AI 的骨架。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "多臂老虎机",
+      "en": "Multi-armed bandit",
+      "year": 1952,
+      "summary": "在探索与利用之间分配试验预算的极简模型，是推荐、广告与临床试验的共同数学抽象。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "逆强化学习",
+      "en": "Inverse reinforcement learning",
+      "year": 2000,
+      "summary": "从专家示范中反推其奖励函数，让「模仿」升级为「理解意图」，是 RLHF 与对齐研究的思想来源之一。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "模仿学习",
+      "en": "Imitation learning",
+      "year": 1997,
+      "summary": "直接学习专家策略而非奖励，行为克隆简单有效却受分布漂移困扰，是机器人示教的主流手段。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "机制设计",
+      "en": "Mechanism design",
+      "year": 1960,
+      "summary": "反向求解博弈：先定目标结果，再设计规则让自利个体自愿达成它，拍卖与匹配市场的理论核心。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "拍卖理论",
+      "en": "Auction theory",
+      "year": 1956,
+      "summary": "研究不同竞价规则下的均衡出价与收益，Vickrey 次价拍卖是「说真话最优」的经典结论。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "分子动力学",
+      "en": "Molecular dynamics",
+      "year": 1957,
+      "summary": "用牛顿方程数值积分原子运动，从蛋白质折叠到材料相变，是物理仿真在微观尺度的对应物。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "有限差分法",
+      "en": "Finite difference method",
+      "year": 1928,
+      "summary": "用差商替代导数把微分方程离散为代数方程组，是最直观也最古老的数值仿真方法。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "离散元方法",
+      "en": "Discrete element method",
+      "year": 1971,
+      "summary": "把材料视为大量相互作用的颗粒，逐粒积分接触力，用于沙石、药片与崩塌仿真。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "混沌理论",
+      "en": "Chaos theory",
+      "year": 1963,
+      "summary": "确定性系统中对初值极端敏感的行为，洛伦兹的「蝴蝶效应」解释了为何长期物理仿真存在精度天花板。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "ChatGPT",
+      "en": "ChatGPT",
+      "year": 2022,
+      "summary": "把 RLHF 对齐后的对话模型包装成零门槛产品，两个月破亿用户，是 AI 第一次成为大众日用品。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "ImageNet 大规模视觉数据集",
+      "en": "ImageNet",
+      "year": 2009,
+      "summary": "1400 万张人工标注图像与年度竞赛，直接催生了 AlexNet 与深度学习革命，也是「数据即算力」的起点。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "SQuAD 阅读理解数据集",
+      "en": "Stanford Question Answering Dataset",
+      "year": 2016,
+      "summary": "十万条基于维基百科的问答对，把机器阅读理解变成可度量的竞赛，两年内被模型刷过人类基线。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "AI 对齐",
+      "en": "AI alignment",
+      "year": 2014,
+      "summary": "研究如何让系统目标与人类意图一致，从 RLHF 到可扩展监督，是能力增长之外的第二条主线。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "可解释人工智能",
+      "en": "Explainable AI",
+      "year": 2017,
+      "summary": "让模型给出人类可理解的决策依据，注意力可视化、显著性图与概念归因是其常用手段。",
+      "qid": "Q40890078"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "通用人工智能",
+      "en": "Artificial general intelligence",
+      "year": 1999,
+      "summary": "在任意认知任务上达到或超越人类水平的假想系统，既是研究纲领也是衡量进展的坐标。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "中文房间",
+      "en": "Chinese room",
+      "year": 1980,
+      "summary": "Searle 的思想实验：按规则操作符号不等于理解语义，至今仍是评判「大模型是否真懂」的核心论据。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "图灵测试",
+      "en": "Turing test",
+      "year": 1950,
+      "summary": "以对话 indistinguishable 作为机器智能判据，七十多年后大模型让这个测试重新变得有讨论价值。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "对抗样本",
+      "en": "Adversarial machine learning",
+      "year": 2004,
+      "summary": "对输入做微小扰动即可让模型误判，暴露了深度网络决策边界与人类感知的根本差异。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "符号人工智能",
+      "en": "Symbolic artificial intelligence",
+      "year": 1956,
+      "summary": "以逻辑、规则与搜索模拟智能的范式，与联结主义此消彼长，如今在神经符号混合系统中回归。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "语音合成",
+      "en": "Speech synthesis",
+      "year": 1939,
+      "summary": "从共振峰合成到神经声码器，让机器发声从机械朗读变成可复制任意音色的自然语音。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "语义角色标注",
+      "en": "Semantic role labeling",
+      "year": 2002,
+      "summary": "标注「谁对谁做了什么」，把句法结构推进到语义层面，是信息抽取与问答的中间层。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "文本蕴含",
+      "en": "Textual entailment",
+      "year": 2005,
+      "summary": "判断一句是否可由另一句推出，是自然语言推理的核心任务，也是评测模型「懂不懂」的硬指标。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "共指消解",
+      "en": "Coreference",
+      "year": 1970,
+      "summary": "判定不同表达是否指向同一实体，是篇章理解的关键，长文本大模型仍需专门处理。"
+    },
+    {
+      "zone": "transformer-reasoning-llms",
+      "zh": "束搜索",
+      "en": "Beam search",
+      "year": 1976,
+      "summary": "在解码时保留 top-k 候选而非贪心单步，用有限宽度换全局更优，是机器翻译与语音识别的默认解码策略。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "部分可观测马尔可夫决策过程",
+      "en": "Partially observable Markov decision process",
+      "year": 1998,
+      "summary": "状态不可直接观测、只能靠信念分布推断，刻画了真实机器人面对的信息不完备决策。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "博弈树",
+      "en": "Game tree",
+      "year": 1950,
+      "summary": "把对局展开为节点与边，是极小极大、alpha-beta 与 MCTS 共同的操作对象。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "象棋引擎",
+      "en": "Chess engine",
+      "year": 1950,
+      "summary": "以搜索 + 评估函数下棋的程序，从深蓝到 Stockfish，长期是算法工程与硬件协同的试验田。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "布料仿真",
+      "en": "Cloth modeling",
+      "year": 1987,
+      "summary": "用质点-弹簧或连续体模型模拟织物，是影视特效与游戏角色衣物的核心技术。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "卡尔曼滤波",
+      "en": "Kalman filter",
+      "year": 1960,
+      "summary": "在噪声观测中递推估计系统状态，从阿波罗导航到机器人定位与传感器融合无处不在。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "粒子滤波",
+      "en": "Particle filter",
+      "year": 1993,
+      "summary": "用带权样本近似非线性非高斯后验，是蒙特卡洛方法在状态估计上的直接应用。"
+    },
+    {
+      "zone": "games-physics-simulation",
+      "zh": "多体动力学",
+      "en": "Multibody system",
+      "year": 1960,
+      "summary": "用约束方程描述多个刚体的耦合运动，是车辆、机械臂与航天器仿真的统一框架。"
+    }
+  ]
+}

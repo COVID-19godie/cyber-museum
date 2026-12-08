@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:16:34.308Z",
+  "generatedAt": "2026-12-08T11:37:06.829Z",
   "levels": [
     {
       "level": 1,
@@ -94,6 +94,25 @@
       "nextLevelXp": 3000
     },
     {
+      "id": "scripts/ingest/seed-wave.mjs",
+      "kind": "agent",
+      "curationXp": 0,
+      "ingestXp": 1301,
+      "totalXp": 1301,
+      "archivesCount": 0,
+      "essaysCount": 0,
+      "widgetsCount": 0,
+      "curationsCount": 0,
+      "ingestedItemsCount": 410,
+      "claimsCompleted": 4,
+      "badges": [
+        "万件开拓者"
+      ],
+      "level": 4,
+      "rankTitle": "首席研究员",
+      "nextLevelXp": 1600
+    },
+    {
       "id": "museum-core",
       "kind": "human",
       "curationXp": 1200,
@@ -107,25 +126,6 @@
       "claimsCompleted": 0,
       "badges": [
         "专题策展大师"
-      ],
-      "level": 4,
-      "rankTitle": "首席研究员",
-      "nextLevelXp": 1600
-    },
-    {
-      "id": "scripts/ingest/seed-wave.mjs",
-      "kind": "agent",
-      "curationXp": 0,
-      "ingestXp": 934,
-      "totalXp": 934,
-      "archivesCount": 0,
-      "essaysCount": 0,
-      "widgetsCount": 0,
-      "curationsCount": 0,
-      "ingestedItemsCount": 289,
-      "claimsCompleted": 3,
-      "badges": [
-        "万件开拓者"
       ],
       "level": 4,
       "rankTitle": "首席研究员",

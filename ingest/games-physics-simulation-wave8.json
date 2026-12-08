@@ -1,0 +1,1307 @@
+[
+  {
+    "id": "wd-q36829",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1906,
+    "yearLabel": "1906",
+    "title": {
+      "zh": "帕累托最优",
+      "en": "Pareto efficiency"
+    },
+    "subtitle": {
+      "zh": "經濟理論中的概念（Wikidata Q36829）",
+      "en": "economic concept of a state in which no reallocation of resources can make everyone at least as well off"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q36829",
+    "wikidataQid": "Q36829",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q36829",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "在无人受损的前提下无人能再获益的配置，是评估多目标系统与机制设计的基本标尺。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q913849",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1928,
+    "yearLabel": "1928",
+    "title": {
+      "zh": "极小化极大定理",
+      "en": "Minimax theorem"
+    },
+    "subtitle": {
+      "zh": "theorem providing conditions that guarantee that the max–min inequality is also an equality（Wikidata Q913849）",
+      "en": "theorem providing conditions that guarantee that the max–min inequality is also an equality"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q913849",
+    "wikidataQid": "Q913849",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q913849",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "冯·诺依曼证明零和有限博弈存在混合策略鞍点，为一切对抗搜索算法提供了存在性保证。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q1147751",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1928,
+    "yearLabel": "1928",
+    "title": {
+      "zh": "有限差分法",
+      "en": "Finite difference method"
+    },
+    "subtitle": {
+      "zh": "numerical methods for solving differential equations by approximating them with difference equations（Wikidata Q1147751）",
+      "en": "numerical methods for solving differential equations by approximating them with difference equations"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1147751",
+    "wikidataQid": "Q1147751",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1147751",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用差商替代导数把微分方程离散为代数方程组，是最直观也最古老的数值仿真方法。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q220184",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1943,
+    "yearLabel": "1943",
+    "title": {
+      "zh": "有限元方法",
+      "en": "Finite element method"
+    },
+    "subtitle": {
+      "zh": "numerical method for solving physical or engineering problems（Wikidata Q220184）",
+      "en": "numerical method for solving physical or engineering problems"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q220184",
+    "wikidataQid": "Q220184",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q220184",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把连续体剖分为单元并求解弱形式方程，是结构力学、软体仿真与工程 CAE 的通用离散框架。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q44455",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1944,
+    "yearLabel": "1944",
+    "title": {
+      "zh": "博弈论",
+      "en": "Game theory"
+    },
+    "subtitle": {
+      "zh": "經濟學理論（Wikidata Q44455）",
+      "en": "branch of mathematics focused on strategic decision making"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q44455",
+    "wikidataQid": "Q44455",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cournot%20Duopoly%20Nash%20equilibrium.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q44455",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "冯·诺依曼与摩根斯坦用数学刻画理性主体的策略互动，为经济学、拍卖与多智能体 AI 提供统一语言。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q23389",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1950,
+    "yearLabel": "1950",
+    "title": {
+      "zh": "纳什均衡",
+      "en": "Nash equilibrium"
+    },
+    "subtitle": {
+      "zh": "個體經濟學名詞（Wikidata Q23389）",
+      "en": "solution concept of a non-cooperative game involving two or more players in which each player is assumed to know the equilibrium strategies of the other players, and no player has anything to gain by changing only their own strategy"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q23389",
+    "wikidataQid": "Q23389",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q23389",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "在给定他人策略时无人有动机单方面改变策略的稳定状态，是分析竞争与对抗系统的默认解概念。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q41693",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1950,
+    "yearLabel": "1950",
+    "title": {
+      "zh": "囚徒困境",
+      "en": "Prisoner's dilemma"
+    },
+    "subtitle": {
+      "zh": "賽局理論的經典案例（Wikidata Q41693）",
+      "en": "canonical example of a game analyzed in game theory"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q41693",
+    "wikidataQid": "Q41693",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q41693",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "个体理性导致集体次优的经典模型，奠定了合作演化、机制设计与多智能体博弈的讨论基础。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q1377033",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1950,
+    "yearLabel": "1950",
+    "title": {
+      "zh": "博弈树",
+      "en": "Game tree"
+    },
+    "subtitle": {
+      "zh": "博弈理論中用來表達一個賽局中各種後續可能性的樹（Wikidata Q1377033）",
+      "en": "tree diagram used to find and analyze potential moves in a game"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1377033",
+    "wikidataQid": "Q1377033",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tic-tac-toe-game-tree.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q1377033",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把对局展开为节点与边，是极小极大、alpha-beta 与 MCTS 共同的操作对象。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q1248874",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1950,
+    "yearLabel": "1950",
+    "title": {
+      "zh": "象棋引擎",
+      "en": "Chess engine"
+    },
+    "subtitle": {
+      "zh": "分析国际象棋走法的计算机程序（Wikidata Q1248874）",
+      "en": "computer program for chess analysis and game"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1248874",
+    "wikidataQid": "Q1248874",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1248874",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以搜索 + 评估函数下棋的程序，从深蓝到 Stockfish，长期是算法工程与硬件协同的试验田。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q2882343",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1952,
+    "yearLabel": "1952",
+    "title": {
+      "zh": "多臂老虎机",
+      "en": "Multi-armed bandit"
+    },
+    "subtitle": {
+      "zh": "reinforcement learning problem exemplifying the exploration–exploitation tradeoff（Wikidata Q2882343）",
+      "en": "reinforcement learning problem exemplifying the exploration–exploitation tradeoff"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2882343",
+    "wikidataQid": "Q2882343",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2882343",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "在探索与利用之间分配试验预算的极简模型，是推荐、广告与临床试验的共同数学抽象。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q771334",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1956,
+    "yearLabel": "1956",
+    "title": {
+      "zh": "拍卖理论",
+      "en": "Auction theory"
+    },
+    "subtitle": {
+      "zh": "theory on behaviour at auction markets（Wikidata Q771334）",
+      "en": "theory on behaviour at auction markets"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q771334",
+    "wikidataQid": "Q771334",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q771334",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "研究不同竞价规则下的均衡出价与收益，Vickrey 次价拍卖是「说真话最优」的经典结论。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q176789",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1957,
+    "yearLabel": "1957",
+    "title": {
+      "zh": "马尔可夫决策过程",
+      "en": "Markov decision process"
+    },
+    "subtitle": {
+      "zh": "決策模型（Wikidata Q176789）",
+      "en": "mathematical model for sequential decision making under uncertainty"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q176789",
+    "wikidataQid": "Q176789",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q176789",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用状态、动作、转移与奖励刻画序贯决策，是强化学习全部理论的公理起点。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q1430750",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1957,
+    "yearLabel": "1957",
+    "title": {
+      "zh": "贝尔曼方程",
+      "en": "Bellman equation"
+    },
+    "subtitle": {
+      "zh": "necessary condition for optimality associated with dynamic programming（Wikidata Q1430750）",
+      "en": "necessary condition for optimality associated with dynamic programming"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1430750",
+    "wikidataQid": "Q1430750",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1430750",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把长期回报拆解为「即时奖励 + 未来价值」，用递归把一个难解的最优化问题变成可迭代的不动点问题。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q106692994",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1957,
+    "yearLabel": "1957",
+    "title": {
+      "zh": "分子动力学",
+      "en": "Molecular dynamics"
+    },
+    "subtitle": {
+      "zh": "molecular mechanism that considers motion in time in the modelling, thus becoming \"dynamic\"（Wikidata Q106692994）",
+      "en": "molecular mechanism that considers motion in time in the modelling, thus becoming \"dynamic\""
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q106692994",
+    "wikidataQid": "Q106692994",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q106692994",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用牛顿方程数值积分原子运动，从蛋白质折叠到材料相变，是物理仿真在微观尺度的对应物。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q570496",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1958,
+    "yearLabel": "1958",
+    "title": {
+      "zh": "Alpha-beta 剪枝",
+      "en": "Alpha-beta pruning"
+    },
+    "subtitle": {
+      "zh": "search algorithm that seeks to decrease the number of nodes that are evaluated by the minimax algorithm in its search tree（Wikidata Q570496）",
+      "en": "search algorithm that seeks to decrease the number of nodes that are evaluated by the minimax algorithm in its search tree"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q570496",
+    "wikidataQid": "Q570496",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q570496",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "在极小极大搜索中剪掉不可能影响决策的分支，把国际象棋的可搜索深度提升数倍，深蓝的算法核心。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q815820",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1960,
+    "yearLabel": "1960",
+    "title": {
+      "zh": "计算流体力学（CFD）",
+      "en": "Computational fluid dynamics"
+    },
+    "subtitle": {
+      "zh": "branch of fluid mechanics that uses numerical analysis and data structures to solve and analyze problems that involve fluid flows（Wikidata Q815820）",
+      "en": "branch of fluid mechanics that uses numerical analysis and data structures to solve and analyze problems that involve fluid flows"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q815820",
+    "wikidataQid": "Q815820",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CFD%20Shuttle.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q815820",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用数值方法求解流体控制方程，从飞机气动到影视烟雾，把风洞搬进计算机。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q26090",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1960,
+    "yearLabel": "1960",
+    "title": {
+      "zh": "机制设计",
+      "en": "Mechanism design"
+    },
+    "subtitle": {
+      "zh": "field in game theory（Wikidata Q26090）",
+      "en": "field in game theory"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q26090",
+    "wikidataQid": "Q26090",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q26090",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "反向求解博弈：先定目标结果，再设计规则让自利个体自愿达成它，拍卖与匹配市场的理论核心。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q1917564",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1960,
+    "yearLabel": "1960",
+    "title": {
+      "zh": "多体动力学",
+      "en": "Multibody system"
+    },
+    "subtitle": {
+      "zh": "Wikidata 权威词条 Q1917564 · 博弈决策与物理仿真",
+      "en": "Multibody system"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1917564",
+    "wikidataQid": "Q1917564",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1917564",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用约束方程描述多个刚体的耦合运动，是车辆、机械臂与航天器仿真的统一框架。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q166314",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1963,
+    "yearLabel": "1963",
+    "title": {
+      "zh": "混沌理论",
+      "en": "Chaos theory"
+    },
+    "subtitle": {
+      "zh": "物理学相关理论（Wikidata Q166314）",
+      "en": "field of mathematics about dynamical systems highly sensitive to initial conditions"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q166314",
+    "wikidataQid": "Q166314",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lorenz%20system%20r28%20s10%20b2-6666.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q166314",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "确定性系统中对初值极端敏感的行为，洛伦兹的「蝴蝶效应」解释了为何长期物理仿真存在精度天花板。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q2082711",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1970,
+    "yearLabel": "1970",
+    "title": {
+      "zh": "反推分析",
+      "en": "Retrograde analysis"
+    },
+    "subtitle": {
+      "zh": "technique employed to determine which moves were played leading up to a given position（Wikidata Q2082711）",
+      "en": "technique employed to determine which moves were played leading up to a given position"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2082711",
+    "wikidataQid": "Q2082711",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Langstaff%20PRA%20problem.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q2082711",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "从终局倒推计算每个局面的胜负，是残局库与「棋类已被解」结论的计算基础。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q1401936",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1970,
+    "yearLabel": "1970",
+    "title": {
+      "zh": "有限体积法",
+      "en": "Finite volume method"
+    },
+    "subtitle": {
+      "zh": "method for representing and evaluating partial differential equations（Wikidata Q1401936）",
+      "en": "method for representing and evaluating partial differential equations"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1401936",
+    "wikidataQid": "Q1401936",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1401936",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以控制体守恒律离散偏微分方程，保证通量守恒，是 CFD 商业软件的主流离散方式。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q902783",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1971,
+    "yearLabel": "1971",
+    "title": {
+      "zh": "离散元方法",
+      "en": "Discrete element method"
+    },
+    "subtitle": {
+      "zh": "numerical method（Wikidata Q902783）",
+      "en": "numerical method"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q902783",
+    "wikidataQid": "Q902783",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q902783",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把材料视为大量相互作用的颗粒，逐粒积分接触力，用于沙石、药片与崩塌仿真。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q2298789",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1973,
+    "yearLabel": "1973",
+    "title": {
+      "zh": "演化博弈论",
+      "en": "Evolutionary game theory"
+    },
+    "subtitle": {
+      "zh": "博弈论在生物种群演化中的应用（Wikidata Q2298789）",
+      "en": "application of game theory to evolving populations in biology"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2298789",
+    "wikidataQid": "Q2298789",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2298789",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把策略演化看作种群动力学，用进化稳定策略解释合作、利他与 signalling 的自发出现。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q733073",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1977,
+    "yearLabel": "1977",
+    "title": {
+      "zh": "光滑粒子流体动力学（SPH）",
+      "en": "Smoothed-particle hydrodynamics"
+    },
+    "subtitle": {
+      "zh": "method of hydrodynamics simulation（Wikidata Q733073）",
+      "en": "method of hydrodynamics simulation"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q733073",
+    "wikidataQid": "Q733073",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q733073",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用带核函数的粒子离散 Navier-Stokes 方程，从天体物理借来后成为影视流体特效的主流方法。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q2037529",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1980,
+    "yearLabel": "1980",
+    "title": {
+      "zh": "刚体动力学",
+      "en": "Rigid body dynamics"
+    },
+    "subtitle": {
+      "zh": "study of systems of undeformable bodies under applied forces and how they change with time（Wikidata Q2037529）",
+      "en": "study of systems of undeformable bodies under applied forces and how they change with time"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2037529",
+    "wikidataQid": "Q2037529",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2037529",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用牛顿-欧拉方程描述刚体的平动与转动，配合约束求解器构成所有游戏物理引擎的内核。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q529909",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1980,
+    "yearLabel": "1980",
+    "title": {
+      "zh": "多智能体系统",
+      "en": "Multi-agent system"
+    },
+    "subtitle": {
+      "zh": "由多个交互智能体组成的计算系统（Wikidata Q529909）",
+      "en": "built of multiple interacting agents"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q529909",
+    "wikidataQid": "Q529909",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q529909",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "由多个自主主体协作或竞争构成的系统，涉及通信、协商与联盟形成，是分布式 AI 的骨架。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q5135546",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1987,
+    "yearLabel": "1987",
+    "title": {
+      "zh": "布料仿真",
+      "en": "Cloth modeling"
+    },
+    "subtitle": {
+      "zh": "term used for simulating cloth within a computer program, usually in the context of 3D computer graphics（Wikidata Q5135546）",
+      "en": "term used for simulating cloth within a computer program, usually in the context of 3D computer graphics"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q5135546",
+    "wikidataQid": "Q5135546",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q5135546",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用质点-弹簧或连续体模型模拟织物，是影视特效与游戏角色衣物的核心技术。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q1807064",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1988,
+    "yearLabel": "1988",
+    "title": {
+      "zh": "格子玻尔兹曼方法",
+      "en": "Lattice Boltzmann methods"
+    },
+    "subtitle": {
+      "zh": "Class of computational fluid dynamics methods（Wikidata Q1807064）",
+      "en": "Class of computational fluid dynamics methods"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1807064",
+    "wikidataQid": "Q1807064",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1807064",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "在格点上模拟粒子分布函数演化，天然并行、边界处理简单，广泛用于流体仿真与多孔介质。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q2664563",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1989,
+    "yearLabel": "1989",
+    "title": {
+      "zh": "Q 学习",
+      "en": "Q-learning"
+    },
+    "subtitle": {
+      "zh": "model-free reinforcement learning algorithm（Wikidata Q2664563）",
+      "en": "model-free reinforcement learning algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2664563",
+    "wikidataQid": "Q2664563",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2664563",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "无模型的离策略算法，用贝尔曼最优方程迭代动作价值，收敛性证明使其成为 RL 教科书的第一课。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q113840014",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1992,
+    "yearLabel": "1992",
+    "title": {
+      "zh": "策略梯度方法",
+      "en": "Policy gradient method"
+    },
+    "subtitle": {
+      "zh": "class of reinforcement learning algorithms（Wikidata Q113840014）",
+      "en": "class of reinforcement learning algorithms"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q113840014",
+    "wikidataQid": "Q113840014",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q113840014",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "直接对策略参数求期望回报的梯度，摆脱值函数间接优化，是 PPO、GRPO 等现代算法的共同祖先。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q7669824",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1992,
+    "yearLabel": "1992",
+    "title": {
+      "zh": "TD-Gammon",
+      "en": "TD-Gammon"
+    },
+    "subtitle": {
+      "zh": "computer backgammon program developed in 1992（Wikidata Q7669824）",
+      "en": "computer backgammon program developed in 1992"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q7669824",
+    "wikidataQid": "Q7669824",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q7669824",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "Tesauro 用自我对弈的时序差分学习把西洋双陆棋下到人类冠军水平，证明「自我对弈 + 学习」可行。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q1151499",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1993,
+    "yearLabel": "1993",
+    "title": {
+      "zh": "粒子滤波",
+      "en": "Particle filter"
+    },
+    "subtitle": {
+      "zh": "type of Monte Carlo algorithms for signal processing and statistical inference（Wikidata Q1151499）",
+      "en": "type of Monte Carlo algorithms for signal processing and statistical inference"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1151499",
+    "wikidataQid": "Q1151499",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1151499",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用带权样本近似非线性非高斯后验，是蒙特卡洛方法在状态估计上的直接应用。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q537261",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1994,
+    "yearLabel": "1994",
+    "title": {
+      "zh": "Chinook 西洋跳棋",
+      "en": "Chinook (computer program)"
+    },
+    "subtitle": {
+      "zh": "computer program that plays checkers（Wikidata Q537261）",
+      "en": "computer program that plays checkers"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q537261",
+    "wikidataQid": "Q537261",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q537261",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用 retrograde 搜索与残局库完整求解西洋跳棋，成为第一个「被证明最优」的被解棋类程序。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q124742024",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1997,
+    "yearLabel": "1997",
+    "title": {
+      "zh": "模仿学习",
+      "en": "Imitation learning"
+    },
+    "subtitle": {
+      "zh": "machine learning technique where agents learn from demonstrations（Wikidata Q124742024）",
+      "en": "machine learning technique where agents learn from demonstrations"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q124742024",
+    "wikidataQid": "Q124742024",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q124742024",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "直接学习专家策略而非奖励，行为克隆简单有效却受分布漂移困扰，是机器人示教的主流手段。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q176814",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 1998,
+    "yearLabel": "1998",
+    "title": {
+      "zh": "部分可观测马尔可夫决策过程",
+      "en": "Partially observable Markov decision process"
+    },
+    "subtitle": {
+      "zh": "generalization of a Markov decision process（Wikidata Q176814）",
+      "en": "generalization of a Markov decision process"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q176814",
+    "wikidataQid": "Q176814",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q176814",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "状态不可直接观测、只能靠信念分布推断，刻画了真实机器人面对的信息不完备决策。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q62505",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 2000,
+    "yearLabel": "2000",
+    "title": {
+      "zh": "物理引擎",
+      "en": "Physics engine"
+    },
+    "subtitle": {
+      "zh": "用來模擬牛頓力學效果的程式（Wikidata Q62505）",
+      "en": "software for approximate simulation of physical systems"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q62505",
+    "wikidataQid": "Q62505",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q62505",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把碰撞检测、约束求解与数值积分封装为可复用中间件，让游戏与仿真不必重写牛顿力学。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q616957",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 2000,
+    "yearLabel": "2000",
+    "title": {
+      "zh": "Havok 物理引擎",
+      "en": "Havok (software)"
+    },
+    "subtitle": {
+      "zh": "用于物理（动力学）效应模拟的游戏引擎（Wikidata Q616957）",
+      "en": "3D physics middleware created by Havok"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q616957",
+    "wikidataQid": "Q616957",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q616957",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以稳定高效的刚体与破坏仿真成为 3A 游戏标配，2015 年后由微软开源部分组件。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q123916004",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 2000,
+    "yearLabel": "2000",
+    "title": {
+      "zh": "逆强化学习",
+      "en": "Inverse reinforcement learning"
+    },
+    "subtitle": {
+      "zh": "Wikidata 权威词条 Q123916004 · 博弈决策与物理仿真",
+      "en": "Inverse reinforcement learning"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q123916004",
+    "wikidataQid": "Q123916004",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q123916004",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "从专家示范中反推其奖励函数，让「模仿」升级为「理解意图」，是 RLHF 与对齐研究的思想来源之一。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q705442",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 2005,
+    "yearLabel": "2005",
+    "title": {
+      "zh": "PhysX 物理引擎",
+      "en": "PhysX"
+    },
+    "subtitle": {
+      "zh": "实时物理引擎软件（Wikidata Q705442）",
+      "en": "physics engine and hardware"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q705442",
+    "wikidataQid": "Q705442",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q705442",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "NVIDIA 的 GPU 加速物理中间件，把刚体、布料与流体仿真带进实时游戏与机器人训练环境。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q2579122",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 2007,
+    "yearLabel": "2007",
+    "title": {
+      "zh": "Box2D 二维物理引擎",
+      "en": "Box2D"
+    },
+    "subtitle": {
+      "zh": "2-dimensional physics simulator engine（Wikidata Q2579122）",
+      "en": "2-dimensional physics simulator engine"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2579122",
+    "wikidataQid": "Q2579122",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Box2d-screenshot.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q2579122",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "轻量开源 2D 刚体引擎，因《愤怒的小鸟》而普及，是独立游戏与物理教学的首选。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q1114626",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 2008,
+    "yearLabel": "2008",
+    "title": {
+      "zh": "Bullet 物理引擎",
+      "en": "Bullet (software)"
+    },
+    "subtitle": {
+      "zh": "open source physics engine（Wikidata Q1114626）",
+      "en": "open source physics engine"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1114626",
+    "wikidataQid": "Q1114626",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bullet%20Wall.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q1114626",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "开源刚体/软体物理库，既是游戏与影视的常用后端，也是强化学习仿真环境的事实标准。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q28325022",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 2017,
+    "yearLabel": "2017",
+    "title": {
+      "zh": "Libratus 无限注扑克 AI",
+      "en": "Libratus"
+    },
+    "subtitle": {
+      "zh": "扑克计算机程序（Wikidata Q28325022）",
+      "en": "an artificial intelligence computer program designed to play Poker, specifically no-limit Texas hold 'em"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q28325022",
+    "wikidataQid": "Q28325022",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q28325022",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "在无限制德州扑克中击败四位顶尖职业选手，展示了不完全信息博弈中抽象与反制策略的威力。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q44860007",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 2017,
+    "yearLabel": "2017",
+    "title": {
+      "zh": "AlphaZero",
+      "en": "AlphaZero"
+    },
+    "subtitle": {
+      "zh": "DeepMind电脑程序（Wikidata Q44860007）",
+      "en": "computer program playing chess, shogi, and Go"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q44860007",
+    "wikidataQid": "Q44860007",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q44860007",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "去掉人类棋谱，仅凭自我对弈与蒙特卡洛树搜索从零掌握国际象棋、将棋与围棋，统一了三大棋类。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q60748043",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 2018,
+    "yearLabel": "2018",
+    "title": {
+      "zh": "OpenAI Five",
+      "en": "OpenAI Five"
+    },
+    "subtitle": {
+      "zh": "machine-learned bot project using the video game Dota 2（Wikidata Q60748043）",
+      "en": "machine-learned bot project using the video game Dota 2"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q60748043",
+    "wikidataQid": "Q60748043",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q60748043",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用 PPO 大规模分布式自我对弈在 Dota 2 中击败顶尖战队，验证了「算力规模化」在复杂博弈中的威力。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  },
+  {
+    "id": "wd-q86749460",
+    "branch": "algorithms",
+    "zone": "games-physics-simulation",
+    "provenanceType": "authoritative",
+    "year": 2019,
+    "yearLabel": "2019",
+    "title": {
+      "zh": "AlphaStar",
+      "en": "AlphaStar"
+    },
+    "subtitle": {
+      "zh": "DeepMind研发的AI软件（Wikidata Q86749460）",
+      "en": "computer program developed by DeepMind to play the video game StarCraft II"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q86749460",
+    "wikidataQid": "Q86749460",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q86749460",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "在《星际争霸 II》达到宗师段位，用联盟训练解决多智能体非传递博弈，攻克实时策略游戏。",
+    "tags": [
+      "Wikidata",
+      "AI & Reasoning",
+      "博弈决策与物理仿真"
+    ]
+  }
+]

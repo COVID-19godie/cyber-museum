@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-08T11:16:34.183Z",
-  "totalCount": 22391,
+  "generatedAt": "2026-12-08T11:37:06.654Z",
+  "totalCount": 22505,
   "byBranch": {
     "aerospace": 3018,
-    "computing": 2795,
+    "computing": 2796,
     "instruments": 3498,
     "industrial": 5804,
     "bioscience": 6729,
-    "algorithms": 547
+    "algorithms": 660
   },
   "zones": [
     {
@@ -81,7 +81,7 @@
     {
       "branch": "algorithms",
       "zone": "games-physics-simulation",
-      "count": 17,
+      "count": 61,
       "chunks": [
         "./data/shards/algorithms/games-physics-simulation/chunk-000.json"
       ]
@@ -113,7 +113,7 @@
     {
       "branch": "algorithms",
       "zone": "transformer-reasoning-llms",
-      "count": 20,
+      "count": 89,
       "chunks": [
         "./data/shards/algorithms/transformer-reasoning-llms/chunk-000.json"
       ]
@@ -216,7 +216,7 @@
     {
       "branch": "computing",
       "zone": "internet-protocols-ai",
-      "count": 331,
+      "count": 332,
       "chunks": [
         "./data/shards/computing/internet-protocols-ai/chunk-000.json",
         "./data/shards/computing/internet-protocols-ai/chunk-001.json"

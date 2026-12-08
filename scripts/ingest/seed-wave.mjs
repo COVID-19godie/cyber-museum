@@ -118,10 +118,11 @@ async function verifyPinned(item) {
   const description = ent.descriptions?.en?.value || ent.descriptions?.zh?.value || '';
   const score = scoreCandidate(item.en, label);
   // 极少数条目在 Wikidata 上只有 description、没有 labels（如 glTF Q28135989），
-  // 标签校验必然为 0；种子可显式 accept=true 表示「已人工逐条核对」，仍须留下 note 说明理由。
-  const manual = item.accept === true && !label;
+  // 或标签是缩写的全称展开（如 BERT、MMLU、GLUE），标签校验必然不过；
+  // 种子可显式 accept=true 表示「已人工逐条核对」，但必须留下 note 说明理由。
+  const manual = item.accept === true && Boolean(item.note);
   const ok = score >= ACCEPT_THRESHOLD || manual;
-  if (manual) console.log(`[人工确认] ${item.qid} ${item.zh} —— 该条目无 labels，按 accept=true 落库`);
+  if (manual) console.log(`[人工确认] ${item.qid} ${item.zh} —— 标签校验未通过（${label || '无 labels'}），按 accept=true 落库`);
   return {
     ...item,
     candidates: [{ qid: item.qid, label, description, score }],
@@ -166,7 +167,8 @@ async function resolveAll() {
   }
   const resolved = [];
   for (const item of seed.items) {
-    const cached = prev.get(`${item.zh}|${item.en}|${item.year}`);
+    // 显式 qid 是人工钉死的结论，优先级高于缓存：否则改对了 QID 也会被旧缓存里的错配覆盖
+    const cached = item.qid ? null : prev.get(`${item.zh}|${item.en}|${item.year}`);
     if (cached && cached.status === 'ok' && cached.qid) {
       resolved.push({ ...cached, ...item, candidates: cached.candidates, qid: cached.qid, status: 'ok' });
       console.log(`--- 复用 ${cached.qid}  ${item.zh}`);

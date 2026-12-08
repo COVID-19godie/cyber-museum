@@ -376,44 +376,6 @@
     "officialPage": "https://arxiv.org/abs/1609.04747"
   },
   {
-    "id": "arxiv-2501-12948",
-    "branch": "algorithms",
-    "zone": "transformer-reasoning-llms",
-    "year": 2025,
-    "yearLabel": "2025",
-    "title": {
-      "zh": "DeepSeek-R1：通过强化学习激发大语言模型推理能力",
-      "en": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning"
-    },
-    "subtitle": {
-      "zh": "arXiv 预印本（2501.12948）· DeepSeek-AI, Daya Guo, Dejian Yang et al.",
-      "en": "arXiv Preprint (2501.12948) · DeepSeek-AI, Daya Guo, Dejian Yang et al."
-    },
-    "summary": {
-      "zh": "收录自 arXiv 开放获取预印本库（2501.12948，2025 年），归属「Transformer 与推理模型」展区。作者：DeepSeek-AI, Daya Guo, Dejian Yang et al.。原文摘要：General reasoning represents a long-standing and formidable challenge in artificial intelligence. Recent breakthroughs, exemplified by large language models (LLMs) and chain-of-thought prompting, have achieved considerable success on foundational reasoning tasks. However, this success is heavily contingent upon extensive human-annotated demonstrations, and models' capabilities are still insufficient for more complex problems. Here we show that the reasoning abilities of LLMs can be incentivized …",
-      "en": "General reasoning represents a long-standing and formidable challenge in artificial intelligence. Recent breakthroughs, exemplified by large language models (LLMs) and chain-of-thought prompting, have achieved considerable success on foundational reasoning tasks. However, this success is heavily contingent upon extensive human-annotated demonstrations, and models' capabilities are still insufficient for more complex problems. Here we show that the reasoning abilities of LLMs can be incentivized …"
-    },
-    "institution": {
-      "name": "arXiv (Cornell University)",
-      "arxivId": "2501.12948"
-    },
-    "links": {
-      "officialPage": "https://arxiv.org/abs/2501.12948",
-      "image": null
-    },
-    "tags": [
-      "arXiv",
-      "Open-Access",
-      "Transformer 与推理模型",
-      "cs.CL",
-      "cs.AI"
-    ],
-    "mediaLayer": "external-dossier",
-    "provenanceType": "authoritative",
-    "license": "arXiv.org perpetual, non-exclusive license",
-    "officialPage": "https://arxiv.org/abs/2501.12948"
-  },
-  {
     "id": "arxiv-2412-19437",
     "branch": "algorithms",
     "zone": "transformer-reasoning-llms",
@@ -647,7 +609,7 @@
     "year": 2026,
     "yearLabel": "2026",
     "title": {
-      "zh": "Transformer 与推理模型论文：Grouped Mixture-of-Experts",
+      "zh": "分组混合专家（Grouped MoE）",
       "en": "Grouped Mixture-of-Experts"
     },
     "subtitle": {
@@ -685,7 +647,7 @@
     "year": 2024,
     "yearLabel": "2024",
     "title": {
-      "zh": "Transformer 与推理模型论文：Supervised Chain of Thought",
+      "zh": "监督式思维链训练",
       "en": "Supervised Chain of Thought"
     },
     "subtitle": {
@@ -723,7 +685,7 @@
     "year": 2024,
     "yearLabel": "2024",
     "title": {
-      "zh": "Transformer 与推理模型论文：Multi-Head Mixture-of-Experts",
+      "zh": "多头混合专家（MH-MoE）",
       "en": "Multi-Head Mixture-of-Experts"
     },
     "subtitle": {
@@ -761,7 +723,7 @@
     "year": 2023,
     "yearLabel": "2023",
     "title": {
-      "zh": "Transformer 与推理模型论文：Contrastive Chain-of-Thought Prompting",
+      "zh": "对比式思维链：用正反例提升推理",
       "en": "Contrastive Chain-of-Thought Prompting"
     },
     "subtitle": {
@@ -798,7 +760,7 @@
     "year": 2024,
     "yearLabel": "2024",
     "title": {
-      "zh": "Transformer 与推理模型论文：Self-Harmonized Chain of Thought",
+      "zh": "自洽思维链（ECHO）",
       "en": "Self-Harmonized Chain of Thought"
     },
     "subtitle": {
@@ -835,7 +797,7 @@
     "year": 2023,
     "yearLabel": "2023",
     "title": {
-      "zh": "Transformer 与推理模型论文：Faithful Chain-of-Thought Reasoning",
+      "zh": "忠实思维链：让推理步骤可验证",
       "en": "Faithful Chain-of-Thought Reasoning"
     },
     "subtitle": {
@@ -1062,7 +1024,7 @@
     "year": 2025,
     "yearLabel": "2025",
     "title": {
-      "zh": "算法音乐与音频合成论文：STASE: A spatialized text-to-audio synthesis engine for music generation",
+      "zh": "STASE：空间化文本到音频合成引擎",
       "en": "STASE: A spatialized text-to-audio synthesis engine for music generation"
     },
     "subtitle": {
@@ -1100,7 +1062,7 @@
     "year": 2023,
     "yearLabel": "2023",
     "title": {
-      "zh": "算法音乐与音频合成论文：Vocos: Closing the gap between time-domain and Fourier-based neural vocoders for high-quality audio synthesis",
+      "zh": "Vocos：时域与傅里叶神经声码器的统一",
       "en": "Vocos: Closing the gap between time-domain and Fourier-based neural vocoders for high-quality audio synthesis"
     },
     "subtitle": {
@@ -1138,7 +1100,7 @@
     "year": 2018,
     "yearLabel": "2018",
     "title": {
-      "zh": "算法音乐与音频合成论文：Adversarial Audio Synthesis",
+      "zh": "对抗式音频合成",
       "en": "Adversarial Audio Synthesis"
     },
     "subtitle": {
@@ -1176,7 +1138,7 @@
     "year": 2018,
     "yearLabel": "2018",
     "title": {
-      "zh": "算法音乐与音频合成论文：Efficient Neural Audio Synthesis",
+      "zh": "高效神经音频合成",
       "en": "Efficient Neural Audio Synthesis"
     },
     "subtitle": {
@@ -1214,7 +1176,7 @@
     "year": 2023,
     "yearLabel": "2023",
     "title": {
-      "zh": "算法音乐与音频合成论文：Efficient Neural Music Generation",
+      "zh": "高效神经音乐生成",
       "en": "Efficient Neural Music Generation"
     },
     "subtitle": {
@@ -1252,7 +1214,7 @@
     "year": 2025,
     "yearLabel": "2025",
     "title": {
-      "zh": "算法音乐与音频合成论文：Aliasing-Free Neural Audio Synthesis",
+      "zh": "无混叠神经音频合成",
       "en": "Aliasing-Free Neural Audio Synthesis"
     },
     "subtitle": {
@@ -1740,7 +1702,7 @@
     "year": 2021,
     "yearLabel": "2021",
     "title": {
-      "zh": "博弈树搜索与物理仿真论文：Dual Monte Carlo Tree Search",
+      "zh": "双重蒙特卡洛树搜索",
       "en": "Dual Monte Carlo Tree Search"
     },
     "subtitle": {
@@ -1778,7 +1740,7 @@
     "year": 2022,
     "yearLabel": "2022",
     "title": {
-      "zh": "博弈树搜索与物理仿真论文：Epistemic Monte Carlo Tree Search",
+      "zh": "认知不确定性下的蒙特卡洛树搜索",
       "en": "Epistemic Monte Carlo Tree Search"
     },
     "subtitle": {
@@ -1816,7 +1778,7 @@
     "year": 2019,
     "yearLabel": "2019",
     "title": {
-      "zh": "博弈树搜索与物理仿真论文：Ordinal Monte Carlo Tree Search",
+      "zh": "序数型蒙特卡洛树搜索",
       "en": "Ordinal Monte Carlo Tree Search"
     },
     "subtitle": {
@@ -1853,7 +1815,7 @@
     "year": 2021,
     "yearLabel": "2021",
     "title": {
-      "zh": "博弈树搜索与物理仿真论文：Ordinal Monte Carlo Tree Search",
+      "zh": "序数型蒙特卡洛树搜索（扩展版）",
       "en": "Ordinal Monte Carlo Tree Search"
     },
     "subtitle": {
@@ -1890,7 +1852,7 @@
     "year": 2021,
     "yearLabel": "2021",
     "title": {
-      "zh": "博弈树搜索与物理仿真论文：Batch Monte Carlo Tree Search",
+      "zh": "批量蒙特卡洛树搜索",
       "en": "Batch Monte Carlo Tree Search"
     },
     "subtitle": {
@@ -1927,7 +1889,7 @@
     "year": 2025,
     "yearLabel": "2025",
     "title": {
-      "zh": "博弈树搜索与物理仿真论文：Doubly Robust Monte Carlo Tree Search",
+      "zh": "双稳健蒙特卡洛树搜索",
       "en": "Doubly Robust Monte Carlo Tree Search"
     },
     "subtitle": {

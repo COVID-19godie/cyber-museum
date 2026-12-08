@@ -5,12 +5,12 @@
   "zone": "transformer-reasoning-llms",
   "source": "arXiv (cs.CL / cs.LG / cs.AI) + Wikidata SPARQL",
   "scope": "AI、博弈与大模型推理领域（1957–至今）：Perceptron、反向传播、MCTS 与 AlphaGo、Transformer、Chain-of-Thought、GRPO 与 DeepSeek-R1",
-  "status": "open",
-  "assignee": "unassigned",
-  "assigneeType": "unassigned",
+  "status": "completed",
+  "assignee": "scripts/ingest/seed-wave.mjs",
+  "assigneeType": "agent",
   "targetItems": 120,
-  "ingestedItems": 0,
-  "updatedAt": "2026-12-06",
+  "ingestedItems": 121,
+  "updatedAt": "2026-12-08",
   "expiresAt": "2026-12-20",
   "rewardXpEstimate": 350,
   "acceptanceCriteria": [
@@ -19,5 +19,5 @@
     "补充 Chain-of-Thought (2022)、Word2Vec (2013)、ResNet (2015) 等前置谱系条目",
     "通过 npm run validate:archives && npm run build"
   ],
-  "notes": "面向外部 Agent 的众包任务包：聚焦算法原理、损失函数、搜索树与强化学习推理演进（注意与 computing 馆的系统硬件视角互补不重复 URL）。"
+  "notes": "Phase B 完成：121 件净新增，覆盖 transformer-reasoning-llms（89 件）与 games-physics-simulation（61 件）两个展区；四段年代分布 1957–1999 / 2000–2016 / 2017–2022 / 2023– 为 60 / 27 / 23 / 11，前置谱系 Word2Vec（2013）、ResNet（2015）、Chain-of-Thought（2022）均已入藏。种子 143 条全部通过 Wikidata 核对，其中 18 条显式钉死 QID。本轮拦截的同名错配（标签完全一致但实体完全不对，靠逐条读 description 才捞出）：ELIZA→女名、GloVe→手套、Transformer→电力变压器、BERT/RoBERTa/BLOOM/LLaMA/PaLM→人名姓氏、Seq2seq→2023 论文、ReAct→React.js 前端库、CLIP→首饰别针、BLEU→女名、Perplexity→1990 游戏、GLUE→姓氏、SuperGLUE→字体、TD learning→智能辅导系统、Deep Blue→1989 游戏、Pluribus→2025 电视剧、AlphaGo→2017 纪录片、PBD→美国专利、Explainable AI→美国专利；确认无权威实体的条目（CLIP 模型、CFR、Cepheus、Cicero、Sophy、RoBERTa、T5、Chinchilla、attention、dropout、FlashAttention、Constitutional AI、Policy iteration、position-based dynamics）一律删除而非硬凑。同时清理 18 条「…论文：<英文标题>」样板中文标题（两展区 12 条 + 音乐区 6 条，全库归零），并删除 4 条跨源重复桩（Transformer/BERT/GPT-3 的 Wikidata 条目与 arXiv 论文重复、MuZero 同理），AlphaGo 与 DeepSeek-R1 旗舰档案补上 wikidataQid 使对应采集桩自动让位。"
 }

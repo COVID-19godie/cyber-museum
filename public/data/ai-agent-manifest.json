@@ -1,27 +1,11 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-08T11:16:34.376Z",
+  "generatedAt": "2026-12-08T11:37:06.907Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
-  "totalIndexedExhibits": 22391,
+  "totalIndexedExhibits": 22505,
   "totalZones": 37,
   "openClaims": [
-    {
-      "id": "algo-ai-reasoning",
-      "branch": "algorithms",
-      "zone": "transformer-reasoning-llms",
-      "source": "arXiv (cs.CL / cs.LG / cs.AI) + Wikidata SPARQL",
-      "scope": "AI、博弈与大模型推理领域（1957–至今）：Perceptron、反向传播、MCTS 与 AlphaGo、Transformer、Chain-of-Thought、GRPO 与 DeepSeek-R1",
-      "targetItems": 120,
-      "rewardXpEstimate": 350,
-      "expiresAt": "2026-12-20",
-      "acceptanceCriteria": [
-        "按 AI 博弈与大模型四段独立时间轴（1957–1999 / 2000–2016 / 2017–2022 / 2023–至今）准确划分",
-        "覆盖 games-physics-simulation 与 transformer-reasoning-llms 两个展区",
-        "补充 Chain-of-Thought (2022)、Word2Vec (2013)、ResNet (2015) 等前置谱系条目",
-        "通过 npm run validate:archives && npm run build"
-      ]
-    },
     {
       "id": "algo-music-audio",
       "branch": "algorithms",
