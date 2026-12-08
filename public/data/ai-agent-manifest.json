@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-08T08:31:06.866Z",
+  "generatedAt": "2026-12-08T08:33:19.910Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
   "totalIndexedExhibits": 22393,
@@ -19,22 +19,6 @@
         "按 AI 博弈与大模型四段独立时间轴（1957–1999 / 2000–2016 / 2017–2022 / 2023–至今）准确划分",
         "覆盖 games-physics-simulation 与 transformer-reasoning-llms 两个展区",
         "补充 Chain-of-Thought (2022)、Word2Vec (2013)、ResNet (2015) 等前置谱系条目",
-        "通过 npm run validate:archives && npm run build"
-      ]
-    },
-    {
-      "id": "algo-graphics-rendering",
-      "branch": "algorithms",
-      "zone": "computer-graphics-rendering",
-      "source": "arXiv (cs.GR) + Wikidata SPARQL",
-      "scope": "计算机图形学领域（1963–至今）：Phong 着色、Whitted 光线追踪、Kajiya 渲染方程、Marching Cubes、NeRF 与 3D Gaussian Splatting",
-      "targetItems": 100,
-      "rewardXpEstimate": 300,
-      "expiresAt": "2026-12-20",
-      "acceptanceCriteria": [
-        "按图形学三段独立时间轴（1963–1985 / 1986–2015 / 2016–至今）准确划分年代",
-        "补充 NeRF (2020) 与 3D Gaussian Splatting (2023) 镇馆精编档案与 essay.md",
-        "arXiv 论文直接引用 https://arxiv.org/abs/<id> 与 CC-BY/开源图解",
         "通过 npm run validate:archives && npm run build"
       ]
     },
