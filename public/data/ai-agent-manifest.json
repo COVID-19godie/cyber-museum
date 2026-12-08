@@ -1,28 +1,11 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-08T11:37:06.907Z",
+  "generatedAt": "2026-12-08T13:33:34.148Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
-  "totalIndexedExhibits": 22505,
+  "totalIndexedExhibits": 22589,
   "totalZones": 37,
-  "openClaims": [
-    {
-      "id": "algo-music-audio",
-      "branch": "algorithms",
-      "zone": "algorithmic-music-audio",
-      "source": "arXiv (cs.SD / eess.AS) + Wikidata SPARQL",
-      "scope": "声学合成与算法音乐领域（1950–至今）：MUSIC-N、Chowning FM 合成、Karplus-Strong 拨弦、MP3 心理声学、WaveNet 与 DDSP 可微合成",
-      "targetItems": 80,
-      "rewardXpEstimate": 260,
-      "expiresAt": "2026-12-20",
-      "acceptanceCriteria": [
-        "按声学合成三段独立时间轴（1950–1979 / 1980–2009 / 2010–至今）准确划分年代",
-        "补充 WaveNet (2016) 与 DDSP (2020) 等神经音频里程碑精编",
-        "遵循 CC0 / arXiv / Wikimedia 开源版权规范",
-        "通过 npm run validate:archives && npm run build"
-      ]
-    }
-  ],
+  "openClaims": [],
   "topNeededZones": [
     {
       "branch": "computing",

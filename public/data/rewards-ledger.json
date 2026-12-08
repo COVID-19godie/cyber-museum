@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:37:06.829Z",
+  "generatedAt": "2026-12-08T13:33:34.075Z",
   "levels": [
     {
       "level": 1,
@@ -37,11 +37,11 @@
     {
       "id": "COVID-19godie",
       "kind": "human",
-      "curationXp": 15460,
+      "curationXp": 15600,
       "ingestXp": 0,
-      "totalXp": 15460,
-      "archivesCount": 221,
-      "essaysCount": 221,
+      "totalXp": 15600,
+      "archivesCount": 223,
+      "essaysCount": 223,
       "widgetsCount": 2,
       "curationsCount": 0,
       "ingestedItemsCount": 0,
@@ -97,14 +97,14 @@
       "id": "scripts/ingest/seed-wave.mjs",
       "kind": "agent",
       "curationXp": 0,
-      "ingestXp": 1301,
-      "totalXp": 1301,
+      "ingestXp": 1582,
+      "totalXp": 1582,
       "archivesCount": 0,
       "essaysCount": 0,
       "widgetsCount": 0,
       "curationsCount": 0,
-      "ingestedItemsCount": 410,
-      "claimsCompleted": 4,
+      "ingestedItemsCount": 493,
+      "claimsCompleted": 5,
       "badges": [
         "万件开拓者"
       ],

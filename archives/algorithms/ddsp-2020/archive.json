@@ -1,0 +1,55 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "ddsp-2020",
+  "branch": "algorithms",
+  "zone": "algorithmic-music-audio",
+  "provenanceType": "authoritative",
+  "year": 2020,
+  "yearLabel": "2020",
+  "title": {
+    "zh": "DDSP：可微数字信号处理",
+    "en": "DDSP: Differentiable Digital Signal Processing"
+  },
+  "subtitle": {
+    "zh": "把加法合成器与滤波器写进神经网络的可微层，用信号处理先验取代海量参数",
+    "en": "Putting harmonic oscillators and filters inside the network as differentiable layers"
+  },
+  "institution": {
+    "name": "Google Research / Magenta · ICLR 2020 · arXiv:2001.04643",
+    "accessionNumber": "GOOGLE-DDSP-2020",
+    "country": "USA"
+  },
+  "license": "arXiv 预印本，CC BY 4.0",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://arxiv.org/abs/2001.04643",
+    "image": null
+  },
+  "specs": [
+    {
+      "label": "发表出处",
+      "value": "ICLR 2020；arXiv:2001.04643（2020 年 1 月 14 日）"
+    },
+    {
+      "label": "合成器结构",
+      "value": "谐波加法合成（基频 f0 + 各次谐波幅度）+ 滤波噪声（随机相位噪声经时变 FIR 滤波），全部为可微算子"
+    },
+    {
+      "label": "控制信号",
+      "value": "网络只预测 f0、响度与滤波系数等少量「音乐上有意义」的参数，逐帧（约 250 Hz）输出后由振荡器上采样成 16 kHz 波形"
+    },
+    {
+      "label": "模型规模",
+      "value": "约 1.8 万参数（对比 WaveNet 级别的百万级），单卡训练数十分钟到数小时"
+    }
+  ],
+  "summary": {
+    "zh": "2020 年，Google Research 与 Magenta 团队的 Jesse Engel、Lamtharn Hantrakul、Chenjie Gu、Adam Roberts 提出 DDSP：不再让神经网络直接吐出波形，而是让它只预测基频、响度与滤波器系数，再由可微的加法合成器与滤波噪声模块生成声音。模型小到 1.8 万参数，却能在小提琴、长笛与人声上做音色迁移与高保真合成——因为它把一百年的信号处理知识当成了归纳偏置，而不是让网络从零学起。",
+    "en": "DDSP (ICLR 2020) makes harmonic oscillators and filtered noise differentiable layers, so a small network only predicts f0, loudness and filter coefficients — trading millions of parameters for a century of signal-processing priors."
+  },
+  "lineage": {
+    "follows": ["wavenet-2016", "karplus-strong-string-synthesis"]
+  },
+  "tags": ["DDSP", "Differentiable DSP", "Neural Synthesis", "Timbre Transfer", "Magenta"],
+  "contributors": ["COVID-19godie"]
+}

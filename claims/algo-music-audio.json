@@ -5,12 +5,12 @@
   "zone": "algorithmic-music-audio",
   "source": "arXiv (cs.SD / eess.AS) + Wikidata SPARQL",
   "scope": "声学合成与算法音乐领域（1950–至今）：MUSIC-N、Chowning FM 合成、Karplus-Strong 拨弦、MP3 心理声学、WaveNet 与 DDSP 可微合成",
-  "status": "open",
-  "assignee": "unassigned",
-  "assigneeType": "unassigned",
+  "status": "completed",
+  "assignee": "scripts/ingest/seed-wave.mjs",
+  "assigneeType": "agent",
   "targetItems": 80,
-  "ingestedItems": 0,
-  "updatedAt": "2026-12-06",
+  "ingestedItems": 83,
+  "updatedAt": "2026-12-08",
   "expiresAt": "2026-12-20",
   "rewardXpEstimate": 260,
   "acceptanceCriteria": [
@@ -19,5 +19,5 @@
     "遵循 CC0 / arXiv / Wikimedia 开源版权规范",
     "通过 npm run validate:archives && npm run build"
   ],
-  "notes": "面向外部 Agent 的众包任务包：重点补全心理声学编码、物理建模合成与可微音频生成。"
+  "notes": "Phase B + Phase C 完成：83 件净新增（13 → 99），三段年代 1950–1979 / 1980–2009 / 2010– 为 55 / 27 / 17。覆盖采样与心理声学（PCM、奈奎斯特、听觉掩蔽、等响曲线）、合成方法（加法/减法/粒子/物理建模/波导/环形调制/ADSR/LFO）、效果与处理（卷积混响、合唱、移相、失真、压缩、噪声门、Auto-Tune）、空间声学（HRTF、Ambisonics、波场合成、鸡尾酒会效应）、编解码（MP3、AAC、FLAC、Vorbis、Opus 走 RFC 6716）、MIR（信号分离、ICA、NMF、自动转录、音频指纹）、软件与协议（MIDI 2.0、OSC、DAW、VST、Csound、Max/MSP、Pure Data、SuperCollider、Sonic Pi、SoundFont、Tracker）与算法作曲（MUSIC-N、Illiac Suite、十二音）。Phase C：按验收要求新增 wavenet-2016 与 ddsp-2020 两件旗舰精编档案（essay 各约 2500 字），WaveNet 档案以同 URL 接管原 arXiv 采集桩。同名词条陷阱本轮共拦截 11 处：Reverberation→Echo & the Bunnymen 专辑、Timbre→挪威制作人、MP3→M. Pokora 专辑、FLAC→古罗马姓氏、Jukebox→Drifters 专辑、Loudness→日本重金属乐队、High fidelity→2016 电子游戏、Granular synthesis→一个叫 Granular Synthesis 的人、Flanging→制造工艺、Source separation→废品回收、DDSP→疑似基因条目。无权威实体的条目（Quantization、WaveGlow、MusicVAE、EnCodec、Phaser 早期候选）一律删除或替换（如 Source separation → 信号分离 Q17105967）。"
 }

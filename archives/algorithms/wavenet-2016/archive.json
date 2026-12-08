@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "wavenet-2016",
+  "branch": "algorithms",
+  "zone": "algorithmic-music-audio",
+  "provenanceType": "authoritative",
+  "year": 2016,
+  "yearLabel": "2016",
+  "title": {
+    "zh": "WaveNet：逐样本生成原始音频波形",
+    "en": "WaveNet: A Generative Model for Raw Audio"
+  },
+  "subtitle": {
+    "zh": "用带空洞卷积的自回归网络直接预测下一个采样点，跳过声码器的所有手工假设",
+    "en": "Autoregressive generation of raw audio one sample at a time with dilated causal convolutions"
+  },
+  "institution": {
+    "name": "DeepMind · arXiv:1609.03499",
+    "accessionNumber": "DEEPMIND-WAVENET-2016",
+    "country": "UK"
+  },
+  "license": "arXiv 预印本，CC BY 4.0",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://arxiv.org/abs/1609.03499",
+    "image": null
+  },
+  "specs": [
+    {
+      "label": "模型结构",
+      "value": "带空洞的因果卷积（dilated causal convolution）堆叠，感受野随层数指数增长，逐样本自回归输出"
+    },
+    {
+      "label": "输出表示",
+      "value": "16 kHz 音频先做 μ-law 压扩量化为 256 级，每步对 256 类做 softmax，而不是直接回归浮点波形"
+    },
+    {
+      "label": "训练成本",
+      "value": "单模型约 100 万步训练；2016 年的硬件上生成 1 秒语音需数十秒（并行采样方案出现前）"
+    },
+    {
+      "label": "关键结果",
+      "value": "TTS 主观评分 MOS 4.21，超过当时拼接式系统的 3.86；同一架构可直接生成钢琴音乐与建模音素时长"
+    }
+  ],
+  "summary": {
+    "zh": "2016 年 9 月，DeepMind 的 van den Oord 等人提出 WaveNet：不再用参数化声码器拼接音素，而是让一个带空洞因果卷积的神经网络直接对 16 kHz 波形逐样本做概率预测。它在文本转语音上首次让机器合成音超过拼接式系统的主观评分，也第一次证明「音频生成本质上是序列建模问题」，为此后所有神经声码器与音乐生成模型定下范式。",
+    "en": "WaveNet (DeepMind, 2016) modelled raw 16 kHz audio autoregressively with dilated causal convolutions, beating concatenative TTS in listening tests and establishing raw-waveform generation as a sequence-modelling problem."
+  },
+  "lineage": {
+    "follows": [
+      "karplus-strong-string-synthesis",
+      "cooley-tukey-fft"
+    ]
+  },
+  "tags": [
+    "WaveNet",
+    "Neural Vocoder",
+    "Autoregressive Model",
+    "Speech Synthesis",
+    "DeepMind"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

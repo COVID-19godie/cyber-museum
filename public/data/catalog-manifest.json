@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-08T11:37:06.654Z",
-  "totalCount": 22505,
+  "generatedAt": "2026-12-08T13:33:33.922Z",
+  "totalCount": 22589,
   "byBranch": {
     "aerospace": 3018,
     "computing": 2796,
     "instruments": 3498,
     "industrial": 5804,
     "bioscience": 6729,
-    "algorithms": 660
+    "algorithms": 744
   },
   "zones": [
     {
@@ -97,7 +97,7 @@
     {
       "branch": "algorithms",
       "zone": "algorithmic-music-audio",
-      "count": 15,
+      "count": 99,
       "chunks": [
         "./data/shards/algorithms/algorithmic-music-audio/chunk-000.json"
       ]
