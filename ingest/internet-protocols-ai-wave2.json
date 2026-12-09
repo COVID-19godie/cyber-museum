@@ -1,0 +1,640 @@
+[
+  {
+    "id": "wd-q62843",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1938,
+    "yearLabel": "1938",
+    "title": {
+      "zh": "Bob Kahn：从 ARPANET 到 TCP/IP",
+      "en": "Bob Kahn"
+    },
+    "subtitle": {
+      "zh": "美国互联网先驱，ARPANET 系统设计与 TCP/IP 共同作者（Wikidata Q62843）",
+      "en": "American Internet pioneer, computer scientist (born 1938)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q62843",
+    "wikidataQid": "Q62843",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bob%20Kahn.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q62843",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "主持 ARPANET 系统设计，与 Cerf 一起提出网络互联协议，奠定开放网络架构。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q92743",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1943,
+    "yearLabel": "1943",
+    "title": {
+      "zh": "Vint Cerf：TCP/IP 的共同作者",
+      "en": "Vint Cerf"
+    },
+    "subtitle": {
+      "zh": "美国计算机科学家，TCP/IP 共同设计者（Wikidata Q92743）",
+      "en": "American computer scientist (born 1943)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q92743",
+    "wikidataQid": "Q92743",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr%20Vint%20Cerf%20ForMemRS.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q92743",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "与 Bob Kahn 共同设计 TCP/IP，后主持互联网架构委员会，被称为互联网之父之一。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q11368",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1969,
+    "yearLabel": "1969",
+    "title": {
+      "zh": "Unix：小而可组合的操作系统",
+      "en": "Unix"
+    },
+    "subtitle": {
+      "zh": "1969 年贝尔实验室的分时系统，类 Unix 家族母本（Wikidata Q11368）",
+      "en": "family of computer operating systems that derive from the original AT&T Unix from 1969"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q11368",
+    "wikidataQid": "Q11368",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Simh-pdp11-unix-sysiii.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q11368",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用「一个程序做一件事」与管道组合，成为此后所有类 Unix 系统的设计母本。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q42283",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1971,
+    "yearLabel": "1971",
+    "title": {
+      "zh": "FTP：文件传输的第一个标准",
+      "en": "File Transfer Protocol"
+    },
+    "subtitle": {
+      "zh": "1971 年 ARPANET 上的双连接文件传输标准（Wikidata Q42283）",
+      "en": "standardized protocol for transferring files over TCP/IP networks"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q42283",
+    "wikidataQid": "Q42283",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q42283",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "在 ARPANET 上定义双连接的文件上传下载，是共享文件的第一套通用办法。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q7603",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1989,
+    "yearLabel": "1989",
+    "title": {
+      "zh": "GPL：用版权保护自由",
+      "en": "GNU General Public License"
+    },
+    "subtitle": {
+      "zh": "1989 年发布的 copyleft 许可证（Wikidata Q7603）",
+      "en": "series of free software licenses"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q7603",
+    "wikidataQid": "Q7603",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/GPLv3%20Logo.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q7603",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "copyleft 许可证，要求衍生作品同样开源，是自由软件运动的法律骨架。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q42253",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1994,
+    "yearLabel": "1994",
+    "title": {
+      "zh": "URL：给每个资源一个地址",
+      "en": "Uniform Resource Locator"
+    },
+    "subtitle": {
+      "zh": "协议、主机与路径组成的网页地址（Wikidata Q42253）",
+      "en": "web address to a particular file or page"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q42253",
+    "wikidataQid": "Q42253",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q42253",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "协议、主机与路径三段式定位，让超链接可以指向世界上任何一份文档。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q2005",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1995,
+    "yearLabel": "1995",
+    "title": {
+      "zh": "JavaScript：十天写出的网页脚本",
+      "en": "JavaScript"
+    },
+    "subtitle": {
+      "zh": "1995 年 Brendan Eich 在 Netscape 十天内做出的脚本语言（Wikidata Q2005）",
+      "en": "high-level programming language"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2005",
+    "wikidataQid": "Q2005",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/JavaScript%20code.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q2005",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "Brendan Eich 在 Netscape 用十天做出的原型语言，后来成为浏览器里唯一的通用脚本。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q59",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1995,
+    "yearLabel": "1995",
+    "title": {
+      "zh": "PHP：为个人主页写的脚本语言",
+      "en": "PHP"
+    },
+    "subtitle": {
+      "zh": "1995 年 Rasmus Lerdorf 的服务端脚本语言（Wikidata Q59）",
+      "en": "scripting language focused on web development"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q59",
+    "wikidataQid": "Q59",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Codigo%20php.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q59",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "Rasmus Lerdorf 的个人主页工具集演化成的服务端语言，撑起早期动态网站的大半。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q850",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1995,
+    "yearLabel": "1995",
+    "title": {
+      "zh": "MySQL：开源数据库的普及者",
+      "en": "MySQL"
+    },
+    "subtitle": {
+      "zh": "1995 年发布的开源关系数据库，LAMP 组合之一（Wikidata Q850）",
+      "en": "Open-source relational database management system"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q850",
+    "wikidataQid": "Q850",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mysql-screenshot.PNG",
+    "officialPage": "https://www.wikidata.org/wiki/Q850",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以速度与易部署取胜的关系数据库，与 PHP 组成 LAMP stack 的默认组合。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q251",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1995,
+    "yearLabel": "1995",
+    "title": {
+      "zh": "Java：一次编写，到处运行",
+      "en": "Java"
+    },
+    "subtitle": {
+      "zh": "1995 年 Sun 的字节码虚拟机语言（Wikidata Q251）",
+      "en": "object-oriented programming language"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q251",
+    "wikidataQid": "Q251",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q251",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用字节码与虚拟机换取平台无关，成为企业后端与安卓的长期主力。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q192490",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1996,
+    "yearLabel": "1996",
+    "title": {
+      "zh": "PostgreSQL：把 SQL 做成可扩展的",
+      "en": "PostgreSQL"
+    },
+    "subtitle": {
+      "zh": "1996 年起源的开源关系数据库，以正确性与可扩展性著称（Wikidata Q192490）",
+      "en": "free and open-source relational database management system"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q192490",
+    "wikidataQid": "Q192490",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/PostgreSQL%20psql%20screenshot.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q192490",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "支持事务、JSON、地理与自定义类型的开源关系数据库，以正确性著称。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q72588",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1998,
+    "yearLabel": "1998",
+    "title": {
+      "zh": "内容分发网络：把内容放到离用户最近的地方",
+      "en": "content delivery network"
+    },
+    "subtitle": {
+      "zh": "边缘缓存与就近路由的内容加速层（Wikidata Q72588）",
+      "en": "layer in the Internet ecosystem addressing bottlenecks"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q72588",
+    "wikidataQid": "Q72588",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q72588",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用边缘节点缓存与就近路由降低延迟，是流媒体与大型网站的基础设施。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q161410",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1999,
+    "yearLabel": "1999",
+    "title": {
+      "zh": "对等网络：没有中心的网络",
+      "en": "peer-to-peer"
+    },
+    "subtitle": {
+      "zh": "节点既是客户端也是服务器的网络架构（Wikidata Q161410）",
+      "en": "type of decentralized and distributed network architecture"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q161410",
+    "wikidataQid": "Q161410",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/P2P-network.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q161410",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "节点既是客户端也是服务器，Napster 与 BitTorrent 把它推到大众面前。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q2063",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2001,
+    "yearLabel": "2001",
+    "title": {
+      "zh": "JSON：把数据写成最少的标点",
+      "en": "JSON"
+    },
+    "subtitle": {
+      "zh": "2001 年从 JS 对象字面量抽出的数据交换格式（Wikidata Q2063）",
+      "en": "text-based open standard designed for human-readable data interchange"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2063",
+    "wikidataQid": "Q2063",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2063",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "从 JavaScript 对象字面量抽出的数据格式，用大括号与逗号取代 XML 的标签噪音。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q133862",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2001,
+    "yearLabel": "2001",
+    "title": {
+      "zh": "BitTorrent：把带宽摊给每个下载者",
+      "en": "BitTorrent"
+    },
+    "subtitle": {
+      "zh": "2001 年 Bram Cohen 的切片式对等分发协议（Wikidata Q133862）",
+      "en": "peer-to-peer file sharing protocol"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q133862",
+    "wikidataQid": "Q133862",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/BitTorrent%20logo.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q133862",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把文件切片并让下载者互为源，用 tit-for-tat 激励上传，大幅降低分发成本。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q306144",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2004,
+    "yearLabel": "2004",
+    "title": {
+      "zh": "nginx：用事件驱动扛住十万连接",
+      "en": "nginx"
+    },
+    "subtitle": {
+      "zh": "2004 年的异步事件驱动 Web 服务器与反向代理（Wikidata Q306144）",
+      "en": "open source web server and a reverse proxy server"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q306144",
+    "wikidataQid": "Q306144",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q306144",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "异步非阻塞架构的反向代理与 Web 服务器，解决了 C10K 问题。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q364",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2008,
+    "yearLabel": "2008",
+    "title": {
+      "zh": "GitHub：把代码协作变成社交网络",
+      "en": "GitHub"
+    },
+    "subtitle": {
+      "zh": "2008 年以 pull request 为中心的代码托管平台（Wikidata Q364）",
+      "en": "hosting service for software projects using Git"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q364",
+    "wikidataQid": "Q364",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Github%20Docs%20repository%20screenshot.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q364",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以 pull request 与 issue 为中心托管 Git 仓库，重塑了开源协作的工作流。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q549037",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2008,
+    "yearLabel": "2008",
+    "title": {
+      "zh": "Stack Overflow：程序员的问答档案",
+      "en": "Stack Overflow"
+    },
+    "subtitle": {
+      "zh": "2008 年的程序员问答站点，投票与声誉筛选答案（Wikidata Q549037）",
+      "en": "website for professional and enthusiast programmers"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q549037",
+    "wikidataQid": "Q549037",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/StackOverflow.com%20Top%20Questions%20Page%20Screenshot.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q549037",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用投票与声誉机制筛选技术答案，成为多数开发者事实上的检索入口。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q575650",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2010,
+    "yearLabel": "2010",
+    "title": {
+      "zh": "Rust：用所有权换内存安全",
+      "en": "Rust"
+    },
+    "subtitle": {
+      "zh": "2010 年 Mozilla 的内存安全系统语言（Wikidata Q575650）",
+      "en": "memory-safe programming language without garbage collection"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q575650",
+    "wikidataQid": "Q575650",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cargo%20clippy%20hello%20world%20example.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q575650",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "编译期借用检查消除数据竞争，无需垃圾回收也能保证内存安全。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q114617315",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2015,
+    "yearLabel": "2015",
+    "title": {
+      "zh": "扩散模型：从噪声里还原图像",
+      "en": "diffusion model"
+    },
+    "subtitle": {
+      "zh": "先加噪再学去噪的生成模型范式（Wikidata Q114617315）",
+      "en": "deep learning algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q114617315",
+    "wikidataQid": "Q114617315",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q114617315",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "先加噪再学去噪，用逐步反演生成样本，成为图像生成的主流范式。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q20155677",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2017,
+    "yearLabel": "2017",
+    "title": {
+      "zh": "WebAssembly：在浏览器里跑编译后的代码",
+      "en": "WebAssembly"
+    },
+    "subtitle": {
+      "zh": "2017 年的可移植字节码，让编译语言跑进浏览器（Wikidata Q20155677）",
+      "en": "portable, efficient virtual machine and bytecode format for compiled code on the Web"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q20155677",
+    "wikidataQid": "Q20155677",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q20155677",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "可移植的字节码格式，让 C/Rust 程序以接近原生速度在网页中运行。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q61726893",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2018,
+    "yearLabel": "2018",
+    "title": {
+      "zh": "BERT：让词义随上下文变化",
+      "en": "bidirectional encoder representations from transformers"
+    },
+    "subtitle": {
+      "zh": "2018 年 Google 的双向 Transformer 预训练模型（Wikidata Q61726893）",
+      "en": "deep learning artificial neural network language model"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q61726893",
+    "wikidataQid": "Q61726893",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q61726893",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用双向 Transformer 预训练再做微调，把 NLP 从词向量推进到上下文表示。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  }
+]

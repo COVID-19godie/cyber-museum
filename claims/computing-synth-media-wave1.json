@@ -1,0 +1,22 @@
+{
+  "id": "computing-synth-media-wave1",
+  "branch": "computing",
+  "zone": "synthesizers-digital-media",
+  "source": "Wikidata (CC0) 种子编排 + seed-wave.mjs 强制标签校验",
+  "scope": "电子合成器与交互数字媒介：从 Moog 到 MIDI、游戏机与网页图形格式",
+  "status": "completed",
+  "assignee": "workbuddy-agent",
+  "assigneeType": "agent",
+  "targetItems": 24,
+  "ingestedItems": 24,
+  "updatedAt": "2026-12-09",
+  "expiresAt": "2026-12-16",
+  "rewardXpEstimate": 34,
+  "acceptanceCriteria": [
+    "28 件净新增：合成器硬件、合成技法、游戏机与数字媒体格式四类",
+    "QID 经 seed-wave.mjs resolve 英文标签校验 ≥0.9，同形歧义逐条人工钉死",
+    "副标题为中文展签，年份取量产/发布年",
+    "不与既有 315 件馆藏重复，通过 validate:archives 与 build"
+  ],
+  "notes": "既有馆藏以 Moog/TR-808 实物照为主，本次补合成技法与格式谱系。"
+}

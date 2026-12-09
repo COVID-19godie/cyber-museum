@@ -1,0 +1,504 @@
+{
+  "wave": "wave2",
+  "branch": "computing",
+  "tagLabel": "Computing",
+  "zoneTags": {
+    "internet-protocols-ai": "互联网协议、开源与人工智能",
+    "synthesizers-digital-media": "电子合成器与交互数字媒介"
+  },
+  "note": "计算机 wave2 补库：wave1 因历史批次已占 QID 去重 43 条，此轮改补协议基础设施、开源栈与现代 AI/生成模型，以及合成技法、采样器与数字音频工作站的谱系；QID 同样经强制标签校验。",
+  "items": [
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "以太网：把局域网变成一根共享总线",
+      "en": "Ethernet",
+      "year": 1973,
+      "qid": "Q79984",
+      "summary": "Metcalfe 与 Boggs 在 PARC 用同轴电缆做出 3Mbps 总线，成为今天所有局域网的祖型。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Vint Cerf：TCP/IP 的共同作者",
+      "en": "Vint Cerf",
+      "year": 1943,
+      "qid": "Q92743",
+      "summary": "与 Bob Kahn 共同设计 TCP/IP，后主持互联网架构委员会，被称为互联网之父之一。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Bob Kahn：从 ARPANET 到 TCP/IP",
+      "en": "Bob Kahn",
+      "year": 1938,
+      "qid": "Q62843",
+      "summary": "主持 ARPANET 系统设计，与 Cerf 一起提出网络互联协议，奠定开放网络架构。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "IPv6：把地址空间扩到 128 位",
+      "en": "IPv6",
+      "year": 1998,
+      "qid": "Q2551624",
+      "summary": "用 128 位地址取代耗尽的 IPv4，并简化报头、内置自动配置，是互联网扩容的长期方案。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "URL：给每个资源一个地址",
+      "en": "Uniform Resource Locator",
+      "year": 1994,
+      "qid": "Q42253",
+      "summary": "协议、主机与路径三段式定位，让超链接可以指向世界上任何一份文档。",
+      "accept": true,
+      "note": "Wikidata 标签为缩写 URL，种子用全称 Uniform Resource Locator，description 为 web address，人工确认"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "SMTP：把邮件接力送到目的地",
+      "en": "Simple Mail Transfer Protocol",
+      "year": 1982,
+      "qid": "Q160453",
+      "summary": "用 HELO、MAIL FROM、RCPT TO 的对话把邮件在服务器之间逐跳转发。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "FTP：文件传输的第一个标准",
+      "en": "File Transfer Protocol",
+      "year": 1971,
+      "qid": "Q42283",
+      "summary": "在 ARPANET 上定义双连接的文件上传下载，是共享文件的第一套通用办法。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "TLS：给传输层加一把锁",
+      "en": "Transport Layer Security",
+      "year": 1999,
+      "qid": "Q206494",
+      "summary": "在 TCP 之上协商密钥并加密，HTTPS 的安全底座，从 SSL 演化而来。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "SSH：加密的远程终端",
+      "en": "Secure Shell",
+      "year": 1995,
+      "qid": "Q170460",
+      "summary": "用公钥认证替代明文 telnet，成为服务器运维的默认入口。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "JavaScript：十天写出的网页脚本",
+      "en": "JavaScript",
+      "year": 1995,
+      "qid": "Q2005",
+      "summary": "Brendan Eich 在 Netscape 用十天做出的原型语言，后来成为浏览器里唯一的通用脚本。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "JSON：把数据写成最少的标点",
+      "en": "JSON",
+      "year": 2001,
+      "qid": "Q2063",
+      "summary": "从 JavaScript 对象字面量抽出的数据格式，用大括号与逗号取代 XML 的标签噪音。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "PHP：为个人主页写的脚本语言",
+      "en": "PHP",
+      "year": 1995,
+      "qid": "Q59",
+      "summary": "Rasmus Lerdorf 的个人主页工具集演化成的服务端语言，撑起早期动态网站的大半。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "MySQL：开源数据库的普及者",
+      "en": "MySQL",
+      "year": 1995,
+      "qid": "Q850",
+      "summary": "以速度与易部署取胜的关系数据库，与 PHP 组成 LAMP  stack 的默认组合。",
+      "accept": true,
+      "note": "该条无英文 label，description 为 Open-source relational database management system，人工确认"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Docker：把运行环境一起打包",
+      "en": "Docker",
+      "year": 2013,
+      "qid": "Q15206305",
+      "summary": "用容器镜像封装依赖与运行时，让「在我机器上能跑」变成可交付的产物。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Kubernetes：把容器调度成集群",
+      "en": "Kubernetes",
+      "year": 2014,
+      "qid": "Q22661306",
+      "summary": "Google 开源的容器编排系统，用声明式配置管理跨机器的部署、扩缩与自愈。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "GitHub：把代码协作变成社交网络",
+      "en": "GitHub",
+      "year": 2008,
+      "qid": "Q364",
+      "summary": "以 pull request 与 issue 为中心托管 Git 仓库，重塑了开源协作的工作流。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Stack Overflow：程序员的问答档案",
+      "en": "Stack Overflow",
+      "year": 2008,
+      "qid": "Q549037",
+      "summary": "用投票与声誉机制筛选技术答案，成为多数开发者事实上的检索入口。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "维基百科：协作写成的百科全书",
+      "en": "Wikipedia",
+      "year": 2001,
+      "qid": "Q52",
+      "summary": "用 wiki 与中立视角政策让任何人可编辑，证明大规模协作可以产出可用知识。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "BitTorrent：把带宽摊给每个下载者",
+      "en": "BitTorrent",
+      "year": 2001,
+      "qid": "Q133862",
+      "summary": "把文件切片并让下载者互为源，用 tit-for-tat 激励上传，大幅降低分发成本。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "对等网络：没有中心的网络",
+      "en": "peer-to-peer",
+      "year": 1999,
+      "qid": "Q161410",
+      "summary": "节点既是客户端也是服务器，Napster 与 BitTorrent 把它推到大众面前。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "内容分发网络：把内容放到离用户最近的地方",
+      "en": "content delivery network",
+      "year": 1998,
+      "qid": "Q72588",
+      "summary": "用边缘节点缓存与就近路由降低延迟，是流媒体与大型网站的基础设施。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "WebAssembly：在浏览器里跑编译后的代码",
+      "en": "WebAssembly",
+      "year": 2017,
+      "qid": "Q20155677",
+      "summary": "可移植的字节码格式，让 C/Rust 程序以接近原生速度在网页中运行。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "公钥密码学：用两把钥匙分工",
+      "en": "public-key cryptography",
+      "year": 1976,
+      "qid": "Q201339",
+      "summary": "Diffie 与 Hellman 提出公私钥分离，解决了密钥分发难题，是 TLS 与签名的基础。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "BERT：让词义随上下文变化",
+      "en": "bidirectional encoder representations from transformers",
+      "year": 2018,
+      "qid": "Q61726893",
+      "summary": "用双向 Transformer 预训练再做微调，把 NLP 从词向量推进到上下文表示。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "word2vec：把词压成向量",
+      "en": "Word2vec",
+      "year": 2013,
+      "qid": "Q22673982",
+      "summary": "用 Skip-gram 与 CBOW 从上下文预测中学出词向量，让「语义距离」可计算。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "ResNet：用残差连接训练更深的网络",
+      "en": "residual neural network",
+      "year": 2015,
+      "qid": "Q43744058",
+      "summary": "何恺明团队用跳跃连接绕开梯度消失，把 CNN 深度推到 152 层并赢得 ILSVRC。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "扩散模型：从噪声里还原图像",
+      "en": "diffusion model",
+      "year": 2015,
+      "qid": "Q114617315",
+      "summary": "先加噪再学去噪，用逐步反演生成样本，成为图像生成的主流范式。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "ChatGPT：把大模型做成对话产品",
+      "en": "ChatGPT",
+      "year": 2022,
+      "qid": "Q115564437",
+      "summary": "以 RLHF 对齐的对话界面把 GPT 系列推向大众，两个月破亿用户。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Stable Diffusion：把图像生成放到个人显卡上",
+      "en": "Stable Diffusion",
+      "year": 2022,
+      "qid": "Q113660857",
+      "summary": "在潜空间做扩散的开源模型，消费级 GPU 即可运行，引发本地生成浪潮。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "PyTorch：把计算图写成 Python",
+      "en": "PyTorch",
+      "year": 2016,
+      "qid": "Q47509047",
+      "summary": "动态计算图与即时求导，成为研究界最常用的深度学习框架。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "TensorFlow：把模型送上生产",
+      "en": "TensorFlow",
+      "year": 2015,
+      "qid": "Q21447895",
+      "summary": "Google 的静态图框架与部署工具链，把训练与线上服务连成一条流水线。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Unix：小而可组合的操作系统",
+      "en": "Unix",
+      "year": 1969,
+      "qid": "Q11368",
+      "summary": "用「一个程序做一件事」与管道组合，成为此后所有类 Unix 系统的设计母本。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "GPL：用版权保护自由",
+      "en": "GNU General Public License",
+      "year": 1989,
+      "qid": "Q7603",
+      "summary": "copyleft 许可证，要求衍生作品同样开源，是自由软件运动的法律骨架。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Java：一次编写，到处运行",
+      "en": "Java",
+      "year": 1995,
+      "qid": "Q251",
+      "summary": "用字节码与虚拟机换取平台无关，成为企业后端与安卓的长期主力。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Rust：用所有权换内存安全",
+      "en": "Rust",
+      "year": 2010,
+      "qid": "Q575650",
+      "summary": "编译期借用检查消除数据竞争，无需垃圾回收也能保证内存安全。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Firefox：开源浏览器的第二次机会",
+      "en": "Mozilla Firefox",
+      "year": 2002,
+      "qid": "Q698",
+      "summary": "Netscape 代码开源后的产物，用标签页与扩展把浏览器重新变成可定制的平台。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "nginx：用事件驱动扛住十万连接",
+      "en": "nginx",
+      "year": 2004,
+      "qid": "Q306144",
+      "summary": "异步非阻塞架构的反向代理与 Web 服务器，解决了 C10K 问题。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "PostgreSQL：把 SQL 做成可扩展的",
+      "en": "PostgreSQL",
+      "year": 1996,
+      "qid": "Q192490",
+      "summary": "支持事务、JSON、地理与自定义类型的开源关系数据库，以正确性著称。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "模块化合成器：用跳线搭出声音",
+      "en": "modular synthesizer",
+      "year": 1963,
+      "qid": "Q391640",
+      "summary": "把振荡器、滤波器、包络拆成独立模块，用电压控制信号自由接线。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "波表合成：把波形存成表再循环",
+      "en": "wavetable synthesis",
+      "year": 1979,
+      "qid": "Q1412369",
+      "summary": "预存一个周期的波形并按音高变速读出，用少量内存换丰富音色。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "粒子合成：把声音拆成上千个微粒",
+      "en": "granular synthesis",
+      "year": 1975,
+      "qid": "Q1543261",
+      "summary": "把采样切成毫秒级颗粒再重叠播放，可以拉伸时间而不改变音高。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Chiptune：用音源芯片写歌",
+      "en": "chiptune",
+      "year": 1980,
+      "qid": "Q135637",
+      "summary": "以方波、波表与噪声声道构成的芯片音乐，受硬件限制反而形成鲜明风格。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "音乐 tracker：在网格里排音符",
+      "en": "music tracker",
+      "year": 1987,
+      "qid": "Q383826",
+      "summary": "纵向时间轴加横向声道的谱面编辑器，Amiga 上的 MOD 格式催生整个地下音乐圈。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Akai MPC：把采样与鼓垫装进一台机",
+      "en": "Akai MPC",
+      "year": 1988,
+      "qid": "Q1327157",
+      "summary": "Roger Linn 设计的鼓垫加采样器，成为嘻哈制作的 workflow 标准。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "LinnDrum：第一台全采样鼓机",
+      "en": "LinnDrum",
+      "year": 1982,
+      "qid": "Q3241627",
+      "summary": "用真实鼓声采样取代模拟合成，定义了 1980 年代流行乐的鼓声。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "E-mu Emulator：把采样器做成键盘",
+      "en": "E-mu Emulator",
+      "year": 1981,
+      "qid": "Q1273173",
+      "summary": "首台量产的数字采样键盘，让乐队可以「演奏」任何录下的声音。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Korg MS-20：半模块化的粗糙美学",
+      "en": "Korg MS-20",
+      "year": 1978,
+      "qid": "Q1784412",
+      "summary": "MS-20 的滤波器与外部信号处理让它成为工业与噪音音乐的首选。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "EMS Synthi A：手提箱里的合成器",
+      "en": "EMS Synthi A",
+      "year": 1971,
+      "qid": "Q641534",
+      "summary": "把 EMS VCS3 装进公文箱，用矩阵插针布线，是 Pink Floyd 与实验电子的常客。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Yamaha CS-80：八个声部的复音巨兽",
+      "en": "Yamaha CS-80",
+      "year": 1976,
+      "qid": "Q366063",
+      "summary": "带触后与铃声滤波的复音模拟合成器，Vangelis 用它写出《银翼杀手》配乐。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Technics SL-1200：把唱机变成乐器",
+      "en": "Technics SL-1200",
+      "year": 1972,
+      "qid": "Q371601",
+      "summary": "直驱马达与高扭矩让唱盘可以精确搓碟，成为嘻哈与舞曲的物理基础。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Pure Data：用图形连线写音频程序",
+      "en": "Pure Data",
+      "year": 1996,
+      "qid": "Q1401466",
+      "summary": "Miller Puckette 的开源可视化音频环境，把信号处理画成可以连线的框与线。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "SuperCollider：用代码实时合成声音",
+      "en": "SuperCollider",
+      "year": 1996,
+      "qid": "Q2299598",
+      "summary": "面向实时音频的语言与服务器架构，广泛用于电子音乐与声音艺术。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Csound：把乐谱写成参数表",
+      "en": "Csound",
+      "year": 1985,
+      "qid": "Q259347",
+      "summary": "MIT 的 MUSIC-N 家族延续，用 orchestra 与 score 两个文件描述音色与事件。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "NES：把家用机变成音乐硬件",
+      "en": "Nintendo Entertainment System",
+      "year": 1983,
+      "qid": "Q172742",
+      "summary": "2A03 的五声道音源定义了 8 位游戏音乐，也是 chiptune 的主要素材源。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "SID 芯片：C64 里的三个振荡器",
+      "en": "MOS Technology SID",
+      "year": 1982,
+      "qid": "Q1337888",
+      "summary": "Bob Yannes 设计的合成芯片，三个振荡器加滤波器，成为芯片音乐的传奇硬件。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Ableton Live：把录音棚改成现场乐器",
+      "en": "Ableton Live",
+      "year": 2001,
+      "qid": "Q322400",
+      "summary": "Session 视图与非线性触发让电子音乐人可以在台上即兴编排。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "FL Studio：从鼓机循环到完整 DAW",
+      "en": "FL Studio",
+      "year": 1997,
+      "qid": "Q740562",
+      "summary": "以步进音序器起家的数字音频工作站，在嘻哈与电子制作中普及。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "唱盘主义：把唱机当成乐器演奏",
+      "en": "turntablism",
+      "year": 1975,
+      "qid": "Q1046801",
+      "summary": "用搓碟、切分与混音把唱片变成可即兴的乐器，Grandmaster Flash 确立了技法。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "BBC 无线电音响工作室：为广播造声音",
+      "en": "BBC Radiophonic Workshop",
+      "year": 1958,
+      "qid": "Q1778799",
+      "summary": "用磁带剪接与振荡器为广播剧制作音效，Delia Derbyshire 在此做出《神秘博士》主题曲。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Kraftwerk：把人声交给合成器",
+      "en": "Kraftwerk",
+      "year": 1970,
+      "qid": "Q44892",
+      "summary": "用合成器与鼓机取代传统乐器，把电子音色写进流行歌曲的结构。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "具体音乐：用录音素材作曲",
+      "en": "musique concrète",
+      "year": 1948,
+      "qid": "Q823560",
+      "summary": "Schaeffer 用磁带剪接真实声音而非乐音作曲，是采样与声音艺术的前身。"
+    }
+  ]
+}

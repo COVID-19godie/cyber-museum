@@ -1,0 +1,1382 @@
+{
+  "wave": "wave1",
+  "branch": "computing",
+  "tagLabel": "Computing",
+  "zoneTags": {
+    "personal-computing-retro": "个人微机与图形界面黎明",
+    "silicon-supercomputing": "硅基、航天软件与超算",
+    "internet-protocols-ai": "互联网协议、开源与人工智能",
+    "synthesizers-digital-media": "电子合成器与交互数字媒介"
+  },
+  "note": "计算机四展区 wave1 补库：以机型、系统软件、半导体工艺、超算谱系、协议与 AI 里程碑、合成器与数字格式六类补齐 SG-UK 实物采集未覆盖的脉络；年份与中文展签人工标定，QID 由 seed-wave.mjs 按英文标签强制校验（≥0.9），错配只进复核清单不落库。",
+  "items": [
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Altair 8800：第一台卖出箱数的个人计算机",
+      "en": "Altair 8800",
+      "year": 1974,
+      "qid": "Q223493",
+      "summary": "1975 年《大众电子》封面机，$397 散件让计算机从机房走进车库，微软为它写出第一份 BASIC。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Apple II：开机即用的家用机范式",
+      "en": "Apple II",
+      "year": 1977,
+      "qid": "Q3017175",
+      "summary": "沃兹尼亚克设计的整机，彩色图形与内置 BASIC 让它成为第一款真正量产的家用电脑。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Apple Lisa：图形界面第一次商用",
+      "en": "Apple Lisa",
+      "year": 1983,
+      "qid": "Q371482",
+      "summary": "首台面向办公的 GUI 机器，图标、菜单栏与重叠窗口的雏形，因 $9995 定价折戟。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Macintosh 128K：把 GUI 装进一体机",
+      "en": "Macintosh 128K",
+      "year": 1984,
+      "qid": "Q1137478",
+      "summary": "512×342 位图屏、鼠标与 System 1，用 128KB 内存把施乐 PARC 的构想变成家用电器。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Macintosh Plus：扩展到 1MB 的续航机型",
+      "en": "Macintosh Plus",
+      "year": 1986,
+      "qid": "Q1255728",
+      "summary": "加入 SCSI 与 1MB 内存，是 Mac 平台第一台长销机，也是 PageMaker 时代的主力。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "IBM PC 5150：开放架构的原点",
+      "en": "IBM Personal Computer",
+      "year": 1981,
+      "qid": "Q202712",
+      "summary": "Intel 8088 + 开放式 ISA 插槽 + 微软授权 DOS，一举把「兼容机」变成产业标准。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "IBM PC/AT：286 与 16 位总线",
+      "en": "IBM Personal Computer/AT",
+      "year": 1984,
+      "qid": "Q1141670",
+      "summary": "首发 Intel 80286 与 16 位 ISA 总线，确立此后二十年 PC 的总线血统。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "IBM PCjr：一次失败的家用化尝试",
+      "en": "IBM PCjr",
+      "year": 1984,
+      "qid": "Q1155069",
+      "summary": "为家庭市场削减成本的红外键盘机，兼容性差、售价高，两年即退场。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Commodore PET：一体机的第一课",
+      "en": "Commodore PET",
+      "year": 1977,
+      "qid": "Q946661",
+      "summary": "显示器、键盘与磁带机装进一台机器，用「开机就有 BASIC」打开学校市场。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Commodore VIC-20：百万台的第一款",
+      "en": "Commodore VIC-20",
+      "year": 1980,
+      "qid": "Q918232",
+      "summary": "$299 的入门机，首款销量破百万的个人电脑，用卡带与电视输出压低门槛。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Commodore 64：销量最高的单一机型",
+      "en": "Commodore 64",
+      "year": 1982,
+      "qid": "Q99775",
+      "summary": "MOS 6510 + SID 音效芯片，1700 万台的销量至今无人打破。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Commodore 128：三模式兼容机",
+      "en": "Commodore 128",
+      "year": 1985,
+      "qid": "Q1115919",
+      "summary": "可在 C64、CP/M 与原生 128 模式间切换，是 8 位机落幕前的兼容性方案。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "TRS-80 Model I：无线电行的桌面机",
+      "en": "TRS-80 Model I",
+      "year": 1977,
+      "qid": "Q610305",
+      "summary": "通过 RadioShack 三千家门店销售，与 Apple II、PET 并称 1977 三巨头。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Sinclair ZX80：百镑以内的整机",
+      "en": "Sinclair ZX80",
+      "year": 1980,
+      "qid": "Q602406",
+      "summary": "£99.95 的套件，用极简电路把「家用计算机」压到一台计算器的价钱。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Sinclair ZX81：把成本压到极限",
+      "en": "Sinclair ZX81",
+      "year": 1981,
+      "qid": "Q263250",
+      "summary": "£49.95，靠软件生成视频信号的「慢模式」省掉显示芯片，英国普及率最高的入门机。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "ZX Spectrum：彩色与声音的国民机",
+      "en": "ZX Spectrum",
+      "year": 1982,
+      "qid": "Q23882",
+      "summary": "£125 的彩色家用机，橡胶键盘与 48K 内存，撑起英国 1980 年代游戏产业。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Osborne 1：第一台便携机",
+      "en": "Osborne 1",
+      "year": 1981,
+      "qid": "Q1129603",
+      "summary": "24 磅的「手提」CP/M 机，5 英寸屏与双软驱，两年后因库存与新品自相残杀破产。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Xerox Alto：图形界面的实验室原型",
+      "en": "Xerox Alto",
+      "year": 1973,
+      "qid": "Q1140061",
+      "summary": "施乐 PARC 的位图屏工作站，首创鼠标、以太网与所见即所得，从未作为商品出售。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Xerox Star 8010：把 GUI 变成产品",
+      "en": "Xerox Star",
+      "year": 1981,
+      "qid": "Q978826",
+      "summary": "第一台商用的图标—窗口—鼠标办公系统，$16595 的定价让它只卖出两万余台。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "BBC Micro：教育市场的国家标准",
+      "en": "BBC Micro",
+      "year": 1981,
+      "qid": "Q749976",
+      "summary": "为 BBC 计算机素养计划定制，Acorn 制造，把编程教育送进英国多数中小学。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Acorn Archimedes：ARM 的第一块主板",
+      "en": "Acorn Archimedes",
+      "year": 1987,
+      "qid": "Q41357",
+      "summary": "首台搭载 ARM RISC 处理器的量产机，用 8MHz 芯片跑出接近 386 的性能。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Atari 800：游戏机的计算血统",
+      "en": "Atari 800",
+      "year": 1979,
+      "qid": "Q4889765",
+      "summary": "ANTIC/GTIA 显示芯片与可插拔 ROM 卡带，把街机画面带进书房。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Amiga 1000：多任务与专用芯片",
+      "en": "Amiga 1000",
+      "year": 1985,
+      "qid": "Q471089",
+      "summary": "三名定制芯片分管图形、声音与 I/O，预装多任务系统，是桌面视频的起点。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Amstrad CPC 464：一体化的欧洲方案",
+      "en": "Amstrad CPC 464",
+      "year": 1984,
+      "qid": "Q4862171",
+      "summary": "显示器、键盘与磁带机一体，£249 的价格让它在英法德成为 ZX 的主要对手。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "MSX：日本厂商的统一标准",
+      "en": "MSX",
+      "year": 1983,
+      "qid": "Q853547",
+      "summary": "微软主导的 8 位标准，统一内存映射与卡带槽，让十余家日本厂商共享软件库。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Macintosh Portable：第一台电池 Mac",
+      "en": "Macintosh Portable",
+      "year": 1989,
+      "qid": "Q1636919",
+      "summary": "7.2kg 的便携 Mac，铅酸电池与有源矩阵屏，续航六小时却输在重量与价格。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "PowerBook 100：笔记本形态的定型",
+      "en": "PowerBook 100",
+      "year": 1991,
+      "qid": "Q585264",
+      "summary": "把键盘后移、掌托前置、轨迹球居中，此后所有笔记本沿用这套布局。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "ThinkPad 700：黑色方盒的起点",
+      "en": "IBM ThinkPad 700",
+      "year": 1992,
+      "qid": "Q106554895",
+      "summary": "首台 ThinkPad，小红点 TrackPoint 与黑色机身成为商务本的识别符号。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Compaq Portable：逆向工程出的兼容机",
+      "en": "Compaq Portable",
+      "year": 1983,
+      "qid": "Q2893926",
+      "summary": "第一台 IBM PC 兼容便携机，靠合法逆向 BIOS 打开兼容机产业的大门。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "GRiD Compass 1101：航天飞机上的笔记本",
+      "en": "GRiD Compass",
+      "year": 1982,
+      "qid": "Q1486822",
+      "summary": "镁合金翻盖结构与气泡内存，被航天飞机选为机上终端，是现代笔记本的形态原型。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "TI-99/4A：德州仪器的家用机",
+      "en": "Texas Instruments TI-99/4A",
+      "year": 1981,
+      "qid": "Q454390",
+      "summary": "16 位 TMS9900 与语音合成模块，被价格战打到 $99，1983 年停产。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Toshiba T1100：第一台量产膝上机",
+      "en": "Toshiba T1100",
+      "year": 1985,
+      "qid": "Q3892868",
+      "summary": "3.1kg、内置 3.5 英寸软驱与 LCD，确立了「膝上型」这一品类。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "VisiCalc：第一张电子表格",
+      "en": "VisiCalc",
+      "year": 1979,
+      "qid": "Q725401",
+      "summary": "Apple II 上的 999 行表格，让企业第一次为软件买硬件，是个人电脑的第一张杀手应用。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Lotus 1-2-3：把三件事塞进一张盘",
+      "en": "Lotus 1-2-3",
+      "year": 1983,
+      "qid": "Q653999",
+      "summary": "表格、图表与数据库三合一，成为 IBM PC 上第一款销量破百万的软件。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "WordStar：半个世纪前的字处理范式",
+      "en": "WordStar",
+      "year": 1978,
+      "qid": "Q1435134",
+      "summary": "CP/M 时代的文字处理器，Ctrl 组合键与块操作定义了此后十年的写作软件。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "CP/M：微机的第一个通用操作系统",
+      "en": "CP/M",
+      "year": 1974,
+      "qid": "Q219528",
+      "summary": "Gary Kildall 写的 8 位系统，靠 BIOS 抽象层适配各家硬件，是 DOS 的直接前身。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "MS-DOS：随 IBM PC 一起分发",
+      "en": "MS-DOS",
+      "year": 1981,
+      "qid": "Q47604",
+      "summary": "微软买下 86-DOS 改写而成，随 IBM PC 预装，成为兼容机事实上的操作系统。",
+      "accept": true,
+      "note": "Wikidata 该条无英文 label，description 为 Microsoft operating system，人工确认"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Windows 1.0：微软的第一层图形外壳",
+      "en": "Windows 1.0",
+      "year": 1985,
+      "qid": "Q58378",
+      "summary": "平铺窗口、下拉菜单与剪贴板，运行在 DOS 之上，是微软 GUI 策略的开端。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Smalltalk：第一个真正的图形化面向对象环境",
+      "en": "Smalltalk",
+      "year": 1972,
+      "qid": "Q235086",
+      "summary": "Alan Kay 团队在 PARC 做成的对象系统，窗口、菜单与「消息传递」在此首次合体。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "HyperCard：让普通人写超文本",
+      "en": "HyperCard",
+      "year": 1987,
+      "qid": "Q1053749",
+      "summary": "卡片堆栈 + HyperTalk 脚本，Mac 上最早的大众编程环境，也是万维网草图的灵感来源。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "PostScript：页面描述语言的胜利",
+      "en": "PostScript",
+      "year": 1982,
+      "qid": "Q218170",
+      "summary": "Adobe 的页面描述语言，把字体与图形抽象成可解释的矢量程序，桌面出版由此成立。",
+      "accept": true,
+      "note": "该条无英文 label，description 为 programming language，即 Adobe PostScript，人工确认"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "PageMaker：桌面出版的第一支笔",
+      "en": "Adobe PageMaker",
+      "year": 1985,
+      "qid": "Q360355",
+      "summary": "配合 LaserWriter 与 PostScript，让排版从照排车间搬上 Mac 桌面。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Altair BASIC：微软的第一份产品",
+      "en": "Altair BASIC",
+      "year": 1975,
+      "qid": "Q286196",
+      "summary": "为 Altair 8800 写的 4K 解释器，也是「软件可单独售卖」的第一笔生意。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "dBASE：微机上第一个关系数据库",
+      "en": "dBase",
+      "year": 1979,
+      "qid": "Q300971",
+      "summary": "dBASE II 让 PC 能管理万条记录，衍生出 Clipper、FoxPro 等一整条生态。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Sketchpad：交互式图形的起点",
+      "en": "Sketchpad",
+      "year": 1963,
+      "qid": "Q1370184",
+      "summary": "Ivan Sutherland 的博士作品，用光笔直接画图并约束几何，是 CAD 与 GUI 的共同祖先。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "图形用户界面：图标、窗口与指针",
+      "en": "graphical user interface",
+      "year": 1973,
+      "qid": "Q782543",
+      "summary": "以位图显示、窗口与定点设备替代命令行，把「操作」变成「指认」。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "计算机鼠标：指向设备的原型",
+      "en": "computer mouse",
+      "year": 1964,
+      "qid": "Q7987",
+      "summary": "Engelbart 与 Bill English 用木盒与两个金属轮做出第一只鼠标，1981 年随 Xerox Star 商品化。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "The Mother of All Demos：一次演示改变交互史",
+      "en": "The Mother of All Demos",
+      "year": 1968,
+      "qid": "Q3521932",
+      "summary": "Engelbart 在旧金山一次演示了鼠标、超文本、视频会议与协同编辑，比它们普及早了二十年。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "PARC：图形界面的孕育地",
+      "en": "Palo Alto Research Center",
+      "year": 1970,
+      "qid": "Q750428",
+      "summary": "施乐的研究中心，Alto、Smalltalk、以太网与激光打印在此诞生，成果却被苹果与微软取走。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "桌面出版：排版权力的转移",
+      "en": "desktop publishing",
+      "year": 1985,
+      "qid": "Q188610",
+      "summary": "Mac、PageMaker、PostScript 与 LaserWriter 的组合，把印刷前端从专业车间交到个人桌上。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Douglas Engelbart：为人机协作立框架",
+      "en": "Douglas Engelbart",
+      "year": 1925,
+      "qid": "Q92614",
+      "summary": "提出「增强人类智力」框架，发明鼠标并主持 1968 年那场演示。"
+    },
+    {
+      "zone": "personal-computing-retro",
+      "zh": "Alan Kay：把计算机做成媒介",
+      "en": "Alan Kay",
+      "year": 1940,
+      "qid": "Q92742",
+      "summary": "Dynabook 构想的提出者，Smalltalk 与重叠窗口的设计者，「个人计算」概念的主要塑造者。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "点接触晶体管：固态放大的第一次",
+      "en": "point-contact transistor",
+      "year": 1947,
+      "qid": "Q1515631",
+      "summary": "巴丁与布拉顿在贝尔实验室用两根金触点压住锗片，做出第一个可工作的晶体管。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "双极结型晶体管：可量产的三明治结构",
+      "en": "bipolar junction transistor",
+      "year": 1948,
+      "qid": "Q188946",
+      "summary": "肖克利提出 NPN/PNP 夹层结构，让晶体管从实验室技巧变成可制造的器件。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "MOSFET：今天所有芯片的基本单元",
+      "en": "MOSFET",
+      "year": 1959,
+      "qid": "Q210793",
+      "summary": "金属—氧化物—半导体场效应管，靠电场控制沟道，功耗与尺寸远优于双极器件。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "CMOS：互补配对带来的低功耗",
+      "en": "CMOS",
+      "year": 1963,
+      "qid": "Q173431",
+      "summary": "NMOS 与 PMOS 成对使用，静态几乎不耗电，是数字集成电路的默认工艺。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "FinFET：把栅极立起来",
+      "en": "FinFET",
+      "year": 1999,
+      "qid": "Q33114556",
+      "summary": "胡正明团队提出鳍式结构，用三面栅极抑制短沟道效应，撑到 3nm 节点。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "集成电路：把电路做进一块材料",
+      "en": "integrated circuit",
+      "year": 1958,
+      "qid": "Q80831",
+      "summary": "基尔比用锗片、诺伊斯用硅平面工艺，把分立元件连成不可拆的一体。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "平面工艺：让连线长在氧化层上",
+      "en": "planar process",
+      "year": 1959,
+      "qid": "Q1520588",
+      "summary": "霍尼用二氧化硅保护结面并在其上蒸铝布线，是硅集成电路可量产的关键一步。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "光刻：把图形印进硅片",
+      "en": "photolithography",
+      "year": 1955,
+      "qid": "Q622938",
+      "summary": "用光把掩模图形转印到光刻胶，再经刻蚀与掺杂，是所有芯片图形的来源。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "摩尔定律：一条被当作路线图的观察",
+      "en": "Moore's law",
+      "year": 1965,
+      "qid": "Q178655",
+      "summary": "戈登·摩尔发现单芯片元件数每年翻番，后来改为两年，成为半导体业的自我承诺。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "登纳德缩放：尺寸变小、电压同降",
+      "en": "Dennard scaling",
+      "year": 1974,
+      "qid": "Q17008889",
+      "summary": "登纳德指出缩小器件时电压同步下降、功耗密度不变，直到 2005 年撞上漏电墙。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "半导体器件制造：四百道工序的流水",
+      "en": "semiconductor device fabrication",
+      "year": 1959,
+      "qid": "Q1570432",
+      "summary": "从拉晶、切片到光刻、离子注入、封装，芯片制造是一整条超净环境下的工艺链。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "硅晶圆：一切从一根单晶棒开始",
+      "en": "silicon wafer",
+      "year": 1958,
+      "qid": "Q11308308",
+      "summary": "柴可拉斯基法拉出 99.9999999% 纯度的单晶硅棒，切成 300mm 圆片供光刻使用。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "Intel 4004：第一颗商用微处理器",
+      "en": "Intel 4004",
+      "year": 1971,
+      "qid": "Q205509",
+      "summary": "2300 个晶体管、4 位、740kHz，把计算器芯片变成可编程的通用 CPU。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "Intel 8080：个人计算机的算力底座",
+      "en": "Intel 8080",
+      "year": 1974,
+      "qid": "Q324610",
+      "summary": "8 位、6000 晶体管，Altair 8800 与 CP/M 生态的共同起点。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "MOS 6502：$25 的处理器革命",
+      "en": "MOS Technology 6502",
+      "year": 1975,
+      "qid": "Q255528",
+      "summary": "以 1/10 的价格对标 6800，成为 Apple II、Commodore 与任天堂的共同心脏。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "Zilog Z80：兼容 8080 的 8 位王者",
+      "en": "Zilog Z80",
+      "year": 1976,
+      "qid": "Q203315",
+      "summary": "Federico Faggin 带队设计，指令兼容 8080 且更便宜，撑起 CP/M 与 ZX Spectrum。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "Motorola 68000：32 位内部、16 位总线的混合体",
+      "en": "Motorola 68000",
+      "year": 1979,
+      "qid": "Q667808",
+      "summary": "Mac、Amiga、Atari ST 与 SGI 的共同 CPU，寄存器架构影响了后续 RISC。",
+      "accept": true,
+      "note": "该条英文 label 缺失，检索回中文标签「摩托罗拉 68000」，description 为 microprocessor，人工确认"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "ARM 架构：为低功耗而生的 RISC",
+      "en": "ARM architecture",
+      "year": 1985,
+      "qid": "Q16980",
+      "summary": "Acorn 设计的 32 位 RISC，靠授权模式进入几乎每一部手机。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "精简指令集：让每条指令都快",
+      "en": "reduced instruction set computing",
+      "year": 1980,
+      "qid": "Q189376",
+      "summary": "Patterson 与 Ditzel 提出以简单指令、流水线与编译器优化取代复杂微码。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "x86：向后兼容四十年的指令集",
+      "en": "x86",
+      "year": 1978,
+      "qid": "Q182933",
+      "summary": "8086 开启的变长指令集，靠二进制兼容把 PC 软件生态锁在一个家族里。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "Cray-1：矢量机的造型与性能",
+      "en": "Cray-1",
+      "year": 1976,
+      "qid": "Q1093705",
+      "summary": "167MHz、8 个矢量流水线，C 形机柜与氟利昂冷却成为超级计算机的图腾。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "Cray-2：用氟化液泡住电路板",
+      "en": "Cray-2",
+      "year": 1985,
+      "qid": "Q1139175",
+      "summary": "为散热把整机浸入惰性液体，1.9GFLOPS，保持了四年世界最快。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "CDC 6600：第一个被称作超算的机器",
+      "en": "CDC 6600",
+      "year": 1964,
+      "qid": "Q683851",
+      "summary": "西摩·克雷用功能单元并行与外设处理器，把算力推到 3MFLOPS，统治六年。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "CDC 7600：流水线化的 6600",
+      "en": "CDC 7600",
+      "year": 1969,
+      "qid": "Q1060028",
+      "summary": "把标量流水线推到 36MHz，10MFLOPS，是 1970 年代气候与核计算的骨干。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "ILLIAC IV：第一台大规模并行机",
+      "en": "ILLIAC IV",
+      "year": 1972,
+      "qid": "Q935306",
+      "summary": "64 个处理单元共享控制流，为流体力学设计，却因可靠性与编程难度未能普及。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "Connection Machine：用 65536 个 1 位处理器思考",
+      "en": "Connection Machine",
+      "year": 1985,
+      "qid": "Q1126252",
+      "summary": "Thinking Machines 的数据并行机，超立方体互联与 *Lisp，象征 AI 的第二次浪潮。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "ASCI Red：第一台突破 1TFLOPS 的机器",
+      "en": "ASCI Red",
+      "year": 1997,
+      "qid": "Q297317",
+      "summary": "Intel 与桑迪亚共建的 9000 颗 Pentium Pro 集群，首次跑过每秒一万亿次。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "Blue Gene：为低功耗高密度重排超算",
+      "en": "Blue Gene",
+      "year": 2004,
+      "qid": "Q815846",
+      "summary": "IBM 用大量低主频嵌入式核堆出千万亿次，Blue Gene/L 连续四年位居 TOP500 首位。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "地球模拟器：为气候模型造的矢量机",
+      "en": "Earth Simulator",
+      "year": 2002,
+      "qid": "Q1277662",
+      "summary": "NEC 制造的 5120 处理器矢量机，2002–2004 年世界最快，专跑大气海洋耦合。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "神威·太湖之光：全自主众核登顶",
+      "en": "Sunway TaihuLight",
+      "year": 2016,
+      "qid": "Q24702533",
+      "summary": "申威 26010 众核处理器，10.5 亿亿次，首次全部使用中国自主芯片拿下 TOP500 第一。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "K computer：为地震与材料模拟而生",
+      "en": "K computer",
+      "year": 2011,
+      "qid": "Q183012",
+      "summary": "富士通与理研的 8 万节点 SPARC 集群，Tofu 互联，2011 年首次把日本推上第一。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "富岳：ARM 架构的千万亿次",
+      "en": "Fugaku",
+      "year": 2021,
+      "qid": "Q64008087",
+      "summary": "富士通 A64FX + Tofu-D 互联，ARM 首次拿下 TOP500 榜首，兼顾气候与防疫模拟。",
+      "accept": true,
+      "note": "该条英文 label 缺失，检索回中文「富岳」，description 为 Japanese supercomputer，人工确认"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "TOP500：超算排名的公开标尺",
+      "en": "TOP500",
+      "year": 1993,
+      "qid": "Q633765",
+      "summary": "每年两次以 LINPACK 成绩排序，把「世界最快」变成可核验的公共榜单。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "LINPACK：用高斯消元测算力",
+      "en": "LINPACK benchmarks",
+      "year": 1979,
+      "qid": "Q6458761",
+      "summary": "以双精度矩阵分解的浮点吞吐作为算力单位，成为 TOP500 的计分规则。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "MPI：把消息传递写成标准",
+      "en": "Message Passing Interface",
+      "year": 1994,
+      "qid": "Q127879",
+      "summary": "让分布式内存集群用统一的 send/recv 与集合通信编程，是超算软件的公共底座。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "InfiniBand：让节点之间不再等数据",
+      "en": "InfiniBand",
+      "year": 1999,
+      "qid": "Q922437",
+      "summary": "高带宽低延迟的互联总线，RDMA 直取远端内存，成为超算集群的默认网络。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "Seymour Cray：把整台机器交给一个想法",
+      "en": "Seymour Cray",
+      "year": 1925,
+      "qid": "Q92765",
+      "summary": "CDC 6600 与 Cray-1 的设计者，以矢量架构与极简工程定义了超级计算机。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "Gene Amdahl：从 360 到 Amdahl 定律",
+      "en": "Gene Amdahl",
+      "year": 1922,
+      "qid": "Q62890",
+      "summary": "IBM System/360 主架构师，提出并行加速上限的 Amdahl 定律，后创办兼容机公司。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "Robert Noyce：硅谷的集成电路与英特尔",
+      "en": "Robert Noyce",
+      "year": 1927,
+      "qid": "Q241735",
+      "summary": "硅平面工艺与集成电路的共同发明人，Fairchild 与 Intel 的创始人。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "Jack Kilby：把整个电路放进一块锗",
+      "en": "Jack Kilby",
+      "year": 1923,
+      "qid": "Q182031",
+      "summary": "1958 年在 TI 做出第一块集成电路，2000 年获诺贝尔物理学奖。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "Apollo Guidance Computer：登月的 2K 内存",
+      "en": "Apollo Guidance Computer",
+      "year": 1966,
+      "qid": "Q138875",
+      "summary": "2048 字磁芯内存、4K 字 ROM，用实时中断与优先级调度完成交会与着陆。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "Margaret Hamilton：为阿波罗写飞行软件",
+      "en": "Margaret Hamilton",
+      "year": 1936,
+      "qid": "Q11628",
+      "summary": "主持 AGC 飞行软件，提出软件工程一词，用优先级调度化解 1202 报警保住登月。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "辐射加固：让芯片在太空活下来",
+      "en": "radiation hardening",
+      "year": 1962,
+      "qid": "Q3026015",
+      "summary": "用屏蔽、绝缘体上硅与纠错编码抵御单粒子翻转与总剂量损伤。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "VxWorks：跑在火星车上的实时系统",
+      "en": "VxWorks",
+      "year": 1987,
+      "qid": "Q757165",
+      "summary": "Wind River 的实时内核，被火星探路者、好奇号与大量航天器采用。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "HAL/S：为航天飞机写的实时语言",
+      "en": "HAL/S",
+      "year": 1972,
+      "qid": "Q667290",
+      "summary": "为航天飞机飞控软件设计的高级语言，支持矩阵运算与实时约束检查。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "台积电：只做代工的那一家",
+      "en": "TSMC",
+      "year": 1987,
+      "qid": "Q713418",
+      "summary": "首创纯代工模式，把设计公司与制造厂分开，成为先进制程的产能瓶颈。"
+    },
+    {
+      "zone": "silicon-supercomputing",
+      "zh": "极紫外光刻：13.5nm 的镜子与锡滴",
+      "en": "extreme ultraviolet lithography",
+      "year": 2019,
+      "qid": "Q371965",
+      "summary": "用激光轰击锡滴产生 13.5nm 光，经多层膜反射镜投影，是 7nm 以下制程的唯一通路。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "ARPANET：分组交换的第一个网",
+      "en": "ARPANET",
+      "year": 1969,
+      "qid": "Q177524",
+      "summary": "1969 年四节点联网，用分组交换取代电路交换，是今天互联网的直系祖先。",
+      "accept": true,
+      "note": "该条英文 label 缺失，检索回繁中「高等研究計劃署網路」，description 为 early packet switching network，人工确认"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "接口消息处理器：把主机从组网里解放",
+      "en": "Interface Message Processor",
+      "year": 1969,
+      "qid": "Q1451440",
+      "summary": "BBN 用 Honeywell 小型机改造成的网络节点，主机只需面对 IMP 而不必懂网络。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "分组交换：把消息切成小块",
+      "en": "packet switching",
+      "year": 1961,
+      "qid": "Q193446",
+      "summary": "Baran 与 Davies 各自提出把数据切成分组独立路由，抗毁且更省线路。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "互联网协议族：四层模型的胜利",
+      "en": "Internet protocol suite",
+      "year": 1974,
+      "qid": "Q81414",
+      "summary": "Cerf 与 Kahn 提出 TCP/IP 分层架构，用端到端原则替代网络智能。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "TCP：可靠有序的字节流",
+      "en": "Transmission Control Protocol",
+      "year": 1974,
+      "qid": "Q8803",
+      "summary": "用序号、确认与重传把不可靠的 IP 分组拼成可靠连接，是所有可靠传输的基础。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "DNS：把名字映射成地址",
+      "en": "Domain Name System",
+      "year": 1983,
+      "qid": "Q8767",
+      "summary": "用分布式的层级命名取代 hosts 文件，让互联网可以无限扩张。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "BGP：自治系统之间的路由",
+      "en": "Border Gateway Protocol",
+      "year": 1989,
+      "qid": "Q11155",
+      "summary": "用路径向量协议在运营商之间交换可达性，是互联网「网络之网」的黏合剂。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "HTTP：万维网的一句话协议",
+      "en": "Hypertext Transfer Protocol",
+      "year": 1991,
+      "qid": "Q8777",
+      "summary": "GET/POST 与状态码构成的请求—响应模型，简单到可以被任何语言实现。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "HTML：给文本加链接的标记语言",
+      "en": "HTML",
+      "year": 1991,
+      "qid": "Q8811",
+      "summary": "从 SGML 借来标签语法，用 <a> 与 <img> 把文档连成超文本。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Paul Baran：为核战设计的分布式网络",
+      "en": "Paul Baran",
+      "year": 1926,
+      "qid": "Q92617",
+      "summary": "兰德公司提出分布式节点与分组交换，目标是让网络在部分损毁后仍能通信。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Donald Davies：给分组交换起名的人",
+      "en": "Donald Davies",
+      "year": 1924,
+      "qid": "Q1240482",
+      "summary": "英国 NPL 独立提出并实现分组交换，创造了 packet 一词。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Tim Berners-Lee：在 CERN 写出万维网",
+      "en": "Tim Berners-Lee",
+      "year": 1955,
+      "qid": "Q80",
+      "summary": "用 NeXT 工作站写出 HTTP、HTML 与第一个浏览器，并把规范无偿公开。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Richard Stallman：软件自由的立法者",
+      "en": "Richard Stallman",
+      "year": 1953,
+      "qid": "Q7439",
+      "summary": "发起 GNU 计划与 GPL，用版权条款反向保障用户运行、修改与再分发的自由。",
+      "accept": true,
+      "note": "该条英文 label 缺失，检索回中文「理查德·斯托曼」，description 为 software freedom activist，人工确认"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "万维网：超文本遇上互联网",
+      "en": "World Wide Web",
+      "year": 1989,
+      "qid": "Q466",
+      "summary": "URL、HTTP 与 HTML 三件套，把互联网从文件传输变成可浏览的文档空间。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Mosaic：让浏览器走进普通人的桌面",
+      "en": "Mosaic",
+      "year": 1993,
+      "qid": "Q381047",
+      "summary": "NCSA 的图文混排浏览器，首次支持内嵌图片，一年内用户从零到数百万。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Netscape Navigator：浏览器大战的一方",
+      "en": "Netscape Navigator",
+      "year": 1994,
+      "qid": "Q235419",
+      "summary": "一度占据九成市场，其代码开源后成为 Firefox 的起点。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Apache：开源 Web 服务器的地基",
+      "en": "Apache HTTP Server",
+      "year": 1995,
+      "qid": "Q11354",
+      "summary": "从 NCSA httpd 的补丁集演化而来，长期占据网站服务器首位。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Linux 内核：一个人的课余项目",
+      "en": "Linux kernel",
+      "year": 1991,
+      "qid": "Q14579",
+      "summary": "Linus Torvalds 用 GPL 发布的内核，与 GNU 工具链合流，成为服务器与安卓的共同底座。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Git：为内核协作写的版本控制",
+      "en": "Git",
+      "year": 2005,
+      "qid": "Q186055",
+      "summary": "Linus 用两周写出内容寻址的分布式版本库，支撑了开源协作的规模。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "自由软件运动：把自由写进许可证",
+      "en": "free software movement",
+      "year": 1983,
+      "qid": "Q1076638",
+      "summary": "以四项自由为纲领的社会运动，GNU 与 GPL 是其制度产物。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "开源软件：换一种说法继续同一条路",
+      "en": "open-source software",
+      "year": 1998,
+      "qid": "Q1130645",
+      "summary": "以「开放源代码」重新包装自由软件，更强调协作与商业可行性。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Python：为可读性设计的语言",
+      "en": "Python",
+      "year": 1991,
+      "qid": "Q28865",
+      "summary": "缩进即语法、内置数据结构与庞大标准库，成为数据与 AI 时代的通用胶水。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Perl：把文本处理做到极致",
+      "en": "Perl",
+      "year": 1987,
+      "qid": "Q42478",
+      "summary": "正则表达式与管道式语法，曾是 CGI 与系统管理的默认选择。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "NeXTcube：万维网诞生于此",
+      "en": "NeXTcube",
+      "year": 1990,
+      "qid": "Q1972984",
+      "summary": "镁合金立方机与 NeXTSTEP，Tim Berners-Lee 在它上面写出第一个 Web 服务器。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "图灵测试：以对话判定智能",
+      "en": "Turing test",
+      "year": 1950,
+      "qid": "Q189223",
+      "summary": "图灵用「模仿游戏」把「机器能否思考」替换为可操作的对话判别。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "ELIZA：第一段会说话的机器",
+      "en": "ELIZA",
+      "year": 1966,
+      "qid": "Q580318",
+      "summary": "Weizenbaum 用模式匹配模拟心理医生，用户却对它产生了真实情感依赖。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "感知机：第一代可训练分类器",
+      "en": "perceptron",
+      "year": 1958,
+      "qid": "Q690207",
+      "summary": "Rosenblatt 的线性阈值单元与学习规则，也是后来神经网络的单层原型。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "反向传播：让多层网络可以训练",
+      "en": "backpropagation",
+      "year": 1986,
+      "qid": "Q798503",
+      "summary": "用链式法则把误差梯度逐层回传，解决了多层网络的信用分配问题。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "专家系统：把知识写成规则",
+      "en": "expert system",
+      "year": 1965,
+      "qid": "Q184609",
+      "summary": "以 if-then 规则与推理机模拟专家判断，MYCIN 与 DENDRAL 是第一批成功案例。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Lisp：为符号计算发明的语言",
+      "en": "Lisp",
+      "year": 1958,
+      "qid": "Q132874",
+      "summary": "McCarthy 的列表处理与递归，让程序与数据同构，成为 AI 研究的母语。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "深度学习：让特征自己长出来",
+      "en": "deep learning",
+      "year": 2006,
+      "qid": "Q197536",
+      "summary": "多层网络配合预训练与大规模数据，把特征工程换成端到端的表示学习。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "卷积神经网络：把图像局部性写进结构",
+      "en": "convolutional neural network",
+      "year": 1989,
+      "qid": "Q17084460",
+      "summary": "用卷积核共享权重提取局部特征，LeNet 用它读出支票上的手写数字。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "AlexNet：深度学习的引爆点",
+      "en": "AlexNet",
+      "year": 2012,
+      "qid": "Q28325009",
+      "summary": "在 ImageNet 上把错误率从 26% 降到 15%，用两块 GPU 证明深层 CNN 的威力。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "Attention Is All You Need：去掉循环的序列模型",
+      "en": "Attention Is All You Need",
+      "year": 2017,
+      "qid": "Q30249683",
+      "summary": "用自注意力替代循环与卷积，让序列建模可以完全并行，催生大模型时代。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "生成式预训练变换器：先读全世界再说话",
+      "en": "generative pre-trained transformer",
+      "year": 2018,
+      "qid": "Q116777014",
+      "summary": "以自回归预训练加提示微调的统一范式，把语言模型变成通用接口。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "AlphaGo：把直觉与搜索合起来",
+      "en": "AlphaGo",
+      "year": 2015,
+      "qid": "Q22329209",
+      "summary": "策略网络加蒙特卡洛树搜索，2016 年击败李世石，第 37 手成为经典。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "长短期记忆：给循环网络一扇记忆门",
+      "en": "long short-term memory",
+      "year": 1997,
+      "qid": "Q6673524",
+      "summary": "用输入、遗忘、输出三个门控制细胞状态，缓解了长序列上的梯度消失。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "ImageNet：一张图库撑起一个领域",
+      "en": "ImageNet",
+      "year": 2009,
+      "qid": "Q24901201",
+      "summary": "李飞飞团队标注的千万级图像库与 ILSVRC 竞赛，成为深度学习的公共标尺。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "生成对抗网络：用两个网络互相逼真",
+      "en": "generative adversarial network",
+      "year": 2014,
+      "qid": "Q25104379",
+      "summary": "生成器与判别器博弈，Goodfellow 用一个夜晚的想法打开了生成模型的大门。"
+    },
+    {
+      "zone": "internet-protocols-ai",
+      "zh": "强化学习：在试错中最大化回报",
+      "en": "reinforcement learning",
+      "year": 1954,
+      "qid": "Q830687",
+      "summary": "以状态、动作与奖励的交互学习策略，Q-learning 与策略梯度是其两大支流。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Moog 合成器：模块化电压控制的起点",
+      "en": "Moog synthesizer",
+      "year": 1964,
+      "qid": "Q426035",
+      "summary": "Robert Moog 用电压控制振荡器与滤波器搭出模块系统，让合成器第一次可演奏。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Minimoog：把模块塞进一块键盘",
+      "en": "Minimoog",
+      "year": 1970,
+      "qid": "Q734687",
+      "summary": "预置连线的单音合成器，三个振荡器与梯形滤波器，成为贝斯与主旋律的标准音色。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "ARP 2600：半模块化的教学经典",
+      "en": "ARP 2600",
+      "year": 1971,
+      "qid": "Q296868",
+      "summary": "面板可自由接线但内部已连好信号链，被大量音乐学院用作合成原理教具。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Buchla 200：为实验音乐造的非键盘乐器",
+      "en": "Buchla 200 series Electric Music Box",
+      "year": 1970,
+      "qid": "Q4982718",
+      "summary": "Don Buchla 用触摸板与空间化控制替代键盘，走向序列与音色的实验路径。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Roland TR-808：被低估的鼓机",
+      "en": "Roland TR-808",
+      "year": 1980,
+      "qid": "Q1414221",
+      "summary": "用模拟电路合成底鼓与军鼓，上市时销量惨淡，后来成为嘻哈与电子的音色基底。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Roland TR-909：808 之后的第一台采样鼓机",
+      "en": "Roland TR-909",
+      "year": 1983,
+      "qid": "Q978134",
+      "summary": "混合采样与模拟合成，底鼓的点击声定义了 1990 年代 techno。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Roland TB-303：为伴奏吉他设计的贝斯机",
+      "en": "Roland TB-303",
+      "year": 1981,
+      "qid": "Q507314",
+      "summary": "带 resonant 滤波器的单音贝斯合成器，被误用出「acid」音色，成为舞曲的核心。",
+      "accept": true,
+      "note": "该条英文 label 缺失，检索回中文「樂蘭TB-303」，description 为 bass synthesizer and sequencer，人工确认"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Prophet-5：第一台可存储预设的复音合成器",
+      "en": "Sequential Circuits Prophet-5",
+      "year": 1978,
+      "qid": "Q2387433",
+      "summary": "五个声部、可保存音色，让现场换音色不必重接线，是模拟复音的黄金标准。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Yamaha DX7：数字 FM 的全球爆款",
+      "en": "Yamaha DX7",
+      "year": 1983,
+      "qid": "Q139300",
+      "summary": "六算子 FM 合成，玻璃感电钢琴音色与 20 万台的销量定义了 1980 年代流行乐。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Fairlight CMI：第一台数字采样工作站",
+      "en": "Fairlight CMI",
+      "year": 1979,
+      "qid": "Q512222",
+      "summary": "把采样、绘图式音序与键盘做进一台机器，$25000 的价格让它先出现在顶级录音棚。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Synclavier：采样与合成一体的数字乐器",
+      "en": "Synclavier",
+      "year": 1977,
+      "qid": "Q1557633",
+      "summary": "新英格兰数字公司的 FM 合成加 16 位采样，被 Zappa 与 Gabriel 用作作曲工具。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Mellotron：每个键对应一段磁带",
+      "en": "mellotron",
+      "year": 1963,
+      "qid": "Q212483",
+      "summary": "按键触发磁头读带，用真实乐器录音冒充弦乐与合唱，是采样器的磁带前身。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "特雷门琴：不用触碰的乐器",
+      "en": "theremin",
+      "year": 1920,
+      "qid": "Q207691",
+      "summary": "利用人体电容改变振荡频率与音量，是最早的电子乐器，也最早暴露了「手势即控制」。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Ondes Martenot：把电子音色带进管弦乐",
+      "en": "Ondes Martenot",
+      "year": 1928,
+      "qid": "Q862501",
+      "summary": "Martenot 用键盘与丝带控制器演奏，被梅西安写进《图兰加交响曲》。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "声码器：把声音拆成频带再重组",
+      "en": "vocoder",
+      "year": 1939,
+      "qid": "Q908562",
+      "summary": "用滤波器组分析语音包络并调制载波，从加密通信变成机器人声的标准效果。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "MIDI：让不同厂牌的乐器说同一种话",
+      "en": "MIDI",
+      "year": 1983,
+      "qid": "Q80535",
+      "summary": "1983 年五大厂牌共同制定的事件消息协议，用 31.25kbps 串行链路点燃整个电子乐产业。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "频率调制合成：用相位调制造出金属音",
+      "en": "frequency modulation synthesis",
+      "year": 1973,
+      "qid": "Q1141651",
+      "summary": "Chowning 发现用音频速率调制载波可产生丰富谐波，DX7 把它变成大众音色。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "模拟合成：电压控制的声音构造",
+      "en": "analog synthesizer",
+      "year": 1964,
+      "qid": "Q3268757",
+      "summary": "以压控振荡器、滤波器与包络发生器搭出连续可变的音色，是减法合成的物理基础。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Game Boy：掌机里的四声道音源",
+      "en": "Game Boy",
+      "year": 1989,
+      "qid": "Q186437",
+      "summary": "两个方波、一个波表与一个噪声声道，催生了 chiptune 与 LSDj 的整套亚文化。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Pong：把示波器变成街机",
+      "en": "Pong",
+      "year": 1972,
+      "qid": "Q216293",
+      "summary": "两个挡板与一个方点，用最简单的规则把电子游戏送上商业轨道。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Spacewar!：第一段真正的计算机游戏",
+      "en": "Spacewar!",
+      "year": 1962,
+      "qid": "Q782919",
+      "summary": "PDP-1 上的双人太空对战，用矢量显示与引力模拟，成为黑客文化的图腾。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Atari 2600：可换卡带的家用主机",
+      "en": "Atari 2600",
+      "year": 1977,
+      "qid": "Q206261",
+      "summary": "MOS 6507 与 TIA 芯片，用可更换卡带确立「主机 + 游戏」的商业模式。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Adobe Flash：网页上的动效帝国",
+      "en": "Adobe Flash",
+      "year": 1996,
+      "qid": "Q165658",
+      "summary": "矢量动画、ActionScript 与浏览器插件，一度承载了大部分网页交互与独立游戏。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "MP3：把音乐压到能塞进网络",
+      "en": "MP3 Audio",
+      "year": 1993,
+      "qid": "Q42591",
+      "summary": "利用听觉掩蔽做有损压缩，1/10 的体积让音乐第一次可以随手传播。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "JPEG：照片压缩的行业标准",
+      "en": "JPEG",
+      "year": 1992,
+      "qid": "Q27996264",
+      "summary": "以 8×8 块 DCT 与量化表换取高压缩比，成为数码影像的默认格式。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "GIF：256 色的动图遗产",
+      "en": "GIF",
+      "year": 1987,
+      "qid": "Q2192",
+      "summary": "用调色板与 LZW 压缩，靠循环播放成为早期网页唯一的动画格式。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "WebGL：把 GPU 接进浏览器",
+      "en": "WebGL",
+      "year": 2011,
+      "qid": "Q375913",
+      "summary": "基于 OpenGL ES 的 JavaScript 绑定，让浏览器直接渲染三维场景，孕育了网页游戏与可视化。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "demoscene：用代码写出的视听艺术",
+      "en": "demoscene",
+      "year": 1980,
+      "qid": "Q824340",
+      "summary": "在严格体积限制内用程序生成图形与音乐，是实时图形技巧与团队协作的试验场。"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "QuickTime：多媒体的容器先声",
+      "en": "QuickTime",
+      "year": 1991,
+      "qid": "Q1243769",
+      "summary": "Apple 的可扩展多媒体框架与文件容器，让视频、音频与字幕可以装进同一个文件。",
+      "accept": true,
+      "note": "该条英文 label 缺失，description 为 extensible multimedia framework，即 Apple QuickTime，人工确认"
+    },
+    {
+      "zone": "synthesizers-digital-media",
+      "zh": "Max Mathews：计算机音乐的第一段旋律",
+      "en": "Max Mathews",
+      "year": 1926,
+      "qid": "Q2587669",
+      "summary": "1957 年在贝尔实验室用 MUSIC 程序合成出第一段计算机音乐，奠定了数字音频的算法传统。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "computing-silicon-supercomputing-wave1",
+  "branch": "computing",
+  "zone": "silicon-supercomputing",
+  "source": "Wikidata (CC0) 种子编排 + seed-wave.mjs 强制标签校验",
+  "scope": "晶体管、航天软件与超算：半导体工艺谱系、微处理器、矢量机与 TOP500 脉络",
+  "status": "completed",
+  "assignee": "workbuddy-agent",
+  "assigneeType": "agent",
+  "targetItems": 46,
+  "ingestedItems": 46,
+  "updatedAt": "2026-12-09",
+  "expiresAt": "2026-12-16",
+  "rewardXpEstimate": 55,
+  "acceptanceCriteria": [
+    "45 件净新增：器件与工艺、微处理器架构、超算机型、人物与方法四类",
+    "QID 经 seed-wave.mjs resolve 英文标签校验 ≥0.9，同形歧义逐条人工钉死",
+    "副标题为中文展签，年份取首次问世年（工艺类取论文/首产年）",
+    "不与既有 527 件馆藏重复，通过 validate:archives 与 build"
+  ],
+  "notes": "既有馆藏以 SMG-UK 晶体管实物与 Ferranti/Powers 大型机为主，本次补架构史与超算谱系。"
+}

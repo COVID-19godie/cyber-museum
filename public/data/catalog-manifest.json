@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T13:33:33.922Z",
-  "totalCount": 22589,
+  "generatedAt": "2026-12-09T11:14:44.914Z",
+  "totalCount": 22749,
   "byBranch": {
     "aerospace": 3018,
-    "computing": 2796,
+    "computing": 2956,
     "instruments": 3498,
     "industrial": 5804,
     "bioscience": 6729,
@@ -216,7 +216,7 @@
     {
       "branch": "computing",
       "zone": "internet-protocols-ai",
-      "count": 332,
+      "count": 373,
       "chunks": [
         "./data/shards/computing/internet-protocols-ai/chunk-000.json",
         "./data/shards/computing/internet-protocols-ai/chunk-001.json"
@@ -225,7 +225,7 @@
     {
       "branch": "computing",
       "zone": "silicon-supercomputing",
-      "count": 527,
+      "count": 573,
       "chunks": [
         "./data/shards/computing/silicon-supercomputing/chunk-000.json",
         "./data/shards/computing/silicon-supercomputing/chunk-001.json",
@@ -235,7 +235,7 @@
     {
       "branch": "computing",
       "zone": "personal-computing-retro",
-      "count": 655,
+      "count": 704,
       "chunks": [
         "./data/shards/computing/personal-computing-retro/chunk-000.json",
         "./data/shards/computing/personal-computing-retro/chunk-001.json",
@@ -266,7 +266,7 @@
     {
       "branch": "computing",
       "zone": "synthesizers-digital-media",
-      "count": 315,
+      "count": 339,
       "chunks": [
         "./data/shards/computing/synthesizers-digital-media/chunk-000.json",
         "./data/shards/computing/synthesizers-digital-media/chunk-001.json"

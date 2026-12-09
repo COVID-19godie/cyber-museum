@@ -329,7 +329,7 @@ async function emit() {
     const descEn = (d.descEn || '').trim();
     const item = {
       id,
-      branch: 'algorithms',
+      branch: BRANCH,
       zone: r.zone,
       provenanceType: 'authoritative',
       year: r.year,

@@ -1,0 +1,350 @@
+[
+  {
+    "id": "wd-q823560",
+    "branch": "computing",
+    "zone": "synthesizers-digital-media",
+    "provenanceType": "authoritative",
+    "year": 1948,
+    "yearLabel": "1948",
+    "title": {
+      "zh": "具体音乐：用录音素材作曲",
+      "en": "musique concrète"
+    },
+    "subtitle": {
+      "zh": "Schaeffer 1948 年用磁带剪接真实声音的作曲方式（Wikidata Q823560）",
+      "en": "form of electroacoustic music"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q823560",
+    "wikidataQid": "Q823560",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q823560",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "Schaeffer 用磁带剪接真实声音而非乐音作曲，是采样与声音艺术的前身。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "电子合成器与交互数字媒介"
+    ]
+  },
+  {
+    "id": "wd-q1778799",
+    "branch": "computing",
+    "zone": "synthesizers-digital-media",
+    "provenanceType": "authoritative",
+    "year": 1958,
+    "yearLabel": "1958",
+    "title": {
+      "zh": "BBC 无线电音响工作室：为广播造声音",
+      "en": "BBC Radiophonic Workshop"
+    },
+    "subtitle": {
+      "zh": "1958 年 BBC 的实验音频工作室，磁带剪接与振荡器造音效（Wikidata Q1778799）",
+      "en": "experimental audio recording studio"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1778799",
+    "wikidataQid": "Q1778799",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/BBC%20Radiophonic%20Workshop%20%281958-98%29%20machines%20-%20Tape%20Recorder%20with%20tape%20loop%20equipment%2C%20Beat%20Frequency%20Oscillator%20%26%20EMS%20Putney%20VCS3.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q1778799",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用磁带剪接与振荡器为广播剧制作音效，Delia Derbyshire 在此做出《神秘博士》主题曲。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "电子合成器与交互数字媒介"
+    ]
+  },
+  {
+    "id": "wd-q44892",
+    "branch": "computing",
+    "zone": "synthesizers-digital-media",
+    "provenanceType": "authoritative",
+    "year": 1970,
+    "yearLabel": "1970",
+    "title": {
+      "zh": "Kraftwerk：把人声交给合成器",
+      "en": "Kraftwerk"
+    },
+    "subtitle": {
+      "zh": "1970 年成立的德国乐队，用合成器取代传统乐器（Wikidata Q44892）",
+      "en": "German music band"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q44892",
+    "wikidataQid": "Q44892",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kraftwerk%20In%20Chicago-01.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q44892",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用合成器与鼓机取代传统乐器，把电子音色写进流行歌曲的结构。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "电子合成器与交互数字媒介"
+    ]
+  },
+  {
+    "id": "wd-q371601",
+    "branch": "computing",
+    "zone": "synthesizers-digital-media",
+    "provenanceType": "authoritative",
+    "year": 1972,
+    "yearLabel": "1972",
+    "title": {
+      "zh": "Technics SL-1200：把唱机变成乐器",
+      "en": "Technics SL-1200"
+    },
+    "subtitle": {
+      "zh": "1972 年起的直驱唱盘系列，搓碟的物理基础（Wikidata Q371601）",
+      "en": "line of turntables"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q371601",
+    "wikidataQid": "Q371601",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ALEX%20NILSON.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q371601",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "直驱马达与高扭矩让唱盘可以精确搓碟，成为嘻哈与舞曲的物理基础。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "电子合成器与交互数字媒介"
+    ]
+  },
+  {
+    "id": "wd-q1543261",
+    "branch": "computing",
+    "zone": "synthesizers-digital-media",
+    "provenanceType": "authoritative",
+    "year": 1975,
+    "yearLabel": "1975",
+    "title": {
+      "zh": "粒子合成：把声音拆成上千个微粒",
+      "en": "granular synthesis"
+    },
+    "subtitle": {
+      "zh": "把采样切成毫秒级颗粒再重叠的合成方法（Wikidata Q1543261）",
+      "en": "sound synthesis method"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1543261",
+    "wikidataQid": "Q1543261",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1543261",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把采样切成毫秒级颗粒再重叠播放，可以拉伸时间而不改变音高。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "电子合成器与交互数字媒介"
+    ]
+  },
+  {
+    "id": "wd-q1046801",
+    "branch": "computing",
+    "zone": "synthesizers-digital-media",
+    "provenanceType": "authoritative",
+    "year": 1975,
+    "yearLabel": "1975",
+    "title": {
+      "zh": "唱盘主义：把唱机当成乐器演奏",
+      "en": "turntablism"
+    },
+    "subtitle": {
+      "zh": "用搓碟、切分与混音把唱片当乐器演奏（Wikidata Q1046801）",
+      "en": "art of manipulating sound using turntables"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1046801",
+    "wikidataQid": "Q1046801",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Djkermitportrait1.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q1046801",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用搓碟、切分与混音把唱片变成可即兴的乐器，Grandmaster Flash 确立了技法。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "电子合成器与交互数字媒介"
+    ]
+  },
+  {
+    "id": "wd-q135637",
+    "branch": "computing",
+    "zone": "synthesizers-digital-media",
+    "provenanceType": "authoritative",
+    "year": 1980,
+    "yearLabel": "1980",
+    "title": {
+      "zh": "Chiptune：用音源芯片写歌",
+      "en": "chiptune"
+    },
+    "subtitle": {
+      "zh": "以方波、波表与噪声声道构成的芯片音乐（Wikidata Q135637）",
+      "en": "style of synthesized electronic music"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q135637",
+    "wikidataQid": "Q135637",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chiptune-Setup-Game-Boys.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q135637",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以方波、波表与噪声声道构成的芯片音乐，受硬件限制反而形成鲜明风格。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "电子合成器与交互数字媒介"
+    ]
+  },
+  {
+    "id": "wd-q1337888",
+    "branch": "computing",
+    "zone": "synthesizers-digital-media",
+    "provenanceType": "authoritative",
+    "year": 1982,
+    "yearLabel": "1982",
+    "title": {
+      "zh": "SID 芯片：C64 里的三个振荡器",
+      "en": "MOS Technology SID"
+    },
+    "subtitle": {
+      "zh": "1982 年 Bob Yannes 设计的三振荡器加滤波器合成芯片（Wikidata Q1337888）",
+      "en": "sound chip"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1337888",
+    "wikidataQid": "Q1337888",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MOS%20Technologies%206581.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q1337888",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "Bob Yannes 设计的合成芯片，三个振荡器加滤波器，成为芯片音乐的传奇硬件。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "电子合成器与交互数字媒介"
+    ]
+  },
+  {
+    "id": "wd-q172742",
+    "branch": "computing",
+    "zone": "synthesizers-digital-media",
+    "provenanceType": "authoritative",
+    "year": 1983,
+    "yearLabel": "1983",
+    "title": {
+      "zh": "NES：把家用机变成音乐硬件",
+      "en": "Nintendo Entertainment System"
+    },
+    "subtitle": {
+      "zh": "1983 年任天堂的 8 位家用机，2A03 五声道音源（Wikidata Q172742）",
+      "en": "third generation home video game console"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q172742",
+    "wikidataQid": "Q172742",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wikipedia%20NES%20PAL.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q172742",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "2A03 的五声道音源定义了 8 位游戏音乐，也是 chiptune 的主要素材源。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "电子合成器与交互数字媒介"
+    ]
+  },
+  {
+    "id": "wd-q1327157",
+    "branch": "computing",
+    "zone": "synthesizers-digital-media",
+    "provenanceType": "authoritative",
+    "year": 1988,
+    "yearLabel": "1988",
+    "title": {
+      "zh": "Akai MPC：把采样与鼓垫装进一台机",
+      "en": "Akai MPC"
+    },
+    "subtitle": {
+      "zh": "1988 年 Roger Linn 设计的鼓垫采样器（Wikidata Q1327157）",
+      "en": "electronic musical instrument"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1327157",
+    "wikidataQid": "Q1327157",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Akai%20MPC2000XL.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q1327157",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "Roger Linn 设计的鼓垫加采样器，成为嘻哈制作的 workflow 标准。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "电子合成器与交互数字媒介"
+    ]
+  },
+  {
+    "id": "wd-q740562",
+    "branch": "computing",
+    "zone": "synthesizers-digital-media",
+    "provenanceType": "authoritative",
+    "year": 1997,
+    "yearLabel": "1997",
+    "title": {
+      "zh": "FL Studio：从鼓机循环到完整 DAW",
+      "en": "FL Studio"
+    },
+    "subtitle": {
+      "zh": "1997 年 Image-Line 的数字音频工作站（Wikidata Q740562）",
+      "en": "digital audio workstation"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q740562",
+    "wikidataQid": "Q740562",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q740562",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以步进音序器起家的数字音频工作站，在嘻哈与电子制作中普及。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "电子合成器与交互数字媒介"
+    ]
+  },
+  {
+    "id": "wd-q322400",
+    "branch": "computing",
+    "zone": "synthesizers-digital-media",
+    "provenanceType": "authoritative",
+    "year": 2001,
+    "yearLabel": "2001",
+    "title": {
+      "zh": "Ableton Live：把录音棚改成现场乐器",
+      "en": "Ableton Live"
+    },
+    "subtitle": {
+      "zh": "2001 年 Ableton 的现场演出与制作软件（Wikidata Q322400）",
+      "en": "music sequencer software and digital audio workstation"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q322400",
+    "wikidataQid": "Q322400",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ableton%20Live%20Screenshot.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q322400",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "Session 视图与非线性触发让电子音乐人可以在台上即兴编排。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "电子合成器与交互数字媒介"
+    ]
+  }
+]

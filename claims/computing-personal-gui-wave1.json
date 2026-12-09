@@ -1,0 +1,22 @@
+{
+  "id": "computing-personal-gui-wave1",
+  "branch": "computing",
+  "zone": "personal-computing-retro",
+  "source": "Wikidata (CC0) 种子编排 + seed-wave.mjs 强制标签校验",
+  "scope": "个人微机与图形界面黎明：1973–1995 的家用机、工作站、操作系统与桌面隐喻",
+  "status": "completed",
+  "assignee": "workbuddy-agent",
+  "assigneeType": "agent",
+  "targetItems": 49,
+  "ingestedItems": 49,
+  "updatedAt": "2026-12-09",
+  "expiresAt": "2026-12-16",
+  "rewardXpEstimate": 60,
+  "acceptanceCriteria": [
+    "50 件净新增：机型、系统软件、GUI 概念与关键人物四类，年份取首次发布年",
+    "QID 经 seed-wave.mjs resolve 英文标签校验 ≥0.9，同形歧义逐条人工钉死",
+    "副标题为中文展签（人物=身份+代表作，机型=定位+年份，概念=一句话本质）",
+    "不与既有 655 件馆藏重复，通过 validate:archives 与 build"
+  ],
+  "notes": "接续 SG-UK 实物采集（655 件，多为博物馆藏品照，年份为采集占位值），本次补软件史与设计史脉络。"
+}
