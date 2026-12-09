@@ -11,7 +11,7 @@
       "en": "system of linear equations"
     },
     "subtitle": {
-      "zh": "各个方程关于未知量均为一次的方程组（Wikidata Q11203）",
+      "zh": "高斯消元与解集的秩刻画（Wikidata Q11203）",
       "en": "collection of linear equations involving the same set of variables"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -25,7 +25,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -40,7 +40,7 @@
       "en": "Wronskian"
     },
     "subtitle": {
-      "zh": "determinant of the matrix of first derivatives of a set of functions（Wikidata Q124743）",
+      "zh": "判定函数组线性无关的行列式（Wikidata Q124743）",
       "en": "determinant of the matrix of first derivatives of a set of functions"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -54,7 +54,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -69,7 +69,7 @@
       "en": "Jacobian matrix"
     },
     "subtitle": {
-      "zh": "the matrix of all first-order partial derivatives of a vector-valued function（Wikidata Q506041）",
+      "zh": "多元映射的偏导矩阵与体积伸缩率（Wikidata Q506041）",
       "en": "the matrix of all first-order partial derivatives of a vector-valued function"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -83,7 +83,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -98,7 +98,7 @@
       "en": "Hermann Grassmann"
     },
     "subtitle": {
-      "zh": "德国数学家、语言学家和社会活动家（1809～1877）（Wikidata Q77219）",
+      "zh": "《线性扩张论》与 n 维空间的抽象构造（Wikidata Q77219）",
       "en": "German polymath, linguist and mathematician (1809–1877)"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -112,7 +112,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -127,7 +127,7 @@
       "en": "exterior algebra"
     },
     "subtitle": {
-      "zh": "algebraic construction used in Euclidean geometry（Wikidata Q1196652）",
+      "zh": "反对称积与有向面积、体积的代数（Wikidata Q1196652）",
       "en": "algebraic construction used in Euclidean geometry"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -141,7 +141,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -156,7 +156,7 @@
       "en": "Hessian matrix"
     },
     "subtitle": {
-      "zh": "matrix of second derivatives（Wikidata Q620495）",
+      "zh": "二阶偏导矩阵与极值的正定判据（Wikidata Q620495）",
       "en": "matrix of second derivatives"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -170,7 +170,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -185,7 +185,7 @@
       "en": "Jacobi eigenvalue algorithm"
     },
     "subtitle": {
-      "zh": "iterative method for computing eigenvalues and eigenvectors of a real symmetric matrix（Wikidata Q1677726）",
+      "zh": "以平面旋转迭代对角化对称矩阵（Wikidata Q1677726）",
       "en": "iterative method for computing eigenvalues and eigenvectors of a real symmetric matrix"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -199,7 +199,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -214,7 +214,7 @@
       "en": "Laplacian matrix"
     },
     "subtitle": {
-      "zh": "matrix representation of a graph（Wikidata Q772067）",
+      "zh": "度矩阵减邻接矩阵与谱聚类（Wikidata Q772067）",
       "en": "matrix representation of a graph"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -228,7 +228,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -243,7 +243,7 @@
       "en": "James Joseph Sylvester"
     },
     "subtitle": {
-      "zh": "英國數學家（1814-1897）（Wikidata Q310781）",
+      "zh": "「matrix」术语与不变量理论（Wikidata Q310781）",
       "en": "English mathematician (1814-1897)"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -257,7 +257,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -272,7 +272,7 @@
       "en": "Arthur Cayley"
     },
     "subtitle": {
-      "zh": "英国数学家（1821—1895）（Wikidata Q159430）",
+      "zh": "《矩阵理论回忆录》与矩阵乘法（Wikidata Q159430）",
       "en": "English mathematician (1821-1895)"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -286,7 +286,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -301,7 +301,7 @@
       "en": "trace"
     },
     "subtitle": {
-      "zh": "sum of the elements of the main diagonal of a square matrix（Wikidata Q321102）",
+      "zh": "对角元之和与相似变换不变量（Wikidata Q321102）",
       "en": "sum of the elements of the main diagonal of a square matrix"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -315,7 +315,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -330,7 +330,7 @@
       "en": "invertible matrix"
     },
     "subtitle": {
-      "zh": "存在逆矩阵的矩阵（Wikidata Q242188）",
+      "zh": "行列式非零与方程组唯一可解（Wikidata Q242188）",
       "en": "square matrix with non-zero determinant"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -344,7 +344,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -359,7 +359,7 @@
       "en": "orthogonal matrix"
     },
     "subtitle": {
-      "zh": "real square matrix whose columns and rows are orthogonal unit vectors（Wikidata Q333871）",
+      "zh": "保持长度与夹角的旋转、反射矩阵（Wikidata Q333871）",
       "en": "real square matrix whose columns and rows are orthogonal unit vectors"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -373,7 +373,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -388,7 +388,7 @@
       "en": "symmetric matrix"
     },
     "subtitle": {
-      "zh": "matrix equal to its transpose（Wikidata Q339011）",
+      "zh": "特征值为实且可正交对角化（Wikidata Q339011）",
       "en": "matrix equal to its transpose"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -402,7 +402,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -417,7 +417,7 @@
       "en": "positive-definite matrix"
     },
     "subtitle": {
-      "zh": "algebra concept（Wikidata Q1052034）",
+      "zh": "二次型恒正与凸性判据（Wikidata Q1052034）",
       "en": "algebra concept"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -431,7 +431,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -446,7 +446,7 @@
       "en": "diagonal matrix"
     },
     "subtitle": {
-      "zh": "一个主对角线之外的元素皆为0的矩阵（Wikidata Q332791）",
+      "zh": "非对角元全为零的矩阵（Wikidata Q332791）",
       "en": "matrix whose only nonzero elements are on its main diagonal"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -460,7 +460,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -475,7 +475,7 @@
       "en": "identity matrix"
     },
     "subtitle": {
-      "zh": "主对角线元素为1，其余元素为0的方阵（Wikidata Q193794）",
+      "zh": "矩阵乘法的单位元 I（Wikidata Q193794）",
       "en": "square matrix with ones on the main diagonal and zeros elsewhere"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -489,7 +489,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -504,7 +504,7 @@
       "en": "triangular matrix"
     },
     "subtitle": {
-      "zh": "special kind of square matrix（Wikidata Q506265）",
+      "zh": "高斯消元产出的上（下）三角形态（Wikidata Q506265）",
       "en": "special kind of square matrix"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -518,7 +518,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -533,7 +533,7 @@
       "en": "quadratic form"
     },
     "subtitle": {
-      "zh": "homogeneous polynomial of degree two in a number of variables（Wikidata Q736753）",
+      "zh": "由对称矩阵定义的二次齐次多项式（Wikidata Q736753）",
       "en": "homogeneous polynomial of degree two in a number of variables"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -547,7 +547,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -562,7 +562,7 @@
       "en": "bilinear form"
     },
     "subtitle": {
-      "zh": "linear functional on tensor product square of a vector space（Wikidata Q837924）",
+      "zh": "对两个变量分别线性的配对函数（Wikidata Q837924）",
       "en": "linear functional on tensor product square of a vector space"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -576,7 +576,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -591,7 +591,7 @@
       "en": "characteristic polynomial"
     },
     "subtitle": {
-      "zh": "根為給定矩陣特徵值的多項式（Wikidata Q849705）",
+      "zh": "det(λI−A) 的根与矩阵的谱（Wikidata Q849705）",
       "en": "polynomial with roots that are the eigenvalues of a given matrix"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -605,7 +605,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -620,7 +620,7 @@
       "en": "Camille Jordan"
     },
     "subtitle": {
-      "zh": "法国数学家（1838—1922）（Wikidata Q310755）",
+      "zh": "若尔当标准形与置换群研究（Wikidata Q310755）",
       "en": "French mathematician (1838-1922)"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -634,7 +634,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -649,7 +649,7 @@
       "en": "basis"
     },
     "subtitle": {
-      "zh": "张成整个向量空间的线性独立向量集（Wikidata Q189569）",
+      "zh": "张成全空间且线性无关的向量组（Wikidata Q189569）",
       "en": "subset of a vector space that allows defining coordinates"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -663,7 +663,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -678,7 +678,7 @@
       "en": "linear independence"
     },
     "subtitle": {
-      "zh": "property of a set of vectors of a vector space（Wikidata Q27670）",
+      "zh": "不存在非平凡零组合的向量组（Wikidata Q27670）",
       "en": "property of a set of vectors of a vector space"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -692,7 +692,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -707,7 +707,7 @@
       "en": "diagonalizable matrix"
     },
     "subtitle": {
-      "zh": "matrix similar to a diagonal matrix（Wikidata Q1767080）",
+      "zh": "存在特征向量基的矩阵（Wikidata Q1767080）",
       "en": "matrix similar to a diagonal matrix"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -721,7 +721,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -736,7 +736,7 @@
       "en": "minimal polynomial"
     },
     "subtitle": {
-      "zh": "minimal polynomial of a matrix（Wikidata Q1163608）",
+      "zh": "使 p(A)=0 的最低次首一多项式（Wikidata Q1163608）",
       "en": "minimal polynomial of a matrix"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -750,7 +750,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -765,7 +765,7 @@
       "en": "Lie group"
     },
     "subtitle": {
-      "zh": "由挪威数学家M.S.李创立的一类群，为具群结构的光滑流形（Wikidata Q622679）",
+      "zh": "兼具群结构与光滑流形结构的对象（Wikidata Q622679）",
       "en": "group that is also a smooth manifold with group operations that are smooth"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -779,7 +779,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -794,7 +794,7 @@
       "en": "Ferdinand Georg Frobenius"
     },
     "subtitle": {
-      "zh": "German mathematician (1849–1917)（Wikidata Q57228）",
+      "zh": "矩阵相似分类与有限群表示论（Wikidata Q57228）",
       "en": "German mathematician (1849–1917)"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -808,7 +808,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -823,7 +823,7 @@
       "en": "adjacency matrix"
     },
     "subtitle": {
-      "zh": "square matrix used to represent a graph or network（Wikidata Q727035）",
+      "zh": "记录顶点连边关系的方阵（Wikidata Q727035）",
       "en": "square matrix used to represent a graph or network"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -837,7 +837,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -852,7 +852,7 @@
       "en": "Gramian matrix"
     },
     "subtitle": {
-      "zh": "matrix of inner products of a set of vectors（Wikidata Q1409400）",
+      "zh": "向量两两内积构成的半正定矩阵（Wikidata Q1409400）",
       "en": "matrix of inner products of a set of vectors"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -866,7 +866,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -881,7 +881,7 @@
       "en": "Leopold Kronecker"
     },
     "subtitle": {
-      "zh": "德國數學家（1823—1891）（Wikidata Q76410）",
+      "zh": "克罗内克积与克罗内克 δ 记号（Wikidata Q76410）",
       "en": "German mathematician who worked on number theory and algebra (1823–1891)"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -895,7 +895,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -910,7 +910,7 @@
       "en": "Toeplitz matrix"
     },
     "subtitle": {
-      "zh": "structured matrix with equal values along diagonals（Wikidata Q849428）",
+      "zh": "各条对角线元素相同的矩阵（Wikidata Q849428）",
       "en": "structured matrix with equal values along diagonals"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -924,7 +924,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -939,7 +939,7 @@
       "en": "circulant matrix"
     },
     "subtitle": {
-      "zh": "matrix in which each row is rotated one position to the right from the previous row（Wikidata Q245457）",
+      "zh": "行循环右移且可被 DFT 对角化（Wikidata Q245457）",
       "en": "matrix in which each row is rotated one position to the right from the previous row"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -953,7 +953,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -968,7 +968,7 @@
       "en": "dimension"
     },
     "subtitle": {
-      "zh": "指定數學空間中任何點所需的最小獨立坐標數（Wikidata Q4440864）",
+      "zh": "空间中独立方向的最大数目（Wikidata Q4440864）",
       "en": "maximum number of independent directions within a mathematical space"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -982,7 +982,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -997,7 +997,7 @@
       "en": "linear map"
     },
     "subtitle": {
-      "zh": "保留加法和標量乘法運算的映射（Wikidata Q207643）",
+      "zh": "保持加法与数乘的映射及其矩阵（Wikidata Q207643）",
       "en": "mapping that preserves the operations of addition and scalar multiplication"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1011,7 +1011,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -1026,7 +1026,7 @@
       "en": "kernel"
     },
     "subtitle": {
-      "zh": "inverse image of zero under a linear map（Wikidata Q2914509）",
+      "zh": "线性映射中被映为零的向量集合（Wikidata Q2914509）",
       "en": "inverse image of zero under a linear map"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1040,7 +1040,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -1055,7 +1055,7 @@
       "en": "rank–nullity theorem"
     },
     "subtitle": {
-      "zh": "theorem（Wikidata Q303402）",
+      "zh": "定义域维数 = 核维数 + 像维数（Wikidata Q303402）",
       "en": "theorem"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1069,7 +1069,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -1084,7 +1084,7 @@
       "en": "Lie algebra"
     },
     "subtitle": {
-      "zh": "一个代数结构（Wikidata Q664495）",
+      "zh": "带雅可比恒等式的反对称括号空间（Wikidata Q664495）",
       "en": "vector space with an alternating binary operation satisfying the Jacobi identity."
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1098,7 +1098,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -1113,7 +1113,7 @@
       "en": "group representation"
     },
     "subtitle": {
-      "zh": "group homomorphism into the general linear group over a vector space（Wikidata Q1055807）",
+      "zh": "把群元素映为可逆矩阵的同态（Wikidata Q1055807）",
       "en": "group homomorphism into the general linear group over a vector space"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1127,7 +1127,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -1142,7 +1142,7 @@
       "en": "differential form"
     },
     "subtitle": {
-      "zh": "totally antisymmetric tensor field; section of exterior powers of the cotangent bundle（Wikidata Q1047080）",
+      "zh": "流形上的反对称张量场与外微分（Wikidata Q1047080）",
       "en": "totally antisymmetric tensor field; section of exterior powers of the cotangent bundle"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1156,7 +1156,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -1171,7 +1171,7 @@
       "en": "unitary matrix"
     },
     "subtitle": {
-      "zh": "complex square matrix whose inverse equals its conjugate transpose（Wikidata Q727103）",
+      "zh": "保持内积与概率守恒的复方阵（Wikidata Q727103）",
       "en": "complex square matrix whose inverse equals its conjugate transpose"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1185,7 +1185,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -1200,7 +1200,7 @@
       "en": "Hodge star operator"
     },
     "subtitle": {
-      "zh": "linear map from p-forms on an n-dimensional manifold to (n−p)-forms（Wikidata Q1622692）",
+      "zh": "把 k 形式映为 n−k 形式的对偶（Wikidata Q1622692）",
       "en": "linear map from p-forms on an n-dimensional manifold to (n−p)-forms"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1214,7 +1214,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -1229,7 +1229,7 @@
       "en": "matrix norm"
     },
     "subtitle": {
-      "zh": "norm on a vector space of matrices（Wikidata Q939253）",
+      "zh": "度量矩阵大小与误差放大倍数（Wikidata Q939253）",
       "en": "norm on a vector space of matrices"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1243,7 +1243,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -1258,7 +1258,7 @@
       "en": "stochastic matrix"
     },
     "subtitle": {
-      "zh": "matrix used to describe the transitions of a Markov chain（Wikidata Q176583）",
+      "zh": "行和为 1 的马尔可夫转移矩阵（Wikidata Q176583）",
       "en": "matrix used to describe the transitions of a Markov chain"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1272,7 +1272,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -1287,7 +1287,7 @@
       "en": "Cholesky decomposition"
     },
     "subtitle": {
-      "zh": "matrix decomposition（Wikidata Q515375）",
+      "zh": "正定矩阵的三角因子分解（Wikidata Q515375）",
       "en": "matrix decomposition"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1301,7 +1301,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -1316,7 +1316,7 @@
       "en": "condition number"
     },
     "subtitle": {
-      "zh": "function K of the input x of a well-posed problem which describes how much its variation influences the variation of the output g(x)（Wikidata Q1147936）",
+      "zh": "解对扰动的敏感度与数值稳定性（Wikidata Q1147936）",
       "en": "function K of the input x of a well-posed problem which describes how much its variation influences the variation of the output g(x)"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1330,7 +1330,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -1345,7 +1345,7 @@
       "en": "random matrix"
     },
     "subtitle": {
-      "zh": "matrix-valued random variable（Wikidata Q176604）",
+      "zh": "元素随机抽取的矩阵与半圆律（Wikidata Q176604）",
       "en": "matrix-valued random variable"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1359,7 +1359,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -1374,7 +1374,7 @@
       "en": "sparse matrix"
     },
     "subtitle": {
-      "zh": "matrix in which most of the elements are zero（Wikidata Q1050404）",
+      "zh": "非零元极少、依赖压缩存储的矩阵（Wikidata Q1050404）",
       "en": "matrix in which most of the elements are zero"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1388,7 +1388,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -1403,7 +1403,7 @@
       "en": "spectral graph theory"
     },
     "subtitle": {
-      "zh": "數學分支，研究圖的性質如何反映在相關矩陣的譜上（Wikidata Q3180727）",
+      "zh": "用矩阵特征值研究图的结构（Wikidata Q3180727）",
       "en": "the study of the properties of a graph in relationship to matrices associated with the graph"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1417,7 +1417,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -1432,7 +1432,7 @@
       "en": "Householder transformation"
     },
     "subtitle": {
-      "zh": "linear transformation that describes a reflection about a plane or hyperplane containing the origin（Wikidata Q304490）",
+      "zh": "一次反射完成整列消零（Wikidata Q304490）",
       "en": "linear transformation that describes a reflection about a plane or hyperplane containing the origin"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1446,7 +1446,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -1461,7 +1461,7 @@
       "en": "Givens rotation"
     },
     "subtitle": {
-      "zh": "rotation in the plane spanned by two coordinates axes（Wikidata Q1367799）",
+      "zh": "坐标平面内的二维消零旋转（Wikidata Q1367799）",
       "en": "rotation in the plane spanned by two coordinates axes"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1475,7 +1475,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   },
   {
@@ -1490,7 +1490,7 @@
       "en": "Johnson–Lindenstrauss lemma"
     },
     "subtitle": {
-      "zh": "Mathematical result（Wikidata Q6268577）",
+      "zh": "高维点集近似保距地嵌入低维（Wikidata Q6268577）",
       "en": "Mathematical result"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1504,7 +1504,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "线性代数"
+      "向量与线性代数"
     ]
   }
 ]

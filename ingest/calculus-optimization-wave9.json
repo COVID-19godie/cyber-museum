@@ -11,7 +11,7 @@
       "en": "expectation"
     },
     "subtitle": {
-      "zh": "概率论与数理统计的概念，描述一个随机事件中随机变量的平均值（Wikidata Q200125）",
+      "zh": "帕斯卡与费马的分赌注定价（Wikidata Q200125）",
       "en": "long-run average value of a random variable"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -25,7 +25,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -40,7 +40,7 @@
       "en": "derivative"
     },
     "subtitle": {
-      "zh": "函数的瞬间变化率（Wikidata Q29175）",
+      "zh": "增量之比的极限与切线斜率（Wikidata Q29175）",
       "en": "instantaneous rate of change (mathematics)"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -54,7 +54,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -69,7 +69,7 @@
       "en": "Fundamental theorem of calculus"
     },
     "subtitle": {
-      "zh": "定理（Wikidata Q1217677）",
+      "zh": "微分与积分互为逆运算（Wikidata Q1217677）",
       "en": "calculus theorem describing the duality of differentiation and integration"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -83,7 +83,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -98,7 +98,7 @@
       "en": "chain rule"
     },
     "subtitle": {
-      "zh": "method of differentiating composed functions（Wikidata Q207455）",
+      "zh": "复合函数求导与反向传播原型（Wikidata Q207455）",
       "en": "method of differentiating composed functions"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -112,7 +112,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -127,7 +127,7 @@
       "en": "L'Hôpital's rule"
     },
     "subtitle": {
-      "zh": "使用衍生工具幫助評估涉及不確定形式的限制的法則（Wikidata Q190557）",
+      "zh": "用导数之比处理未定式（Wikidata Q190557）",
       "en": "rule that uses derivatives to help evaluate limits involving indeterminate forms"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -141,7 +141,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -156,7 +156,7 @@
       "en": "Taylor's theorem"
     },
     "subtitle": {
-      "zh": "approximation of a function by a truncated power series（Wikidata Q1137206）",
+      "zh": "多项式逼近与余项误差界（Wikidata Q1137206）",
       "en": "approximation of a function by a truncated power series"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -170,7 +170,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -185,7 +185,7 @@
       "en": "Gamma function"
     },
     "subtitle": {
-      "zh": "即Gamma函數，為一數學函數（Wikidata Q190573）",
+      "zh": "阶乘在复数域上的推广（Wikidata Q190573）",
       "en": "extension of the factorial function, with its argument shifted down by 1, to real and complex numbers"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -199,7 +199,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -214,7 +214,7 @@
       "en": "Stirling's approximation"
     },
     "subtitle": {
-      "zh": "数学公式（Wikidata Q470877）",
+      "zh": "n! 的 √(2πn)(n/e)ⁿ 近似（Wikidata Q470877）",
       "en": "approximation for factorials"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -228,7 +228,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -243,7 +243,7 @@
       "en": "generating function"
     },
     "subtitle": {
-      "zh": "形式冪級數，其系數隱含某數列的資訊（Wikidata Q860609）",
+      "zh": "用幂级数系数编码数列（Wikidata Q860609）",
       "en": "formal power series with coefficients that encode information about a sequence"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -257,7 +257,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -272,7 +272,7 @@
       "en": "convolution"
     },
     "subtitle": {
-      "zh": "binary mathematical operation on functions, defined as the integral of the product of two functions after one is reflected about the y-axis and shifted, evaluated for all values of shift, producing the convolution function（Wikidata Q210857）",
+      "zh": "翻转平移后的乘积积分（Wikidata Q210857）",
       "en": "binary mathematical operation on functions, defined as the integral of the product of two functions after one is reflected about the y-axis and shifted, evaluated for all values of shift, producing the convolution function"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -286,7 +286,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -301,7 +301,7 @@
       "en": "conditional probability"
     },
     "subtitle": {
-      "zh": "機率論名詞（Wikidata Q327069）",
+      "zh": "贝叶斯定理与后验更新（Wikidata Q327069）",
       "en": "measure of likelihood of an event when another event is known to have occurred"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -315,7 +315,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -330,7 +330,7 @@
       "en": "Beta function"
     },
     "subtitle": {
-      "zh": "mathematical function（Wikidata Q468881）",
+      "zh": "与 Γ 函数相连的积分定义（Wikidata Q468881）",
       "en": "mathematical function"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -344,7 +344,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -359,7 +359,7 @@
       "en": "Legendre polynomial"
     },
     "subtitle": {
-      "zh": "勒讓德微分方程的解（Wikidata Q215405）",
+      "zh": "球坐标势问题的正交多项式（Wikidata Q215405）",
       "en": "solutions to Legendre's differential equation"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -373,7 +373,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -388,7 +388,7 @@
       "en": "Bolzano–Weierstrass theorem"
     },
     "subtitle": {
-      "zh": "theorem about convergence in a finite-dimensional Euclidean space（Wikidata Q468391）",
+      "zh": "有界数列必有收敛子列（Wikidata Q468391）",
       "en": "theorem about convergence in a finite-dimensional Euclidean space"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -402,7 +402,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -417,7 +417,7 @@
       "en": "Cauchy sequence"
     },
     "subtitle": {
-      "zh": "数学概念（Wikidata Q217847）",
+      "zh": "不依赖极限值的收敛判据（Wikidata Q217847）",
       "en": "sequence whose elements become arbitrarily close to each other"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -431,7 +431,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -446,7 +446,7 @@
       "en": "limit of a function"
     },
     "subtitle": {
-      "zh": "微积分的基本概念之一（Wikidata Q33540）",
+      "zh": "ε-δ 语言下的严格极限（Wikidata Q33540）",
       "en": "point to which functions converge in analysis"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -460,7 +460,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -475,7 +475,7 @@
       "en": "continuous function"
     },
     "subtitle": {
-      "zh": "具有連續性的函數（Wikidata Q170058）",
+      "zh": "极限等于函数值的映射（Wikidata Q170058）",
       "en": "function such that the preimage of an open set is open"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -489,7 +489,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -504,7 +504,7 @@
       "en": "Mean value theorem"
     },
     "subtitle": {
-      "zh": "数学定理（Wikidata Q189136）",
+      "zh": "瞬时变化率等于平均变化率（Wikidata Q189136）",
       "en": "on the existence of a tangent to an arc parallel to the line through its endpoints"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -518,7 +518,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -533,7 +533,7 @@
       "en": "Bessel function"
     },
     "subtitle": {
-      "zh": "families of solutions to related differential equations（Wikidata Q219637）",
+      "zh": "柱坐标下的径向振动解（Wikidata Q219637）",
       "en": "families of solutions to related differential equations"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -547,7 +547,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -562,7 +562,7 @@
       "en": "Green's function"
     },
     "subtitle": {
-      "zh": "Green's functions（Wikidata Q378435）",
+      "zh": "线性算子的脉冲响应（Wikidata Q378435）",
       "en": "Green's functions"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -576,7 +576,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -591,7 +591,7 @@
       "en": "Sturm–Liouville theory"
     },
     "subtitle": {
-      "zh": "theory of 2nd‐order linear ODEs that are eigenvalue equations of the operator 𝑤(𝑥)⁻¹((d∕d𝑥)𝑝(𝑥)d∕d𝑥+𝑞(𝑥))（Wikidata Q1154082）",
+      "zh": "二阶自伴本征值问题（Wikidata Q1154082）",
       "en": "theory of 2nd‐order linear ODEs that are eigenvalue equations of the operator 𝑤(𝑥)⁻¹((d∕d𝑥)𝑝(𝑥)d∕d𝑥+𝑞(𝑥))"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -605,7 +605,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -620,7 +620,7 @@
       "en": "uniform convergence"
     },
     "subtitle": {
-      "zh": "函数列在所有点以“相同速度”收敛的收敛方式（Wikidata Q1411887）",
+      "zh": "保持连续、可积与可微的收敛（Wikidata Q1411887）",
       "en": "mode of convergence of a function sequence"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -634,7 +634,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -649,7 +649,7 @@
       "en": "orthogonal polynomials"
     },
     "subtitle": {
-      "zh": "set of polynomials where any two are orthogonal to each other（Wikidata Q619458）",
+      "zh": "三项递推与数值积分节点（Wikidata Q619458）",
       "en": "set of polynomials where any two are orthogonal to each other"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -663,7 +663,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -678,7 +678,7 @@
       "en": "Fisher information"
     },
     "subtitle": {
-      "zh": "衡量觀測所得之隨機變數X所攜帶關於未知母數θ的訊息量（Wikidata Q1420659）",
+      "zh": "估计方差下界与统计流形度量（Wikidata Q1420659）",
       "en": "way of measuring the amount of information that an observable random variable carries about an unknown parameter of a distribution that models it"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -692,7 +692,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -707,7 +707,7 @@
       "en": "random variable"
     },
     "subtitle": {
-      "zh": "統計學名詞（Wikidata Q176623）",
+      "zh": "柯尔莫哥洛夫的测度论定义（Wikidata Q176623）",
       "en": "variable representing a random phenomenon"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -721,7 +721,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -736,7 +736,7 @@
       "en": "trust region"
     },
     "subtitle": {
-      "zh": "term used in mathematical optimization（Wikidata Q1535924）",
+      "zh": "限定步长的二次模型优化（Wikidata Q1535924）",
       "en": "term used in mathematical optimization"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -750,7 +750,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -765,7 +765,7 @@
       "en": "Z-transform"
     },
     "subtitle": {
-      "zh": "Mathematical transform which converts signals from the time domain to the frequency domain（Wikidata Q135810）",
+      "zh": "离散序列的幂级数与差分方程（Wikidata Q135810）",
       "en": "Mathematical transform which converts signals from the time domain to the frequency domain"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -779,7 +779,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -794,7 +794,7 @@
       "en": "duality"
     },
     "subtitle": {
-      "zh": "对偶问题（Wikidata Q2275559）",
+      "zh": "把原问题转为下界最大化（Wikidata Q2275559）",
       "en": "term in mathematical optimization theory"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -808,7 +808,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -823,7 +823,7 @@
       "en": "information entropy"
     },
     "subtitle": {
-      "zh": "信息论中的熵（Wikidata Q204570）",
+      "zh": "−Σp log p 与信源编码下界（Wikidata Q204570）",
       "en": "expected value of the amount of information delivered by a message"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -837,7 +837,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -852,7 +852,7 @@
       "en": "optimal control"
     },
     "subtitle": {
-      "zh": "mathematical optimization method for deriving control policies（Wikidata Q1971426）",
+      "zh": "在状态方程约束下最小化代价（Wikidata Q1971426）",
       "en": "mathematical optimization method for deriving control policies"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -866,7 +866,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -881,7 +881,7 @@
       "en": "line search"
     },
     "subtitle": {
-      "zh": "optimization algorithm（Wikidata Q3278015）",
+      "zh": "Armijo / Wolfe 条件下的步长选择（Wikidata Q3278015）",
       "en": "optimization algorithm"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -895,7 +895,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -910,7 +910,7 @@
       "en": "importance sampling"
     },
     "subtitle": {
-      "zh": "distribution estimation technique（Wikidata Q1539564）",
+      "zh": "按权重修正期望的采样法（Wikidata Q1539564）",
       "en": "distribution estimation technique"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -924,7 +924,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -939,7 +939,7 @@
       "en": "Kullback–Leibler divergence"
     },
     "subtitle": {
-      "zh": "measurement of how one probability distribution is different from a second, reference probability distribution（Wikidata Q255166）",
+      "zh": "相对熵与变分推断的目标函数（Wikidata Q255166）",
       "en": "measurement of how one probability distribution is different from a second, reference probability distribution"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -953,7 +953,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -968,7 +968,7 @@
       "en": "Pontryagin's maximum principle"
     },
     "subtitle": {
-      "zh": "principle in optimal control theory for best way to change state in a dynamical system（Wikidata Q3491629）",
+      "zh": "哈密顿量与协态方程（Wikidata Q3491629）",
       "en": "principle in optimal control theory for best way to change state in a dynamical system"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -982,7 +982,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -997,7 +997,7 @@
       "en": "linear-quadratic regulator"
     },
     "subtitle": {
-      "zh": "linear optimal control technique（Wikidata Q2520550）",
+      "zh": "黎卡提方程与最优反馈增益（Wikidata Q2520550）",
       "en": "linear optimal control technique"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1011,7 +1011,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -1026,7 +1026,7 @@
       "en": "subgradient method"
     },
     "subtitle": {
-      "zh": "concept in convex optimization mathematics（Wikidata Q7631150）",
+      "zh": "不可微凸函数的递减步长迭代（Wikidata Q7631150）",
       "en": "concept in convex optimization mathematics"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1040,7 +1040,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -1055,7 +1055,7 @@
       "en": "information geometry"
     },
     "subtitle": {
-      "zh": "field that applies the techniques of differential geometry to study probability theory and statistics（Wikidata Q3798604）",
+      "zh": "以费雪信息为度量的统计流形（Wikidata Q3798604）",
       "en": "field that applies the techniques of differential geometry to study probability theory and statistics"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1069,7 +1069,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -1084,7 +1084,7 @@
       "en": "coordinate descent"
     },
     "subtitle": {
-      "zh": "mathematical agorithm（Wikidata Q5168004）",
+      "zh": "逐坐标最小化的稀疏优化（Wikidata Q5168004）",
       "en": "mathematical agorithm"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1098,7 +1098,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -1113,7 +1113,7 @@
       "en": "Brent's method"
     },
     "subtitle": {
-      "zh": "root-finding algorithm（Wikidata Q905988）",
+      "zh": "二分、割线与逆二次插值的混合求根（Wikidata Q905988）",
       "en": "root-finding algorithm"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1127,7 +1127,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -1142,7 +1142,7 @@
       "en": "alternating direction method of multipliers"
     },
     "subtitle": {
-      "zh": "Wikidata 权威词条 Q46625476 · 微积分、概率与最优化",
+      "zh": "增广拉格朗日与变量分裂（Wikidata Q46625476）",
       "en": "alternating direction method of multipliers"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1156,7 +1156,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -1171,7 +1171,7 @@
       "en": "proximal gradient method"
     },
     "subtitle": {
-      "zh": "Form of projection（Wikidata Q17086765）",
+      "zh": "梯度步加近端映射的非光滑优化（Wikidata Q17086765）",
       "en": "Form of projection"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1185,7 +1185,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -1200,7 +1200,7 @@
       "en": "Limited-memory BFGS"
     },
     "subtitle": {
-      "zh": "optimization algorithm（Wikidata Q6549489）",
+      "zh": "低内存拟牛顿与曲率对（Wikidata Q6549489）",
       "en": "optimization algorithm"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1214,7 +1214,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -1229,7 +1229,7 @@
       "en": "Gibbs sampling"
     },
     "subtitle": {
-      "zh": "算法（Wikidata Q1191905）",
+      "zh": "逐坐标条件分布抽样（Wikidata Q1191905）",
       "en": "algorithm"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1243,7 +1243,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -1258,7 +1258,7 @@
       "en": "Hamiltonian Monte Carlo"
     },
     "subtitle": {
-      "zh": "numerical integration method（Wikidata Q1639846）",
+      "zh": "借梯度与动力学提议样本（Wikidata Q1639846）",
       "en": "numerical integration method"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1272,7 +1272,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -1287,7 +1287,7 @@
       "en": "variational Bayesian methods"
     },
     "subtitle": {
-      "zh": "mathematical methods used in Bayesian inference and machine learning（Wikidata Q7915794）",
+      "zh": "最大化 ELBO 的后验逼近（Wikidata Q7915794）",
       "en": "mathematical methods used in Bayesian inference and machine learning"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1301,7 +1301,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -1316,7 +1316,7 @@
       "en": "natural gradient"
     },
     "subtitle": {
-      "zh": "Wikidata 权威词条 Q51676168 · 微积分、概率与最优化",
+      "zh": "费雪度量下的最速下降（Wikidata Q51676168）",
       "en": "natural gradient"
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1330,7 +1330,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   },
   {
@@ -1345,7 +1345,7 @@
       "en": "AdaGrad"
     },
     "subtitle": {
-      "zh": "family of sub-gradient algorithms for stochastic optimization.（Wikidata Q140621489）",
+      "zh": "梯度平方和归一化的自适应步长（Wikidata Q140621489）",
       "en": "family of sub-gradient algorithms for stochastic optimization."
     },
     "institutionName": "Wikidata / Wikimedia Commons",
@@ -1359,7 +1359,7 @@
     "tags": [
       "Wikidata",
       "Mathematics",
-      "微积分与优化"
+      "微积分、概率与最优化"
     ]
   }
 ]

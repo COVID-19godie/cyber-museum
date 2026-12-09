@@ -3,9 +3,9 @@
   "branch": "algorithms",
   "tagLabel": "Mathematics",
   "zoneTags": {
-    "math-foundations-coordinates": "数学基石",
-    "vectors-linear-algebra": "线性代数",
-    "calculus-optimization": "微积分与优化"
+    "math-foundations-coordinates": "古典数学与坐标系",
+    "vectors-linear-algebra": "向量与线性代数",
+    "calculus-optimization": "微积分、概率与最优化"
   },
   "note": "数学三展区 wave9 补库：以人物、算书、记号与概念四类补齐 wave8 未覆盖的坐标几何、线性代数与优化脉络；年份与中文展签人工标定，QID 由 seed-wave.mjs 按英文标签强制校验（≥0.9），错配只进复核清单不落库。",
   "items": [
