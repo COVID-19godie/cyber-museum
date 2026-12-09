@@ -12,7 +12,7 @@
   },
   "coverImage": "https://images-assets.nasa.gov/image/as11-37-5445/as11-37-5445~medium.jpg",
   "leadCurator": "COVID-19godie",
-  "estimatedMinutes": 7,
+  "estimatedMinutes": 10,
   "chapters": [
     {
       "era": "1903 – 1957 · 冲破大气层",
@@ -66,6 +66,22 @@
         "jwst-webb"
       ],
       "highlightId": "jwst-webb"
+    },
+    {
+      "era": "2024 – 2026 · 「筷子」捕箭与实时系外行星星图",
+      "headline": {
+        "zh": "重型火箭发射台凌空复用，5,700+ 系外世界触手可及",
+        "en": "Tower-Caught Heavy Boosters & 5,700+ Confirmed Exoplanets Explorable Live"
+      },
+      "narrative": {
+        "zh": "2024 年星舰超重型助推器首次实现发射塔机械臂空中捕获，开启重型运载全复用时代；同时你可以通过右侧内嵌的 NASA Eyes 3D 实时星图，亲自飞往数千颗已发现的系外行星。",
+        "en": "In 2024 Starship Super Heavy booster achieved mid-air tower capture, while NASA Eyes lets you explore over 5,700 confirmed exoplanets live in 3D WebGL."
+      },
+      "exhibitIds": [
+        "starship-heavy-reusable-2024",
+        "nasa-eyes-exoplanets-2024"
+      ],
+      "highlightId": "nasa-eyes-exoplanets-2024"
     }
   ]
 }

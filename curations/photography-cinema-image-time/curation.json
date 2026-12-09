@@ -12,7 +12,7 @@
   },
   "coverImage": "https://coimages.sciencemuseumgroup.org.uk/167/79/large_1937_343_1.jpg",
   "leadCurator": "COVID-19godie",
-  "estimatedMinutes": 9,
+  "estimatedMinutes": 12,
   "chapters": [
     {
       "era": "1835 – 1841 · 记忆光的第一层涂层",
@@ -78,6 +78,22 @@
         "technicolor-three-strip-camera-1932"
       ],
       "highlightId": "technicolor-three-strip-camera-1932"
+    },
+    {
+      "era": "1969 – 2026 · CCD 数字矩阵、计算摄影与生成式影像",
+      "headline": {
+        "zh": "从银盐底片到硅片光子计数，再到神经网络合成光与时间",
+        "en": "From Silver Halide Film to CCD Sensors, Computational Optics & Diffusion Video"
+      },
+      "narrative": {
+        "zh": "1969 年 CCD 让光子直接变成数字电荷矩阵；半个世纪后，手机多帧计算摄影重塑了每一次快门，而 2024–2026 年的扩散模型甚至无需镜头即可直接生成连续运动影像。",
+        "en": "The 1969 CCD turned photons into digital matrices; today computational photography fuses multi-frame optics while diffusion models synthesize coherent video directly in latent space."
+      },
+      "exhibitIds": [
+        "ccd-digital-sensor-1969",
+        "computational-photography-ai-2024"
+      ],
+      "highlightId": "computational-photography-ai-2024"
     }
   ]
 }

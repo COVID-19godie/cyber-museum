@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "ligo-gravitational-wave-2015",
+  "branch": "instruments",
+  "zone": "electromagnetism-nuclear",
+  "provenanceType": "authoritative",
+  "year": 2015,
+  "yearLabel": "2015",
+  "title": {
+    "zh": "LIGO 激光干涉引力波天文台（GW150914）",
+    "en": "LIGO Laser Interferometer Gravitational-Wave Observatory"
+  },
+  "subtitle": {
+    "zh": "4 公里激光臂长测量质子直径万分之一的时空涟漪",
+    "en": "4 km Laser Interferometers Detecting Spacetime Ripples Smaller Than 1/10,000th a Proton"
+  },
+  "institution": {
+    "name": "LIGO Scientific Collaboration (Caltech / MIT)",
+    "accessionNumber": "LIGO-GW150914",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://www.ligo.caltech.edu/page/what-is-ligo",
+    "image": null
+  },
+  "specs": [
+    {
+      "label": "测量精度",
+      "value": "应变灵敏度 10⁻²¹（小于 10⁻¹⁸ 米位移）"
+    },
+    {
+      "label": "科学突破",
+      "value": "首次直接探测双黑洞并合引力波，开启多信使天文学"
+    }
+  ],
+  "summary": {
+    "zh": "2015 年 9 月 14 日 LIGO 捕获 13 亿光年外双黑洞并合发出的引力波，这是人类首次不依赖电磁波，而是直接「听见」时空本身的震动。",
+    "en": "On September 14, 2015, LIGO's 4 km laser interferometers detected ripples in spacetime from two colliding black holes, opening gravitational-wave astronomy."
+  },
+  "tags": [
+    "Gravitational Waves",
+    "LIGO",
+    "Physics"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

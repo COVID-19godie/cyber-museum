@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "ai-materials-gnome-2023",
+  "branch": "instruments",
+  "zone": "chemistry-spectroscopy",
+  "provenanceType": "authoritative",
+  "year": 2024,
+  "yearLabel": "2024",
+  "title": {
+    "zh": "AI 材料发现与自动化化学合成实验室",
+    "en": "AI Materials Discovery & Autonomous Chemistry Labs"
+  },
+  "subtitle": {
+    "zh": "图神经网络预测数百万种稳定晶体，机器人接管高通量配比实验",
+    "en": "Graph Neural Networks & Robotic Labs Discovering Millions of Stable Crystals"
+  },
+  "institution": {
+    "name": "Google DeepMind / Berkeley Lab A-Lab",
+    "accessionNumber": "GNOME-ALAB-2024",
+    "country": "USA / UK"
+  },
+  "license": "CC BY 4.0",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://deepmind.google/discover/blog/millions-of-new-materials-discovered-with-deep-learning/",
+    "image": null
+  },
+  "specs": [
+    {
+      "label": "预测规模",
+      "value": "GNoME 图网络发现 220 万种新晶体结构（含 38 万稳定态）"
+    },
+    {
+      "label": "实验闭环",
+      "value": "A-Lab 自动化机器人每日完成数十种无机材料自主合成"
+    }
+  ],
+  "summary": {
+    "zh": "继摩尔、pH 与 VSEPR 四把化学尺之后，深度学习图网络与自主合成机器人把化学探索从「逐瓶滴定」推进到「百万级晶体空间计算筛选」。",
+    "en": "Building on classical chemical scales, graph neural networks like GNoME and robotic synthesis labs such as A-Lab automate the discovery and validation of new inorganic crystals."
+  },
+  "tags": [
+    "Chemistry",
+    "Materials",
+    "AI4Science"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

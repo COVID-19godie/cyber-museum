@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "blackbody-spectrum-jwst",
+  "branch": "instruments",
+  "zone": "optics-astronomy",
+  "provenanceType": "authoritative",
+  "year": 2022,
+  "yearLabel": "2022",
+  "title": {
+    "zh": "黑体辐射与红外宇宙光谱实验室（PhET × JWST）",
+    "en": "Blackbody Spectrum & Infrared Cosmology Lab"
+  },
+  "subtitle": {
+    "zh": "理解为何韦伯望远镜必须用黄金蜂巢镜观察宇宙红移后的红外光谱",
+    "en": "Interactive Blackbody Curves Explaining JWST's Infrared Universe"
+  },
+  "institution": {
+    "name": "PhET Interactive Simulations / CU Boulder",
+    "accessionNumber": "PHET-BLACKBODY-2022",
+    "country": "USA"
+  },
+  "license": "CC BY 4.0",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://phet.colorado.edu/en/simulations/blackbody-spectrum",
+    "image": null,
+    "embedUrl": "https://phet.colorado.edu/sims/html/blackbody-spectrum/latest/blackbody-spectrum_zh_CN.html"
+  },
+  "specs": [
+    {
+      "label": "物理规律",
+      "value": "普朗克黑体辐射定律与维恩位移定律"
+    },
+    {
+      "label": "互动体验",
+      "value": "拖动温度滑块对比地球、太阳与早期红移星系的光谱峰值"
+    }
+  ],
+  "summary": {
+    "zh": "从 1668 年牛顿反射镜到 2022 年韦伯传回首批深空红外光谱，黑体辐射曲线解释了为什么宇宙最早的星光在膨胀红移后只能被低温红外望远镜看见。",
+    "en": "Connecting Newton's optics to JWST's 2022 infrared spectra, this interactive PhET lab lets you shift blackbody temperatures across visible and infrared wavelengths."
+  },
+  "tags": [
+    "Optics",
+    "Infrared",
+    "Blackbody",
+    "Interactive"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

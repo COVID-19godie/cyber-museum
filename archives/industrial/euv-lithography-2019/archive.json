@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "euv-lithography-2019",
+  "branch": "industrial",
+  "zone": "materials-metallurgy",
+  "provenanceType": "authoritative",
+  "year": 2019,
+  "yearLabel": "2019",
+  "title": {
+    "zh": "极紫外（EUV）光刻机：13.5 纳米激光雕刻",
+    "en": "Extreme Ultraviolet (EUV) Lithography System"
+  },
+  "subtitle": {
+    "zh": "每秒 5 万次激光轰击锡滴产生极紫外光，将数百亿晶体管印上硅片",
+    "en": "50 kHz Laser-Produced Tin Plasma Printing Billions of Transistors at 13.5 nm"
+  },
+  "institution": {
+    "name": "ASML / Zeiss",
+    "accessionNumber": "ASML-NXE-2019",
+    "country": "Netherlands / Germany"
+  },
+  "license": "Public Archive",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://www.asml.com/en/technology/lithography-principles/euv-lithography",
+    "image": null
+  },
+  "specs": [
+    {
+      "label": "工作波长",
+      "value": "13.5 nm 极紫外光（高真空 + 蔡司多层布拉格反射镜）"
+    },
+    {
+      "label": "机械精度",
+      "value": "继蒸汽机与印刷机之后，现代算力时代的终极精密母机"
+    }
+  ],
+  "summary": {
+    "zh": "从 1450 年古腾堡金属活字印刷知识，到 2019 年 EUV 光刻机以 13.5 纳米极紫外光在硅片上印刷数百亿个晶体管，人类「复制与精密制造」的尺度跨越了七个数量级。",
+    "en": "From Gutenberg's movable metal type in 1450 to ASML's 13.5 nm EUV lithography in 2019, humanity's precision printing scaled down seven orders of magnitude to etch AI-era silicon."
+  },
+  "tags": [
+    "Semiconductor",
+    "EUV",
+    "Precision Engineering"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

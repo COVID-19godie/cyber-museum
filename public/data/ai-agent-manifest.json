@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-08T13:33:34.148Z",
+  "generatedAt": "2026-12-09T13:10:08.374Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
-  "totalIndexedExhibits": 22589,
+  "totalIndexedExhibits": 22608,
   "totalZones": 37,
   "openClaims": [],
   "topNeededZones": [
@@ -14,9 +14,9 @@
         "zh": "个人微机与图形界面黎明",
         "en": "Personal Computing & GUI"
       },
-      "currentCount": 655,
+      "currentCount": 657,
       "targetCount": 3000,
-      "gap": 2345,
+      "gap": 2343,
       "recommendedSources": [
         "CHM",
         "Living Computers",
@@ -31,9 +31,9 @@
         "zh": "行星际与深空探测器",
         "en": "Deep-Space Probes"
       },
-      "currentCount": 363,
+      "currentCount": 364,
       "targetCount": 2500,
-      "gap": 2137,
+      "gap": 2136,
       "recommendedSources": [
         "NASA 3D",
         "NASA Images API",
@@ -47,9 +47,9 @@
         "zh": "本草图谱、植物标本与博物学",
         "en": "Botany & Natural History"
       },
-      "currentCount": 1946,
+      "currentCount": 1948,
       "targetCount": 4000,
-      "gap": 2054,
+      "gap": 2052,
       "recommendedSources": [
         "Smithsonian NMNH",
         "Kew Gardens",
@@ -80,9 +80,9 @@
         "zh": "微生物学、医学影像与基因",
         "en": "Medicine & Genetics"
       },
-      "currentCount": 1143,
+      "currentCount": 1145,
       "targetCount": 3000,
-      "gap": 1857,
+      "gap": 1855,
       "recommendedSources": [
         "Science Museum Group UK",
         "Wellcome Collection",
@@ -96,9 +96,9 @@
         "zh": "电磁学、核物理与高能粒子",
         "en": "Electromagnetism & Particle Physics"
       },
-      "currentCount": 662,
+      "currentCount": 663,
       "targetCount": 2500,
-      "gap": 1838,
+      "gap": 1837,
       "recommendedSources": [
         "Science Museum Group UK",
         "CERN Open Data",

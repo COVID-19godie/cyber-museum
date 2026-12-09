@@ -12,7 +12,7 @@
   },
   "coverImage": "https://upload.wikimedia.org/wikipedia/commons/6/66/NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg",
   "leadCurator": "COVID-19godie",
-  "estimatedMinutes": 8,
+  "estimatedMinutes": 14,
   "chapters": [
     {
       "era": "公元前 200 年 – 17 世纪 · 位置制算具与机械进位",
@@ -83,6 +83,42 @@
         "cray-1-supercomputer"
       ],
       "highlightId": "apollo-guidance-computer"
+    },
+    {
+      "era": "1981 – 2007 · 个人桌面、万维网与移动触控",
+      "headline": {
+        "zh": "从桌面个人电脑到人手一台的联网触控终端",
+        "en": "From Desktop PCs and the World Wide Web to Pocket Touch Computing"
+      },
+      "narrative": {
+        "zh": "IBM PC 与 Macintosh 确立了个人电脑与图形界面标准；1990 年万维网把孤立的计算机连成全球超文本网络；2006–2007 年 CUDA 与初代 iPhone 分别点燃通用 GPU 算力与移动计算浪潮。",
+        "en": "IBM PC and Macintosh standardized personal desktops; the World Wide Web connected them in 1990; and CUDA plus the 2007 iPhone ignited parallel GPU compute and mobile touch computing."
+      },
+      "exhibitIds": [
+        "ibm-pc-5150-1981",
+        "cern-www-1990",
+        "nvidia-cuda-2006",
+        "iphone-2007"
+      ],
+      "highlightId": "iphone-2007"
+    },
+    {
+      "era": "2012 – 2026 · 深度学习、万卡集群与开源推理",
+      "headline": {
+        "zh": "算力从「精确执行指令」转向「训练神经网络与推理」",
+        "en": "Computing Shifts from Deterministic Instructions to Neural Training & Reasoning"
+      },
+      "narrative": {
+        "zh": "2012 年 AlexNet 引爆 GPU 深度学习革命；2016 年 TensorFlow Playground 让每个人都能在浏览器里拆解神经网络；到 2022–2026 年，H100 万卡集群、ChatGPT 与 DeepSeek R1 把计算推向通用推理时代。",
+        "en": "AlexNet (2012) sparked GPU deep learning, TensorFlow Playground (2016) made neural nets interactive in the browser, and H100 clusters, ChatGPT, and DeepSeek R1 ushered in general reasoning."
+      },
+      "exhibitIds": [
+        "alexnet-imagenet-2012",
+        "tensorflow-neural-playground",
+        "nvidia-h100-cluster-2022",
+        "deepseek-r1-system-2025"
+      ],
+      "highlightId": "tensorflow-neural-playground"
     }
   ]
 }

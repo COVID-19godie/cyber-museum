@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "computational-photography-ai-2024",
+  "branch": "industrial",
+  "zone": "photography-cinema",
+  "provenanceType": "authoritative",
+  "year": 2025,
+  "yearLabel": "2024–2025",
+  "title": {
+    "zh": "计算摄影与扩散模型生成式影像（2024–2025）",
+    "en": "Computational Photography & Diffusion Video Generation"
+  },
+  "subtitle": {
+    "zh": "从多帧合成 HDR 到文本驱动的高帧率物理世界视频生成",
+    "en": "From Multi-Frame Computational HDR to Text-Driven Generative Video"
+  },
+  "institution": {
+    "name": "Open Source Diffusion & Mobile Imaging",
+    "accessionNumber": "GEN-VIDEO-2025",
+    "country": "Global"
+  },
+  "license": "CC BY 4.0",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://arxiv.org/abs/2006.11239",
+    "image": null
+  },
+  "specs": [
+    {
+      "label": "技术跃迁",
+      "value": "光学镜头 + CMOS 传感器 → 神经网络潜空间重建光影"
+    },
+    {
+      "label": "影像闭环",
+      "value": "1835 纸负片 → 1895 电影机 → 2025 扩散模型生成运动影像"
+    }
+  ],
+  "summary": {
+    "zh": "两百年前人类用沥青与银盐把光「留」在铜板上；今天智能手机通过多帧计算摄影重塑暗光成像，而扩散模型甚至无需实体摄影机即可在潜空间里直接「合成光与时间」。",
+    "en": "Two centuries after silver-salt plates first fixed light, smartphones fuse multi-frame computational optics while diffusion models synthesize coherent light, motion, and time in latent space."
+  },
+  "tags": [
+    "Computational Photography",
+    "Diffusion",
+    "Cinema"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "ccd-digital-sensor-1969",
+  "branch": "industrial",
+  "zone": "photography-cinema",
+  "provenanceType": "authoritative",
+  "year": 1969,
+  "yearLabel": "1969",
+  "title": {
+    "zh": "CCD 电荷耦合器件：光第一次变成数字矩阵",
+    "en": "Charge-Coupled Device (CCD) Digital Image Sensor"
+  },
+  "subtitle": {
+    "zh": "告别卤化银化学显影，用硅片光电势阱直接捕获光子计数",
+    "en": "Replacing Silver Halide Film with Silicon Photon-Counting Wells"
+  },
+  "institution": {
+    "name": "Bell Laboratories (Boyle & Smith)",
+    "accessionNumber": "BELL-CCD-1969",
+    "country": "USA"
+  },
+  "license": "Public Archive",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://www.nobelprize.org/prizes/physics/2009/summary/",
+    "image": null
+  },
+  "specs": [
+    {
+      "label": "发明人",
+      "value": "Willard Boyle & George Smith（2009 诺贝尔物理学奖）"
+    },
+    {
+      "label": "历史地位",
+      "value": "开启数码相机、哈勃望远镜成像与现代 CMOS 传感器时代"
+    }
+  ],
+  "summary": {
+    "zh": "1969 年贝尔实验室发明 CCD，让光子撞击硅晶片后直接转化为离散电荷数据包，彻底终结了「必须靠化学暗房洗出底片」的百余年影像史。",
+    "en": "Invented at Bell Labs in 1969, the CCD converted photons directly into digital charge packets, launching digital photography and space telescope imaging."
+  },
+  "tags": [
+    "Photography",
+    "CCD",
+    "Digital Imaging"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

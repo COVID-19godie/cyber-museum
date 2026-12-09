@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "starlink-leo-constellation-2024",
+  "branch": "industrial",
+  "zone": "telegraph-wireless",
+  "provenanceType": "authoritative",
+  "year": 2024,
+  "yearLabel": "2024",
+  "title": {
+    "zh": "低轨卫星激光互联星座（LEO Mesh & 5G/6G）",
+    "en": "Low-Earth-Orbit Satellite Laser Mesh & 5G/6G"
+  },
+  "subtitle": {
+    "zh": "数千颗近地轨道卫星通过星间激光链路编织无死角全球信号网",
+    "en": "Thousands of LEO Satellites Linked by Space Lasers for Global Connectivity"
+  },
+  "institution": {
+    "name": "SpaceX Starlink / ITU 5G-6G",
+    "accessionNumber": "LEO-MESH-2024",
+    "country": "USA / Global"
+  },
+  "license": "Public Archive",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://www.starlink.com/technology",
+    "image": null
+  },
+  "specs": [
+    {
+      "label": "轨道高度",
+      "value": "约 550 km 近地轨道，星间光学激光链路"
+    },
+    {
+      "label": "信号演进",
+      "value": "莫尔斯电报 → 跨洋电缆 → 马可尼无线电 → 太空激光互联网"
+    }
+  ],
+  "summary": {
+    "zh": "继 1844 年莫尔斯电报线与 1894 年马可尼无线电之后，2024 年的低轨星座通过相控阵天线与真空星间激光链路，把全球电信网络直接铺设到近地轨道。",
+    "en": "Extending the arc from Morse's telegraph and Marconi's spark-gap radio, modern LEO constellations weave phased-array beams and inter-satellite laser links across the globe."
+  },
+  "tags": [
+    "Telecom",
+    "Satellite",
+    "5G",
+    "6G"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

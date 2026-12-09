@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "edna-plant-genomics-2024",
+  "branch": "bioscience",
+  "zone": "botany-natural-history",
+  "provenanceType": "authoritative",
+  "year": 2024,
+  "yearLabel": "2024",
+  "title": {
+    "zh": "植物环境 DNA（eDNA）与 AI 植物表型识别",
+    "en": "Plant eDNA Sequencing & AI Botanical Identification"
+  },
+  "subtitle": {
+    "zh": "从一掬土壤的宏基因组测序与手机视觉模型秒级识别物种",
+    "en": "Identifying Flora via Soil eDNA Metagenomics & Computer Vision"
+  },
+  "institution": {
+    "name": "Pl@ntNet / Tree of Life Genomics",
+    "accessionNumber": "EDNA-PLANTNET-2024",
+    "country": "France / UK"
+  },
+  "license": "CC BY 4.0",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://plantnet.org/en/",
+    "image": null
+  },
+  "specs": [
+    {
+      "label": "新证据层",
+      "value": "DNA 条形码测序 + 千万级公民科学图像视觉分类"
+    },
+    {
+      "label": "时间跨度",
+      "value": "与 1603 年《本草纲目》木刻图谱形成 420 年跨度对照"
+    }
+  ],
+  "summary": {
+    "zh": "当代植物学不再仅靠解剖花朵与纸质标本：环境 DNA 测序可从土壤和水体直接读出物种清单，而 Pl@ntNet 等视觉 AI 让全球公民即时参与植物分布记录。",
+    "en": "Modern botany adds molecular and algorithmic evidence: soil eDNA metabarcoding and Pl@ntNet vision models identify thousands of plant species in seconds."
+  },
+  "tags": [
+    "Botany",
+    "eDNA",
+    "Computer Vision"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

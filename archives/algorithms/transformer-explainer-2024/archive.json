@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "transformer-explainer-2024",
+  "branch": "algorithms",
+  "zone": "transformer-reasoning-llms",
+  "provenanceType": "authoritative",
+  "year": 2024,
+  "yearLabel": "2024",
+  "title": {
+    "zh": "Transformer Explainer 交互式自注意力实验室",
+    "en": "Transformer Explainer Interactive Attention Lab"
+  },
+  "subtitle": {
+    "zh": "在浏览器中实时拆解 GPT-2 的 Q/K/V 矩阵与多头注意力热力图",
+    "en": "Interactive Browser Visualization of Q/K/V Matrices & Multi-Head Self-Attention"
+  },
+  "institution": {
+    "name": "Georgia Tech Polo Club of Data Science",
+    "accessionNumber": "OSS-TRANSFORMER-EXP-2024",
+    "country": "USA"
+  },
+  "license": "MIT",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://github.com/poloclub/transformer-explainer",
+    "image": null,
+    "embedUrl": "https://poloclub.github.io/transformer-explainer/"
+  },
+  "specs": [
+    {
+      "label": "模型内核",
+      "value": "ONNX Runtime Web 驱动的真实 GPT-2 推理"
+    },
+    {
+      "label": "可视化维度",
+      "value": "Token Embedding、Q/K/V 投影、Softmax 注意力权重与温度采样"
+    }
+  ],
+  "summary": {
+    "zh": "由佐治亚理工学院 Polo Club 开源的交互式大语言模型原理实验室，直接在浏览器内运行真实 GPT-2 推理，让观众亲手调节温度参数并追踪每个词元在自注意力层中的信息流动。",
+    "en": "An open-source interactive LLM explainer by Georgia Tech Polo Club running live GPT-2 inference in the browser, letting visitors inspect Q/K/V projections, attention heads, and sampling temperature."
+  },
+  "tags": [
+    "Transformer",
+    "LLM",
+    "Attention",
+    "Interactive"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

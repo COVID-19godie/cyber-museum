@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "macos-web-2024",
+  "branch": "computing",
+  "zone": "personal-computing-retro",
+  "provenanceType": "replica",
+  "year": 2024,
+  "yearLabel": "2024",
+  "title": {
+    "zh": "macOS Apple Silicon 桌面（Web 开源模拟）",
+    "en": "macOS Apple Silicon Web Desktop"
+  },
+  "subtitle": {
+    "zh": "从 NeXTSTEP 到统一内存架构的现代 Unix 桌面演进",
+    "en": "Modern Unix Desktop Evolved from NeXTSTEP to Apple Silicon"
+  },
+  "institution": {
+    "name": "PuruVJ / macos-web Open Source",
+    "accessionNumber": "OSS-MACOS-WEB-2024",
+    "country": "Open Source"
+  },
+  "license": "MIT",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://github.com/PuruVJ/macos-web",
+    "image": null,
+    "embedUrl": "https://macos-web.app/"
+  },
+  "specs": [
+    {
+      "label": "血统溯源",
+      "value": "1988 NeXTSTEP → Mac OS X → Apple Silicon macOS"
+    },
+    {
+      "label": "交互特性",
+      "value": "Dock 弹性放大、菜单栏、Finder 与终端实时体验"
+    }
+  ],
+  "summary": {
+    "zh": "开源网页版 macOS 桌面模拟，延续了 1984 Macintosh 与 1988 NeXT Cube 的桌面隐喻与 Dock 血统，展现统一内存时代个人计算界面的极简演进。",
+    "en": "An open-source web simulation of modern macOS, carrying forward the 1984 Macintosh desktop metaphor and 1988 NeXTSTEP Dock lineage into the Apple Silicon era."
+  },
+  "tags": [
+    "macOS",
+    "Desktop",
+    "Apple Silicon",
+    "Interactive"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

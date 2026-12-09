@@ -12,7 +12,7 @@
   },
   "coverImage": "https://coimages.sciencemuseumgroup.org.uk/486/909/large_l2015_3480__0002_.jpg",
   "leadCurator": "COVID-19godie",
-  "estimatedMinutes": 9,
+  "estimatedMinutes": 10,
   "chapters": [
     {
       "era": "1724 – 1770 · 第一步：把摆从船上拿掉",
@@ -61,6 +61,22 @@
         "marine-chronometer-earnshaw-1800"
       ],
       "highlightId": "marine-chronometer-earnshaw-1800"
+    },
+    {
+      "era": "1967 – 2026 · 铯原子钟、卫星导航与锶光晶格钟",
+      "headline": {
+        "zh": "从摆轮航海钟到「300 亿年不差 1 秒」的相对论时空标尺",
+        "en": "From Marine Chronometers to GNSS & Strontium Optical Lattice Clocks"
+      },
+      "narrative": {
+        "zh": "1967 年铯-133 原子钟以量子跃迁取代地球自转定义「秒」；今天的卫星导航网靠星载原子钟与相对论修正给出厘米级经度；而 2024 年锶光晶格钟已能感知 1 毫米高度差的时间膨胀。",
+        "en": "Cesium-133 redefined the second in 1967, orbital atomic clocks power instant global GNSS longitude, and 2024 optical lattice clocks detect millimeter-scale gravitational redshift."
+      },
+      "exhibitIds": [
+        "cesium-atomic-clock-1967",
+        "gps-optical-lattice-clock-2024"
+      ],
+      "highlightId": "gps-optical-lattice-clock-2024"
     }
   ]
 }

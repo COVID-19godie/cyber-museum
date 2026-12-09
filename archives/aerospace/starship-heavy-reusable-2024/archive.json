@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "starship-heavy-reusable-2024",
+  "branch": "aerospace",
+  "zone": "supersonic-reusable",
+  "provenanceType": "authoritative",
+  "year": 2024,
+  "yearLabel": "2024–2025",
+  "title": {
+    "zh": "星舰超重型助推器「筷子」塔架空中捕获",
+    "en": "Starship Super Heavy Booster Tower Catch"
+  },
+  "subtitle": {
+    "zh": "全流量分级燃烧甲烷火箭实现发射台机械臂凌空回收",
+    "en": "Full-Flow Staged-Combustion Methalox Booster Caught Mid-Air by Launch Tower"
+  },
+  "institution": {
+    "name": "SpaceX Starbase",
+    "accessionNumber": "SPACEX-IFT5-2024",
+    "country": "USA"
+  },
+  "license": "Public Archive",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://www.spacex.com/vehicles/starship/",
+    "image": null
+  },
+  "specs": [
+    {
+      "label": "推进系统",
+      "value": "33 台猛禽（Raptor）液氧甲烷发动机，总推力约 7,500 吨"
+    },
+    {
+      "label": "里程碑",
+      "value": "2024 年 10 月 IFT-5 首次实现 71 米高助推器凌空精准夹持回收"
+    }
+  ],
+  "summary": {
+    "zh": "继 2015 年猎鹰九号海上驳船着陆之后，2024 年星舰超重型助推器取消着陆腿，直接由发射塔机械臂在半空中精准捕获，将重型运载火箭推向快速完全复用时代。",
+    "en": "Following Falcon 9 booster landings in 2015, SpaceX Super Heavy returned directly to the launch tower arms in October 2024, advancing rapid full reusability."
+  },
+  "tags": [
+    "Starship",
+    "Reusable Rocket",
+    "Aerospace"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

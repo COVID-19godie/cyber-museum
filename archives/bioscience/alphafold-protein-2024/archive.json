@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "alphafold-protein-2024",
+  "branch": "bioscience",
+  "zone": "medical-genetics",
+  "provenanceType": "authoritative",
+  "year": 2024,
+  "yearLabel": "2024",
+  "title": {
+    "zh": "AlphaFold 蛋白质与全生物分子结构预测",
+    "en": "AlphaFold Protein & Biomolecular Structure Prediction"
+  },
+  "subtitle": {
+    "zh": "AI 破解困扰生物学半世纪的蛋白质折叠与生命分子相互作用问题",
+    "en": "AI Solving the 50-Year Protein Folding & Biomolecular Interaction Challenge"
+  },
+  "institution": {
+    "name": "Google DeepMind / EMBL-EBI",
+    "accessionNumber": "ALPHAFOLD-DB-2024",
+    "country": "UK"
+  },
+  "license": "CC BY 4.0",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://alphafold.ebi.ac.uk/",
+    "image": null
+  },
+  "specs": [
+    {
+      "label": "预测规模",
+      "value": "覆盖 2 亿+ 已知蛋白质三维结构并向全球开源"
+    },
+    {
+      "label": "科学荣誉",
+      "value": "2024 年诺贝尔化学奖（AlphaFold2 / AlphaFold3）"
+    }
+  ],
+  "summary": {
+    "zh": "从 1952 年 DNA 51 号照片手工解析分子几何，到 2024 年 AlphaFold 3 基于扩散与注意力架构直接从序列预测蛋白质、DNA 与小分子复合物三维结构，生命科学正式迈入数字孪生时代。",
+    "en": "From Photo 51 in 1952 to AlphaFold 3 in 2024, deep learning now predicts 3D structures of proteins, nucleic acids, and ligands from sequence alone, earning the 2024 Nobel Prize in Chemistry."
+  },
+  "tags": [
+    "AlphaFold",
+    "AI4Science",
+    "Proteins"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

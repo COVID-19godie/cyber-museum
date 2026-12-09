@@ -12,7 +12,7 @@
   },
   "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Views_of_the_LHC_tunnel_sector_3-4%2C_tirage_2.jpg/1280px-Views_of_the_LHC_tunnel_sector_3-4%2C_tirage_2.jpg",
   "leadCurator": "COVID-19godie",
-  "estimatedMinutes": 6,
+  "estimatedMinutes": 8,
   "chapters": [
     {
       "era": "1050 – 1665 · 几何天球与光学革命",
@@ -50,6 +50,23 @@
         "cern-lhc"
       ],
       "highlightId": "cern-lhc"
+    },
+    {
+      "era": "2015 – 2026 · 引力波涟漪、黑洞阴影与红外深空",
+      "headline": {
+        "zh": "人类第一次「听见」时空震动，并「看见」黑洞边界",
+        "en": "Hearing Spacetime Ripples & Imaging a Black Hole Shadow"
+      },
+      "narrative": {
+        "zh": "2015 年 LIGO 激光干涉仪探测到双黑洞并合引力波；2019 年事件视界望远镜用全球射电阵列拍下 M87* 黑洞阴影；2021 年韦伯望远镜则在日地 L2 点捕捉宇宙诞生后最初几亿年的红外微光。",
+        "en": "LIGO heard gravitational waves in 2015, EHT imaged M87 shadow in 2019, and JWST opened the infrared dawn of the universe from L2."
+      },
+      "exhibitIds": [
+        "ligo-gravitational-wave-2015",
+        "eht-black-hole-2019",
+        "jwst-webb"
+      ],
+      "highlightId": "eht-black-hole-2019"
     }
   ]
 }

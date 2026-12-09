@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "nasa-eyes-exoplanets-2024",
+  "branch": "aerospace",
+  "zone": "deep-space-probes",
+  "provenanceType": "authoritative",
+  "year": 2024,
+  "yearLabel": "2024",
+  "title": {
+    "zh": "NASA Eyes 系外行星与深空实时星图（WebGL 3D）",
+    "en": "NASA Eyes on Exoplanets 3D Live Explorer"
+  },
+  "subtitle": {
+    "zh": "基于开普勒、TESS 与韦伯最新观测数据的实时三维系外行星漫游",
+    "en": "Live 3D WebGL Explorer of Confirmed Exoplanets from Kepler, TESS & JWST"
+  },
+  "institution": {
+    "name": "NASA Jet Propulsion Laboratory (JPL)",
+    "accessionNumber": "NASA-JPL-EYES-EXO",
+    "country": "USA"
+  },
+  "license": "NASA Open Data",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://eyes.nasa.gov/apps/exo/index.html",
+    "image": null,
+    "embedUrl": "https://eyes.nasa.gov/apps/exo/"
+  },
+  "specs": [
+    {
+      "label": "数据来源",
+      "value": "NASA Exoplanet Archive 实时同步（5,700+ 颗已确认系外行星）"
+    },
+    {
+      "label": "交互方式",
+      "value": "直接拖拽缩放银河系尺度，飞往任意系外恒星系统"
+    }
+  ],
+  "summary": {
+    "zh": "由 NASA JPL 维护的实时 3D WebGL 星图，汇总开普勒、TESS 与韦伯太空望远镜截至当下的全部系外行星发现，让你在浏览器里直接飞出太阳系。",
+    "en": "Built by NASA JPL, this live 3D WebGL observatory maps thousands of confirmed exoplanets discovered by Kepler, TESS, and JWST."
+  },
+  "tags": [
+    "NASA",
+    "Exoplanets",
+    "WebGL",
+    "Interactive"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

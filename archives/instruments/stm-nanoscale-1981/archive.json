@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "stm-nanoscale-1981",
+  "branch": "instruments",
+  "zone": "quantum-metrology",
+  "provenanceType": "authoritative",
+  "year": 1981,
+  "yearLabel": "1981",
+  "title": {
+    "zh": "扫描隧道显微镜（STM）与单原子操纵",
+    "en": "Scanning Tunneling Microscope (STM)"
+  },
+  "subtitle": {
+    "zh": "利用量子隧穿电流首次「看见」并逐个移动单个原子",
+    "en": "Imaging and Manipulating Individual Atoms via Quantum Tunneling"
+  },
+  "institution": {
+    "name": "IBM Zurich Research Laboratory",
+    "accessionNumber": "IBM-STM-1981",
+    "country": "Switzerland"
+  },
+  "license": "Public Archive",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://www.nobelprize.org/prizes/physics/1986/press-release/",
+    "image": null
+  },
+  "specs": [
+    {
+      "label": "空间分辨率",
+      "value": "横向 0.1 nm、纵向 0.01 nm（亚原子级）"
+    },
+    {
+      "label": "物理原理",
+      "value": "针尖与样品间的量子力学电子隧穿效应"
+    }
+  ],
+  "summary": {
+    "zh": "1981 年宾尼格与罗勒尔在 IBM 苏黎世实验室发明扫描隧道显微镜，首次让化学家不再仅靠间接标度推断分子，而是直接「摸到」单个原子的电子云轮廓。",
+    "en": "Invented in 1981 at IBM Zurich by Binnig and Rohrer, the STM used quantum tunneling current to image surfaces at atomic resolution, turning atoms from inferred units into directly observable objects."
+  },
+  "tags": [
+    "Quantum",
+    "Nanotechnology",
+    "Microscopy"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

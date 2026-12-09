@@ -12,7 +12,7 @@
   },
   "coverImage": "https://coimages.sciencemuseumgroup.org.uk/52/105/large_e2013_512_1__0001_.jpg",
   "leadCurator": "COVID-19godie",
-  "estimatedMinutes": 9,
+  "estimatedMinutes": 16,
   "chapters": [
     {
       "era": "1975 – 1977 · 一排开关",
@@ -90,6 +90,39 @@
         "next-cube-1988"
       ],
       "highlightId": "next-cube-1988"
+    },
+    {
+      "era": "2007 – 2021 · 口袋终端与现代多任务桌面",
+      "headline": {
+        "zh": "手势取代鼠标，云端同步重塑桌面操作系统",
+        "en": "Multi-Touch Gestures & Cloud-Connected Modern Desktops"
+      },
+      "narrative": {
+        "zh": "2007 年初代 iPhone 把完整操作系统塞进口袋；而桌面端并没有消失，而是演进为云母玻璃材质、多工作区与随时联网的现代个人工作台（可直接在右侧交互体验 Windows 11 网页复刻）。",
+        "en": "The 2007 iPhone brought full computing to the pocket, while desktop OSes evolved into translucent, cloud-connected workspaces you can explore live in the embedded Windows 11 web replica."
+      },
+      "exhibitIds": [
+        "iphone-2007",
+        "win11-web-2021"
+      ],
+      "highlightId": "win11-web-2021"
+    },
+    {
+      "era": "2022 – 2026 · 空间计算与 AI 原生个人机器",
+      "headline": {
+        "zh": "从 NeXTSTEP 血统到统一内存与对话式算力伙伴",
+        "en": "From NeXTSTEP Lineage to Unified Memory, Spatial OS & AI Companions"
+      },
+      "narrative": {
+        "zh": "当年卖不动的 NeXT Cube 最终演变为今天 Apple Silicon 上的 macOS（可交互体验）；2024 年 Vision Pro 把桌面扩展到三维空间，而 ChatGPT 等 AI 界面让自然语言成为新的命令行。",
+        "en": "NeXT lineage powers modern macOS on Apple Silicon (try the interactive web simulation), Vision Pro expands desktops into 3D space, and conversational AI turns natural language into the new shell."
+      },
+      "exhibitIds": [
+        "macos-web-2024",
+        "apple-vision-pro-2024",
+        "chatgpt-gpt-2022"
+      ],
+      "highlightId": "macos-web-2024"
     }
   ]
 }

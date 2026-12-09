@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "crispr-cas9-2012",
+  "branch": "bioscience",
+  "zone": "medical-genetics",
+  "provenanceType": "authoritative",
+  "year": 2012,
+  "yearLabel": "2012",
+  "title": {
+    "zh": "CRISPR-Cas9 基因编辑分子复合物（PDB 4OO8）",
+    "en": "CRISPR-Cas9 Gene Editing Complex (PDB 4OO8)"
+  },
+  "subtitle": {
+    "zh": "可编程向导 RNA 精准定位并剪切双链 DNA 的生命「分子剪刀」",
+    "en": "Programmable Guide-RNA Molecular Scissors Targeting Double-Stranded DNA"
+  },
+  "institution": {
+    "name": "RCSB Protein Data Bank / Doudna & Charpentier Lab",
+    "accessionNumber": "PDB-4OO8-2012",
+    "country": "USA / France"
+  },
+  "license": "CC0-1.0",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://www.rcsb.org/structure/4OO8",
+    "image": null,
+    "embedUrl": "https://molstar.org/viewer/?pdb=4OO8"
+  },
+  "specs": [
+    {
+      "label": "结构解析",
+      "value": "2.5 Å X 射线晶体衍射（Cas9 + sgRNA + 靶标 DNA）"
+    },
+    {
+      "label": "里程碑意义",
+      "value": "2020 年诺贝尔化学奖：把基因写入变成可编程操作"
+    }
+  ],
+  "summary": {
+    "zh": "2012 年杜德纳与夏庞蒂埃团队揭示 CRISPR-Cas9 可通过人工设计向导 RNA 精准编辑任意 DNA 序列。展台内嵌 Mol* 三维分子浏览器，可实时旋转观察 Cas9 蛋白与双螺旋 DNA 的结合构象。",
+    "en": "Demonstrated in 2012 by Doudna and Charpentier, CRISPR-Cas9 turns bacterial immunity into programmable genome editing. Inspect the 3D crystal structure of Cas9 bound to guide RNA and target DNA."
+  },
+  "tags": [
+    "CRISPR",
+    "Genomics",
+    "Structural Biology",
+    "Interactive"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

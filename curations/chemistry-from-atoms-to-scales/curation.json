@@ -12,7 +12,7 @@
   },
   "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Dalton%27s_symbols_of_the_elements._1806_Wellcome_M0004592.jpg/1280px-Dalton%27s_symbols_of_the_elements._1806_Wellcome_M0004592.jpg",
   "leadCurator": "COVID-19godie",
-  "estimatedMinutes": 9,
+  "estimatedMinutes": 12,
   "chapters": [
     {
       "era": "1808 · 先给看不见的东西编号",
@@ -76,6 +76,22 @@
         "vsepr-molecular-geometry"
       ],
       "highlightId": "vsepr-molecular-geometry"
+    },
+    {
+      "era": "1981 – 2026 · 单原子成像与 AI 材料合成",
+      "headline": {
+        "zh": "从四把间接近似标尺，到直接触摸原子与预测百万晶体",
+        "en": "From Indirect Chemical Scales to Touching Atoms & AI Crystal Discovery"
+      },
+      "narrative": {
+        "zh": "1981 年扫描隧道显微镜（STM）用量子隧穿电流首次直接拍出单个原子；2023–2026 年间，GNoME 图神经网络与自动化机器人实验室已能自主预测并合成数百万种全新稳定晶体材料。",
+        "en": "The 1981 STM imaged single atoms via quantum tunneling, and by 2024 AI models like GNoME paired with robotic labs were discovering and synthesizing new crystals at scale."
+      },
+      "exhibitIds": [
+        "stm-nanoscale-1981",
+        "ai-materials-gnome-2023"
+      ],
+      "highlightId": "ai-materials-gnome-2023"
     }
   ]
 }

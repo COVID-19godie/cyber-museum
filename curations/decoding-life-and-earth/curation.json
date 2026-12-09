@@ -12,7 +12,7 @@
   },
   "coverImage": "https://upload.wikimedia.org/wikipedia/commons/1/18/X-ray-diffraction-pattern-and-DNA-molecule.jpg",
   "leadCurator": "COVID-19godie",
-  "estimatedMinutes": 6,
+  "estimatedMinutes": 8,
   "chapters": [
     {
       "era": "132 – 1916 · 倾听地球与追溯演化化石",
@@ -49,6 +49,22 @@
         "mri-scanner-1977"
       ],
       "highlightId": "franklin-dna-photo51"
+    },
+    {
+      "era": "2012 – 2026 · 基因编辑与 AI 破解生命三维结构",
+      "headline": {
+        "zh": "从「看清双螺旋」到「改写基因、预测蛋白质折叠」",
+        "en": "From Seeing the Double Helix to Editing Genomes & Predicting Protein Folds"
+      },
+      "narrative": {
+        "zh": "1952 年人类通过 51 号照片首次看见 DNA 结构；2012 年 CRISPR-Cas9（可交互旋转 3D 复合物）让生命编码变得可精准编辑；2024 年 AlphaFold 3 则用 AI 预测出生命分子的三维相互作用全景。",
+        "en": "Seven decades after Photo 51, CRISPR-Cas9 (inspect its 3D complex live) made DNA programmable, and AlphaFold 3 brought AI-scale structural prediction to all of molecular biology."
+      },
+      "exhibitIds": [
+        "crispr-cas9-2012",
+        "alphafold-protein-2024"
+      ],
+      "highlightId": "crispr-cas9-2012"
     }
   ]
 }

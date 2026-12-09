@@ -62,8 +62,10 @@
       "exhibitIds": [
         "alphago-vs-kejie-2017",
         "vaswani-transformer-2017",
+        "transformer-explainer-2024",
         "deepseek-r1-2025"
-      ]
+      ],
+      "highlightId": "transformer-explainer-2024"
     }
   ]
 }

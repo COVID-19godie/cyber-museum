@@ -12,7 +12,7 @@
   },
   "coverImage": "https://coimages.sciencemuseumgroup.org.uk/29/316/large_1878_0012__0011_.jpg",
   "leadCurator": "COVID-19godie",
-  "estimatedMinutes": 10,
+  "estimatedMinutes": 12,
   "chapters": [
     {
       "era": "1554 – 1603 · 模型：把宇宙缩到可以转动的尺寸",
@@ -76,6 +76,24 @@
         "dividing-engine-ramsden-type-1800"
       ],
       "highlightId": "dividing-engine-ramsden-type-1800"
+    },
+    {
+      "era": "1990 – 2026 · 轨道红外巨眼、黑体光谱与地球口径阵列",
+      "headline": {
+        "zh": "打破大气层与单镜口径限制，把「地球本身」变成一台望远镜",
+        "en": "Breaking Atmospheric Limits & Turning Earth Itself into a Telescope"
+      },
+      "narrative": {
+        "zh": "从哈勃太空望远镜到韦伯 6.5 米镀金红外主镜（可交互调节黑体辐射光谱理解红移原理），再到事件视界望远镜用原子钟同步全球射电盘面，「看的机器」已将口径扩展到整个地球。",
+        "en": "From Hubble to JWST infrared mirror (explore blackbody redshift curves live) and EHT Earth-sized VLBI array, machines of seeing now span the entire planet."
+      },
+      "exhibitIds": [
+        "hubble-telescope",
+        "blackbody-spectrum-jwst",
+        "jwst-webb",
+        "eht-black-hole-2019"
+      ],
+      "highlightId": "blackbody-spectrum-jwst"
     }
   ]
 }

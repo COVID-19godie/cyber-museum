@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "kew-seed-bank-2000",
+  "branch": "bioscience",
+  "zone": "botany-natural-history",
+  "provenanceType": "authoritative",
+  "year": 2000,
+  "yearLabel": "2000",
+  "title": {
+    "zh": "丘园千年种子库（Millennium Seed Bank）",
+    "en": "Kew Millennium Seed Bank"
+  },
+  "subtitle": {
+    "zh": "零下 20°C 地下冷库保存全球数万种野生植物的遗传备份",
+    "en": "Sub-Zero Underground Vault Preserving Global Wild Plant Biodiversity"
+  },
+  "institution": {
+    "name": "Royal Botanic Gardens, Kew",
+    "accessionNumber": "KEW-MSB-2000",
+    "country": "UK"
+  },
+  "license": "Public Archive",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://www.kew.org/wakehurst/whats-at-wakehurst/millennium-seed-bank",
+    "image": null
+  },
+  "specs": [
+    {
+      "label": "保存规模",
+      "value": "已收集全球超过 40,000 种野生植物约 24 亿粒种子"
+    },
+    {
+      "label": "证据形态",
+      "value": "从干燥腊叶标本演进为可复苏的活体基因库"
+    }
+  ],
+  "summary": {
+    "zh": "从 19 世纪压平在纸上的腊叶凭证标本，到 21 世纪零下 20°C 干燥密封的活体种子冷库，植物学证据从「记录存在」走向「保存延续」。",
+    "en": "Evolving beyond pressed 19th-century herbarium sheets, Kew's Millennium Seed Bank cryopreserves viable wild plant genomes as a living insurance policy for Earth's flora."
+  },
+  "tags": [
+    "Botany",
+    "Seed Bank",
+    "Conservation"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

@@ -12,7 +12,7 @@
   },
   "coverImage": "https://coimages.sciencemuseumgroup.org.uk/370/661/large_a642914_0050__0001_.jpg",
   "leadCurator": "COVID-19godie",
-  "estimatedMinutes": 10,
+  "estimatedMinutes": 12,
   "chapters": [
     {
       "era": "1603 – 1650 · 药典：两套知识各自工作",
@@ -76,6 +76,22 @@
         "brendel-birch-model-1890"
       ],
       "highlightId": "darwin-natural-selection-1859"
+    },
+    {
+      "era": "2000 – 2026 · 活体种子库、环境 DNA 与视觉 AI",
+      "headline": {
+        "zh": "第五种证据：从干燥标本纸走向活体基因库与生态分子流",
+        "en": "A Fifth Evidence: Cryopreserved Seed Vaults, Soil eDNA & Vision AI"
+      },
+      "narrative": {
+        "zh": "2000 年丘园千年种子库把数万种野生植物的活体基因封存至零下 20°C；今天，植物学家进一步结合土壤环境 DNA（eDNA）宏基因组测序与 Pl@ntNet 视觉 AI，在野外秒级完成物种编目。",
+        "en": "Kew Millennium Seed Bank preserves viable wild genomes at -20°C, while modern botanists pair soil eDNA sequencing with Pl@ntNet computer vision for instant field identification."
+      },
+      "exhibitIds": [
+        "kew-seed-bank-2000",
+        "edna-plant-genomics-2024"
+      ],
+      "highlightId": "edna-plant-genomics-2024"
     }
   ]
 }

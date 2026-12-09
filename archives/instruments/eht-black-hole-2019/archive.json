@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "eht-black-hole-2019",
+  "branch": "instruments",
+  "zone": "optics-astronomy",
+  "provenanceType": "authoritative",
+  "year": 2019,
+  "yearLabel": "2019",
+  "title": {
+    "zh": "事件视界望远镜（EHT）黑洞阴影成像",
+    "en": "Event Horizon Telescope (EHT) Black Hole Imaging"
+  },
+  "subtitle": {
+    "zh": "全球 8 台射电望远镜组成地球口径虚拟镜面，首次拍下 M87* 黑洞阴影",
+    "en": "Earth-Sized VLBI Array Capturing the First Direct Image of Black Hole M87*"
+  },
+  "institution": {
+    "name": "Event Horizon Telescope Collaboration",
+    "accessionNumber": "EHT-M87-2019",
+    "country": "International"
+  },
+  "license": "CC BY 4.0",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://eventhorizontelescope.org/",
+    "image": null
+  },
+  "specs": [
+    {
+      "label": "等效口径",
+      "value": "甚长基线干涉测量（VLBI）等效地球直径约 12,742 km"
+    },
+    {
+      "label": "角分辨率",
+      "value": "20 微角秒（相当于从地球看清月球上的橘子）"
+    }
+  ],
+  "summary": {
+    "zh": "把分散在全球高海拔的射电望远镜用原子钟精确同步，利用干涉算法合成为一台「地球大小」的望远镜，在 2019 年首次拍下 M87* 超大质量黑洞的发光环与中心阴影。",
+    "en": "Synchronizing radio dishes across the globe with atomic clocks, EHT formed an Earth-sized virtual telescope to image the shadow of supermassive black hole M87* in 2019."
+  },
+  "tags": [
+    "Black Hole",
+    "VLBI",
+    "Astronomy"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

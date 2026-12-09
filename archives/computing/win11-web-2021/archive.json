@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "win11-web-2021",
+  "branch": "computing",
+  "zone": "personal-computing-retro",
+  "provenanceType": "replica",
+  "year": 2021,
+  "yearLabel": "2021",
+  "title": {
+    "zh": "Windows 11 云母桌面环境（Web 开源复刻）",
+    "en": "Windows 11 Web Desktop Environment"
+  },
+  "subtitle": {
+    "zh": "居中任务栏、Mica 亚克力材质与现代个人操作系统交互范式",
+    "en": "Centered Taskbar, Mica Material & Modern Personal OS Desktop"
+  },
+  "institution": {
+    "name": "blueedgetechno / Open Source Community",
+    "accessionNumber": "OSS-WIN11-WEB-2021",
+    "country": "Open Source"
+  },
+  "license": "CC0-1.0",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://github.com/blueedgetechno/win11React",
+    "image": null,
+    "embedUrl": "https://win11.blueedge.me/"
+  },
+  "specs": [
+    {
+      "label": "技术栈",
+      "value": "React + CSS Glassmorphism 完整复刻桌面外壳"
+    },
+    {
+      "label": "交互能力",
+      "value": "开始菜单、文件资源管理器、Edge 与终端窗口多任务"
+    }
+  ],
+  "summary": {
+    "zh": "2021 年发布于 GitHub 的 Windows 11 React 网页复刻项目，在浏览器中重现居中开始菜单、云母半透明视窗与现代多任务桌面交互。",
+    "en": "An open-source React recreation of Windows 11 in the browser, demonstrating centered taskbars, translucent Mica surfaces, and modern desktop multitasking."
+  },
+  "tags": [
+    "OS",
+    "Desktop",
+    "Windows 11",
+    "Interactive"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

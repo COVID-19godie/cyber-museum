@@ -12,7 +12,7 @@
   },
   "coverImage": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Maquina_vapor_Watt_ETSIIM.jpg",
   "leadCurator": "COVID-19godie",
-  "estimatedMinutes": 6,
+  "estimatedMinutes": 8,
   "chapters": [
     {
       "era": "1450 – 1777 · 印刷、齿轮与蒸汽心脏",
@@ -49,6 +49,24 @@
         "marconi-wireless-1894"
       ],
       "highlightId": "morse-telegraph-key"
+    },
+    {
+      "era": "1961 – 2026 · 工业机器人、EUV 光刻与近地卫星激光网",
+      "headline": {
+        "zh": "精密制造缩微至 13.5 纳米，信号网络升空为近地激光星座",
+        "en": "Precision Etching at 13.5 nm & Orbital Laser Communication Meshes"
+      },
+      "narrative": {
+        "zh": "现代工业把机械臂从尤尼梅特推进到波士顿动力动态足式机器人；2019 年 EUV 光刻机以 13.5nm 极紫外光雕刻算力芯片；2024 年低轨星座通过星间激光链路完成全球无死角电信覆盖。",
+        "en": "Industrial robotics evolved from Unimate to dynamic Atlas humanoids; EUV lithography prints 13.5 nm transistors; and 2024 LEO satellite constellations weave space-based laser networks."
+      },
+      "exhibitIds": [
+        "unimate-industrial-robot-1961",
+        "boston-dynamics-kinematics",
+        "euv-lithography-2019",
+        "starlink-leo-constellation-2024"
+      ],
+      "highlightId": "euv-lithography-2019"
     }
   ]
 }

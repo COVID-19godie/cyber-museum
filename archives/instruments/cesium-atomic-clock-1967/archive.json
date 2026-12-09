@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "cesium-atomic-clock-1967",
+  "branch": "instruments",
+  "zone": "horology-navigation",
+  "provenanceType": "authoritative",
+  "year": 1967,
+  "yearLabel": "1967",
+  "title": {
+    "zh": "铯-133 原子钟与国际单位制「秒」重新定义",
+    "en": "Cesium-133 Atomic Clock & SI Second Redefinition"
+  },
+  "subtitle": {
+    "zh": "用铯原子 9,192,631,770 次能级跃迁取代地球自转作为时间基准",
+    "en": "Replacing Earth's Rotation with 9,192,631,770 Cesium Transitions"
+  },
+  "institution": {
+    "name": "NPL / NIST / BIPM",
+    "accessionNumber": "BIPM-CS133-1967",
+    "country": "International"
+  },
+  "license": "Public Archive",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://www.nist.gov/si-redefinition/second-cesium-standard",
+    "image": null
+  },
+  "specs": [
+    {
+      "label": "基准频率",
+      "value": "9,192,631,770 Hz 微波共振"
+    },
+    {
+      "label": "授时精度",
+      "value": "比 18 世纪航海天文钟精准千万倍，奠定卫星导航基石"
+    }
+  ],
+  "summary": {
+    "zh": "18 世纪哈里森用机械摆轮解决海上经度难题；1967 年人类彻底摆脱机械齿轮与天文观测的不均匀性，以铯-133 原子跃迁频率重新定义了「一秒」。",
+    "en": "Two centuries after Harrison's marine chronometers, the 1967 SI definition anchored the second to cesium-133 microwave transitions, enabling modern precision navigation."
+  },
+  "tags": [
+    "Horology",
+    "Atomic Clock",
+    "Metrology"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}

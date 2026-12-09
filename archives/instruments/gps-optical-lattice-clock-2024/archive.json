@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "gps-optical-lattice-clock-2024",
+  "branch": "instruments",
+  "zone": "horology-navigation",
+  "provenanceType": "authoritative",
+  "year": 2024,
+  "yearLabel": "2024",
+  "title": {
+    "zh": "卫星导航授时网与锶光晶格钟（300 亿年误差不超 1 秒）",
+    "en": "GNSS Timing & Strontium Optical Lattice Clock"
+  },
+  "subtitle": {
+    "zh": "从海上六分仪到厘米级全球定位与相对论重力时间测量",
+    "en": "From Marine Sextants to Centimeter-Level GNSS & Relativistic Geodesy"
+  },
+  "institution": {
+    "name": "NIST / JILA / PTB",
+    "accessionNumber": "NIST-SR-OPTICAL-2024",
+    "country": "USA / Germany"
+  },
+  "license": "Public Archive",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://www.nist.gov/news-events/news/2024/07/jila-strontium-atomic-clock-sets-new-records-both-precision-and-accuracy",
+    "image": null
+  },
+  "specs": [
+    {
+      "label": "时间精度",
+      "value": "10⁻¹⁹ 量级（在宇宙年龄内误差不足 1 秒）"
+    },
+    {
+      "label": "经度闭环",
+      "value": "结合爱因斯坦相对论修正，将经度与海拔测量推向毫米级"
+    }
+  ],
+  "summary": {
+    "zh": "今天手机里的北斗/GPS 依靠星载原子钟与相对论修正瞬间解算经纬度；而 2024 年最新锶光晶格钟的精度已高到能直接测出 1 毫米高度差引发的引力时间膨胀。",
+    "en": "Modern GNSS turns orbital atomic clocks into instant global longitude, while 2024 strontium optical lattice clocks are precise enough to sense millimeter-scale gravitational redshift."
+  },
+  "tags": [
+    "Navigation",
+    "Optical Clock",
+    "Relativity"
+  ],
+  "contributors": [
+    "COVID-19godie"
+  ]
+}
