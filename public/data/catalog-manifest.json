@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T11:14:44.914Z",
-  "totalCount": 22749,
+  "generatedAt": "2026-12-09T12:16:41.813Z",
+  "totalCount": 22305,
   "byBranch": {
-    "aerospace": 3018,
-    "computing": 2956,
+    "aerospace": 3019,
+    "computing": 2509,
     "instruments": 3498,
-    "industrial": 5804,
+    "industrial": 5806,
     "bioscience": 6729,
     "algorithms": 744
   },
@@ -63,7 +63,7 @@
     {
       "branch": "aerospace",
       "zone": "early-aviation",
-      "count": 539,
+      "count": 540,
       "chunks": [
         "./data/shards/aerospace/early-aviation/chunk-000.json",
         "./data/shards/aerospace/early-aviation/chunk-001.json",
@@ -176,7 +176,7 @@
     {
       "branch": "bioscience",
       "zone": "botany-natural-history",
-      "count": 1946,
+      "count": 1940,
       "chunks": [
         "./data/shards/bioscience/botany-natural-history/chunk-000.json",
         "./data/shards/bioscience/botany-natural-history/chunk-001.json",
@@ -216,7 +216,7 @@
     {
       "branch": "computing",
       "zone": "internet-protocols-ai",
-      "count": 373,
+      "count": 366,
       "chunks": [
         "./data/shards/computing/internet-protocols-ai/chunk-000.json",
         "./data/shards/computing/internet-protocols-ai/chunk-001.json"
@@ -225,7 +225,7 @@
     {
       "branch": "computing",
       "zone": "silicon-supercomputing",
-      "count": 573,
+      "count": 501,
       "chunks": [
         "./data/shards/computing/silicon-supercomputing/chunk-000.json",
         "./data/shards/computing/silicon-supercomputing/chunk-001.json",
@@ -235,18 +235,17 @@
     {
       "branch": "computing",
       "zone": "personal-computing-retro",
-      "count": 704,
+      "count": 436,
       "chunks": [
         "./data/shards/computing/personal-computing-retro/chunk-000.json",
         "./data/shards/computing/personal-computing-retro/chunk-001.json",
-        "./data/shards/computing/personal-computing-retro/chunk-002.json",
-        "./data/shards/computing/personal-computing-retro/chunk-003.json"
+        "./data/shards/computing/personal-computing-retro/chunk-002.json"
       ]
     },
     {
       "branch": "computing",
       "zone": "ancient-mechanical-calc",
-      "count": 642,
+      "count": 625,
       "chunks": [
         "./data/shards/computing/ancient-mechanical-calc/chunk-000.json",
         "./data/shards/computing/ancient-mechanical-calc/chunk-001.json",
@@ -257,7 +256,7 @@
     {
       "branch": "computing",
       "zone": "ciphers-turing",
-      "count": 325,
+      "count": 255,
       "chunks": [
         "./data/shards/computing/ciphers-turing/chunk-000.json",
         "./data/shards/computing/ciphers-turing/chunk-001.json"
@@ -266,7 +265,7 @@
     {
       "branch": "computing",
       "zone": "synthesizers-digital-media",
-      "count": 339,
+      "count": 326,
       "chunks": [
         "./data/shards/computing/synthesizers-digital-media/chunk-000.json",
         "./data/shards/computing/synthesizers-digital-media/chunk-001.json"
@@ -287,7 +286,7 @@
     {
       "branch": "industrial",
       "zone": "telegraph-wireless",
-      "count": 571,
+      "count": 572,
       "chunks": [
         "./data/shards/industrial/telegraph-wireless/chunk-000.json",
         "./data/shards/industrial/telegraph-wireless/chunk-001.json",
@@ -321,7 +320,7 @@
     {
       "branch": "industrial",
       "zone": "print-mechanics-power",
-      "count": 1560,
+      "count": 1561,
       "chunks": [
         "./data/shards/industrial/print-mechanics-power/chunk-000.json",
         "./data/shards/industrial/print-mechanics-power/chunk-001.json",
@@ -348,7 +347,7 @@
     {
       "branch": "instruments",
       "zone": "horology-navigation",
-      "count": 1034,
+      "count": 1033,
       "chunks": [
         "./data/shards/instruments/horology-navigation/chunk-000.json",
         "./data/shards/instruments/horology-navigation/chunk-001.json",
@@ -398,6 +397,22 @@
       "chunks": [
         "./data/shards/instruments/quantum-metrology/chunk-000.json",
         "./data/shards/instruments/quantum-metrology/chunk-001.json"
+      ]
+    },
+    {
+      "branch": "instruments",
+      "zone": "personal-computing-retro",
+      "count": 1,
+      "chunks": [
+        "./data/shards/instruments/personal-computing-retro/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "bioscience",
+      "zone": "personal-computing-retro",
+      "count": 6,
+      "chunks": [
+        "./data/shards/bioscience/personal-computing-retro/chunk-000.json"
       ]
     }
   ]

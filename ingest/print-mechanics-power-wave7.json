@@ -1994,43 +1994,6 @@
     }
   },
   {
-    "id": "wellcome-bwcczr4k",
-    "branch": "computing",
-    "zone": "ciphers-turing",
-    "museumId": "wellcome-collection",
-    "provenanceType": "authoritative",
-    "year": 1900,
-    "yearLabel": "1900",
-    "title": {
-      "zh": "威康工业动力档案：Lorenz Heister. Line engraving.",
-      "en": "Lorenz Heister. Line engraving."
-    },
-    "subtitle": {
-      "zh": "威康收藏馆（Wellcome Collection）开放工业动力与机械影像档案",
-      "en": "Wellcome Collection Open Science Archive"
-    },
-    "institutionName": "Wellcome Collection",
-    "accessionNumber": "bwcczr4k",
-    "mediaLayer": "native-image",
-    "image": "https://iiif.wellcomecollection.org/image/V0002664/full/800,/0/default.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://wellcomecollection.org/works/umn68eme",
-    "license": "Public Domain Mark",
-    "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Lorenz Heister. Line engraving.」，以 PDM 协议开放研究。",
-    "tags": [
-      "Wellcome",
-      "Industrial"
-    ],
-    "_routing": {
-      "confidence": "medium",
-      "score": 2,
-      "matched": [
-        "lorenz"
-      ]
-    }
-  },
-  {
     "id": "wellcome-bwfcyvnk",
     "branch": "industrial",
     "zone": "print-mechanics-power",

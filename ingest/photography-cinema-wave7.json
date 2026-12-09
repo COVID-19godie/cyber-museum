@@ -14622,43 +14622,6 @@
     }
   },
   {
-    "id": "wellcome-zufphpk6",
-    "branch": "computing",
-    "zone": "personal-computing-retro",
-    "museumId": "wellcome-collection",
-    "provenanceType": "authoritative",
-    "year": 1863,
-    "yearLabel": "1863",
-    "title": {
-      "zh": "威康工业动力档案：Two dwarfs: Minnie Warren and Commodore Nutt, bridesmaid and groomsman at the wedding of General Tom Thumb in New York. Photograph, 10th February 1863.",
-      "en": "Two dwarfs: Minnie Warren and Commodore Nutt, bridesmaid and groomsman at the wedding of General Tom Thumb in New York. Photograph, 10th February 1863."
-    },
-    "subtitle": {
-      "zh": "威康收藏馆（Wellcome Collection）开放工业动力与机械影像档案",
-      "en": "Wellcome Collection Open Science Archive"
-    },
-    "institutionName": "Wellcome Collection",
-    "accessionNumber": "zufphpk6",
-    "mediaLayer": "native-image",
-    "image": "https://iiif.wellcomecollection.org/image/V0029564EL/full/800,/0/default.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://wellcomecollection.org/works/v6rvb829",
-    "license": "Public Domain Mark",
-    "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放工业动力与机械数字档案的「Two dwarfs: Minnie Warren and Commodore Nutt, bridesmaid and groomsman at the wedding of General Tom Thumb in New York. Photograph, 10th February 1863.」，以 PDM 协议开放研究。",
-    "tags": [
-      "Wellcome",
-      "Industrial"
-    ],
-    "_routing": {
-      "confidence": "medium",
-      "score": 2,
-      "matched": [
-        "commodore"
-      ]
-    }
-  },
-  {
     "id": "wellcome-a5fmrjdk",
     "branch": "industrial",
     "zone": "photography-cinema",

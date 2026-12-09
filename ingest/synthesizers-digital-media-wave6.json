@@ -492,41 +492,6 @@
     }
   },
   {
-    "id": "smg-co8805059",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1900,
-    "yearLabel": "1900",
-    "title": {
-      "zh": "英国科学博物馆计算档案：Circular infrared lamp for communication system development",
-      "en": "Circular infrared lamp for communication system development"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2021-561/518",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/675/677/large_thumbnail_smg00721957__0001_.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8805059/circular-infrared-lamp-for-communication-system-development",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Circular infrared lamp for communication system development」（1900），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
     "id": "smg-co8911438",
     "branch": "computing",
     "zone": "synthesizers-digital-media",
@@ -551,41 +516,6 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8911438/analogue-signal-processor-for-infrared-cheek-sensor-serialized",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Analogue signal processor for infrared cheek sensor (serialized)」（1900），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
-    "id": "smg-co8911446",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1900,
-    "yearLabel": "1900",
-    "title": {
-      "zh": "英国科学博物馆计算档案：Static shielding bag",
-      "en": "Static shielding bag"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2021-561/575",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/646/498/large_thumbnail_smg00722142__0001_.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8911446/static-shielding-bag",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Static shielding bag」（1900），呈现近代科学与计算与信息技术领域的关键演进。",
     "tags": [
       "SMG-UK",
       "Computing"
@@ -1441,41 +1371,6 @@
     }
   },
   {
-    "id": "smg-co8912753",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1900,
-    "yearLabel": "1900",
-    "title": {
-      "zh": "英国科学博物馆计算档案：Fabric case with plastic window and straps, for MessageMate 40 communications device",
-      "en": "Fabric case with plastic window and straps, for MessageMate 40 communications device"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2021-561/600",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/675/692/large_thumbnail_smg00722289__0001_.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8912753/fabric-case-with-plastic-window-and-straps-for-messagemate-40-communications-device",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Fabric case with plastic window and straps, for MessageMate 40 communications device」（1900），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
     "id": "smg-co8912735",
     "branch": "computing",
     "zone": "synthesizers-digital-media",
@@ -1861,78 +1756,6 @@
     }
   },
   {
-    "id": "wellcome-c548ueqa",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
-    "museumId": "wellcome-collection",
-    "provenanceType": "authoritative",
-    "year": 1900,
-    "yearLabel": "1900",
-    "title": {
-      "zh": "威康计算档案：Shredded Wheat : no waiting, ready cooked, delightful : send for free sample / Shredded Wheat Co.",
-      "en": "Shredded Wheat : no waiting, ready cooked, delightful : send for free sample / Shredded Wheat Co."
-    },
-    "subtitle": {
-      "zh": "威康收藏馆（Wellcome Collection）开放计算与信息技术影像档案",
-      "en": "Wellcome Collection Open Science Archive"
-    },
-    "institutionName": "Wellcome Collection",
-    "accessionNumber": "c548ueqa",
-    "mediaLayer": "native-image",
-    "image": "https://iiif.wellcomecollection.org/image/b16896889_0001.jp2/full/800,/0/default.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://wellcomecollection.org/works/g5mke7b6",
-    "license": "Public Domain Mark",
-    "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Shredded Wheat : no waiting, ready cooked, delightful : send for free sample / Shredded Wheat Co.」，以 PDM 协议开放研究。",
-    "tags": [
-      "Wellcome",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "wellcome-nu6wu523",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
-    "museumId": "wellcome-collection",
-    "provenanceType": "authoritative",
-    "year": 1906,
-    "yearLabel": "1906",
-    "title": {
-      "zh": "威康计算档案：Sixteen French doctors with attributes of their specialties. Colour lithograph by A. Barrère, ca. 1906.",
-      "en": "Sixteen French doctors with attributes of their specialties. Colour lithograph by A. Barrère, ca. 1906."
-    },
-    "subtitle": {
-      "zh": "威康收藏馆（Wellcome Collection）开放计算与信息技术影像档案",
-      "en": "Wellcome Collection Open Science Archive"
-    },
-    "institutionName": "Wellcome Collection",
-    "accessionNumber": "nu6wu523",
-    "mediaLayer": "native-image",
-    "image": "https://iiif.wellcomecollection.org/image/V0036165/full/800,/0/default.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://wellcomecollection.org/works/pnm4fy4w",
-    "license": "Public Domain Mark",
-    "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Sixteen French doctors with attributes of their specialties. Colour lithograph by A. Barrère, ca. 1906.」，以 PDM 协议开放研究。",
-    "tags": [
-      "Wellcome",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
     "id": "wellcome-fu6cec7y",
     "branch": "computing",
     "zone": "synthesizers-digital-media",
@@ -2170,41 +1993,6 @@
     "officialPage": "https://wellcomecollection.org/works/u3mugfkr",
     "license": "Public Domain Mark",
     "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「A treatise on domestic pigeons; comprehending all the different species known in England ... With observations and remarks on their diet. The distempers they are chiefly subject to, and the method of curing them ... To which is added, a ... description of ... the Almond Tumbler / Carefully compiled from the best authors.」，以 PDM 协议开放研究。",
-    "tags": [
-      "Wellcome",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
-    "id": "wellcome-mvh6xnjw",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
-    "museumId": "wellcome-collection",
-    "provenanceType": "authoritative",
-    "year": 1735,
-    "yearLabel": "1735",
-    "title": {
-      "zh": "威康计算档案：Anatomical figures on a cliff by the sea, their heads illuminated by light. Line engraving and etching by B. Probst, 1735.",
-      "en": "Anatomical figures on a cliff by the sea, their heads illuminated by light. Line engraving and etching by B. Probst, 1735."
-    },
-    "subtitle": {
-      "zh": "威康收藏馆（Wellcome Collection）开放计算与信息技术影像档案",
-      "en": "Wellcome Collection Open Science Archive"
-    },
-    "institutionName": "Wellcome Collection",
-    "accessionNumber": "mvh6xnjw",
-    "mediaLayer": "native-image",
-    "image": "https://iiif.wellcomecollection.org/image/V0034173/full/800,/0/default.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://wellcomecollection.org/works/h3dv9pda",
-    "license": "Public Domain Mark",
-    "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放计算与信息技术数字档案的「Anatomical figures on a cliff by the sea, their heads illuminated by light. Line engraving and etching by B. Probst, 1735.」，以 PDM 协议开放研究。",
     "tags": [
       "Wellcome",
       "Computing"
@@ -4224,42 +4012,6 @@
       "score": 1,
       "matched": [
         "synthesizer"
-      ]
-    }
-  },
-  {
-    "id": "wd-q869",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
-    "museumId": "wikidata",
-    "provenanceType": "authoritative",
-    "year": 1238,
-    "yearLabel": "1238",
-    "title": {
-      "zh": "泰國",
-      "en": "Thailand"
-    },
-    "subtitle": {
-      "zh": "Wikidata 知识图谱结构化实体（Q869）",
-      "en": "Wikidata Structured Heritage Entity (Q869)"
-    },
-    "institutionName": "Wikidata",
-    "wikidataQid": "Q869",
-    "mediaLayer": "native-image",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple%20of%20the%20Emerald%20of%20buddha%20or%20Wat%20Phra%20Kaew%20%28cropped%29.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://www.wikidata.org/wiki/Q869",
-    "license": "CC0 (Wikidata)",
-    "summaryZh": "收录自 Wikidata 开放知识图谱（Q869）的「泰國」结构化科技遗产条目，已关联多语言实体与开放知识库。",
-    "tags": [
-      "Wikidata"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
       ]
     }
   },

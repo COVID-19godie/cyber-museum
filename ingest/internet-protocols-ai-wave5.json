@@ -1875,42 +1875,6 @@
     }
   },
   {
-    "id": "wd-q141678483",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "wikidata",
-    "provenanceType": "authoritative",
-    "year": 2012,
-    "yearLabel": "2012",
-    "title": {
-      "zh": "Linctime",
-      "en": "Linctime"
-    },
-    "subtitle": {
-      "zh": "Wikidata 知识图谱结构化实体（Q141678483）",
-      "en": "Wikidata Structured Heritage Entity (Q141678483)"
-    },
-    "institutionName": "Wikidata",
-    "wikidataQid": "Q141678483",
-    "mediaLayer": "external-dossier",
-    "image": null,
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://www.wikidata.org/wiki/Q141678483",
-    "license": "CC0 (Wikidata)",
-    "summaryZh": "「Linctime」（2012年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演进历程。",
-    "tags": [
-      "互联网与人工智能"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
     "id": "wd-q11732961",
     "branch": "computing",
     "zone": "internet-protocols-ai",
@@ -2587,42 +2551,6 @@
     "officialPage": "https://www.wikidata.org/wiki/Q1262566",
     "license": "CC0 (Wikidata)",
     "summaryZh": "「dual-homed」（1985年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演进历程。",
-    "tags": [
-      "互联网与人工智能"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "wd-q1957501",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "wikidata",
-    "provenanceType": "authoritative",
-    "year": 2003,
-    "yearLabel": "2003",
-    "title": {
-      "zh": "ENTROPY",
-      "en": "ENTROPY"
-    },
-    "subtitle": {
-      "zh": "Wikidata 知识图谱结构化实体（Q1957501）",
-      "en": "Wikidata Structured Heritage Entity (Q1957501)"
-    },
-    "institutionName": "Wikidata",
-    "wikidataQid": "Q1957501",
-    "mediaLayer": "external-dossier",
-    "image": null,
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://www.wikidata.org/wiki/Q1957501",
-    "license": "CC0 (Wikidata)",
-    "summaryZh": "「ENTROPY」（2003年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演进历程。",
     "tags": [
       "互联网与人工智能"
     ],
@@ -3609,42 +3537,6 @@
     }
   },
   {
-    "id": "wd-q123156521",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "wikidata",
-    "provenanceType": "authoritative",
-    "year": 2021,
-    "yearLabel": "2021",
-    "title": {
-      "zh": "Klimt vs. Klimt",
-      "en": "Klimt vs. Klimt"
-    },
-    "subtitle": {
-      "zh": "Wikidata 知识图谱结构化实体（Q123156521）",
-      "en": "Wikidata Structured Heritage Entity (Q123156521)"
-    },
-    "institutionName": "Wikidata",
-    "wikidataQid": "Q123156521",
-    "mediaLayer": "external-dossier",
-    "image": null,
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://www.wikidata.org/wiki/Q123156521",
-    "license": "CC0 (Wikidata)",
-    "summaryZh": "「Klimt vs. Klimt」（1985年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演进历程。",
-    "tags": [
-      "互联网与人工智能"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
     "id": "wd-q123643937",
     "branch": "computing",
     "zone": "internet-protocols-ai",
@@ -3923,42 +3815,6 @@
     "officialPage": "https://www.wikidata.org/wiki/Q136281925",
     "license": "CC0 (Wikidata)",
     "summaryZh": "「BirdNET model version 2.4」（1985年）是互联网与人工智能领域的代表性实物藏品，记录了相关技",
-    "tags": [
-      "互联网与人工智能"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "wd-q1981972",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "wikidata",
-    "provenanceType": "authoritative",
-    "year": 1985,
-    "yearLabel": "1985",
-    "title": {
-      "zh": "wetland draining",
-      "en": "wetland draining"
-    },
-    "subtitle": {
-      "zh": "Wikidata 知识图谱结构化实体（Q1981972）",
-      "en": "Wikidata Structured Heritage Entity (Q1981972)"
-    },
-    "institutionName": "Wikidata",
-    "wikidataQid": "Q1981972",
-    "mediaLayer": "native-image",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dewatering%20Sluice%20Katwijk%2014.JPG",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://www.wikidata.org/wiki/Q1981972",
-    "license": "CC0 (Wikidata)",
-    "summaryZh": "「wetland draining」（1985年）是互联网与人工智能领域的代表性实物藏品，记录了相关技术演进历程。",
     "tags": [
       "互联网与人工智能"
     ],

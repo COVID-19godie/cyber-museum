@@ -1345,42 +1345,6 @@
     }
   },
   {
-    "id": "smg-co8576256",
-    "branch": "computing",
-    "zone": "synthesizers-digital-media",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1977,
-    "yearLabel": "1977",
-    "title": {
-      "zh": "Broadcast script typed b",
-      "en": "Broadcast script typed by BBC Radio 3 for the musical entertainment programme 'Mischief-Making Moon'"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2016-353",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/249/220/large_thumbnail_2016_0353__0004_.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8576256/broadcast-script-typed-by-bbc-radio-3-for-the-musical-entertainment-programme-mischief-making-moon",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Broadcast script typed by BBC Radio 3 for the musical enter",
-    "tags": [
-      "合成器与数字媒体"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
     "id": "smg-co8361626",
     "branch": "computing",
     "zone": "synthesizers-digital-media",
