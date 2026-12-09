@@ -1,0 +1,1336 @@
+[
+  {
+    "id": "wd-q62890",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1922,
+    "yearLabel": "1922",
+    "title": {
+      "zh": "Gene Amdahl：从 360 到 Amdahl 定律",
+      "en": "Gene Amdahl"
+    },
+    "subtitle": {
+      "zh": "美国物理学家，System/360 主架构师与 Amdahl 定律提出者（Wikidata Q62890）",
+      "en": "American physicist (1922-2015)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q62890",
+    "wikidataQid": "Q62890",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Amdahl%20march%2013%202008.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q62890",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "IBM System/360 主架构师，提出并行加速上限的 Amdahl 定律，后创办兼容机公司。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q182031",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1923,
+    "yearLabel": "1923",
+    "title": {
+      "zh": "Jack Kilby：把整个电路放进一块锗",
+      "en": "Jack Kilby"
+    },
+    "subtitle": {
+      "zh": "1958 年在 TI 做出首块集成电路，2000 年诺贝尔物理学奖（Wikidata Q182031）",
+      "en": "American electrical engineer (1923–2005)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q182031",
+    "wikidataQid": "Q182031",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jack%20Kilby%201960s.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q182031",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "1958 年在 TI 做出第一块集成电路，2000 年获诺贝尔物理学奖。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q92765",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1925,
+    "yearLabel": "1925",
+    "title": {
+      "zh": "Seymour Cray：把整台机器交给一个想法",
+      "en": "Seymour Cray"
+    },
+    "subtitle": {
+      "zh": "CDC 6600 与 Cray-1 的设计者，矢量架构开创者（Wikidata Q92765）",
+      "en": "Applied mathematician, computer scientist, and electrical engineer (1925–1996)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q92765",
+    "wikidataQid": "Q92765",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Seymour%20Cray.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q92765",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "CDC 6600 与 Cray-1 的设计者，以矢量架构与极简工程定义了超级计算机。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q241735",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1927,
+    "yearLabel": "1927",
+    "title": {
+      "zh": "Robert Noyce：硅谷的集成电路与英特尔",
+      "en": "Robert Noyce"
+    },
+    "subtitle": {
+      "zh": "硅平面工艺与集成电路共同发明人，Fairchild 与 Intel 创始人（Wikidata Q241735）",
+      "en": "American physicist, engineer and entrepreneur (1927–1990), co-founder of  Fairchild Semiconductor and Intel"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q241735",
+    "wikidataQid": "Q241735",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Noyce%20with%20Motherboard%201959.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q241735",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "硅平面工艺与集成电路的共同发明人，Fairchild 与 Intel 的创始人。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q11628",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1936,
+    "yearLabel": "1936",
+    "title": {
+      "zh": "Margaret Hamilton：为阿波罗写飞行软件",
+      "en": "Margaret Hamilton"
+    },
+    "subtitle": {
+      "zh": "美国数学家，阿波罗飞行软件主持者，提出「软件工程」（Wikidata Q11628）",
+      "en": "American mathematician and designer of embedded computer systems (1936–2026)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q11628",
+    "wikidataQid": "Q11628",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Margaret%20Hamilton%201995.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q11628",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "主持 AGC 飞行软件，提出软件工程一词，用优先级调度化解 1202 报警保住登月。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q1515631",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1947,
+    "yearLabel": "1947",
+    "title": {
+      "zh": "点接触晶体管：固态放大的第一次",
+      "en": "point-contact transistor"
+    },
+    "subtitle": {
+      "zh": "1947 年贝尔实验室的锗片双触点器件，首个可工作晶体管（Wikidata Q1515631）",
+      "en": "first type of solid-state electronic transistor ever constructed"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1515631",
+    "wikidataQid": "Q1515631",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1515631",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "巴丁与布拉顿在贝尔实验室用两根金触点压住锗片，做出第一个可工作的晶体管。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q188946",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1948,
+    "yearLabel": "1948",
+    "title": {
+      "zh": "双极结型晶体管：可量产的三明治结构",
+      "en": "bipolar junction transistor"
+    },
+    "subtitle": {
+      "zh": "1948 年肖克利提出的 NPN/PNP 夹层结构，可量产的晶体管（Wikidata Q188946）",
+      "en": "transistor that uses both electrons and holes as charge carriers"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q188946",
+    "wikidataQid": "Q188946",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2N3904.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q188946",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "肖克利提出 NPN/PNP 夹层结构，让晶体管从实验室技巧变成可制造的器件。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q622938",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1955,
+    "yearLabel": "1955",
+    "title": {
+      "zh": "光刻：把图形印进硅片",
+      "en": "photolithography"
+    },
+    "subtitle": {
+      "zh": "用光把掩模图形转印到光刻胶的微制造工艺（Wikidata Q622938）",
+      "en": "process used in microfabrication"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q622938",
+    "wikidataQid": "Q622938",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Laser%20lithography%20writing%20head%20and%20table.JPG",
+    "officialPage": "https://www.wikidata.org/wiki/Q622938",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用光把掩模图形转印到光刻胶，再经刻蚀与掺杂，是所有芯片图形的来源。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q80831",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1958,
+    "yearLabel": "1958",
+    "title": {
+      "zh": "集成电路：把电路做进一块材料",
+      "en": "integrated circuit"
+    },
+    "subtitle": {
+      "zh": "1958 年基尔比与诺伊斯分别实现的单片电路（Wikidata Q80831）",
+      "en": "electronic circuit formed on a small, flat piece of semiconductor material"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q80831",
+    "wikidataQid": "Q80831",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/NXP%20PCF8577C%20LCD%20driver%20with%20I%C2%B2C%20%28Colour%20Corrected%29.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q80831",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "基尔比用锗片、诺伊斯用硅平面工艺，把分立元件连成不可拆的一体。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q11308308",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1958,
+    "yearLabel": "1958",
+    "title": {
+      "zh": "硅晶圆：一切从一根单晶棒开始",
+      "en": "silicon wafer"
+    },
+    "subtitle": {
+      "zh": "柴可拉斯基法拉出的单晶硅棒切片，芯片制造的基底（Wikidata Q11308308）",
+      "en": "semiconductor wafer"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q11308308",
+    "wikidataQid": "Q11308308",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/12-inch%20silicon%20wafer.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q11308308",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "柴可拉斯基法拉出 99.9999999% 纯度的单晶硅棒，切成 300mm 圆片供光刻使用。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q210793",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1959,
+    "yearLabel": "1959",
+    "title": {
+      "zh": "MOSFET：今天所有芯片的基本单元",
+      "en": "MOSFET"
+    },
+    "subtitle": {
+      "zh": "电场控制沟道的场效应管，数字集成电路的基本单元（Wikidata Q210793）",
+      "en": "type of field-effect transistor"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q210793",
+    "wikidataQid": "Q210793",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/IRFM260%20mosfet%20with%20beryllia%20insulation%20%2801%29.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q210793",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "金属—氧化物—半导体场效应管，靠电场控制沟道，功耗与尺寸远优于双极器件。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q1520588",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1959,
+    "yearLabel": "1959",
+    "title": {
+      "zh": "平面工艺：让连线长在氧化层上",
+      "en": "planar process"
+    },
+    "subtitle": {
+      "zh": "霍尼 1959 年提出，在氧化层上布线的可量产硅工艺（Wikidata Q1520588）",
+      "en": "process used to make microchips"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1520588",
+    "wikidataQid": "Q1520588",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1520588",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "霍尼用二氧化硅保护结面并在其上蒸铝布线，是硅集成电路可量产的关键一步。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q1570432",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1959,
+    "yearLabel": "1959",
+    "title": {
+      "zh": "半导体器件制造：四百道工序的流水",
+      "en": "semiconductor device fabrication"
+    },
+    "subtitle": {
+      "zh": "从拉晶到封装的完整芯片制造工序链（Wikidata Q1570432）",
+      "en": "manufacturing process used to create integrated circuits"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1570432",
+    "wikidataQid": "Q1570432",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1570432",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "从拉晶、切片到光刻、离子注入、封装，芯片制造是一整条超净环境下的工艺链。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q3026015",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1962,
+    "yearLabel": "1962",
+    "title": {
+      "zh": "辐射加固：让芯片在太空活下来",
+      "en": "radiation hardening"
+    },
+    "subtitle": {
+      "zh": "用屏蔽、SOI 与纠错码抵御太空辐射损伤（Wikidata Q3026015）",
+      "en": "act of making electronic components and systems resistant to damage or malfunctions caused by ionizing radiation (particle radiation and high-energy electromagnetic radiation)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q3026015",
+    "wikidataQid": "Q3026015",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q3026015",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用屏蔽、绝缘体上硅与纠错编码抵御单粒子翻转与总剂量损伤。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q173431",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1963,
+    "yearLabel": "1963",
+    "title": {
+      "zh": "CMOS：互补配对带来的低功耗",
+      "en": "CMOS"
+    },
+    "subtitle": {
+      "zh": "NMOS 与 PMOS 互补配对，静态几乎不耗电的工艺（Wikidata Q173431）",
+      "en": "technology for constructing integrated circuits"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q173431",
+    "wikidataQid": "Q173431",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CMOS%20NAND%20Layout.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q173431",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "NMOS 与 PMOS 成对使用，静态几乎不耗电，是数字集成电路的默认工艺。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q683851",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1964,
+    "yearLabel": "1964",
+    "title": {
+      "zh": "CDC 6600：第一个被称作超算的机器",
+      "en": "CDC 6600"
+    },
+    "subtitle": {
+      "zh": "1964 年克雷设计的功能单元并行机，首个被称为超算的系统（Wikidata Q683851）",
+      "en": "computer"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q683851",
+    "wikidataQid": "Q683851",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CDC%206600.jc.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q683851",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "西摩·克雷用功能单元并行与外设处理器，把算力推到 3MFLOPS，统治六年。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q178655",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1965,
+    "yearLabel": "1965",
+    "title": {
+      "zh": "摩尔定律：一条被当作路线图的观察",
+      "en": "Moore's law"
+    },
+    "subtitle": {
+      "zh": "1965 年摩尔提出的单芯片元件数增长观察（Wikidata Q178655）",
+      "en": "observation on the growth of integrated circuit capacity"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q178655",
+    "wikidataQid": "Q178655",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BD%D0%B0%20%D0%9C%D1%83%D1%80%201.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q178655",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "戈登·摩尔发现单芯片元件数每年翻番，后来改为两年，成为半导体业的自我承诺。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q138875",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1966,
+    "yearLabel": "1966",
+    "title": {
+      "zh": "Apollo Guidance Computer：登月的 2K 内存",
+      "en": "Apollo Guidance Computer"
+    },
+    "subtitle": {
+      "zh": "阿波罗飞船的导航计算机，2048 字磁芯内存（Wikidata Q138875）",
+      "en": "computer"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q138875",
+    "wikidataQid": "Q138875",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Agc%20view.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q138875",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "2048 字磁芯内存、4K 字 ROM，用实时中断与优先级调度完成交会与着陆。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q1060028",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1969,
+    "yearLabel": "1969",
+    "title": {
+      "zh": "CDC 7600：流水线化的 6600",
+      "en": "CDC 7600"
+    },
+    "subtitle": {
+      "zh": "1969 年 CDC 的流水线机型，10MFLOPS（Wikidata Q1060028）",
+      "en": "supercomputer"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1060028",
+    "wikidataQid": "Q1060028",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CDC%207600.jc.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q1060028",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把标量流水线推到 36MHz，10MFLOPS，是 1970 年代气候与核计算的骨干。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q205509",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1971,
+    "yearLabel": "1971",
+    "title": {
+      "zh": "Intel 4004：第一颗商用微处理器",
+      "en": "Intel 4004"
+    },
+    "subtitle": {
+      "zh": "1971 年 Intel 的 4 位微处理器，2300 个晶体管（Wikidata Q205509）",
+      "en": "4-bit central processing unit; one of the earliest processors made by Intel, made on November 15, 1971"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q205509",
+    "wikidataQid": "Q205509",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Intel%204004%20open.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q205509",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "2300 个晶体管、4 位、740kHz，把计算器芯片变成可编程的通用 CPU。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q935306",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1972,
+    "yearLabel": "1972",
+    "title": {
+      "zh": "ILLIAC IV：第一台大规模并行机",
+      "en": "ILLIAC IV"
+    },
+    "subtitle": {
+      "zh": "1972 年 64 个处理单元的数据并行机（Wikidata Q935306）",
+      "en": "first massively parallel computer"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q935306",
+    "wikidataQid": "Q935306",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ILLIAC%204%20parallel%20computer.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q935306",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "64 个处理单元共享控制流，为流体力学设计，却因可靠性与编程难度未能普及。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q667290",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1972,
+    "yearLabel": "1972",
+    "title": {
+      "zh": "HAL/S：为航天飞机写的实时语言",
+      "en": "HAL/S"
+    },
+    "subtitle": {
+      "zh": "为航天飞机飞控设计的高级实时语言（Wikidata Q667290）",
+      "en": "programming language"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q667290",
+    "wikidataQid": "Q667290",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q667290",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "为航天飞机飞控软件设计的高级语言，支持矩阵运算与实时约束检查。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q17008889",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1974,
+    "yearLabel": "1974",
+    "title": {
+      "zh": "登纳德缩放：尺寸变小、电压同降",
+      "en": "Dennard scaling"
+    },
+    "subtitle": {
+      "zh": "1974 年登纳德提出的器件缩小与电压同降规律（Wikidata Q17008889）",
+      "en": "scaling law based on a 1974 paper co-authored by Robert H. Dennard, above"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q17008889",
+    "wikidataQid": "Q17008889",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q17008889",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "登纳德指出缩小器件时电压同步下降、功耗密度不变，直到 2005 年撞上漏电墙。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q324610",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1974,
+    "yearLabel": "1974",
+    "title": {
+      "zh": "Intel 8080：个人计算机的算力底座",
+      "en": "Intel 8080"
+    },
+    "subtitle": {
+      "zh": "1974 年 Intel 的 8 位微处理器，Altair 与 CP/M 的算力底座（Wikidata Q324610）",
+      "en": "8-bit microprocessor"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q324610",
+    "wikidataQid": "Q324610",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Intel%208080%201.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q324610",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "8 位、6000 晶体管，Altair 8800 与 CP/M 生态的共同起点。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q255528",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1975,
+    "yearLabel": "1975",
+    "title": {
+      "zh": "MOS 6502：$25 的处理器革命",
+      "en": "MOS Technology 6502"
+    },
+    "subtitle": {
+      "zh": "1975 年 MOS 的 $25 处理器，Apple II 与 C64 的心脏（Wikidata Q255528）",
+      "en": "8-bit microprocessor"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q255528",
+    "wikidataQid": "Q255528",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MOS%206502AD%204585%20top.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q255528",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以 1/10 的价格对标 6800，成为 Apple II、Commodore 与任天堂的共同心脏。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q203315",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1976,
+    "yearLabel": "1976",
+    "title": {
+      "zh": "Zilog Z80：兼容 8080 的 8 位王者",
+      "en": "Zilog Z80"
+    },
+    "subtitle": {
+      "zh": "1976 年 Zilog 的 8 位处理器，指令兼容 8080（Wikidata Q203315）",
+      "en": "8-bit microprocessor"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q203315",
+    "wikidataQid": "Q203315",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zilog%20Z80.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q203315",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "Federico Faggin 带队设计，指令兼容 8080 且更便宜，撑起 CP/M 与 ZX Spectrum。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q1093705",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1976,
+    "yearLabel": "1976",
+    "title": {
+      "zh": "Cray-1：矢量机的造型与性能",
+      "en": "Cray-1"
+    },
+    "subtitle": {
+      "zh": "1976 年克雷的矢量机，C 形机柜与氟利昂冷却（Wikidata Q1093705）",
+      "en": "supercomputer manufactured by Cray Research"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1093705",
+    "wikidataQid": "Q1093705",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cray-1-p1010221.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q1093705",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "167MHz、8 个矢量流水线，C 形机柜与氟利昂冷却成为超级计算机的图腾。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q182933",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1978,
+    "yearLabel": "1978",
+    "title": {
+      "zh": "x86：向后兼容四十年的指令集",
+      "en": "x86"
+    },
+    "subtitle": {
+      "zh": "1978 年 8086 开启的变长指令集架构（Wikidata Q182933）",
+      "en": "type of instruction set architecture"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q182933",
+    "wikidataQid": "Q182933",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q182933",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "8086 开启的变长指令集，靠二进制兼容把 PC 软件生态锁在一个家族里。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q667808",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1979,
+    "yearLabel": "1979",
+    "title": {
+      "zh": "Motorola 68000：32 位内部、16 位总线的混合体",
+      "en": "Motorola 68000"
+    },
+    "subtitle": {
+      "zh": "1979 年摩托罗拉的混合位宽处理器，Mac 与 Amiga 采用（Wikidata Q667808）",
+      "en": "microprocessor"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q667808",
+    "wikidataQid": "Q667808",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/XC68000.agr.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q667808",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "Mac、Amiga、Atari ST 与 SGI 的共同 CPU，寄存器架构影响了后续 RISC。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q6458761",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1979,
+    "yearLabel": "1979",
+    "title": {
+      "zh": "LINPACK：用高斯消元测算力",
+      "en": "LINPACK benchmarks"
+    },
+    "subtitle": {
+      "zh": "1979 年以双精度矩阵分解测算力的基准程序集（Wikidata Q6458761）",
+      "en": "software"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q6458761",
+    "wikidataQid": "Q6458761",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q6458761",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以双精度矩阵分解的浮点吞吐作为算力单位，成为 TOP500 的计分规则。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q189376",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1980,
+    "yearLabel": "1980",
+    "title": {
+      "zh": "精简指令集：让每条指令都快",
+      "en": "reduced instruction set computing"
+    },
+    "subtitle": {
+      "zh": "1980 年 Patterson 与 Ditzel 提出的简单指令流水线路线（Wikidata Q189376）",
+      "en": "processor executing one instruction in minimal clock cycles"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q189376",
+    "wikidataQid": "Q189376",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/KL%20Sun%20UltraSparc.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q189376",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "Patterson 与 Ditzel 提出以简单指令、流水线与编译器优化取代复杂微码。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q16980",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1985,
+    "yearLabel": "1985",
+    "title": {
+      "zh": "ARM 架构：为低功耗而生的 RISC",
+      "en": "ARM architecture"
+    },
+    "subtitle": {
+      "zh": "1985 年 Acorn 设计的 32 位 RISC，靠授权进入手机（Wikidata Q16980）",
+      "en": "family of RISC-based computer architectures"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q16980",
+    "wikidataQid": "Q16980",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q16980",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "Acorn 设计的 32 位 RISC，靠授权模式进入几乎每一部手机。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q1139175",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1985,
+    "yearLabel": "1985",
+    "title": {
+      "zh": "Cray-2：用氟化液泡住电路板",
+      "en": "Cray-2"
+    },
+    "subtitle": {
+      "zh": "1985 年浸入氟化液冷却的矢量机，1.9GFLOPS（Wikidata Q1139175）",
+      "en": "type of vector supercomputer"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1139175",
+    "wikidataQid": "Q1139175",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CRAY-2%20IMG%208915-8913-8912a.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q1139175",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "为散热把整机浸入惰性液体，1.9GFLOPS，保持了四年世界最快。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q1126252",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1985,
+    "yearLabel": "1985",
+    "title": {
+      "zh": "Connection Machine：用 65536 个 1 位处理器思考",
+      "en": "Connection Machine"
+    },
+    "subtitle": {
+      "zh": "Thinking Machines 的 65536 节点数据并行机（Wikidata Q1126252）",
+      "en": "supercomputer"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1126252",
+    "wikidataQid": "Q1126252",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1126252",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "Thinking Machines 的数据并行机，超立方体互联与 *Lisp，象征 AI 的第二次浪潮。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q757165",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1987,
+    "yearLabel": "1987",
+    "title": {
+      "zh": "VxWorks：跑在火星车上的实时系统",
+      "en": "VxWorks"
+    },
+    "subtitle": {
+      "zh": "Wind River 的实时内核，火星车与航天器广泛采用（Wikidata Q757165）",
+      "en": "operating system"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q757165",
+    "wikidataQid": "Q757165",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/VxWorks%207%20Bootup%20Screen.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q757165",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "Wind River 的实时内核，被火星探路者、好奇号与大量航天器采用。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q713418",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1987,
+    "yearLabel": "1987",
+    "title": {
+      "zh": "台积电：只做代工的那一家",
+      "en": "TSMC"
+    },
+    "subtitle": {
+      "zh": "1987 年成立，首创纯代工模式的先进制程厂（Wikidata Q713418）",
+      "en": "semiconductor foundry company headquartered in Taiwan"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q713418",
+    "wikidataQid": "Q713418",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/TSMC%20Fab5.JPG",
+    "officialPage": "https://www.wikidata.org/wiki/Q713418",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "首创纯代工模式，把设计公司与制造厂分开，成为先进制程的产能瓶颈。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q633765",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1993,
+    "yearLabel": "1993",
+    "title": {
+      "zh": "TOP500：超算排名的公开标尺",
+      "en": "TOP500"
+    },
+    "subtitle": {
+      "zh": "1993 年起每年两次的超算排名榜单（Wikidata Q633765）",
+      "en": "ranking of the 500 most powerful supercomputers"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q633765",
+    "wikidataQid": "Q633765",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/POWER9TOP500Certificates.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q633765",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "每年两次以 LINPACK 成绩排序，把「世界最快」变成可核验的公共榜单。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q297317",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1997,
+    "yearLabel": "1997",
+    "title": {
+      "zh": "ASCI Red：第一台突破 1TFLOPS 的机器",
+      "en": "ASCI Red"
+    },
+    "subtitle": {
+      "zh": "1997 年 Intel 与桑迪亚的集群，首破 1TFLOPS（Wikidata Q297317）",
+      "en": "supercomputer"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q297317",
+    "wikidataQid": "Q297317",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Asci%20red%20-%20tflop4m.jpeg",
+    "officialPage": "https://www.wikidata.org/wiki/Q297317",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "Intel 与桑迪亚共建的 9000 颗 Pentium Pro 集群，首次跑过每秒一万亿次。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q33114556",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1999,
+    "yearLabel": "1999",
+    "title": {
+      "zh": "FinFET：把栅极立起来",
+      "en": "FinFET"
+    },
+    "subtitle": {
+      "zh": "1999 年胡正明团队提出的鳍式三面栅极结构（Wikidata Q33114556）",
+      "en": "type of transistor used in nanoelectronic integrated circuits"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q33114556",
+    "wikidataQid": "Q33114556",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q33114556",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "胡正明团队提出鳍式结构，用三面栅极抑制短沟道效应，撑到 3nm 节点。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q922437",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 1999,
+    "yearLabel": "1999",
+    "title": {
+      "zh": "InfiniBand：让节点之间不再等数据",
+      "en": "InfiniBand"
+    },
+    "subtitle": {
+      "zh": "1999 年的高带宽低延迟互联总线，支持 RDMA（Wikidata Q922437）",
+      "en": "high-speed, low-latency computer networking bus"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q922437",
+    "wikidataQid": "Q922437",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Infinibandport.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q922437",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "高带宽低延迟的互联总线，RDMA 直取远端内存，成为超算集群的默认网络。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q1277662",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 2002,
+    "yearLabel": "2002",
+    "title": {
+      "zh": "地球模拟器：为气候模型造的矢量机",
+      "en": "Earth Simulator"
+    },
+    "subtitle": {
+      "zh": "NEC 为气候模型制造的 5120 处理器矢量机（Wikidata Q1277662）",
+      "en": "highly parallel vector supercomputer system for running global climate models"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1277662",
+    "wikidataQid": "Q1277662",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/EarthSimulator.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q1277662",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "NEC 制造的 5120 处理器矢量机，2002–2004 年世界最快，专跑大气海洋耦合。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q815846",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 2004,
+    "yearLabel": "2004",
+    "title": {
+      "zh": "Blue Gene：为低功耗高密度重排超算",
+      "en": "Blue Gene"
+    },
+    "subtitle": {
+      "zh": "IBM 的低主频高密度超算系列，Blue Gene/L 四连冠（Wikidata Q815846）",
+      "en": "series of supercomputers by IBM"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q815846",
+    "wikidataQid": "Q815846",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/BlueGeneL%20cabinet.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q815846",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "IBM 用大量低主频嵌入式核堆出千万亿次，Blue Gene/L 连续四年位居 TOP500 首位。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q183012",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 2011,
+    "yearLabel": "2011",
+    "title": {
+      "zh": "K computer：为地震与材料模拟而生",
+      "en": "K computer"
+    },
+    "subtitle": {
+      "zh": "富士通与理研的 8 万节点 SPARC 集群，Tofu 互联（Wikidata Q183012）",
+      "en": "supercomputer in Kobe"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q183012",
+    "wikidataQid": "Q183012",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/K%20computer%20S0071267.JPG",
+    "officialPage": "https://www.wikidata.org/wiki/Q183012",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "富士通与理研的 8 万节点 SPARC 集群，Tofu 互联，2011 年首次把日本推上第一。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q24702533",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 2016,
+    "yearLabel": "2016",
+    "title": {
+      "zh": "神威·太湖之光：全自主众核登顶",
+      "en": "Sunway TaihuLight"
+    },
+    "subtitle": {
+      "zh": "申威 26010 众核，2016 年 TOP500 第一（Wikidata Q24702533）",
+      "en": "supercomputer in Jiangsu, China"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q24702533",
+    "wikidataQid": "Q24702533",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sunway%20TaihuLight.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q24702533",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "申威 26010 众核处理器，10.5 亿亿次，首次全部使用中国自主芯片拿下 TOP500 第一。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q371965",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 2019,
+    "yearLabel": "2019",
+    "title": {
+      "zh": "极紫外光刻：13.5nm 的镜子与锡滴",
+      "en": "extreme ultraviolet lithography"
+    },
+    "subtitle": {
+      "zh": "以 13.5nm 极紫外光为光源的光刻技术（Wikidata Q371965）",
+      "en": "a next-generation lithography technology using an extreme ultraviolet (EUV) wavelength, currently expected to be 13.5 nm."
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q371965",
+    "wikidataQid": "Q371965",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lithographie%20EUV.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q371965",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用激光轰击锡滴产生 13.5nm 光，经多层膜反射镜投影，是 7nm 以下制程的唯一通路。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  },
+  {
+    "id": "wd-q64008087",
+    "branch": "computing",
+    "zone": "silicon-supercomputing",
+    "provenanceType": "authoritative",
+    "year": 2021,
+    "yearLabel": "2021",
+    "title": {
+      "zh": "富岳：ARM 架构的千万亿次",
+      "en": "Fugaku"
+    },
+    "subtitle": {
+      "zh": "富士通 A64FX 的 ARM 超算，2021 年 TOP500 第一（Wikidata Q64008087）",
+      "en": "Japanese supercomputer"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q64008087",
+    "wikidataQid": "Q64008087",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fugaku%2020200809%203.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q64008087",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "富士通 A64FX + Tofu-D 互联，ARM 首次拿下 TOP500 榜首，兼顾气候与防疫模拟。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "硅基、航天软件与超算"
+    ]
+  }
+]

@@ -1091,41 +1091,6 @@
     }
   },
   {
-    "id": "smg-co35101",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1955,
-    "yearLabel": "1955",
-    "title": {
-      "zh": "英国科学博物馆计算档案：Portable Broadcast Receiver",
-      "en": "Portable Broadcast Receiver"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "1966-247",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/540/788/large_thumbnail_1966_0247__0005_.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co35101/portable-broadcast-receiver",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Portable Broadcast Receiver」（1955），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
     "id": "smg-co8356230",
     "branch": "industrial",
     "zone": "photography-cinema",
@@ -1366,41 +1331,6 @@
     "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8415733/30mb-disc-drive-by-miniscribe-corp",
     "license": "CC-BY-NC-SA / Open Data (SMG UK)",
     "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「30mb disc drive by Miniscribe Corp」（1989），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
-    "id": "smg-co8357625",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1979,
-    "yearLabel": "1979-1980",
-    "title": {
-      "zh": "英国科学博物馆计算档案：Forgestone F500 26\" Colour Television Receiver",
-      "en": "Forgestone F500 26\" Colour Television Receiver"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2012-5125",
-    "mediaLayer": "external-dossier",
-    "image": null,
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8357625/forgestone-f500-26-colour-television-receiver",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Forgestone F500 26\" Colour Television Receiver」（1979-1980），呈现近代科学与计算与信息技术领域的关键演进。",
     "tags": [
       "SMG-UK",
       "Computing"
@@ -2077,43 +2007,6 @@
     }
   },
   {
-    "id": "smg-co8614965",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 2018,
-    "yearLabel": "2018",
-    "title": {
-      "zh": "英国科学博物馆计算档案：Two Alta2 Invisible In the Canal Hearing Aids",
-      "en": "Two Alta2 Invisible In the Canal Hearing Aids"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2019-8",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/335/470/large_thumbnail_2019_0008__0003_.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8614965/two-alta2-invisible-in-the-canal-hearing-aids",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Two Alta2 Invisible In the Canal Hearing Aids」（2018），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
     "id": "smg-co470742",
     "branch": "computing",
     "zone": "silicon-supercomputing",
@@ -2147,117 +2040,6 @@
       "score": 1,
       "matched": [
         "robot"
-      ]
-    }
-  },
-  {
-    "id": "smg-co8677505",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 2018,
-    "yearLabel": "2018",
-    "title": {
-      "zh": "英国科学博物馆计算档案：Drying pellets for Oticon IIC hearing aids",
-      "en": "Drying pellets for Oticon IIC hearing aids"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2019-9/14",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/504/331/large_thumbnail_smg00307287.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8677505/drying-pellets-for-oticon-iic-hearing-aids",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Drying pellets for Oticon IIC hearing aids」（2018），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "smg-co8677503",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 2018,
-    "yearLabel": "2018",
-    "title": {
-      "zh": "英国科学博物馆计算档案：Drying tub for Oticon IIC hearing aids",
-      "en": "Drying tub for Oticon IIC hearing aids"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2019-9/13",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/504/328/large_thumbnail_smg00307283.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8677503/drying-tub-for-oticon-iic-hearing-aids",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Drying tub for Oticon IIC hearing aids」（2018），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "smg-co8643124",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 2018,
-    "yearLabel": "2018",
-    "title": {
-      "zh": "英国科学博物馆计算档案：Oticon Alta2 Invisible In the Ear Hearing Aids",
-      "en": "Oticon Alta2 Invisible In the Ear Hearing Aids"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2019-9",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/504/340/large_thumbnail_smg00307315.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8643124/oticon-alta2-invisible-in-the-ear-hearing-aids",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Oticon Alta2 Invisible In the Ear Hearing Aids」（2018），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
       ]
     }
   },
@@ -2731,43 +2513,6 @@
     }
   },
   {
-    "id": "smg-co8677495",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 2018,
-    "yearLabel": "2018",
-    "title": {
-      "zh": "英国科学博物馆计算档案：Leather case for Oticon IIC hearing aids",
-      "en": "Leather case for Oticon IIC hearing aids"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2019-9/5",
-    "mediaLayer": "external-dossier",
-    "image": null,
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8677495/leather-case-for-oticon-iic-hearing-aids",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Leather case for Oticon IIC hearing aids」（2018），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
     "id": "smg-co9379620",
     "branch": "computing",
     "zone": "silicon-supercomputing",
@@ -2835,117 +2580,6 @@
       "confidence": "low",
       "score": 0,
       "matched": []
-    }
-  },
-  {
-    "id": "smg-co8677486",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 2018,
-    "yearLabel": "2018",
-    "title": {
-      "zh": "英国科学博物馆计算档案：Box for Oticon Alta2 IIC Hearing Aids",
-      "en": "Box for Oticon Alta2 IIC Hearing Aids"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2019-9/1",
-    "mediaLayer": "external-dossier",
-    "image": null,
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8677486/box-for-oticon-alta2-iic-hearing-aids",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Box for Oticon Alta2 IIC Hearing Aids」（2018），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "smg-co8677506",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 2018,
-    "yearLabel": "2018",
-    "title": {
-      "zh": "英国科学博物馆计算档案：Box for Oticon IIC hearing aids",
-      "en": "Box for Oticon IIC hearing aids"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2019-9/15",
-    "mediaLayer": "external-dossier",
-    "image": null,
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8677506/box-for-oticon-iic-hearing-aids",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Box for Oticon IIC hearing aids」（2018），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "smg-co8677491",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 2018,
-    "yearLabel": "2018",
-    "title": {
-      "zh": "英国科学博物馆计算档案：Cleaning cloth for Oticon IIC hearing aids",
-      "en": "Cleaning cloth for Oticon IIC hearing aids"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2019-9/3",
-    "mediaLayer": "external-dossier",
-    "image": null,
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8677491/cleaning-cloth-for-oticon-iic-hearing-aids",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Cleaning cloth for Oticon IIC hearing aids」（2018），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
     }
   },
   {
@@ -3019,43 +2653,6 @@
     }
   },
   {
-    "id": "smg-co8677501",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 2018,
-    "yearLabel": "2018",
-    "title": {
-      "zh": "英国科学博物馆计算档案：Pack of batteries for Oticon IIC hearing aids",
-      "en": "Pack of batteries for Oticon IIC hearing aids"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2019-9/11",
-    "mediaLayer": "external-dossier",
-    "image": null,
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8677501/pack-of-batteries-for-oticon-iic-hearing-aids",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Pack of batteries for Oticon IIC hearing aids」（2018），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
     "id": "smg-co8694724",
     "branch": "computing",
     "zone": "silicon-supercomputing",
@@ -3088,43 +2685,6 @@
       "confidence": "low",
       "score": 0,
       "matched": []
-    }
-  },
-  {
-    "id": "smg-co8677498",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 2018,
-    "yearLabel": "2018",
-    "title": {
-      "zh": "英国科学博物馆计算档案：T-cap tool for Oticon IIC Hearing Aids",
-      "en": "T-cap tool for Oticon IIC Hearing Aids"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2019-9/8",
-    "mediaLayer": "external-dossier",
-    "image": null,
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8677498/t-cap-tool-for-oticon-iic-hearing-aids",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「T-cap tool for Oticon IIC Hearing Aids」（2018），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
     }
   },
   {
@@ -4182,43 +3742,6 @@
     }
   },
   {
-    "id": "smg-co34652",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1900,
-    "yearLabel": "1900",
-    "title": {
-      "zh": "英国科学博物馆计算档案：Commemorative medal depicting John Logie Baird",
-      "en": "Commemorative medal depicting John Logie Baird"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "1986-111",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/365/93/large_thumbnail_smg00110996.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co34652/commemorative-medal-depicting-john-logie-baird",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Commemorative medal depicting John Logie Baird」（1900），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
     "id": "smg-co537508",
     "branch": "computing",
     "zone": "silicon-supercomputing",
@@ -4496,43 +4019,6 @@
       "confidence": "low",
       "score": 0,
       "matched": []
-    }
-  },
-  {
-    "id": "smg-co5675",
-    "branch": "computing",
-    "zone": "silicon-supercomputing",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1990,
-    "yearLabel": "1990",
-    "title": {
-      "zh": "英国科学博物馆计算档案：'Fission' Board game",
-      "en": "'Fission' Board game"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "1990-511",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/58/166/large_thumbnail_1990_0511_0001.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co5675/fission-board-game",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「'Fission' Board game」（1990），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "iss"
-      ]
     }
   },
   {

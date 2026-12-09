@@ -487,40 +487,6 @@
     }
   },
   {
-    "id": "smg-co8366157",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 2010,
-    "yearLabel": "2010-2013",
-    "title": {
-      "zh": "'YouView' set top televi",
-      "en": "'YouView' set top television box, 2010-2013"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2014-111",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/66/303/large_thumbnail_2014_0111_0001__0001_.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8366157/youview-set-top-television-box-2010-2013",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「'YouView' set top television box, 2010-2013」（2010年）是互联网与人工智",
-    "tags": [
-      "互联网与人工智能"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
-    }
-  },
-  {
     "id": "smg-co8067297",
     "branch": "industrial",
     "zone": "photography-cinema",
@@ -2170,40 +2136,6 @@
       "matched": [
         "wide angle lens"
       ]
-    }
-  },
-  {
-    "id": "smg-co8366274",
-    "branch": "computing",
-    "zone": "internet-protocols-ai",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1967,
-    "yearLabel": "1967",
-    "title": {
-      "zh": "Technical script for 'Ou",
-      "en": "Technical script for 'Our World' television broadcast"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2014-113",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/524/975/large_thumbnail_2014_0113__0002_.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8366274/technical-script-for-our-world-television-broadcast",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "「Technical script for 'Our World' television broadcast」（1967",
-    "tags": [
-      "互联网与人工智能"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
     }
   },
   {

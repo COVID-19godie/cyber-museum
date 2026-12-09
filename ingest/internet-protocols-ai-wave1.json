@@ -1,0 +1,553 @@
+[
+  {
+    "id": "wd-q1240482",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1924,
+    "yearLabel": "1924",
+    "title": {
+      "zh": "Donald Davies：给分组交换起名的人",
+      "en": "Donald Davies"
+    },
+    "subtitle": {
+      "zh": "英国计算机科学家，NPL 分组交换的实现者与命名者（Wikidata Q1240482）",
+      "en": "British computer scientist (1924-2000)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1240482",
+    "wikidataQid": "Q1240482",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1240482",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "英国 NPL 独立提出并实现分组交换，创造了 packet 一词。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q92617",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1926,
+    "yearLabel": "1926",
+    "title": {
+      "zh": "Paul Baran：为核战设计的分布式网络",
+      "en": "Paul Baran"
+    },
+    "subtitle": {
+      "zh": "美国工程师，兰德公司的分布式网络与分组交换设计者（Wikidata Q92617）",
+      "en": "American engineer (1926–2011)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q92617",
+    "wikidataQid": "Q92617",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Baran.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q92617",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "兰德公司提出分布式节点与分组交换，目标是让网络在部分损毁后仍能通信。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q7439",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1953,
+    "yearLabel": "1953",
+    "title": {
+      "zh": "Richard Stallman：软件自由的立法者",
+      "en": "Richard Stallman"
+    },
+    "subtitle": {
+      "zh": "美国程序员，GNU 计划与 GPL 的发起人（Wikidata Q7439）",
+      "en": "American software freedom activist, short story writer and computer programmer, founder of the GNU project"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q7439",
+    "wikidataQid": "Q7439",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard%20Stallman%20Bologna%202024%20abc1.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q7439",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "发起 GNU 计划与 GPL，用版权条款反向保障用户运行、修改与再分发的自由。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q80",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1955,
+    "yearLabel": "1955",
+    "title": {
+      "zh": "Tim Berners-Lee：在 CERN 写出万维网",
+      "en": "Tim Berners-Lee"
+    },
+    "subtitle": {
+      "zh": "英国计算机科学家，万维网发明者（Wikidata Q80）",
+      "en": "English computer scientist (born 1955)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q80",
+    "wikidataQid": "Q80",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/LS3%204919%20%28cropped%29.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q80",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用 NeXT 工作站写出 HTTP、HTML 与第一个浏览器，并把规范无偿公开。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q177524",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1969,
+    "yearLabel": "1969",
+    "title": {
+      "zh": "ARPANET：分组交换的第一个网",
+      "en": "ARPANET"
+    },
+    "subtitle": {
+      "zh": "1969 年四节点联网的分组交换网络（Wikidata Q177524）",
+      "en": "early packet switching network (1969–1990)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q177524",
+    "wikidataQid": "Q177524",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Arpanet%20logical%20map%2C%20march%201977.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q177524",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "1969 年四节点联网，用分组交换取代电路交换，是今天互联网的直系祖先。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q1451440",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1969,
+    "yearLabel": "1969",
+    "title": {
+      "zh": "接口消息处理器：把主机从组网里解放",
+      "en": "Interface Message Processor"
+    },
+    "subtitle": {
+      "zh": "BBN 改造的小型机节点，主机接入网络的中介（Wikidata Q1451440）",
+      "en": "packet switching node used to interconnect participant networks to the ARPANET from the late 1960s to 1989"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1451440",
+    "wikidataQid": "Q1451440",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1451440",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "BBN 用 Honeywell 小型机改造成的网络节点，主机只需面对 IMP 而不必懂网络。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q8767",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1983,
+    "yearLabel": "1983",
+    "title": {
+      "zh": "DNS：把名字映射成地址",
+      "en": "Domain Name System"
+    },
+    "subtitle": {
+      "zh": "取代 hosts 文件的分布式层级命名系统（Wikidata Q8767）",
+      "en": "system to identify resources on a network"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q8767",
+    "wikidataQid": "Q8767",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q8767",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用分布式的层级命名取代 hosts 文件，让互联网可以无限扩张。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q1076638",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1983,
+    "yearLabel": "1983",
+    "title": {
+      "zh": "自由软件运动：把自由写进许可证",
+      "en": "free software movement"
+    },
+    "subtitle": {
+      "zh": "以四项自由为纲领的社会运动（Wikidata Q1076638）",
+      "en": "social and political movement"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1076638",
+    "wikidataQid": "Q1076638",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1076638",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以四项自由为纲领的社会运动，GNU 与 GPL 是其制度产物。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q42478",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1987,
+    "yearLabel": "1987",
+    "title": {
+      "zh": "Perl：把文本处理做到极致",
+      "en": "Perl"
+    },
+    "subtitle": {
+      "zh": "1987 年发布的文本处理语言，CGI 时代的默认选择（Wikidata Q42478）",
+      "en": "interpreted programming language first released in 1987"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q42478",
+    "wikidataQid": "Q42478",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Source%20code%20in%20Perl.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q42478",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "正则表达式与管道式语法，曾是 CGI 与系统管理的默认选择。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q11155",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1989,
+    "yearLabel": "1989",
+    "title": {
+      "zh": "BGP：自治系统之间的路由",
+      "en": "Border Gateway Protocol"
+    },
+    "subtitle": {
+      "zh": "运营商之间交换可达性的路径向量协议（Wikidata Q11155）",
+      "en": "protocol for communicating routing information on the Internet"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q11155",
+    "wikidataQid": "Q11155",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q11155",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用路径向量协议在运营商之间交换可达性，是互联网「网络之网」的黏合剂。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q466",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1989,
+    "yearLabel": "1989",
+    "title": {
+      "zh": "万维网：超文本遇上互联网",
+      "en": "World Wide Web"
+    },
+    "subtitle": {
+      "zh": "URL、HTTP 与 HTML 组成的超文本文档空间（Wikidata Q466）",
+      "en": "global system of interlinked hypertext documents accessed via the Internet"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q466",
+    "wikidataQid": "Q466",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alcal%C3%A1%20de%20Henares%20%28RPS%2008-04-2017%29%20Calle%20WWW%2C%20indicador.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q466",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "URL、HTTP 与 HTML 三件套，把互联网从文件传输变成可浏览的文档空间。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q1972984",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1990,
+    "yearLabel": "1990",
+    "title": {
+      "zh": "NeXTcube：万维网诞生于此",
+      "en": "NeXTcube"
+    },
+    "subtitle": {
+      "zh": "NeXT 的镁合金工作站，首个 Web 服务器运行于此（Wikidata Q1972984）",
+      "en": "high-end workstation computer by NeXT"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1972984",
+    "wikidataQid": "Q1972984",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/NEXT%20Cube-IMG%207154.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q1972984",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "镁合金立方机与 NeXTSTEP，Tim Berners-Lee 在它上面写出第一个 Web 服务器。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q14579",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1991,
+    "yearLabel": "1991",
+    "title": {
+      "zh": "Linux 内核：一个人的课余项目",
+      "en": "Linux kernel"
+    },
+    "subtitle": {
+      "zh": "Linus Torvalds 1991 年发布的类 Unix 内核（Wikidata Q14579）",
+      "en": "Unix-like operating system kernel, basis for all Linux operating systems"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q14579",
+    "wikidataQid": "Q14579",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Linux%205.13.5%20boot%20message%20screenshot.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q14579",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "Linus Torvalds 用 GPL 发布的内核，与 GNU 工具链合流，成为服务器与安卓的共同底座。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q28865",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1991,
+    "yearLabel": "1991",
+    "title": {
+      "zh": "Python：为可读性设计的语言",
+      "en": "Python"
+    },
+    "subtitle": {
+      "zh": "1991 年发布的通用语言，AI 与数据时代的胶水（Wikidata Q28865）",
+      "en": "general-purpose programming language"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q28865",
+    "wikidataQid": "Q28865",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CPT-TheoryOfComp-Binary-Search-Python.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q28865",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "缩进即语法、内置数据结构与庞大标准库，成为数据与 AI 时代的通用胶水。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q381047",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1993,
+    "yearLabel": "1993",
+    "title": {
+      "zh": "Mosaic：让浏览器走进普通人的桌面",
+      "en": "Mosaic"
+    },
+    "subtitle": {
+      "zh": "NCSA 的图文混排浏览器，首个支持内嵌图片（Wikidata Q381047）",
+      "en": "popular early web browser"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q381047",
+    "wikidataQid": "Q381047",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/NCSA%20Mosaic%20Browser%20Screenshot.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q381047",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "NCSA 的图文混排浏览器，首次支持内嵌图片，一年内用户从零到数百万。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q235419",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1994,
+    "yearLabel": "1994",
+    "title": {
+      "zh": "Netscape Navigator：浏览器大战的一方",
+      "en": "Netscape Navigator"
+    },
+    "subtitle": {
+      "zh": "1994 年 Netscape 的浏览器，代码开源后成为 Firefox 起点（Wikidata Q235419）",
+      "en": "web browser by Netscape released in 1994"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q235419",
+    "wikidataQid": "Q235419",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Netscape7.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q235419",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "一度占据九成市场，其代码开源后成为 Firefox 的起点。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q1130645",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 1998,
+    "yearLabel": "1998",
+    "title": {
+      "zh": "开源软件：换一种说法继续同一条路",
+      "en": "open-source software"
+    },
+    "subtitle": {
+      "zh": "1998 年提出的协作与商业友好话语体系（Wikidata Q1130645）",
+      "en": "software that anyone is free to use and redistribute in its current state with a permissive licence giving a libre access to its original source code (but not necessarily to modify it)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1130645",
+    "wikidataQid": "Q1130645",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ImageJScreenshot.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q1130645",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以「开放源代码」重新包装自由软件，更强调协作与商业可行性。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q197536",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2006,
+    "yearLabel": "2006",
+    "title": {
+      "zh": "深度学习：让特征自己长出来",
+      "en": "deep learning"
+    },
+    "subtitle": {
+      "zh": "多层表示学习，2006 年后成为主流范式（Wikidata Q197536）",
+      "en": "specialized form of machine learning that uses artificial neural networks to identify patterns in data"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q197536",
+    "wikidataQid": "Q197536",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Deep%20Learning.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q197536",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "多层网络配合预训练与大规模数据，把特征工程换成端到端的表示学习。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  },
+  {
+    "id": "wd-q28325009",
+    "branch": "computing",
+    "zone": "internet-protocols-ai",
+    "provenanceType": "authoritative",
+    "year": 2012,
+    "yearLabel": "2012",
+    "title": {
+      "zh": "AlexNet：深度学习的引爆点",
+      "en": "AlexNet"
+    },
+    "subtitle": {
+      "zh": "2012 年 ILSVRC 冠军，两块 GPU 训练的深层 CNN（Wikidata Q28325009）",
+      "en": "type of convolutional neural network"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q28325009",
+    "wikidataQid": "Q28325009",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q28325009",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "在 ImageNet 上把错误率从 26% 降到 15%，用两块 GPU 证明深层 CNN 的威力。",
+    "tags": [
+      "Wikidata",
+      "Computing",
+      "互联网协议、开源与人工智能"
+    ]
+  }
+]

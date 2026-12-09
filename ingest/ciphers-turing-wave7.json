@@ -70,43 +70,6 @@
     }
   },
   {
-    "id": "smg-co54582",
-    "branch": "computing",
-    "zone": "ciphers-turing",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1900,
-    "yearLabel": "1900",
-    "title": {
-      "zh": "英国科学博物馆计算档案：Kolzer Graw MkIII coding radiosonde, (German)",
-      "en": "Kolzer Graw MkIII coding radiosonde, (German)"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "1958-88",
-    "mediaLayer": "native-image",
-    "image": "https://coimages.sciencemuseumgroup.org.uk/331/50/large_thumbnail_smg00047844.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co54582/kolzer-graw-mkiii-coding-radiosonde-german",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Kolzer Graw MkIII coding radiosonde, (German)」（1900），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "radio"
-      ]
-    }
-  },
-  {
     "id": "smg-co233849",
     "branch": "industrial",
     "zone": "rail-maritime-transport",
@@ -178,78 +141,6 @@
       "matched": [
         "railway"
       ]
-    }
-  },
-  {
-    "id": "smg-co8068513",
-    "branch": "computing",
-    "zone": "ciphers-turing",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1996,
-    "yearLabel": "1996",
-    "title": {
-      "zh": "英国科学博物馆计算档案：Bedford-Bletchley 150 Special Staff Steam Train Ticket",
-      "en": "Bedford-Bletchley 150 Special Staff Steam Train Ticket"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2005-7545",
-    "mediaLayer": "external-dossier",
-    "image": null,
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8068513/bedford-bletchley-150-special-staff-steam-train-ticket",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Bedford-Bletchley 150 Special Staff Steam Train Ticket」（1996），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 1,
-      "matched": [
-        "ai"
-      ]
-    }
-  },
-  {
-    "id": "smg-co8098196",
-    "branch": "computing",
-    "zone": "ciphers-turing",
-    "museumId": "smg-uk",
-    "provenanceType": "authoritative",
-    "year": 1994,
-    "yearLabel": "1994",
-    "title": {
-      "zh": "英国科学博物馆计算档案：Driver's Log Book, Bletchley 1994",
-      "en": "Driver's Log Book, Bletchley 1994"
-    },
-    "subtitle": {
-      "zh": "英国科学博物馆集团（SMG）开放数字馆藏",
-      "en": "Science Museum Group UK Open Collection"
-    },
-    "institutionName": "Science Museum Group UK",
-    "accessionNumber": "2016-7118",
-    "mediaLayer": "external-dossier",
-    "image": null,
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://collection.sciencemuseumgroup.org.uk/objects/co8098196/drivers-log-book-bletchley-1994",
-    "license": "CC-BY-NC-SA / Open Data (SMG UK)",
-    "summaryZh": "收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Driver's Log Book, Bletchley 1994」（1994），呈现近代科学与计算与信息技术领域的关键演进。",
-    "tags": [
-      "SMG-UK",
-      "Computing"
-    ],
-    "_routing": {
-      "confidence": "low",
-      "score": 0,
-      "matched": []
     }
   },
   {

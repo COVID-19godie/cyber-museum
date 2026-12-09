@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-08T13:33:34.148Z",
+  "generatedAt": "2026-12-09T12:16:42.007Z",
   "repo": "COVID-19godie/cyber-museum",
   "studioHashRoute": "#/studio",
-  "totalIndexedExhibits": 22589,
+  "totalIndexedExhibits": 22305,
   "totalZones": 37,
   "openClaims": [],
   "topNeededZones": [
@@ -14,9 +14,9 @@
         "zh": "个人微机与图形界面黎明",
         "en": "Personal Computing & GUI"
       },
-      "currentCount": 655,
+      "currentCount": 436,
       "targetCount": 3000,
-      "gap": 2345,
+      "gap": 2564,
       "recommendedSources": [
         "CHM",
         "Living Computers",
@@ -47,9 +47,9 @@
         "zh": "本草图谱、植物标本与博物学",
         "en": "Botany & Natural History"
       },
-      "currentCount": 1946,
+      "currentCount": 1940,
       "targetCount": 4000,
-      "gap": 2054,
+      "gap": 2060,
       "recommendedSources": [
         "Smithsonian NMNH",
         "Kew Gardens",
@@ -64,9 +64,9 @@
         "zh": "晶体管、航天软件与超算",
         "en": "Silicon & Supercomputing"
       },
-      "currentCount": 527,
+      "currentCount": 501,
       "targetCount": 2500,
-      "gap": 1973,
+      "gap": 1999,
       "recommendedSources": [
         "CHM",
         "Smithsonian NMAH",

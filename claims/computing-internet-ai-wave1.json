@@ -1,0 +1,22 @@
+{
+  "id": "computing-internet-ai-wave1",
+  "branch": "computing",
+  "zone": "internet-protocols-ai",
+  "source": "Wikidata (CC0) 种子编排 + seed-wave.mjs 强制标签校验",
+  "scope": "互联网协议、开源与人工智能：分组交换到万维网、自由软件谱系与神经网络里程碑",
+  "status": "completed",
+  "assignee": "workbuddy-agent",
+  "assigneeType": "agent",
+  "targetItems": 41,
+  "ingestedItems": 41,
+  "updatedAt": "2026-12-09",
+  "expiresAt": "2026-12-16",
+  "rewardXpEstimate": 45,
+  "acceptanceCriteria": [
+    "38 件净新增：协议与基础设施、人物、开源项目、AI 模型与概念四类",
+    "QID 经 seed-wave.mjs resolve 英文标签校验 ≥0.9，同形歧义逐条人工钉死",
+    "副标题为中文展签，年份取标准发布年 / 论文年",
+    "不与既有 332 件馆藏重复，通过 validate:archives 与 build"
+  ],
+  "notes": "该展区缺口 1668，为计算机分支第二大缺口，本轮先补协议与 AI 两条主脉。"
+}

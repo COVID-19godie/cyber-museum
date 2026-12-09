@@ -13872,43 +13872,6 @@
     }
   },
   {
-    "id": "wellcome-psz55th2",
-    "branch": "computing",
-    "zone": "ciphers-turing",
-    "museumId": "wellcome-collection",
-    "provenanceType": "authoritative",
-    "year": 1829,
-    "yearLabel": "1829",
-    "title": {
-      "zh": "威康医学档案：Philipp Lorenz Geiger. Line engraving by F. Rosmaesler after J.W.C. Roux, 1829.",
-      "en": "Philipp Lorenz Geiger. Line engraving by F. Rosmaesler after J.W.C. Roux, 1829."
-    },
-    "subtitle": {
-      "zh": "威康收藏馆（Wellcome Collection）开放医学影像档案",
-      "en": "Wellcome Collection Open Medical Archive"
-    },
-    "institutionName": "Wellcome Collection",
-    "accessionNumber": "psz55th2",
-    "mediaLayer": "native-image",
-    "image": "https://iiif.wellcomecollection.org/image/V0002204/full/800,/0/default.jpg",
-    "model3d": null,
-    "embedUrl": null,
-    "officialPage": "https://wellcomecollection.org/works/rg2g5b85",
-    "license": "Public Domain Mark",
-    "summaryZh": "收录自伦敦威康收藏馆（Wellcome Collection）开放医学数字档案的「Philipp Lorenz Geiger. Line engraving by F. Rosmaesler after J.W.C. Roux, 1829.」，以 PDM 协议开放研究。",
-    "tags": [
-      "Wellcome",
-      "Medical"
-    ],
-    "_routing": {
-      "confidence": "medium",
-      "score": 2,
-      "matched": [
-        "lorenz"
-      ]
-    }
-  },
-  {
     "id": "wellcome-nknf4t2x",
     "branch": "instruments",
     "zone": "electromagnetism-nuclear",
