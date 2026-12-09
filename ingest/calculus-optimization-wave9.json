@@ -1,0 +1,1365 @@
+[
+  {
+    "id": "wd-q200125",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1654,
+    "yearLabel": "1654",
+    "title": {
+      "zh": "数学期望与分赌注问题",
+      "en": "expectation"
+    },
+    "subtitle": {
+      "zh": "帕斯卡与费马的分赌注定价（Wikidata Q200125）",
+      "en": "long-run average value of a random variable"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q200125",
+    "wikidataQid": "Q200125",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q200125",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "随机变量的加权平均；帕斯卡与费马在分赌注问题中首次以期望定价，奠定概率论的运算对象。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q29175",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1665,
+    "yearLabel": "1665",
+    "title": {
+      "zh": "导数与瞬时变化率",
+      "en": "derivative"
+    },
+    "subtitle": {
+      "zh": "增量之比的极限与切线斜率（Wikidata Q29175）",
+      "en": "instantaneous rate of change (mathematics)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q29175",
+    "wikidataQid": "Q29175",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tangent%20to%20a%20curve.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q29175",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "函数增量与自变量增量之比的极限，给出瞬时变化率与切线斜率，是微分学的中心对象。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q1217677",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1668,
+    "yearLabel": "1668",
+    "title": {
+      "zh": "微积分基本定理",
+      "en": "Fundamental theorem of calculus"
+    },
+    "subtitle": {
+      "zh": "微分与积分互为逆运算（Wikidata Q1217677）",
+      "en": "calculus theorem describing the duality of differentiation and integration"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1217677",
+    "wikidataQid": "Q1217677",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1217677",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "微分与积分互为逆运算，把求面积化为一句话的求原函数，是微积分从技巧变成可运算体系的枢纽。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q207455",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1670,
+    "yearLabel": "1670",
+    "title": {
+      "zh": "链式法则",
+      "en": "chain rule"
+    },
+    "subtitle": {
+      "zh": "复合函数求导与反向传播原型（Wikidata Q207455）",
+      "en": "method of differentiating composed functions"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q207455",
+    "wikidataQid": "Q207455",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q207455",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "复合函数的导数等于外导数乘内导数，把变化率沿依赖链逐层传播，是反向传播算法的数学原型。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q190557",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1696,
+    "yearLabel": "1696",
+    "title": {
+      "zh": "洛必达法则",
+      "en": "L'Hôpital's rule"
+    },
+    "subtitle": {
+      "zh": "用导数之比处理未定式（Wikidata Q190557）",
+      "en": "rule that uses derivatives to help evaluate limits involving indeterminate forms"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q190557",
+    "wikidataQid": "Q190557",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Guillaume%20de%20l%27H%C3%B4pital.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q190557",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以导数之比的极限计算 0/0 与 ∞/∞ 型未定式，由洛必达据与伯努利的通信整理发表。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q1137206",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1715,
+    "yearLabel": "1715",
+    "title": {
+      "zh": "泰勒定理与余项",
+      "en": "Taylor's theorem"
+    },
+    "subtitle": {
+      "zh": "多项式逼近与余项误差界（Wikidata Q1137206）",
+      "en": "approximation of a function by a truncated power series"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1137206",
+    "wikidataQid": "Q1137206",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1137206",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用多项式逼近函数并给出余项，把局部行为转化为可计算的误差界，是数值方法与渐近分析的基石。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q190573",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1729,
+    "yearLabel": "1729",
+    "title": {
+      "zh": "Γ 函数：阶乘的连续化",
+      "en": "Gamma function"
+    },
+    "subtitle": {
+      "zh": "阶乘在复数域上的推广（Wikidata Q190573）",
+      "en": "extension of the factorial function, with its argument shifted down by 1, to real and complex numbers"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q190573",
+    "wikidataQid": "Q190573",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Complex%20gamma.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q190573",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把阶乘推广到复数域的积分定义，满足 Γ(n)=(n−1)!，是特殊函数、概率分布与数论的共同基石。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q470877",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1730,
+    "yearLabel": "1730",
+    "title": {
+      "zh": "斯特林近似",
+      "en": "Stirling's approximation"
+    },
+    "subtitle": {
+      "zh": "n! 的 √(2πn)(n/e)ⁿ 近似（Wikidata Q470877）",
+      "en": "approximation for factorials"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q470877",
+    "wikidataQid": "Q470877",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mplwp%20factorial%20gamma%20stirling.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q470877",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以 √(2πn)(n/e)^n 逼近 n!，给出阶乘的对数增长率，是概率估计与算法复杂度分析的常用工具。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q860609",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1748,
+    "yearLabel": "1748",
+    "title": {
+      "zh": "生成函数",
+      "en": "generating function"
+    },
+    "subtitle": {
+      "zh": "用幂级数系数编码数列（Wikidata Q860609）",
+      "en": "formal power series with coefficients that encode information about a sequence"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q860609",
+    "wikidataQid": "Q860609",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q860609",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用幂级数系数编码数列，把组合计数与递推关系转成函数方程，欧拉以此解决大量整数分拆问题。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q210857",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1760,
+    "yearLabel": "1760",
+    "title": {
+      "zh": "卷积",
+      "en": "convolution"
+    },
+    "subtitle": {
+      "zh": "翻转平移后的乘积积分（Wikidata Q210857）",
+      "en": "binary mathematical operation on functions, defined as the integral of the product of two functions after one is reflected about the y-axis and shifted, evaluated for all values of shift, producing the convolution function"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q210857",
+    "wikidataQid": "Q210857",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Convolution%20with%20stride%3D3.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q210857",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "两函数翻转平移后的乘积积分，描述线性时不变系统的输出，也是独立随机变量之和的分布运算。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q327069",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1763,
+    "yearLabel": "1763",
+    "title": {
+      "zh": "条件概率与贝叶斯合成",
+      "en": "conditional probability"
+    },
+    "subtitle": {
+      "zh": "贝叶斯定理与后验更新（Wikidata Q327069）",
+      "en": "measure of likelihood of an event when another event is known to have occurred"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q327069",
+    "wikidataQid": "Q327069",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Conditional%20probability.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q327069",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "在已知事件发生下重新归一化的概率，贝叶斯定理由此把先验与似然合成为后验，成为现代推断的骨架。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q468881",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1772,
+    "yearLabel": "1772",
+    "title": {
+      "zh": "B 函数",
+      "en": "Beta function"
+    },
+    "subtitle": {
+      "zh": "与 Γ 函数相连的积分定义（Wikidata Q468881）",
+      "en": "mathematical function"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q468881",
+    "wikidataQid": "Q468881",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/BetaFuncDemo.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q468881",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "由两个幂函数乘积的积分定义，与 Γ 函数以 B(p,q)=Γ(p)Γ(q)/Γ(p+q) 相连，常见于贝叶斯先验。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q215405",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1782,
+    "yearLabel": "1782",
+    "title": {
+      "zh": "勒让德多项式",
+      "en": "Legendre polynomial"
+    },
+    "subtitle": {
+      "zh": "球坐标势问题的正交多项式（Wikidata Q215405）",
+      "en": "solutions to Legendre's differential equation"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q215405",
+    "wikidataQid": "Q215405",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q215405",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "勒让德方程的正交多项式解，用于球坐标下势函数的多极展开与高斯求积的节点选取。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q468391",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1817,
+    "yearLabel": "1817",
+    "title": {
+      "zh": "波尔查诺-魏尔斯特拉斯定理",
+      "en": "Bolzano–Weierstrass theorem"
+    },
+    "subtitle": {
+      "zh": "有界数列必有收敛子列（Wikidata Q468391）",
+      "en": "theorem about convergence in a finite-dimensional Euclidean space"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q468391",
+    "wikidataQid": "Q468391",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q468391",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "有界实数列必有收敛子列，是紧性概念在一维的原型，也是连续函数性质的证明基础。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q217847",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1821,
+    "yearLabel": "1821",
+    "title": {
+      "zh": "柯西序列与收敛判据",
+      "en": "Cauchy sequence"
+    },
+    "subtitle": {
+      "zh": "不依赖极限值的收敛判据（Wikidata Q217847）",
+      "en": "sequence whose elements become arbitrarily close to each other"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q217847",
+    "wikidataQid": "Q217847",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q217847",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "项间距离随指标增大而任意小的序列，在实数中必收敛，给出不依赖极限值的收敛判据，也是完备化的起点。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q33540",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1821,
+    "yearLabel": "1821",
+    "title": {
+      "zh": "函数极限与 ε-δ 语言",
+      "en": "limit of a function"
+    },
+    "subtitle": {
+      "zh": "ε-δ 语言下的严格极限（Wikidata Q33540）",
+      "en": "point to which functions converge in analysis"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q33540",
+    "wikidataQid": "Q33540",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q33540",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "自变量趋近某点时函数值趋近的定值；柯西与魏尔斯特拉斯用 ε-δ 把它变成可证明的严格陈述。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q170058",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1821,
+    "yearLabel": "1821",
+    "title": {
+      "zh": "连续函数",
+      "en": "continuous function"
+    },
+    "subtitle": {
+      "zh": "极限等于函数值的映射（Wikidata Q170058）",
+      "en": "function such that the preimage of an open set is open"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q170058",
+    "wikidataQid": "Q170058",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q170058",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "极限等于函数值的映射，介值定理与最值定理随之成立，是拓扑与分析共同的起点。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q189136",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1823,
+    "yearLabel": "1823",
+    "title": {
+      "zh": "中值定理",
+      "en": "Mean value theorem"
+    },
+    "subtitle": {
+      "zh": "瞬时变化率等于平均变化率（Wikidata Q189136）",
+      "en": "on the existence of a tangent to an arc parallel to the line through its endpoints"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q189136",
+    "wikidataQid": "Q189136",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mittelwertsatz3.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q189136",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "存在一点使瞬时变化率等于平均变化率，是柯西严格化分析后的核心工具，支撑泰勒展开与误差估计。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q219637",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1824,
+    "yearLabel": "1824",
+    "title": {
+      "zh": "贝塞尔函数",
+      "en": "Bessel function"
+    },
+    "subtitle": {
+      "zh": "柱坐标下的径向振动解（Wikidata Q219637）",
+      "en": "families of solutions to related differential equations"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q219637",
+    "wikidataQid": "Q219637",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bessel%20Functions%20%281st%20Kind%2C%20n%3D0%2C1%2C2%29.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q219637",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "贝塞尔方程的解，刻画圆膜振动、热传导与电磁波在柱坐标下的径向行为。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q378435",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1828,
+    "yearLabel": "1828",
+    "title": {
+      "zh": "格林函数",
+      "en": "Green's function"
+    },
+    "subtitle": {
+      "zh": "线性算子的脉冲响应（Wikidata Q378435）",
+      "en": "Green's functions"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q378435",
+    "wikidataQid": "Q378435",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q378435",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "线性微分算子的脉冲响应，把非齐次方程的解写成源与格林函数的卷积，是场论与边值问题的通用工具。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q1154082",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1836,
+    "yearLabel": "1836",
+    "title": {
+      "zh": "施图姆-刘维尔理论",
+      "en": "Sturm–Liouville theory"
+    },
+    "subtitle": {
+      "zh": "二阶自伴本征值问题（Wikidata Q1154082）",
+      "en": "theory of 2nd‐order linear ODEs that are eigenvalue equations of the operator 𝑤(𝑥)⁻¹((d∕d𝑥)𝑝(𝑥)d∕d𝑥+𝑞(𝑥))"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1154082",
+    "wikidataQid": "Q1154082",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1154082",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把二阶线性微分方程的本征值问题化为自伴算子，保证本征函数正交完备，统一了傅里叶与勒让德展开。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q1411887",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1847,
+    "yearLabel": "1847",
+    "title": {
+      "zh": "一致收敛",
+      "en": "uniform convergence"
+    },
+    "subtitle": {
+      "zh": "保持连续、可积与可微的收敛（Wikidata Q1411887）",
+      "en": "mode of convergence of a function sequence"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1411887",
+    "wikidataQid": "Q1411887",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1411887",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "函数列对整个定义域以同一速率收敛，保证极限保持连续、可积与可微，纠正了逐点收敛的陷阱。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q619458",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1855,
+    "yearLabel": "1855",
+    "title": {
+      "zh": "正交多项式",
+      "en": "orthogonal polynomials"
+    },
+    "subtitle": {
+      "zh": "三项递推与数值积分节点（Wikidata Q619458）",
+      "en": "set of polynomials where any two are orthogonal to each other"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q619458",
+    "wikidataQid": "Q619458",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q619458",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "关于某权函数两两正交的多项式族，满足三项递推，是谱方法、数值积分与逼近论的基础。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q1420659",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1925,
+    "yearLabel": "1925",
+    "title": {
+      "zh": "费雪信息与克拉美-罗界",
+      "en": "Fisher information"
+    },
+    "subtitle": {
+      "zh": "估计方差下界与统计流形度量（Wikidata Q1420659）",
+      "en": "way of measuring the amount of information that an observable random variable carries about an unknown parameter of a distribution that models it"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1420659",
+    "wikidataQid": "Q1420659",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1420659",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "对数似然对参数的二阶敏感度，给出无偏估计方差的下界，并定义统计流形上的黎曼度量。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q176623",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1933,
+    "yearLabel": "1933",
+    "title": {
+      "zh": "随机变量与概率的公理化",
+      "en": "random variable"
+    },
+    "subtitle": {
+      "zh": "柯尔莫哥洛夫的测度论定义（Wikidata Q176623）",
+      "en": "variable representing a random phenomenon"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q176623",
+    "wikidataQid": "Q176623",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Random%20Variable%20as%20a%20Function-en.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q176623",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "从样本空间到实数的可测函数；柯尔莫哥洛夫以测度论给出公理化定义，使概率成为严格的数学分支。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q1535924",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1944,
+    "yearLabel": "1944",
+    "title": {
+      "zh": "信赖域方法",
+      "en": "trust region"
+    },
+    "subtitle": {
+      "zh": "限定步长的二次模型优化（Wikidata Q1535924）",
+      "en": "term used in mathematical optimization"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1535924",
+    "wikidataQid": "Q1535924",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1535924",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "在当前点附近限定信赖半径，用二次模型求步长并按实际下降调整半径，比线搜索更稳健。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q135810",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1947,
+    "yearLabel": "1947",
+    "title": {
+      "zh": "Z 变换",
+      "en": "Z-transform"
+    },
+    "subtitle": {
+      "zh": "离散序列的幂级数与差分方程（Wikidata Q135810）",
+      "en": "Mathematical transform which converts signals from the time domain to the frequency domain"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q135810",
+    "wikidataQid": "Q135810",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q135810",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "离散序列的幂级数表示，把差分方程化为代数方程，是数字滤波与控制系统设计的标准工具。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q2275559",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1947,
+    "yearLabel": "1947",
+    "title": {
+      "zh": "对偶问题与强对偶",
+      "en": "duality"
+    },
+    "subtitle": {
+      "zh": "把原问题转为下界最大化（Wikidata Q2275559）",
+      "en": "term in mathematical optimization theory"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2275559",
+    "wikidataQid": "Q2275559",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2275559",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把原优化问题转为下界最大化的问题，凸条件下强对偶成立，为算法设计与最优性证书提供理论基础。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q204570",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1948,
+    "yearLabel": "1948",
+    "title": {
+      "zh": "香农熵",
+      "en": "information entropy"
+    },
+    "subtitle": {
+      "zh": "−Σp log p 与信源编码下界（Wikidata Q204570）",
+      "en": "expected value of the amount of information delivered by a message"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q204570",
+    "wikidataQid": "Q204570",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q204570",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "香农以 −Σp log p 度量随机变量的不确定度，给出信源编码的下界，是信息论与统计学习的基石。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q1971426",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1950,
+    "yearLabel": "1950",
+    "title": {
+      "zh": "最优控制",
+      "en": "optimal control"
+    },
+    "subtitle": {
+      "zh": "在状态方程约束下最小化代价（Wikidata Q1971426）",
+      "en": "mathematical optimization method for deriving control policies"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1971426",
+    "wikidataQid": "Q1971426",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1971426",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "在状态方程约束下选择控制律使代价最小，线性二次型与最大值原理构成其两大支柱。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q3278015",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1950,
+    "yearLabel": "1950",
+    "title": {
+      "zh": "线搜索",
+      "en": "line search"
+    },
+    "subtitle": {
+      "zh": "Armijo / Wolfe 条件下的步长选择（Wikidata Q3278015）",
+      "en": "optimization algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q3278015",
+    "wikidataQid": "Q3278015",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q3278015",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "沿搜索方向选择步长以满足 Armijo 或 Wolfe 条件，保证充分下降与全局收敛，是梯度类算法的外层组件。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q1539564",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1950,
+    "yearLabel": "1950",
+    "title": {
+      "zh": "重要性采样",
+      "en": "importance sampling"
+    },
+    "subtitle": {
+      "zh": "按权重修正期望的采样法（Wikidata Q1539564）",
+      "en": "distribution estimation technique"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1539564",
+    "wikidataQid": "Q1539564",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1539564",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "从易采样分布抽取并按权重修正期望，是蒙特卡洛方差缩减与序列滤波的基本手段。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q255166",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1951,
+    "yearLabel": "1951",
+    "title": {
+      "zh": "KL 散度与相对熵",
+      "en": "Kullback–Leibler divergence"
+    },
+    "subtitle": {
+      "zh": "相对熵与变分推断的目标函数（Wikidata Q255166）",
+      "en": "measurement of how one probability distribution is different from a second, reference probability distribution"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q255166",
+    "wikidataQid": "Q255166",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q255166",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "两个分布的相对熵，非负且不对称，衡量用错分布编码的额外代价，是变分推断与语言模型的目标函数。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q3491629",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1956,
+    "yearLabel": "1956",
+    "title": {
+      "zh": "庞特里亚金最大值原理",
+      "en": "Pontryagin's maximum principle"
+    },
+    "subtitle": {
+      "zh": "哈密顿量与协态方程（Wikidata Q3491629）",
+      "en": "principle in optimal control theory for best way to change state in a dynamical system"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q3491629",
+    "wikidataQid": "Q3491629",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q3491629",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以哈密顿量与协态方程给出最优控制的必要条件，把变分法推广到带状态约束的控制系统。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q2520550",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1960,
+    "yearLabel": "1960",
+    "title": {
+      "zh": "线性二次型调节器（LQR）",
+      "en": "linear-quadratic regulator"
+    },
+    "subtitle": {
+      "zh": "黎卡提方程与最优反馈增益（Wikidata Q2520550）",
+      "en": "linear optimal control technique"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2520550",
+    "wikidataQid": "Q2520550",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2520550",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以二次代价与线性动力学求最优反馈增益，通过黎卡提方程求解，是工程控制最常用的设计方法。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q7631150",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1960,
+    "yearLabel": "1960",
+    "title": {
+      "zh": "次梯度法",
+      "en": "subgradient method"
+    },
+    "subtitle": {
+      "zh": "不可微凸函数的递减步长迭代（Wikidata Q7631150）",
+      "en": "concept in convex optimization mathematics"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q7631150",
+    "wikidataQid": "Q7631150",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q7631150",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用次梯度替代梯度处理不可微凸函数，以递减步长保证收敛，是早期大规模优化的主力方法。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q3798604",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1960,
+    "yearLabel": "1960",
+    "title": {
+      "zh": "信息几何",
+      "en": "information geometry"
+    },
+    "subtitle": {
+      "zh": "以费雪信息为度量的统计流形（Wikidata Q3798604）",
+      "en": "field that applies the techniques of differential geometry to study probability theory and statistics"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q3798604",
+    "wikidataQid": "Q3798604",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q3798604",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把概率分布族视为黎曼流形，以费雪信息为度量、用对偶联络统一估计、散度与学习算法。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q5168004",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1970,
+    "yearLabel": "1970",
+    "title": {
+      "zh": "坐标下降法",
+      "en": "coordinate descent"
+    },
+    "subtitle": {
+      "zh": "逐坐标最小化的稀疏优化（Wikidata Q5168004）",
+      "en": "mathematical agorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q5168004",
+    "wikidataQid": "Q5168004",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q5168004",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "每次只沿一个坐标最小化，简单且内存友好，在稀疏回归与支持向量机中被证明极为高效。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q905988",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1973,
+    "yearLabel": "1973",
+    "title": {
+      "zh": "布伦特法（求根与一维搜索）",
+      "en": "Brent's method"
+    },
+    "subtitle": {
+      "zh": "二分、割线与逆二次插值的混合求根（Wikidata Q905988）",
+      "en": "root-finding algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q905988",
+    "wikidataQid": "Q905988",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q905988",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "结合二分、割线与逆二次插值的求根算法，保证收敛且速度接近割线法，是数值优化一维搜索的常用实现。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q46625476",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1975,
+    "yearLabel": "1975",
+    "title": {
+      "zh": "交替方向乘子法（ADMM）",
+      "en": "alternating direction method of multipliers"
+    },
+    "subtitle": {
+      "zh": "增广拉格朗日与变量分裂（Wikidata Q46625476）",
+      "en": "alternating direction method of multipliers"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q46625476",
+    "wikidataQid": "Q46625476",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q46625476",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以增广拉格朗日分裂变量交替更新，把大规模凸问题拆成可并行的小块，广泛用于分布式优化与影像重建。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q17086765",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1980,
+    "yearLabel": "1980",
+    "title": {
+      "zh": "近端梯度法",
+      "en": "proximal gradient method"
+    },
+    "subtitle": {
+      "zh": "梯度步加近端映射的非光滑优化（Wikidata Q17086765）",
+      "en": "Form of projection"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q17086765",
+    "wikidataQid": "Q17086765",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q17086765",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "对可微部分做梯度步、对非光滑部分做近端映射，统一处理 Lasso 与全变差等正则化问题。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q6549489",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1980,
+    "yearLabel": "1980",
+    "title": {
+      "zh": "有限内存 BFGS（L-BFGS）",
+      "en": "Limited-memory BFGS"
+    },
+    "subtitle": {
+      "zh": "低内存拟牛顿与曲率对（Wikidata Q6549489）",
+      "en": "optimization algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q6549489",
+    "wikidataQid": "Q6549489",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q6549489",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "只保存最近若干步的曲率对来近似逆海森矩阵，以 O(n) 内存实现拟牛顿收敛速度，是大规模优化的默认选择。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q1191905",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1984,
+    "yearLabel": "1984",
+    "title": {
+      "zh": "吉布斯采样",
+      "en": "Gibbs sampling"
+    },
+    "subtitle": {
+      "zh": "逐坐标条件分布抽样（Wikidata Q1191905）",
+      "en": "algorithm"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1191905",
+    "wikidataQid": "Q1191905",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1191905",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "逐坐标从条件分布抽样构造马尔可夫链，以不变分布逼近联合后验，是贝叶斯计算的经典算法。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q1639846",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1987,
+    "yearLabel": "1987",
+    "title": {
+      "zh": "哈密顿蒙特卡洛",
+      "en": "Hamiltonian Monte Carlo"
+    },
+    "subtitle": {
+      "zh": "借梯度与动力学提议样本（Wikidata Q1639846）",
+      "en": "numerical integration method"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1639846",
+    "wikidataQid": "Q1639846",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1639846",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "借用哈密顿动力学与梯度信息提议远距离样本，显著降低随机游走的自相关，是概率编程的默认采样器。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q7915794",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1990,
+    "yearLabel": "1990",
+    "title": {
+      "zh": "变分推断与 ELBO",
+      "en": "variational Bayesian methods"
+    },
+    "subtitle": {
+      "zh": "最大化 ELBO 的后验逼近（Wikidata Q7915794）",
+      "en": "mathematical methods used in Bayesian inference and machine learning"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q7915794",
+    "wikidataQid": "Q7915794",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q7915794",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用可解分布族逼近后验，把推断化为最大化证据下界（ELBO）的优化问题，是贝叶斯深度学习的主力方法。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q51676168",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 1998,
+    "yearLabel": "1998",
+    "title": {
+      "zh": "自然梯度",
+      "en": "natural gradient"
+    },
+    "subtitle": {
+      "zh": "费雪度量下的最速下降（Wikidata Q51676168）",
+      "en": "natural gradient"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q51676168",
+    "wikidataQid": "Q51676168",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q51676168",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "在参数空间的费雪信息度量下取最速下降方向，使更新与参数化无关，是变分推断与强化学习中的二阶方法。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  },
+  {
+    "id": "wd-q140621489",
+    "branch": "algorithms",
+    "zone": "calculus-optimization",
+    "provenanceType": "authoritative",
+    "year": 2011,
+    "yearLabel": "2011",
+    "title": {
+      "zh": "AdaGrad：自适应学习率的开端",
+      "en": "AdaGrad"
+    },
+    "subtitle": {
+      "zh": "梯度平方和归一化的自适应步长（Wikidata Q140621489）",
+      "en": "family of sub-gradient algorithms for stochastic optimization."
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q140621489",
+    "wikidataQid": "Q140621489",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q140621489",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "按历史梯度平方和逐维缩放步长，使稀疏特征获得更大更新，开创了自适应学习率方法一族。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "微积分、概率与最优化"
+    ]
+  }
+]
