@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>薄膜干涉截面演示</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+        .light-ray {
+            animation: pulse 2s infinite;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 flex items-center justify-center min-h-screen p-4">
+
+    <div class="bg-white p-8 rounded-2xl shadow-xl max-w-4xl w-full">
+        <h1 class="text-2xl font-bold text-gray-800 mb-6 text-center">产生变间距干涉条纹的薄膜截面</h1>
+        
+        <div class="flex justify-center border border-gray-200 rounded-lg bg-white overflow-hidden p-4">
+            <svg width="700" height="450" viewBox="0 0 700 450" xmlns="http://www.w3.org/2000/svg">
+                <!-- 定义渐变和箭头 -->
+                <defs>
+                    <linearGradient id="glassGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.8"/>
+                        <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.9"/>
+                    </linearGradient>
+                    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+                        <path d="M 0 0 L 10 5 L 0 10 z" fill="#fbbf24" />
+                    </marker>
+                    <marker id="axis-arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 0 L 10 5 L 0 10 z" fill="#374151" />
+                    </marker>
+                </defs>
+
+                <!-- 坐标系 -->
+                <!-- X轴 -->
+                <line x1="80" y1="250" x2="680" y2="250" stroke="#374151" stroke-width="2" marker-end="url(#axis-arrow)" />
+                <text x="670" y="275" font-family="sans-serif" font-size="16" fill="#374151" font-style="italic">x</text>
+                
+                <!-- 辅助虚线表示厚度增加 -->
+                <path d="M 100,250 L 100,60" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5,5" marker-end="url(#axis-arrow)" />
+                <text x="75" y="70" font-family="sans-serif" font-size="16" fill="#374151" font-style="italic">d</text>
+                <text x="65" y="245" font-family="sans-serif" font-size="16" fill="#374151">O</text>
+
+                <!-- 玻璃/薄膜本体 (斜率逐渐增大的下凸曲线) -->
+                <!-- 起点(100,250), 终点(600,80), 控制点(350,250) 形成抛物线形 -->
+                <path d="M 100,250 L 600,250 L 600,80 Q 350,250 100,250 Z" fill="url(#glassGrad)" stroke="#0284c7" stroke-width="2"/>
+                
+                <!-- 标注文本 -->
+                <text x="350" y="235" font-family="sans-serif" font-size="14" fill="#0369a1" text-anchor="middle">透明薄膜 (厚度 d 的斜率逐渐增大)</text>
+
+                <!-- 入射光线 -->
+                <g class="light-ray" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow)">
+                    <line x1="150" y1="30" x2="150" y2="220" />
+                    <line x1="250" y1="30" x2="250" y2="190" />
+                    <line x1="350" y1="30" x2="350" y2="160" />
+                    <line x1="450" y1="30" x2="450" y2="125" />
+                    <line x1="550" y1="30" x2="550" y2="90" />
+                </g>
+                <text x="350" y="20" font-family="sans-serif" font-size="14" fill="#d97706" text-anchor="middle">平行单色光垂直照射</text>
+
+                <!-- 观察到的干涉条纹区 -->
+                <text x="50" y="340" font-family="sans-serif" font-size="14" fill="#4b5563">观察到的</text>
+                <text x="50" y="360" font-family="sans-serif" font-size="14" fill="#4b5563">干涉条纹:</text>
+
+                <g transform="translate(0, 320)">
+                    <!-- 白色底板 -->
+                    <rect x="100" y="0" width="500" height="50" fill="white" stroke="#d1d5db" stroke-width="1"/>
+                    
+                    <!-- 动态计算的暗条纹 (随 x^2 增加，间距变密) -->
+                    <!-- 这些 rect 模拟了原题图中左宽右窄的条纹特征 -->
+                    <rect x="100" y="0" width="45" height="50" fill="black" />
+                    <rect x="210" y="0" width="26" height="50" fill="black" />
+                    <rect x="268" y="0" width="20" height="50" fill="black" />
+                    <rect x="312" y="0" width="16" height="50" fill="black" />
+                    <rect x="350" y="0" width="14" height="50" fill="black" />
+                    <rect x="382" y="0" width="12" height="50" fill="black" />
+                    <rect x="410" y="0" width="11" height="50" fill="black" />
+                    <rect x="436" y="0" width="10" height="50" fill="black" />
+                    <rect x="460" y="0" width="9" height="50" fill="black" />
+                    <rect x="482" y="0" width="9" height="50" fill="black" />
+                    <rect x="503" y="0" width="8" height="50" fill="black" />
+                    <rect x="522" y="0" width="8" height="50" fill="black" />
+                    <rect x="541" y="0" width="7" height="50" fill="black" />
+                    <rect x="558" y="0" width="7" height="50" fill="black" />
+                    <rect x="575" y="0" width="7" height="50" fill="black" />
+                    <rect x="591" y="0" width="6" height="50" fill="black" />
+                </g>
+
+                <!-- 连接线与解释说明 -->
+                <!-- 左侧宽间距 -->
+                <path d="M 125,260 L 125,310" stroke="#ef4444" stroke-width="1" stroke-dasharray="3,3" />
+                <path d="M 223,260 L 223,310" stroke="#ef4444" stroke-width="1" stroke-dasharray="3,3" />
+                <path d="M 125,285 L 223,285" stroke="#ef4444" stroke-width="1.5" marker-start="url(#axis-arrow)" marker-end="url(#axis-arrow)" />
+                <text x="174" y="305" font-family="sans-serif" font-size="12" fill="#ef4444" text-anchor="middle">Δx 较大</text>
+
+                <!-- 右侧窄间距 -->
+                <path d="M 507,260 L 507,310" stroke="#ef4444" stroke-width="1" stroke-dasharray="3,3" />
+                <path d="M 526,260 L 526,310" stroke="#ef4444" stroke-width="1" stroke-dasharray="3,3" />
+                <path d="M 507,285 L 526,285" stroke="#ef4444" stroke-width="1.5" />
+                <text x="516" y="305" font-family="sans-serif" font-size="12" fill="#ef4444" text-anchor="middle">Δx小</text>
+
+                <!-- 结论框 -->
+                <rect x="150" y="390" width="400" height="50" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+                <text x="350" y="420" font-family="sans-serif" font-size="15" fill="#92400e" text-anchor="middle">结论：厚度 d 的增加越快（斜率增大），条纹越密集。</text>
+
+            </svg>
+        </div>
+        
+        <div class="mt-6 text-gray-700 space-y-3">
+            <p><strong>图像解析：</strong></p>
+            <ul class="list-disc pl-5 space-y-1">
+                <li>如上图所示，这就是你选择的 <strong>图 D</strong> 的实际物理截面。</li>
+                <li>薄膜的表面是一个向上的弧面（类似于抛物线）。越往右侧（$x$ 越大），它的表面越陡峭。</li>
+                <li>因为表面变陡，光束稍微往右移动一点点距离（小的 $\Delta x$），厚度就会增加所需的半波长 $\Delta d$。这就是为什么条纹在右侧会变得密密麻麻的原因。</li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>

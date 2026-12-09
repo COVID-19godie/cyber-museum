@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>分段控制：竖直上抛仿真</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f9;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background: white;
+            padding: 25px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 700px;
+        }
+        canvas {
+            background-color: #eef;
+            border: 2px solid #444;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .controls {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            align-items: center;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+        }
+        .stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+            font-family: 'Courier New', monospace;
+            font-weight: bold;
+            color: #333;
+            background: #f8f9fa;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+        .stat-item {
+            background: #fff;
+            padding: 5px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        /* 动态主按钮样式 */
+        #actionBtn {
+            padding: 10px 24px;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            transition: all 0.3s;
+            width: 140px;
+        }
+        /* 不同状态下的按钮颜色 */
+        .btn-shoot { background-color: #007bff; box-shadow: 0 4px 0 #0056b3; } /* 发射：蓝 */
+        .btn-drop { background-color: #28a745; box-shadow: 0 4px 0 #1e7e34; animation: pulse 1.5s infinite;} /* 下落：绿 */
+        .btn-reset { background-color: #6c757d; box-shadow: 0 4px 0 #545b62; } /* 重置：灰 */
+
+        #actionBtn:active { transform: translateY(2px); box-shadow: 0 1px 0; }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>竖直上抛：分段演示模型</h2>
+    
+    <div class="stats">
+        <div class="stat-item">时间 $t$: <span id="timeVal">0.00</span> s</div>
+        <div class="stat-item">高度 $h$: <span id="heightVal">0.00</span> m</div>
+        <div class="stat-item">速度 $v$: <span id="velVal">0.00</span> m/s</div>
+    </div>
+
+    <canvas id="simCanvas" width="600" height="500"></canvas>
+
+    <div class="controls">
+        <div style="text-align: left;">
+            <label>初速度 $v_0$: <span id="v0Display">25</span> m/s</label><br>
+            <input type="range" id="v0Input" min="10" max="35" step="1" value="25">
+        </div>
+        
+        <button id="actionBtn" class="btn-shoot" onclick="handleAction()">向上击球</button>
+    </div>
+    
+    <div style="margin-top:10px; font-size: 12px; color: #666;">
+        提示：第一阶段上升至速度为0时自动暂停，点击绿色按钮继续第二阶段。
+    </div>
+</div>
+
+<script>
+    const canvas = document.getElementById('simCanvas');
+    const ctx = canvas.getContext('2d');
+    
+    // --- 物理配置 ---
+    const g = 9.8; 
+    const scale = 12; // 缩放比例
+    const groundY = 450;
+    const startX = 300;
+    const ballRadius = 8;
+    
+    // --- 系统状态 ---
+    // 状态枚举: 'ready' (准备), 'ascending' (上升中), 'paused' (最高点暂停), 'descending' (下落中), 'finished' (落地)
+    let state = 'ready'; 
+    
+    let t = 0;
+    let v0 = 25;
+    let v = 0;
+    let h = 0;
+    let animationId = null;
+
+    // --- DOM 元素 ---
+    const timeEl = document.getElementById('timeVal');
+    const heightEl = document.getElementById('heightVal');
+    const velEl = document.getElementById('velVal');
+    const btn = document.getElementById('actionBtn');
+    const v0Input = document.getElementById('v0Input');
+    const v0Display = document.getElementById('v0Display');
+
+    // --- 初始化 ---
+    window.onload = function() {
+        resetSystem();
+    };
+
+    v0Input.oninput = function() {
+        if (state === 'ready' || state === 'finished') {
+            v0 = parseFloat(this.value);
+            v0Display.textContent = v0;
+            resetSystem(); // 调整参数时重置
+        }
+    };
+
+    // --- 核心控制逻辑 ---
+    function handleAction() {
+        switch(state) {
+            case 'ready': // 点击发射
+                startAscent();
+                break;
+            case 'ascending': // 上升中点击无效，或者可以设计为急停
+                break;
+            case 'paused': // 点击下落
+                startDescent();
+                break;
+            case 'descending': // 下落中点击无效
+                break;
+            case 'finished': // 点击重置
+                resetSystem();
+                break;
+        }
+    }
+
+    // 1. 开始上升
+    function startAscent() {
+        state = 'ascending';
+        v = v0; // 赋予初速度
+        updateButtonUI();
+        animateLoop();
+    }
+
+    // 2. 开始下落
+    function startDescent() {
+        state = 'descending';
+        updateButtonUI();
+        animateLoop();
+    }
+
+    // 3. 重置系统
+    function resetSystem() {
+        cancelAnimationFrame(animationId);
+        state = 'ready';
+        t = 0;
+        h = 0;
+        v = v0; // 仅用于UI显示
+        
+        updateStats(0, 0, v0);
+        drawScene(0, v0);
+        updateButtonUI();
+    }
+
+    // --- 动画循环 ---
+    function animateLoop() {
+        const dt = 1/60; // 时间步长
+
+        if (state === 'ascending') {
+            t += dt;
+            // 物理公式
+            v = v0 - g * t;
+            h = v0 * t - 0.5 * g * t * t;
+
+            // 检测到达最高点 (速度即将小于等于0)
+            if (v <= 0) {
+                // 强制校准到精确的最高点状态
+                v = 0;
+                let t_max = v0 / g;
+                t = t_max;
+                h = v0 * t_max - 0.5 * g * t_max * t_max; // 最大高度公式
+                
+                state = 'paused'; // 切换状态
+                drawScene(h, v);
+                updateStats(t, h, v);
+                updateButtonUI();
+                return; // 停止动画循环
+            }
+        } 
+        else if (state === 'descending') {
+            t += dt;
+            // 继续使用公式，t继续增加，v自然变负，h自然减小
+            v = v0 - g * t;
+            h = v0 * t - 0.5 * g * t * t;
+
+            // 检测落地
+            if (h <= 0) {
+                h = 0;
+                v = v0 - g * t; // 落地时的瞬时速度
+                state = 'finished';
+                drawScene(h, v);
+                updateStats(t, h, v);
+                updateButtonUI();
+                return; // 停止动画循环
+            }
+        }
+
+        drawScene(h, v);
+        updateStats(t, h, v);
+        animationId = requestAnimationFrame(animateLoop);
+    }
+
+    // --- UI 更新辅助 ---
+    function updateButtonUI() {
+        btn.className = ''; // 清除旧类
+        
+        if (state === 'ready') {
+            btn.textContent = "向上击球";
+            btn.classList.add('btn-shoot');
+            v0Input.disabled = false;
+        } else if (state === 'ascending') {
+            btn.textContent = "上升中...";
+            btn.classList.add('btn-shoot'); // 保持蓝色但不可点
+            btn.style.opacity = 0.7;
+            v0Input.disabled = true;
+        } else if (state === 'paused') {
+            btn.textContent = "👇 开始下落";
+            btn.classList.add('btn-drop'); // 变绿
+            btn.style.opacity = 1;
+            v0Input.disabled = true;
+        } else if (state === 'descending') {
+            btn.textContent = "下落中...";
+            btn.classList.add('btn-drop');
+            btn.style.opacity = 0.7;
+            v0Input.disabled = true;
+        } else if (state === 'finished') {
+            btn.textContent = "↺ 重置实验";
+            btn.classList.add('btn-reset'); // 变灰
+            btn.style.opacity = 1;
+            v0Input.disabled = false;
+        }
+    }
+
+    function updateStats(time, height, vel) {
+        timeEl.textContent = time.toFixed(2);
+        heightEl.textContent = height.toFixed(2);
+        velEl.textContent = vel.toFixed(2);
+    }
+
+    // --- 绘图函数 (与之前类似) ---
+    function drawScene(height, velocity) {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        // 背景
+        ctx.fillStyle = "#B0E0E6"; 
+        ctx.fillRect(0, 0, canvas.width, groundY);
+        ctx.fillStyle = "#555"; 
+        ctx.fillRect(0, groundY, canvas.width, canvas.height - groundY);
+
+        // 标尺
+        drawRuler();
+
+        // 运动员
+        drawAthlete(startX - 30, groundY);
+
+        // 球的位置
+        let ballScreenY = groundY - (height * scale) - ballRadius;
+
+        // 如果处于暂停状态，绘制一条虚线表示最高点
+        if (state === 'paused') {
+            ctx.beginPath();
+            ctx.setLineDash([5, 5]);
+            ctx.moveTo(50, ballScreenY);
+            ctx.lineTo(550, ballScreenY);
+            ctx.strokeStyle = "#FF0000";
+            ctx.stroke();
+            ctx.setLineDash([]);
+            
+            ctx.fillStyle = "#FF0000";
+            ctx.font = "14px Arial";
+            ctx.fillText("Max Height", 320, ballScreenY - 10);
+        }
+
+        // 绘制球
+        ctx.beginPath();
+        ctx.arc(startX, ballScreenY, ballRadius, 0, Math.PI * 2);
+        ctx.fillStyle = "#FF4500";
+        ctx.fill();
+        ctx.strokeStyle = "#333";
+        ctx.stroke();
+
+        // 绘制速度矢量 (速度极小时不绘制)
+        if (Math.abs(velocity) > 0.1) {
+            drawVelocityVector(startX, ballScreenY, velocity);
+        }
+    }
+
+    function drawVelocityVector(x, y, vel) {
+        const arrowScale = 4;    
+        const isUp = vel > 0;
+        const color = isUp ? "#32CD32" : "#DC143C"; 
+        let len = Math.abs(vel) * arrowScale;
+        const endY = isUp ? y - len : y + len;
+
+        ctx.beginPath();
+        ctx.moveTo(x + 15, y); 
+        ctx.lineTo(x + 15, endY);
+        ctx.lineWidth = 3;
+        ctx.strokeStyle = color;
+        ctx.stroke();
+
+        // 箭头
+        ctx.beginPath();
+        ctx.moveTo(x + 15, endY); 
+        if (isUp) {
+            ctx.lineTo(x + 10, endY + 8);
+            ctx.moveTo(x + 15, endY);
+            ctx.lineTo(x + 20, endY + 8);
+        } else {
+            ctx.lineTo(x + 10, endY - 8);
+            ctx.moveTo(x + 15, endY);
+            ctx.lineTo(x + 20, endY - 8);
+        }
+        ctx.stroke();
+
+        // 文字
+        ctx.fillStyle = color;
+        ctx.font = "bold 14px Arial";
+        ctx.fillText("v", x + 25, (y + endY)/2);
+    }
+
+    function drawAthlete(x, y) {
+        ctx.strokeStyle = "#000";
+        ctx.lineWidth = 2;
+        // 头
+        ctx.beginPath(); ctx.arc(x, y - 50, 10, 0, Math.PI*2); ctx.stroke();
+        // 躯干
+        ctx.beginPath(); ctx.moveTo(x, y - 40); ctx.lineTo(x, y - 20); ctx.stroke();
+        // 手
+        ctx.beginPath(); ctx.moveTo(x, y - 35); ctx.lineTo(x + 20, y - 55); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(x, y - 35); ctx.lineTo(x - 10, y - 25); ctx.stroke();
+        // 腿
+        ctx.beginPath(); ctx.moveTo(x, y - 20); ctx.lineTo(x - 10, y); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(x, y - 20); ctx.lineTo(x + 10, y); ctx.stroke();
+    }
+
+    function drawRuler() {
+        ctx.strokeStyle = "rgba(0,0,0,0.1)";
+        ctx.fillStyle = "rgba(0,0,0,0.4)";
+        ctx.font = "10px Arial";
+        for (let m = 0; m <= 60; m += 5) {
+            let yPos = groundY - (m * scale);
+            if (yPos < 0) break;
+            ctx.beginPath(); ctx.moveTo(50, yPos); ctx.lineTo(550, yPos); ctx.stroke();
+            ctx.fillText(m + "m", 20, yPos + 3);
+        }
+    }
+</script>
+
+</body>
+</html>

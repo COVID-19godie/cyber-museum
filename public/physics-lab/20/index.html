@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>物理仿真：超重与失重可视化实验</title>
+    <style>
+        body { font-family: 'PingFang SC', sans-serif; background: #f4f7f9; display: flex; flex-direction: column; align-items: center; padding: 20px; }
+        .card { background: white; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.1); padding: 25px; max-width: 900px; }
+        .controls { margin-bottom: 20px; display: flex; gap: 10px; justify-content: center; }
+        button { padding: 12px 24px; font-size: 15px; cursor: pointer; border: none; border-radius: 6px; transition: 0.3s; background: #007bff; color: white; }
+        button:hover { background: #0056b3; transform: translateY(-2px); }
+        button.reset { background: #6c757d; }
+        canvas { border: 1px solid #e1e4e8; border-radius: 4px; background: #fff; }
+        .display-container { display: flex; gap: 30px; }
+        .status-badge { font-weight: bold; font-size: 20px; padding: 5px 15px; border-radius: 4px; display: inline-block; min-width: 100px; text-align: center; }
+        .overweight { color: #d9534f; background: #f9ebeb; } /* 超重-红 */
+        .weightless { color: #0275d8; background: #ebf3f9; } /* 失重-蓝 */
+        .normal { color: #5cb85c; background: #f0f9f0; }    /* 正常 */
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h2 style="text-align: center; color: #333;">下蹲与站起：受力实时动态分析</h2>
+    
+    <div class="controls">
+        <button onclick="runSimulation('down')">开始下蹲</button>
+        <button onclick="runSimulation('up')">开始站起</button>
+        <button class="reset" onclick="resetSim()">重置</button>
+    </div>
+
+    <div style="text-align: center; margin-bottom: 15px;">
+        当前状态：<span id="statusText" class="status-badge normal">静止</span>
+    </div>
+
+    <div class="display-container">
+        <div>
+            <canvas id="animCanvas" width="250" height="400"></canvas>
+            <p style="text-align: center; color: #666;">动作演示 (带受力矢量)</p>
+        </div>
+        <div>
+            <canvas id="chartCanvas" width="550" height="400"></canvas>
+            <p style="text-align: center; color: #666;">$F - t$ 实时曲线</p>
+        </div>
+    </div>
+</div>
+
+<script>
+const animCanvas = document.getElementById('animCanvas');
+const chartCanvas = document.getElementById('chartCanvas');
+const statusText = document.getElementById('statusText');
+const ctxA = animCanvas.getContext('2d');
+const ctxC = chartCanvas.getContext('2d');
+
+const G = 500; // 重力基准
+let time = 0;
+let points = [];
+let animFrame;
+let mode = null; // 'down' or 'up'
+
+function drawAxes() {
+    ctxC.clearRect(0, 0, 550, 400);
+    // 绘制网格
+    ctxC.strokeStyle = '#f0f0f0';
+    for(let i=0; i<550; i+=50) { ctxC.beginPath(); ctxC.moveTo(i,0); ctxC.lineTo(i,400); ctxC.stroke(); }
+    
+    // 500N 基准线
+    ctxC.setLineDash([5, 5]);
+    ctxC.strokeStyle = '#ff9999';
+    ctxC.beginPath(); ctxC.moveTo(0, 200); ctxC.lineTo(550, 200); ctxC.stroke();
+    ctxC.setLineDash([]);
+    
+    ctxC.fillStyle = '#999';
+    ctxC.fillText('重力基准 G (500N)', 450, 190);
+    ctxC.fillText('时间 t →', 500, 220);
+}
+
+// 模拟物理逻辑：计算不同时刻的力 F
+function calculatePhysics(t) {
+    let f = G;
+    let label = "静止";
+    let className = "normal";
+
+    if (mode === 'down') {
+        // 下蹲：0-1s加速下降(失重), 1-2s减速下降(超重)
+        if (t < 1) { f = G - 150 * Math.sin(t * Math.PI); label = "失重"; className = "weightless"; }
+        else if (t < 2) { f = G + 150 * Math.sin((t-1) * Math.PI); label = "超重"; className = "overweight"; }
+    } else if (mode === 'up') {
+        // 站起：0-1s加速上升(超重), 1-2s减速上升(失重)
+        if (t < 1) { f = G + 150 * Math.sin(t * Math.PI); label = "超重"; className = "overweight"; }
+        else if (t < 2) { f = G - 150 * Math.sin((t-1) * Math.PI); label = "失重"; className = "weightless"; }
+    }
+
+    return { f, label, className };
+}
+
+function drawPerson(t, f) {
+    ctxA.clearRect(0, 0, 250, 400);
+    let yOffset = 0;
+    
+    // 简单的位移模拟
+    if (mode === 'down') yOffset = Math.min(t * 40, 60);
+    if (mode === 'up') yOffset = Math.max(60 - t * 40, 0);
+    if (mode === null) yOffset = 0;
+
+    const centerX = 125;
+    const groundY = 320;
+    const bodyY = 220 + yOffset;
+
+    // 绘制力传感器（平台）
+    ctxA.fillStyle = '#444';
+    ctxA.fillRect(centerX - 60, groundY, 120, 15);
+
+    // 绘制受力箭头 (核心可视化)
+    let forceArrowLen = (f - G) * 0.5; 
+    if (Math.abs(forceArrowLen) > 5) {
+        ctxA.beginPath();
+        ctxA.lineWidth = 6;
+        ctxA.strokeStyle = forceArrowLen > 0 ? '#d9534f' : '#0275d8';
+        ctxA.moveTo(centerX + 70, groundY);
+        ctxA.lineTo(centerX + 70, groundY - forceArrowLen);
+        ctxA.stroke();
+        // 箭头小头
+        ctxA.fillStyle = ctxA.strokeStyle;
+        ctxA.fillText(forceArrowLen > 0 ? "超重" : "失重", centerX + 60, groundY - forceArrowLen - 10);
+    }
+
+    // 绘制火柴人
+    ctxA.strokeStyle = '#333';
+    ctxA.lineWidth = 4;
+    ctxA.lineCap = 'round';
+    // 头
+    ctxA.beginPath(); ctxA.arc(centerX, bodyY, 15, 0, Math.PI*2); ctxA.stroke();
+    // 躯干
+    ctxA.beginPath(); ctxA.moveTo(centerX, bodyY+15); ctxA.lineTo(centerX, bodyY+60); ctxA.stroke();
+    // 腿 (随高度弯曲)
+    ctxA.beginPath();
+    ctxA.moveTo(centerX, bodyY+60);
+    ctxA.lineTo(centerX - 20, bodyY+85); // 膝盖
+    ctxA.lineTo(centerX - 15, groundY);  // 脚
+    ctxA.moveTo(centerX, bodyY+60);
+    ctxA.lineTo(centerX + 20, bodyY+85);
+    ctxA.lineTo(centerX + 15, groundY);
+    ctxA.stroke();
+}
+
+function animate() {
+    time += 0.015; // 降低步长，动作更平滑
+    const phys = calculatePhysics(time);
+    
+    statusText.innerText = phys.label;
+    statusText.className = "status-badge " + phys.className;
+
+    // 记录点：x坐标映射时间，y坐标映射力
+    points.push({ x: time * 150, y: 200 - (phys.f - G) });
+
+    drawAxes();
+    drawPerson(time, phys.f);
+
+    // 绘图线
+    ctxC.beginPath();
+    ctxC.strokeStyle = '#007bff';
+    ctxC.lineWidth = 3;
+    points.forEach((p, i) => {
+        if(i === 0) ctxC.moveTo(p.x, p.y);
+        else ctxC.lineTo(p.x, p.y);
+    });
+    ctxC.stroke();
+
+    if (time < 2.5) {
+        animFrame = requestAnimationFrame(animate);
+    } else {
+        statusText.innerText = "完成";
+        statusText.className = "status-badge normal";
+    }
+}
+
+function runSimulation(m) {
+    resetSim();
+    mode = m;
+    animate();
+}
+
+function resetSim() {
+    cancelAnimationFrame(animFrame);
+    time = 0;
+    points = [];
+    mode = null;
+    statusText.innerText = "准备";
+    statusText.className = "status-badge normal";
+    drawAxes();
+    drawPerson(0, G);
+}
+
+// 初始化
+resetSim();
+</script>
+</body>
+</html>

@@ -164,6 +164,7 @@ const byBranch = {
   industrial: 0,
   bioscience: 0,
   algorithms: 0,
+  physics: 0,
 };
 
 for (const item of byId.values()) {

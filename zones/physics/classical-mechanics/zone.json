@@ -1,0 +1,13 @@
+{
+  "id": "classical-mechanics",
+  "branch": "physics",
+  "order": 1,
+  "name": {
+    "zh": "经典力学与天体力学",
+    "en": "Classical & Celestial Mechanics"
+  },
+  "eraSpan": "250 BCE–1900",
+  "targetCount": 250,
+  "recommendedSources": ["Wikidata", "Science Museum UK", "PhET", "ZMG Lab"],
+  "description": "阿基米德杠杆浮力、伽利略斜面实验、开普勒行星三定律、牛顿《原理》三大定律与万有引力、拉格朗日/哈密顿分析力学"
+}

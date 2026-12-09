@@ -162,7 +162,7 @@ const ZMG_LAB: SchoolLabItem[] = [
       '一个滑块放在一块木板上，两者都可能动——这是高中力学最难写清的一类题。界面把两块物体的受力分开画，把「各自的加速度」和「相对位移」摊开给你看。',
     concepts: ['多体系统受力分析', '摩擦力在系统内的传递', '相对位移与相对滑动', '板块共速与打滑条件'],
     interaction: '分别给滑块与木板施力，设定质量、板长与摩擦因数，观察两者何时共速、何时滑出。',
-    relatedIds: ['newton-universal-gravitation-1687'],
+    relatedIds: ['newton-principia-laws', 'newton-universal-gravitation-1687'],
   },
   {
     id: 'pursuit',
@@ -230,7 +230,7 @@ const ZMG_LAB: SchoolLabItem[] = [
       '电场与磁场同时存在时，粒子可能走摆线、螺旋线或直线——这正是速度选择器与质谱仪的原理。全屏仿真，可同时开多个对象对照。',
     concepts: ['洛伦兹力 f = qvB', '电场力与磁场力的平衡（速度选择器）', '圆周运动半径 r = mv/qB', '复合场中的轨迹判定'],
     interaction: '「控制 & 场景」调场与粒子，「对象 & 监控」增删粒子；空格开始/暂停，R 重置。',
-    relatedIds: ['faraday-electric-field-lines', 'cern-lhc'],
+    relatedIds: ['faraday-electric-field-lines', 'maxwell-electromagnetic-equations', 'cern-lhc'],
   },
   {
     id: 'electrodynamics_3D',

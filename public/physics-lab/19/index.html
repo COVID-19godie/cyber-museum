@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>牛顿第二定律实验 - 物理教学版</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 20px; background-color: #f0f2f5; }
+        .container { max-width: 900px; margin: auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+        .btn-group { display: flex; justify-content: center; margin-bottom: 25px; gap: 10px; }
+        button { padding: 12px 24px; cursor: pointer; border: none; border-radius: 6px; background: #95a5a6; color: white; transition: 0.3s; }
+        button.active { background: #3498db; transform: scale(1.05); }
+        .sub-btn { background: #e67e22; margin-top: 10px; }
+        .chart-box { background: #fff; padding: 15px; border: 1px solid #eee; border-radius: 8px; margin-bottom: 20px; }
+        table { width: 100%; border-collapse: collapse; background: #fff; }
+        th, td { border: 1px solid #dfe6e9; padding: 12px; text-align: center; }
+        th { background: #f8f9fa; }
+        input { width: 70px; padding: 5px; border: 1px solid #ddd; border-radius: 4px; text-align: center; }
+        .info { color: #666; font-size: 0.9em; margin-top: 10px; text-align: center; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>牛顿第二定律：控制变量实验</h2>
+    
+    <div class="btn-group">
+        <button id="btn-A" class="active" onclick="setMode('A')">环节一：a - F 关系</button>
+        <button id="btn-B" onclick="setMode('B')">环节二：a - M 关系</button>
+    </div>
+
+    <div id="sub-controls" class="btn-group" style="display:none;">
+        <button id="btn-M1" class="active sub-btn" onclick="setGraphB('M')">显示 a - M 图像</button>
+        <button id="btn-M2" class="sub-btn" onclick="setGraphB('1/M')">显示 a - 1/M 图像</button>
+    </div>
+
+    <div class="chart-box">
+        <canvas id="mainChart" height="400"></canvas>
+    </div>
+
+    <div id="data-table"></div>
+    <p class="info">* 您可以手动修改表格中的数据，观察图像如何实时变化（模拟实验误差）</p>
+</div>
+
+<script>
+let mode = 'A'; // A, B
+let graphBType = 'M'; // M, 1/M
+let chart = null;
+
+const dataA = [
+    {f: 0.1, a: 0.20}, {f: 0.2, a: 0.40}, {f: 0.3, a: 0.61}, {f: 0.4, a: 0.79}, {f: 0.5, a: 1.02}
+];
+
+const dataB = [
+    {m: 0.25, a: 0.80}, {m: 0.40, a: 0.51}, {m: 0.50, a: 0.40}, {m: 0.80, a: 0.25}, {m: 1.00, a: 0.21}
+];
+
+function setMode(m) {
+    mode = m;
+    document.getElementById('btn-A').className = m === 'A' ? 'active' : '';
+    document.getElementById('btn-B').className = m === 'B' ? 'active' : '';
+    document.getElementById('sub-controls').style.display = m === 'B' ? 'flex' : 'none';
+    render();
+}
+
+function setGraphB(type) {
+    graphBType = type;
+    document.getElementById('btn-M1').style.opacity = type === 'M' ? '1' : '0.6';
+    document.getElementById('btn-M2').style.opacity = type === '1/M' ? '1' : '0.6';
+    render();
+}
+
+function updateVal(idx, prop, val) {
+    const num = parseFloat(val);
+    if(mode === 'A') dataA[idx][prop] = num;
+    else dataB[idx][prop] = num;
+    render();
+}
+
+function render() {
+    renderTable();
+    drawChart();
+}
+
+function renderTable() {
+    const container = document.getElementById('data-table');
+    let html = '<table>';
+    if(mode === 'A') {
+        html += `<tr><th>次数</th><th>合力 F (N)</th><th>加速度 a (m/s²)</th></tr>`;
+        dataA.forEach((d, i) => {
+            html += `<tr><td>${i+1}</td>
+            <td><input type="number" value="${d.f}" step="0.1" oninput="updateVal(${i},'f',this.value)"></td>
+            <td><input type="number" value="${d.a}" step="0.01" oninput="updateVal(${i},'a',this.value)"></td></tr>`;
+        });
+    } else {
+        html += `<tr><th>次数</th><th>质量 M (kg)</th><th>1/M (kg⁻¹)</th><th>加速度 a (m/s²)</th></tr>`;
+        dataB.forEach((d, i) => {
+            html += `<tr><td>${i+1}</td>
+            <td><input type="number" value="${d.m}" step="0.1" oninput="updateVal(${i},'m',this.value)"></td>
+            <td>${(1/d.m).toFixed(2)}</td>
+            <td><input type="number" value="${d.a}" step="0.01" oninput="updateVal(${i},'a',this.value)"></td></tr>`;
+        });
+    }
+    html += '</table>';
+    container.innerHTML = html;
+}
+
+function drawChart() {
+    const ctx = document.getElementById('mainChart').getContext('2d');
+    if(chart) chart.destroy();
+
+    let chartData = [];
+    let xTitle = "";
+    let label = "";
+
+    if(mode === 'A') {
+        chartData = dataA.map(d => ({x: d.f, y: d.a}));
+        xTitle = "拉力 F (N)";
+        label = "a - F 图像 (M=0.5kg)";
+    } else {
+        if(graphBType === 'M') {
+            chartData = dataB.map(d => ({x: d.m, y: d.a})).sort((a,b)=>a.x-b.x);
+            xTitle = "质量 M (kg)";
+            label = "a - M 图像 (F=0.2N)";
+        } else {
+            chartData = dataB.map(d => ({x: 1/d.m, y: d.a})).sort((a,b)=>a.x-b.x);
+            xTitle = "质量倒数 1/M (kg⁻¹)";
+            label = "a - 1/M 图像 (F=0.2N)";
+        }
+    }
+
+    chart = new Chart(ctx, {
+        type: 'line',
+        data: {
+            datasets: [{
+                label: label,
+                data: chartData,
+                borderColor: '#3498db',
+                backgroundColor: 'rgba(52, 152, 219, 0.1)',
+                borderWidth: 2,
+                pointRadius: 5,
+                tension: mode === 'B' && graphBType === 'M' ? 0.4 : 0 // 只有a-M用曲线平滑
+            }]
+        },
+        options: {
+            responsive: true,
+            scales: {
+                x: { type: 'linear', title: { display: true, text: xTitle } },
+                y: { beginAtZero: true, title: { display: true, text: '加速度 a (m/s²)' } }
+            }
+        }
+    });
+}
+
+render();
+</script>
+</body>
+</html>

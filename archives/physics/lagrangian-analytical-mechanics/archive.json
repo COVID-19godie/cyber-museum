@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "lagrangian-analytical-mechanics",
+  "branch": "physics",
+  "zone": "classical-mechanics",
+  "provenanceType": "authoritative",
+  "year": 1788,
+  "yearLabel": "1788",
+  "title": {
+    "zh": "拉格朗日《分析力学》与最小作用量原理",
+    "en": "Lagrange's Mécanique Analytique & Least Action"
+  },
+  "subtitle": {
+    "zh": "用广义坐标与变分法重构力学体系，通向量子路径积分的桥梁",
+    "en": "Reformulating Mechanics via Generalized Coordinates and Variational Principles"
+  },
+  "institution": {
+    "name": "Académie des Sciences, Paris",
+    "accessionNumber": "ACAD-LAGRANGE-1788",
+    "country": "France"
+  },
+  "license": "Public Domain",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://gallica.bnf.fr/ark:/12148/bpt6k862625"
+  },
+  "specs": [
+    { "label": "原著", "value": "Mécanique Analytique (1788)" },
+    { "label": "核心方程", "value": "d/dt (∂L/∂q̇) - ∂L/∂q = 0" }
+  ],
+  "summary": {
+    "zh": "约瑟夫·拉格朗日于 1788 年发表《分析力学》，完全摒弃几何作图，仅凭动能与势能之差 L = T - V 与欧拉-拉格朗日变分方程统一描述一切约束系统，成为后世哈密顿力学、量子场论与机器人动力学的基础。",
+    "en": "Lagrange's 1788 Mécanique Analytique replaced geometric forces with scalar energy L = T - V and variational equations, laying the mathematical foundation for quantum field theory and modern robotics."
+  },
+  "lineage": {
+    "follows": ["newton-principia-laws", "newton-leibniz-calculus"],
+    "precedes": ["lagrange-three-body-orbits", "schrodinger-wave-mechanics-1926"]
+  },
+  "tags": ["Analytical Mechanics", "Lagrange", "Variational Principle", "1788"],
+  "contributors": ["COVID-19godie"]
+}

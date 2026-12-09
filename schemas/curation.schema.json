@@ -8,7 +8,7 @@
     "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
     "branch": {
       "type": "string",
-      "enum": ["aerospace", "computing", "instruments", "industrial", "bioscience", "algorithms"]
+      "enum": ["aerospace", "computing", "instruments", "industrial", "bioscience", "algorithms", "physics"]
     },
     "title": {
       "type": "object",

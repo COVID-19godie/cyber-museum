@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>单摆测重力加速度仿真实验</title>
+  <style>
+    :root {
+      --bg-a: #eff7fb;
+      --bg-b: #d8ebf5;
+      --panel: rgba(255, 255, 255, 0.9);
+      --ink: #0f3048;
+      --soft: #416279;
+      --accent: #0b84a5;
+      --accent-2: #f08a24;
+      --good: #166534;
+      --warn: #a16207;
+      --danger: #b42318;
+      --grid: rgba(20, 72, 104, 0.14);
+      --radius: 14px;
+      --shadow: 0 10px 26px rgba(14, 54, 84, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      height: 100%;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background:
+        radial-gradient(circle at 10% 12%, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0) 32%),
+        linear-gradient(135deg, var(--bg-a), var(--bg-b));
+    }
+
+    .app {
+      min-height: 100dvh;
+      display: grid;
+      grid-template-columns: minmax(320px, 1fr) minmax(320px, 430px);
+      gap: 14px;
+      padding:
+        calc(12px + env(safe-area-inset-top))
+        calc(12px + env(safe-area-inset-right))
+        calc(12px + env(safe-area-inset-bottom))
+        calc(12px + env(safe-area-inset-left));
+    }
+
+    .card {
+      border-radius: var(--radius);
+      border: 1px solid rgba(15, 71, 105, 0.12);
+      box-shadow: var(--shadow);
+      background: var(--panel);
+      backdrop-filter: blur(3px);
+    }
+
+    .stage {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      min-height: 340px;
+    }
+
+    #simCanvas {
+      width: 100%;
+      height: 100%;
+      flex: 1;
+      background: linear-gradient(180deg, #ffffff 0%, #f7fcff 100%);
+    }
+
+    .badge {
+      position: absolute;
+      right: 10px;
+      top: 10px;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 12px;
+      color: #31526b;
+      border: 1px solid rgba(15, 83, 124, 0.24);
+      background: rgba(255, 255, 255, 0.85);
+      pointer-events: none;
+    }
+
+    .status-strip {
+      border-top: 1px solid rgba(14, 92, 132, 0.15);
+      background: linear-gradient(180deg, #f3fbff 0%, #ecf6ff 100%);
+      padding: 10px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .stat {
+      border: 1px solid rgba(12, 101, 147, 0.16);
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.8);
+      padding: 7px 8px;
+    }
+
+    .stat-name {
+      font-size: 12px;
+      color: var(--soft);
+      margin-bottom: 3px;
+    }
+
+    .stat-value {
+      font-size: 15px;
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+    }
+
+    .panel {
+      padding: 14px;
+      overflow: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      overscroll-behavior: contain;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 20px;
+      line-height: 1.25;
+    }
+
+    .sub {
+      margin: 0;
+      color: var(--soft);
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    .group-title {
+      margin-top: 4px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--soft);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      border: 0;
+      border-radius: 999px;
+      min-height: 42px;
+      padding: 9px 14px;
+      font-size: 14px;
+      color: #fff;
+      background: var(--accent);
+      cursor: pointer;
+      transition: transform 0.12s ease, filter 0.15s ease;
+    }
+
+    button:hover {
+      filter: brightness(1.06);
+      transform: translateY(-1px);
+    }
+
+    button.alt {
+      background: var(--accent-2);
+    }
+
+    button.ghost {
+      background: #698aa0;
+    }
+
+    button.danger {
+      background: var(--danger);
+    }
+
+    .control {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 6px 12px;
+      align-items: center;
+    }
+
+    .control label {
+      font-size: 14px;
+    }
+
+    .value {
+      font-size: 13px;
+      color: var(--soft);
+      font-variant-numeric: tabular-nums;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      grid-column: 1 / span 2;
+      min-height: 34px;
+      accent-color: var(--accent);
+    }
+
+    .input-row {
+      display: grid;
+      grid-template-columns: 1fr 100px;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .input-row input {
+      min-height: 36px;
+      padding: 0 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(18, 97, 139, 0.2);
+      font-size: 14px;
+      color: var(--ink);
+      background: #fff;
+    }
+
+    .switch-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1px solid rgba(12, 101, 147, 0.16);
+      border-radius: 10px;
+      padding: 8px 10px;
+      background: rgba(255, 255, 255, 0.8);
+      font-size: 14px;
+    }
+
+    .switch-row label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+
+    .switch-row input[type="checkbox"] {
+      accent-color: var(--accent);
+      width: 16px;
+      height: 16px;
+    }
+
+    .note {
+      margin: 0;
+      border-radius: 10px;
+      border: 1px solid rgba(11, 132, 165, 0.2);
+      background: rgba(11, 132, 165, 0.06);
+      color: #245772;
+      padding: 8px 10px;
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    .note.warn {
+      border-color: rgba(161, 98, 7, 0.24);
+      background: rgba(245, 158, 11, 0.11);
+      color: #7a4b08;
+    }
+
+    .table-wrap {
+      border: 1px solid rgba(14, 83, 119, 0.16);
+      border-radius: 10px;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    th,
+    td {
+      border-bottom: 1px solid rgba(14, 83, 119, 0.1);
+      padding: 8px 6px;
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+    }
+
+    th {
+      background: rgba(11, 132, 165, 0.08);
+      color: #2f607a;
+      font-weight: 700;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .result {
+      border-radius: 10px;
+      border: 1px solid rgba(22, 101, 52, 0.22);
+      background: rgba(22, 101, 52, 0.09);
+      padding: 8px 10px;
+      font-size: 13px;
+      color: #185f34;
+      line-height: 1.5;
+    }
+
+    .fit-card,
+    .analysis-card {
+      border: 1px solid rgba(14, 83, 119, 0.16);
+      border-radius: 10px;
+      background: #fff;
+      padding: 10px;
+    }
+
+    .fit-head {
+      font-size: 13px;
+      color: var(--soft);
+      margin-bottom: 6px;
+    }
+
+    #fitCanvas {
+      width: 100%;
+      height: 220px;
+      border: 1px solid rgba(14, 83, 119, 0.14);
+      border-radius: 8px;
+      display: block;
+      background: linear-gradient(180deg, #fcfeff, #f4faff);
+    }
+
+    .fit-text {
+      margin: 8px 0 0;
+      font-size: 12px;
+      line-height: 1.5;
+      color: #29526b;
+    }
+
+    .analysis-card {
+      font-size: 12px;
+      color: #2a5168;
+      line-height: 1.6;
+    }
+
+    .analysis-card strong {
+      color: #143c54;
+    }
+
+    .empty {
+      color: #7c95a6;
+    }
+
+    @media (max-width: 980px) {
+      .app {
+        grid-template-columns: 1fr;
+      }
+
+      .stage {
+        min-height: 360px;
+      }
+
+      .status-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      #fitCanvas {
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <section class="card stage">
+      <canvas id="simCanvas"></canvas>
+      <div class="badge">单摆仿真 · 测 g</div>
+      <div class="status-strip">
+        <div class="stat">
+          <div class="stat-name">仿真时间</div>
+          <div class="stat-value" id="simTime">0.00 s</div>
+        </div>
+        <div class="stat">
+          <div class="stat-name">当前角度</div>
+          <div class="stat-value" id="angleNow">0.0°</div>
+        </div>
+        <div class="stat">
+          <div class="stat-name">周期计数</div>
+          <div class="stat-value" id="cycleCount">0 / 20</div>
+        </div>
+        <div class="stat">
+          <div class="stat-name">本组 t</div>
+          <div class="stat-value" id="tNow">--</div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="card panel">
+      <h1>单摆测重力加速度仿真实验</h1>
+      <p class="sub">调参数 -> 启动摆动 -> 测 n 次全振动总时长 -> 自动计算 g；支持空气阻力开关、T²-L 拟合和误差分析。</p>
+
+      <div class="group-title">实验控制</div>
+      <div class="row">
+        <button id="toggleRun">开始摆动</button>
+        <button id="measureBtn" class="alt">测量一组（20次）</button>
+        <button id="resetBtn" class="ghost">复位系统</button>
+        <button id="clearBtn" class="danger">清空数据</button>
+      </div>
+
+      <div class="group-title">实验参数</div>
+      <div class="control">
+        <label for="lenSlider">摆长 L（m）</label>
+        <div class="value" id="lenValue">0.800 m</div>
+        <input id="lenSlider" type="range" min="0.40" max="1.20" step="0.001" value="0.800" />
+      </div>
+
+      <div class="control">
+        <label for="gSlider">环境重力 g（m/s²）</label>
+        <div class="value" id="gValue">9.80 m/s²</div>
+        <input id="gSlider" type="range" min="9.50" max="10.20" step="0.01" value="9.80" />
+      </div>
+
+      <div class="control">
+        <label for="angleSlider">初始摆角（°）</label>
+        <div class="value" id="angleValue">4.0°</div>
+        <input id="angleSlider" type="range" min="1.0" max="10.0" step="0.1" value="4.0" />
+      </div>
+
+      <div class="switch-row">
+        <label for="airToggle"><input id="airToggle" type="checkbox" checked /> 启用空气阻力</label>
+        <span class="value" id="airState">已开启</span>
+      </div>
+
+      <div class="control">
+        <label for="dampSlider">阻尼系数 β（1/s）</label>
+        <div class="value" id="dampValue">0.012</div>
+        <input id="dampSlider" type="range" min="0.000" max="0.060" step="0.001" value="0.012" />
+      </div>
+
+      <div class="control">
+        <label for="speedSlider">仿真倍速</label>
+        <div class="value" id="speedValue">3.0 x</div>
+        <input id="speedSlider" type="range" min="0.5" max="8.0" step="0.1" value="3.0" />
+      </div>
+
+      <div class="input-row">
+        <label for="nInput">每组振动次数 n</label>
+        <input id="nInput" type="number" min="5" max="60" step="1" value="20" />
+      </div>
+
+      <div class="input-row">
+        <label for="dLInput">长度不确定度 ΔL（m）</label>
+        <input id="dLInput" type="number" min="0.0005" max="0.02" step="0.0005" value="0.002" />
+      </div>
+
+      <div class="input-row">
+        <label for="dTInput">周期不确定度 ΔT（s）</label>
+        <input id="dTInput" type="number" min="0.001" max="0.1" step="0.001" value="0.010" />
+      </div>
+
+      <p class="note">建议课堂默认：<b>L = 0.80 m，摆角 ≤ 5°，n = 20</b>。拟合法要求至少 2 个不同摆长数据点。</p>
+      <p class="note warn" id="angleWarn">当前摆角在小角近似范围内。</p>
+
+      <div class="group-title">实验数据（最多5组）</div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>组次</th>
+              <th>L/m</th>
+              <th>n</th>
+              <th>t/s</th>
+              <th>T/s</th>
+              <th>g/(m/s²)</th>
+            </tr>
+          </thead>
+          <tbody id="dataBody"></tbody>
+        </table>
+      </div>
+
+      <div class="result" id="summary">尚无有效数据。请点击“测量一组（20次）”。</div>
+
+      <div class="group-title">T²-L 拟合图像</div>
+      <div class="fit-card">
+        <div class="fit-head">线性关系：<b>T² = kL + b</b>，理论上 <b>k = 4π²/g</b></div>
+        <canvas id="fitCanvas"></canvas>
+        <p class="fit-text" id="fitText">至少记录 2 组不同 L 的数据后显示拟合结果。</p>
+      </div>
+
+      <div class="group-title">误差分析</div>
+      <div class="analysis-card" id="analysisBox">
+        尚无数据，无法进行误差分析。
+      </div>
+    </aside>
+  </div>
+
+  <script>
+    (() => {
+      const canvas = document.getElementById("simCanvas");
+      const ctx = canvas.getContext("2d");
+      const fitCanvas = document.getElementById("fitCanvas");
+      const fitCtx = fitCanvas.getContext("2d");
+
+      const simTimeEl = document.getElementById("simTime");
+      const angleNowEl = document.getElementById("angleNow");
+      const cycleCountEl = document.getElementById("cycleCount");
+      const tNowEl = document.getElementById("tNow");
+
+      const lenSlider = document.getElementById("lenSlider");
+      const gSlider = document.getElementById("gSlider");
+      const angleSlider = document.getElementById("angleSlider");
+      const dampSlider = document.getElementById("dampSlider");
+      const speedSlider = document.getElementById("speedSlider");
+      const nInput = document.getElementById("nInput");
+      const dLInput = document.getElementById("dLInput");
+      const dTInput = document.getElementById("dTInput");
+      const airToggle = document.getElementById("airToggle");
+
+      const lenValue = document.getElementById("lenValue");
+      const gValue = document.getElementById("gValue");
+      const angleValue = document.getElementById("angleValue");
+      const dampValue = document.getElementById("dampValue");
+      const speedValue = document.getElementById("speedValue");
+      const airState = document.getElementById("airState");
+      const angleWarn = document.getElementById("angleWarn");
+
+      const toggleRunBtn = document.getElementById("toggleRun");
+      const measureBtn = document.getElementById("measureBtn");
+      const resetBtn = document.getElementById("resetBtn");
+      const clearBtn = document.getElementById("clearBtn");
+
+      const dataBody = document.getElementById("dataBody");
+      const summary = document.getElementById("summary");
+      const fitText = document.getElementById("fitText");
+      const analysisBox = document.getElementById("analysisBox");
+
+      const state = {
+        theta: degToRad(Number(angleSlider.value)),
+        omega: 0,
+        length: Number(lenSlider.value),
+        gravity: Number(gSlider.value),
+        damping: Number(dampSlider.value),
+        airOn: airToggle.checked,
+        running: false,
+        speed: Number(speedSlider.value),
+        time: 0,
+        lastFrame: 0,
+        lastTheta: 0,
+        crossingCount: 0,
+        measuring: false,
+        armed: false,
+        startCrossing: 0,
+        startTime: 0,
+        elapsed: 0,
+        targetN: Number(nInput.value),
+        rows: []
+      };
+
+      function degToRad(deg) {
+        return (deg * Math.PI) / 180;
+      }
+
+      function radToDeg(rad) {
+        return (rad * 180) / Math.PI;
+      }
+
+      function fmt(num, d = 3) {
+        return Number(num).toFixed(d);
+      }
+
+      function clamp(v, lo, hi) {
+        return Math.min(hi, Math.max(lo, v));
+      }
+
+      function randomNormal() {
+        let u = 0;
+        let v = 0;
+        while (u === 0) u = Math.random();
+        while (v === 0) v = Math.random();
+        return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
+      }
+
+      function syncReadout() {
+        lenValue.textContent = `${fmt(state.length, 3)} m`;
+        gValue.textContent = `${fmt(state.gravity, 2)} m/s²`;
+        angleValue.textContent = `${fmt(radToDeg(Math.abs(state.theta)), 1)}°`;
+        dampValue.textContent = fmt(state.damping, 3);
+        speedValue.textContent = `${fmt(state.speed, 1)} x`;
+        airState.textContent = state.airOn ? "已开启" : "已关闭";
+        dampSlider.disabled = !state.airOn;
+
+        const presetAngle = Number(angleSlider.value);
+        if (presetAngle > 5) {
+          angleWarn.textContent = "提示：当前初始摆角 > 5°，小角近似误差会增大。";
+        } else {
+          angleWarn.textContent = "当前摆角在小角近似范围内。";
+        }
+      }
+
+      function resizeCanvas() {
+        const dpr = window.devicePixelRatio || 1;
+
+        const w = canvas.clientWidth;
+        const h = canvas.clientHeight;
+        canvas.width = Math.round(w * dpr);
+        canvas.height = Math.round(h * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        const fw = fitCanvas.clientWidth;
+        const fh = fitCanvas.clientHeight;
+        fitCanvas.width = Math.round(fw * dpr);
+        fitCanvas.height = Math.round(fh * dpr);
+        fitCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      function derivatives(theta, omega) {
+        const damp = state.airOn ? state.damping : 0;
+        const dTheta = omega;
+        const dOmega = -(state.gravity / state.length) * Math.sin(theta) - damp * omega;
+        return { dTheta, dOmega };
+      }
+
+      function integrateRK4(dt) {
+        const k1 = derivatives(state.theta, state.omega);
+        const k2 = derivatives(
+          state.theta + 0.5 * dt * k1.dTheta,
+          state.omega + 0.5 * dt * k1.dOmega
+        );
+        const k3 = derivatives(
+          state.theta + 0.5 * dt * k2.dTheta,
+          state.omega + 0.5 * dt * k2.dOmega
+        );
+        const k4 = derivatives(
+          state.theta + dt * k3.dTheta,
+          state.omega + dt * k3.dOmega
+        );
+
+        state.theta += (dt / 6) * (k1.dTheta + 2 * k2.dTheta + 2 * k3.dTheta + k4.dTheta);
+        state.omega += (dt / 6) * (k1.dOmega + 2 * k2.dOmega + 2 * k3.dOmega + k4.dOmega);
+      }
+
+      function updateCounter() {
+        const crossed = state.lastTheta < 0 && state.theta >= 0 && state.omega > 0;
+        if (!crossed) {
+          state.lastTheta = state.theta;
+          return;
+        }
+
+        state.crossingCount += 1;
+
+        if (state.measuring) {
+          if (state.armed) {
+            state.armed = false;
+            state.startCrossing = state.crossingCount;
+            state.startTime = state.time;
+          } else {
+            const done = state.crossingCount - state.startCrossing;
+            if (done >= state.targetN) {
+              state.elapsed = state.time - state.startTime;
+              finishMeasurement();
+            }
+          }
+        }
+
+        state.lastTheta = state.theta;
+      }
+
+      function drawPendulum() {
+        const w = canvas.clientWidth;
+        const h = canvas.clientHeight;
+        ctx.clearRect(0, 0, w, h);
+
+        const pivotX = w * 0.5;
+        const pivotY = Math.min(86, h * 0.24);
+        const maxPixLen = Math.max(130, Math.min(w, h) * 0.45);
+        const pixLen = maxPixLen * (state.length / 1.2);
+
+        const bobX = pivotX + pixLen * Math.sin(state.theta);
+        const bobY = pivotY + pixLen * Math.cos(state.theta);
+
+        ctx.fillStyle = "#f4fbff";
+        ctx.fillRect(0, 0, w, h);
+
+        ctx.strokeStyle = "rgba(20, 72, 104, 0.1)";
+        ctx.lineWidth = 1;
+        for (let y = pivotY + 34; y < h; y += 44) {
+          ctx.beginPath();
+          ctx.moveTo(0, y);
+          ctx.lineTo(w, y);
+          ctx.stroke();
+        }
+
+        ctx.strokeStyle = "rgba(18, 88, 126, 0.2)";
+        ctx.beginPath();
+        ctx.moveTo(pivotX, pivotY);
+        ctx.lineTo(pivotX, pivotY + pixLen + 28);
+        ctx.stroke();
+
+        ctx.fillStyle = "#446a82";
+        ctx.fillRect(pivotX - 80, pivotY - 8, 160, 8);
+
+        ctx.strokeStyle = "#0b84a5";
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.moveTo(pivotX, pivotY);
+        ctx.lineTo(bobX, bobY);
+        ctx.stroke();
+
+        ctx.fillStyle = "#f08a24";
+        ctx.beginPath();
+        ctx.arc(bobX, bobY, 18, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.strokeStyle = "rgba(53, 90, 116, 0.9)";
+        ctx.lineWidth = 1.8;
+        ctx.beginPath();
+        ctx.arc(pivotX, pivotY, 4.8, 0, Math.PI * 2);
+        ctx.stroke();
+
+        ctx.fillStyle = "#204a66";
+        ctx.font = "13px 'Source Han Sans SC', 'Noto Sans SC', sans-serif";
+        ctx.fillText(`L = ${fmt(state.length, 3)} m`, 14, 24);
+        ctx.fillText(`g = ${fmt(state.gravity, 2)} m/s²`, 14, 44);
+        ctx.fillText(`θ = ${fmt(radToDeg(state.theta), 2)}°`, 14, 64);
+        ctx.fillText(`空气阻力: ${state.airOn ? `开 (β=${fmt(state.damping, 3)})` : "关"}`, 14, 84);
+      }
+
+      function refreshStatus() {
+        const doneCount = state.measuring ? Math.max(0, state.crossingCount - state.startCrossing) : 0;
+        simTimeEl.textContent = `${fmt(state.time, 2)} s`;
+        angleNowEl.textContent = `${fmt(radToDeg(state.theta), 1)}°`;
+        cycleCountEl.textContent = `${doneCount} / ${state.targetN}`;
+        tNowEl.textContent = state.measuring && !state.armed ? `${fmt(state.time - state.startTime, 2)} s` : "--";
+      }
+
+      function linearFit(points) {
+        const n = points.length;
+        if (n < 2) return null;
+
+        const sx = points.reduce((a, p) => a + p.x, 0);
+        const sy = points.reduce((a, p) => a + p.y, 0);
+        const sxx = points.reduce((a, p) => a + p.x * p.x, 0);
+        const sxy = points.reduce((a, p) => a + p.x * p.y, 0);
+
+        const den = n * sxx - sx * sx;
+        if (Math.abs(den) < 1e-9) return null;
+
+        const k = (n * sxy - sx * sy) / den;
+        const b = (sy - k * sx) / n;
+
+        const yAvg = sy / n;
+        const ssTot = points.reduce((a, p) => a + (p.y - yAvg) ** 2, 0);
+        const ssRes = points.reduce((a, p) => a + (p.y - (k * p.x + b)) ** 2, 0);
+        const r2 = ssTot > 1e-12 ? 1 - ssRes / ssTot : 1;
+
+        return { k, b, r2 };
+      }
+
+      function drawFitChart() {
+        const w = fitCanvas.clientWidth;
+        const h = fitCanvas.clientHeight;
+        fitCtx.clearRect(0, 0, w, h);
+
+        fitCtx.fillStyle = "#f8fcff";
+        fitCtx.fillRect(0, 0, w, h);
+
+        const pad = { l: 42, r: 14, t: 14, b: 30 };
+        const plotW = w - pad.l - pad.r;
+        const plotH = h - pad.t - pad.b;
+
+        fitCtx.strokeStyle = "rgba(20,72,104,0.12)";
+        fitCtx.lineWidth = 1;
+        for (let i = 0; i <= 4; i += 1) {
+          const yy = pad.t + (plotH * i) / 4;
+          fitCtx.beginPath();
+          fitCtx.moveTo(pad.l, yy);
+          fitCtx.lineTo(w - pad.r, yy);
+          fitCtx.stroke();
+        }
+
+        fitCtx.beginPath();
+        fitCtx.moveTo(pad.l, pad.t);
+        fitCtx.lineTo(pad.l, h - pad.b);
+        fitCtx.lineTo(w - pad.r, h - pad.b);
+        fitCtx.strokeStyle = "#3f627a";
+        fitCtx.stroke();
+
+        fitCtx.fillStyle = "#355a73";
+        fitCtx.font = "12px 'Source Han Sans SC', 'Noto Sans SC', sans-serif";
+        fitCtx.fillText("L (m)", w - 45, h - 8);
+        fitCtx.fillText("T² (s²)", 6, 16);
+
+        const points = state.rows.map((r) => ({ x: r.L, y: r.T * r.T }));
+        if (points.length === 0) {
+          fitText.textContent = "至少记录 2 组不同 L 的数据后显示拟合结果。";
+          return;
+        }
+
+        let minX = Math.min(...points.map((p) => p.x));
+        let maxX = Math.max(...points.map((p) => p.x));
+        let minY = Math.min(...points.map((p) => p.y));
+        let maxY = Math.max(...points.map((p) => p.y));
+
+        if (Math.abs(maxX - minX) < 1e-6) {
+          minX -= 0.05;
+          maxX += 0.05;
+        }
+
+        if (Math.abs(maxY - minY) < 1e-6) {
+          minY -= 0.1;
+          maxY += 0.1;
+        }
+
+        const xPad = (maxX - minX) * 0.12;
+        const yPad = (maxY - minY) * 0.12;
+        minX -= xPad;
+        maxX += xPad;
+        minY = Math.max(0, minY - yPad);
+        maxY += yPad;
+
+        const xToPx = (x) => pad.l + ((x - minX) / (maxX - minX)) * plotW;
+        const yToPx = (y) => pad.t + (1 - (y - minY) / (maxY - minY)) * plotH;
+
+        for (const p of points) {
+          const x = xToPx(p.x);
+          const y = yToPx(p.y);
+          fitCtx.fillStyle = "#0b84a5";
+          fitCtx.beginPath();
+          fitCtx.arc(x, y, 4, 0, Math.PI * 2);
+          fitCtx.fill();
+        }
+
+        const uniqueL = new Set(points.map((p) => p.x.toFixed(3))).size;
+        if (uniqueL < 2) {
+          fitText.textContent = "当前 L 基本相同，无法线性拟合。请调节摆长后再测至少 1 组。";
+          return;
+        }
+
+        const fit = linearFit(points);
+        if (!fit) {
+          fitText.textContent = "拟合失败：数据分布退化，请重新采样。";
+          return;
+        }
+
+        const y1 = fit.k * minX + fit.b;
+        const y2 = fit.k * maxX + fit.b;
+        fitCtx.strokeStyle = "#f08a24";
+        fitCtx.lineWidth = 2;
+        fitCtx.beginPath();
+        fitCtx.moveTo(xToPx(minX), yToPx(y1));
+        fitCtx.lineTo(xToPx(maxX), yToPx(y2));
+        fitCtx.stroke();
+
+        const gFit = fit.k > 0 ? (4 * Math.PI * Math.PI) / fit.k : NaN;
+        if (Number.isFinite(gFit)) {
+          const rel = Math.abs(gFit - 9.8) / 9.8 * 100;
+          fitText.textContent = `拟合结果：T² = ${fmt(fit.k, 4)}L + ${fmt(fit.b, 4)}，R² = ${fmt(fit.r2, 4)}，反推 g = ${fmt(gFit, 3)} m/s²，相对误差 ≈ ${fmt(rel, 2)}%。`;
+        } else {
+          fitText.textContent = `拟合结果：T² = ${fmt(fit.k, 4)}L + ${fmt(fit.b, 4)}，R² = ${fmt(fit.r2, 4)}。`;
+        }
+      }
+
+      function updateAnalysis() {
+        if (state.rows.length === 0) {
+          analysisBox.textContent = "尚无数据，无法进行误差分析。";
+          return;
+        }
+
+        const avgG = state.rows.reduce((acc, r) => acc + r.g, 0) / state.rows.length;
+        const avgL = state.rows.reduce((acc, r) => acc + r.L, 0) / state.rows.length;
+        const avgT = state.rows.reduce((acc, r) => acc + r.T, 0) / state.rows.length;
+        const dL = clamp(Number(dLInput.value) || 0.002, 0.0005, 0.02);
+        const dT = clamp(Number(dTInput.value) || 0.01, 0.001, 0.1);
+
+        const relStd = Math.abs(avgG - 9.8) / 9.8 * 100;
+        const modelUnc = (dL / avgL + 2 * dT / avgT) * 100;
+
+        let scatter = 0;
+        if (state.rows.length > 1) {
+          const varG = state.rows.reduce((acc, r) => acc + (r.g - avgG) ** 2, 0) / (state.rows.length - 1);
+          scatter = (Math.sqrt(varG) / avgG) * 100;
+        }
+
+        const sysHint = state.airOn
+          ? "空气阻力已开启：会带来额外阻尼，周期可能轻微变大，测得 g 倾向偏小。"
+          : "空气阻力已关闭：当前模型更接近理想单摆，系统误差较小。";
+
+        analysisBox.innerHTML =
+          `<strong>随机误差：</strong>组间离散度约 <b>${fmt(scatter, 2)}%</b>（由多组 g 计算）。<br>` +
+          `<strong>仪器/读数不确定度估算：</strong>Δg/g ≈ ΔL/L + 2ΔT/T ≈ <b>${fmt(modelUnc, 2)}%</b>（当前 ΔL=${fmt(dL, 4)} m，ΔT=${fmt(dT, 3)} s）。<br>` +
+          `<strong>结果偏差：</strong>相对标准值 9.80 m/s² 的偏差约 <b>${fmt(relStd, 2)}%</b>。<br>` +
+          `<strong>系统误差判断：</strong>${sysHint}<br>` +
+          `<strong>改进建议：</strong>减小摆角、增加 n、测不同 L 做线性拟合、统一计时起止规则。`;
+      }
+
+      function buildRows() {
+        dataBody.innerHTML = "";
+
+        const maxRows = 5;
+        for (let i = 0; i < maxRows; i += 1) {
+          const tr = document.createElement("tr");
+          const row = state.rows[i];
+          if (!row) {
+            tr.innerHTML = `<td>${i + 1}</td><td class="empty">--</td><td class="empty">--</td><td class="empty">--</td><td class="empty">--</td><td class="empty">--</td>`;
+          } else {
+            tr.innerHTML = `<td>${i + 1}</td><td>${fmt(row.L, 3)}</td><td>${row.n}</td><td>${fmt(row.t, 2)}</td><td>${fmt(row.T, 3)}</td><td>${fmt(row.g, 3)}</td>`;
+          }
+          dataBody.appendChild(tr);
+        }
+
+        if (state.rows.length === 0) {
+          summary.textContent = "尚无有效数据。请点击“测量一组（20次）”。";
+        } else {
+          const avgG = state.rows.reduce((acc, r) => acc + r.g, 0) / state.rows.length;
+          const avgT = state.rows.reduce((acc, r) => acc + r.T, 0) / state.rows.length;
+          const relErr = Math.abs(avgG - 9.8) / 9.8 * 100;
+          summary.textContent = `已记录 ${state.rows.length} 组：T平均 = ${fmt(avgT, 3)} s，g平均 = ${fmt(avgG, 3)} m/s²，相对误差 ≈ ${fmt(relErr, 2)}%。`;
+        }
+
+        drawFitChart();
+        updateAnalysis();
+      }
+
+      function startMeasurement() {
+        if (state.rows.length >= 5) {
+          summary.textContent = "已达到 5 组上限，可清空后继续。";
+          return;
+        }
+
+        const n = clamp(Math.round(Number(nInput.value) || 20), 5, 60);
+        nInput.value = String(n);
+        state.targetN = n;
+        state.measuring = true;
+        state.armed = true;
+        state.elapsed = 0;
+        cycleCountEl.textContent = `0 / ${state.targetN}`;
+        tNowEl.textContent = "准备中";
+        if (!state.running) {
+          state.running = true;
+          toggleRunBtn.textContent = "暂停摆动";
+        }
+        measureBtn.disabled = true;
+      }
+
+      function finishMeasurement() {
+        state.measuring = false;
+        state.armed = false;
+        measureBtn.disabled = false;
+
+        const baseNoise = randomNormal() * 0.04;
+        const airNoise = state.airOn ? randomNormal() * 0.02 : 0;
+        const tMeasured = Math.max(0.1, state.elapsed + baseNoise + airNoise);
+        const T = tMeasured / state.targetN;
+        const gMeasured = (4 * Math.PI * Math.PI * state.length) / (T * T);
+
+        state.rows.push({
+          L: state.length,
+          n: state.targetN,
+          t: tMeasured,
+          T,
+          g: gMeasured
+        });
+
+        if (state.rows.length > 5) {
+          state.rows.shift();
+        }
+
+        tNowEl.textContent = `${fmt(tMeasured, 2)} s`;
+        buildRows();
+      }
+
+      function resetSystem() {
+        state.theta = degToRad(Number(angleSlider.value));
+        state.omega = 0;
+        state.time = 0;
+        state.lastTheta = state.theta;
+        state.crossingCount = 0;
+        state.elapsed = 0;
+        state.measuring = false;
+        state.armed = false;
+        measureBtn.disabled = false;
+        cycleCountEl.textContent = `0 / ${state.targetN}`;
+        tNowEl.textContent = "--";
+      }
+
+      function clearData() {
+        state.rows = [];
+        buildRows();
+      }
+
+      lenSlider.addEventListener("input", () => {
+        state.length = Number(lenSlider.value);
+        syncReadout();
+      });
+
+      gSlider.addEventListener("input", () => {
+        state.gravity = Number(gSlider.value);
+        syncReadout();
+      });
+
+      angleSlider.addEventListener("input", () => {
+        if (!state.running) {
+          state.theta = degToRad(Number(angleSlider.value));
+          state.omega = 0;
+          state.lastTheta = state.theta;
+        }
+        syncReadout();
+      });
+
+      dampSlider.addEventListener("input", () => {
+        state.damping = Number(dampSlider.value);
+        syncReadout();
+      });
+
+      airToggle.addEventListener("change", () => {
+        state.airOn = airToggle.checked;
+        syncReadout();
+        buildRows();
+      });
+
+      speedSlider.addEventListener("input", () => {
+        state.speed = Number(speedSlider.value);
+        syncReadout();
+      });
+
+      dLInput.addEventListener("input", updateAnalysis);
+      dTInput.addEventListener("input", updateAnalysis);
+
+      toggleRunBtn.addEventListener("click", () => {
+        state.running = !state.running;
+        toggleRunBtn.textContent = state.running ? "暂停摆动" : "开始摆动";
+      });
+
+      measureBtn.addEventListener("click", startMeasurement);
+      resetBtn.addEventListener("click", resetSystem);
+      clearBtn.addEventListener("click", clearData);
+
+      function tick(ts) {
+        if (!state.lastFrame) state.lastFrame = ts;
+        let dt = (ts - state.lastFrame) / 1000;
+        state.lastFrame = ts;
+
+        dt = Math.min(dt, 0.03);
+
+        if (state.running) {
+          const simDt = dt * state.speed;
+          const sub = 3;
+          const h = simDt / sub;
+          for (let i = 0; i < sub; i += 1) {
+            integrateRK4(h);
+            state.time += h;
+            updateCounter();
+          }
+        }
+
+        drawPendulum();
+        refreshStatus();
+        requestAnimationFrame(tick);
+      }
+
+      window.addEventListener("resize", () => {
+        resizeCanvas();
+        drawFitChart();
+      });
+
+      resizeCanvas();
+      syncReadout();
+      buildRows();
+      drawPendulum();
+      requestAnimationFrame(tick);
+    })();
+  </script>
+</body>
+</html>

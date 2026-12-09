@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>星际弹弓 (Gravity Slingshot)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --panel-bg: rgba(14, 16, 24, 0.82);
+            --panel-border: rgba(255, 255, 255, 0.18);
+            --panel-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background:
+                radial-gradient(circle at 20% 20%, rgba(55, 80, 130, 0.3), transparent 28%),
+                radial-gradient(circle at 78% 15%, rgba(120, 80, 35, 0.22), transparent 24%),
+                radial-gradient(circle at 50% 70%, rgba(70, 70, 90, 0.12), transparent 40%),
+                #02040a;
+            color: #fff;
+            font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+            user-select: none;
+        }
+
+        canvas {
+            display: block;
+        }
+
+        #ui-layer {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 18px;
+            box-sizing: border-box;
+        }
+
+        .panel {
+            pointer-events: auto;
+            background: var(--panel-bg);
+            border: 1px solid var(--panel-border);
+            border-radius: 16px;
+            box-shadow: var(--panel-shadow);
+            backdrop-filter: blur(10px);
+        }
+
+        #top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 16px;
+        }
+
+        #hub {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            max-width: min(360px, calc(100vw - 120px));
+            transition: transform 0.25s ease, opacity 0.25s ease;
+        }
+
+        #hub.collapsed #hub-body,
+        #hub.collapsed #guide-panel {
+            display: none;
+        }
+
+        #hub-main {
+            padding: 16px 18px;
+        }
+
+        #hub-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 16px;
+        }
+
+        #hub-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            margin: 0;
+        }
+
+        #hub-subtitle {
+            font-size: 0.72rem;
+            color: rgba(255, 255, 255, 0.6);
+            margin-top: 4px;
+            letter-spacing: 0.12em;
+        }
+
+        #hub-body {
+            margin-top: 14px;
+            display: grid;
+            gap: 10px;
+        }
+
+        .stat-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 16px;
+            font-size: 0.92rem;
+        }
+
+        .stat-label {
+            color: rgba(255, 255, 255, 0.68);
+        }
+
+        .stat-value {
+            font-weight: 700;
+            color: #fff;
+        }
+
+        #guide-panel {
+            padding: 14px 16px;
+        }
+
+        #guide-panel h2 {
+            margin: 0 0 10px;
+            font-size: 0.8rem;
+            letter-spacing: 0.14em;
+            color: rgba(255, 255, 255, 0.78);
+        }
+
+        #guide-panel ul {
+            margin: 0;
+            padding-left: 18px;
+            display: grid;
+            gap: 8px;
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.65);
+        }
+
+        #actions-panel {
+            display: flex;
+            gap: 10px;
+            padding: 10px;
+        }
+
+        button {
+            background: #f7f7f7;
+            color: #05070d;
+            border: none;
+            padding: 9px 14px;
+            font-weight: 700;
+            cursor: pointer;
+            border-radius: 999px;
+            transition: transform 0.18s ease, background 0.18s ease, opacity 0.18s ease;
+        }
+
+        button:hover {
+            background: #d6deec;
+        }
+
+        button:active {
+            transform: scale(0.96);
+        }
+
+        .ghost-button {
+            background: rgba(255, 255, 255, 0.08);
+            color: #fff;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+        }
+
+        .ghost-button:hover {
+            background: rgba(255, 255, 255, 0.18);
+        }
+
+        #modal {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0, 0, 0, 0.82);
+            z-index: 50;
+        }
+
+        #modal.hidden {
+            display: none;
+        }
+
+        #modal-card {
+            width: min(92vw, 420px);
+            padding: 28px 26px;
+            text-align: center;
+        }
+
+        #modal-title {
+            margin: 0 0 12px;
+            font-size: 2rem;
+            font-weight: 800;
+        }
+
+        #modal-desc {
+            margin: 0 0 20px;
+            color: rgba(255, 255, 255, 0.74);
+            line-height: 1.55;
+        }
+
+        @media (max-width: 720px) {
+            #ui-layer {
+                padding: 12px;
+            }
+
+            #top-bar {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            #hub {
+                max-width: none;
+            }
+
+            #actions-panel {
+                justify-content: flex-end;
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+<body>
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="ui-layer">
+        <div id="top-bar">
+            <div id="hub">
+                <div id="hub-main" class="panel">
+                    <div id="hub-header">
+                        <div>
+                            <h1 id="hub-title">星际弹弓</h1>
+                            <div id="hub-subtitle">GRAVITY SLINGSHOT</div>
+                        </div>
+                        <button id="hub-toggle" class="ghost-button" onclick="toggleHub()">收起 HUB</button>
+                    </div>
+
+                    <div id="hub-body">
+                        <div class="stat-row">
+                            <span class="stat-label">状态</span>
+                            <span id="status-text" class="stat-value">等待发射</span>
+                        </div>
+                        <div class="stat-row">
+                            <span class="stat-label">关卡</span>
+                            <span class="stat-value"><span id="level-text">1</span> / <span id="level-total-text">6</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="guide-panel" class="panel">
+                    <h2>操作指南</h2>
+                    <ul>
+                        <li>按住鼠标拖拽，决定发射方向与力度。</li>
+                        <li>拖拽时会显示预测轨迹，方便找引力弹弓角度。</li>
+                        <li>进入虚线目标圈即可过关，撞上实体天体则失败。</li>
+                        <li>按 <strong>R</strong> 重开本关，按 <strong>H</strong> 折叠或展开 HUB。</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div id="actions-panel" class="panel">
+                <button class="ghost-button" onclick="previousLevel()">上一关</button>
+                <button onclick="resetLevel()">重置 (R)</button>
+                <button class="ghost-button" onclick="nextLevel()">下一关</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal" class="hidden">
+        <div id="modal-card" class="panel">
+            <h2 id="modal-title">任务成功</h2>
+            <p id="modal-desc">完美切入目标轨道。</p>
+            <button id="modal-btn" onclick="nextLevel()" style="width: 100%; padding-top: 12px; padding-bottom: 12px;">下一关</button>
+        </div>
+    </div>
+
+    <script>
+        const canvas = document.getElementById("gameCanvas");
+        const ctx = canvas.getContext("2d");
+
+        let width = 0;
+        let height = 0;
+
+        const G = 100;
+        const DT = 0.05;
+        const PREDICT_STEPS = 600;
+
+        let state = "aiming";
+        let currentLevel = 1;
+        let hubCollapsed = false;
+        let isDragging = false;
+        let gameTime = 0;
+
+        let planets = [];
+        let ship = null;
+        let target = null;
+        let trail = [];
+        let dragStart = { x: 0, y: 0 };
+        let dragCurrent = { x: 0, y: 0 };
+
+        function resize() {
+            width = window.innerWidth;
+            height = window.innerHeight;
+            canvas.width = width;
+            canvas.height = height;
+        }
+
+        window.addEventListener("resize", resize);
+        resize();
+
+        const Vector = {
+            sub: (v1, v2) => ({ x: v1.x - v2.x, y: v1.y - v2.y }),
+            magSq: (v) => v.x * v.x + v.y * v.y
+        };
+
+        class Planet {
+            constructor(x, y, radius, mass, orbitCenter = null, orbitRadius = 0, orbitSpeed = 0, angle = 0) {
+                this.x = x;
+                this.y = y;
+                this.radius = radius;
+                this.mass = mass;
+                this.orbitCenter = orbitCenter;
+                this.orbitRadius = orbitRadius;
+                this.orbitSpeed = orbitSpeed;
+                this.angle = angle;
+            }
+
+            update(dt) {
+                if (!this.orbitCenter) return;
+                this.angle += this.orbitSpeed * dt;
+                this.x = this.orbitCenter.x + Math.cos(this.angle) * this.orbitRadius;
+                this.y = this.orbitCenter.y + Math.sin(this.angle) * this.orbitRadius;
+            }
+
+            draw(context) {
+                context.beginPath();
+                context.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+                context.fillStyle = "#ffffff";
+                context.fill();
+
+                if (this.orbitCenter) {
+                    context.beginPath();
+                    context.arc(this.orbitCenter.x, this.orbitCenter.y, this.orbitRadius, 0, Math.PI * 2);
+                    context.strokeStyle = "rgba(255, 255, 255, 0.12)";
+                    context.setLineDash([2, 8]);
+                    context.stroke();
+                    context.setLineDash([]);
+                }
+            }
+        }
+
+        function calculateGravityAcceleration(pos, simulatedPlanets) {
+            let ax = 0;
+            let ay = 0;
+
+            for (const planet of simulatedPlanets) {
+                const dx = planet.x - pos.x;
+                const dy = planet.y - pos.y;
+                let distSq = dx * dx + dy * dy;
+                const minRadius = Math.max(planet.radius * planet.radius, 100);
+                if (distSq < minRadius) distSq = minRadius;
+
+                const force = (G * planet.mass) / distSq;
+                const dist = Math.sqrt(distSq);
+
+                ax += force * (dx / dist);
+                ay += force * (dy / dist);
+            }
+
+            return { x: ax, y: ay };
+        }
+
+        function rk4Step(targetShip, simulatedPlanets, dt) {
+            const a1 = calculateGravityAcceleration({ x: targetShip.x, y: targetShip.y }, simulatedPlanets);
+            const k1 = { x: targetShip.vx, y: targetShip.vy, vx: a1.x, vy: a1.y };
+
+            const x2 = targetShip.x + k1.x * dt * 0.5;
+            const y2 = targetShip.y + k1.y * dt * 0.5;
+            const vx2 = targetShip.vx + k1.vx * dt * 0.5;
+            const vy2 = targetShip.vy + k1.vy * dt * 0.5;
+            const a2 = calculateGravityAcceleration({ x: x2, y: y2 }, simulatedPlanets);
+            const k2 = { x: vx2, y: vy2, vx: a2.x, vy: a2.y };
+
+            const x3 = targetShip.x + k2.x * dt * 0.5;
+            const y3 = targetShip.y + k2.y * dt * 0.5;
+            const vx3 = targetShip.vx + k2.vx * dt * 0.5;
+            const vy3 = targetShip.vy + k2.vy * dt * 0.5;
+            const a3 = calculateGravityAcceleration({ x: x3, y: y3 }, simulatedPlanets);
+            const k3 = { x: vx3, y: vy3, vx: a3.x, vy: a3.y };
+
+            const x4 = targetShip.x + k3.x * dt;
+            const y4 = targetShip.y + k3.y * dt;
+            const vx4 = targetShip.vx + k3.vx * dt;
+            const vy4 = targetShip.vy + k3.vy * dt;
+            const a4 = calculateGravityAcceleration({ x: x4, y: y4 }, simulatedPlanets);
+            const k4 = { x: vx4, y: vy4, vx: a4.x, vy: a4.y };
+
+            targetShip.x += (dt / 6) * (k1.x + 2 * k2.x + 2 * k3.x + k4.x);
+            targetShip.y += (dt / 6) * (k1.y + 2 * k2.y + 2 * k3.y + k4.y);
+            targetShip.vx += (dt / 6) * (k1.vx + 2 * k2.vx + 2 * k3.vx + k4.vx);
+            targetShip.vy += (dt / 6) * (k1.vy + 2 * k2.vy + 2 * k3.vy + k4.vy);
+        }
+
+        const Levels = {
+            1: () => {
+                const cx = width / 2;
+                const cy = height / 2;
+                ship = { x: cx - 400, y: cy + 200, vx: 0, vy: 0 };
+                target = { x: cx + 400, y: cy - 200, radius: 30 };
+                planets = [
+                    new Planet(cx, cy, 50, 2000)
+                ];
+            },
+            2: () => {
+                const cx = width / 2;
+                const cy = height / 2;
+                ship = { x: cx - 400, y: cy - 100, vx: 0, vy: 0 };
+                target = { x: cx - 400, y: cy + 250, radius: 30 };
+                planets = [
+                    new Planet(cx, cy, 60, 3000),
+                    new Planet(cx - 200, cy + 100, 20, 500)
+                ];
+            },
+            3: () => {
+                const cx = width / 2;
+                const cy = height / 2;
+                ship = { x: cx - 450, y: cy, vx: 0, vy: 0 };
+                target = { x: cx + 450, y: cy, radius: 40 };
+                planets = [
+                    new Planet(cx, cy - 150, 40, 1500, { x: cx, y: cy }, 150, 0.5, 0),
+                    new Planet(cx, cy + 150, 40, 1500, { x: cx, y: cy }, 150, 0.5, Math.PI)
+                ];
+            },
+            4: () => {
+                const cx = width / 2;
+                const cy = height / 2;
+                ship = { x: cx - 470, y: cy + 220, vx: 0, vy: 0 };
+                target = { x: cx + 430, y: cy - 240, radius: 34 };
+                planets = [
+                    new Planet(cx - 110, cy + 20, 42, 1700),
+                    new Planet(cx + 130, cy - 70, 34, 1200),
+                    new Planet(cx + 10, cy + 200, 22, 520)
+                ];
+            },
+            5: () => {
+                const cx = width / 2;
+                const cy = height / 2;
+                ship = { x: cx - 500, y: cy - 260, vx: 0, vy: 0 };
+                target = { x: cx + 500, y: cy + 220, radius: 34 };
+                const orbitCenter = { x: cx, y: cy };
+                planets = [
+                    new Planet(cx, cy, 55, 2600),
+                    new Planet(cx + 230, cy, 24, 560, orbitCenter, 230, -0.8, Math.PI / 2),
+                    new Planet(cx - 230, cy, 24, 560, orbitCenter, 230, -0.8, -Math.PI / 2)
+                ];
+            },
+            6: () => {
+                const cx = width / 2;
+                const cy = height / 2;
+                ship = { x: cx - 520, y: cy + 40, vx: 0, vy: 0 };
+                target = { x: cx + 520, y: cy - 60, radius: 36 };
+                planets = [
+                    new Planet(cx - 220, cy - 140, 32, 900, { x: cx - 150, y: cy - 70 }, 120, 0.9, Math.PI * 0.3),
+                    new Planet(cx + 30, cy + 40, 62, 3200),
+                    new Planet(cx + 260, cy + 190, 28, 760, { x: cx + 180, y: cy + 100 }, 120, -1.1, Math.PI * 1.15)
+                ];
+            }
+        };
+
+        const TOTAL_LEVELS = Object.keys(Levels).length;
+
+        function updateUIStatus(text) {
+            document.getElementById("status-text").innerText = text;
+        }
+
+        function updateLevelCounter() {
+            document.getElementById("level-text").innerText = currentLevel;
+            document.getElementById("level-total-text").innerText = TOTAL_LEVELS;
+        }
+
+        function syncHubUI() {
+            const hub = document.getElementById("hub");
+            const toggle = document.getElementById("hub-toggle");
+            hub.classList.toggle("collapsed", hubCollapsed);
+            toggle.innerText = hubCollapsed ? "展开 HUB" : "收起 HUB";
+        }
+
+        function toggleHub() {
+            hubCollapsed = !hubCollapsed;
+            syncHubUI();
+        }
+
+        function showModal(title, desc, btnText, isSuccess) {
+            document.getElementById("modal").classList.remove("hidden");
+            const titleNode = document.getElementById("modal-title");
+            titleNode.innerText = title;
+            titleNode.style.color = isSuccess ? "#8ce99a" : "#ff8787";
+            document.getElementById("modal-desc").innerText = desc;
+
+            const button = document.getElementById("modal-btn");
+            button.innerText = btnText;
+            button.onclick = isSuccess
+                ? (currentLevel >= TOTAL_LEVELS ? () => loadLevel(1) : nextLevel)
+                : resetLevel;
+        }
+
+        function hideModal() {
+            document.getElementById("modal").classList.add("hidden");
+        }
+
+        function loadLevel(level) {
+            if (!Levels[level]) {
+                loadLevel(1);
+                return;
+            }
+
+            currentLevel = level;
+            trail = [];
+            state = "aiming";
+            isDragging = false;
+            hideModal();
+            updateUIStatus("等待发射");
+            updateLevelCounter();
+            Levels[level]();
+        }
+
+        function resetLevel() {
+            loadLevel(currentLevel);
+        }
+
+        function nextLevel() {
+            if (currentLevel >= TOTAL_LEVELS) {
+                loadLevel(1);
+                return;
+            }
+            loadLevel(currentLevel + 1);
+        }
+
+        function previousLevel() {
+            if (currentLevel <= 1) {
+                loadLevel(TOTAL_LEVELS);
+                return;
+            }
+            loadLevel(currentLevel - 1);
+        }
+
+        function drawPrediction() {
+            if (!isDragging || state !== "aiming") return;
+
+            const dragVec = Vector.sub(dragStart, dragCurrent);
+            if (Vector.magSq(dragVec) < 100) return;
+
+            const simShip = { x: ship.x, y: ship.y, vx: dragVec.x * 0.05, vy: dragVec.y * 0.05 };
+            const simPlanets = planets.map((planet) => (
+                new Planet(
+                    planet.x,
+                    planet.y,
+                    planet.radius,
+                    planet.mass,
+                    planet.orbitCenter,
+                    planet.orbitRadius,
+                    planet.orbitSpeed,
+                    planet.angle
+                )
+            ));
+
+            ctx.beginPath();
+            ctx.moveTo(simShip.x, simShip.y);
+
+            for (let i = 0; i < PREDICT_STEPS; i += 1) {
+                simPlanets.forEach((planet) => planet.update(DT));
+                rk4Step(simShip, simPlanets, DT);
+
+                let crashed = false;
+                for (const planet of simPlanets) {
+                    const dSq = Vector.magSq(Vector.sub(simShip, planet));
+                    if (dSq < planet.radius * planet.radius) {
+                        crashed = true;
+                        break;
+                    }
+                }
+
+                if (crashed) break;
+                if (i % 5 === 0) ctx.lineTo(simShip.x, simShip.y);
+            }
+
+            ctx.strokeStyle = "rgba(210, 220, 255, 0.65)";
+            ctx.lineWidth = 1.5;
+            ctx.setLineDash([6, 6]);
+            ctx.stroke();
+            ctx.setLineDash([]);
+        }
+
+        function updateGame(dt) {
+            if (state !== "flying") return;
+
+            planets.forEach((planet) => planet.update(dt));
+            trail.push({ x: ship.x, y: ship.y });
+            if (trail.length > 240) trail.shift();
+
+            rk4Step(ship, planets, dt);
+
+            for (const planet of planets) {
+                const dSq = Vector.magSq(Vector.sub(ship, planet));
+                if (dSq < planet.radius * planet.radius) {
+                    state = "crashed";
+                    updateUIStatus("飞船坠毁");
+                    showModal("引力吞没", "飞船撞上了天体表面，重新校准再试一次。", "重新发射", false);
+                    return;
+                }
+            }
+
+            if (ship.x < -1000 || ship.x > width + 1000 || ship.y < -1000 || ship.y > height + 1000) {
+                state = "crashed";
+                updateUIStatus("迷失太空");
+                showModal("迷失太空", "飞船飞出了任务区域，当前轨道已经无法回收。", "重新发射", false);
+                return;
+            }
+
+            const targetDistanceSq = Vector.magSq(Vector.sub(ship, target));
+            if (targetDistanceSq < target.radius * target.radius) {
+                state = "success";
+                updateUIStatus("成功入轨");
+                if (currentLevel >= TOTAL_LEVELS) {
+                    showModal("全部完成", "你已经清空全部 6 个关卡，点击后重新开始。", "重新开始", true);
+                } else {
+                    showModal("泊入成功", "轨迹命中目标窗口，继续挑战下一关。", "前往下一关", true);
+                }
+            }
+        }
+
+        function drawBackgroundStars() {
+            const seed = currentLevel * 31;
+            for (let i = 0; i < 80; i += 1) {
+                const x = (i * 137 + seed * 19) % width;
+                const y = (i * 89 + seed * 43) % height;
+                const alpha = 0.18 + ((i * 17) % 10) * 0.03;
+                const radius = (i % 4) === 0 ? 1.6 : 1;
+                ctx.beginPath();
+                ctx.arc(x, y, radius, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(255,255,255,${alpha})`;
+                ctx.fill();
+            }
+        }
+
+        function renderGame() {
+            ctx.clearRect(0, 0, width, height);
+            drawBackgroundStars();
+
+            planets.forEach((planet) => planet.draw(ctx));
+
+            if (target) {
+                ctx.beginPath();
+                ctx.arc(target.x, target.y, target.radius, 0, Math.PI * 2);
+                ctx.strokeStyle = "#ffffff";
+                ctx.lineWidth = 2;
+                ctx.setLineDash([8, 6]);
+                ctx.stroke();
+                ctx.setLineDash([]);
+
+                ctx.beginPath();
+                ctx.arc(target.x, target.y, target.radius * (0.52 + 0.25 * Math.sin(gameTime * 0.005)), 0, Math.PI * 2);
+                ctx.fillStyle = "rgba(255,255,255,0.16)";
+                ctx.fill();
+            }
+
+            if (state === "aiming") {
+                ctx.beginPath();
+                ctx.arc(ship.x, ship.y, 4, 0, Math.PI * 2);
+                ctx.fillStyle = "#ffffff";
+                ctx.fill();
+
+                drawPrediction();
+
+                if (isDragging) {
+                    ctx.beginPath();
+                    ctx.moveTo(ship.x, ship.y);
+                    ctx.lineTo(ship.x + (dragStart.x - dragCurrent.x) * 0.5, ship.y + (dragStart.y - dragCurrent.y) * 0.5);
+                    ctx.strokeStyle = "rgba(255,255,255,0.5)";
+                    ctx.lineWidth = 2;
+                    ctx.stroke();
+                }
+            }
+
+            if (trail.length > 1) {
+                ctx.beginPath();
+                ctx.moveTo(trail[0].x, trail[0].y);
+                for (let i = 1; i < trail.length; i += 1) {
+                    ctx.lineTo(trail[i].x, trail[i].y);
+                }
+                ctx.strokeStyle = "rgba(255,255,255,0.36)";
+                ctx.lineWidth = 1.2;
+                ctx.stroke();
+            }
+
+            if (state === "flying" || state === "success") {
+                ctx.save();
+                ctx.translate(ship.x, ship.y);
+                ctx.rotate(Math.atan2(ship.vy, ship.vx));
+
+                ctx.beginPath();
+                ctx.moveTo(10, 0);
+                ctx.lineTo(-6, -5);
+                ctx.lineTo(-2, 0);
+                ctx.lineTo(-6, 5);
+                ctx.closePath();
+                ctx.fillStyle = "#ffffff";
+                ctx.fill();
+
+                if (state === "flying") {
+                    ctx.beginPath();
+                    ctx.moveTo(-6, 0);
+                    ctx.lineTo(-14, 0);
+                    ctx.strokeStyle = "rgba(125, 210, 255, 0.7)";
+                    ctx.lineWidth = 1.6;
+                    ctx.stroke();
+                }
+                ctx.restore();
+            }
+        }
+
+        function gameLoop() {
+            gameTime += 16.67;
+            updateGame(DT);
+            renderGame();
+            requestAnimationFrame(gameLoop);
+        }
+
+        function renderGameToText() {
+            return JSON.stringify({
+                coordinateSystem: "origin=top-left,x-right,y-down",
+                state,
+                currentLevel,
+                totalLevels: TOTAL_LEVELS,
+                hubCollapsed,
+                ship: ship ? {
+                    x: Math.round(ship.x),
+                    y: Math.round(ship.y),
+                    vx: Number(ship.vx.toFixed(2)),
+                    vy: Number(ship.vy.toFixed(2))
+                } : null,
+                target: target ? {
+                    x: Math.round(target.x),
+                    y: Math.round(target.y),
+                    radius: target.radius
+                } : null,
+                planets: planets.map((planet) => ({
+                    x: Math.round(planet.x),
+                    y: Math.round(planet.y),
+                    radius: planet.radius
+                }))
+            });
+        }
+
+        window.render_game_to_text = renderGameToText;
+        window.advanceTime = (ms) => {
+            const steps = Math.max(1, Math.round(ms / 16.67));
+            for (let i = 0; i < steps; i += 1) {
+                gameTime += 16.67;
+                updateGame(DT);
+            }
+            renderGame();
+        };
+        window.toggleHub = toggleHub;
+        window.resetLevel = resetLevel;
+        window.nextLevel = nextLevel;
+        window.previousLevel = previousLevel;
+        window.loadLevel = loadLevel;
+
+        window.addEventListener("mousedown", (event) => {
+            if (state !== "aiming" || event.target.closest("#ui-layer")) return;
+            isDragging = true;
+            dragStart = { x: event.clientX, y: event.clientY };
+            dragCurrent = { x: event.clientX, y: event.clientY };
+        });
+
+        window.addEventListener("mousemove", (event) => {
+            if (!isDragging) return;
+            dragCurrent = { x: event.clientX, y: event.clientY };
+        });
+
+        window.addEventListener("mouseup", () => {
+            if (!isDragging || state !== "aiming") return;
+            isDragging = false;
+            const dragVec = Vector.sub(dragStart, dragCurrent);
+            ship.vx = dragVec.x * 0.05;
+            ship.vy = dragVec.y * 0.05;
+
+            if (Vector.magSq(dragVec) > 100) {
+                state = "flying";
+                updateUIStatus("飞行中...");
+            }
+        });
+
+        window.addEventListener("keydown", (event) => {
+            if (event.key === "r" || event.key === "R") resetLevel();
+            if (event.key === "h" || event.key === "H") toggleHub();
+        });
+
+        syncHubUI();
+        updateLevelCounter();
+        loadLevel(1);
+        gameLoop();
+    </script>
+</body>
+</html>

@@ -1,0 +1,604 @@
+```html
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>扫描隧道显微镜 (STM) 3D仿真</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <style>
+        body { background-color: #0f172a; color: #e2e8f0; touch-action: none; }
+        .canvas-container { position: relative; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5); border-radius: 0.375rem; overflow: hidden; background-color: #000;}
+        canvas { display: block; }
+        
+        /* 自定义滚动条 */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #1e293b; }
+        ::-webkit-scrollbar-thumb { background: #475569; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #64748b; }
+        
+        .grab-cursor { cursor: grab; }
+        .grabbing-cursor { cursor: grabbing !important; }
+    </style>
+</head>
+<body class="min-h-screen p-4 md:p-8 font-sans flex flex-col">
+
+    <header class="mb-6 text-center">
+        <h1 class="text-3xl md:text-4xl font-bold text-blue-400 mb-2">扫描隧道显微镜 (STM) 仿真</h1>
+        <p class="text-slate-400 text-sm md:text-base">通过恒流模式观测原子级表面形貌（支持 3D 视角拖拽旋转）</p>
+    </header>
+
+    <main class="max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-3 gap-6 flex-grow">
+        
+        <!-- 左侧：控制面板与说明 -->
+        <div class="bg-slate-800 p-5 rounded-xl border border-slate-700 flex flex-col gap-5">
+            <div>
+                <h2 class="text-xl font-semibold text-white mb-4 flex items-center">
+                    <svg class="w-5 h-5 mr-2 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path></svg>
+                    控制台
+                </h2>
+                
+                <div class="mb-4">
+                    <label class="block text-sm font-medium text-slate-300 mb-2">选择样品材料</label>
+                    <select id="materialSelect" class="w-full bg-slate-900 border border-slate-600 text-white rounded-lg p-2.5 focus:ring-blue-500 focus:border-blue-500">
+                        <option value="gold">Au (111) 单晶表面 (密排六方)</option>
+                        <option value="graphite">HOPG 石墨表面 (三角晶格)</option>
+                        <option value="defect">带有点缺陷的晶体 (单原子缺失)</option>
+                    </select>
+                </div>
+
+                <div class="mb-5">
+                    <label class="block text-sm font-medium text-slate-300 mb-2">扫描速度: <span id="speedValue">中</span></label>
+                    <input type="range" id="speedSlider" min="1" max="10" value="5" class="w-full h-2 bg-slate-700 rounded-lg appearance-none cursor-pointer">
+                </div>
+
+                <div class="flex gap-3">
+                    <button id="btnScan" class="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg transition-colors shadow-lg">
+                        开始扫描
+                    </button>
+                    <button id="btnReset" class="flex-1 bg-slate-600 hover:bg-slate-500 text-white font-medium py-2 px-4 rounded-lg transition-colors shadow-lg">
+                        重置
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-slate-900 p-4 rounded-lg border border-slate-700 flex-grow">
+                <h3 class="text-lg font-semibold text-blue-300 mb-2" id="descTitle">材料说明</h3>
+                <p class="text-sm text-slate-300 leading-relaxed" id="descContent">正在加载说明...</p>
+                <div class="mt-4 pt-4 border-t border-slate-700">
+                    <p class="text-xs text-slate-400">
+                        <strong>3D交互：</strong><span class="text-yellow-400">使用鼠标拖拽或手指滑动</span> 3D 视图，可以全方位观察探针、电子云面与原子的立体关系。
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 右侧：仿真视图 -->
+        <div class="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-6">
+            
+            <!-- 3D 物理模型视图 -->
+            <div class="flex flex-col items-center w-full">
+                <h3 class="text-lg font-medium text-slate-200 mb-3 text-center">3D 模型 (探针与原子表面)</h3>
+                <div id="view3d-container" class="canvas-container w-full aspect-square border border-slate-700 grab-cursor">
+                    <!-- Three.js Canvas 将插入这里 -->
+                </div>
+                <p class="text-xs text-slate-400 mt-2 text-center">
+                    半透明层代表等电子态密度面（恒流面）。探针沿着此表面起伏。
+                </p>
+            </div>
+
+            <!-- 扫描俯视图 (STM 成像) -->
+            <div class="flex flex-col items-center w-full">
+                <h3 class="text-lg font-medium text-slate-200 mb-3 text-center">STM 扫描结果 (2D形貌图)</h3>
+                <div class="canvas-container w-full aspect-square border border-slate-700 bg-black flex items-center justify-center">
+                    <canvas id="topCanvas" width="256" height="256" class="w-full h-full object-contain"></canvas>
+                </div>
+                <div class="flex items-center justify-center w-full mt-2 px-4">
+                    <span class="text-xs text-slate-400 mr-2">低</span>
+                    <div class="h-2 flex-grow rounded" style="background: linear-gradient(to right, #000000, #b93305, #eab308, #ffffff);"></div>
+                    <span class="text-xs text-slate-400 ml-2">高</span>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        // === 核心全局变量 ===
+        const CANVAS_SIZE = 256;
+        let isScanning = false;
+        let scanX = 0;
+        let scanY = 0;
+        let scanSpeed = 5; 
+        
+        let topographyData = new Float32Array(CANVAS_SIZE * CANVAS_SIZE); // 0.0 ~ 1.0
+        let currentMaterial = 'gold';
+
+        // === 2D Canvas 设置 ===
+        const topCanvas = document.getElementById('topCanvas');
+        const topCtx = topCanvas.getContext('2d');
+        const offscreenCanvas = document.createElement('canvas');
+        offscreenCanvas.width = CANVAS_SIZE;
+        offscreenCanvas.height = CANVAS_SIZE;
+        const offscreenCtx = offscreenCanvas.getContext('2d');
+
+        // === Three.js 3D 全局变量 ===
+        let scene, camera, renderer, rootNode;
+        let surfaceMesh, atomsGroup, probeGroup, tunnelLine;
+        const SCENE_SIZE = 100; // 3D 场景的边长 (-50 到 50)
+        const HEIGHT_SCALE = 8; // 地形高度的倍数
+
+        // 材料数据库
+        const materials = {
+            gold: {
+                title: "Au (111) 单晶表面",
+                desc: "金的 (111) 面呈现出典型的密排六方 (FCC 晶体) 结构。在 STM 图像中，你可以看到原子排列成紧密的六边形网络。探针的起伏非常微小且规律。",
+                generate: () => generateLattice(24, 'hexagonal', false),
+                atomColor: 0xffd700,
+                surfaceColor: 0xff5555
+            },
+            graphite: {
+                title: "HOPG (高定向热解石墨)",
+                desc: "石墨是由碳原子组成的蜂窝状层状结构。但在 STM 中，由于特殊的 A/B 层叠方式，只有一半的碳原子在费米能级附近有较高的电子态密度，因此 STM 图像通常显示为三角晶格。",
+                generate: () => generateLattice(28, 'triangular', false),
+                atomColor: 0x888888,
+                surfaceColor: 0x33aa33
+            },
+            defect: {
+                title: "带单原子缺陷的晶体",
+                desc: "当探针扫过缺失单个原子的缺陷处时，为了维持恒定的隧道电流，探针会明显下降，在伪彩图中留下暗坑。这是 STM 识别原子缺陷的直观体现。",
+                generate: () => generateLattice(24, 'square', true),
+                atomColor: 0x4488ff,
+                surfaceColor: 0xaa44ff
+            }
+        };
+
+        // ==========================================
+        //  地形生成与计算
+        // ==========================================
+        
+        // 将逻辑坐标 (0~255) 映射到 3D 世界坐标 (-50~50)
+        function mapTo3D(val) {
+            return (val / (CANVAS_SIZE - 1)) * SCENE_SIZE - (SCENE_SIZE / 2);
+        }
+
+        function generateLattice(spacing, type, hasDefect) {
+            const data = new Float32Array(CANVAS_SIZE * CANVAS_SIZE);
+            const atoms = [];
+
+            if (type === 'hexagonal') {
+                for (let y = -spacing; y < CANVAS_SIZE + spacing; y += spacing * Math.sqrt(3)/2) {
+                    let rowNum = Math.round(y / (spacing * Math.sqrt(3)/2));
+                    let offsetX = (rowNum % 2 === 0) ? 0 : spacing / 2;
+                    for (let x = -spacing; x < CANVAS_SIZE + spacing; x += spacing) {
+                        atoms.push({x: x + offsetX, y: y});
+                    }
+                }
+            } else if (type === 'triangular') {
+                let actualSpacing = spacing * 1.5;
+                for (let y = -actualSpacing; y < CANVAS_SIZE + actualSpacing; y += actualSpacing * Math.sqrt(3)/2) {
+                    let rowNum = Math.round(y / (actualSpacing * Math.sqrt(3)/2));
+                    let offsetX = (rowNum % 2 === 0) ? 0 : actualSpacing / 2;
+                    for (let x = -actualSpacing; x < CANVAS_SIZE + actualSpacing; x += actualSpacing) {
+                        atoms.push({x: x + offsetX, y: y});
+                    }
+                }
+            } else if (type === 'square') {
+                for (let y = -spacing; y < CANVAS_SIZE + spacing; y += spacing) {
+                    for (let x = -spacing; x < CANVAS_SIZE + spacing; x += spacing) {
+                        if (hasDefect && Math.abs(x - CANVAS_SIZE/2) < 5 && Math.abs(y - CANVAS_SIZE/2) < 5) continue;
+                        atoms.push({x: x, y: y});
+                    }
+                }
+            }
+
+            const sigma = spacing * 0.35;
+            let maxZ = 0, minZ = 1000;
+
+            for (let py = 0; py < CANVAS_SIZE; py++) {
+                for (let px = 0; px < CANVAS_SIZE; px++) {
+                    let z = 0;
+                    for (let i = 0; i < atoms.length; i++) {
+                        let dx = px - atoms[i].x;
+                        let dy = py - atoms[i].y;
+                        if (dx*dx + dy*dy < spacing*spacing*4) { 
+                            z += Math.exp(-(dx*dx + dy*dy) / (2 * sigma * sigma));
+                        }
+                    }
+                    data[py * CANVAS_SIZE + px] = z;
+                    if (z > maxZ) maxZ = z;
+                    if (z < minZ) minZ = z;
+                }
+            }
+
+            const range = maxZ - minZ;
+            for (let i = 0; i < data.length; i++) {
+                data[i] = (data[i] - minZ) / range;
+                if (data[i] < 0.1) data[i] = 0.1; 
+            }
+
+            materials[currentMaterial].atoms = atoms;
+            return data;
+        }
+
+        // STM 伪彩色映射
+        function getColor(v) {
+            let r, g, b;
+            if (v < 0.33) {
+                let t = v / 0.33; r = Math.floor(t * 150); g = 0; b = 0;
+            } else if (v < 0.66) {
+                let t = (v - 0.33) / 0.33; r = 150 + Math.floor(t * 105); g = Math.floor(t * 200); b = 0;
+            } else {
+                let t = (v - 0.66) / 0.34; r = 255; g = 200 + Math.floor(t * 55); b = Math.floor(t * 255);
+            }
+            return {r, g, b, a: 255};
+        }
+
+        // ==========================================
+        //  Three.js 3D 渲染设置
+        // ==========================================
+        function init3D() {
+            const container = document.getElementById('view3d-container');
+            
+            scene = new THREE.Scene();
+            scene.fog = new THREE.Fog(0x0f172a, 40, 150);
+
+            camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 1000);
+            camera.position.set(0, 50, 90);
+            camera.lookAt(0, 0, 0);
+
+            renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+            renderer.setSize(container.clientWidth, container.clientHeight);
+            renderer.setPixelRatio(window.devicePixelRatio);
+            container.appendChild(renderer.domElement);
+
+            // 根节点，用于统一旋转
+            rootNode = new THREE.Group();
+            
+            // 默认稍微倾斜
+            rootNode.rotation.x = Math.PI / 6;
+            rootNode.rotation.y = Math.PI / 4;
+            scene.add(rootNode);
+
+            // 灯光
+            const ambientLight = new THREE.AmbientLight(0xffffff, 0.4);
+            scene.add(ambientLight);
+
+            const dirLight = new THREE.DirectionalLight(0xffffff, 0.8);
+            dirLight.position.set(50, 100, 50);
+            scene.add(dirLight);
+
+            const backLight = new THREE.DirectionalLight(0xaaccff, 0.4);
+            backLight.position.set(-50, 50, -50);
+            scene.add(backLight);
+
+            // 构建探针
+            buildProbe();
+
+            // 绑定窗口调整大小事件
+            window.addEventListener('resize', () => {
+                camera.aspect = container.clientWidth / container.clientHeight;
+                camera.updateProjectionMatrix();
+                renderer.setSize(container.clientWidth, container.clientHeight);
+            });
+
+            // 鼠标/触摸控制旋转
+            setup3DControls(container);
+
+            // 启动 3D 渲染循环 (独立于扫描逻辑)
+            animate3D();
+        }
+
+        function buildProbe() {
+            probeGroup = new THREE.Group();
+            
+            // 金属材质
+            const probeMat = new THREE.MeshStandardMaterial({ 
+                color: 0xcccccc, metalness: 0.8, roughness: 0.2 
+            });
+
+            // 针尖 (Cone)
+            const tipGeo = new THREE.ConeGeometry(2, 10, 32);
+            tipGeo.translate(0, 5, 0); // 让圆锥尖端对准原点
+            const tipMesh = new THREE.Mesh(tipGeo, probeMat);
+
+            // 针干 (Cylinder)
+            const shaftGeo = new THREE.CylinderGeometry(2, 2, 20, 32);
+            shaftGeo.translate(0, 20, 0);
+            const shaftMesh = new THREE.Mesh(shaftGeo, probeMat);
+
+            probeGroup.add(tipMesh);
+            probeGroup.add(shaftMesh);
+
+            // 隧道电流可视化 (一根发光的线)
+            const lineMat = new THREE.LineBasicMaterial({ color: 0xffff00, transparent: true, opacity: 0.8 });
+            const lineGeo = new THREE.BufferGeometry().setFromPoints([
+                new THREE.Vector3(0, 0, 0),
+                new THREE.Vector3(0, -3, 0)
+            ]);
+            tunnelLine = new THREE.Line(lineGeo, lineMat);
+            probeGroup.add(tunnelLine);
+
+            rootNode.add(probeGroup);
+        }
+
+        // ==========================================
+        //  材料切换与 3D 数据重建
+        // ==========================================
+        function initMaterial(matKey) {
+            currentMaterial = matKey;
+            const mat = materials[matKey];
+            
+            document.getElementById('descTitle').innerText = mat.title;
+            document.getElementById('descContent').innerText = mat.desc;
+
+            // 1. 生成 2D 地形数据
+            topographyData = mat.generate();
+
+            // 2. 缓存 2D 彩色图到离屏 Canvas
+            const imgData = offscreenCtx.createImageData(CANVAS_SIZE, CANVAS_SIZE);
+            for (let i = 0; i < topographyData.length; i++) {
+                const c = getColor(topographyData[i]);
+                imgData.data[i*4] = c.r; imgData.data[i*4+1] = c.g; imgData.data[i*4+2] = c.b; imgData.data[i*4+3] = c.a;
+            }
+            offscreenCtx.putImageData(imgData, 0, 0);
+
+            // 3. 重建 3D 表面与原子
+            rebuild3DScene(mat);
+
+            resetScan();
+        }
+
+        function rebuild3DScene(matConfig) {
+            // 清理旧网格
+            if (surfaceMesh) rootNode.remove(surfaceMesh);
+            if (atomsGroup) rootNode.remove(atomsGroup);
+
+            atomsGroup = new THREE.Group();
+
+            // A. 生成电子云面 (PlaneGeometry 255x255 分段，对应 256x256 顶点)
+            const surfaceGeo = new THREE.PlaneGeometry(SCENE_SIZE, SCENE_SIZE, CANVAS_SIZE - 1, CANVAS_SIZE - 1);
+            surfaceGeo.rotateX(-Math.PI / 2); // 放到 XZ 平面
+
+            const posAttr = surfaceGeo.attributes.position;
+            // PlaneGeometry 的顶点顺序是行优先（X 递增，然后 Z 递增）
+            // 完全对应我们的 topographyData (y * 256 + x)
+            for (let i = 0; i < topographyData.length; i++) {
+                // 根据形貌数据设置 Y 轴高度
+                posAttr.setY(i, topographyData[i] * HEIGHT_SCALE);
+            }
+            surfaceGeo.computeVertexNormals();
+
+            const surfaceMat = new THREE.MeshPhysicalMaterial({ 
+                color: matConfig.surfaceColor,
+                transparent: true,
+                opacity: 0.45,
+                roughness: 0.2,
+                transmission: 0.1, // 略带玻璃质感
+                side: THREE.DoubleSide
+            });
+            surfaceMesh = new THREE.Mesh(surfaceGeo, surfaceMat);
+            rootNode.add(surfaceMesh);
+
+            // B. 生成底层原子
+            const atomGeo = new THREE.SphereGeometry(1.8, 16, 16);
+            const atomMat = new THREE.MeshStandardMaterial({ 
+                color: matConfig.atomColor, 
+                metalness: 0.6, 
+                roughness: 0.3 
+            });
+
+            // 使用 InstancedMesh 优化性能
+            const atoms = matConfig.atoms;
+            // 过滤掉超出 3D 显示范围 (-50~50) 的原子，提升性能
+            const validAtoms = atoms.filter(a => a.x >= 0 && a.x < CANVAS_SIZE && a.y >= 0 && a.y < CANVAS_SIZE);
+            
+            const instancedAtoms = new THREE.InstancedMesh(atomGeo, atomMat, validAtoms.length);
+            const dummy = new THREE.Object3D();
+
+            for (let i = 0; i < validAtoms.length; i++) {
+                let a = validAtoms[i];
+                dummy.position.set(mapTo3D(a.x), -1.5, mapTo3D(a.y)); // 放在表面下方一点
+                dummy.updateMatrix();
+                instancedAtoms.setMatrixAt(i, dummy.matrix);
+            }
+            atomsGroup.add(instancedAtoms);
+            rootNode.add(atomsGroup);
+        }
+
+        // ==========================================
+        //  扫描与渲染逻辑
+        // ==========================================
+
+        function renderTopView() {
+            if (scanY > 0) {
+                topCtx.drawImage(offscreenCanvas, 0, 0, CANVAS_SIZE, scanY, 0, 0, CANVAS_SIZE, scanY);
+            }
+            if (scanX > 0 && scanY < CANVAS_SIZE) {
+                topCtx.drawImage(offscreenCanvas, 0, scanY, scanX, 1, 0, scanY, scanX, 1);
+            }
+            
+            // 扫描指示线
+            if (isScanning && scanY < CANVAS_SIZE) {
+                topCtx.fillStyle = 'rgba(0, 255, 0, 0.5)';
+                topCtx.fillRect(0, scanY, CANVAS_SIZE, 1);
+                topCtx.fillStyle = 'white';
+                topCtx.fillRect(scanX, scanY-1, 2, 3);
+            }
+        }
+
+        function update3DProbePosition() {
+            if (scanY >= CANVAS_SIZE) return;
+
+            // 映射 2D 坐标到 3D 世界坐标
+            const px3D = mapTo3D(scanX);
+            const pz3D = mapTo3D(scanY);
+            
+            // 获取当前点的高度
+            const height = topographyData[scanY * CANVAS_SIZE + scanX];
+            const py3D = height * HEIGHT_SCALE + 1.5; // 加上一个微小的探针距离 (1.5)
+
+            probeGroup.position.set(px3D, py3D, pz3D);
+            
+            // 调整电流指示线长度连接表面
+            const linePositions = tunnelLine.geometry.attributes.position;
+            linePositions.setY(1, -1.5); // 向下延伸
+            tunnelLine.geometry.attributes.position.needsUpdate = true;
+            
+            // 闪烁效果
+            tunnelLine.material.opacity = 0.5 + Math.random() * 0.5;
+        }
+
+        // 3D 渲染循环 (永远运行，处理视角旋转)
+        function animate3D() {
+            requestAnimationFrame(animate3D);
+            renderer.render(scene, camera);
+        }
+
+        // 扫描步进逻辑
+        function step() {
+            if (!isScanning) return;
+
+            let stepPixels = Math.floor(Math.pow(scanSpeed, 1.3)); 
+            
+            for (let i = 0; i < stepPixels; i++) {
+                scanX++;
+                if (scanX >= CANVAS_SIZE) {
+                    scanX = 0;
+                    scanY++;
+                }
+                if (scanY >= CANVAS_SIZE) {
+                    isScanning = false;
+                    scanY = CANVAS_SIZE;
+                    scanX = CANVAS_SIZE;
+                    
+                    const btn = document.getElementById('btnScan');
+                    btn.innerText = '扫描完成';
+                    btn.classList.remove('bg-red-600', 'hover:bg-red-700');
+                    btn.classList.add('bg-blue-600', 'hover:bg-blue-700');
+                    
+                    renderTopView();
+                    tunnelLine.material.opacity = 0; // 关闭电流
+                    return; 
+                }
+            }
+
+            renderTopView();
+            update3DProbePosition();
+
+            requestAnimationFrame(step);
+        }
+
+        // ==========================================
+        //  UI 交互与控制
+        // ==========================================
+        function toggleScan() {
+            if (scanY >= CANVAS_SIZE) resetScan();
+
+            isScanning = !isScanning;
+            const btn = document.getElementById('btnScan');
+            if (isScanning) {
+                btn.innerText = '暂停扫描';
+                btn.classList.replace('bg-blue-600', 'bg-red-600');
+                btn.classList.replace('hover:bg-blue-700', 'hover:bg-red-700');
+                requestAnimationFrame(step);
+            } else {
+                btn.innerText = '继续扫描';
+                btn.classList.replace('bg-red-600', 'bg-blue-600');
+                btn.classList.replace('hover:bg-red-700', 'hover:bg-blue-700');
+                tunnelLine.material.opacity = 0;
+            }
+        }
+
+        function resetScan() {
+            isScanning = false;
+            scanX = 0; scanY = 0;
+            
+            topCtx.fillStyle = '#000';
+            topCtx.fillRect(0, 0, CANVAS_SIZE, CANVAS_SIZE);
+
+            const btn = document.getElementById('btnScan');
+            btn.innerText = '开始扫描';
+            btn.classList.remove('bg-red-600', 'hover:bg-red-700');
+            btn.classList.add('bg-blue-600', 'hover:bg-blue-700');
+
+            update3DProbePosition();
+            tunnelLine.material.opacity = 0; // 重置时关闭电流线
+        }
+
+        // 3D 鼠标/触摸交互逻辑
+        function setup3DControls(container) {
+            let isDragging = false;
+            let previousMousePosition = { x: 0, y: 0 };
+
+            const onPointerDown = (e) => {
+                isDragging = true;
+                container.classList.add('grabbing-cursor');
+                const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+                const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+                previousMousePosition = { x: clientX, y: clientY };
+                e.preventDefault();
+            };
+
+            const onPointerMove = (e) => {
+                if (!isDragging) return;
+                const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+                const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+                
+                const deltaMove = {
+                    x: clientX - previousMousePosition.x,
+                    y: clientY - previousMousePosition.y
+                };
+
+                // 根据拖拽旋转 RootNode
+                rootNode.rotation.y += deltaMove.x * 0.01;
+                rootNode.rotation.x += deltaMove.y * 0.01;
+                
+                // 限制上下翻转角度，防止画面倒转
+                rootNode.rotation.x = Math.max(-Math.PI/2, Math.min(Math.PI/2, rootNode.rotation.x));
+
+                previousMousePosition = { x: clientX, y: clientY };
+                e.preventDefault();
+            };
+
+            const onPointerUp = () => {
+                isDragging = false;
+                container.classList.remove('grabbing-cursor');
+            };
+
+            container.addEventListener('mousedown', onPointerDown);
+            window.addEventListener('mousemove', onPointerMove);
+            window.addEventListener('mouseup', onPointerUp);
+
+            container.addEventListener('touchstart', onPointerDown, {passive: false});
+            window.addEventListener('touchmove', onPointerMove, {passive: false});
+            window.addEventListener('touchend', onPointerUp);
+        }
+
+        // === 启动初始化 ===
+        window.onload = () => {
+            init3D();
+            
+            document.getElementById('btnScan').addEventListener('click', toggleScan);
+            document.getElementById('btnReset').addEventListener('click', resetScan);
+            
+            document.getElementById('materialSelect').addEventListener('change', (e) => {
+                initMaterial(e.target.value);
+            });
+
+            document.getElementById('speedSlider').addEventListener('input', (e) => {
+                scanSpeed = parseInt(e.target.value);
+                const speedLabels = ["极慢", "慢", "较慢", "正常", "正常", "较快", "快", "很快", "极快", "闪电"];
+                document.getElementById('speedValue').innerText = speedLabels[scanSpeed-1];
+            });
+
+            initMaterial('gold');
+        };
+
+    </script>
+</body>
+</html>
+
+```

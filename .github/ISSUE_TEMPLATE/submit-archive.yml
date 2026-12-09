@@ -20,6 +20,8 @@ body:
         - instruments
         - industrial
         - bioscience
+        - algorithms
+        - physics
     validations:
       required: true
   - type: dropdown

@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>《长恨歌》互动叙事游戏</title>
+  <style>
+    :root {
+      --bg: #f5efe2;
+      --paper: rgba(255,250,240,0.88);
+      --ink: #2b241c;
+      --gold: #8f6b32;
+      --red: #8a2f2a;
+      --green: #445b45;
+      --line: rgba(70, 52, 28, 0.18);
+      --shadow: 0 12px 36px rgba(35, 22, 10, 0.16);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "STKaiti", "KaiTi", "Noto Serif SC", serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top, rgba(255,255,255,0.66), transparent 40%),
+        linear-gradient(180deg, #e8dcc1 0%, #f5efe2 28%, #efe6d4 100%);
+      min-height: 100vh;
+    }
+
+    .wrap {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 24px;
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 320px 1fr;
+    }
+
+    .panel, .main {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(6px);
+      border-radius: 22px;
+      overflow: hidden;
+    }
+
+    .panel {
+      align-self: start;
+      position: sticky;
+      top: 18px;
+    }
+
+    .panel-header {
+      padding: 20px 20px 12px;
+      border-bottom: 1px solid var(--line);
+      background: linear-gradient(180deg, rgba(143,107,50,0.12), rgba(143,107,50,0));
+    }
+
+    h1, h2, h3, p { margin: 0; }
+    h1 { font-size: 30px; }
+    .subtitle { margin-top: 8px; line-height: 1.7; font-size: 14px; color: rgba(43,36,28,0.78); }
+
+    .stats { padding: 18px 20px; display: grid; gap: 14px; }
+    .stat-card {
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 12px 14px;
+      background: rgba(255,255,255,0.46);
+    }
+    .stat-top {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+    .bar {
+      height: 10px;
+      background: rgba(0,0,0,0.08);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .bar > span {
+      display: block;
+      height: 100%;
+      border-radius: inherit;
+      transition: width .4s ease;
+    }
+
+    .timeline {
+      padding: 0 20px 20px;
+      display: grid;
+      gap: 10px;
+    }
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 28px 1fr;
+      gap: 10px;
+      align-items: start;
+      opacity: 0.55;
+      transition: .3s ease;
+    }
+    .timeline-item.active,
+    .timeline-item.done { opacity: 1; }
+    .timeline-dot {
+      width: 14px; height: 14px; border-radius: 50%;
+      margin: 4px auto 0;
+      background: #c4b59c;
+      border: 2px solid rgba(60,40,20,0.18);
+    }
+    .timeline-item.active .timeline-dot { background: var(--gold); transform: scale(1.08); }
+    .timeline-item.done .timeline-dot { background: var(--green); }
+    .timeline-title { font-size: 15px; }
+    .timeline-note { font-size: 12px; color: rgba(43,36,28,0.72); margin-top: 2px; line-height: 1.55; }
+
+    .main { display: grid; grid-template-rows: auto auto 1fr auto; }
+    .hero {
+      position: relative;
+      min-height: 340px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.1), rgba(33,17,7,0.16));
+      border-bottom: 1px solid var(--line);
+      overflow: hidden;
+    }
+    .hero img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: saturate(0.95) contrast(1.02);
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(20,14,9,0.02), rgba(20,14,9,0.55));
+      display: flex;
+      align-items: end;
+      padding: 26px;
+      color: #fff7eb;
+    }
+    .tag {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(255,247,235,0.16);
+      border: 1px solid rgba(255,247,235,0.25);
+      margin-bottom: 10px;
+      font-size: 13px;
+      letter-spacing: 1px;
+    }
+    .hero h2 { font-size: 34px; margin-bottom: 8px; }
+    .hero p { max-width: 760px; line-height: 1.8; font-size: 16px; }
+
+    .quote {
+      padding: 20px 26px;
+      border-bottom: 1px solid var(--line);
+      background: linear-gradient(90deg, rgba(143,107,50,0.08), rgba(143,107,50,0));
+      font-size: 18px;
+      line-height: 1.9;
+    }
+    .quote small {
+      display: block;
+      margin-top: 8px;
+      font-size: 13px;
+      color: rgba(43,36,28,0.72);
+    }
+
+    .content {
+      padding: 24px 26px;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 22px;
+    }
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px;
+      background: rgba(255,255,255,0.4);
+    }
+    .card h3 { font-size: 20px; margin-bottom: 10px; }
+    .card p { line-height: 1.9; font-size: 16px; }
+    .hint {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-left: 3px solid var(--gold);
+      background: rgba(143,107,50,0.07);
+      line-height: 1.75;
+      font-size: 14px;
+    }
+
+    .choices { display: grid; gap: 12px; }
+    .choice {
+      width: 100%;
+      text-align: left;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px;
+      cursor: pointer;
+      background: linear-gradient(180deg, rgba(255,255,255,0.72), rgba(245,239,226,0.75));
+      transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+      font-family: inherit;
+      color: inherit;
+    }
+    .choice:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(40,25,10,0.08);
+      border-color: rgba(143,107,50,0.45);
+    }
+    .choice strong { display: block; margin-bottom: 6px; font-size: 17px; }
+    .choice span { font-size: 14px; line-height: 1.75; color: rgba(43,36,28,0.8); }
+
+    .footer {
+      padding: 18px 26px 24px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .result {
+      font-size: 15px;
+      line-height: 1.8;
+      color: rgba(43,36,28,0.88);
+      flex: 1;
+      min-width: 280px;
+    }
+    .btns { display: flex; gap: 10px; }
+    button.ctrl {
+      border: 1px solid var(--line);
+      background: #fffaf0;
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 10px 16px;
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .ending {
+      padding: 30px 26px 34px;
+      display: none;
+    }
+    .ending.show { display: block; }
+    .ending-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .seal {
+      display: inline-block;
+      border: 2px solid var(--red);
+      color: var(--red);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      font-size: 14px;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 960px) {
+      .wrap { grid-template-columns: 1fr; }
+      .panel { position: static; }
+      .content, .ending-grid { grid-template-columns: 1fr; }
+      .hero { min-height: 280px; }
+      .hero h2 { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <aside class="panel">
+      <div class="panel-header">
+        <h1>《长恨歌》互动叙事</h1>
+        <p class="subtitle">你将跟随李隆基与杨贵妃走过相遇、极盛、兵乱与诀别。表面是爱情叙事，暗线是国运变化：每一个选择都让盛唐更稳，或更近崩裂。</p>
+      </div>
+      <div class="stats">
+        <div class="stat-card">
+          <div class="stat-top"><strong>国运</strong><span id="prosperityText">80</span></div>
+          <div class="bar"><span id="prosperityBar" style="width:80%;background:linear-gradient(90deg,#688a54,#b9c97b)"></span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-top"><strong>情感</strong><span id="affectionText">70</span></div>
+          <div class="bar"><span id="affectionBar" style="width:70%;background:linear-gradient(90deg,#9f4b50,#d5959a)"></span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-top"><strong>乱象</strong><span id="chaosText">20</span></div>
+          <div class="bar"><span id="chaosBar" style="width:20%;background:linear-gradient(90deg,#8a2f2a,#d08a58)"></span></div>
+        </div>
+      </div>
+      <div class="timeline" id="timeline"></div>
+    </aside>
+
+    <section class="main">
+      <div class="hero">
+        <img id="sceneImage" alt="古风场景图" />
+        <div class="hero-overlay">
+          <div>
+            <div class="tag" id="sceneTag">第一幕</div>
+            <h2 id="sceneTitle"></h2>
+            <p id="sceneIntro"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="quote" id="quoteBox"></div>
+
+      <div class="content" id="gameArea">
+        <div class="card">
+          <h3>剧情叙述</h3>
+          <p id="narrative"></p>
+          <div class="hint" id="teacherHint"></div>
+        </div>
+
+        <div class="card">
+          <h3>你的抉择</h3>
+          <div class="choices" id="choices"></div>
+        </div>
+      </div>
+
+      <div class="ending" id="ending"></div>
+
+      <div class="footer">
+        <div class="result" id="resultText">请做出选择，观察“国运—情感—乱象”的联动变化。</div>
+        <div class="btns">
+          <button class="ctrl" id="restartBtn">重新开始</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    function clamp(n) {
+      return Math.max(0, Math.min(100, n));
+    }
+
+    function svgData({title, subtitle, sky, ground, accent, moon=false, fire=false, palace=false, mountain=false}) {
+      const svg = `
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+        <defs>
+          <linearGradient id="g" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0%" stop-color="${sky[0]}"/>
+            <stop offset="100%" stop-color="${sky[1]}"/>
+          </linearGradient>
+          <linearGradient id="h" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0%" stop-color="${ground[0]}"/>
+            <stop offset="100%" stop-color="${ground[1]}"/>
+          </linearGradient>
+        </defs>
+        <rect width="1600" height="900" fill="url(#g)"/>
+        ${moon ? '<circle cx="1250" cy="180" r="68" fill="rgba(255,248,220,.75)"/>' : ''}
+        ${mountain ? '<path d="M0 520 L210 340 L390 520 L570 300 L760 540 L980 280 L1170 530 L1370 320 L1600 520 L1600 900 L0 900 Z" fill="rgba(30,40,50,.28)"/>' : ''}
+        <rect y="560" width="1600" height="340" fill="url(#h)"/>
+        <path d="M0 610 C180 570 280 660 440 620 C620 575 760 685 930 625 C1110 560 1260 650 1600 610 L1600 900 L0 900 Z" fill="rgba(255,255,255,.08)"/>
+        ${palace ? '<rect x="360" y="330" width="880" height="210" rx="10" fill="rgba(89,48,24,.45)"/><rect x="430" y="250" width="740" height="110" fill="rgba(111,60,31,.55)"/><path d="M390 250 L800 145 L1210 250 Z" fill="'+accent+'"/><path d="M310 330 L800 205 L1290 330 Z" fill="rgba(145,81,40,.55)"/><rect x="735" y="390" width="130" height="150" fill="rgba(35,20,12,.5)"/>' : ''}
+        ${fire ? '<g opacity=".85"><path d="M260 560 C300 490 350 500 390 560 C420 510 470 515 500 560 C530 495 580 510 620 560" stroke="#ffb35c" stroke-width="18" fill="none" stroke-linecap="round"/><path d="M1010 570 C1050 500 1090 510 1130 570 C1160 520 1210 520 1240 570 C1270 505 1330 510 1370 570" stroke="#ff8d4b" stroke-width="18" fill="none" stroke-linecap="round"/></g>' : ''}
+        <path d="M0 760 C230 700 400 810 610 760 C820 708 1030 805 1245 748 C1380 712 1480 720 1600 750" stroke="rgba(255,255,255,.16)" stroke-width="4" fill="none"/>
+        <text x="96" y="110" font-size="54" fill="rgba(255,248,236,.92)" font-family="KaiTi, STKaiti, serif">${title}</text>
+        <text x="100" y="172" font-size="28" fill="rgba(255,248,236,.8)" font-family="KaiTi, STKaiti, serif">${subtitle}</text>
+      </svg>`;
+      return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+    }
+
+    const scenes = [
+      {
+        tag: '第一幕 · 相逢长安',
+        title: '春寒赐浴，回眸生辉',
+        intro: '宫廷艳色与个人情爱在盛世背景中缓缓展开。繁华是真，沉迷也是真。',
+        quote: '天生丽质难自弃，一朝选在君王侧。',
+        quoteFrom: '——《长恨歌》',
+        narrative: '开元、天宝之际，长安极盛。乐工、舞伎、园林、温泉、霓裳羽衣，一切都像锦绣云霞。李隆基在政治上曾有励精图治的一面，而此时，他与杨玉环的相遇，让帝王身份与私人情感迅速交织。盛唐的光华，开始从“治国”悄悄转向“娱情”。',
+        hint: '教学提示：引导学生区分“盛世景象”与“危机伏笔”。《长恨歌》并未直接写政治议论，而是通过极盛的描写，反衬后文大悲剧。',
+        image: svgData({title:'长安初见', subtitle:'花萼相辉楼前，盛世与情爱并生', sky:['#e7c996','#c98562'], ground:['#71452e','#2f231f'], accent:'#b97a46', palace:true}),
+        choices: [
+          {
+            title: '劝君王“以政为先”，节制游宴',
+            desc: '情意仍在，但把个人欢娱置于社稷之后。',
+            result: '你让爱情保留了分寸。宫廷仍繁丽，但尚未压倒政务。',
+            effect: { prosperity: +12, affection: -4, chaos: -8 }
+          },
+          {
+            title: '顺着盛世享乐，加倍修筑华清宫苑',
+            desc: '把最华美的时代，推向更华美的顶峰。',
+            result: '一时歌舞升平，民间却开始承受无形的负担。',
+            effect: { prosperity: -8, affection: +10, chaos: +12 }
+          }
+        ]
+      },
+      {
+        tag: '第二幕 · 极乐华清',
+        title: '骊宫高处入青云',
+        intro: '爱意愈深，国政愈轻。盛唐最亮的时候，也最容易让人忽略阴影。',
+        quote: '春宵苦短日高起，从此君王不早朝。',
+        quoteFrom: '——《长恨歌》',
+        narrative: '华清池、骊山、霓裳羽衣曲，构成《长恨歌》中最著名的“盛唐审美”。但“从此君王不早朝”一句，已经把审美推入讽谏。白居易写得很美，却也很冷静：个人沉醉越迷人，政治失衡就越尖锐。',
+        hint: '教学提示：可追问学生，“白居易为什么要把美写得这么满？”答案之一：越满，越容易在后文形成陡坠。',
+        image: svgData({title:'华清池夜宴', subtitle:'金阙沉香，歌舞未歇', sky:['#3b3258','#8b5b5b'], ground:['#60423b','#241a1a'], accent:'#d7a35d', palace:true, moon:true}),
+        choices: [
+          {
+            title: '重用贤臣，约束外戚与宠臣',
+            desc: '你试图把失衡的宫廷重新拉回秩序。',
+            result: '朝局暂稳，享乐被限制，私人情感也因此出现裂痕。',
+            effect: { prosperity: +10, affection: -6, chaos: -6 }
+          },
+          {
+            title: '继续纵容宠信，任由权力向宫闱倾斜',
+            desc: '把偏爱变成制度的倾斜。',
+            result: '爱情更炽烈了，但朝纲松弛，边镇隐患同时加深。',
+            effect: { prosperity: -12, affection: +8, chaos: +14 }
+          }
+        ]
+      },
+      {
+        tag: '第三幕 · 渔阳鼙鼓',
+        title: '一夜惊破霓裳曲',
+        intro: '当边镇拥兵、政治失衡，盛世会在一夜之间显出裂缝。',
+        quote: '渔阳鼙鼓动地来，惊破霓裳羽衣曲。',
+        quoteFrom: '——《长恨歌》',
+        narrative: '安史之乱爆发后，《长恨歌》叙事的重心骤然改变。此前一切绮丽都像是在为这一声鼓响蓄势。白居易并不展开战争全貌，但只用“惊破”二字，就写出了国家秩序、宫廷生活、个人爱情同时被打碎的瞬间。',
+        hint: '教学提示：这里可以让学生体会“以小见大”的写法——诗中并未长篇叙乱，却能让人感到整个时代崩塌。',
+        image: svgData({title:'安史之乱', subtitle:'鼙鼓震地，长安失色', sky:['#5b423e','#2c1f22'], ground:['#4d2b25','#1f1818'], accent:'#8b3f2d', palace:true, fire:true, mountain:true}),
+        choices: [
+          {
+            title: '先稳军心与百姓，减少仓皇南逃',
+            desc: '把帝王责任重新放回第一位。',
+            result: '局势虽危，但秩序尚存，民心没有完全崩散。',
+            effect: { prosperity: +8, affection: -2, chaos: -10 }
+          },
+          {
+            title: '只顾护送贵妃与近臣，仓促出奔',
+            desc: '把私人情感置于公共责任之前。',
+            result: '逃亡加剧人心离散，禁军怨气迅速上涌。',
+            effect: { prosperity: -14, affection: +6, chaos: +16 }
+          }
+        ]
+      },
+      {
+        tag: '第四幕 · 马嵬诀别',
+        title: '六军不发无奈何',
+        intro: '最私人、最深情的一刻，同时也是王朝责任反噬的一刻。',
+        quote: '六军不发无奈何，宛转蛾眉马前死。',
+        quoteFrom: '——《长恨歌》',
+        narrative: '马嵬坡是全诗最剧烈的断裂点。杨贵妃之死，既是爱情悲剧的顶峰，也是政治后果的集中显现。到此处，白居易让读者明白：个人并非纯粹的受害者，帝王之爱也不能脱离天下苍生。盛唐的“转衰”，在这里变成了无法逆转的事实。',
+        hint: '教学提示：可引导讨论“马嵬坡是爱情悲剧，还是政治悲剧？”较好的课堂答案通常是：二者交织，且后者决定前者。',
+        image: svgData({title:'马嵬坡诀别', subtitle:'尘沙黯淡，旧梦沉埋', sky:['#70727b','#a69076'], ground:['#6f5a49','#302722'], accent:'#7d4f36', mountain:true, moon:true}),
+        choices: [
+          {
+            title: '承担帝王责任，忍痛止乱',
+            desc: '你让个人悲恸服从国家残局。',
+            result: '这不是胜利，而是迟来的清醒。爱情碎裂，国运却止住了更剧烈的下坠。',
+            effect: { prosperity: +6, affection: -18, chaos: -12 }
+          },
+          {
+            title: '执意保全爱情，与军心民意对抗',
+            desc: '你要把个人深情坚持到底。',
+            result: '痴情令人动容，但天下秩序进一步崩坏，悲剧更无可挽回。',
+            effect: { prosperity: -18, affection: +4, chaos: +18 }
+          }
+        ]
+      },
+      {
+        tag: '第五幕 · 仙山追忆',
+        title: '天上人间会相见否',
+        intro: '叙事回到追思：爱情被神话化，而历史的伤口依然真实存在。',
+        quote: '在天愿作比翼鸟，在地愿为连理枝。',
+        quoteFrom: '——《长恨歌》',
+        narrative: '诗歌后半转向追忆与幻想，临邛道士、海上仙山、太液芙蓉、未央杨柳，把现实中无法挽回的结局，化作想象中的重逢。爱情因此获得永恒感，但读者不会忘记，这份永恒，是建立在国家破败、故国难回之上的。',
+        hint: '教学提示：结尾可引导学生理解“浪漫化”与“历史感”的双重结构——诗既在同情人物，也在保存时代的创伤。',
+        image: svgData({title:'仙山追忆', subtitle:'月下闻铃，梦里相逢', sky:['#5c6889','#cbb9a7'], ground:['#5e6c60','#2a2f32'], accent:'#a89c77', moon:true, mountain:true}),
+        choices: [
+          {
+            title: '把故事讲成“千古爱情绝唱”',
+            desc: '突出真情不灭、思念无穷。',
+            result: '爱情被照亮，历史批判被弱化。',
+            effect: { prosperity: -2, affection: +10, chaos: +2 }
+          },
+          {
+            title: '把故事讲成“盛世失衡的挽歌”',
+            desc: '突出爱情与国运相互牵连。',
+            result: '诗歌的历史厚度更清楚，悲剧因此更沉。',
+            effect: { prosperity: +6, affection: -2, chaos: -4 }
+          }
+        ]
+      }
+    ];
+
+    let state = {
+      step: 0,
+      prosperity: 80,
+      affection: 70,
+      chaos: 20,
+      history: []
+    };
+
+    const els = {
+      title: document.getElementById('sceneTitle'),
+      tag: document.getElementById('sceneTag'),
+      intro: document.getElementById('sceneIntro'),
+      quoteBox: document.getElementById('quoteBox'),
+      narrative: document.getElementById('narrative'),
+      hint: document.getElementById('teacherHint'),
+      choices: document.getElementById('choices'),
+      result: document.getElementById('resultText'),
+      image: document.getElementById('sceneImage'),
+      ending: document.getElementById('ending'),
+      gameArea: document.getElementById('gameArea'),
+      timeline: document.getElementById('timeline'),
+      prosperityText: document.getElementById('prosperityText'),
+      affectionText: document.getElementById('affectionText'),
+      chaosText: document.getElementById('chaosText'),
+      prosperityBar: document.getElementById('prosperityBar'),
+      affectionBar: document.getElementById('affectionBar'),
+      chaosBar: document.getElementById('chaosBar'),
+      restartBtn: document.getElementById('restartBtn')
+    };
+
+    function updateStats() {
+      els.prosperityText.textContent = state.prosperity;
+      els.affectionText.textContent = state.affection;
+      els.chaosText.textContent = state.chaos;
+      els.prosperityBar.style.width = state.prosperity + '%';
+      els.affectionBar.style.width = state.affection + '%';
+      els.chaosBar.style.width = state.chaos + '%';
+    }
+
+    function renderTimeline() {
+      els.timeline.innerHTML = scenes.map((scene, i) => {
+        const cls = i < state.step ? 'timeline-item done' : i === state.step ? 'timeline-item active' : 'timeline-item';
+        return `<div class="${cls}"><div class="timeline-dot"></div><div><div class="timeline-title">${scene.tag}</div><div class="timeline-note">${scene.title}</div></div></div>`;
+      }).join('');
+    }
+
+    function renderScene() {
+      if (state.step >= scenes.length) {
+        showEnding();
+        return;
+      }
+      const s = scenes[state.step];
+      els.ending.classList.remove('show');
+      els.gameArea.style.display = 'grid';
+      els.title.textContent = s.title;
+      els.tag.textContent = s.tag;
+      els.intro.textContent = s.intro;
+      els.image.src = s.image;
+      els.quoteBox.innerHTML = `${s.quote}<small>${s.quoteFrom}</small>`;
+      els.narrative.textContent = s.narrative;
+      els.hint.textContent = s.hint;
+      els.choices.innerHTML = '';
+      s.choices.forEach((choice, idx) => {
+        const btn = document.createElement('button');
+        btn.className = 'choice';
+        btn.innerHTML = `<strong>${choice.title}</strong><span>${choice.desc}</span>`;
+        btn.addEventListener('click', () => choose(idx));
+        els.choices.appendChild(btn);
+      });
+      renderTimeline();
+      updateStats();
+    }
+
+    function choose(idx) {
+      const scene = scenes[state.step];
+      const choice = scene.choices[idx];
+      state.prosperity = clamp(state.prosperity + choice.effect.prosperity);
+      state.affection = clamp(state.affection + choice.effect.affection);
+      state.chaos = clamp(state.chaos + choice.effect.chaos);
+      state.history.push({ scene: scene.title, choice: choice.title, result: choice.result });
+      els.result.textContent = choice.result;
+      state.step += 1;
+      updateStats();
+      renderTimeline();
+      setTimeout(renderScene, 280);
+    }
+
+    function endingText() {
+      const { prosperity, affection, chaos } = state;
+      if (prosperity >= 70 && chaos <= 35) {
+        return {
+          seal: '结局 · 盛世尚可回身',
+          summary: '你的选择让这段故事不只是爱情沉迷，而是一场仍保有节制的深情。国运虽被情爱牵动，但没有完全滑向失控。学生会更清楚地看到：真正的悲剧，并不来自爱情本身，而来自权力失衡与责任失守。',
+          angle: '课堂可强调“讽喻性”：白居易借爱情写政治，借极乐写危机，借悲剧写反思。'
+        };
+      }
+      if (affection >= 82 && chaos >= 60) {
+        return {
+          seal: '结局 · 情深而天下倾',
+          summary: '你让爱情保持了最高亮度，也让王朝承受了最深阴影。这个结局最能让学生体会《长恨歌》的复杂：它既让人怜爱人物，又让人无法忘记他们身后的乱世代价。',
+          angle: '课堂可强调“爱情—历史双线结构”：越是写深情，越能衬出社稷之痛。'
+        };
+      }
+      return {
+        seal: '结局 · 繁华散尽成挽歌',
+        summary: '你的路线呈现出《长恨歌》最典型的审美张力：前半极盛，后半极悲；前半越华丽，后半越苍凉。杨贵妃与李隆基的一生，被写成一曲个人悲歌，也被写成一个时代的回声。',
+        angle: '课堂可总结为：这是“以爱情包装的历史诗，以历史托住的爱情诗”。'
+      };
+    }
+
+    function showEnding() {
+      const end = endingText();
+      els.gameArea.style.display = 'none';
+      els.ending.classList.add('show');
+      els.title.textContent = '尾声 · 长恨不只是恨';
+      els.tag.textContent = '课程总结';
+      els.intro.textContent = '当故事走完，留下的不止一段爱情，更有一个时代的背影。';
+      els.quoteBox.innerHTML = `天长地久有时尽，此恨绵绵无绝期。<small>——《长恨歌》</small>`;
+      els.image.src = svgData({title:'长恨未绝', subtitle:'人间有情，历史有痕', sky:['#53617c','#c4b5a0'], ground:['#5e5149','#2b2622'], accent:'#8f6b32', moon:true, mountain:true});
+      const list = state.history.map((h, i) => `<li>第${i+1}幕：<strong>${h.choice}</strong>——${h.result}</li>`).join('');
+      els.ending.innerHTML = `
+        <span class="seal">${end.seal}</span>
+        <div class="card"><h3>你的结局解读</h3><p>${end.summary}</p></div>
+        <div class="ending-grid">
+          <div class="card">
+            <h3>课堂讲解角度</h3>
+            <p>${end.angle}</p>
+            <div class="hint">可让学生回看每次选择对应的“国运 / 情感 / 乱象”变化，理解白居易如何把历史判断隐藏在抒情叙事内部。</div>
+          </div>
+          <div class="card">
+            <h3>本局抉择记录</h3>
+            <p><ol style="padding-left:20px;line-height:1.9;margin:0;">${list}</ol></p>
+          </div>
+        </div>`;
+      els.result.textContent = `最终数值：国运 ${state.prosperity} / 情感 ${state.affection} / 乱象 ${state.chaos}`;
+      updateStats();
+      renderTimeline();
+    }
+
+    function restart() {
+      state = { step: 0, prosperity: 80, affection: 70, chaos: 20, history: [] };
+      els.result.textContent = '请做出选择，观察“国运—情感—乱象”的联动变化。';
+      renderScene();
+    }
+
+    els.restartBtn.addEventListener('click', restart);
+    renderScene();
+  </script>
+</body>
+</html>

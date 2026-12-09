@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "scanning-tunneling-microscopy-1981",
+  "branch": "physics",
+  "zone": "condensed-matter-biophysics",
+  "provenanceType": "authoritative",
+  "year": 1981,
+  "yearLabel": "1981",
+  "title": {
+    "zh": "量子隧穿效应与扫描隧道显微镜 (STM)",
+    "en": "Quantum Tunneling & Scanning Tunneling Microscope (STM)"
+  },
+  "subtitle": {
+    "zh": "以埃级量子隧穿电流首次「看见」并逐个搬运单个原子（含 3D 仿真）",
+    "en": "Imaging and Manipulating Individual Atoms via Quantum Tunneling (3D Interactive)"
+  },
+  "institution": {
+    "name": "IBM Zurich Research Laboratory",
+    "accessionNumber": "IBM-ZURICH-STM-1981",
+    "country": "Switzerland"
+  },
+  "license": "Public Domain / MIT (Lab)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://www.nobelprize.org/prizes/physics/1986/summary/",
+    "embedUrl": "https://covid-19godie.github.io/cyber-museum/physics-lab/81/index.html"
+  },
+  "specs": [
+    { "label": "发明者", "value": "Gerd Binnig & Heinrich Rohrer (IBM Zurich, 1981)" },
+    { "label": "分辨率", "value": "横向 0.1 nm · 纵向 0.01 nm（原子级）" }
+  ],
+  "summary": {
+    "zh": "1981 年 IBM 苏黎世实验室的宾尼格与罗雷尔利用量子力学势垒隧穿电流随针尖-样品间距呈指数衰减的特性，研制出扫描隧道显微镜（STM），首次在实空间直接分辨并操纵单个原子。内嵌 STM 3D 仿真。",
+    "en": "Binnig and Rohrer's 1981 STM exploited exponential quantum tunneling current to resolve and manipulate individual atoms in real space. Includes an interactive 3D STM simulation."
+  },
+  "lineage": {
+    "follows": ["schrodinger-wave-mechanics-1926", "bell-transistor-1947"],
+    "precedes": ["franklin-dna-photo51"]
+  },
+  "tags": ["Condensed Matter", "Quantum Tunneling", "STM", "Nanotechnology", "1981", "Interactive"],
+  "contributors": ["COVID-19godie"]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "thermodynamics-statistical",
+  "branch": "physics",
+  "order": 2,
+  "name": {
+    "zh": "热力学与统计物理",
+    "en": "Thermodynamics & Statistical Physics"
+  },
+  "eraSpan": "1824–Present",
+  "targetCount": 180,
+  "recommendedSources": ["Wikidata", "Science Museum UK", "PhET"],
+  "description": "卡诺热机循环、焦耳热功当量、克劳修斯熵增、麦克斯韦-玻尔兹曼分布、统计系综与非平衡态热力学"
+}

@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高中物理：斜抛运动 (多轨迹对比版)</title>
+    <style>
+        /* CSS 样式部分 - 保持清爽的 UI */
+        body {
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background-color: #eef2f7;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        header {
+            text-align: center;
+            background-color: #fff;
+            padding: 12px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 30px;
+        }
+
+        h1 { margin: 0; color: #2c3e50; font-size: 1.4rem;}
+        .subtitle { color: #7f8c8d; font-size: 0.9rem;}
+
+        .main-container {
+            display: flex;
+            flex: 1;
+            gap: 15px;
+            overflow: hidden; 
+        }
+
+        /* 左侧控制面板 */
+        .control-panel {
+            width: 260px;
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            overflow-y: auto;
+        }
+
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .input-group label { font-weight: 600; color: #34495e; font-size: 0.9rem;}
+        .input-group input[type="number"] { 
+            padding: 10px; border: 1px solid #bdc3c7; border-radius: 6px; font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+        .input-group input[type="number"]:focus { border-color: #3498db; outline: none; }
+        
+        .slider-container {
+            background: #f0f7fa;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #e1e8ed;
+        }
+        input[type=range] { width: 100%; cursor: pointer; margin-top: 8px; }
+
+        .buttons {
+            display: flex;
+            flex-direction: column; /* 按钮垂直排列更节省空间 */
+            gap: 10px;
+            margin-top: auto; 
+            padding-top: 15px; border-top: 1px solid #eee;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.2s;
+        }
+        #startBtn { background-color: #27ae60; color: white; }
+        #pauseBtn { background-color: #f39c12; color: white; }
+        #resetBtn { background-color: #c0392b; color: white; } /* 红色 */
+        button:hover { transform: translateY(-1px); box-shadow: 0 4px 6px rgba(0,0,0,0.15); }
+        button:disabled { background-color: #bdc3c7; cursor: not-allowed; transform: none; box-shadow: none;}
+
+        /* 中间 Canvas 区域 */
+        .canvas-container {
+            flex: 1; 
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(to bottom, #87CEEB, #E0F7FA); /* 蓝天背景 */
+        }
+        canvas { display: block; width: 100%; height: 100%; }
+
+        .canvas-overlay {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: rgba(255,255,255,0.95);
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            color: #555;
+            pointer-events: none;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        /* 右侧数据面板 */
+        .data-panel {
+            width: 240px;
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            overflow-y: auto;
+        }
+        .data-section { margin-bottom: 25px; }
+        .data-section h3 {
+            margin: 0 0 12px 0; color: #2c3e50; border-bottom: 2px solid #f0f2f5;
+            padding-bottom: 8px; font-size: 1.1rem;
+        }
+        .data-row {
+            display: flex; justify-content: space-between; margin-bottom: 10px; font-size: 0.95rem; align-items: center;
+        }
+        .data-label { color: #7f8c8d; }
+        .data-value { font-family: monospace; font-weight: 700; color: #2c3e50; background: #f8f9fa; padding: 2px 6px; border-radius: 4px;}
+
+        /* 颜色标识 */
+        .legend-color { width: 12px; height: 12px; display: inline-block; border-radius: 50%; margin-right: 5px; }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+            <h1>高中物理：斜抛运动</h1>
+            <span class="subtitle">支持多次发射对比 | 自动记录轨迹</span>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <div class="control-panel">
+            <div class="input-group">
+                <label for="v0Input">初速度 v₀ (m/s):</label>
+                <input type="number" id="v0Input" value="50" min="10" max="150">
+            </div>
+            <div class="input-group">
+                <label for="angleInput">抛射角 θ (°):</label>
+                <input type="number" id="angleInput" value="45" min="5" max="89">
+            </div>
+
+            <div class="input-group slider-container">
+                <label for="speedInput">播放倍速: <strong id="speedVal" style="color:#2980b9;">0.5x</strong></label>
+                <input type="range" id="speedInput" min="0.1" max="2.0" step="0.1" value="0.5">
+            </div>
+
+            <div class="buttons">
+                <button id="startBtn">开始发射 (Start)</button>
+                <button id="pauseBtn" disabled>暂停/继续</button>
+                <button id="resetBtn">清除所有轨迹 (Clear)</button>
+            </div>
+            
+            <div style="margin-top: 10px; font-size: 0.85rem; color: #666; background: #f9f9f9; padding: 10px; border-radius: 6px;">
+                <strong>提示：</strong><br>
+                改变参数后再次点击“开始”，新轨迹将叠加在旧轨迹上，方便对比。
+            </div>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="simCanvas"></canvas>
+            <div class="canvas-overlay">
+                <div><span class="legend-color" style="background:#c0392b"></span>合速度 v (红)</div>
+                <div><span class="legend-color" style="background:#2980b9"></span>水平分速度 vx (蓝)</div>
+                <div><span class="legend-color" style="background:#27ae60"></span>竖直分速度 vy (绿)</div>
+                <div style="margin-top:5px; border-top:1px solid #ddd; padding-top:5px;">
+                    <strong>当前轨迹颜色:</strong> <span id="currentTrailColorBox" class="legend-color" style="border:1px solid #ccc;"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="data-panel">
+            <div class="data-section">
+                <h3>实时数据</h3>
+                <div class="data-row"><span class="data-label">时间 t:</span><span class="data-value" id="data-t">0.00 s</span></div>
+                <div class="data-row"><span class="data-label">水平位移 x:</span><span class="data-value" id="data-x">0.00 m</span></div>
+                <div class="data-row"><span class="data-label">竖直高度 y:</span><span class="data-value" id="data-y">0.00 m</span></div>
+            </div>
+
+            <div class="data-section">
+                <h3>速度分解</h3>
+                <div class="data-row"><span class="data-label">vₓ:</span><span class="data-value" style="color:#2980b9" id="data-vx">0.00</span></div>
+                <div class="data-row"><span class="data-label">vᵧ:</span><span class="data-value" style="color:#27ae60" id="data-vy">0.00</span></div>
+                <div class="data-row"><span class="data-label">合速度 v:</span><span class="data-value" style="color:#c0392b" id="data-v">0.00</span></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ================= JS 代码 =================
+
+        // --- 1. 变量声明 ---
+        const canvas = document.getElementById('simCanvas');
+        const ctx = canvas.getContext('2d');
+        ctx.imageSmoothingEnabled = true;
+
+        // UI 元素
+        const v0Input = document.getElementById('v0Input');
+        const angleInput = document.getElementById('angleInput');
+        const speedInput = document.getElementById('speedInput');
+        const speedVal = document.getElementById('speedVal');
+        const startBtn = document.getElementById('startBtn');
+        const pauseBtn = document.getElementById('pauseBtn');
+        const resetBtn = document.getElementById('resetBtn');
+        const currentTrailColorBox = document.getElementById('currentTrailColorBox');
+
+        // 数据显示元素
+        const dataElements = {
+            t: document.getElementById('data-t'),
+            x: document.getElementById('data-x'),
+            y: document.getElementById('data-y'),
+            vx: document.getElementById('data-vx'),
+            vy: document.getElementById('data-vy'),
+            v: document.getElementById('data-v')
+        };
+
+        // 物理常量
+        const g = 9.8; 
+        
+        // 状态变量
+        let animationId;
+        let isRunning = false;
+        let isPaused = false;
+        let simTime = 0; 
+        let lastFrameRealTime = 0;
+        
+        // 当前运动状态
+        let currentRun = {
+            v0: 0, v0x: 0, v0y: 0,
+            points: [], // 存储当前正在画的轨迹点
+            color: '#000'
+        };
+
+        // 历史记录
+        let historyTrails = []; // 存储 { points: [], color: '', params: '' }
+
+        // 绘图配置
+        let canvasWidth, canvasHeight;
+        const scale = 5; // 1米 = 5像素
+        const originOffsetX = 50;
+        const originOffsetY = 50;
+        
+        // 颜色库 (用于生成对比鲜明的轨迹颜色)
+        const trailColors = [
+            '#E91E63', '#9C27B0', '#673AB7', '#3F51B5', 
+            '#009688', '#FF9800', '#795548', '#607D8B'
+        ];
+
+        // --- 2. 初始化 ---
+        function init() {
+            resizeCanvas();
+            window.addEventListener('resize', resizeCanvas);
+            drawEnvironment(); // 初始绘制背景
+            drawAxes();
+
+            startBtn.addEventListener('click', startNewLaunch);
+            pauseBtn.addEventListener('click', togglePause);
+            resetBtn.addEventListener('click', clearAll);
+            
+            speedInput.addEventListener('input', (e) => {
+                speedVal.textContent = parseFloat(e.target.value).toFixed(1) + "x";
+            });
+        }
+
+        function resizeCanvas() {
+            const container = canvas.parentElement;
+            const dpr = window.devicePixelRatio || 1;
+            canvasWidth = container.clientWidth;
+            canvasHeight = container.clientHeight;
+            canvas.width = canvasWidth * dpr;
+            canvas.height = canvasHeight * dpr;
+            ctx.scale(dpr, dpr);
+            
+            // 重绘现有画面
+            if (!isRunning) {
+                drawScene(null); // 仅重绘静态历史
+            }
+        }
+
+        function getRandomColor() {
+            // 从颜色库中随机取一个，或者生成随机色
+            const idx = Math.floor(Math.random() * trailColors.length);
+            return trailColors[idx];
+        }
+
+        // --- 3. 核心控制 ---
+        
+        function startNewLaunch() {
+            // 如果上一次还没跑完就被点开始了，先把上一次的轨迹存入历史
+            if (isRunning && currentRun.points.length > 0) {
+                historyTrails.push({
+                    points: [...currentRun.points],
+                    color: currentRun.color
+                });
+            } else if (!isRunning && currentRun.points.length > 0) {
+                 // 正常结束的情况，也确认存入历史（防止重复存）
+                 // 简单的逻辑：每次Start都把当前currentRun归档，然后清空currentRun
+                 historyTrails.push({
+                    points: [...currentRun.points],
+                    color: currentRun.color
+                });
+            }
+
+            // 初始化新的一次发射
+            const v0 = parseFloat(v0Input.value);
+            const thetaDeg = parseFloat(angleInput.value);
+            const thetaRad = thetaDeg * Math.PI / 180;
+
+            currentRun = {
+                v0: v0,
+                v0x: v0 * Math.cos(thetaRad),
+                v0y: v0 * Math.sin(thetaRad),
+                points: [],
+                color: getRandomColor() // 分配新颜色
+            };
+
+            // 更新 UI 颜色提示
+            currentTrailColorBox.style.backgroundColor = currentRun.color;
+
+            // 状态重置
+            isRunning = true;
+            isPaused = false;
+            simTime = 0;
+            lastFrameRealTime = performance.now();
+            
+            // 记录起点
+            currentRun.points.push({x: 0, y: 0});
+
+            // 按钮状态
+            pauseBtn.disabled = false;
+            pauseBtn.textContent = '暂停';
+            
+            // 启动循环
+            if (animationId) cancelAnimationFrame(animationId);
+            animationId = requestAnimationFrame(gameLoop);
+        }
+
+        function togglePause() {
+            if (!isRunning) return;
+            isPaused = !isPaused;
+            pauseBtn.textContent = isPaused ? '继续' : '暂停';
+            if (!isPaused) {
+                lastFrameRealTime = performance.now();
+                animationId = requestAnimationFrame(gameLoop);
+            }
+        }
+
+        function clearAll() {
+            cancelAnimationFrame(animationId);
+            isRunning = false;
+            isPaused = false;
+            simTime = 0;
+            currentRun.points = []; // 清空当前
+            historyTrails = [];     // 清空历史
+            
+            updateData(0,0,0,0,0,0);
+            drawScene(null); // 重绘空场景
+
+            startBtn.disabled = false;
+            pauseBtn.disabled = true;
+        }
+
+        // --- 4. 动画循环 ---
+        function gameLoop(currentRealTime) {
+            if (!isRunning || isPaused) return;
+
+            const realDelta = (currentRealTime - lastFrameRealTime) / 1000;
+            lastFrameRealTime = currentRealTime;
+
+            // 时间步进
+            const timeScale = parseFloat(speedInput.value);
+            const simDelta = Math.min(realDelta, 0.05) * timeScale;
+            simTime += simDelta;
+
+            // 计算物理
+            let t = simTime;
+            let x = currentRun.v0x * t;
+            let y = currentRun.v0y * t - 0.5 * g * t * t;
+            let vx = currentRun.v0x;
+            let vy = currentRun.v0y - g * t;
+
+            // 落地检测
+            let isLanded = false;
+            if (y <= 0 && t > 0) {
+                y = 0;
+                // 修正到精确落地时刻
+                const totalTime = 2 * currentRun.v0y / g;
+                t = totalTime; 
+                x = currentRun.v0x * totalTime;
+                vy = -currentRun.v0y;
+                isLanded = true;
+            }
+
+            // 记录轨迹点 (减少记录频率以优化性能，但保证平滑)
+            const lastP = currentRun.points[currentRun.points.length - 1];
+            if (!lastP || Math.hypot(x - lastP.x, y - lastP.y) > 0.5) {
+                currentRun.points.push({x: x, y: y});
+            }
+
+            // 绘制
+            drawScene({x, y, vx, vy});
+            updateData(t, x, y, vx, vy, Math.sqrt(vx*vx+vy*vy));
+
+            if (isLanded) {
+                isRunning = false;
+                pauseBtn.disabled = true;
+                // 落地后，当前轨迹点保留在 currentRun.points 中
+                // 下次点击 Start 时会自动归档到 history
+                return;
+            }
+
+            animationId = requestAnimationFrame(gameLoop);
+        }
+
+        // --- 5. 绘图系统 ---
+        
+        function toCanvasX(physX) { return originOffsetX + physX * scale; }
+        function toCanvasY(physY) { return canvasHeight - originOffsetY - physY * scale; }
+
+        function drawEnvironment() {
+            // 天空
+            ctx.clearRect(0, 0, canvasWidth, canvasHeight);
+            
+            // 地面
+            const groundY = canvasHeight - originOffsetY;
+            ctx.fillStyle = '#e0e0e0'; // 灰色地面，避免干扰彩色轨迹
+            ctx.fillRect(0, groundY, canvasWidth, originOffsetY);
+            ctx.beginPath();
+            ctx.moveTo(0, groundY);
+            ctx.lineTo(canvasWidth, groundY);
+            ctx.strokeStyle = '#999';
+            ctx.lineWidth = 2;
+            ctx.stroke();
+        }
+
+        function drawAxes() {
+            ctx.beginPath();
+            ctx.strokeStyle = '#444';
+            ctx.lineWidth = 2;
+            // Y
+            ctx.moveTo(originOffsetX, canvasHeight - originOffsetY);
+            ctx.lineTo(originOffsetX, 30);
+            // X
+            ctx.moveTo(originOffsetX, canvasHeight - originOffsetY);
+            ctx.lineTo(canvasWidth, canvasHeight - originOffsetY);
+            ctx.stroke();
+            
+            ctx.fillStyle = '#444';
+            ctx.font = '14px Arial';
+            ctx.fillText("O", originOffsetX - 20, canvasHeight - originOffsetY + 20);
+        }
+
+        // 核心绘图函数
+        function drawScene(activeObj) {
+            drawEnvironment();
+            drawAxes();
+
+            // 1. 绘制所有的历史轨迹
+            historyTrails.forEach(trail => {
+                drawPath(trail.points, trail.color, 2, false); // 实线，稍细
+            });
+
+            // 2. 绘制当前正在生成的轨迹
+            if (currentRun.points.length > 1) {
+                drawPath(currentRun.points, currentRun.color, 4, true); // 粗线，强调当前
+            }
+
+            // 3. 绘制物体和矢量 (仅当正在运动时)
+            if (activeObj) {
+                const cx = toCanvasX(activeObj.x);
+                const cy = toCanvasY(activeObj.y);
+
+                drawBall(cx, cy, currentRun.color);
+                drawVectors(cx, cy, activeObj.vx, activeObj.vy);
+            }
+        }
+
+        function drawPath(points, color, width, isCurrent) {
+            if (points.length < 2) return;
+            ctx.beginPath();
+            ctx.strokeStyle = color;
+            ctx.lineWidth = width;
+            ctx.lineCap = 'round';
+            ctx.lineJoin = 'round';
+            
+            // 如果是历史轨迹，稍微透明一点
+            ctx.globalAlpha = isCurrent ? 1.0 : 0.6;
+            
+            ctx.moveTo(toCanvasX(points[0].x), toCanvasY(points[0].y));
+            for (let i = 1; i < points.length; i++) {
+                ctx.lineTo(toCanvasX(points[i].x), toCanvasY(points[i].y));
+            }
+            ctx.stroke();
+            ctx.globalAlpha = 1.0;
+        }
+
+        function drawBall(cx, cy, color) {
+            ctx.beginPath();
+            ctx.fillStyle = color;
+            ctx.arc(cx, cy, 8, 0, Math.PI * 2);
+            ctx.fill();
+            // 高光
+            ctx.beginPath();
+            ctx.fillStyle = 'rgba(255,255,255,0.4)';
+            ctx.arc(cx - 3, cy - 3, 3, 0, Math.PI * 2);
+            ctx.fill();
+            // 描边
+            ctx.strokeStyle = '#fff';
+            ctx.lineWidth = 2;
+            ctx.stroke();
+        }
+
+        function drawVectors(cx, cy, vx, vy) {
+            const vScale = 1.0; 
+            // vx
+            drawArrow(cx, cy, cx + vx * vScale * scale, cy, '#2980b9', true);
+            // vy
+            drawArrow(cx, cy, cx, cy - vy * vScale * scale, '#27ae60', true);
+            // v
+            drawArrow(cx, cy, cx + vx * vScale * scale, cy - vy * vScale * scale, '#c0392b', false);
+        }
+
+        function drawArrow(fromX, fromY, toX, toY, color, isDashed) {
+            const headLen = 10;
+            const dx = toX - fromX;
+            const dy = toY - fromY;
+            const angle = Math.atan2(dy, dx);
+            const len = Math.hypot(dx, dy);
+
+            if (len < headLen) return;
+
+            ctx.beginPath();
+            ctx.strokeStyle = color;
+            ctx.fillStyle = color;
+            ctx.lineWidth = 3;
+            if (isDashed) ctx.setLineDash([4, 4]);
+            else ctx.setLineDash([]);
+
+            ctx.moveTo(fromX, fromY);
+            ctx.lineTo(toX - headLen * Math.cos(angle) * 0.8, toY - headLen * Math.sin(angle) * 0.8);
+            ctx.stroke();
+            ctx.setLineDash([]);
+
+            ctx.beginPath();
+            ctx.moveTo(toX, toY);
+            ctx.lineTo(toX - headLen * Math.cos(angle - Math.PI/6), toY - headLen * Math.sin(angle - Math.PI/6));
+            ctx.lineTo(toX - headLen * Math.cos(angle + Math.PI/6), toY - headLen * Math.sin(angle + Math.PI/6));
+            ctx.fill();
+        }
+
+        function updateData(t, x, y, vx, vy, v) {
+            dataElements.t.textContent = t.toFixed(2) + ' s';
+            dataElements.x.textContent = x.toFixed(2) + ' m';
+            dataElements.y.textContent = y.toFixed(2) + ' m';
+            dataElements.vx.textContent = vx.toFixed(2);
+            dataElements.vy.textContent = vy.toFixed(2);
+            dataElements.v.textContent = v.toFixed(2);
+        }
+
+        init();
+    </script>
+</body>
+</html>

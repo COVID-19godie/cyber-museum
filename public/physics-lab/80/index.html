@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>微信公众号排版</title>
+</head>
+<body style="margin: 0; padding: 0; background-color: #f6f6f6;">
+
+    <!-- 微信文章外层容器 (微信默认最大宽度 677px) -->
+    <div style="max-width: 677px; margin: 0 auto; background-color: #ffffff; padding: 24px 16px; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', Arial, sans-serif; color: #3f3f3f; line-height: 1.8; font-size: 16px; letter-spacing: 0.5px;">
+        
+        <!-- 标题 -->
+        <h1 style="font-size: 22px; font-weight: bold; text-align: center; margin-bottom: 30px; color: #111111; line-height: 1.4;">
+            物理学的绝妙交响：<br>
+            <span style="color: #0284c7;">当单缝衍射遇见不确定性原理</span>
+        </h1>
+
+        <!-- 导语 / 引用块 -->
+        <section style="background-color: #f8fafc; padding: 16px 20px; border-radius: 8px; margin-bottom: 30px; color: #475569; font-size: 15px; border-left: 4px solid #0284c7; text-align: justify;">
+            设想将一个微观粒子约束在一条逐渐收窄的狭缝中。我们越是精确地限定它的位置，它的动量就表现得越发不可捉摸，仿佛在抗拒任何将其“禁锢”的企图。这一图像不仅是海森堡不确定性原理的生动体现，也恰好触及了经典光学中单缝衍射现象的物理根源。本文将从量子力学的视角，严格推导为何“缝越窄，衍射条纹越显著”，并揭示这背后微观粒子所展现的量子本性。
+        </section>
+
+        <!-- 核心物理图像 SVG (明亮主题适配微信) -->
+        <p style="text-align: center; margin-bottom: 10px;">
+            <svg width="100%" viewBox="0 0 800 500" style="max-width: 100%; height: auto; display: block; margin: 0 auto; border: 1px solid #e2e8f0; border-radius: 12px; background-color: #ffffff; box-shadow: 0 4px 12px rgba(0,0,0,0.05);" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/></marker>
+                    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/></marker>
+                    <linearGradient id="waveSpread" x1="0%" y1="50%" x2="100%" y2="50%">
+                        <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25"/>
+                        <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.02"/>
+                    </linearGradient>
+                </defs>
+                <g stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="4,6"><line x1="0" y1="250" x2="800" y2="250"/></g>
+                <!-- 入射波 -->
+                <g stroke="#7dd3fc" stroke-width="2" opacity="0.8">
+                    <line x1="50" y1="120" x2="50" y2="380"/><line x1="100" y1="120" x2="100" y2="380"/>
+                    <line x1="150" y1="120" x2="150" y2="380"/><line x1="200" y1="120" x2="200" y2="380"/>
+                </g>
+                <!-- 入射粒子轨迹 -->
+                <g stroke="#0ea5e9" stroke-width="1.5" marker-end="url(#arrow-blue)" fill="none">
+                    <line x1="50" y1="210" x2="230" y2="210"/><line x1="50" y1="250" x2="230" y2="250"/><line x1="50" y1="290" x2="230" y2="290"/>
+                </g>
+                <text x="125" y="100" fill="#0284c7" font-size="16" font-family="sans-serif" text-anchor="middle" font-weight="bold">入射波/粒子 (pz)</text>
+                <!-- 狭缝 -->
+                <rect x="250" y="0" width="20" height="200" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1"/>
+                <rect x="250" y="300" width="20" height="200" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1"/>
+                <line x1="285" y1="200" x2="285" y2="300" stroke="#e11d48" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+                <text x="295" y="240" fill="#e11d48" font-size="16" font-family="sans-serif" font-weight="bold">位置约束</text>
+                <text x="295" y="260" fill="#e11d48" font-size="16" font-family="'Times New Roman', serif" font-weight="bold" font-style="italic">Δx ≈ a</text>
+                <!-- 发散云 -->
+                <path d="M 270 250 L 650 50 L 650 450 Z" fill="url(#waveSpread)"/>
+                <g stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4,4" opacity="0.8">
+                    <line x1="270" y1="250" x2="650" y2="90"/><line x1="270" y1="250" x2="650" y2="170"/>
+                    <line x1="270" y1="250" x2="650" y2="250"/><line x1="270" y1="250" x2="650" y2="330"/><line x1="270" y1="250" x2="650" y2="410"/>
+                </g>
+                <!-- 动量分解 -->
+                <g transform="translate(350, 250)">
+                    <line x1="0" y1="0" x2="120" y2="0" stroke="#16a34a" stroke-width="2" marker-end="url(#arrow)"/>
+                    <line x1="120" y1="0" x2="120" y2="-60" stroke="#e11d48" stroke-width="2" marker-end="url(#arrow)"/>
+                    <line x1="0" y1="0" x2="120" y2="-60" stroke="#d97706" stroke-width="2.5" marker-end="url(#arrow)"/>
+                    <path d="M 80 0 A 80 80 0 0 0 72 -36" fill="none" stroke="#64748b" stroke-width="1.5"/>
+                    <text x="85" y="-15" fill="#475569" font-size="15" font-family="'Times New Roman', serif" font-weight="bold" font-style="italic">Δθ</text>
+                    <text x="130" y="-30" fill="#e11d48" font-size="15" font-family="sans-serif" font-weight="bold">横向动量涨落 Δpx</text>
+                    <text x="50" y="20" fill="#16a34a" font-size="15" font-family="sans-serif" font-weight="bold">纵向动量 pz</text>
+                </g>
+                <!-- 屏幕与分布 -->
+                <rect x="650" y="20" width="8" height="460" fill="#94a3b8" rx="4"/>
+                <path d="M 660 60 C 660 90, 685 90, 685 120 C 685 150, 660 150, 660 170 C 660 210, 780 210, 780 250 C 780 290, 660 290, 660 330 C 660 350, 685 350, 685 380 C 685 410, 660 410, 660 440" fill="rgba(2, 132, 199, 0.1)" stroke="#0284c7" stroke-width="2.5"/>
+                <text x="690" y="245" fill="#0284c7" font-size="15" font-family="sans-serif" font-weight="bold">到达概率分布</text>
+                <text x="690" y="265" fill="#0284c7" font-size="13" font-family="sans-serif">(中央亮纹变宽)</text>
+                <line x1="640" y1="170" x2="665" y2="170" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="2"/>
+                <line x1="640" y1="330" x2="665" y2="330" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="2"/>
+                <text x="585" y="174" fill="#64748b" font-size="13" font-family="sans-serif">第一暗纹</text>
+                <text x="585" y="334" fill="#64748b" font-size="13" font-family="sans-serif">第一暗纹</text>
+            </svg>
+        </p>
+        <p style="text-align: center; font-size: 13px; color: #94a3b8; margin-top: 5px; margin-bottom: 30px;">图解：粒子位置受到狭缝约束后，横向动量发生不确定性涨落。</p>
+
+        <!-- 正文内容开始 -->
+        <h2 style="font-size: 18px; font-weight: bold; border-left: 4px solid #0284c7; padding-left: 12px; margin-top: 36px; margin-bottom: 20px; color: #0f172a;">一、经典波动光学的描述：衍射角的推导</h2>
+        <p style="text-align: justify; margin-bottom: 16px;">
+            在经典波动光学框架中，当一束波长为 <i>λ</i> 的单色平面光波垂直入射到宽度为 <i>a</i> 的单缝上时，光波不会沿直线传播并形成一条与缝等宽的亮带，而是会在屏幕上呈现一组明暗相间的衍射条纹。对此现象的定量解释需用到惠更斯–菲涅耳原理及半波带法。
+        </p>
+        <p style="text-align: justify; margin-bottom: 16px;">
+            考虑衍射角为 <i>θ</i> 的出射方向（<i>θ</i> 为衍射光线与缝面法线的夹角）。将单缝沿宽度方向等分为两个半波带，每个半波带的宽度为 <i>a</i>/2。从两个半波带对应点发出的子波，在 <i>θ</i> 方向上的光程差为 (<i>a</i>/2)sin <i>θ</i>。当这一光程差恰好等于半个波长 <i>λ</i>/2 时，即：
+        </p>
+
+        <!-- 公式 1 SVG -->
+        <p style="text-align: center; margin: 24px 0;">
+            <svg viewBox="0 0 300 60" style="width:100%; max-width:260px; display:inline-block;" xmlns="http://www.w3.org/2000/svg">
+                <style>text { font-family: 'Times New Roman', Times, serif; font-size: 19px; fill: #111; text-anchor: middle;} .it { font-style: italic; }</style>
+                <g transform="translate(60, 0)">
+                    <text x="0" y="22" class="it">a</text>
+                    <line x1="-8" y1="28" x2="8" y2="28" stroke="#111" stroke-width="1.2"/>
+                    <text x="0" y="46">2</text>
+                    <text x="35" y="34">sin <tspan class="it">θ</tspan> =</text>
+                    <text x="90" y="22" class="it">λ</text>
+                    <line x1="82" y1="28" x2="98" y2="28" stroke="#111" stroke-width="1.2"/>
+                    <text x="90" y="46">2</text>
+                </g>
+            </svg>
+        </p>
+
+        <p style="text-align: justify; margin-bottom: 16px;">
+            来自相邻半波带的子波将产生相消干涉，屏幕上对应该方向的位置出现第一级暗纹。由此得到第一级暗纹所满足的条件：
+        </p>
+
+        <!-- 公式 2 SVG -->
+        <p style="text-align: center; margin: 24px 0;">
+            <svg viewBox="0 0 300 40" style="width:100%; max-width:280px; display:inline-block;" xmlns="http://www.w3.org/2000/svg">
+                <style>text { font-family: 'Times New Roman', Times, serif; font-size: 19px; fill: #111; text-anchor: middle;} .it { font-style: italic; }</style>
+                <text x="120" y="26"><tspan class="it">a</tspan> sin <tspan class="it">θ</tspan> = <tspan class="it">λ</tspan></text>
+                <text x="260" y="26">(1)</text>
+            </svg>
+        </p>
+
+        <p style="text-align: justify; margin-bottom: 16px;">
+            在远场且 <i>θ</i> 很小的近似下，sin <i>θ</i> ≈ <i>θ</i>，第一暗纹的角位置即为 <i>θ</i> ≈ <i>λ/a</i>。中央亮条纹的角宽度由两侧第一暗纹限定，其半角宽度可由 <i>θ_min</i> = <i>λ/a</i> 表征。
+        </p>
+        <p style="text-align: justify; margin-bottom: 16px;">
+            由 (1) 式可以清晰看出：当波长 <i>λ</i> 固定时，缝宽 <i>a</i> 越大，sin <i>θ</i> 越小，光束基本沿直线传播，衍射现象不明显；而<strong style="color: #0284c7;">当缝宽 <i>a</i> 减小时，为满足暗纹条件，衍射角 <i>θ</i> 必须相应增大</strong>，光波向两侧扩散的程度加剧，衍射条纹随之变宽、变明显。
+        </p>
+
+        <h2 style="font-size: 18px; font-weight: bold; border-left: 4px solid #0284c7; padding-left: 12px; margin-top: 36px; margin-bottom: 20px; color: #0f172a;">二、量子力学的不确定性原理</h2>
+        <p style="text-align: justify; margin-bottom: 16px;">
+            波动光学的上述推导自洽而成功，但它完全建立在“光是一种波”的基础之上。如果我们改用一束可单个发射的实物粒子（如电子），使其逐一通过单缝，实验发现屏幕上累积的落点同样会形成与光波完全相同的衍射条纹。此时，粒子间并不存在经典的干涉，那么衍射从何而来？答案就在海森堡不确定性原理中。
+        </p>
+        <p style="text-align: justify; margin-bottom: 16px;">
+            不确定性原理指出，微观粒子的位置 <i>x</i> 与动量 <i>px</i> 在同一个方向上的不确定度满足以下基本关系：
+        </p>
+
+        <!-- 公式 3 SVG -->
+        <p style="text-align: center; margin: 24px 0;">
+            <svg viewBox="0 0 300 60" style="width:100%; max-width:280px; display:inline-block;" xmlns="http://www.w3.org/2000/svg">
+                <style>text { font-family: 'Times New Roman', Times, serif; font-size: 19px; fill: #111;} .it { font-style: italic; } .sub { font-size: 13px; }</style>
+                <g transform="translate(50, 0)">
+                    <text x="0" y="36">Δ<tspan class="it">x</tspan> · Δ<tspan class="it">p</tspan><tspan class="sub" dy="4">x</tspan><tspan dy="-4"> ≥</tspan></text>
+                    <text x="90" y="22" class="it">ħ</text>
+                    <line x1="82" y1="28" x2="98" y2="28" stroke="#111" stroke-width="1.2"/>
+                    <text x="86" y="46">2</text>
+                </g>
+                <text x="240" y="36">(2)</text>
+            </svg>
+        </p>
+
+        <p style="text-align: justify; margin-bottom: 16px;">
+            其中 <i>ħ</i> = <i>h</i>/(2<i>π</i>) 为约化普朗克常数。这一关系意味着：<strong style="color: #0284c7;">位置被限定得越精确（Δ<i>x</i> 越小），动量的不确定度 Δ<i>px</i> 就越大</strong>，粒子的运动方向必然发生弥散。
+        </p>
+
+        <h2 style="font-size: 18px; font-weight: bold; border-left: 4px solid #0284c7; padding-left: 12px; margin-top: 36px; margin-bottom: 20px; color: #0f172a;">三、用不确定性原理推导衍射角</h2>
+        <p style="text-align: justify; margin-bottom: 16px;">
+            现在，我们将不确定性原理应用于单缝衍射实验。考虑一束沿 <i>z</i> 轴正方向运动的粒子，每个粒子的总动量大小为 <i>pz</i> = <i>p</i>，相应的德布罗意波长为 <i>λ</i> = <i>h/p</i>。在粒子行进路径上放置一条沿 <i>x</i> 轴方向宽度为 <i>a</i> 的狭缝。
+        </p>
+        
+        <h3 style="font-size: 16px; font-weight: bold; margin-top: 24px; margin-bottom: 12px; color: #334155;">1. 位置测量的不确定度</h3>
+        <p style="text-align: justify; margin-bottom: 16px;">
+            当粒子恰好穿过狭缝时，我们事实上对它的 <i>x</i> 坐标完成了一次具有极高精度的测量。粒子在 <i>x</i> 方向的位置不确定度便被限制在缝宽之内，可以合理地取为：
+        </p>
+
+        <!-- 公式 4 SVG -->
+        <p style="text-align: center; margin: 24px 0;">
+            <svg viewBox="0 0 300 40" style="width:100%; max-width:280px; display:inline-block;" xmlns="http://www.w3.org/2000/svg">
+                <style>text { font-family: 'Times New Roman', Times, serif; font-size: 19px; fill: #111; text-anchor: middle;} .it { font-style: italic; }</style>
+                <text x="120" y="26">Δ<tspan class="it">x</tspan> ≈ <tspan class="it">a</tspan></text>
+                <text x="260" y="26">(3)</text>
+            </svg>
+        </p>
+
+        <h3 style="font-size: 16px; font-weight: bold; margin-top: 24px; margin-bottom: 12px; color: #334155;">2. 横向动量的不确定性</h3>
+        <p style="text-align: justify; margin-bottom: 16px;">
+            根据不确定性原理 (2) 式，一旦 Δ<i>x</i> 被压缩至 <i>a</i>，粒子在 <i>x</i> 方向的动量不确定度 Δ<i>px</i> 必然满足：
+        </p>
+
+        <!-- 公式 5 SVG -->
+        <p style="text-align: center; margin: 24px 0;">
+            <svg viewBox="0 0 300 60" style="width:100%; max-width:280px; display:inline-block;" xmlns="http://www.w3.org/2000/svg">
+                <style>text { font-family: 'Times New Roman', Times, serif; font-size: 19px; fill: #111;} .it { font-style: italic; } .sub { font-size: 13px; }</style>
+                <g transform="translate(60, 0)">
+                    <text x="0" y="36">Δ<tspan class="it">p</tspan><tspan class="sub" dy="4">x</tspan><tspan dy="-4"> ≥</tspan></text>
+                    <text x="60" y="22" class="it">ħ</text>
+                    <line x1="50" y1="28" x2="75" y2="28" stroke="#111" stroke-width="1.2"/>
+                    <text x="52" y="46">2<tspan class="it">a</tspan></text>
+                </g>
+                <text x="240" y="36">(4)</text>
+            </svg>
+        </p>
+
+        <p style="text-align: justify; margin-bottom: 16px;">
+            穿过狭缝之前，粒子几乎完全沿 <i>z</i> 方向运动，其横向动量分量 <i>px</i> 可以视为零。而穿过缝后，横向动量获得了数量级为 Δ<i>px</i> 的不确定涨落，即粒子随机地获得了向左或向右的动量分量。
+        </p>
+
+        <h3 style="font-size: 16px; font-weight: bold; margin-top: 24px; margin-bottom: 12px; color: #334155;">3. 衍射发散角的估算</h3>
+        <p style="text-align: justify; margin-bottom: 16px;">
+            粒子获得横向动量后，其运动方向将相对于 <i>z</i> 轴发生偏转。设偏转角为 <i>θ</i>，在小角度下，
+        </p>
+
+        <!-- 公式 6 SVG -->
+        <p style="text-align: center; margin: 24px 0;">
+            <svg viewBox="0 0 300 60" style="width:100%; max-width:280px; display:inline-block;" xmlns="http://www.w3.org/2000/svg">
+                <style>text { font-family: 'Times New Roman', Times, serif; font-size: 19px; fill: #111;} .it { font-style: italic; } .sub { font-size: 13px; }</style>
+                <g transform="translate(60, 0)">
+                    <text x="0" y="36"><tspan class="it">θ</tspan> ≈ tan <tspan class="it">θ</tspan> =</text>
+                    <text x="95" y="22" class="it">p<tspan class="sub" dy="4">x</tspan></text>
+                    <line x1="90" y1="28" x2="115" y2="28" stroke="#111" stroke-width="1.2"/>
+                    <text x="95" y="46" class="it"><tspan dy="-4">p</tspan><tspan class="sub" dy="4">z</tspan></text>
+                </g>
+            </svg>
+        </p>
+
+        <p style="text-align: justify; margin-bottom: 16px;">
+            横向动量的涨落 Δ<i>px</i> 直接导致出射角出现一个特征扩散角度 Δ<i>θ</i>，满足：
+        </p>
+
+        <!-- 公式 7 SVG -->
+        <p style="text-align: center; margin: 24px 0;">
+            <svg viewBox="0 0 300 60" style="width:100%; max-width:280px; display:inline-block;" xmlns="http://www.w3.org/2000/svg">
+                <style>text { font-family: 'Times New Roman', Times, serif; font-size: 19px; fill: #111;} .it { font-style: italic; } .sub { font-size: 13px; }</style>
+                <g transform="translate(70, 0)">
+                    <text x="0" y="36">Δ<tspan class="it">θ</tspan> ≈ </text>
+                    <text x="45" y="22">Δ<tspan class="it">p</tspan><tspan class="sub" dy="4">x</tspan></text>
+                    <line x1="42" y1="28" x2="75" y2="28" stroke="#111" stroke-width="1.2"/>
+                    <text x="50" y="46" class="it"><tspan dy="-4">p</tspan><tspan class="sub" dy="4">z</tspan></text>
+                </g>
+                <text x="240" y="36">(5)</text>
+            </svg>
+        </p>
+
+        <p style="text-align: justify; margin-bottom: 16px;">
+            将 (4) 式和德布罗意关系 <i>pz</i> = <i>p</i> = <i>h/λ</i> 代入 (5) 式，得到：
+        </p>
+
+        <!-- 公式 8 SVG (较长公式) -->
+        <p style="text-align: center; margin: 24px 0;">
+            <svg viewBox="0 0 420 90" style="width:100%; max-width:400px; display:inline-block;" xmlns="http://www.w3.org/2000/svg">
+                <style>text { font-family: 'Times New Roman', Times, serif; font-size: 18px; fill: #111; text-anchor: middle;} .it { font-style: italic; } .left { text-anchor: start; }</style>
+                <g transform="translate(5, 0)">
+                    <text x="0" y="51" class="left">Δ<tspan class="it">θ</tspan> ≥ </text>
+                    <!-- Block 1 -->
+                    <text x="65" y="20" class="it">ħ</text>
+                    <line x1="55" y1="24" x2="75" y2="24" stroke="#111" stroke-width="1"/>
+                    <text x="65" y="38">2<tspan class="it">a</tspan></text>
+                    <line x1="45" y1="45" x2="85" y2="45" stroke="#111" stroke-width="1.2"/>
+                    <text x="65" y="60" class="it">h</text>
+                    <line x1="55" y1="64" x2="75" y2="64" stroke="#111" stroke-width="1"/>
+                    <text x="65" y="80" class="it">λ</text>
+                    
+                    <text x="105" y="51">=</text>
+                    
+                    <!-- Block 2 -->
+                    <text x="145" y="20" class="it">h</text>
+                    <line x1="130" y1="24" x2="160" y2="24" stroke="#111" stroke-width="1"/>
+                    <text x="145" y="38">4<tspan class="it">πa</tspan></text>
+                    <line x1="125" y1="45" x2="165" y2="45" stroke="#111" stroke-width="1.2"/>
+                    <text x="145" y="60" class="it">h</text>
+                    <line x1="135" y1="64" x2="155" y2="64" stroke="#111" stroke-width="1"/>
+                    <text x="145" y="80" class="it">λ</text>
+                    
+                    <text x="185" y="51">=</text>
+                    
+                    <!-- Block 3 -->
+                    <text x="215" y="35" class="it">λ</text>
+                    <line x1="195" y1="45" x2="235" y2="45" stroke="#111" stroke-width="1.2"/>
+                    <text x="215" y="65">4<tspan class="it">πa</tspan></text>
+                </g>
+                <text x="390" y="51">(6)</text>
+            </svg>
+        </p>
+
+        <p style="text-align: justify; margin-bottom: 16px;">
+            此式表明，粒子穿过狭缝后，其运动方向必然分布在一个至少以 <i>λ</i>/(4<i>πa</i>) 为数量级的发散角内。该角度即为不确定性原理对单缝衍射发散程度的基本限制。
+        </p>
+
+        <h3 style="font-size: 16px; font-weight: bold; margin-top: 24px; margin-bottom: 12px; color: #334155;">4. 与经典衍射暗纹条件的对比</h3>
+        <p style="text-align: justify; margin-bottom: 16px;">
+            经典波动光学给出的第一暗纹角位置为 <i>θ_dark</i> = <i>λ/a</i>（小角近似），它表征了中央亮斑的半角宽度。对比 (6) 式所给出的最小发散角，二者在数量级上完全一致（仅相差一个常数因子 1/4<i>π</i>）。考虑到不确定性原理给出的是涨落的统计下限而非精确的结构零点，这一吻合是深刻的。它说明：<strong>量子力学的不确定性原理是产生单缝衍射现象的物理根源</strong>，而波动光学所预言的衍射角分布，正是这种量子不确定性的宏观统计表现。
+        </p>
+
+        <h2 style="font-size: 18px; font-weight: bold; border-left: 4px solid #0284c7; padding-left: 12px; margin-top: 36px; margin-bottom: 20px; color: #0f172a;">四、为何缝越窄，衍射越显著</h2>
+        <p style="text-align: justify; margin-bottom: 16px;">
+            上述推导将“缝越窄，衍射越明显”的逻辑链条揭示得极为清晰：
+        </p>
+        <ul style="padding-left: 20px; margin-bottom: 16px; color: #475569;">
+            <li style="margin-bottom: 8px;"><strong style="color: #334155;">缝宽减小（<i>a</i> 变小）</strong> → 粒子在通过狭缝时，<i>x</i> 坐标被更精确地确定，即位置不确定度 Δ<i>x</i> 变小。</li>
+            <li style="margin-bottom: 8px;"><strong style="color: #334155;">量子约束生效</strong> → 根据不确定性原理 Δ<i>x</i>·Δ<i>px</i> ≥ <i>ħ</i>/2，横向动量不确定度 Δ<i>px</i> 被迫增大。</li>
+            <li style="margin-bottom: 8px;"><strong style="color: #334155;">方向弥散加剧</strong> → 横向动量的涨落导致粒子的出射角 <i>θ</i> ≈ <i>px/pz</i> 的分布范围扩大，即 Δ<i>θ</i> 增大。</li>
+            <li style="margin-bottom: 8px;"><strong style="color: #334155;">宏观结果</strong> → 粒子落点向两侧扩散的程度加剧，屏幕上中央亮斑和各级衍射条纹变得更宽、更显著。</li>
+        </ul>
+        <p style="text-align: justify; margin-bottom: 16px;">
+            整个过程不需要引入任何“波的自相干”概念，仅靠量子力学的基本约束就再现了衍射现象的核心特征。
+        </p>
+
+        <!-- 分割线 -->
+        <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 40px 0;">
+
+        <h2 style="font-size: 18px; font-weight: bold; border-left: 4px solid #0284c7; padding-left: 12px; margin-top: 20px; margin-bottom: 20px; color: #0f172a;">结语</h2>
+        <p style="text-align: justify; margin-bottom: 16px;">
+            单缝衍射常被视为波动光学的经典范例，而海森堡不确定性原理则是量子力学的基石。从更深的层次看，二者实为同一物理规律的不同表述。当我们用量子视角审视衍射时，“波的干涉”被自然地解释为：<strong>大量微观粒子在位置被约束后，动量发生概率性扩散的必然统计结果</strong>。狭缝不再是单纯的障碍，而是激发粒子量子特性的“探针”。这种跨越经典与量子的统一，正展现了物理学最深刻、最迷人的内在和谐。
+        </p>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "$schema": "../schemas/claim.schema.json",
+  "id": "physics-condensed-matter-biophysics",
+  "branch": "physics",
+  "zone": "condensed-matter-biophysics",
+  "source": "Wikidata SPARQL + Nobel Prize Archive + Science Museum UK",
+  "scope": "凝聚态与交叉物理（1911–至今）：昂内斯超导、能带论与半导体物理、量子霍尔效应、拓扑绝缘体、石墨烯与生物物理",
+  "status": "open",
+  "assignee": "unassigned",
+  "assigneeType": "unassigned",
+  "targetItems": 60,
+  "ingestedItems": 2,
+  "updatedAt": "2026-12-09",
+  "expiresAt": "2027-01-31",
+  "rewardXpEstimate": 300,
+  "acceptanceCriteria": [
+    "优先收录诺贝尔物理学奖与经典凝聚态/生物物理文献",
+    "与 computing（贝尔晶体管）及 bioscience（DNA 51 号衍射图、MRI、Hodgkin-Huxley）建立 lineage 联动",
+    "若撰写自定义互动物理仿真（widget.tsx），仅限 Google/OpenAI/Anthropic 旗舰模型参与且必须经过人工审核（禁止自动合并）",
+    "通过 npm run validate:archives && npm run build"
+  ],
+  "notes": "物理分支开放众包任务（凝聚态与交叉物理展区）：已有 2 件种子展品，欢迎认领扩展。"
+}

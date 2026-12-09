@@ -1,0 +1,24 @@
+﻿<svg width="1000" height="320" viewBox="0 0 1000 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title{font:700 28px "Noto Serif SC","Source Han Serif SC",serif;fill:#111}
+      .label{font:500 18px "Noto Serif SC","Source Han Serif SC",serif;fill:#111}
+      .tiny{font:500 15px "Noto Serif SC","Source Han Serif SC",serif;fill:#333}
+      .axis{stroke:#111;stroke-width:2.2}
+      .grid{stroke:#ddd;stroke-width:1}
+    </style>
+  </defs>
+  <rect width="1000" height="320" fill="#fff"/>
+  <text x="20" y="36" class="title">高中解法对应的 v-t 图像（定性）</text>
+  <rect x="30" y="56" width="940" height="236" fill="#fcfcfc" stroke="#d0d0d0"/>
+  <line x1="90" y1="260" x2="930" y2="260" class="axis"/>
+  <line x1="90" y1="260" x2="90" y2="90" class="axis"/>
+  <line x1="90" y1="220" x2="930" y2="220" class="grid"/>
+  <line x1="90" y1="180" x2="930" y2="180" class="grid"/>
+  <line x1="90" y1="140" x2="930" y2="140" class="grid"/>
+  <line x1="90" y1="100" x2="930" y2="100" class="grid"/>
+  <path d="M90 98 C180 110 260 130 340 155 C430 182 520 206 610 225 C700 238 790 248 930 256" fill="none" stroke="#111" stroke-width="3"/>
+  <text x="938" y="266" class="label">t</text>
+  <text x="76" y="86" class="label">v</text>
+  <text x="120" y="300" class="tiny">由 F安∝v 判断：v 随 t 单调下降，且斜率绝对值逐渐减小（曲线变平）</text>
+</svg>

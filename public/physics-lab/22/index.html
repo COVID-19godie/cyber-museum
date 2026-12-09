@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>双指寻找重心：交互式仿真</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: #2c3e50;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 0;
+            padding: 20px;
+        }
+        h2 { margin-bottom: 10px; }
+        .container {
+            position: relative;
+            background: #ecf0f1;
+            border-radius: 10px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            padding: 20px;
+            margin-top: 20px;
+        }
+        canvas {
+            border: 1px solid #bdc3c7;
+            border-radius: 5px;
+            background: white;
+            cursor: crosshair;
+        }
+        .controls {
+            margin-top: 20px;
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            justify-content: center;
+            color: #2c3e50;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #e74c3c;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: transform 0.1s;
+        }
+        button:active { transform: scale(0.95); }
+        button.start { background-color: #27ae60; }
+        
+        .status-panel {
+            margin-top: 15px;
+            display: flex;
+            justify-content: space-around;
+            width: 100%;
+            color: #2c3e50;
+            font-size: 14px;
+        }
+        .status-box {
+            background: #dfe6e9;
+            padding: 10px;
+            border-radius: 5px;
+            width: 45%;
+            text-align: center;
+        }
+        input[type=range] { vertical-align: middle; }
+    </style>
+</head>
+<body>
+
+    <h2>实验原理演示：摩擦力与力矩平衡</h2>
+    <p>现象：离重心越远 $\rightarrow$ 支持力越小 $\rightarrow$ 摩擦力越小 $\rightarrow$ 优先滑动</p>
+    
+    <div class="container">
+        <canvas id="simCanvas" width="800" height="400"></canvas>
+        
+        <div class="status-panel">
+            <div class="status-box" id="leftStatus">左手状态: 准备</div>
+            <div class="status-box" id="rightStatus">右手状态: 准备</div>
+        </div>
+
+        <div class="controls">
+            <button class="start" onclick="startSim()">▶ 开始实验</button>
+            <button onclick="resetSim()">↺ 重置位置</button>
+            <label>
+                演示速度:
+                <input type="range" id="speedRange" min="0.5" max="5" step="0.5" value="1.5">
+            </label>
+        </div>
+    </div>
+
+<script>
+    const canvas = document.getElementById('simCanvas');
+    const ctx = canvas.getContext('2d');
+    const leftStatusDiv = document.getElementById('leftStatus');
+    const rightStatusDiv = document.getElementById('rightStatus');
+
+    // 核心参数
+    const rulerY = 220;
+    const rulerWidth = 600;
+    const rulerHeight = 30;
+    const centerX = canvas.width / 2; // 重心位置
+    
+    let leftX, rightX;
+    let isRunning = false;
+    let animId;
+
+    // 初始化
+    function init() {
+        // 初始位置：故意不对称，展示自动调节功能
+        leftX = centerX - 280;  // 离重心 280
+        rightX = centerX + 150; // 离重心 150
+        draw();
+        updateStatus("准备就绪", "准备就绪");
+    }
+
+    function resetSim() {
+        isRunning = false;
+        cancelAnimationFrame(animId);
+        init();
+    }
+
+    function startSim() {
+        if (isRunning) return;
+        isRunning = true;
+        loop();
+    }
+
+    function loop() {
+        if (!isRunning) return;
+
+        const speed = parseFloat(document.getElementById('speedRange').value);
+        
+        // 1. 物理核心逻辑
+        // 计算到重心的距离
+        const distL = Math.abs(centerX - leftX);
+        const distR = Math.abs(rightX - centerX);
+        
+        let moveL = false;
+        let moveR = false;
+
+        // 阈值判断：谁远谁动 (远端支持力小 => 摩擦力小)
+        // 引入 2px 的滞后阈值，模拟静摩擦系数略大于动摩擦系数的真实效果，防止频繁抖动
+        if (distL > distR + 2) {
+            moveL = true;
+        } else if (distR > distL + 2) {
+            moveR = true;
+        } else {
+            // 距离非常接近时，双侧同时微动
+            moveL = true;
+            moveR = true;
+        }
+
+        // 2. 更新位置
+        if (moveL) leftX += speed;
+        if (moveR) rightX -= speed;
+
+        // 3. 碰撞检测（到达中心）
+        if (leftX >= centerX - 20 && rightX <= centerX + 20) {
+            isRunning = false;
+            updateStatus("到达重心 (平衡)", "到达重心 (平衡)");
+            draw(false, false, true); // 绘制完成状态
+            return;
+        }
+
+        // 4. 绘制与状态更新
+        draw(moveL, moveR);
+        updateStatus(
+            moveL ? "🟢 滑动 (阻力小)" : "🔴 锁定 (阻力大)", 
+            moveR ? "🟢 滑动 (阻力小)" : "🔴 锁定 (阻力大)"
+        );
+
+        animId = requestAnimationFrame(loop);
+    }
+
+    function updateStatus(lText, rText) {
+        leftStatusDiv.innerHTML = `<strong>左手</strong><br>${lText}`;
+        rightStatusDiv.innerHTML = `<strong>右手</strong><br>${rText}`;
+    }
+
+    // 绘图核心
+    function draw(isLeftMoving = false, isRightMoving = false, isFinished = false) {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        // --- 绘制背景网格 (辅助看清移动) ---
+        ctx.strokeStyle = '#f0f0f0';
+        ctx.lineWidth = 1;
+        for(let i=0; i<canvas.width; i+=40) {
+            ctx.beginPath(); ctx.moveTo(i, 0); ctx.lineTo(i, canvas.height); ctx.stroke();
+        }
+
+        // --- 绘制尺子 ---
+        // 尺子本体
+        ctx.fillStyle = '#e67e22'; // 木质颜色
+        ctx.fillRect(centerX - rulerWidth/2, rulerY, rulerWidth, rulerHeight);
+        
+        // 尺子刻度
+        ctx.strokeStyle = '#d35400';
+        ctx.lineWidth = 2;
+        ctx.strokeRect(centerX - rulerWidth/2, rulerY, rulerWidth, rulerHeight);
+        
+        // 重心标记
+        ctx.fillStyle = '#2c3e50';
+        ctx.beginPath();
+        ctx.arc(centerX, rulerY + rulerHeight/2, 6, 0, Math.PI*2);
+        ctx.fill();
+        ctx.font = 'bold 14px Arial';
+        ctx.fillText("重心 (COM)", centerX - 35, rulerY - 10);
+        
+        // --- 虚线标示重心垂线 ---
+        ctx.setLineDash([5, 5]);
+        ctx.strokeStyle = '#7f8c8d';
+        ctx.beginPath();
+        ctx.moveTo(centerX, 50);
+        ctx.lineTo(centerX, rulerY + 100);
+        ctx.stroke();
+        ctx.setLineDash([]);
+
+        // --- 计算支持力大小 (用于箭头可视化) ---
+        const distL = Math.abs(centerX - leftX);
+        const distR = Math.abs(rightX - centerX);
+        const totalDist = distL + distR;
+        // 简单的反比分配：距离越近，力越大
+        let forceL = totalDist ? (distR / totalDist) * 100 : 50;
+        let forceR = totalDist ? (distL / totalDist) * 100 : 50;
+
+        // --- 绘制手指 ---
+        drawHand(leftX, rulerY + rulerHeight, isLeftMoving, forceL, "左", distL);
+        drawHand(rightX, rulerY + rulerHeight, isRightMoving, forceR, "右", distR);
+
+        // --- 绘制完成后的庆祝效果 ---
+        if (isFinished) {
+            ctx.fillStyle = "#27ae60";
+            ctx.font = "bold 24px Arial";
+            ctx.fillText("实验成功：在重心相遇！", centerX - 120, 80);
+        }
+    }
+
+    function drawHand(x, y, isMoving, forceMag, label, distance) {
+        ctx.save();
+        ctx.translate(x, y);
+
+        // 1. 绘制支持力箭头 (蓝色)
+        // 箭头长度随 forceMag 变化
+        const arrowLen = forceMag * 1.5 + 20; 
+        ctx.beginPath();
+        ctx.moveTo(0, 0);
+        ctx.lineTo(0, -arrowLen - 30); // 向上穿过尺子
+        ctx.lineWidth = 4;
+        ctx.strokeStyle = '#3498db';
+        ctx.stroke();
+        
+        // 箭头头部
+        ctx.beginPath();
+        ctx.moveTo(-6, -arrowLen - 20);
+        ctx.lineTo(0, -arrowLen - 30);
+        ctx.lineTo(6, -arrowLen - 20);
+        ctx.stroke();
+
+        // 2. 绘制手指 (三角形)
+        ctx.beginPath();
+        ctx.moveTo(0, 0);
+        ctx.lineTo(-20, 50);
+        ctx.lineTo(20, 50);
+        ctx.closePath();
+        
+        // 颜色逻辑：动=绿，静=红
+        ctx.fillStyle = isMoving ? '#2ecc71' : '#e74c3c';
+        ctx.fill();
+        ctx.strokeStyle = '#2c3e50';
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        // 3. 文字标签
+        ctx.fillStyle = '#2c3e50';
+        ctx.font = '14px Arial';
+        ctx.textAlign = 'center';
+        ctx.fillText(label + "指", 0, 70);
+        
+        // 距离显示
+        ctx.fillStyle = '#7f8c8d';
+        ctx.font = '12px Arial';
+        ctx.fillText(`距重心: ${Math.round(distance)}`, 0, 90);
+
+        // 力的大小显示
+        ctx.fillStyle = '#2980b9';
+        ctx.font = 'bold 12px Arial';
+        ctx.fillText(`N ≈ ${Math.round(forceMag)}`, 15, -arrowLen - 10);
+
+        ctx.restore();
+    }
+
+    // 启动初始画面
+    init();
+
+</script>
+</body>
+</html>

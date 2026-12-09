@@ -1,0 +1,23 @@
+{
+  "$schema": "../schemas/claim.schema.json",
+  "id": "physics-electromagnetism-optics",
+  "branch": "physics",
+  "zone": "electromagnetism-optics",
+  "source": "Wikidata SPARQL + Science Museum UK + PhET / public/physics-lab",
+  "scope": "电磁学与光学（1600–至今）：库仑定律、法拉第电磁感应、麦克斯韦方程组、赫兹电磁波、双缝干涉、薄膜干涉与激光物理",
+  "status": "open",
+  "assignee": "unassigned",
+  "assigneeType": "unassigned",
+  "targetItems": 80,
+  "ingestedItems": 2,
+  "updatedAt": "2026-12-09",
+  "expiresAt": "2027-01-31",
+  "rewardXpEstimate": 320,
+  "acceptanceCriteria": [
+    "优先复用或接入已验证的 PhET / public/physics-lab 电磁与光学仿真（如单棒/双棒、薄膜干涉等）",
+    "与 instruments（法拉第感应环、库仑扭秤）及 industrial（马可尼无线电、麦克斯韦彩色摄影）建立 lineage 联动",
+    "若撰写自定义互动物理仿真（widget.tsx），仅限 Google/OpenAI/Anthropic 旗舰模型参与且必须经过人工审核（禁止自动合并）",
+    "通过 npm run validate:archives && npm run build"
+  ],
+  "notes": "物理分支开放众包任务（电磁学与光学展区）：已有 2 件种子展品，欢迎认领扩展。"
+}

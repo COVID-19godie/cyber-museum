@@ -1,13 +1,14 @@
 {
-  "generatedAt": "2026-12-09T13:10:08.290Z",
-  "totalCount": 22608,
+  "generatedAt": "2026-12-09T13:38:42.068Z",
+  "totalCount": 22622,
   "byBranch": {
     "aerospace": 3020,
     "computing": 2798,
     "instruments": 3505,
     "industrial": 5808,
     "bioscience": 6733,
-    "algorithms": 744
+    "algorithms": 744,
+    "physics": 14
   },
   "zones": [
     {
@@ -398,6 +399,62 @@
       "chunks": [
         "./data/shards/instruments/quantum-metrology/chunk-000.json",
         "./data/shards/instruments/quantum-metrology/chunk-001.json"
+      ]
+    },
+    {
+      "branch": "physics",
+      "zone": "condensed-matter-biophysics",
+      "count": 2,
+      "chunks": [
+        "./data/shards/physics/condensed-matter-biophysics/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "physics",
+      "zone": "thermodynamics-statistical",
+      "count": 2,
+      "chunks": [
+        "./data/shards/physics/thermodynamics-statistical/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "physics",
+      "zone": "quantum-atomic",
+      "count": 2,
+      "chunks": [
+        "./data/shards/physics/quantum-atomic/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "physics",
+      "zone": "relativity-spacetime",
+      "count": 2,
+      "chunks": [
+        "./data/shards/physics/relativity-spacetime/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "physics",
+      "zone": "classical-mechanics",
+      "count": 2,
+      "chunks": [
+        "./data/shards/physics/classical-mechanics/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "physics",
+      "zone": "particle-astrophysics",
+      "count": 2,
+      "chunks": [
+        "./data/shards/physics/particle-astrophysics/chunk-000.json"
+      ]
+    },
+    {
+      "branch": "physics",
+      "zone": "electromagnetism-optics",
+      "count": 2,
+      "chunks": [
+        "./data/shards/physics/electromagnetism-optics/chunk-000.json"
       ]
     }
   ]

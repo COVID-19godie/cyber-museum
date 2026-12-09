@@ -1,0 +1,1035 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>洛伦兹力：电子迷宫</title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --bg-color: #f4f4f1;
+            --panel-color: rgba(255, 255, 255, 0.94);
+            --accent-blue: #111111;
+            --accent-green: #111111;
+            --accent-red: #111111;
+            --accent-pink: #111111;
+            --text-color: #111111;
+            --line-soft: #b8b8b8;
+            --line-strong: #111111;
+            --fill-light: rgba(0, 0, 0, 0.06);
+            --fill-mid: rgba(0, 0, 0, 0.12);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: var(--bg-color);
+            font-family: "Noto Serif SC", "Songti SC", "STSong", serif;
+            color: var(--text-color);
+        }
+
+        #game-container {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+        }
+
+        canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+            cursor: crosshair;
+        }
+
+        .ui-panel {
+            position: absolute;
+            background: var(--panel-color);
+            border-radius: 4px;
+            border: 1px solid var(--line-strong);
+            box-shadow: none;
+            backdrop-filter: none;
+            pointer-events: auto;
+        }
+
+        #menu-panel {
+            top: 20px;
+            left: 20px;
+            width: min(340px, calc(100vw - 40px));
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .menu-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 14px 16px;
+            border-bottom: 1px solid var(--line-soft);
+        }
+
+        #menu-panel.collapsed .menu-header {
+            border-bottom: none;
+        }
+
+        .menu-title h2 {
+            margin: 0;
+            color: var(--accent-blue);
+            font-size: 1.15rem;
+        }
+
+        .menu-content {
+            display: grid;
+            gap: 14px;
+            padding: 14px 16px 16px;
+        }
+
+        #menu-panel.collapsed .menu-content {
+            display: none;
+        }
+
+        .menu-section,
+        .menu-actions,
+        .status-grid,
+        .menu-line {
+            display: grid;
+            gap: 8px;
+        }
+
+        .menu-section h3 {
+            margin: 0;
+            color: var(--accent-blue);
+            font-size: 0.95rem;
+        }
+
+        .menu-line,
+        .status-grid {
+            font-size: 0.92em;
+            line-height: 1.55;
+        }
+
+        .level-select {
+            background: rgba(6, 17, 28, 0.9);
+            color: var(--accent-blue);
+            border: 1px solid rgba(0, 242, 255, 0.8);
+            padding: 6px 8px;
+            border-radius: 6px;
+            font-family: inherit;
+            outline: none;
+            cursor: pointer;
+            font-size: 0.9em;
+            width: 100%;
+            appearance: none;
+            -webkit-appearance: none;
+            background: #ffffff;
+            border: 1px solid var(--line-strong);
+            color: #111111;
+        }
+
+        .level-select option {
+            background: #08111d;
+        }
+
+        .btn {
+            background: transparent;
+            border: 1px solid var(--line-strong);
+            color: var(--accent-blue);
+            padding: 9px 14px;
+            border-radius: 2px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.2s;
+            width: 100%;
+            font: inherit;
+        }
+
+        .btn:hover {
+            background: #111111;
+            color: #ffffff;
+            box-shadow: none;
+        }
+
+        .btn-launch {
+            border-color: var(--line-strong);
+            color: var(--accent-green);
+        }
+
+        .btn-launch:hover {
+            background: #111111;
+            color: #ffffff;
+        }
+
+        .menu-toggle {
+            width: auto;
+            white-space: nowrap;
+            padding: 8px 12px;
+        }
+
+        .formula {
+            font-style: italic;
+            font-family: "Times New Roman", serif;
+            color: rgba(0, 0, 0, 0.7);
+            font-size: 0.85em;
+            margin-top: 4px;
+        }
+
+        kbd {
+            background: #f0f0f0;
+            border-radius: 2px;
+            padding: 1px 5px;
+            font-size: 0.8em;
+            color: var(--accent-blue);
+            border: 1px solid #bdbdbd;
+        }
+
+        #msg-box {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(255, 255, 255, 0.98);
+            padding: 30px;
+            border: 2px solid var(--line-strong);
+            border-radius: 4px;
+            text-align: center;
+            display: none;
+            z-index: 100;
+            max-width: min(420px, calc(100vw - 40px));
+        }
+
+        #msg-box h1 {
+            margin-top: 0;
+            color: var(--accent-green);
+        }
+
+        @media (max-width: 720px) {
+            #menu-panel {
+                top: 12px;
+                left: 12px;
+                width: min(92vw, 340px);
+            }
+
+            .menu-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .menu-toggle {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div id="game-container">
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="menu-panel" class="ui-panel">
+        <div class="menu-header">
+            <div class="menu-title">
+                <h2>洛伦兹力：电子迷宫</h2>
+                <div class="formula">向心力 \(F = qvB\) | 轨道半径 \(r = \frac{mv}{qB}\)</div>
+            </div>
+            <button id="menuToggle" class="btn menu-toggle" type="button">折叠菜单</button>
+        </div>
+
+        <div class="menu-content">
+            <div class="menu-section">
+                <h3>关卡与状态</h3>
+                <label for="levelDropdown">选择关卡</label>
+                <select id="levelDropdown" class="level-select"></select>
+                <div class="status-grid">
+                    <div id="level-name">关卡名称：直线校准</div>
+                    <div id="level-hint">提示：先熟悉发射角度，再用一小块磁场做细微修正。</div>
+                    <div id="b-text">磁场强度：0.00 T</div>
+                </div>
+            </div>
+
+            <div class="menu-section">
+                <h3>操作说明</h3>
+                <div class="menu-line">
+                    <div>拖动电子枪：左键按住枪口附近</div>
+                    <div>框选磁场：左键拖拽创建磁场区域</div>
+                    <div>切换方向：右键点击磁场区域</div>
+                    <div>调节强度：在磁场上滚动滚轮</div>
+                    <div>撤销：<kbd>Ctrl</kbd> + <kbd>Z</kbd></div>
+                    <div>删除磁场：<kbd>Delete</kbd></div>
+                    <div>清空磁场：<kbd>R</kbd></div>
+                </div>
+            </div>
+
+            <div class="menu-actions">
+                <button class="btn btn-launch" type="button" onclick="launchElectron()">发射电子 (Space)</button>
+                <button class="btn" type="button" onclick="resetLevel()">重置关卡</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="msg-box">
+        <h1 id="msg-title">成功命中</h1>
+        <p id="msg-desc">电子轨迹完美穿过迷宫，继续挑战下一关。</p>
+        <button class="btn" style="width: auto; padding: 10px 40px;" onclick="nextLevel()">进入下一关</button>
+    </div>
+</div>
+<script>
+    const canvas = document.getElementById('gameCanvas');
+    const ctx = canvas.getContext('2d');
+    const bText = document.getElementById('b-text');
+    const levelDropdown = document.getElementById('levelDropdown');
+    const msgBox = document.getElementById('msg-box');
+    const menuPanel = document.getElementById('menu-panel');
+    const menuToggle = document.getElementById('menuToggle');
+    const levelNameText = document.getElementById('level-name');
+    const levelHintText = document.getElementById('level-hint');
+
+    // 鐗╃悊甯搁噺
+    const ELECTRON_CHARGE = -1; // q (鐢靛瓙甯﹁礋鐢?
+    const ELECTRON_MASS = 1;    // m
+    const DEFAULT_VELOCITY = 4; // v
+    const BARREL_LENGTH = 22;   // 鏋闀垮害
+
+    let width, height;
+    let fields = [];
+    let obstacles = [];
+    let electron = null;
+    let trail = [];
+    let target = { x: 0, y: 0, w: 40, h: 40 };
+    let gun = { x: 50, y: 0, angle: 0 };
+    let currentLevel = 1;
+    let isDrawing = false;
+    let startPos = { x: 0, y: 0 };
+    let currentRect = null;
+    let selectedFieldIndex = -1;
+    let hoverFieldIndex = -1;
+    let isAiming = false; // 鏂板锛氭槸鍚︽鍦ㄦ嫋鎷界瀯鍑?
+
+    // 鍘嗗彶璁板綍锛堢敤浜庢挙閿€锛?
+    let fieldHistory = [];
+    let wheelTimer = null;
+
+    // 淇濆瓨褰撳墠鐘舵€佸埌鍘嗗彶璁板綍
+    function saveState() {
+        fieldHistory.push(JSON.parse(JSON.stringify(fields)));
+        if (fieldHistory.length > 50) fieldHistory.shift(); // 鏈€澶氫繚瀛?0姝?
+    }
+
+    // 鎾ら攢鎿嶄綔
+    function undo() {
+        if (fieldHistory.length > 0) {
+            fields = fieldHistory.pop();
+            selectedFieldIndex = -1;
+            playSound('tick');
+        }
+    }
+
+    // --- 闊抽绯荤粺 (8-bit Web Audio) ---
+    const AudioContext = window.AudioContext || window.webkitAudioContext;
+    let audioCtx;
+
+    function initAudio() {
+        if (!audioCtx) audioCtx = new AudioContext();
+    }
+
+    function playSound(type) {
+        if (!audioCtx) return;
+        const osc = audioCtx.createOscillator();
+        const gainNode = audioCtx.createGain();
+        osc.connect(gainNode);
+        gainNode.connect(audioCtx.destination);
+        const now = audioCtx.currentTime;
+
+        if (type === 'launch') {
+            osc.type = 'square';
+            osc.frequency.setValueAtTime(880, now);
+            osc.frequency.exponentialRampToValueAtTime(110, now + 0.15);
+            gainNode.gain.setValueAtTime(0.05, now);
+            gainNode.gain.exponentialRampToValueAtTime(0.01, now + 0.15);
+            osc.start(now);
+            osc.stop(now + 0.15);
+        } else if (type === 'hit') {
+            osc.type = 'square';
+            osc.frequency.setValueAtTime(440, now); // A4
+            osc.frequency.setValueAtTime(554.37, now + 0.1); // C#5
+            osc.frequency.setValueAtTime(659.25, now + 0.2); // E5
+            gainNode.gain.setValueAtTime(0.05, now);
+            gainNode.gain.linearRampToValueAtTime(0, now + 0.4);
+            osc.start(now);
+            osc.stop(now + 0.4);
+        } else if (type === 'crash') {
+            osc.type = 'sawtooth';
+            osc.frequency.setValueAtTime(150, now);
+            osc.frequency.exponentialRampToValueAtTime(40, now + 0.2);
+            gainNode.gain.setValueAtTime(0.05, now);
+            gainNode.gain.exponentialRampToValueAtTime(0.01, now + 0.2);
+            osc.start(now);
+            osc.stop(now + 0.2);
+        } else if (type === 'tick') {
+            osc.type = 'square';
+            osc.frequency.setValueAtTime(1200, now);
+            gainNode.gain.setValueAtTime(0.01, now);
+            gainNode.gain.exponentialRampToValueAtTime(0.001, now + 0.03);
+            osc.start(now);
+            osc.stop(now + 0.03);
+        }
+    }
+    // ----------------------------------
+
+    function init() {
+        resize();
+        initLevels();
+        loadLevel(currentLevel);
+        requestAnimationFrame(gameLoop);
+    }
+
+    function initLevels() {
+        levelDropdown.innerHTML = '';
+        levels.forEach((level, idx) => {
+            const opt = document.createElement('option');
+            opt.value = idx + 1;
+            opt.innerText = `第 ${idx + 1} 关 · ${level.name}`;
+            levelDropdown.appendChild(opt);
+        });
+    }
+
+    function updateMenuForLevel() {
+        const level = levels[(currentLevel - 1) % levels.length];
+        levelDropdown.value = currentLevel;
+        levelNameText.innerText = `关卡名称：${level.name}`;
+        levelHintText.innerText = `提示：${level.hint}`;
+    }
+
+    function resize() {
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = width;
+        canvas.height = height;
+        updateLevelPositions();
+    }
+
+    window.addEventListener('resize', resize);
+
+    // 鍏冲崱璁捐 (鐩稿鍧愭爣锛岃嚜閫傚簲灞忓箷)
+    const levels = [
+        {
+            name: '直线校准',
+            hint: '先熟悉发射角度，再用一小块磁场做细微修正。',
+            obstacles: [],
+            target: { xRel: 0.88, yRel: 0.5 },
+            gun: { xRel: 0.12, yRel: 0.5 }
+        },
+        {
+            name: '单板绕射',
+            hint: '中间只有一堵高墙，需要用单次弯折从旁边绕过去。',
+            obstacles: [{ xRel: 0.5, yRel: 0.5, w: 44, h: 310 }],
+            target: { xRel: 0.88, yRel: 0.52 },
+            gun: { xRel: 0.12, yRel: 0.48 }
+        },
+        {
+            name: '狭缝穿针',
+            hint: '上下障碍挤出一条窄缝，角度和磁场都要更精确。',
+            obstacles: [
+                { xRel: 0.5, yRel: 0.18, w: 42, h: 250 },
+                { xRel: 0.5, yRel: 0.82, w: 42, h: 250 }
+            ],
+            target: { xRel: 0.82, yRel: 0.5 },
+            gun: { xRel: 0.18, yRel: 0.5 }
+        },
+        {
+            name: '蛇形走位',
+            hint: '用两次以上的轨迹修正穿过交错走廊。',
+            obstacles: [
+                { xRel: 0.34, yRel: 0.0, w: 34, h: 420, anchor: 'top' },
+                { xRel: 0.64, yRel: 1.0, w: 34, h: 420, anchor: 'bottom' }
+            ],
+            target: { xRel: 0.86, yRel: 0.12 },
+            gun: { xRel: 0.14, yRel: 0.88 }
+        },
+        {
+            name: '双塔回旋',
+            hint: '两根窄柱之间留出弧线空间，试着让电子绕塔回旋。',
+            obstacles: [
+                { xRel: 0.4, yRel: 0.38, w: 36, h: 260 },
+                { xRel: 0.6, yRel: 0.62, w: 36, h: 260 }
+            ],
+            target: { xRel: 0.83, yRel: 0.22 },
+            gun: { xRel: 0.16, yRel: 0.78 }
+        },
+        {
+            name: '回廊折返',
+            hint: '目标藏在上方回廊，先下潜再拉回轨迹。',
+            obstacles: [
+                { xRel: 0.32, yRel: 0.62, w: 180, h: 28 },
+                { xRel: 0.63, yRel: 0.34, w: 180, h: 28 },
+                { xRel: 0.54, yRel: 0.8, w: 34, h: 220 }
+            ],
+            target: { xRel: 0.78, yRel: 0.18 },
+            gun: { xRel: 0.12, yRel: 0.74 }
+        },
+        {
+            name: '十字封锁',
+            hint: '十字障碍把画面切成几块，需要在拐点前就提前蓄好曲率。',
+            obstacles: [
+                { xRel: 0.52, yRel: 0.5, w: 36, h: 360 },
+                { xRel: 0.52, yRel: 0.5, w: 220, h: 36 }
+            ],
+            target: { xRel: 0.84, yRel: 0.78 },
+            gun: { xRel: 0.16, yRel: 0.22 }
+        },
+        {
+            name: '终局迷阵',
+            hint: '综合关卡，通常需要两到三片磁场协同修正。',
+            obstacles: [
+                { xRel: 0.28, yRel: 0.22, w: 150, h: 26 },
+                { xRel: 0.42, yRel: 0.78, w: 180, h: 26 },
+                { xRel: 0.58, yRel: 0.18, w: 34, h: 220 },
+                { xRel: 0.72, yRel: 0.82, w: 34, h: 220 },
+                { xRel: 0.78, yRel: 0.46, w: 140, h: 26 }
+            ],
+            target: { xRel: 0.88, yRel: 0.16 },
+            gun: { xRel: 0.1, yRel: 0.84 }
+        }
+    ];
+
+    function loadLevel(num) {
+        if (num > levels.length) num = 1;
+        if (num < 1) num = levels.length;
+        currentLevel = num;
+        fields = [];
+        fieldHistory = [];
+        electron = null;
+        trail = [];
+        selectedFieldIndex = -1;
+        hoverFieldIndex = -1;
+        isDrawing = false;
+        isAiming = false;
+        currentRect = null;
+        msgBox.style.display = 'none';
+        updateLevelPositions();
+        updateMenuForLevel();
+        bText.innerText = '磁场强度：0.00 T';
+    }
+
+    function updateLevelPositions() {
+        const config = levels[(currentLevel - 1) % levels.length];
+        gun.x = config.gun.xRel * width;
+        gun.y = config.gun.yRel * height;
+        gun.angle = 0;
+        
+        target.x = config.target.xRel * width - 20;
+        target.y = config.target.yRel * height - 20;
+        
+        obstacles = config.obstacles.map(o => {
+            let finalY = o.yRel * height - o.h/2;
+            if (o.anchor === 'top' || o.yRel === 0.0) finalY = 0;
+            if (o.anchor === 'bottom' || o.yRel === 1.0) finalY = height - o.h;
+            
+            return {
+                x: o.xRel * width - o.w/2,
+                y: finalY,
+                w: o.w,
+                h: o.h
+            };
+        });
+    }
+
+    // 妫€娴嬮紶鏍囧湪鍝釜纾佸満涓?
+    function getFieldAt(x, y) {
+        for (let i = fields.length - 1; i >= 0; i--) {
+            const f = fields[i];
+            if (x >= f.x && x <= f.x + f.w && y >= f.y && y <= f.y + f.h) {
+                return i;
+            }
+        }
+        return -1;
+    }
+
+    // 绂佹绯荤粺鍙抽敭鑿滃崟
+    canvas.addEventListener('contextmenu', e => e.preventDefault());
+
+    canvas.addEventListener('mousedown', e => {
+        initAudio(); // 鍒濆鍖栭煶棰戜互缁曡繃娴忚鍣ㄨ嚜鍔ㄦ挱鏀鹃檺鍒?
+        
+        // 鏂板锛氭鏌ユ槸鍚︾偣鍑讳簡鐢靛瓙鏋繘琛岀瀯鍑?
+        const distToGun = Math.hypot(e.clientX - gun.x, e.clientY - gun.y);
+        if (e.button === 0 && distToGun <= 30) {
+            isAiming = true;
+            return;
+        }
+
+        const fieldIdx = getFieldAt(e.clientX, e.clientY);
+        
+        // 鍙抽敭鍒囨崲鏂瑰悜
+        if (e.button === 2) {
+            if (fieldIdx !== -1) {
+                saveState(); // 鎾ら攢蹇収
+                fields[fieldIdx].b *= -1;
+                playSound('tick');
+            }
+            return;
+        }
+
+        // 宸﹂敭閫昏緫锛氶€変腑鎴栧紑濮嬬敾妗?
+        if (e.button === 0) {
+            if (fieldIdx !== -1) {
+                selectedFieldIndex = fieldIdx;
+            } else {
+                selectedFieldIndex = -1;
+                isDrawing = true;
+                startPos = { x: e.clientX, y: e.clientY };
+                currentRect = { x: e.clientX, y: e.clientY, w: 0, h: 0, b: 0.05 };
+            }
+        }
+    });
+
+    canvas.addEventListener('mousemove', e => {
+        // 鏂板锛氭嫋鎷界瀯鍑嗛€昏緫锛岄攣瀹氳搴﹀苟鍋滄璺熼殢
+        if (isAiming) {
+            gun.angle = Math.atan2(e.clientY - gun.y, e.clientX - gun.x);
+            canvas.style.cursor = 'grabbing';
+            return;
+        }
+
+        if (isDrawing) {
+            currentRect.w = e.clientX - startPos.x;
+            currentRect.h = e.clientY - startPos.y;
+        }
+        hoverFieldIndex = getFieldAt(e.clientX, e.clientY);
+        
+        // 鍔ㄦ€佹洿鏂伴紶鏍囨寚閽堟牱寮?
+        const distToGun = Math.hypot(e.clientX - gun.x, e.clientY - gun.y);
+        if (distToGun <= 30 && !isDrawing) {
+            canvas.style.cursor = 'grab'; // 鎻愮ず鍙嫋鎷芥灙鍙?
+        } else if (hoverFieldIndex !== -1 && !isDrawing) {
+            canvas.style.cursor = 'pointer'; // 鎻愮ず鍙搷浣滅鍦?
+        } else {
+            canvas.style.cursor = 'crosshair';
+        }
+    });
+
+    canvas.addEventListener('mouseup', e => {
+        // 鏂板锛氭澗寮€榧犳爣缁撴潫鐬勫噯
+        if (isAiming) {
+            isAiming = false;
+            playSound('tick');
+            return;
+        }
+
+        if (isDrawing) {
+            // 瑙勮寖鍖栫煩褰㈠/楂樹负姝ｅ€?
+            if (currentRect.w < 0) { currentRect.x += currentRect.w; currentRect.w = Math.abs(currentRect.w); }
+            if (currentRect.h < 0) { currentRect.y += currentRect.h; currentRect.h = Math.abs(currentRect.h); }
+            
+            if (currentRect.w > 10 && currentRect.h > 10) {
+                saveState(); // 鎾ら攢蹇収
+                fields.push({...currentRect});
+                selectedFieldIndex = fields.length - 1;
+                playSound('tick');
+            }
+            isDrawing = false;
+            currentRect = null;
+        }
+    });
+
+    // 婊氳疆璋冭妭纾佹劅搴斿己搴?B
+    canvas.addEventListener('wheel', e => {
+        e.preventDefault();
+        initAudio();
+        const fieldIdx = getFieldAt(e.clientX, e.clientY);
+        if (fieldIdx !== -1) {
+            if (!wheelTimer) saveState(); // 杩炵画婊氳疆鍙湪鏈€寮€濮嬩繚瀛樹竴娆″揩鐓?
+            clearTimeout(wheelTimer);
+            wheelTimer = setTimeout(() => { wheelTimer = null; }, 500);
+
+            playSound('tick'); 
+            const f = fields[fieldIdx];
+            const change = e.deltaY > 0 ? -0.01 : 0.01;
+            
+            // 鏀瑰彉缁濆鍊硷紝淇濇寔鏂瑰悜
+            let absB = Math.abs(f.b);
+            let sign = Math.sign(f.b);
+            
+            absB += change;
+            if (absB < 0.01) absB = 0.01;
+            if (absB > 0.50) absB = 0.50; // 闄愬埗鏈€澶у己搴﹂槻姝㈤€昏緫宕╂簝
+            
+            f.b = absB * sign;
+        }
+    }, { passive: false });
+
+    // 閿洏鎿嶄綔
+    window.addEventListener('keydown', e => {
+        initAudio();
+
+        // 鎾ら攢蹇嵎閿?Ctrl+Z (鎴?Cmd+Z)
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') {
+            e.preventDefault();
+            undo();
+            return;
+        }
+
+        if (e.key === 'Delete' || e.key === 'Backspace') {
+            if (selectedFieldIndex !== -1) {
+                saveState(); // 鎾ら攢蹇収
+                fields.splice(selectedFieldIndex, 1);
+                selectedFieldIndex = -1;
+                playSound('tick');
+            }
+        }
+        if (e.key === ' ') {
+            e.preventDefault();
+            launchElectron();
+        }
+        if (e.key.toLowerCase() === 'r') {
+            saveState(); // 鎾ら攢蹇収
+            fields = [];
+            playSound('tick');
+        }
+    });
+
+    function launchElectron() {
+        initAudio();
+        playSound('launch'); // 鍙戝皠闊虫晥
+        
+        // 鏍稿績淇锛氳€冭檻鍒版灙绠＄殑 lineCap 瑙嗚瀹藉害锛岃捣鐐瑰線澶栧欢灞?2px 纭繚寮归亾瑙嗚瀹岀編灞呬腑
+        const visualBarrelTip = BARREL_LENGTH + 2;
+        electron = {
+            x: gun.x + visualBarrelTip * Math.cos(gun.angle),
+            y: gun.y + visualBarrelTip * Math.sin(gun.angle),
+            vx: DEFAULT_VELOCITY * Math.cos(gun.angle),
+            vy: DEFAULT_VELOCITY * Math.sin(gun.angle),
+            radius: 4,
+            active: true
+        };
+        trail = [];
+    }
+
+    function resetLevel() {
+        loadLevel(currentLevel);
+    }
+
+    function nextLevel() {
+        currentLevel++;
+        loadLevel(currentLevel);
+    }
+
+    // 娓告垙鏍稿績閫昏緫鏇存柊
+    function update() {
+        if (!electron || !electron.active) return;
+
+        // 璁板綍杞ㄨ抗鐐?
+        trail.push({x: electron.x, y: electron.y});
+        if (trail.length > 200) trail.shift(); // 澧炲姞灏惧反闀垮害
+
+        // --- 鐗╃悊寮曟搸鏍稿績锛氬瓙姝ヨ繘 (Sub-stepping) 绉垎 ---
+        // 灏?甯х殑鏃堕棿鍒嗕负澶氭灏忔锛岄槻姝㈤珮B鍊兼椂鎴柇璇樊瀵艰嚧鍦嗗姬婕傜Щ鍙樻垚铻烘棆绾?
+        const SUB_STEPS = 10;
+        const dt = 1.0 / SUB_STEPS;
+        let lastInFieldIdx = -1;
+
+        for (let step = 0; step < SUB_STEPS; step++) {
+            let inFieldIdx = getFieldAt(electron.x, electron.y);
+            
+            if (inFieldIdx !== -1) {
+                lastInFieldIdx = inFieldIdx;
+                const inField = fields[inFieldIdx];
+                
+                // 娲涗鸡鍏瑰姏鍋忚浆锛氶€熷害鐭㈤噺鏃嬭浆 dTheta
+                const dTheta = (ELECTRON_CHARGE * inField.b / ELECTRON_MASS) * dt;
+                const cosT = Math.cos(dTheta);
+                const sinT = Math.sin(dTheta);
+                
+                const newVx = electron.vx * cosT - electron.vy * sinT;
+                const newVy = electron.vx * sinT + electron.vy * cosT;
+                
+                electron.vx = newVx;
+                electron.vy = newVy;
+            }
+
+            // 鏇存柊浣嶇疆
+            electron.x += electron.vx * dt;
+            electron.y += electron.vy * dt;
+
+            let hitSomething = false;
+
+            // 纰版挒妫€娴嬶細灞忓箷杈圭晫
+            if (electron.x < 0 || electron.x > width || electron.y < 0 || electron.y > height) {
+                playSound('crash');
+                electron.active = false;
+                hitSomething = true;
+            }
+
+            // 纰版挒妫€娴嬶細闅滅鐗?
+            if (!hitSomething) {
+                for (let o of obstacles) {
+                    if (electron.x >= o.x && electron.x <= o.x + o.w && electron.y >= o.y && electron.y <= o.y + o.h) {
+                        playSound('crash');
+                        electron.active = false;
+                        hitSomething = true;
+                        break;
+                    }
+                }
+            }
+
+            // 纰版挒妫€娴嬶細鐩爣鎺㈡祴鍣?
+            if (!hitSomething) {
+                if (electron.x >= target.x && electron.x <= target.x + target.w && electron.y >= target.y && electron.y <= target.y + target.h) {
+                    playSound('hit');
+                    electron.active = false;
+                    msgBox.style.display = 'block';
+                    hitSomething = true;
+                }
+            }
+            
+            if (hitSomething) break; // 鑻ョ鎾炲垯涓鏈抚鍚庣画姝ヨ繘
+        }
+
+        // 鏇存柊搴曢儴UI鐨勭鍦哄己搴︽樉绀?
+        if (lastInFieldIdx !== -1 && electron.active) {
+             const inField = fields[lastInFieldIdx];
+             bText.innerText = `磁场强度：${Math.abs(inField.b).toFixed(2)} T (${inField.b > 0 ? '向外' : '向里'})`;
+        } else {
+             bText.innerText = '磁场强度：0.00 T';
+        }
+    }
+
+    // 鐢婚潰娓叉煋
+    function draw() {
+        ctx.clearRect(0, 0, width, height);
+
+        // 缁樺埗鏋佺畝缃戞牸鑳屾櫙
+        ctx.strokeStyle = '#dddddd';
+        ctx.lineWidth = 1;
+        for(let i=0; i<width; i+=50) {
+            ctx.beginPath(); ctx.moveTo(i, 0); ctx.lineTo(i, height); ctx.stroke();
+        }
+        for(let j=0; j<height; j+=50) {
+            ctx.beginPath(); ctx.moveTo(0, j); ctx.lineTo(width, j); ctx.stroke();
+        }
+
+        // 缁樺埗纾佸満鍖哄煙
+        fields.forEach((f, index) => {
+            const isHovered = index === hoverFieldIndex;
+            const isSelected = index === selectedFieldIndex;
+            
+            // 纾佸満搴曡壊
+            ctx.fillStyle = f.b > 0 ? 'rgba(0, 0, 0, 0.04)' : 'rgba(0, 0, 0, 0.09)';
+            ctx.fillRect(f.x, f.y, f.w, f.h);
+            
+            // 杈规楂樹寒
+            ctx.strokeStyle = isSelected ? '#000' : (isHovered ? 'rgba(0,0,0,0.55)' : (f.b > 0 ? 'rgba(0, 0, 0, 0.28)' : 'rgba(0, 0, 0, 0.38)'));
+            ctx.lineWidth = isSelected ? 2 : 1;
+            ctx.strokeRect(f.x, f.y, f.w, f.h);
+
+            // 用图形而不是文字绘制磁场方向，避免乱码或字体差异
+            const step = 40;
+            for (let px = f.x + 20; px < f.x + f.w; px += step) {
+                for (let py = f.y + 22; py < f.y + f.h; py += step) {
+                    ctx.strokeStyle = f.b > 0 ? 'rgba(0, 0, 0, 0.32)' : 'rgba(0, 0, 0, 0.42)';
+                    ctx.fillStyle = f.b > 0 ? 'rgba(0, 0, 0, 0.4)' : 'rgba(0, 0, 0, 0.4)';
+                    ctx.lineWidth = 1.4;
+
+                    if (f.b > 0) {
+                        ctx.beginPath();
+                        ctx.arc(px, py, 7, 0, Math.PI * 2);
+                        ctx.stroke();
+                        ctx.beginPath();
+                        ctx.arc(px, py, 2.2, 0, Math.PI * 2);
+                        ctx.fill();
+                    } else {
+                        ctx.beginPath();
+                        ctx.arc(px, py, 7, 0, Math.PI * 2);
+                        ctx.stroke();
+                        ctx.beginPath();
+                        ctx.moveTo(px - 3.5, py - 3.5);
+                        ctx.lineTo(px + 3.5, py + 3.5);
+                        ctx.moveTo(px + 3.5, py - 3.5);
+                        ctx.lineTo(px - 3.5, py + 3.5);
+                        ctx.stroke();
+                    }
+                }
+            }
+            
+            // 鎮仠/閫変腑鏃剁殑鏁板€兼彁绀?
+            if (isHovered || isSelected) {
+                ctx.fillStyle = '#111';
+                ctx.font = '12px Segoe UI';
+                ctx.fillText(`B = ${Math.abs(f.b).toFixed(2)} T ${f.b > 0 ? '(Out)' : '(In)'}`, f.x, f.y - 5);
+            }
+        });
+
+        // 缁樺埗榧犳爣姝ｅ湪鎷栨嫿鐨勮櫄绾挎
+        if (currentRect) {
+            ctx.strokeStyle = 'rgba(0, 0, 0, 0.45)';
+            ctx.setLineDash([5, 5]);
+            ctx.strokeRect(currentRect.x, currentRect.y, currentRect.w, currentRect.h);
+            ctx.setLineDash([]);
+        }
+
+        // 缁樺埗绾㈣壊闅滅鐗?
+        ctx.fillStyle = 'rgba(0, 0, 0, 0.18)';
+        obstacles.forEach(o => {
+            ctx.fillRect(o.x, o.y, o.w, o.h);
+            ctx.strokeStyle = varColor('--accent-red');
+            ctx.strokeRect(o.x, o.y, o.w, o.h);
+            
+            // 缁樺埗鍐呴儴闃村奖鏉＄汗澧炲姞瀹炰綋鎰?
+            ctx.beginPath();
+            ctx.strokeStyle = 'rgba(0, 0, 0, 0.12)';
+            ctx.lineWidth = 2;
+            for(let i=0; i<o.w+o.h; i+=10) {
+                ctx.moveTo(o.x + i, o.y);
+                ctx.lineTo(o.x, o.y + i);
+            }
+            // 浣跨敤 clip 闄愬埗鏉＄汗鍦ㄩ殰纰嶇墿鍐?
+            ctx.save();
+            ctx.rect(o.x, o.y, o.w, o.h);
+            ctx.clip();
+            ctx.stroke();
+            ctx.restore();
+        });
+
+        // 缁樺埗鐢靛瓙鏋?(鍚姩鎬佹灙绠?
+        // 鏂板锛氱瀯鍑嗘椂鐨勫彂鍏夋彁绀虹幆
+        if (isAiming) {
+            ctx.beginPath();
+            ctx.arc(gun.x, gun.y, 22, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(0, 0, 0, 0.08)';
+            ctx.fill();
+        }
+
+        ctx.fillStyle = varColor('--accent-blue');
+        ctx.beginPath();
+        ctx.arc(gun.x, gun.y, 12, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.strokeStyle = '#ffffff';
+        ctx.lineWidth = 4;
+        ctx.lineCap = "round";
+        ctx.beginPath();
+        ctx.moveTo(gun.x, gun.y);
+        ctx.lineTo(gun.x + BARREL_LENGTH * Math.cos(gun.angle), gun.y + BARREL_LENGTH * Math.sin(gun.angle));
+        ctx.stroke();
+        ctx.lineCap = "butt"; // 閲嶇疆
+
+        ctx.fillStyle = '#111';
+        ctx.font = '12px Segoe UI';
+        ctx.fillText("GUN", gun.x - 12, gun.y + 28);
+
+        // 缁樺埗鐩爣鎺㈡祴鍣?
+        ctx.strokeStyle = varColor('--accent-green');
+        ctx.lineWidth = 2;
+        ctx.strokeRect(target.x, target.y, target.w, target.h);
+        ctx.fillStyle = 'rgba(0, 0, 0, 0.04)';
+        ctx.fillRect(target.x, target.y, target.w, target.h);
+        
+        ctx.fillStyle = varColor('--accent-green');
+        ctx.fillText("TARGET", target.x, target.y - 10);
+        
+        // 鎺㈡祴鍣ㄥ唴閮ㄧ殑鍗佸瓧鍏夋爣鎸囩ず
+        ctx.beginPath();
+        ctx.strokeStyle = 'rgba(0, 0, 0, 0.32)';
+        ctx.moveTo(target.x + target.w/2, target.y + 5);
+        ctx.lineTo(target.x + target.w/2, target.y + target.h - 5);
+        ctx.moveTo(target.x + 5, target.y + target.h/2);
+        ctx.lineTo(target.x + target.w - 5, target.y + target.h/2);
+        ctx.stroke();
+
+        // 缁樺埗鐢靛瓙鎷栧熬杞ㄨ抗
+        if (trail.length > 1) {
+            ctx.beginPath();
+            ctx.strokeStyle = 'rgba(0, 0, 0, 0.58)';
+            ctx.lineWidth = 2;
+            ctx.moveTo(trail[0].x, trail[0].y);
+            for (let p of trail) ctx.lineTo(p.x, p.y);
+            ctx.stroke();
+            
+            // 杞ㄨ抗娓愭贰灏鹃儴
+            ctx.beginPath();
+            ctx.strokeStyle = 'rgba(0, 0, 0, 0.14)';
+            ctx.lineWidth = 4;
+            ctx.moveTo(trail[0].x, trail[0].y);
+            for (let i = 0; i < trail.length/2; i++) ctx.lineTo(trail[i].x, trail[i].y);
+            ctx.stroke();
+        }
+
+        // 缁樺埗瀹炰綋鐢靛瓙 (鍙戝厜鐞?
+        if (electron && electron.active) {
+            ctx.shadowBlur = 0;
+            ctx.fillStyle = '#111';
+            ctx.beginPath();
+            ctx.arc(electron.x, electron.y, electron.radius, 0, Math.PI * 2);
+            ctx.fill();
+        }
+    }
+
+    function varColor(name) {
+        return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    }
+
+    function gameLoop() {
+        update();
+        draw();
+        requestAnimationFrame(gameLoop);
+    }
+
+    function renderGameToText() {
+        return JSON.stringify({
+            coordinateSystem: 'origin top-left; +x right; +y down',
+            level: currentLevel,
+            levelName: levels[(currentLevel - 1) % levels.length].name,
+            menuCollapsed: menuPanel.classList.contains('collapsed'),
+            gun: {
+                x: Number(gun.x.toFixed(1)),
+                y: Number(gun.y.toFixed(1)),
+                angle: Number(gun.angle.toFixed(3))
+            },
+            fields: fields.map(field => ({
+                x: Number(field.x.toFixed(1)),
+                y: Number(field.y.toFixed(1)),
+                w: Number(field.w.toFixed(1)),
+                h: Number(field.h.toFixed(1)),
+                b: Number(field.b.toFixed(2))
+            })),
+            target,
+            electron: electron ? {
+                active: electron.active,
+                x: Number(electron.x.toFixed(1)),
+                y: Number(electron.y.toFixed(1)),
+                vx: Number(electron.vx.toFixed(2)),
+                vy: Number(electron.vy.toFixed(2))
+            } : null,
+            messageVisible: msgBox.style.display === 'block'
+        });
+    }
+
+    window.render_game_to_text = renderGameToText;
+    window.advanceTime = (ms) => {
+        const steps = Math.max(1, Math.round(ms / (1000 / 60)));
+        for (let i = 0; i < steps; i++) update();
+        draw();
+    };
+
+    menuToggle.addEventListener('click', () => {
+        menuPanel.classList.toggle('collapsed');
+        menuToggle.innerText = menuPanel.classList.contains('collapsed') ? '展开菜单' : '折叠菜单';
+        playSound('tick');
+    });
+
+    levelDropdown.addEventListener('change', (event) => {
+        loadLevel(parseInt(event.target.value, 10));
+    });
+
+    // 鍚姩娓告垙
+    init();
+</script>
+</body>
+</html>

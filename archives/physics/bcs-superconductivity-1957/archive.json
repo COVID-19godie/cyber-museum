@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "bcs-superconductivity-1957",
+  "branch": "physics",
+  "zone": "condensed-matter-biophysics",
+  "provenanceType": "authoritative",
+  "year": 1957,
+  "yearLabel": "1957",
+  "title": {
+    "zh": "BCS 超导微观理论与宏观量子相干",
+    "en": "BCS Theory of Superconductivity"
+  },
+  "subtitle": {
+    "zh": "声子媒介下的库珀电子对凝聚，支撑强磁场核聚变与医学 MRI（含 3D 托卡马克仿真）",
+    "en": "Cooper-Pair Condensation Powering Fusion Magnets & MRI (3D Tokamak Interactive)"
+  },
+  "institution": {
+    "name": "University of Illinois Urbana-Champaign",
+    "accessionNumber": "PHYSREV-1957-BCS",
+    "country": "USA"
+  },
+  "license": "Public Domain / MIT (Lab)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://www.nobelprize.org/prizes/physics/1972/summary/",
+    "embedUrl": "https://covid-19godie.github.io/cyber-museum/physics-lab/79/index.html"
+  },
+  "specs": [
+    { "label": "提出者", "value": "John Bardeen, Leon Cooper, Robert Schrieffer (1957)" },
+    { "label": "工程应用", "value": "超导托卡马克磁约束聚变 / LHC 超导磁体 / MRI" }
+  ],
+  "summary": {
+    "zh": "1957 年巴丁、库珀与施里弗提出 BCS 超导理论，揭示低温下晶格声子促使电子配对形成库珀对并无阻流动。强超导磁体如今是 LHC 对撞机、MRI 与托卡马克可控核聚变装置的心脏。内嵌托卡马克装置三维仿真。",
+    "en": "The 1957 BCS theory explained zero-resistance superconductivity via Cooper electron pairs, enabling modern MRI, particle accelerators, and fusion tokamaks. Includes a 3D tokamak simulation."
+  },
+  "lineage": {
+    "follows": ["schrodinger-wave-mechanics-1926"],
+    "precedes": ["cern-lhc", "mri-scanner-1977"]
+  },
+  "tags": ["Condensed Matter", "Superconductivity", "BCS Theory", "Tokamak", "1957", "Interactive"],
+  "contributors": ["COVID-19godie"]
+}

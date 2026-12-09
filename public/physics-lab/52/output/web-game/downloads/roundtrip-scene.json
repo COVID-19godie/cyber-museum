@@ -1,0 +1,145 @@
+{
+  "components": [
+    {
+      "id": "comp_1",
+      "type": "battery",
+      "x": 260,
+      "y": 360,
+      "properties": {
+        "value": 6,
+        "unit": "V",
+        "rotation": 0,
+        "resistance": 0.5
+      },
+      "simData": {
+        "v": 5.95354198152409,
+        "i": -0.09291603695182032
+      },
+      "simState": {
+        "v": 5.95354198152409,
+        "i": -0.09291603695182032,
+        "omega": 0,
+        "R": 0,
+        "isOn": false
+      }
+    },
+    {
+      "id": "comp_2",
+      "type": "ammeter",
+      "x": 420,
+      "y": 240,
+      "properties": {
+        "value": 0,
+        "unit": "A",
+        "rotation": 0
+      },
+      "simData": {
+        "v": 0,
+        "i": 0.09291603099827835
+      },
+      "simState": {
+        "v": 0,
+        "i": 0.09291603099827835,
+        "omega": 0,
+        "R": 0,
+        "isOn": false
+      }
+    },
+    {
+      "id": "comp_3",
+      "type": "bulb",
+      "x": 620,
+      "y": 240,
+      "properties": {
+        "value": 3,
+        "unit": "V",
+        "rotation": 0,
+        "ratedV": 3,
+        "ratedP": 1.8
+      },
+      "simData": {
+        "v": 5.95354198152409,
+        "i": 0.09291602504473638,
+        "currentR": 64.07443687628299
+      },
+      "simState": {
+        "v": 5.95354198152409,
+        "i": 0.09291602504473638,
+        "omega": 0,
+        "R": 64.07443687628299,
+        "isOn": false
+      }
+    },
+    {
+      "id": "comp_4",
+      "type": "voltmeter",
+      "x": 620,
+      "y": 140,
+      "properties": {
+        "value": 0,
+        "unit": "V",
+        "rotation": 0
+      },
+      "simData": {
+        "v": 5.95354198152409,
+        "i": 0
+      },
+      "simState": {
+        "v": 5.95354198152409,
+        "i": 0,
+        "omega": 0,
+        "R": 0,
+        "isOn": false
+      }
+    }
+  ],
+  "wires": [
+    {
+      "id": "wire_5",
+      "points": [
+        220,
+        360,
+        380,
+        240
+      ]
+    },
+    {
+      "id": "wire_6",
+      "points": [
+        460,
+        240,
+        580,
+        240
+      ]
+    },
+    {
+      "id": "wire_7",
+      "points": [
+        660,
+        240,
+        300,
+        360
+      ]
+    },
+    {
+      "id": "wire_8",
+      "points": [
+        580,
+        140,
+        580,
+        240
+      ]
+    },
+    {
+      "id": "wire_9",
+      "points": [
+        660,
+        140,
+        660,
+        240
+      ]
+    }
+  ],
+  "nextId": 10,
+  "experimentMode": "standard"
+}

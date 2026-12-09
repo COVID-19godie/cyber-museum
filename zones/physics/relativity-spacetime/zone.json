@@ -1,0 +1,13 @@
+{
+  "id": "relativity-spacetime",
+  "branch": "physics",
+  "order": 4,
+  "name": {
+    "zh": "相对论与时空引力",
+    "en": "Relativity & Spacetime Gravity"
+  },
+  "eraSpan": "1887–Present",
+  "targetCount": 120,
+  "recommendedSources": ["Wikidata", "LIGO Open Science", "NASA"],
+  "description": "迈克尔逊-莫雷以太漂移实验、狭义相对论洛伦兹变换、广义相对论等效原理与爱因斯坦场方程、黑洞与引力波探测"
+}

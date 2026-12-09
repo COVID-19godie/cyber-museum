@@ -286,6 +286,16 @@ export const SCIENCE_BRANCHES: BranchMeta[] = [
       en: 'Coordinates, Linear Algebra, Calculus, Synthesis, SMT, AlphaGo & DeepSeek R1',
     },
   },
+  {
+    id: 'physics',
+    code: 'PHYS',
+    name: { zh: '物理学定律与实验', en: 'Physics & Fundamental Laws' },
+    accent: '#0284c7',
+    tagline: {
+      zh: '从阿基米德浮力、牛顿力学、麦克斯韦方程、相对论与量子力学，到双缝干涉与标准模型',
+      en: 'From Archimedes, Newton, Maxwell, Relativity & Quantum Mechanics to Double-Slit & Standard Model',
+    },
+  },
 ];
 
 export const MUSEUM_ZONES: ZoneMeta[] = [
@@ -307,4 +317,12 @@ export const MUSEUM_ZONES: ZoneMeta[] = [
   // Bioscience Zones
   { id: 'earth-paleontology', branch: 'bioscience', name: { zh: '地球物理、深海与古生物', en: 'Earth, Ocean & Fossils' }, eraSpan: '132–Present', description: '张衡地动仪、始祖鸟、寒武纪三叶虫与阿尔文号深潜器' },
   { id: 'medical-genetics', branch: 'bioscience', name: { zh: '微生物学、医学影像与基因', en: 'Medicine & Genetics' }, eraSpan: '1859–Present', description: '巴斯德鹅颈瓶、伦琴 X 射线、DNA 51 号衍射图与 MRI' },
+  // Physics Zones
+  { id: 'classical-mechanics', branch: 'physics', name: { zh: '经典力学与天体力学', en: 'Classical & Celestial Mechanics' }, eraSpan: '250 BCE–1900', description: '阿基米德杠杆浮力、伽利略斜面、开普勒三定律与牛顿力学体系' },
+  { id: 'thermodynamics-statistical', branch: 'physics', name: { zh: '热力学与统计物理', en: 'Thermodynamics & Statistical Physics' }, eraSpan: '1824–Present', description: '卡诺循环、热力学定律、熵增与麦克斯韦-玻尔兹曼统计物理' },
+  { id: 'electromagnetism-optics', branch: 'physics', name: { zh: '电磁学与光学', en: 'Electromagnetism & Optics' }, eraSpan: '1600–Present', description: '法拉第感应、麦克斯韦方程组、双缝干涉与激光物理' },
+  { id: 'relativity-spacetime', branch: 'physics', name: { zh: '相对论与时空引力', en: 'Relativity & Spacetime Gravity' }, eraSpan: '1887–Present', description: '迈克尔逊-莫雷实验、狭义/广义相对论、黑洞与 LIGO 引力波' },
+  { id: 'quantum-atomic', branch: 'physics', name: { zh: '量子力学与原子物理', en: 'Quantum & Atomic Physics' }, eraSpan: '1900–Present', description: '黑体辐射、光电效应、薛定谔方程、不确定性原理与贝尔不等式' },
+  { id: 'particle-astrophysics', branch: 'physics', name: { zh: '粒子物理与宇宙学', en: 'Particle Physics & Cosmology' }, eraSpan: '1930–Present', description: 'QED、宇称不守恒、标准模型、希格斯机制与宇宙微波背景' },
+  { id: 'condensed-matter-biophysics', branch: 'physics', name: { zh: '凝聚态与交叉物理', en: 'Condensed Matter & Biophysics' }, eraSpan: '1911–Present', description: '超导发现、能带理论、量子霍尔效应、STM 与生物物理' },
 ];

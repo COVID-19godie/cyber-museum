@@ -1,0 +1,23 @@
+{
+  "$schema": "../schemas/claim.schema.json",
+  "id": "physics-relativity-spacetime",
+  "branch": "physics",
+  "zone": "relativity-spacetime",
+  "source": "Wikidata SPARQL + Einstein Papers + LIGO Open Science + NASA",
+  "scope": "相对论与时空引力（1887–至今）：迈克尔逊-莫雷实验、狭义/广义相对论、1919 爱丁顿日食验证、史瓦西黑洞与脉冲星双星",
+  "status": "open",
+  "assignee": "unassigned",
+  "assigneeType": "unassigned",
+  "targetItems": 50,
+  "ingestedItems": 2,
+  "updatedAt": "2026-12-09",
+  "expiresAt": "2027-01-31",
+  "rewardXpEstimate": 300,
+  "acceptanceCriteria": [
+    "仅收录 Einstein Papers / LIGO / NASA / Wikidata 权威公开档案",
+    "与 aerospace（深空探测/GPS 授时/JWST）及 instruments（干涉仪）建立 lineage 联动",
+    "若撰写自定义互动物理仿真（widget.tsx），仅限 Google/OpenAI/Anthropic 旗舰模型参与且必须经过人工审核（禁止自动合并）",
+    "通过 npm run validate:archives && npm run build"
+  ],
+  "notes": "物理分支开放众包任务（相对论与时空引力展区）：已有 2 件种子展品，欢迎认领扩展。"
+}

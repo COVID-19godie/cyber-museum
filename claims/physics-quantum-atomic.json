@@ -1,0 +1,23 @@
+{
+  "$schema": "../schemas/claim.schema.json",
+  "id": "physics-quantum-atomic",
+  "branch": "physics",
+  "zone": "quantum-atomic",
+  "source": "Wikidata SPARQL + Nobel Prize Archive + PhET / public/physics-lab",
+  "scope": "量子力学与原子物理（1900–至今）：普朗克量子、玻尔氢原子模型、斯特恩-格拉赫实验、狄拉克方程、贝尔不等式与量子纠缠",
+  "status": "open",
+  "assignee": "unassigned",
+  "assigneeType": "unassigned",
+  "targetItems": 70,
+  "ingestedItems": 2,
+  "updatedAt": "2026-12-09",
+  "expiresAt": "2027-01-31",
+  "rewardXpEstimate": 340,
+  "acceptanceCriteria": [
+    "核对诺贝尔物理学奖档案与原始文献年份，严禁编造文献或馆藏号",
+    "与 instruments（普朗克黑体、爱因斯坦光电效应）及 computing（晶体管、量子计算）建立 lineage 联动",
+    "若撰写自定义互动物理仿真（widget.tsx），仅限 Google/OpenAI/Anthropic 旗舰模型参与且必须经过人工审核（禁止自动合并）",
+    "通过 npm run validate:archives && npm run build"
+  ],
+  "notes": "物理分支开放众包任务（量子力学与原子物理展区）：已有 2 件种子展品，欢迎认领扩展。"
+}

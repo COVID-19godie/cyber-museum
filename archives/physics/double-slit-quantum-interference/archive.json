@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "double-slit-quantum-interference",
+  "branch": "physics",
+  "zone": "quantum-atomic",
+  "provenanceType": "authoritative",
+  "year": 1927,
+  "yearLabel": "1927–1961",
+  "title": {
+    "zh": "电子双缝干涉与量子测量",
+    "en": "Quantum Double-Slit Interference & Measurement"
+  },
+  "subtitle": {
+    "zh": "单粒子逐个穿过双缝仍累积出干涉条纹，测量路径则条纹消失（含 3D 仿真）",
+    "en": "Single-Particle Wave–Particle Duality and Which-Path Measurement (3D Interactive)"
+  },
+  "institution": {
+    "name": "Bell Labs / University of Tübingen",
+    "accessionNumber": "QUANTUM-DOUBLE-SLIT",
+    "country": "USA / Germany"
+  },
+  "license": "Public Domain / MIT (Lab)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://en.wikipedia.org/wiki/Double-slit_experiment",
+    "embedUrl": "https://covid-19godie.github.io/cyber-museum/physics-lab/73/index.html"
+  },
+  "specs": [
+    { "label": "费曼评价", "value": "「量子力学唯一的核心奥秘」" },
+    { "label": "交互形态", "value": "3D 空间单粒子发射与路径探测器开关" }
+  ],
+  "summary": {
+    "zh": "被费曼誉为「包含量子力学全部奥秘」的双缝实验：电子、光子等微观粒子逐个发射时在屏幕上呈现点状落点，累积后却形成波动干涉条纹；一旦试图探测粒子经过哪一条缝，干涉即刻坍缩。内嵌 3D 空间粒子与测量仿真。",
+    "en": "Feynman's central mystery of quantum mechanics: individual quanta accumulate into interference fringes unless which-path measurement collapses superposition. Includes a 3D interactive simulation."
+  },
+  "lineage": {
+    "follows": ["young-fresnel-wave-optics", "schrodinger-wave-mechanics-1926"],
+    "precedes": ["cray-1-supercomputer", "cern-lhc"]
+  },
+  "tags": ["Quantum Measurement", "Double Slit", "Wave-Particle Duality", "Interactive"],
+  "contributors": ["COVID-19godie"]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "quantum-atomic",
+  "branch": "physics",
+  "order": 5,
+  "name": {
+    "zh": "量子力学与原子物理",
+    "en": "Quantum & Atomic Physics"
+  },
+  "eraSpan": "1900–Present",
+  "targetCount": 220,
+  "recommendedSources": ["Wikidata", "Nobel Prize Archive", "PhET", "ZMG Lab"],
+  "description": "普朗克黑体辐射量子假说、爱因斯坦光电效应、玻尔原子模型、海森堡不确定性原理、薛定谔波动方程与贝尔不等式"
+}

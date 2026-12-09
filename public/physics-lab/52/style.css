@@ -1,0 +1,353 @@
+/* 全局设置 */
+body { 
+    margin: 0; 
+    overflow: hidden; 
+    font-family: "Segoe UI", "Microsoft YaHei", sans-serif; 
+    background: #f0f0f0; 
+}
+
+/* 顶部工具�?*/
+#toolbar {
+    height: 50px; 
+    background: #333; 
+    display: flex; 
+    align-items: center; 
+    padding: 0 15px; 
+    color: white; 
+    z-index: 10; 
+    position: relative;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* 按钮样式 */
+button { 
+    margin-right: 6px; 
+    padding: 6px 12px; 
+    cursor: pointer; 
+    border: none; 
+    border-radius: 4px; 
+    font-size: 13px; 
+    background: #eee; 
+    color: #333;
+    transition: all 0.2s ease;
+}
+button:hover { 
+    background-color: #ccc; 
+    transform: translateY(-1px);
+}
+button:active {
+    transform: translateY(0);
+}
+
+/* 连线模式激活状�?*/
+button.active-tool { 
+    background-color: #ffeb3b; 
+    color: black; 
+    font-weight: bold; 
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* 主要操作按钮 (如切换视�? */
+.primary { 
+    background-color: #007bff; 
+    color: white; 
+}
+.primary:hover { 
+    background-color: #0056b3; 
+}
+
+/* 分隔�?*/
+.divider {
+    width: 1px;
+    height: 24px;
+    background: #666;
+    margin: 0 12px;
+}
+
+/* 下拉菜单 */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #fff;
+    min-width: 160px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    z-index: 100;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    padding: 5px 0;
+}
+
+.dropdown-content.show {
+    display: block;
+    animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.dropdown-content button {
+    width: 100%;
+    text-align: left;
+    background: none;
+    margin: 0;
+    padding: 10px 20px;
+    border-radius: 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.dropdown-content button:hover {
+    background: #f8f9fa;
+}
+
+/* 左下角实验库入口 */
+#experiment-launcher {
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+    z-index: 1000;
+}
+
+.folder-icon {
+    background: #f39c12;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: transform 0.2s;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.folder-icon:hover {
+    transform: scale(1.05);
+    background: #e67e22;
+}
+
+/* 侧边弹出菜单样式 */
+.dropdown-content.side-menu {
+    bottom: 60px;
+    left: 0;
+    min-width: 220px;
+    display: none;
+}
+
+.dropdown-content.side-menu.show {
+    display: block;
+}
+
+body.dark-mode .folder-icon {
+    background: #d35400;
+}
+
+/* 主视口容�?*/
+#viewport-container { 
+    position: relative; 
+    width: 100vw; 
+    height: calc(100vh - 50px); 
+    display: flex; 
+}
+
+/* ��ͼ�� */
+.view-layer { 
+    position: absolute; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%; 
+    transition: opacity 0.3s; 
+}
+
+/* 2D 背景：为了性能，现在直接用 CSS 画网格，或�?JS �?*/
+/* 这里我们只定义基础背景，JS 里的 SchematicRenderer 会覆盖绘制面包板 */
+#container-2d { 
+    background: #f5f6f7; 
+}
+
+/* 隐藏状�?*/
+.view-layer.hidden { 
+    opacity: 0; 
+    pointer-events: none; 
+    z-index: 0; 
+}
+.view-layer.active { 
+    opacity: 1; 
+    z-index: 1; 
+    pointer-events: auto; 
+}
+
+/* 右侧属性面�?*/
+#properties-panel {
+    width: 260px; 
+    background: white; 
+    border-left: 1px solid #ccc; 
+    padding: 20px;
+    box-shadow: -2px 0 10px rgba(0,0,0,0.05); 
+    z-index: 20; 
+    display: none; /* 默认隐藏，选中元件后显�?*/
+    position: absolute; 
+    right: 0; 
+    top: 0; 
+    bottom: 0;
+}
+
+#properties-panel h3 { 
+    margin-top: 0; 
+    border-bottom: 2px solid #007bff; 
+    padding-bottom: 10px; 
+    color: #333; 
+}
+
+.prop-row { 
+    margin-bottom: 15px; 
+}
+.prop-row label { 
+    display: block; 
+    margin-bottom: 5px; 
+    font-weight: 600; 
+    color: #555; 
+    font-size: 13px; 
+}
+.prop-row input { 
+    width: 100%; 
+    padding: 8px; 
+    box-sizing: border-box; 
+    border: 1px solid #ddd; 
+    border-radius: 4px; 
+}
+.prop-row input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* 帮助文本区域 */
+.help-text { 
+    margin-top: 30px; 
+    font-size: 12px; 
+    color: #666; 
+    line-height: 1.6; 
+    background: #f8f9fa; 
+    padding: 15px; 
+    border-radius: 8px; 
+    border: 1px solid #eee;
+}
+.help-text ul { 
+    padding-left: 18px; 
+    margin: 5px 0; 
+}
+.help-text li {
+    margin-bottom: 4px;
+}
+
+/* 横屏提示：竖屏时显示，横屏时隐藏 */
+.rotate-prompt {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0, 0, 0, 0.9);
+    color: #fff;
+    font-size: 18px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+@media (orientation: portrait) {
+    .rotate-prompt {
+        display: flex;
+    }
+}
+
+@media (orientation: landscape) {
+    .rotate-prompt {
+        display: none !important;
+    }
+}
+
+/* 移动端优�?(max-width: 768px) */
+@media (max-width: 768px) {
+    body {
+        display: flex;
+        flex-direction: column;
+        min-height: 100dvh;
+        min-height: 100vh;
+    }
+
+    #toolbar {
+        flex-wrap: wrap;
+        flex-shrink: 0;
+        min-height: 50px;
+        height: auto;
+        padding: 8px 10px;
+        gap: 6px;
+    }
+
+    .toolbar-break {
+        flex-basis: 100%;
+        width: 100%;
+        height: 0;
+        margin: 0;
+        padding: 0;
+        border: none;
+        overflow: hidden;
+    }
+
+    #toolbar button,
+    #toolbar .dropdown .menu-trigger {
+        min-height: 44px;
+        padding: 10px 14px;
+        font-size: 14px;
+        margin-right: 6px;
+    }
+
+    #toolbar .divider {
+        height: 20px;
+        margin: 0 6px;
+    }
+
+    #viewport-container {
+        flex: 1;
+        min-height: 0;
+        height: auto;
+    }
+
+    #scopes-container {
+        width: 280px;
+        max-width: 45vw;
+    }
+
+    #properties-panel {
+        width: 100%;
+        max-width: 320px;
+        right: 0;
+        left: auto;
+        box-sizing: border-box;
+    }
+
+    #experiment-launcher {
+        left: 10px;
+        bottom: 10px;
+    }
+
+    .folder-icon {
+        min-height: 44px;
+        min-width: 44px;
+        padding: 12px 18px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+}

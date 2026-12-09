@@ -1,0 +1,63 @@
+﻿<svg width="1200" height="620" viewBox="0 0 1200 620" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font: 700 30px "Noto Serif SC","Source Han Serif SC",serif; fill: #111; }
+      .label { font: 600 22px "Noto Serif SC","Source Han Serif SC",serif; fill: #111; }
+      .small { font: 500 18px "Noto Serif SC","Source Han Serif SC",serif; fill: #222; }
+      .tiny { font: 500 16px "Noto Serif SC","Source Han Serif SC",serif; fill: #333; }
+      .axis { stroke: #111; stroke-width: 2.2; }
+      .grid { stroke: #d9d9d9; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="620" fill="#fff"/>
+  <text x="28" y="46" class="title">连续分布模型函数图像：球壳 E(r)、实心球 E(r)、引力势能 U(r)</text>
+
+  <!-- panel 1 -->
+  <rect x="30" y="70" width="360" height="500" fill="#fcfcfc" stroke="#d0d0d0" stroke-width="2"/>
+  <text x="52" y="106" class="label">球壳电场 E(r)</text>
+  <line x1="80" y1="520" x2="350" y2="520" class="axis"/>
+  <line x1="80" y1="520" x2="80" y2="150" class="axis"/>
+  <line x1="80" y1="260" x2="350" y2="260" class="grid"/>
+  <line x1="80" y1="390" x2="350" y2="390" class="grid"/>
+  <text x="358" y="526" class="small">r</text>
+  <text x="62" y="142" class="small">E</text>
+  <line x1="95" y1="520" x2="190" y2="520" stroke="#111" stroke-width="3"/>
+  <path d="M190 520 C205 455 245 340 330 245" fill="none" stroke="#111" stroke-width="3"/>
+  <line x1="190" y1="160" x2="190" y2="520" stroke="#777" stroke-width="1.8" stroke-dasharray="6 5"/>
+  <text x="184" y="540" class="small">R</text>
+  <text x="96" y="548" class="tiny">壳内为零</text>
+  <text x="226" y="218" class="tiny">壳外反比衰减</text>
+
+  <!-- panel 2 -->
+  <rect x="420" y="70" width="360" height="500" fill="#fcfcfc" stroke="#d0d0d0" stroke-width="2"/>
+  <text x="442" y="106" class="label">实心球电场 E(r)</text>
+  <line x1="470" y1="520" x2="740" y2="520" class="axis"/>
+  <line x1="470" y1="520" x2="470" y2="150" class="axis"/>
+  <line x1="470" y1="260" x2="740" y2="260" class="grid"/>
+  <line x1="470" y1="390" x2="740" y2="390" class="grid"/>
+  <text x="748" y="526" class="small">r</text>
+  <text x="452" y="142" class="small">E</text>
+  <line x1="485" y1="520" x2="580" y2="255" stroke="#111" stroke-width="3"/>
+  <path d="M580 255 C615 290 665 330 720 430" fill="none" stroke="#111" stroke-width="3"/>
+  <line x1="580" y1="160" x2="580" y2="520" stroke="#777" stroke-width="1.8" stroke-dasharray="6 5"/>
+  <text x="574" y="540" class="small">R</text>
+  <text x="486" y="548" class="tiny">球内线性上升</text>
+  <text x="612" y="450" class="tiny">球外反比衰减</text>
+
+  <!-- panel 3 -->
+  <rect x="810" y="70" width="360" height="500" fill="#fcfcfc" stroke="#d0d0d0" stroke-width="2"/>
+  <text x="832" y="106" class="label">引力势能 U(r)</text>
+  <line x1="860" y1="520" x2="1130" y2="520" class="axis"/>
+  <line x1="860" y1="520" x2="860" y2="150" class="axis"/>
+  <line x1="860" y1="320" x2="1130" y2="320" class="grid"/>
+  <text x="1138" y="526" class="small">r</text>
+  <text x="842" y="142" class="small">U</text>
+  <path d="M875 505 C920 420 980 365 1130 330" fill="none" stroke="#111" stroke-width="3"/>
+  <text x="1138" y="334" class="small">0</text>
+  <text x="888" y="548" class="tiny">r 变大时，U 向 0 靠近</text>
+  <text x="878" y="575" class="tiny">r 变小时，U 更负（束缚更强）</text>
+
+  <text x="30" y="605" class="tiny">说明：公式放在正文，图像只服务于“分段规律 + 变化趋势”的课堂直觉。</text>
+</svg>
+

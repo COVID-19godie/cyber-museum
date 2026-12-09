@@ -1,0 +1,13 @@
+{
+  "id": "particle-astrophysics",
+  "branch": "physics",
+  "order": 6,
+  "name": {
+    "zh": "粒子物理与宇宙学",
+    "en": "Particle Physics & Cosmology"
+  },
+  "eraSpan": "1930–Present",
+  "targetCount": 180,
+  "recommendedSources": ["Wikidata", "CERN Open Data", "Nobel Prize Archive", "NASA"],
+  "description": "量子电动力学（QED）、吴健雄宇称不守恒实验、夸克与标准模型、希格斯机制、宇宙微波背景辐射与暗物质"
+}

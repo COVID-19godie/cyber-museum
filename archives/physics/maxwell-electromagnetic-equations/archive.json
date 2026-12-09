@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "maxwell-electromagnetic-equations",
+  "branch": "physics",
+  "zone": "electromagnetism-optics",
+  "provenanceType": "authoritative",
+  "year": 1865,
+  "yearLabel": "1865",
+  "title": {
+    "zh": "麦克斯韦电磁场方程组",
+    "en": "Maxwell's Equations of Electromagnetism"
+  },
+  "subtitle": {
+    "zh": "以四组偏微分方程统一电、磁与光，预言电磁波（含互动仿真）",
+    "en": "Unifying Electricity, Magnetism, and Light (Interactive)"
+  },
+  "institution": {
+    "name": "King's College London / Royal Society",
+    "accessionNumber": "RS-MAXWELL-1865",
+    "country": "United Kingdom"
+  },
+  "license": "Public Domain / MIT (Lab)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://royalsocietypublishing.org/doi/10.1098/rstl.1865.0008",
+    "embedUrl": "https://covid-19godie.github.io/cyber-museum/physics-lab/12/index.html"
+  },
+  "specs": [
+    { "label": "原著", "value": "A Dynamical Theory of the Electromagnetic Field (1865)" },
+    { "label": "光速预言", "value": "c = 1 / √(ε₀μ₀) ≈ 3×10⁸ m/s" }
+  ],
+  "summary": {
+    "zh": "詹姆斯·克拉克·麦克斯韦引入位移电流项，将库仑、法拉第、安培的实验定律凝练为对称的电磁场方程组，推导出电磁波以光速传播，揭开光与无线电通信的本质。内嵌带电粒子电磁场运动仿真。",
+    "en": "James Clerk Maxwell introduced displacement current to unify electricity, magnetism, and light into four field equations, predicting electromagnetic waves. Includes an interactive charged-particle simulation."
+  },
+  "lineage": {
+    "follows": ["coulomb-torsion-balance-1785", "faraday-induction-ring", "ohm-resistance-law-1827"],
+    "precedes": ["maxwell-color-photo-1861", "marconi-wireless-1894", "einstein-special-relativity-1905"]
+  },
+  "tags": ["Electromagnetism", "Maxwell", "Light", "1865", "Interactive"],
+  "contributors": ["COVID-19godie"]
+}

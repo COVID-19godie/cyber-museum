@@ -1,0 +1,391 @@
+```html
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>托克马克装置三维仿真</title>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            background-color: #030308;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            user-select: none;
+        }
+        #canvas-container {
+            width: 100vw;
+            height: 100vh;
+            display: block;
+        }
+        #ui-panel {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: rgba(10, 15, 30, 0.85);
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+            pointer-events: none; /* Let clicks pass through to canvas */
+            backdrop-filter: blur(5px);
+            max-width: 300px;
+        }
+        h1 {
+            margin: 0 0 10px 0;
+            font-size: 1.2rem;
+            color: #00e5ff;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        p {
+            margin: 0 0 15px 0;
+            font-size: 0.85rem;
+            color: #aaaaaa;
+            line-height: 1.4;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+        }
+        .color-box {
+            width: 16px;
+            height: 16px;
+            margin-right: 12px;
+            border-radius: 4px;
+            display: inline-block;
+        }
+        #loading {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 1.5rem;
+            color: #00e5ff;
+            pointer-events: none;
+            transition: opacity 0.5s;
+        }
+    </style>
+    <!-- 引入 Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- 引入 OrbitControls 鼠标控制插件 -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+</head>
+<body>
+    <div id="loading">初始化等离子体磁场...</div>
+    <div id="canvas-container"></div>
+    
+    <div id="ui-panel">
+        <h1>托克马克 (Tokamak)</h1>
+        <p>左键拖动旋转视角，右键平移，滚轮缩放。模型采用3/4剖面以便观察内部核心结构。</p>
+        
+        <div class="legend-item">
+            <span class="color-box" style="background: #ff0055; box-shadow: 0 0 8px #ff0055;"></span> 
+            高温等离子体 (Plasma)
+        </div>
+        <div class="legend-item">
+            <span class="color-box" style="background: rgba(100, 150, 255, 0.4); border: 1px solid #6496ff;"></span> 
+            真空室 (Vacuum Vessel)
+        </div>
+        <div class="legend-item">
+            <span class="color-box" style="background: #b87333;"></span> 
+            环向磁场线圈 (TF Coils)
+        </div>
+        <div class="legend-item">
+            <span class="color-box" style="background: #00cc66;"></span> 
+            极向磁场线圈 (PF Coils)
+        </div>
+        <div class="legend-item">
+            <span class="color-box" style="background: #555555; border: 1px solid #888;"></span> 
+            中心螺线管 (Central Solenoid)
+        </div>
+    </div>
+
+    <script>
+        let scene, camera, renderer, controls;
+        let plasmaMesh, particleSystem;
+        let thetas, phis, rs; // 粒子的极坐标数据
+        const particleCount = 4000;
+        
+        // 托克马克核心参数
+        const majorRadius = 10;   // 大半径 (R)
+        const minorRadius = 3.5;  // 小半径 (r)
+        const cutawayArc = Math.PI * 1.5; // 3/4 切口，留出1/4空间看内部
+
+        window.onload = function() {
+            init();
+            document.getElementById('loading').style.opacity = 0;
+            animate();
+        };
+
+        function init() {
+            // 1. 初始化场景、相机和渲染器
+            const container = document.getElementById('canvas-container');
+            scene = new THREE.Scene();
+            // 添加一点点雾效增加深邃感
+            scene.fog = new THREE.FogExp2(0x030308, 0.015);
+
+            camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 0.1, 1000);
+            camera.position.set(25, 20, 30);
+
+            renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            renderer.setPixelRatio(window.devicePixelRatio);
+            // 开启物理光照阴影
+            renderer.shadowMap.enabled = true;
+            renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+            container.appendChild(renderer.domElement);
+
+            // 2. 初始化控制器
+            controls = new THREE.OrbitControls(camera, renderer.domElement);
+            controls.enableDamping = true;
+            controls.dampingFactor = 0.05;
+            controls.maxDistance = 100;
+            controls.minDistance = 5;
+
+            // 3. 添加光源
+            const ambientLight = new THREE.AmbientLight(0xffffff, 0.3);
+            scene.add(ambientLight);
+
+            const dirLight = new THREE.DirectionalLight(0xffffff, 0.8);
+            dirLight.position.set(20, 30, 20);
+            dirLight.castShadow = true;
+            scene.add(dirLight);
+
+            const dirLight2 = new THREE.DirectionalLight(0x88bbff, 0.5);
+            dirLight2.position.set(-20, -10, -20);
+            scene.add(dirLight2);
+
+            // 内部等离子体光源 (让等离子体照亮周围结构)
+            const plasmaLight = new THREE.PointLight(0xff0055, 1.5, 50);
+            plasmaLight.position.set(0, 0, 0);
+            scene.add(plasmaLight);
+
+            // 4. 构建托克马克模型组
+            const tokamakGroup = new THREE.Group();
+            scene.add(tokamakGroup);
+
+            // --- 4.1 真空室 (Vacuum Vessel) ---
+            // 使用环面几何体，留出切口
+            const vesselGeo = new THREE.TorusGeometry(majorRadius, minorRadius, 32, 100, cutawayArc);
+            const vesselMat = new THREE.MeshPhysicalMaterial({
+                color: 0x4466aa,
+                metalness: 0.9,
+                roughness: 0.2,
+                transparent: true,
+                opacity: 0.35,
+                side: THREE.DoubleSide,
+                clearcoat: 1.0,
+                clearcoatRoughness: 0.1
+            });
+            const vessel = new THREE.Mesh(vesselGeo, vesselMat);
+            vessel.rotation.x = Math.PI / 2; // 平放
+            tokamakGroup.add(vessel);
+
+            // 封住真空室切口的剖面端面
+            const capGeo = new THREE.CircleGeometry(minorRadius, 32);
+            const capMat = new THREE.MeshPhysicalMaterial({ color: 0x223355, metalness: 0.8, roughness: 0.5, side: THREE.DoubleSide });
+            // 端面1 (角度0)
+            const cap1 = new THREE.Mesh(capGeo, capMat);
+            cap1.position.set(majorRadius, 0, 0);
+            cap1.rotation.y = Math.PI / 2;
+            tokamakGroup.add(cap1);
+            // 端面2 (角度1.5PI)
+            const cap2 = new THREE.Mesh(capGeo, capMat);
+            cap2.position.set(0, 0, majorRadius); // 1.5PI 位置对应Z轴正方向
+            tokamakGroup.add(cap2);
+
+
+            // --- 4.2 高温等离子体 (Plasma) ---
+            const plasmaRadius = minorRadius * 0.7; // 等离子体比真空室小
+            const plasmaGeo = new THREE.TorusGeometry(majorRadius, plasmaRadius, 32, 100, cutawayArc);
+            const plasmaMat = new THREE.MeshStandardMaterial({
+                color: 0xff0055,
+                emissive: 0xff0055,
+                emissiveIntensity: 0.8,
+                transparent: true,
+                opacity: 0.8,
+                blending: THREE.AdditiveBlending, // 叠加发光效果
+                side: THREE.DoubleSide
+            });
+            plasmaMesh = new THREE.Mesh(plasmaGeo, plasmaMat);
+            plasmaMesh.rotation.x = Math.PI / 2;
+            tokamakGroup.add(plasmaMesh);
+
+
+            // --- 4.3 模拟等离子体流动的粒子系统 ---
+            const particleGeo = new THREE.BufferGeometry();
+            const positions = new Float32Array(particleCount * 3);
+            thetas = new Float32Array(particleCount);
+            phis = new Float32Array(particleCount);
+            rs = new Float32Array(particleCount);
+
+            for (let i = 0; i < particleCount; i++) {
+                // 初始化极坐标
+                thetas[i] = Math.random() * cutawayArc; // 环向角度
+                phis[i] = Math.random() * Math.PI * 2;  // 极向角度
+                rs[i] = Math.random() * plasmaRadius * 0.9; // 随机半径 (集中在等离子体内部)
+
+                const t = thetas[i];
+                const p = phis[i];
+                const r = rs[i];
+
+                // 转换为笛卡尔坐标系
+                positions[i*3] = (majorRadius + r * Math.cos(p)) * Math.cos(t);
+                positions[i*3+1] = r * Math.sin(p);
+                positions[i*3+2] = -(majorRadius + r * Math.cos(p)) * Math.sin(t);
+            }
+
+            particleGeo.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+            
+            // 制作发光粒子材质
+            const particleMat = new THREE.PointsMaterial({
+                color: 0xffffff,
+                size: 0.15,
+                transparent: true,
+                opacity: 0.8,
+                blending: THREE.AdditiveBlending,
+                depthWrite: false // 防止粒子之间遮挡产生黑边
+            });
+
+            particleSystem = new THREE.Points(particleGeo, particleMat);
+            // 注意粒子系统的坐标系与环面一致，需要平放并反转Z轴逻辑以匹配
+            particleSystem.rotation.x = Math.PI / 2;
+            tokamakGroup.add(particleSystem);
+
+
+            // --- 4.4 环向磁场线圈 (Toroidal Field Coils - TF) ---
+            // 呈D型或环形包裹住真空室。此处简化为环形
+            const coilCount = 18;
+            const tfMat = new THREE.MeshStandardMaterial({
+                color: 0xb87333, // 紫铜色
+                metalness: 0.8,
+                roughness: 0.3
+            });
+            // 线圈的截面和大小
+            const tfGeo = new THREE.TorusGeometry(minorRadius + 0.8, 0.6, 16, 32);
+            
+            for (let i = 0; i < coilCount; i++) {
+                const angle = (i / coilCount) * Math.PI * 2;
+                
+                // 为了演示剖面，去掉切口部分的几个线圈
+                if (angle > cutawayArc && angle < Math.PI * 2 - 0.1) continue;
+
+                const tfCoil = new THREE.Mesh(tfGeo, tfMat);
+                // 定位到圆环的边上
+                tfCoil.position.set(Math.cos(angle) * majorRadius, 0, Math.sin(angle) * majorRadius);
+                // 旋转使得线圈面向中心
+                tfCoil.rotation.y = -angle;
+                tokamakGroup.add(tfCoil);
+            }
+
+
+            // --- 4.5 极向磁场线圈 (Poloidal Field Coils - PF) ---
+            // 水平的圆环，布置在托克马克的上下外围
+            const pfMat = new THREE.MeshStandardMaterial({ color: 0x00cc66, metalness: 0.6, roughness: 0.4 });
+            const pfConfigs = [
+                { r: majorRadius + minorRadius + 1.5, y: 0, tube: 0.5 },    // 外侧中圈
+                { r: majorRadius + minorRadius + 0.5, y: 4.5, tube: 0.4 },  // 外侧上圈
+                { r: majorRadius + minorRadius + 0.5, y: -4.5, tube: 0.4 }, // 外侧下圈
+                { r: majorRadius - minorRadius - 1.5, y: 4, tube: 0.4 },    // 内侧上圈
+                { r: majorRadius - minorRadius - 1.5, y: -4, tube: 0.4 }    // 内侧下圈
+            ];
+
+            pfConfigs.forEach(cfg => {
+                // 如果要做完整的环，则不切口；但为了统一视图，我们也给PF线圈开切口
+                const pfGeo = new THREE.TorusGeometry(cfg.r, cfg.tube, 16, 64, cutawayArc);
+                const pfCoil = new THREE.Mesh(pfGeo, pfMat);
+                pfCoil.rotation.x = Math.PI / 2;
+                pfCoil.position.y = cfg.y;
+                tokamakGroup.add(pfCoil);
+            });
+
+
+            // --- 4.6 中心螺线管 (Central Solenoid) ---
+            // 位于中心的巨大电磁铁，用于感应产生等离子体电流
+            const csRadius = majorRadius - minorRadius - 2.5;
+            const csHeight = 12;
+            const csGeo = new THREE.CylinderGeometry(csRadius, csRadius, csHeight, 32, 1, false, 0, cutawayArc);
+            const csMat = new THREE.MeshStandardMaterial({
+                color: 0x555555,
+                metalness: 0.7,
+                roughness: 0.6,
+                wireframe: true // 使用线框模拟线圈缠绕的质感
+            });
+            const centralSolenoid = new THREE.Mesh(csGeo, csMat);
+            
+            // 为了使其切口方向与整体一致
+            centralSolenoid.rotation.y = Math.PI; 
+            tokamakGroup.add(centralSolenoid);
+            
+            // 加一个内部实心柱体
+            const csInnerGeo = new THREE.CylinderGeometry(csRadius - 0.2, csRadius - 0.2, csHeight, 32, 1, false, 0, cutawayArc);
+            const csInnerMat = new THREE.MeshStandardMaterial({color: 0x222222, side: THREE.DoubleSide});
+            const csInner = new THREE.Mesh(csInnerGeo, csInnerMat);
+            csInner.rotation.y = Math.PI;
+            tokamakGroup.add(csInner);
+
+
+            // 窗口自适应大小调整
+            window.addEventListener('resize', onWindowResize, false);
+        }
+
+        function onWindowResize() {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+        }
+
+        function animate() {
+            requestAnimationFrame(animate);
+
+            // 更新鼠标控制器
+            controls.update();
+
+            const time = Date.now() * 0.001;
+
+            // 1. 等离子体发光呼吸效果
+            if (plasmaMesh) {
+                plasmaMesh.material.emissiveIntensity = 0.6 + 0.3 * Math.sin(time * 5);
+            }
+
+            // 2. 粒子流动动画 (模拟洛伦兹力下的螺旋运动)
+            if (particleSystem) {
+                const positions = particleSystem.geometry.attributes.position.array;
+                
+                for (let i = 0; i < particleCount; i++) {
+                    // 环向运动 (围绕主轴飞速旋转)
+                    thetas[i] += 0.03; 
+                    // 极向运动 (围绕等离子体截面旋转)
+                    phis[i] += 0.08;   
+
+                    // 如果粒子超出了剖面的开口区，让它从另一头重新开始
+                    if (thetas[i] > cutawayArc) {
+                        thetas[i] = 0;
+                    }
+
+                    const t = thetas[i];
+                    const p = phis[i];
+                    const r = rs[i];
+
+                    // 重新计算笛卡尔坐标
+                    // 注意这里的算法要和初始化时一致，匹配 THREE.TorusGeometry 的生成逻辑
+                    positions[i*3] = (majorRadius + r * Math.cos(p)) * Math.cos(t);
+                    positions[i*3+1] = r * Math.sin(p);
+                    positions[i*3+2] = (majorRadius + r * Math.cos(p)) * Math.sin(t); 
+                }
+                
+                particleSystem.geometry.attributes.position.needsUpdate = true;
+            }
+
+            // 渲染场景
+            renderer.render(scene, camera);
+        }
+    </script>
+</body>
+</html>
+
+```

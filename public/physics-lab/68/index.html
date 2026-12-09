@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>几何光学：激光防线</title>
+    <style>
+        :root {
+            --paper: #ffffff;
+            --paper-soft: #f7f7f7;
+            --ink: #222222;
+            --ink-soft: #5f5f5f;
+            --line: #bcbcbc;
+            --accent: #222222;
+            --panel: rgba(255, 255, 255, 0.94);
+            --shadow: rgba(0, 0, 0, 0.04);
+            --select: #666666;
+        }
+        * { box-sizing: border-box; }
+        html, body {
+            margin: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            touch-action: none;
+            background: #ffffff;
+            color: var(--ink);
+            font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif;
+        }
+        body { position: relative; }
+        canvas { display: block; width: 100%; height: 100%; }
+        .hud {
+            position: absolute;
+            top: 18px;
+            left: 18px;
+            right: 18px;
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            pointer-events: none;
+            z-index: 10;
+        }
+        .panel {
+            pointer-events: auto;
+            background: var(--panel);
+            border: 1px solid rgba(207, 198, 180, 0.9);
+            border-radius: 6px;
+            padding: 12px 14px;
+            box-shadow: 0 2px 10px var(--shadow);
+        }
+        .title {
+            font-size: 14px;
+            letter-spacing: 0.08em;
+            color: var(--ink-soft);
+            margin: 0 0 6px;
+        }
+        .headline {
+            font-size: 24px;
+            font-weight: 700;
+            margin: 0 0 6px;
+        }
+        .subline {
+            font-size: 14px;
+            color: var(--ink-soft);
+            margin: 0;
+            max-width: 48ch;
+            line-height: 1.5;
+        }
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 10px;
+            align-items: flex-start;
+        }
+        button {
+            appearance: none;
+            border: 1px solid var(--line);
+            background: rgba(255, 255, 255, 0.85);
+            color: var(--ink);
+            border-radius: 4px;
+            padding: 8px 12px;
+            font: inherit;
+            cursor: pointer;
+            transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+        }
+        button:hover {
+            transform: translateY(-1px);
+            border-color: #b7ac97;
+            background: rgba(255, 255, 255, 0.95);
+        }
+        button:active { transform: translateY(0); }
+        .accent {
+            background: #ffffff;
+            border-color: #808080;
+            color: var(--ink);
+        }
+        .accent:hover {
+            background: #f3f3f3;
+            border-color: #666666;
+        }
+        .control-strip {
+            position: absolute;
+            left: 50%;
+            bottom: 18px;
+            transform: translateX(-50%);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            pointer-events: auto;
+            background: var(--panel);
+            border: 1px solid rgba(207, 198, 180, 0.9);
+            border-radius: 6px;
+            padding: 8px 10px;
+            box-shadow: 0 2px 10px var(--shadow);
+            z-index: 10;
+            opacity: 0;
+            transition: opacity 0.2s ease;
+        }
+        .control-strip.visible { opacity: 1; }
+        .hint {
+            font-size: 13px;
+            color: var(--ink-soft);
+            padding: 0 8px;
+            white-space: nowrap;
+        }
+        .modal {
+            position: absolute;
+            inset: 0;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.66);
+            z-index: 20;
+        }
+        .modal.visible { display: flex; }
+        .modal-card {
+            width: min(420px, calc(100vw - 32px));
+            background: rgba(255, 255, 255, 0.98);
+            border: 1px solid #bcbcbc;
+            border-radius: 6px;
+            padding: 24px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            transform: translateY(10px) scale(0.98);
+            opacity: 0;
+            transition: transform 0.25s ease, opacity 0.25s ease;
+        }
+        .modal.visible .modal-card {
+            transform: translateY(0) scale(1);
+            opacity: 1;
+        }
+        .badge {
+            width: 48px;
+            height: 48px;
+            margin: 0 auto 16px;
+            border-radius: 4px;
+            background: #ffffff;
+            border: 1px solid #bcbcbc;
+            display: grid;
+            place-items: center;
+            font-size: 22px;
+        }
+        .modal h2 { margin: 0 0 10px; font-size: 28px; }
+        .modal p {
+            margin: 0 0 20px;
+            color: var(--ink-soft);
+            line-height: 1.5;
+        }
+        @media (max-width: 760px) {
+            .hud { flex-direction: column; }
+            .headline { font-size: 22px; }
+            .actions { justify-content: flex-start; }
+            .control-strip {
+                width: calc(100vw - 24px);
+                justify-content: center;
+                flex-wrap: wrap;
+                border-radius: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hud">
+        <div class="panel">
+            <p class="title">Minimal Optics Puzzle</p>
+            <h1 class="headline">激光防线</h1>
+            <p id="level-title" class="subline">关卡 1 / 8 · 入门反射</p>
+            <p id="level-desc" class="subline">拖动器件并滚轮旋转，让激光准确进入接收器。按 F 可切换全屏。</p>
+        </div>
+        <div class="actions">
+            <button id="btn-audio">音乐：开</button>
+            <button id="btn-reset">重置关卡</button>
+        </div>
+    </div>
+    <div id="controls-panel" class="control-strip">
+        <span class="hint">已选中器件，可拖动或旋转</span>
+        <button id="btn-rot-left">左转 15°</button>
+        <button id="btn-rot-right">右转 15°</button>
+    </div>
+    <div id="modal-overlay" class="modal">
+        <div class="modal-card">
+            <div class="badge">✓</div>
+            <h2>连接成功</h2>
+            <p id="modal-desc">所有接收器都已激活，继续挑战下一关。</p>
+            <button id="btn-next-level" class="accent">下一关</button>
+        </div>
+    </div>
+    <canvas id="gameCanvas"></canvas>
+    <script>
+        class Vector2 {
+            constructor(x, y) { this.x = x; this.y = y; }
+            add(v) { return new Vector2(this.x + v.x, this.y + v.y); }
+            sub(v) { return new Vector2(this.x - v.x, this.y - v.y); }
+            mul(s) { return new Vector2(this.x * s, this.y * s); }
+            dot(v) { return this.x * v.x + this.y * v.y; }
+            mag() { return Math.hypot(this.x, this.y); }
+            normalize() {
+                const m = this.mag();
+                return m === 0 ? new Vector2(0, 0) : new Vector2(this.x / m, this.y / m);
+            }
+            rotate(angle) {
+                const cos = Math.cos(angle);
+                const sin = Math.sin(angle);
+                return new Vector2(this.x * cos - this.y * sin, this.x * sin + this.y * cos);
+            }
+        }
+
+        const palette = {
+            red: '#ef4444',
+            blue: '#3b82f6',
+            green: '#22c55e',
+            ink: '#222222',
+            paper: '#ffffff',
+            select: '#666666'
+        };
+
+        function colorForKey(key) {
+            return palette[key] || key;
+        }
+
+        function getIntersection(rayOrigin, rayDir, p1, p2) {
+            const v1 = rayOrigin.sub(p1);
+            const v2 = p2.sub(p1);
+            const v3 = new Vector2(-rayDir.y, rayDir.x);
+            const dot = v2.dot(v3);
+            if (Math.abs(dot) < 0.000001) return null;
+            const t1 = (v2.x * v1.y - v2.y * v1.x) / dot;
+            const t2 = (rayDir.x * v1.y - rayDir.y * v1.x) / dot;
+            if (t1 >= 0 && t2 >= 0 && t2 <= 1) {
+                return { point: rayOrigin.add(rayDir.mul(t1)), distance: t1 };
+            }
+            return null;
+        }
+
+        function isPointInPolygon(point, vertices) {
+            let inside = false;
+            for (let i = 0, j = vertices.length - 1; i < vertices.length; j = i++) {
+                const xi = vertices[i].x;
+                const yi = vertices[i].y;
+                const xj = vertices[j].x;
+                const yj = vertices[j].y;
+                const intersect = ((yi > point.y) !== (yj > point.y))
+                    && (point.x < ((xj - xi) * (point.y - yi)) / ((yj - yi) || 0.00001) + xi);
+                if (intersect) inside = !inside;
+            }
+            return inside;
+        }
+
+        function reflect(dir, normal) {
+            return dir.sub(normal.mul(2 * dir.dot(normal))).normalize();
+        }
+
+        function refract(dir, normal, n1, n2) {
+            const r = n1 / n2;
+            const c = -normal.dot(dir);
+            const discriminant = 1 - r * r * (1 - c * c);
+            if (discriminant < 0) return null;
+            return dir.mul(r).add(normal.mul(r * c - Math.sqrt(discriminant))).normalize();
+        }
+
+        class GameObject {
+            constructor(x, y, angle = 0) {
+                this.pos = new Vector2(x, y);
+                this.angle = angle;
+                this.isDraggable = false;
+                this.isSelected = false;
+                this.vertices = [];
+                this.worldVertices = [];
+                this.type = 'object';
+            }
+            updateWorldVertices() {
+                this.worldVertices = this.vertices.map((v) => v.rotate(this.angle).add(this.pos));
+            }
+            getSegments() {
+                this.updateWorldVertices();
+                const segments = [];
+                for (let i = 0; i < this.worldVertices.length; i += 1) {
+                    const p1 = this.worldVertices[i];
+                    const p2 = this.worldVertices[(i + 1) % this.worldVertices.length];
+                    const edge = p2.sub(p1);
+                    const normal = new Vector2(edge.y, -edge.x).normalize();
+                    segments.push({ p1, p2, normal, parent: this });
+                }
+                return segments;
+            }
+            drawBaseShape(ctx) {
+                if (this.worldVertices.length === 0) return;
+                ctx.beginPath();
+                ctx.moveTo(this.worldVertices[0].x, this.worldVertices[0].y);
+                for (let i = 1; i < this.worldVertices.length; i += 1) {
+                    ctx.lineTo(this.worldVertices[i].x, this.worldVertices[i].y);
+                }
+                ctx.closePath();
+            }
+            drawSelection(ctx) {
+                if (!this.isSelected) return;
+                ctx.save();
+                this.drawBaseShape(ctx);
+                ctx.strokeStyle = palette.select;
+                ctx.lineWidth = 2;
+                ctx.setLineDash([6, 5]);
+                ctx.stroke();
+                ctx.restore();
+            }
+            draw(ctx) {
+                this.updateWorldVertices();
+                this.applyStyle(ctx);
+                this.drawSelection(ctx);
+            }
+            applyStyle() {}
+        }
+
+        class Wall extends GameObject {
+            constructor(x, y, w, h, angle = 0) {
+                super(x, y, angle);
+                this.type = 'wall';
+                this.vertices = [
+                    new Vector2(-w / 2, -h / 2),
+                    new Vector2(w / 2, -h / 2),
+                    new Vector2(w / 2, h / 2),
+                    new Vector2(-w / 2, h / 2)
+                ];
+            }
+            applyStyle(ctx) {
+                ctx.save();
+                this.drawBaseShape(ctx);
+                ctx.fillStyle = '#ffffff';
+                ctx.strokeStyle = '#666666';
+                ctx.lineWidth = 1.5;
+                ctx.fill();
+                ctx.stroke();
+                ctx.setLineDash([4, 4]);
+                ctx.strokeStyle = '#a8a8a8';
+                ctx.stroke();
+                ctx.restore();
+            }
+        }
+        class Receiver extends GameObject {
+            constructor(x, y, colorKey, angle = 0) {
+                super(x, y, angle);
+                this.type = 'receiver';
+                this.colorKey = colorKey;
+                this.color = colorForKey(colorKey);
+                this.isHit = false;
+                const s = 18;
+                this.vertices = [
+                    new Vector2(-s, -s),
+                    new Vector2(s, -s),
+                    new Vector2(s, s),
+                    new Vector2(-s, s)
+                ];
+            }
+            applyStyle(ctx) {
+                ctx.save();
+                this.drawBaseShape(ctx);
+                ctx.fillStyle = '#ffffff';
+                ctx.fill();
+                ctx.strokeStyle = '#444444';
+                ctx.lineWidth = 1.5;
+                ctx.stroke();
+                const intakeA = this.worldVertices[0];
+                const intakeB = this.worldVertices[1];
+                ctx.beginPath();
+                ctx.moveTo(intakeA.x, intakeA.y);
+                ctx.lineTo(intakeB.x, intakeB.y);
+                ctx.strokeStyle = this.color;
+                ctx.lineWidth = 6;
+                ctx.stroke();
+                ctx.beginPath();
+                ctx.arc(this.pos.x, this.pos.y, 7, 0, Math.PI * 2);
+                ctx.fillStyle = this.isHit ? this.color : '#ffffff';
+                ctx.fill();
+                ctx.strokeStyle = this.color;
+                ctx.lineWidth = 1.5;
+                ctx.stroke();
+                ctx.restore();
+            }
+        }
+
+        class Mirror extends GameObject {
+            constructor(x, y, length, angle = 0) {
+                super(x, y, angle);
+                this.type = 'mirror';
+                this.isDraggable = true;
+                const half = length / 2;
+                const thickness = 10;
+                this.vertices = [
+                    new Vector2(-half, -thickness),
+                    new Vector2(half, -thickness),
+                    new Vector2(half, thickness),
+                    new Vector2(-half, thickness)
+                ];
+            }
+            applyStyle(ctx) {
+                ctx.save();
+                this.drawBaseShape(ctx);
+                ctx.fillStyle = '#ffffff';
+                ctx.fill();
+                ctx.strokeStyle = '#444444';
+                ctx.lineWidth = 1.5;
+                ctx.stroke();
+                const a = this.worldVertices[0];
+                const b = this.worldVertices[1];
+                ctx.beginPath();
+                ctx.moveTo(a.x, a.y);
+                ctx.lineTo(b.x, b.y);
+                ctx.strokeStyle = '#111111';
+                ctx.lineWidth = 2;
+                ctx.stroke();
+                ctx.restore();
+            }
+        }
+
+        class Glass extends GameObject {
+            constructor(x, y, shapeType, size, angle = 0) {
+                super(x, y, angle);
+                this.type = 'glass';
+                this.isDraggable = true;
+                this.ior = 1.5;
+                if (shapeType === 'rect') {
+                    const hw = size.w / 2;
+                    const hh = size.h / 2;
+                    this.vertices = [
+                        new Vector2(-hw, -hh),
+                        new Vector2(hw, -hh),
+                        new Vector2(hw, hh),
+                        new Vector2(-hw, hh)
+                    ];
+                } else {
+                    const s = size / 2;
+                    this.vertices = [
+                        new Vector2(-s, s),
+                        new Vector2(s, s),
+                        new Vector2(0, -s)
+                    ];
+                }
+            }
+            applyStyle(ctx) {
+                ctx.save();
+                this.drawBaseShape(ctx);
+                ctx.fillStyle = 'rgba(255, 255, 255, 0.75)';
+                ctx.fill();
+                ctx.strokeStyle = '#555555';
+                ctx.lineWidth = 1.5;
+                ctx.stroke();
+                ctx.setLineDash([5, 4]);
+                ctx.strokeStyle = '#9a9a9a';
+                ctx.stroke();
+                ctx.restore();
+            }
+        }
+
+        class LaserSource extends GameObject {
+            constructor(x, y, colorKey, angle = 0) {
+                super(x, y, angle);
+                this.type = 'source';
+                this.isDraggable = true;
+                this.colorKey = colorKey;
+                this.color = colorKey === 'white' ? '#ffffff' : colorForKey(colorKey);
+                this.vertices = [
+                    new Vector2(-16, -14),
+                    new Vector2(24, -14),
+                    new Vector2(24, 14),
+                    new Vector2(-16, 14)
+                ];
+            }
+            draw(ctx) {
+                this.updateWorldVertices();
+                ctx.save();
+                ctx.translate(this.pos.x, this.pos.y);
+                ctx.rotate(this.angle);
+                ctx.fillStyle = '#ffffff';
+                ctx.strokeStyle = '#444444';
+                ctx.lineWidth = 1.5;
+                ctx.beginPath();
+                ctx.roundRect(-16, -14, 32, 28, 10);
+                ctx.fill();
+                ctx.stroke();
+                ctx.fillStyle = '#777777';
+                ctx.fillRect(14, -5, 12, 10);
+                ctx.beginPath();
+                ctx.arc(0, 0, 6, 0, Math.PI * 2);
+                ctx.fillStyle = this.color;
+                ctx.fill();
+                ctx.restore();
+                this.drawSelection(ctx);
+            }
+        }
+
+        const canvas = document.getElementById('gameCanvas');
+        const ctx = canvas.getContext('2d');
+        const controlsPanel = document.getElementById('controls-panel');
+        const levelTitle = document.getElementById('level-title');
+        const levelDesc = document.getElementById('level-desc');
+        const btnRotLeft = document.getElementById('btn-rot-left');
+        const btnRotRight = document.getElementById('btn-rot-right');
+        const btnReset = document.getElementById('btn-reset');
+        const btnAudio = document.getElementById('btn-audio');
+        const modal = document.getElementById('modal-overlay');
+        const modalDesc = document.getElementById('modal-desc');
+        const btnNext = document.getElementById('btn-next-level');
+
+        let width = 0;
+        let height = 0;
+        let levels = [];
+        let currentLevelIdx = 0;
+        let objects = [];
+        let sources = [];
+        let receivers = [];
+        let selectedObj = null;
+        let draggingObj = null;
+        let dragOffset = new Vector2(0, 0);
+        let levelCompleted = false;
+        let animationHandle = 0;
+
+        function resize() {
+            width = window.innerWidth;
+            height = window.innerHeight;
+            canvas.width = width;
+            canvas.height = height;
+            if (levels.length > 0) loadLevel(currentLevelIdx);
+        }
+        window.addEventListener('resize', resize);
+
+        const audio = {
+            ctx: null,
+            enabled: true,
+            started: false,
+            intervalId: null,
+            noteIndex: 0,
+            lead: [659.25, 784.0, 880.0, 784.0, 698.46, 659.25, 587.33, 523.25],
+            bass: [196.0, 196.0, 220.0, 220.0, 174.61, 174.61, 196.0, 196.0]
+        };
+
+        function ensureAudio() {
+            if (!audio.enabled) return;
+            if (!audio.ctx) {
+                audio.ctx = new (window.AudioContext || window.webkitAudioContext)();
+            }
+            if (audio.ctx.state === 'suspended') audio.ctx.resume();
+            if (!audio.started) startMusic();
+        }
+
+        function scheduleTone(freq, startAt, duration, type, volume) {
+            if (!audio.ctx || !audio.enabled) return;
+            const osc = audio.ctx.createOscillator();
+            const gain = audio.ctx.createGain();
+            osc.type = type;
+            osc.frequency.setValueAtTime(freq, startAt);
+            gain.gain.setValueAtTime(0.0001, startAt);
+            gain.gain.exponentialRampToValueAtTime(volume, startAt + 0.01);
+            gain.gain.exponentialRampToValueAtTime(0.0001, startAt + duration);
+            osc.connect(gain);
+            gain.connect(audio.ctx.destination);
+            osc.start(startAt);
+            osc.stop(startAt + duration + 0.02);
+        }
+
+        function startMusic() {
+            if (!audio.ctx || audio.started || !audio.enabled) return;
+            audio.started = true;
+            audio.intervalId = window.setInterval(() => {
+                if (!audio.ctx || audio.ctx.state !== 'running' || !audio.enabled) return;
+                const now = audio.ctx.currentTime + 0.02;
+                const leadFreq = audio.lead[audio.noteIndex % audio.lead.length];
+                const bassFreq = audio.bass[audio.noteIndex % audio.bass.length];
+                scheduleTone(leadFreq, now, 0.13, 'square', 0.04);
+                scheduleTone(bassFreq, now, 0.16, 'triangle', 0.025);
+                audio.noteIndex += 1;
+            }, 180);
+        }
+
+        function stopMusic() {
+            if (audio.intervalId) window.clearInterval(audio.intervalId);
+            audio.intervalId = null;
+            audio.started = false;
+        }
+
+        function playVictorySound() {
+            if (!audio.ctx || !audio.enabled) return;
+            const now = audio.ctx.currentTime + 0.01;
+            scheduleTone(523.25, now, 0.12, 'square', 0.06);
+            scheduleTone(659.25, now + 0.12, 0.12, 'square', 0.06);
+            scheduleTone(783.99, now + 0.24, 0.18, 'square', 0.07);
+            scheduleTone(392.0, now, 0.4, 'triangle', 0.025);
+        }
+
+        function toggleAudio() {
+            audio.enabled = !audio.enabled;
+            btnAudio.textContent = `音乐：${audio.enabled ? '开' : '关'}`;
+            if (!audio.enabled) {
+                stopMusic();
+                if (audio.ctx && audio.ctx.state === 'running') audio.ctx.suspend();
+            } else {
+                ensureAudio();
+            }
+        }
+
+        function makeBoundary(cx, cy, roomW, roomH) {
+            const thickness = 18;
+            return [
+                new Wall(cx, cy - roomH / 2, roomW, thickness),
+                new Wall(cx, cy + roomH / 2, roomW, thickness),
+                new Wall(cx - roomW / 2, cy, thickness, roomH),
+                new Wall(cx + roomW / 2, cy, thickness, roomH)
+            ];
+        }
+
+        function initLevels() {
+            levels = [
+                {
+                    title: '关卡 1 / 8 · 入门反射',
+                    desc: '拖动一面镜子，把红色激光折向右上角的接收器。',
+                    setup: (cx, cy) => {
+                        sources = [new LaserSource(cx - 260, cy + 120, 'red', 0)];
+                        receivers = [new Receiver(cx + 250, cy - 130, 'red', -Math.PI / 2)];
+                        objects = [...makeBoundary(cx, cy, 860, 520), new Wall(cx, cy, 18, 220), new Mirror(cx - 80, cy + 160, 120, -Math.PI / 4)];
+                    }
+                },
+                {
+                    title: '关卡 2 / 8 · 双镜通路',
+                    desc: '两次反射后才能绕过中间隔板，目标是蓝色接收器。',
+                    setup: (cx, cy) => {
+                        sources = [new LaserSource(cx - 290, cy + 140, 'blue', 0)];
+                        receivers = [new Receiver(cx + 280, cy - 150, 'blue', Math.PI)];
+                        objects = [
+                            ...makeBoundary(cx, cy, 900, 540),
+                            new Wall(cx - 10, cy - 70, 18, 260),
+                            new Wall(cx + 130, cy + 110, 18, 240),
+                            new Mirror(cx - 140, cy + 200, 110, -Math.PI / 6),
+                            new Mirror(cx + 130, cy - 20, 110, Math.PI / 4)
+                        ];
+                    }
+                },
+                {
+                    title: '关卡 3 / 8 · 折射偏移',
+                    desc: '利用玻璃砖让激光轻微偏折，再送入绿色接收器。',
+                    setup: (cx, cy) => {
+                        sources = [new LaserSource(cx - 300, cy + 20, 'green', 0)];
+                        receivers = [new Receiver(cx + 300, cy + 120, 'green', Math.PI)];
+                        objects = [
+                            ...makeBoundary(cx, cy, 920, 540),
+                            new Wall(cx, cy - 110, 250, 18),
+                            new Wall(cx, cy + 150, 220, 18),
+                            new Glass(cx - 40, cy + 150, 'rect', { w: 70, h: 150 }, Math.PI / 7)
+                        ];
+                    }
+                },
+                {
+                    title: '关卡 4 / 8 · 棱镜转向',
+                    desc: '让棱镜完成一次大角度折转，击中红色目标。',
+                    setup: (cx, cy) => {
+                        sources = [new LaserSource(cx - 180, cy + 180, 'red', -Math.PI / 2)];
+                        receivers = [new Receiver(cx + 210, cy - 170, 'red', Math.PI)];
+                        objects = [...makeBoundary(cx, cy, 860, 560), new Wall(cx - 180, cy - 30, 210, 18), new Glass(cx + 10, cy + 120, 'triangle', 120, 0)];
+                    }
+                },
+                {
+                    title: '关卡 5 / 8 · 白光分流',
+                    desc: '白光会拆成不同颜色，把红光和蓝光分别送进对应接收器。',
+                    setup: (cx, cy) => {
+                        sources = [new LaserSource(cx - 320, cy + 20, 'white', 0)];
+                        receivers = [new Receiver(cx + 310, cy - 60, 'red', Math.PI), new Receiver(cx + 310, cy + 90, 'blue', Math.PI)];
+                        objects = [...makeBoundary(cx, cy, 980, 560), new Glass(cx - 10, cy + 10, 'triangle', 130, -Math.PI / 5), new Mirror(cx + 100, cy + 170, 110, 0)];
+                    }
+                },
+                {
+                    title: '关卡 6 / 8 · 错位回弹',
+                    desc: '先折射、再反射，最后越过窄缝进入绿色接收器。',
+                    setup: (cx, cy) => {
+                        sources = [new LaserSource(cx - 310, cy + 150, 'green', 0)];
+                        receivers = [new Receiver(cx + 300, cy - 140, 'green', -Math.PI / 2)];
+                        objects = [
+                            ...makeBoundary(cx, cy, 980, 560),
+                            new Wall(cx - 30, cy + 30, 18, 260),
+                            new Wall(cx + 120, cy - 120, 220, 18),
+                            new Glass(cx - 150, cy + 200, 'rect', { w: 70, h: 140 }, Math.PI / 8),
+                            new Mirror(cx + 150, cy + 140, 120, -Math.PI / 4)
+                        ];
+                    }
+                },
+                {
+                    title: '关卡 7 / 8 · 三重调度',
+                    desc: '两面镜子加一块玻璃，组合出一条更长的折返光路。',
+                    setup: (cx, cy) => {
+                        sources = [new LaserSource(cx - 330, cy, 'blue', 0)];
+                        receivers = [new Receiver(cx + 330, cy - 170, 'blue', Math.PI)];
+                        objects = [
+                            ...makeBoundary(cx, cy, 1020, 580),
+                            new Wall(cx - 120, cy - 120, 240, 18),
+                            new Wall(cx + 110, cy + 40, 18, 280),
+                            new Glass(cx - 40, cy + 170, 'rect', { w: 72, h: 150 }, Math.PI / 5),
+                            new Mirror(cx - 160, cy + 160, 120, -Math.PI / 5),
+                            new Mirror(cx + 160, cy - 40, 120, Math.PI / 4)
+                        ];
+                    }
+                },
+                {
+                    title: '关卡 8 / 8 · 极简终局',
+                    desc: '最终实验需要同时激活两个接收器，完成整套光路设计。',
+                    setup: (cx, cy) => {
+                        sources = [new LaserSource(cx - 320, cy + 140, 'red', 0), new LaserSource(cx - 320, cy - 120, 'green', 0)];
+                        receivers = [new Receiver(cx + 320, cy - 170, 'red', Math.PI), new Receiver(cx + 320, cy + 140, 'green', Math.PI)];
+                        objects = [
+                            ...makeBoundary(cx, cy, 1040, 600),
+                            new Wall(cx - 40, cy, 18, 300),
+                            new Wall(cx + 150, cy - 150, 220, 18),
+                            new Wall(cx + 150, cy + 140, 220, 18),
+                            new Mirror(cx - 120, cy + 220, 120, -Math.PI / 4),
+                            new Mirror(cx + 120, cy - 10, 120, Math.PI / 4),
+                            new Glass(cx - 140, cy - 170, 'rect', { w: 68, h: 140 }, Math.PI / 7)
+                        ];
+                    }
+                }
+            ];
+        }
+
+        function updateHud() {
+            const level = levels[currentLevelIdx];
+            levelTitle.textContent = level.title;
+            levelDesc.textContent = `${level.desc} 选中器件后可用滚轮或下方按钮旋转。`;
+        }
+
+        function loadLevel(idx) {
+            if (!levels.length) return;
+            if (idx >= levels.length) idx = 0;
+            currentLevelIdx = idx;
+            objects = [];
+            sources = [];
+            receivers = [];
+            selectedObj = null;
+            draggingObj = null;
+            levelCompleted = false;
+            hideControls();
+            hideModal();
+            const centerX = width / 2;
+            const centerY = height / 2 + 18;
+            levels[idx].setup(centerX, centerY);
+            updateHud();
+            draw();
+        }
+
+        function drawBackground() {
+            ctx.fillStyle = palette.paper;
+            ctx.fillRect(0, 0, width, height);
+            ctx.strokeStyle = 'rgba(180, 180, 180, 0.25)';
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            const spacing = 52;
+            const offsetX = 0;
+            for (let x = -spacing; x < width + spacing; x += spacing) {
+                ctx.moveTo(x + offsetX, 0);
+                ctx.lineTo(x + offsetX, height);
+            }
+            for (let y = -spacing; y < height + spacing; y += spacing) {
+                ctx.moveTo(0, y);
+                ctx.lineTo(width, y);
+            }
+            ctx.stroke();
+        }
+
+        function drawRayLine(start, end, color) {
+            ctx.beginPath();
+            ctx.moveTo(start.x, start.y);
+            ctx.lineTo(end.x, end.y);
+            ctx.strokeStyle = color;
+            ctx.lineWidth = 2.5;
+            ctx.stroke();
+            ctx.beginPath();
+            ctx.moveTo(start.x, start.y);
+            ctx.lineTo(end.x, end.y);
+            ctx.strokeStyle = color;
+            ctx.globalAlpha = 0.35;
+            ctx.lineWidth = 5;
+            ctx.stroke();
+            ctx.globalAlpha = 1;
+        }
+
+        function traceRay(origin, dir, colorKey, currentIOR, depth) {
+            if (depth > 24) return;
+            const color = colorForKey(colorKey);
+            let closestHit = null;
+            let closestDist = Infinity;
+            let hitSeg = null;
+            const allSegments = [];
+            objects.forEach((obj) => allSegments.push(...obj.getSegments()));
+            receivers.forEach((receiver) => {
+                receiver.updateWorldVertices();
+                const p1 = receiver.worldVertices[0];
+                const p2 = receiver.worldVertices[1];
+                const edge = p2.sub(p1);
+                const normal = new Vector2(edge.y, -edge.x).normalize();
+                allSegments.push({ p1, p2, normal, parent: receiver });
+            });
+            for (const seg of allSegments) {
+                const hit = getIntersection(origin, dir, seg.p1, seg.p2);
+                if (hit && hit.distance > 0.001 && hit.distance < closestDist) {
+                    closestDist = hit.distance;
+                    closestHit = hit.point;
+                    hitSeg = seg;
+                }
+            }
+            if (!closestHit) {
+                drawRayLine(origin, origin.add(dir.mul(2200)), color);
+                return;
+            }
+            drawRayLine(origin, closestHit, color);
+            const parent = hitSeg.parent;
+            if (parent.type === 'wall') return;
+            if (parent.type === 'receiver') {
+                if (parent.colorKey === colorKey) parent.isHit = true;
+                return;
+            }
+            let normal = hitSeg.normal;
+            const entering = dir.dot(normal) < 0;
+            if (!entering) normal = normal.mul(-1);
+            if (parent.type === 'mirror') {
+                if (entering) {
+                    const reflected = reflect(dir, normal);
+                    traceRay(closestHit.add(reflected.mul(0.01)), reflected, colorKey, currentIOR, depth + 1);
+                }
+                return;
+            }
+            if (parent.type === 'glass') {
+                let effectiveIOR = parent.ior;
+                if (colorKey === 'red') effectiveIOR -= 0.055;
+                if (colorKey === 'blue') effectiveIOR += 0.055;
+                const n1 = entering ? currentIOR : effectiveIOR;
+                const n2 = entering ? effectiveIOR : 1.0;
+                const refracted = refract(dir, normal, n1, n2);
+                if (refracted) {
+                    traceRay(closestHit.add(refracted.mul(0.01)), refracted, colorKey, n2, depth + 1);
+                } else {
+                    const reflected = reflect(dir, normal);
+                    traceRay(closestHit.add(reflected.mul(0.01)), reflected, colorKey, currentIOR, depth + 1);
+                }
+            }
+        }
+
+        function update() {
+            receivers.forEach((receiver) => {
+                receiver.isHit = false;
+            });
+        }
+
+        function draw() {
+            drawBackground();
+            objects.forEach((obj) => obj.draw(ctx));
+            receivers.forEach((receiver) => receiver.draw(ctx));
+            sources.forEach((source) => source.draw(ctx));
+            sources.forEach((source) => {
+                const dir = new Vector2(1, 0).rotate(source.angle);
+                const startPos = source.pos.add(dir.mul(18));
+                if (source.colorKey === 'white') {
+                    traceRay(startPos, dir, 'red', 1, 0);
+                    traceRay(startPos, dir, 'green', 1, 0);
+                    traceRay(startPos, dir, 'blue', 1, 0);
+                } else {
+                    traceRay(startPos, dir, source.colorKey, 1, 0);
+                }
+            });
+            if (!levelCompleted && receivers.length > 0 && receivers.every((receiver) => receiver.isHit)) {
+                levelCompleted = true;
+                playVictorySound();
+                showModal();
+            }
+        }
+
+        function frame() {
+            update();
+            draw();
+            animationHandle = requestAnimationFrame(frame);
+        }
+
+        function showControls() {
+            controlsPanel.classList.add('visible');
+        }
+
+        function hideControls() {
+            controlsPanel.classList.remove('visible');
+        }
+
+        function showModal() {
+            const isLastLevel = currentLevelIdx === levels.length - 1;
+            modalDesc.textContent = isLastLevel
+                ? '你已经完成全部 8 个实验关卡，点击后会回到第一关。'
+                : '所有接收器都已激活，继续挑战下一关。';
+            modal.classList.add('visible');
+        }
+
+        function hideModal() {
+            modal.classList.remove('visible');
+        }
+
+        function rotateSelected(delta) {
+            if (!selectedObj || levelCompleted) return;
+            selectedObj.angle += delta;
+            draw();
+        }
+
+        function getPointerPos(event) {
+            const rect = canvas.getBoundingClientRect();
+            const point = event.touches ? event.touches[0] : event;
+            return new Vector2(point.clientX - rect.left, point.clientY - rect.top);
+        }
+
+        function startInteraction() {
+            ensureAudio();
+        }
+
+        function handleDown(event) {
+            if (event.cancelable) event.preventDefault();
+            startInteraction();
+            if (levelCompleted) return;
+            const pos = getPointerPos(event);
+            if (selectedObj) selectedObj.isSelected = false;
+            selectedObj = null;
+            hideControls();
+            const interactables = [...objects, ...sources];
+            for (let i = interactables.length - 1; i >= 0; i -= 1) {
+                const obj = interactables[i];
+                obj.updateWorldVertices();
+                if (obj.isDraggable && isPointInPolygon(pos, obj.worldVertices)) {
+                    draggingObj = obj;
+                    selectedObj = obj;
+                    obj.isSelected = true;
+                    dragOffset = obj.pos.sub(pos);
+                    showControls();
+                    if (objects.includes(obj)) {
+                        objects.splice(objects.indexOf(obj), 1);
+                        objects.push(obj);
+                    }
+                    if (sources.includes(obj)) {
+                        sources.splice(sources.indexOf(obj), 1);
+                        sources.push(obj);
+                    }
+                    break;
+                }
+            }
+            draw();
+        }
+
+        function handleMove(event) {
+            if (!draggingObj || levelCompleted) return;
+            if (event.cancelable) event.preventDefault();
+            const pos = getPointerPos(event);
+            draggingObj.pos = pos.add(dragOffset);
+            draw();
+        }
+
+        function handleUp() {
+            draggingObj = null;
+        }
+
+        canvas.addEventListener('mousedown', handleDown);
+        canvas.addEventListener('mousemove', handleMove);
+        window.addEventListener('mouseup', handleUp);
+        canvas.addEventListener('touchstart', handleDown, { passive: false });
+        canvas.addEventListener('touchmove', handleMove, { passive: false });
+        window.addEventListener('touchend', handleUp);
+
+        canvas.addEventListener('wheel', (event) => {
+            if (!selectedObj || levelCompleted) return;
+            event.preventDefault();
+            rotateSelected(Math.sign(event.deltaY) * (Math.PI / 12));
+        }, { passive: false });
+
+        btnRotLeft.addEventListener('click', () => rotateSelected(-Math.PI / 12));
+        btnRotRight.addEventListener('click', () => rotateSelected(Math.PI / 12));
+        btnReset.addEventListener('click', () => loadLevel(currentLevelIdx));
+        btnAudio.addEventListener('click', () => {
+            startInteraction();
+            toggleAudio();
+        });
+        btnNext.addEventListener('click', () => {
+            hideModal();
+            loadLevel(currentLevelIdx + 1);
+        });
+
+        window.addEventListener('keydown', (event) => {
+            if (event.key === 'f' || event.key === 'F') {
+                if (document.fullscreenElement) {
+                    document.exitFullscreen();
+                } else {
+                    document.documentElement.requestFullscreen().catch(() => {});
+                }
+            }
+            if (event.key === 'ArrowLeft') rotateSelected(-Math.PI / 12);
+            if (event.key === 'ArrowRight') rotateSelected(Math.PI / 12);
+        });
+
+        document.addEventListener('fullscreenchange', resize);
+
+        function getSnapshotState() {
+            return {
+                coordinateSystem: 'origin at top-left; +x right; +y down',
+                mode: levelCompleted ? 'complete' : 'play',
+                levelIndex: currentLevelIdx,
+                levelTitle: levels[currentLevelIdx]?.title || '',
+                selectedType: selectedObj ? selectedObj.type : null,
+                audioEnabled: audio.enabled,
+                sources: sources.map((source) => ({
+                    x: Math.round(source.pos.x),
+                    y: Math.round(source.pos.y),
+                    angle: Number(source.angle.toFixed(3)),
+                    color: source.colorKey
+                })),
+                receivers: receivers.map((receiver) => ({
+                    x: Math.round(receiver.pos.x),
+                    y: Math.round(receiver.pos.y),
+                    color: receiver.colorKey,
+                    hit: receiver.isHit
+                })),
+                objects: objects.filter((obj) => obj.isDraggable).map((obj) => ({
+                    type: obj.type,
+                    x: Math.round(obj.pos.x),
+                    y: Math.round(obj.pos.y),
+                    angle: Number(obj.angle.toFixed(3))
+                }))
+            };
+        }
+
+        window.render_game_to_text = () => JSON.stringify(getSnapshotState());
+        window.advanceTime = (ms) => {
+            const steps = Math.max(1, Math.round(ms / (1000 / 60)));
+            for (let i = 0; i < steps; i += 1) update();
+            draw();
+        };
+
+        initLevels();
+        resize();
+        cancelAnimationFrame(animationHandle);
+        animationHandle = requestAnimationFrame(frame);
+    </script>
+</body>
+</html>

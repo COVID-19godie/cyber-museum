@@ -1,0 +1,13 @@
+{
+  "id": "condensed-matter-biophysics",
+  "branch": "physics",
+  "order": 7,
+  "name": {
+    "zh": "凝聚态与交叉物理",
+    "en": "Condensed Matter & Biophysics"
+  },
+  "eraSpan": "1911–Present",
+  "targetCount": 160,
+  "recommendedSources": ["Wikidata", "Nobel Prize Archive", "Science Museum UK"],
+  "description": "昂内斯超导发现、能带理论与半导体物理、BCS 理论、量子霍尔效应、扫描隧道显微与生物/软物质物理"
+}

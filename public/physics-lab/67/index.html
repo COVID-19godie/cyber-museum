@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>太空救援：动量守恒 - 黑白线框版</title>
+    <style>
+        :root {
+            --bg-color: #000000;
+            --line-color: #ffffff;
+            --dim-color: #888888;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: var(--bg-color);
+            font-family: 'Courier New', Courier, monospace;
+            color: var(--line-color);
+            user-select: none;
+        }
+
+        canvas {
+            display: block;
+            touch-action: none;
+            width: 100vw;
+            height: 100vh;
+        }
+
+        /* HUD 样式 */
+        #hud {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            pointer-events: none;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            z-index: 10;
+        }
+
+        .bar-container {
+            width: 250px;
+            background: transparent;
+            border: 1px solid var(--line-color);
+            padding: 2px;
+            position: relative;
+        }
+
+        .bar-label {
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 4px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .fill {
+            height: 12px;
+            background: var(--line-color);
+            transition: width 0.1s linear;
+        }
+
+        /* 区别不同状态条的纹理样式 */
+        #hp-fill { background: repeating-linear-gradient(45deg, #fff, #fff 5px, #000 5px, #000 10px); }
+        #oxy-fill { background: var(--line-color); }
+        #fuel-fill { background: var(--dim-color); }
+
+        #level-indicator {
+            font-size: 1.8rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        /* 面板控制 */
+        #ui-panel {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: #000;
+            padding: 15px;
+            border: 1px solid var(--line-color);
+            width: 220px;
+            transition: transform 0.3s;
+            z-index: 20;
+            pointer-events: auto;
+        }
+
+        #ui-panel.collapsed {
+            transform: translateX(calc(100% + 10px));
+        }
+
+        #ui-toggle {
+            position: absolute;
+            left: -30px;
+            top: -1px;
+            width: 30px;
+            height: 32px;
+            background: #000;
+            border: 1px solid var(--line-color);
+            border-right: none;
+            cursor: pointer;
+            color: var(--line-color);
+            font-weight: bold;
+        }
+
+        /* 结算界面 */
+        #overlay {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 100;
+        }
+
+        .btn {
+            background: #000;
+            color: var(--line-color);
+            border: 1px solid var(--line-color);
+            padding: 12px 30px;
+            font-size: 1.2rem;
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 30px;
+            text-transform: uppercase;
+        }
+
+        .btn:hover {
+            background: var(--line-color);
+            color: #000;
+        }
+
+        #distance-tag {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            font-size: 1.2rem;
+            border: 1px solid var(--line-color);
+            padding: 8px 12px;
+            background: #000;
+        }
+    </style>
+</head>
+<body>
+
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="hud">
+        <div id="level-indicator">LEVEL 1</div>
+        <div>
+            <div class="bar-label"><span>[HP] 船体装甲</span><span id="hp-val">100%</span></div>
+            <div class="bar-container"><div id="hp-fill" class="fill" style="width: 100%;"></div></div>
+        </div>
+        <div>
+            <div class="bar-label"><span>[O2] 维生氧气</span><span id="oxy-val">100%</span></div>
+            <div class="bar-container"><div id="oxy-fill" class="fill" style="width: 100%;"></div></div>
+        </div>
+        <div>
+            <div class="bar-label"><span>[N2] 推进燃料</span><span id="fuel-val">100%</span></div>
+            <div class="bar-container"><div id="fuel-fill" class="fill" style="width: 100%;"></div></div>
+        </div>
+    </div>
+
+    <div id="ui-panel">
+        <button id="ui-toggle" onclick="toggleUI()">▶</button>
+        <h3 style="margin: 0 0 10px 0; border-bottom: 1px solid #fff; padding-bottom: 5px;">控制手册</h3>
+        <div style="font-size: 0.85rem; line-height: 1.8; color: var(--dim-color);">
+            [A] / [D] : 旋转飞船<br>
+            [W] / [空格] : 主引擎喷气(加速)<br>
+            [S] : 逆向喷气(减速，无法倒车)<br>
+            [M] : 打开/关闭战术星图<br>
+            <br>
+            <b>物理法则：</b><br>
+            - 绝对真空：无摩擦力，速度完美叠加。<br>
+            - 喷气会向后方抛射质量从而获得向前的动量。<br>
+            - 撞击陨石时，产生的<b>冲量</b>越大，飞船扣血越多。<br>
+            - 气流可以吹开小型陨石！
+        </div>
+        <button class="btn" style="width: 100%; font-size: 0.9rem; padding: 8px; margin-top:15px;" onclick="initAudio(); startLevel(1)">重启系统</button>
+    </div>
+
+    <div id="distance-tag">TARGET: <span id="dist-val">---</span> M</div>
+
+    <div id="overlay">
+        <h1 id="res-title" style="font-size: 3rem; margin-bottom: 10px; border-bottom: 2px solid #fff; padding-bottom:10px;">MISSION FAILED</h1>
+        <p id="res-desc" style="font-size: 1.2rem; color: #ccc;">CRITICAL ERROR: OXYGEN DEPLETED</p>
+        <button id="res-btn" class="btn" onclick="initAudio(); startLevel(state.level)">RETRY LEVEL</button>
+    </div>
+
+<script>
+    const canvas = document.getElementById('gameCanvas');
+    const ctx = canvas.getContext('2d');
+    const overlay = document.getElementById('overlay');
+    const resTitle = document.getElementById('res-title');
+    const resDesc = document.getElementById('res-desc');
+    const resBtn = document.getElementById('res-btn');
+
+    // ====== 8-Bit 音频系统 (Web Audio API) ======
+    const AudioContext = window.AudioContext || window.webkitAudioContext;
+    let audioCtx;
+    let audioEnabled = false;
+    let masterGain;
+    let musicGain;
+    let sfxGain;
+    let ambientGain;
+    let musicTimer = 0;
+    let beatTimer = 0;
+    let musicStep = 0;
+    let lowOxygenPulseCooldown = 0;
+    let thrustCooldown = 0;
+    let ambientNodes = null;
+    const MUSIC_BEAT = 0.22;
+    const bgmSequence = [
+        { root: 98, bass: 98, lead: 196, accent: 294 },
+        { root: 110, bass: 110, lead: 220, accent: 330 },
+        { root: 82, bass: 82, lead: 165, accent: 247 },
+        { root: 98, bass: 98, lead: 196, accent: 330 },
+        { root: 73, bass: 73, lead: 147, accent: 220 },
+        { root: 82, bass: 82, lead: 165, accent: 247 },
+        { root: 65, bass: 65, lead: 131, accent: 196 },
+        { root: 73, bass: 73, lead: 147, accent: 220 }
+    ];
+    const leadPattern = [1, 0, 0.5, 0, 0.85, 0, 0.5, 0];
+    const accentPattern = [0, 0.35, 0, 0.2, 0, 0.3, 0, 0.45];
+
+    function initAudio() {
+        if (!audioCtx) {
+            audioCtx = new AudioContext();
+            masterGain = audioCtx.createGain();
+            musicGain = audioCtx.createGain();
+            sfxGain = audioCtx.createGain();
+            ambientGain = audioCtx.createGain();
+
+            masterGain.gain.value = 0.8;
+            musicGain.gain.value = 0.22;
+            sfxGain.gain.value = 0.45;
+            ambientGain.gain.value = 0.12;
+
+            musicGain.connect(masterGain);
+            sfxGain.connect(masterGain);
+            ambientGain.connect(masterGain);
+            masterGain.connect(audioCtx.destination);
+        }
+        if (audioCtx.state !== 'running') {
+            audioCtx.resume();
+        }
+        audioEnabled = true;
+        ensureAmbientDrone();
+    }
+
+    function playTone(freq, type, duration, vol=0.1, whenOffset = 0, target = 'sfx') {
+        if(!audioEnabled || !audioCtx) return;
+        if (freq <= 0) return;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        const startTime = audioCtx.currentTime + whenOffset;
+        const bus = target === 'music' ? musicGain : target === 'ambient' ? ambientGain : sfxGain;
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, startTime);
+        
+        gain.gain.setValueAtTime(Math.max(0.0001, vol), startTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, startTime + duration);
+        
+        osc.connect(gain);
+        gain.connect(bus);
+        osc.start(startTime);
+        osc.stop(startTime + duration);
+    }
+
+    function playNoiseBurst(duration, vol, target = 'sfx') {
+        if(!audioEnabled || !audioCtx) return;
+        const buffer = audioCtx.createBuffer(1, Math.max(1, Math.floor(audioCtx.sampleRate * duration)), audioCtx.sampleRate);
+        const data = buffer.getChannelData(0);
+        for (let i = 0; i < data.length; i++) {
+            data[i] = (Math.random() * 2 - 1) * (1 - i / data.length);
+        }
+
+        const source = audioCtx.createBufferSource();
+        const filter = audioCtx.createBiquadFilter();
+        const gain = audioCtx.createGain();
+        const bus = target === 'music' ? musicGain : target === 'ambient' ? ambientGain : sfxGain;
+
+        source.buffer = buffer;
+        filter.type = 'bandpass';
+        filter.frequency.value = 420;
+        filter.Q.value = 0.8;
+        gain.gain.setValueAtTime(Math.max(0.0001, vol), audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+
+        source.connect(filter);
+        filter.connect(gain);
+        gain.connect(bus);
+        source.start();
+        source.stop(audioCtx.currentTime + duration);
+    }
+
+    function ensureAmbientDrone() {
+        if (!audioEnabled || !audioCtx || ambientNodes) return;
+        const oscA = audioCtx.createOscillator();
+        const oscB = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        const filter = audioCtx.createBiquadFilter();
+
+        oscA.type = 'triangle';
+        oscB.type = 'sine';
+        oscA.frequency.value = 43.65;
+        oscB.frequency.value = 65.41;
+
+        filter.type = 'lowpass';
+        filter.frequency.value = 260;
+        gain.gain.value = 0.0001;
+        gain.gain.exponentialRampToValueAtTime(0.25, audioCtx.currentTime + 1.5);
+
+        oscA.connect(filter);
+        oscB.connect(filter);
+        filter.connect(gain);
+        gain.connect(ambientGain);
+
+        oscA.start();
+        oscB.start();
+        ambientNodes = { oscA, oscB, gain, filter };
+    }
+
+    function stopMusic() {
+        musicTimer = 0;
+        beatTimer = 0;
+        musicStep = 0;
+    }
+
+    function sfxThrust() {
+        playTone(70 + Math.random() * 18, 'square', 0.08, 0.035);
+        playTone(140 + Math.random() * 35, 'triangle', 0.05, 0.02);
+    }
+    function sfxBrake() {
+        playTone(180, 'square', 0.05, 0.03);
+        playTone(120, 'triangle', 0.08, 0.025, 0.02);
+    }
+    function sfxCrash() {
+        playNoiseBurst(0.22, 0.11);
+        playTone(100, 'sawtooth', 0.38, 0.18);
+        playTone(60, 'square', 0.32, 0.1, 0.05);
+    }
+    function sfxMapToggle(opening) {
+        if (opening) {
+            playTone(523.25, 'square', 0.08, 0.04);
+            playTone(659.25, 'square', 0.08, 0.03, 0.05);
+        } else {
+            playTone(659.25, 'square', 0.08, 0.03);
+            playTone(523.25, 'square', 0.08, 0.04, 0.05);
+        }
+    }
+    function sfxLevelStart() {
+        const notes = [261.63, 329.63, 392.0, 523.25];
+        notes.forEach((f, i) => playTone(f, 'square', 0.12, 0.045, i * 0.06));
+    }
+    function sfxWarning() {
+        playTone(392, 'square', 0.08, 0.05);
+        playTone(311.13, 'square', 0.08, 0.035, 0.09);
+    }
+    function sfxWin() {
+        let t = 0;
+        [440, 554, 659, 880, 1108].forEach(f => {
+            playTone(f, 'square', 0.15, 0.07, t / 1000);
+            t += 100;
+        });
+    }
+    function sfxLose() {
+        let t = 0;
+        [440, 415, 392, 349].forEach(f => {
+            playTone(f, 'sawtooth', 0.4, 0.09, t / 1000);
+            t += 250;
+        });
+    }
+    function playBGM() {
+        stopMusic();
+        musicTimer = 0.001;
+    }
+
+    function updateMusic(dt) {
+        if (!audioEnabled || !audioCtx || state.gameStatus !== 'playing') return;
+        musicTimer += dt;
+        beatTimer += dt;
+        while (beatTimer >= MUSIC_BEAT) {
+            beatTimer -= MUSIC_BEAT;
+            const slice = bgmSequence[musicStep % bgmSequence.length];
+            playTone(slice.bass, 'square', 0.18, 0.05, 0, 'music');
+            if (leadPattern[musicStep % leadPattern.length] > 0) {
+                playTone(slice.lead, 'triangle', 0.12, 0.04 * leadPattern[musicStep % leadPattern.length], 0.03, 'music');
+            }
+            if (accentPattern[musicStep % accentPattern.length] > 0) {
+                playTone(slice.accent, 'square', 0.08, 0.03 * accentPattern[musicStep % accentPattern.length], 0.08, 'music');
+            }
+            musicStep++;
+        }
+    }
+    // ===========================================
+
+    // 键盘状态
+    const keys = { w: false, a: false, s: false, d: false, space: false, m: false };
+
+    window.addEventListener('keydown', e => {
+        initAudio(); // 首次按键解锁音频
+        if(e.code === 'KeyW') keys.w = true;
+        if(e.code === 'KeyA') keys.a = true;
+        if(e.code === 'KeyS') keys.s = true;
+        if(e.code === 'KeyD') keys.d = true;
+        if(e.code === 'Space') { keys.space = true; e.preventDefault(); }
+        if(e.code === 'KeyM') { 
+            if(!keys.m) {
+                state.showMap = !state.showMap;
+                sfxMapToggle(state.showMap);
+            }
+            keys.m = true; 
+        }
+    });
+
+    window.addEventListener('keyup', e => {
+        if(e.code === 'KeyW') keys.w = false;
+        if(e.code === 'KeyA') keys.a = false;
+        if(e.code === 'KeyS') keys.s = false;
+        if(e.code === 'KeyD') keys.d = false;
+        if(e.code === 'Space') keys.space = false;
+        if(e.code === 'KeyM') keys.m = false;
+    });
+
+    // 物理引擎配置
+    const CONFIG = {
+        baseOxy: 300,
+        baseFuel: 300,
+        oxyDepletion: 0.05,
+        fuelCost: 0.5,      
+        jetForce: 0.12,     
+        turnSpeed: 0.06,    
+        gasMass: 0.15,      
+        gasSpeed: 8,        
+        friction: 0.998,    
+        safeRadius: 100,
+        safeImpulse: 3.5,   
+        damageScale: 15,    
+        restitution: 0.6    
+    };
+
+    let state = {
+        level: 1,
+        oxygen: 100, maxOxygen: 100,
+        fuel: 100, maxFuel: 100,
+        gameStatus: 'playing',
+        isCollapsed: false,
+        showMap: false,
+        camera: { x: 0, y: 0 },
+        stars: [],
+        asteroids: [],
+        hatchPos: { x: 0, y: 0 },
+        screenShake: 0,
+        distToHatch: 0 // 已修正：加入全局距离状态管理
+    };
+
+    let ship = {
+        x: 0, y: 0,
+        vx: 0, vy: 0,
+        radius: 15,
+        mass: 1.5,
+        angle: -Math.PI / 2, 
+        hp: 100, maxHp: 100
+    };
+
+    let particles = [];
+
+    function init() {
+        resize();
+        for(let i=0; i<300; i++) {
+            state.stars.push({
+                x: Math.random() * 6000 - 3000,
+                y: Math.random() * 6000 - 3000,
+                size: Math.random() * 1.5,
+                alpha: 0.3 + Math.random() * 0.7
+            });
+        }
+        startLevel(1);
+        requestAnimationFrame(gameLoop);
+    }
+
+    function resize() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+    }
+
+    function toggleUI() {
+        state.isCollapsed = !state.isCollapsed;
+        document.getElementById('ui-panel').classList.toggle('collapsed', state.isCollapsed);
+        document.getElementById('ui-toggle').innerText = state.isCollapsed ? '◀' : '▶';
+    }
+
+    function startLevel(level) {
+        state.level = level;
+        document.getElementById('level-indicator').innerText = `LEVEL ${level}`;
+        
+        ship.x = 0; ship.y = 0;
+        ship.vx = 0; ship.vy = 0;
+        ship.angle = -Math.PI / 2;
+        ship.hp = ship.maxHp;
+        
+        state.maxOxygen = CONFIG.baseOxy + level * 50;
+        state.maxFuel = CONFIG.baseFuel + level * 50;
+        state.oxygen = state.maxOxygen;
+        state.fuel = state.maxFuel;
+        
+        state.gameStatus = 'playing';
+        particles = [];
+        state.asteroids = [];
+        state.screenShake = 0;
+        lowOxygenPulseCooldown = 0;
+        thrustCooldown = 0;
+        overlay.style.display = 'none';
+        
+        playBGM();
+        sfxLevelStart();
+        
+        // 生成目标位置
+        const dist = 1500 + level * 600;
+        const targetAngle = Math.random() * Math.PI * 2;
+        state.hatchPos.x = Math.cos(targetAngle) * dist;
+        state.hatchPos.y = Math.sin(targetAngle) * dist;
+
+        // 生成移动陨石
+        const numAsteroids = 15 + level * 10;
+        for(let i=0; i<numAsteroids; i++) {
+            const astDist = 200 + Math.random() * (dist - 200);
+            const astAngle = targetAngle + (Math.random() - 0.5) * 2.0;
+            const radius = 20 + Math.random() * 60;
+            
+            let vertices = [];
+            let numPoints = 6 + Math.floor(Math.random() * 5);
+            for(let j=0; j<numPoints; j++) {
+                let a = (j / numPoints) * Math.PI * 2;
+                let r = radius * (0.7 + Math.random() * 0.3);
+                vertices.push({x: Math.cos(a)*r, y: Math.sin(a)*r});
+            }
+
+            state.asteroids.push({
+                x: Math.cos(astAngle) * astDist,
+                y: Math.sin(astAngle) * astDist,
+                vx: (Math.random() - 0.5) * 1.0 * (1 + level * 0.15),
+                vy: (Math.random() - 0.5) * 1.0 * (1 + level * 0.15),
+                radius: radius,
+                mass: radius * 0.3,
+                vertices: vertices,
+                rotation: Math.random() * Math.PI,
+                rotSpeed: (Math.random() - 0.5) * 0.05
+            });
+        }
+    }
+
+    function createJetParticles(x, y, angle) {
+        for(let i=0; i<3; i++) {
+            const spread = 0.4;
+            const pAngle = angle + (Math.random() - 0.5) * spread;
+            const speed = CONFIG.gasSpeed * (0.8 + Math.random() * 0.4);
+            
+            particles.push({
+                x: x - Math.cos(angle) * ship.radius, 
+                y: y - Math.sin(angle) * ship.radius,
+                vx: Math.cos(pAngle) * speed + ship.vx,
+                vy: Math.sin(pAngle) * speed + ship.vy,
+                life: 1.0
+            });
+        }
+    }
+
+    // 圆形刚体碰撞解决
+    function resolveCollision(a, b, isShip) {
+        const dx = b.x - a.x;
+        const dy = b.y - a.y;
+        const dist = Math.sqrt(dx*dx + dy*dy);
+        
+        if (dist < a.radius + b.radius) {
+            const overlap = (a.radius + b.radius) - dist;
+            const nx = dx / dist;
+            const ny = dy / dist;
+            
+            const totalMass = a.mass + b.mass;
+            const aRatio = b.mass / totalMass;
+            const bRatio = a.mass / totalMass;
+            
+            a.x -= nx * overlap * aRatio;
+            a.y -= ny * overlap * aRatio;
+            b.x += nx * overlap * bRatio;
+            b.y += ny * overlap * bRatio;
+
+            const relVx = b.vx - a.vx;
+            const relVy = b.vy - a.vy;
+            const velAlongNormal = relVx * nx + relVy * ny;
+
+            if (velAlongNormal < 0) {
+                const j = -(1 + CONFIG.restitution) * velAlongNormal / (1/a.mass + 1/b.mass);
+                const impulseX = j * nx;
+                const impulseY = j * ny;
+
+                a.vx -= impulseX / a.mass;
+                a.vy -= impulseY / a.mass;
+                b.vx += impulseX / b.mass;
+                b.vy += impulseY / b.mass;
+
+                if(isShip) {
+                    if (j > CONFIG.safeImpulse) {
+                        const damage = (j - CONFIG.safeImpulse) * CONFIG.damageScale;
+                        ship.hp = Math.max(0, ship.hp - damage);
+                        state.screenShake = Math.min(20, j * 2);
+                        sfxCrash();
+                    }
+                }
+            }
+        }
+    }
+
+    function update(dt = 1 / 60) {
+        if(state.gameStatus !== 'playing') return;
+
+        state.oxygen -= CONFIG.oxyDepletion * (dt * 60);
+        if (thrustCooldown > 0) thrustCooldown -= dt;
+        if (lowOxygenPulseCooldown > 0) lowOxygenPulseCooldown -= dt;
+        updateMusic(dt);
+
+        // 飞船操作逻辑
+        if (keys.a) ship.angle -= CONFIG.turnSpeed * (dt * 60);
+        if (keys.d) ship.angle += CONFIG.turnSpeed * (dt * 60);
+
+        if ((keys.w || keys.space) && state.fuel > 0) {
+            ship.vx += Math.cos(ship.angle) * (CONFIG.jetForce / ship.mass) * (dt * 60);
+            ship.vy += Math.sin(ship.angle) * (CONFIG.jetForce / ship.mass) * (dt * 60);
+            state.fuel = Math.max(0, state.fuel - CONFIG.fuelCost * (dt * 60));
+            createJetParticles(ship.x, ship.y, ship.angle + Math.PI); 
+            if (thrustCooldown <= 0) {
+                sfxThrust();
+                thrustCooldown = 0.05;
+            }
+        }
+        
+        if (keys.s && state.fuel > 0) {
+            const forwardSpeed = ship.vx * Math.cos(ship.angle) + ship.vy * Math.sin(ship.angle);
+            
+            if (forwardSpeed > 0) {
+                const decel = CONFIG.jetForce * 0.8 / ship.mass * (dt * 60);
+                const actualDecel = Math.min(decel, forwardSpeed); 
+                
+                ship.vx -= Math.cos(ship.angle) * actualDecel;
+                ship.vy -= Math.sin(ship.angle) * actualDecel;
+                state.fuel = Math.max(0, state.fuel - CONFIG.fuelCost * 0.8 * (dt * 60));
+                createJetParticles(ship.x, ship.y, ship.angle); 
+                if (thrustCooldown <= 0) {
+                    sfxBrake();
+                    thrustCooldown = 0.06;
+                }
+            }
+        }
+        
+        // 飞船运动
+        ship.x += ship.vx;
+        ship.y += ship.vy;
+        ship.vx *= Math.pow(CONFIG.friction, dt * 60);
+        ship.vy *= Math.pow(CONFIG.friction, dt * 60);
+
+        // 陨石运动与碰撞
+        for(let i=0; i<state.asteroids.length; i++) {
+            let ast = state.asteroids[i];
+            ast.x += ast.vx;
+            ast.y += ast.vy;
+            ast.rotation += ast.rotSpeed;
+
+            resolveCollision(ship, ast, true);
+
+            for(let j=i+1; j<state.asteroids.length; j++) {
+                resolveCollision(ast, state.asteroids[j], false);
+            }
+        }
+
+        // 震屏衰减
+        if(state.screenShake > 0) state.screenShake *= Math.pow(0.9, dt * 60);
+
+        // 摄像机平滑跟随
+        state.camera.x += (ship.x - state.camera.x) * 0.1 * (dt * 60);
+        state.camera.y += (ship.y - state.camera.y) * 0.1 * (dt * 60);
+
+        // 气体推陨石机制
+        for(let i = particles.length-1; i>=0; i--) {
+            let p = particles[i];
+            p.x += p.vx;
+            p.y += p.vy;
+            p.life -= 0.03 * (dt * 60);
+            
+            let hit = false;
+            for(let j=0; j<state.asteroids.length; j++) {
+                let ast = state.asteroids[j];
+                const dx = p.x - ast.x;
+                const dy = p.y - ast.y;
+                if(dx*dx + dy*dy < ast.radius * ast.radius) {
+                    ast.vx += (p.vx * CONFIG.gasMass) / ast.mass;
+                    ast.vy += (p.vy * CONFIG.gasMass) / ast.mass;
+                    hit = true;
+                    break;
+                }
+            }
+            if(hit || p.life <= 0) particles.splice(i, 1);
+        }
+
+        // UI 更新计算目标距离
+        state.distToHatch = Math.sqrt(
+            Math.pow(ship.x - state.hatchPos.x, 2) + 
+            Math.pow(ship.y - state.hatchPos.y, 2)
+        );
+
+        document.getElementById('hp-fill').style.width = Math.max(0, (ship.hp / ship.maxHp) * 100) + '%';
+        document.getElementById('hp-val').innerText = Math.max(0, Math.ceil(ship.hp)) + '';
+        
+        document.getElementById('oxy-fill').style.width = Math.max(0, (state.oxygen / state.maxOxygen) * 100) + '%';
+        document.getElementById('oxy-val').innerText = Math.max(0, Math.ceil((state.oxygen/state.maxOxygen)*100)) + '%';
+        
+        document.getElementById('fuel-fill').style.width = Math.max(0, (state.fuel / state.maxFuel) * 100) + '%';
+        document.getElementById('fuel-val').innerText = Math.max(0, Math.ceil((state.fuel/state.maxFuel)*100)) + '%';
+        
+        document.getElementById('dist-val').innerText = Math.round(state.distToHatch);
+
+        if (state.oxygen / state.maxOxygen < 0.25 && lowOxygenPulseCooldown <= 0) {
+            sfxWarning();
+            lowOxygenPulseCooldown = 1.2;
+        }
+
+        // 状态判定
+        if(state.distToHatch < CONFIG.safeRadius) {
+            win();
+        } else if(ship.hp <= 0) {
+            fail("HULL DESTROYED (船体结构破裂)");
+        } else if(state.oxygen <= 0) {
+            fail("OXYGEN DEPLETED (维生系统断线)");
+        } else if(state.fuel <= 0 && Math.abs(ship.vx) < 0.1 && Math.abs(ship.vy) < 0.1) {
+            fail("STRANDED (燃料耗尽且失去动能)");
+        }
+    }
+
+    function fail(reason) {
+        if(state.gameStatus === 'failed') return;
+        state.gameStatus = 'failed';
+        stopMusic();
+        sfxLose(); 
+        resTitle.innerText = "MISSION FAILED";
+        resDesc.innerHTML = `${reason}<br><br><span style="font-size:0.9rem;color:#888;">注意: 撞击时的动量变化(冲量)决定了受到的伤害。</span>`;
+        resBtn.innerText = "RETRY SYSTEM";
+        resBtn.onclick = () => { initAudio(); startLevel(state.level); };
+        overlay.style.display = 'flex';
+    }
+
+    function win() {
+        if(state.gameStatus === 'won') return;
+        state.gameStatus = 'won';
+        stopMusic();
+        sfxWin(); 
+        resTitle.innerText = "DOCKING SUCCESS";
+        resDesc.innerText = `LEVEL ${state.level} CLEARED. PROCEEDING TO DEEP SPACE...`;
+        resBtn.innerText = "NEXT LEVEL";
+        resBtn.onclick = () => { initAudio(); startLevel(state.level + 1); };
+        overlay.style.display = 'flex';
+    }
+
+    function draw() {
+        ctx.save();
+        
+        // 震屏效果
+        if(state.screenShake > 0.5) {
+            const dx = (Math.random() - 0.5) * state.screenShake;
+            const dy = (Math.random() - 0.5) * state.screenShake;
+            ctx.translate(dx, dy);
+        }
+
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        
+        const camX = state.camera.x;
+        const camY = state.camera.y;
+        const centerX = canvas.width / 2;
+        const centerY = canvas.height / 2;
+
+        // 黑白星空
+        ctx.fillStyle = "#ffffff";
+        state.stars.forEach(s => {
+            let sx = (s.x - camX * 0.1);
+            let sy = (s.y - camY * 0.1);
+            sx = ((sx + 3000) % 6000) - 3000;
+            sy = ((sy + 3000) % 6000) - 3000;
+            
+            ctx.globalAlpha = s.alpha;
+            ctx.fillRect(sx + centerX, sy + centerY, s.size, s.size); 
+        });
+        ctx.globalAlpha = 1.0;
+
+        // 目标罗盘指示器(几何线框)
+        const dx = state.hatchPos.x - ship.x;
+        const dy = state.hatchPos.y - ship.y;
+        const angleToHatch = Math.atan2(dy, dx);
+        
+        ctx.save();
+        ctx.translate(centerX, centerY);
+        ctx.rotate(angleToHatch);
+        ctx.strokeStyle = "rgba(255, 255, 255, 0.3)";
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(100, 0);
+        ctx.lineTo(80, -10);
+        ctx.lineTo(80, 10);
+        ctx.closePath();
+        ctx.stroke();
+        
+        // 距离刻度
+        ctx.beginPath();
+        ctx.moveTo(110, 0);
+        ctx.lineTo(110 + Math.min(state.distToHatch/10, 50), 0);
+        ctx.stroke();
+        ctx.restore();
+
+        // 绘制目标空间站 (纯几何体)
+        ctx.save();
+        ctx.translate(state.hatchPos.x - camX + centerX, state.hatchPos.y - camY + centerY);
+        ctx.strokeStyle = '#fff';
+        ctx.lineWidth = 2;
+        
+        // 外接圆环 (虚线)
+        ctx.setLineDash([10, 15]);
+        ctx.beginPath();
+        ctx.arc(0, 0, CONFIG.safeRadius, 0, Math.PI*2);
+        ctx.stroke();
+        ctx.setLineDash([]);
+        
+        // 核心对接口
+        ctx.strokeRect(-40, -40, 80, 80);
+        ctx.beginPath(); ctx.moveTo(-40, -40); ctx.lineTo(-20, -20); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(40, -40); ctx.lineTo(20, -20); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(-40, 40); ctx.lineTo(-20, 20); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(40, 40); ctx.lineTo(20, 20); ctx.stroke();
+        ctx.strokeRect(-20, -20, 40, 40);
+        
+        ctx.fillStyle = '#fff';
+        ctx.font = '14px Courier New';
+        ctx.textAlign = 'center';
+        ctx.fillText("[AIRLOCK]", 0, 65);
+        ctx.restore();
+
+        // 绘制陨石 (线框)
+        ctx.lineWidth = 1.5;
+        state.asteroids.forEach(ast => {
+            ctx.save();
+            ctx.translate(ast.x - camX + centerX, ast.y - camY + centerY);
+            ctx.rotate(ast.rotation);
+            
+            ctx.fillStyle = '#000'; 
+            ctx.strokeStyle = '#fff';
+            
+            ctx.beginPath();
+            ctx.moveTo(ast.vertices[0].x, ast.vertices[0].y);
+            for(let i=1; i<ast.vertices.length; i++) {
+                ctx.lineTo(ast.vertices[i].x, ast.vertices[i].y);
+            }
+            ctx.closePath();
+            ctx.fill();
+            ctx.stroke();
+            
+            // 陨石内部简单的修饰线
+            ctx.beginPath();
+            ctx.moveTo(ast.vertices[0].x, ast.vertices[0].y);
+            ctx.lineTo(ast.vertices[Math.floor(ast.vertices.length/2)].x, ast.vertices[Math.floor(ast.vertices.length/2)].y);
+            ctx.strokeStyle = 'rgba(255,255,255,0.3)';
+            ctx.stroke();
+
+            ctx.restore();
+        });
+
+        // 绘制喷气粒子 (极简线条)
+        ctx.strokeStyle = '#fff';
+        ctx.lineWidth = 1;
+        particles.forEach(p => {
+            ctx.globalAlpha = p.life;
+            ctx.beginPath();
+            ctx.moveTo(p.x - camX + centerX, p.y - camY + centerY);
+            ctx.lineTo(p.x - p.vx - camX + centerX, p.y - p.vy - camY + centerY);
+            ctx.stroke();
+        });
+        ctx.globalAlpha = 1.0;
+
+        // 绘制飞船 (几何三角)
+        ctx.save();
+        ctx.translate(ship.x - camX + centerX, ship.y - camY + centerY);
+        ctx.rotate(ship.angle);
+        
+        ctx.strokeStyle = '#fff';
+        ctx.fillStyle = '#000';
+        ctx.lineWidth = 2;
+        
+        // 飞船主体
+        ctx.beginPath();
+        ctx.moveTo(15, 0);          
+        ctx.lineTo(-12, -10);       
+        ctx.lineTo(-6, 0);          
+        ctx.lineTo(-12, 10);        
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+
+        // 引擎点火视觉反馈
+        if ((keys.w || keys.space) && state.fuel > 0) {
+            ctx.beginPath();
+            ctx.moveTo(-6, 0);
+            ctx.lineTo(-20 + Math.random()*5, 0);
+            ctx.stroke();
+        }
+        if (keys.s && state.fuel > 0) {
+            // 前侧逆向推进器
+            ctx.beginPath(); ctx.moveTo(5, -5); ctx.lineTo(15, -15); ctx.stroke();
+            ctx.beginPath(); ctx.moveTo(5, 5); ctx.lineTo(15, 15); ctx.stroke();
+        }
+
+        ctx.restore();
+        ctx.restore(); // 结束震屏 save
+
+        // 绘制战术星图
+        if (state.showMap) {
+            drawMap();
+        }
+    }
+
+    function drawMap() {
+        ctx.save();
+        const cw = canvas.width;
+        const ch = canvas.height;
+        const cx = cw / 2;
+        const cy = ch / 2;
+
+        // 星图半透明遮罩层
+        ctx.fillStyle = 'rgba(0, 0, 0, 0.85)';
+        ctx.fillRect(0, 0, cw, ch);
+
+        // 自适应缩放比例计算
+        const viewRadius = Math.max(state.distToHatch * 1.2, 2000); 
+        const mapRadius = Math.min(cw, ch) * 0.4; 
+        const scale = mapRadius / viewRadius;
+
+        // 雷达边界
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.4)';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.arc(cx, cy, mapRadius, 0, Math.PI * 2);
+        ctx.stroke();
+
+        // 雷达准星网格
+        ctx.setLineDash([5, 5]);
+        ctx.beginPath();
+        ctx.moveTo(cx, cy - mapRadius); ctx.lineTo(cx, cy + mapRadius);
+        ctx.moveTo(cx - mapRadius, cy); ctx.lineTo(cx + mapRadius, cy);
+        ctx.stroke();
+        ctx.setLineDash([]);
+
+        // 绘制范围内的陨石
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.6)';
+        state.asteroids.forEach(ast => {
+            const dx = ast.x - ship.x;
+            const dy = ast.y - ship.y;
+            if(dx*dx + dy*dy < viewRadius*viewRadius) {
+                ctx.beginPath();
+                ctx.arc(cx + dx * scale, cy + dy * scale, Math.max(1.5, ast.radius * scale), 0, Math.PI*2);
+                ctx.fill();
+            }
+        });
+
+        // 绘制目标舱口
+        const tdx = state.hatchPos.x - ship.x;
+        const tdy = state.hatchPos.y - ship.y;
+        if(tdx*tdx + tdy*tdy <= viewRadius*viewRadius) {
+            const pulse = Math.abs(Math.sin(Date.now() / 300));
+            ctx.strokeStyle = `rgba(255, 255, 255, ${0.4 + 0.6 * pulse})`;
+            ctx.lineWidth = 2;
+            ctx.strokeRect(cx + tdx * scale - 6, cy + tdy * scale - 6, 12, 12);
+            ctx.fillStyle = '#fff';
+            ctx.font = '12px Courier New';
+            ctx.textAlign = 'center';
+            ctx.fillText("[TARGET]", cx + tdx * scale, cy + tdy * scale - 12);
+        }
+
+        // 绘制中心飞船 (自己)
+        ctx.save();
+        ctx.translate(cx, cy);
+        ctx.rotate(ship.angle);
+        ctx.fillStyle = '#fff';
+        ctx.beginPath();
+        ctx.moveTo(6, 0); ctx.lineTo(-4, -4); ctx.lineTo(-4, 4);
+        ctx.closePath();
+        ctx.fill();
+        ctx.restore();
+
+        // 星图标题
+        ctx.fillStyle = '#fff';
+        ctx.font = 'bold 16px Courier New';
+        ctx.textAlign = 'center';
+        ctx.fillText("TACTICAL MAP - [M] TO CLOSE", cx, cy - mapRadius - 20);
+
+        ctx.restore();
+    }
+
+    function gameLoop() {
+        update(1 / 60);
+        draw();
+        requestAnimationFrame(gameLoop);
+    }
+
+    function renderGameToText() {
+        const payload = {
+            coordinateSystem: "origin at world center start, +x right, +y down",
+            mode: state.gameStatus,
+            level: state.level,
+            ship: {
+                x: Number(ship.x.toFixed(1)),
+                y: Number(ship.y.toFixed(1)),
+                vx: Number(ship.vx.toFixed(2)),
+                vy: Number(ship.vy.toFixed(2)),
+                angle: Number(ship.angle.toFixed(2)),
+                hp: Number(ship.hp.toFixed(1))
+            },
+            resources: {
+                oxygen: Number(state.oxygen.toFixed(1)),
+                fuel: Number(state.fuel.toFixed(1))
+            },
+            target: {
+                x: Number(state.hatchPos.x.toFixed(1)),
+                y: Number(state.hatchPos.y.toFixed(1)),
+                distance: Number(state.distToHatch.toFixed(1)),
+                safeRadius: CONFIG.safeRadius
+            },
+            mapOpen: state.showMap,
+            asteroids: state.asteroids.slice(0, 8).map(ast => ({
+                x: Number(ast.x.toFixed(1)),
+                y: Number(ast.y.toFixed(1)),
+                vx: Number(ast.vx.toFixed(2)),
+                vy: Number(ast.vy.toFixed(2)),
+                radius: Number(ast.radius.toFixed(1))
+            }))
+        };
+        return JSON.stringify(payload);
+    }
+
+    window.render_game_to_text = renderGameToText;
+    window.advanceTime = (ms) => {
+        const steps = Math.max(1, Math.round(ms / (1000 / 60)));
+        const dt = ms / 1000 / steps;
+        for (let i = 0; i < steps; i++) update(dt);
+        draw();
+    };
+
+    window.addEventListener('resize', resize);
+    init();
+</script>
+</body>
+</html>

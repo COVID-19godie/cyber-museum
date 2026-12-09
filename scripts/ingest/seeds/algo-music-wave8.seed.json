@@ -1,0 +1,628 @@
+{
+  "wave": "wave8",
+  "branch": "algorithms",
+  "tagLabel": "Audio & Synthesis",
+  "zoneTags": {
+    "algorithmic-music-audio": "电子合成音与数字音乐"
+  },
+  "note": "algo-music-audio 批次：声学理论 → 合成方法 → 效果处理 → 编解码 → MIR → 算法作曲 → 神经音频。音频领域同名词极多（Chorus/Flanger/Tracker/Sampler），必须逐条读 description 核对。",
+  "items": [
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "脉冲编码调制（PCM）",
+      "en": "Pulse-code modulation",
+      "year": 1937,
+      "summary": "把连续声波切成等间隔样本并量化成二进制，是此后一切数字音频的原料形态。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "奈奎斯特-香农采样定理",
+      "en": "Nyquist–Shannon sampling theorem",
+      "year": 1928,
+      "summary": "证明带限信号可由两倍最高频率的采样无损重建，为数字录音划定了不可逾越的频率上限。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "心理声学",
+      "en": "Psychoacoustics",
+      "year": 1930,
+      "summary": "研究人耳如何感知频率、响度与掩蔽，是所有有损音频压缩算法的理论前提。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "听觉掩蔽效应",
+      "en": "Auditory masking",
+      "year": 1924,
+      "summary": "强音附近的弱音在感知上消失，压缩编码据此直接丢弃「听不见」的频段。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "等响曲线",
+      "en": "Equal-loudness contour",
+      "year": 1933,
+      "summary": "刻画不同频率在同等声压下听起来响度不同，是响度归一化与助听器验配的基础曲线。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "离散傅里叶变换",
+      "en": "Discrete Fourier transform",
+      "year": 1965,
+      "summary": "把有限长离散信号在时域与频域间精确互换，频谱编辑、滤波与声码器都建立在它之上。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "短时傅里叶变换",
+      "en": "Short-time Fourier transform",
+      "year": 1946,
+      "summary": "用滑动窗把非平稳声音切成准平稳片段再做频谱分析，语谱图与相位声码器的共同起点。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "相位声码器",
+      "en": "Phase vocoder",
+      "year": 1966,
+      "summary": "在 STFT 域内估计并累积相位，使声音可在不改变音高的前提下拉伸时间，是时间伸缩的经典解法。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "线性预测编码（LPC）",
+      "en": "Linear predictive coding",
+      "year": 1966,
+      "summary": "用过去样本的线性组合预测当前样本，只传预测系数即可合成语音，是 1970 年代语音压缩的主流。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "自适应差分脉码调制（ADPCM）",
+      "en": "Adaptive differential pulse-code modulation",
+      "year": 1973,
+      "summary": "只编码相邻样本的差值并自适应调整量化步长，在同等码率下显著优于 PCM。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "抖动与噪声整形",
+      "en": "Noise shaping",
+      "year": 1960,
+      "summary": "把量化噪声推向人耳不敏感的频段，用听感换位深，是 1-bit 与高位深转换的关键工艺。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "加法合成",
+      "en": "Additive synthesis",
+      "year": 1960,
+      "summary": "把声音拆成一组正弦分音再叠加，傅里叶理论最直接的乐器实现，管风琴音色的数字翻版。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "减法合成",
+      "en": "Subtractive synthesis",
+      "year": 1960,
+      "summary": "用滤波器削减富含谐波的振荡器音色，模拟模拟合成器的核心路径，也是「拧旋钮」美学的来源。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "物理建模合成",
+      "en": "Physical modelling synthesis",
+      "year": 1980,
+      "summary": "用方程或波导模拟弦、管、膜的振动，让合成音具备真实乐器的演奏响应而非静态采样。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "数字波导合成",
+      "en": "Digital waveguide synthesis",
+      "year": 1985,
+      "summary": "用延迟线与低通滤波器模拟行波在管弦中的传播，是 Karplus-Strong 的一般化形式。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "采样合成",
+      "en": "Sample-based synthesis",
+      "year": 1979,
+      "summary": "播放录制的真实乐器采样并按音高移调，用存储换真实度，1980 年代数字合成器的主流方案。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "环形调制",
+      "en": "Ring modulation",
+      "year": 1930,
+      "summary": "把两路信号相乘产生和频与差频，得到金属化、非谐和的音色，科幻音效的经典配方。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "低频振荡器（LFO）",
+      "en": "Low-frequency oscillation",
+      "year": 1960,
+      "summary": "用听不见的慢速波形调制音高、音量或滤波，制造颤音、震音与自动哇音。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "ADSR 包络",
+      "en": "Envelope",
+      "year": 1960,
+      "summary": "用起音、衰减、延持、释放四段描述音量随时间的变化，是合成器「手感」的核心参数。",
+      "qid": "Q290667"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "颤音",
+      "en": "Vibrato",
+      "year": 1600,
+      "summary": "周期性微调音高以增加表现力，人声与小提琴的天然技巧，后被做成合成器的标准调制。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "震音",
+      "en": "Tremolo",
+      "year": 1600,
+      "summary": "周期性调制音量而非音高，从古典弦乐的弓法到电吉他的音箱效果都依赖它。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "混响",
+      "en": "Reverberation",
+      "year": 1900,
+      "summary": "声音在空间中多次反射后的余响，从物理厅堂到卷积脉冲响应，塑造「空间感」的第一要素。",
+      "qid": "Q468809"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "卷积混响",
+      "en": "Convolution reverb",
+      "year": 1999,
+      "summary": "用真实空间的脉冲响应对干声做卷积，把「去过大教堂」变成可加载的一条 IR 文件。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "合唱效果",
+      "en": "Chorus effect",
+      "year": 1970,
+      "summary": "把延迟并轻微调制过的副本与原声混合，模拟多件乐器齐奏的厚度。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "移相效果",
+      "en": "Phaser",
+      "year": 1970,
+      "summary": "用可变全通滤波器制造移动的陷波，听感比镶边更柔和的扫频效果。",
+      "qid": "Q1551588"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "失真",
+      "en": "Distortion",
+      "year": 1950,
+      "summary": "过载削波产生新的谐波，从电吉他音箱的「意外」变成摇滚乐的音响本体。",
+      "qid": "Q3710450"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "动态范围压缩",
+      "en": "Dynamic range compression",
+      "year": 1930,
+      "summary": "自动降低超过阈值的音量，缩小动态以适配广播与流媒体，也带来了「响度战争」。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "噪声门",
+      "en": "Noise gate",
+      "year": 1960,
+      "summary": "低于阈值即静音，抑制底噪与串音，是鼓组录音与吉他高增益音色的必备工具。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "均衡器",
+      "en": "Equalizer",
+      "year": 1930,
+      "summary": "分频段增减能量以修正音色或补偿房间声学，从无源网络演化到参量数字滤波。",
+      "qid": "Q828419"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "音高修正（Auto-Tune）",
+      "en": "Auto-Tune",
+      "year": 1997,
+      "summary": "实时检测基频并拉回最近音高，本为修音工具，却被当作「人声乐器」重塑了流行音乐的声音。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "头相关传输函数（HRTF）",
+      "en": "Head-related transfer function",
+      "year": 1990,
+      "summary": "描述声波经头部与耳廓散射后的滤波特性，是耳机虚拟环绕声的数学核心。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "高保真立体声重放（Ambisonics）",
+      "en": "Ambisonics",
+      "year": 1970,
+      "summary": "用球谐函数分解声场并按声道重放，是全景声与 VR 空间音频的统一表示。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "波场合成",
+      "en": "Wave field synthesis",
+      "year": 1988,
+      "summary": "用扬声器阵列重建整个声场的波前，听众可在其中走动而不失去定位。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "双耳录音",
+      "en": "Binaural recording",
+      "year": 1970,
+      "summary": "用仿真人头或耳内麦克风录制，耳机回放时重现真实的空间定位线索。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "鸡尾酒会效应",
+      "en": "Cocktail party effect",
+      "year": 1953,
+      "summary": "人耳能从嘈杂混响中锁定单一说话人，这一能力至今是语音分离算法的对标目标。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "舍帕德音调",
+      "en": "Shepard tone",
+      "year": 1964,
+      "summary": "由八度叠置的正弦分音构成的无限上升错觉，说明音高感知是相对的而非绝对的。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "音色",
+      "en": "Timbre",
+      "year": 1960,
+      "summary": "区分同一音高的不同乐器，由频谱包络、起音瞬态与时间演化共同决定。",
+      "qid": "Q176501"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "十二平均律",
+      "en": "Equal temperament",
+      "year": 1584,
+      "summary": "把八度等分为十二个半音，用微小音准误差换取任意转调自由，是现代乐器调律的默认体制。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "纯律",
+      "en": "Just intonation",
+      "year": 1500,
+      "summary": "以简单整数频率比构建音程，和声最纯净却无法自由转调，与平均律构成永恒张力。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "音分",
+      "en": "Cent",
+      "year": 1885,
+      "summary": "把半音再分为 100 份的对数音程单位，让音准偏差可以被精确描述。",
+      "qid": "Q724178"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "MP3 音频编码",
+      "en": "MP3",
+      "year": 1993,
+      "summary": "利用听觉掩蔽丢弃听不见的频段，把 CD 音频压到十分之一，直接催生了数字音乐产业。",
+      "qid": "Q42591"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "高级音频编码（AAC）",
+      "en": "Advanced Audio Coding",
+      "year": 1997,
+      "summary": "MP3 的后继标准，在同等码率下质量更优，成为流媒体与移动设备的默认编码。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "FLAC 无损压缩",
+      "en": "FLAC",
+      "year": 2001,
+      "summary": "用线性预测与熵编码无损压缩音频，开源且可流式解码，是归档与 Hi-Fi 场景的通行格式。",
+      "qid": "Q219848",
+      "accept": true,
+      "note": "Q219848 的英文标签是「Free Lossless Audio Codec」，缩写 FLAC 无法通过字面校验，人工核对后接受"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "Ogg Vorbis",
+      "en": "Vorbis",
+      "year": 2000,
+      "summary": "完全免费无专利的感知编码，随开源软件生态普及，终结了 MP3 的专利收费时代。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "Opus 音频编码",
+      "en": "Opus (audio format)",
+      "year": 2012,
+      "summary": "融合 SILK 与 CELT 两条路径，在 6–510 kbps 全码率段表现优异，是 WebRTC 与 VoIP 的默认编码。",
+      "qid": "Q14946150",
+      "accept": true,
+      "page": "https://www.rfc-editor.org/rfc/rfc6716",
+      "note": "Wikidata 无 Opus 编解码实体，Q14946150 即 RFC 6716（Opus 定义），官方页直接指回 IETF 原文"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "音频指纹",
+      "en": "Acoustic fingerprint",
+      "year": 2002,
+      "summary": "把音频压缩成对噪声鲁棒的短指纹以做快速检索，Shazam 用它把「听歌识曲」变成一秒内的事。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "音乐信息检索",
+      "en": "Music information retrieval",
+      "year": 2000,
+      "summary": "从音频或乐谱中自动提取节拍、调性、和弦与结构，是音乐推荐与版权识别的方法论总称。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "独立成分分析（ICA）",
+      "en": "Independent component analysis",
+      "year": 1982,
+      "summary": "在统计独立的假设下解混多路观测信号，是「鸡尾酒会问题」最早的可用算法。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "非负矩阵分解（NMF）",
+      "en": "Non-negative matrix factorization",
+      "year": 1994,
+      "summary": "把幅度谱分解为非负基与激活，天然对应「音色模板 + 何时出现」，曾是音源分离的主力。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "自动音乐转录",
+      "en": "Automatic music transcription",
+      "year": 1970,
+      "summary": "把音频转成音符与乐谱，复音与踏板噪声使其长期是 MIR 中最难的任务之一。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "MIDI 2.0",
+      "en": "MIDI 2.0",
+      "year": 2020,
+      "summary": "用 16 位分辨率与双向属性交换取代 1983 年的 7 位单向协议，让控制器能表达细微演奏意图。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "Open Sound Control",
+      "en": "Open Sound Control",
+      "year": 1997,
+      "summary": "用 UDP 与命名空间地址传输音乐控制数据，摆脱 MIDI 的时代局限，是 Max 与 SuperCollider 的通用语。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "数字音频工作站",
+      "en": "Digital audio workstation",
+      "year": 1978,
+      "summary": "把录音、剪辑、混音与 MIDI 编排集成在一个时间轴上，重塑了音乐制作的组织方式。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "VST 插件标准",
+      "en": "Virtual Studio Technology",
+      "year": 1996,
+      "summary": "Steinberg 定义的音频插件接口，让效果器与合成器脱离硬件成为可安装的软件模块。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "Csound 合成语言",
+      "en": "Csound",
+      "year": 1985,
+      "summary": "把 Music-N 的管弦乐/乐谱二分结构搬到个人电脑，是计算机音乐教学的通用语。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "Max/MSP 图形化编程",
+      "en": "Max/MSP",
+      "year": 1988,
+      "summary": "用连线代替代码搭建实时音频与交互系统，成为电子音乐与新媒体艺术的创作环境。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "Pure Data",
+      "en": "Pure Data",
+      "year": 1996,
+      "summary": "Miller Puckette 的开源图形化音频编程环境，把 Max 的思想带进自由软件与嵌入式设备。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "SuperCollider",
+      "en": "SuperCollider",
+      "year": 1996,
+      "summary": "把 Smalltalk 式面向对象语言与实时音频服务器分离，长期是算法作曲与现场编码的首选。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "Sonic Pi",
+      "en": "Sonic Pi",
+      "year": 2014,
+      "summary": "以 Ruby 方言做音乐现场编码，专为教学与课堂设计，让编程与作曲在同一处发生。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "音乐追踪器（Tracker）",
+      "en": "Music tracker",
+      "year": 1987,
+      "summary": "以纵向音轨网格逐行编排采样与效果命令，是 demoscene 与芯片音乐的制作范式。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "SoundFont 采样库格式",
+      "en": "SoundFont",
+      "year": 1996,
+      "summary": "把采样、循环点与调制参数打包成可交换的音色库，让声卡与软件共享同一套乐器定义。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "音乐音序器",
+      "en": "Music sequencer",
+      "year": 1940,
+      "summary": "以时间轴记录并回放音符事件，从纸带控制的自动钢琴到今天的钢琴卷帘窗，形态变了逻辑没变。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "算法作曲",
+      "en": "Algorithmic composition",
+      "year": 1950,
+      "summary": "用规则、随机过程或搜索生成音乐，从十二音矩阵到马尔可夫链再到神经网络，一直是「创作能否被形式化」的试验场。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "MUSIC-N 声音合成语言",
+      "en": "MUSIC-N",
+      "year": 1957,
+      "summary": "Max Mathews 在贝尔实验室写下的第一个计算机音乐语言族，把合成抽象为「管弦乐 + 乐谱」两段结构。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "Illiac 组曲",
+      "en": "Illiac Suite",
+      "year": 1957,
+      "summary": "Hiller 与 Isaacson 用规则系统生成的第一部计算机作曲弦乐四重奏，宣告算法进入作曲厅。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "生成音乐",
+      "en": "Generative music",
+      "year": 1960,
+      "summary": "让系统在规则内持续产出不重复的音乐，从 Eno 的环境音装置到今天的实时生成模型。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "十二音技法",
+      "en": "Twelve-tone technique",
+      "year": 1921,
+      "summary": "勋伯格以音级序列取代调性中心，把作曲变成对音列的操作，是算法思维的先声。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "Tacotron 端到端语音合成",
+      "en": "Tacotron",
+      "year": 2017,
+      "summary": "序列到序列地把文本直接映射为声谱图，去掉拼接与规则前端，TTS 由此进入神经网络时代。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "NSynth 神经音频合成",
+      "en": "NSynth",
+      "year": 2017,
+      "summary": "用 WaveNet 自编码器学习音符嵌入，在音色空间中插值即可造出现实中不存在的乐器。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "HiFi-GAN 声码器",
+      "en": "HiFi-GAN",
+      "year": 2020,
+      "summary": "用多周期判别器训练生成器，在单卡上实时合成高保真语音，成为 TTS 流水线的标准末级。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "MusicLM 文本到音乐",
+      "en": "MusicLM",
+      "year": 2023,
+      "summary": "把文本描述与音频 token 对齐，用层次化序列建模生成分钟级音乐，开启「用一句话作曲」。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "MusicGen 可控音乐生成",
+      "en": "MusicGen",
+      "year": 2023,
+      "summary": "在单阶段 Transformer 上以码本交错的并行解码生成音乐，可按旋律或和弦条件控制输出。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "wav2vec 2.0 自监督语音表示",
+      "en": "wav2vec 2.0",
+      "year": 2020,
+      "summary": "在未标注语音上用对比学习预训练，把表征学习从文本搬到声波，大幅压低语音识别的标注成本。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "分贝",
+      "en": "Decibel",
+      "year": 1928,
+      "summary": "用对数比值度量声压与功率，让人耳跨十几个数量级的感知范围压缩到 0–140 的可读刻度。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "A 计权",
+      "en": "A-weighting",
+      "year": 1937,
+      "summary": "按人耳对低频与高频不敏感的特性加权，使声级计读数贴近主观响度，噪声法规的通用口径。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "立体声",
+      "en": "Stereophonic sound",
+      "year": 1931,
+      "summary": "用两个及以上声道携带空间差异，让听众在扬声器之间听到声源的位置，唱片工业的第一场空间革命。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "离散余弦变换（DCT）",
+      "en": "Discrete cosine transform",
+      "year": 1974,
+      "summary": "只用余弦基的实值变换，能量集中特性使其成为 JPEG 与音频编码的核心工具。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "改进离散余弦变换（MDCT）",
+      "en": "Modified discrete cosine transform",
+      "year": 1987,
+      "summary": "带重叠与混叠抵消的临界采样滤波器组，MP3、AAC 与 Opus 的频域引擎。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "倒谱",
+      "en": "Cepstrum",
+      "year": 1963,
+      "summary": "对频谱再取一次对数傅里叶变换，把「激励」与「声道滤波」分离，是基频检测与音色建模的经典工具。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "梅尔频率倒谱系数（MFCC）",
+      "en": "Mel-frequency cepstrum",
+      "year": 1980,
+      "summary": "按人耳非线性频率刻度压缩频谱包络，语音识别三十年不变的特征向量。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "频谱图",
+      "en": "Spectrogram",
+      "year": 1940,
+      "summary": "把声音的时频能量画成图，语音学、鸟鸣识别与音乐分析共用的一张「声音地形图」。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "窗函数",
+      "en": "Window function",
+      "year": 1940,
+      "summary": "在截断信号时平滑两端以抑制频谱泄漏，汉宁窗与汉明窗是每一次 FFT 分析的默认前缀。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "抗混叠滤波器",
+      "en": "Anti-aliasing filter",
+      "year": 1950,
+      "summary": "在采样前滤除高于奈奎斯特频率的成分，否则高频会「折叠」成听不见来源的假音。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "自适应滤波器",
+      "en": "Adaptive filter",
+      "year": 1960,
+      "summary": "按误差反馈实时调整系数，回声消除、主动降噪与信道均衡的共同数学结构。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "回声消除",
+      "en": "Echo cancellation",
+      "year": 1960,
+      "summary": "用自适应滤波估计房间回声并从麦克风信号中减去，免提通话与视频会议能用的前提。"
+    },
+    {
+      "zone": "algorithmic-music-audio",
+      "zh": "降噪",
+      "en": "Noise reduction",
+      "year": 1950,
+      "summary": "从谱减法到深度掩码，压抑稳态噪声而保留语音，是所有录音与通信链路的末端工序。"
+    }
+  ]
+}

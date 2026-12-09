@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>波动：波纹防线 (Wave Defender)</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --flat-red: #ff4d4f;
+            --flat-blue: #40a9ff;
+            --white: #ffffff;
+            --ui-text: #888888;
+        }
+
+        * {
+            box-sizing: border-box;
+            user-select: none;
+            -webkit-touch-callout: none;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background-color: var(--bg-color);
+            color: var(--white);
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            overflow: hidden;
+            touch-action: none;
+        }
+
+        #game-container {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        canvas {
+            display: block;
+            width: 100%;
+            flex-grow: 1;
+            max-height: calc(100% - 120px); 
+        }
+
+        /* UI Overlays */
+        #hud {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            right: 20px;
+            display: flex;
+            justify-content: space-between;
+            pointer-events: none;
+            z-index: 10;
+        }
+
+        .hud-stat {
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: var(--ui-text);
+        }
+
+        #score {
+            color: var(--white);
+        }
+
+        #combo {
+            color: var(--flat-blue);
+            font-size: 1.5rem;
+            opacity: 0;
+            transition: opacity 0.2s;
+            font-weight: bold;
+        }
+        #combo.active { opacity: 1; }
+
+        .song-title-hud {
+            position: absolute;
+            top: 60px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: var(--ui-text);
+            font-size: 1.2rem;
+            letter-spacing: 2px;
+        }
+
+        /* Controls / Generators */
+        #controls {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            height: 120px;
+            display: flex;
+            background: #1a1a1a;
+            padding: 15px 20px;
+            gap: 20px;
+            z-index: 20;
+            border-top: 1px solid #333;
+        }
+
+        .generator-btn {
+            flex: 1;
+            background: #2a2a2a;
+            border-radius: 12px;
+            color: var(--flat-blue);
+            font-size: 1.1rem;
+            font-weight: 500;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.1s;
+        }
+
+        .generator-btn:active, .generator-btn.pressed {
+            transform: scale(0.97);
+            background: #333;
+            color: var(--white);
+        }
+
+        .wave-icon {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        /* Screens */
+        .screen {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(18, 18, 18, 0.98);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 30;
+            transition: opacity 0.3s;
+        }
+
+        .hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin: 0 0 10px 0;
+            color: var(--white);
+            font-weight: 600;
+            text-align: center;
+        }
+
+        p.desc {
+            max-width: 500px;
+            text-align: center;
+            line-height: 1.6;
+            color: #888;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+
+        .song-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            width: 100%;
+            max-width: 320px;
+        }
+
+        .btn-song {
+            padding: 16px 20px;
+            font-size: 1.1rem;
+            background: #2a2a2a;
+            color: var(--white);
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .btn-song:hover {
+            background: #333;
+        }
+
+        .keyboard-hint {
+            margin-top: 30px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+        
+        #hp-container {
+            display: flex;
+            gap: 6px;
+            margin-top: 4px;
+        }
+        .hp-heart {
+            color: var(--flat-red);
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+
+<div id="game-container">
+    <canvas id="game-canvas"></canvas>
+
+    <div id="hud">
+        <div>
+            <div class="hud-stat">基地耐久</div>
+            <div id="hp-container"></div>
+        </div>
+        <div class="song-title-hud" id="hud-song-title"></div>
+        <div style="text-align: right;">
+            <div class="hud-stat">能量: <span id="score">0</span></div>
+            <div id="combo">Combo x<span id="combo-val">0</span></div>
+        </div>
+    </div>
+
+    <div id="controls">
+        <div class="generator-btn" id="btn-valley" onmousedown="emitBlueWave('valley')" ontouchstart="emitBlueWave('valley')">
+            <div class="wave-icon">凹</div>
+            <div>发射反相波 (S键 / ↓)</div>
+        </div>
+        <div class="generator-btn" id="btn-peak" onmousedown="emitBlueWave('peak')" ontouchstart="emitBlueWave('peak')">
+            <div class="wave-icon">凸</div>
+            <div>发射反相波 (W键 / ↑)</div>
+        </div>
+    </div>
+
+    <!-- Start Screen -->
+    <div id="screen-start" class="screen">
+        <h1>波动：防线音轨</h1>
+        <p class="desc">
+            当红色狂暴波浪抵达右侧防线时，发射<b>完全相反</b>的蓝波。<br>
+            凸波(波峰) 需要用 凹波(波谷) 抵消。<br>
+            完美的抵消会奏响乐曲的音符，按错则会导致波浪威力翻倍！
+        </p>
+        <div class="song-list">
+            <button class="btn-song" onclick="startGame('star')">
+                <span>⭐ 小星星变奏曲</span> <span>BPM 100</span>
+            </button>
+            <button class="btn-song" onclick="startGame('ode')">
+                <span>🎵 欢乐颂</span> <span>BPM 120</span>
+            </button>
+            <button class="btn-song" onclick="startGame('fate')">
+                <span>🔥 命运交响曲</span> <span>BPM 140</span>
+            </button>
+        </div>
+        <div class="keyboard-hint">电脑玩家请使用 ↑ 和 ↓ 方向键，或 W / S 键</div>
+    </div>
+
+    <!-- Game Over / Victory Screen -->
+    <div id="screen-end" class="screen hidden">
+        <h1 id="end-title">防线崩溃</h1>
+        <p class="desc" style="font-size: 1.5rem;">最终得分: <span id="final-score" style="color: #fff; font-weight: bold;">0</span></p>
+        <button class="btn-song" style="justify-content: center; width: 200px;" onclick="returnToMenu()">返回曲库</button>
+    </div>
+</div>
+
+<script>
+    // --- Music Data (Beatmaps) ---
+    // Frequency map for standard notes
+    const PITCH = {
+        'C4': 261.63, 'D4': 293.66, 'Eb4': 311.13, 'E4': 329.63, 'F4': 349.23, 
+        'G4': 392.00, 'A4': 440.00, 'B4': 493.88, 'C5': 523.25, 'D5': 587.33, 'E5': 659.25
+    };
+
+    // Note format: "Pitch-DurationBeats"
+    const SONGS = {
+        'star': {
+            name: "小星星",
+            bpm: 100,
+            speed: 350,
+            melody: "C4,C4,G4,G4,A4,A4,G4-2,F4,F4,E4,E4,D4,D4,C4-2"
+        },
+        'ode': {
+            name: "欢乐颂",
+            bpm: 120,
+            speed: 400,
+            melody: "E4,E4,F4,G4,G4,F4,E4,D4,C4,C4,D4,E4,E4-1.5,D4-0.5,D4-2,E4,E4,F4,G4,G4,F4,E4,D4,C4,C4,D4,E4,D4-1.5,C4-0.5,C4-2"
+        },
+        'fate': {
+            name: "命运 (贝多芬)",
+            bpm: 140,
+            speed: 500,
+            melody: "G4-0.5,G4-0.5,G4-0.5,Eb4-2.5,p-0.5,F4-0.5,F4-0.5,F4-0.5,D4-2.5"
+        }
+    };
+
+    // --- Audio System (Web Audio API) ---
+    const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    const masterGain = audioCtx.createGain();
+    masterGain.gain.value = 0.5;
+    masterGain.connect(audioCtx.destination);
+
+    const sounds = {
+        playNote: (freq) => {
+            if(audioCtx.state === 'suspended') audioCtx.resume();
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            
+            // Add a slight filter for a warmer synthesizer sound
+            const filter = audioCtx.createBiquadFilter();
+            filter.type = 'lowpass';
+            filter.frequency.setValueAtTime(2000, audioCtx.currentTime);
+            filter.frequency.exponentialRampToValueAtTime(500, audioCtx.currentTime + 0.5);
+
+            osc.connect(filter);
+            filter.connect(gain);
+            gain.connect(masterGain);
+            
+            osc.type = 'triangle'; // Soft synth tone
+            osc.frequency.value = freq;
+            
+            // Envelope: Fast attack, nice decay
+            gain.gain.setValueAtTime(0, audioCtx.currentTime);
+            gain.gain.linearRampToValueAtTime(1, audioCtx.currentTime + 0.05);
+            gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 1.5);
+            
+            osc.start();
+            osc.stop(audioCtx.currentTime + 1.5);
+        },
+        playError: () => {
+            if(audioCtx.state === 'suspended') audioCtx.resume();
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.connect(gain);
+            gain.connect(masterGain);
+            
+            osc.type = 'sawtooth';
+            osc.frequency.setValueAtTime(150, audioCtx.currentTime);
+            osc.frequency.exponentialRampToValueAtTime(50, audioCtx.currentTime + 0.3);
+            
+            gain.gain.setValueAtTime(0, audioCtx.currentTime);
+            gain.gain.linearRampToValueAtTime(0.8, audioCtx.currentTime + 0.05);
+            gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.3);
+            
+            osc.start();
+            osc.stop(audioCtx.currentTime + 0.3);
+        },
+        playDamage: () => {
+            if(audioCtx.state === 'suspended') audioCtx.resume();
+            const bufferSize = audioCtx.sampleRate * 0.3;
+            const buffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+            const data = buffer.getChannelData(0);
+            for (let i = 0; i < bufferSize; i++) data[i] = Math.random() * 2 - 1;
+            
+            const noise = audioCtx.createBufferSource();
+            noise.buffer = buffer;
+            const filter = audioCtx.createBiquadFilter();
+            filter.type = 'lowpass';
+            filter.frequency.value = 800;
+            const gain = audioCtx.createGain();
+            
+            noise.connect(filter);
+            filter.connect(gain);
+            gain.connect(masterGain);
+            
+            gain.gain.setValueAtTime(1, audioCtx.currentTime);
+            gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.3);
+            
+            noise.start();
+        }
+    };
+
+    // --- Canvas & Game Engine Setup ---
+    const canvas = document.getElementById('game-canvas');
+    const ctx = canvas.getContext('2d');
+    
+    // UI Elements
+    const hpContainer = document.getElementById('hp-container');
+    const scoreEl = document.getElementById('score');
+    const comboEl = document.getElementById('combo');
+    const comboValEl = document.getElementById('combo-val');
+    
+    // Game Config
+    const CONFIG = {
+        waveWidth: 2500,     
+        amplitude: 60,       
+        hitWindow: 0.2,      // Seconds
+        maxHp: 5,
+        spawnLeadTime: 2.5,  // Spawn waves 2.5 seconds before they hit
+        leadInTime: 3.0      // Wait 3 seconds before first note hits
+    };
+
+    // Game State
+    let state = {
+        active: false,
+        score: 0,
+        combo: 0,
+        hp: CONFIG.maxHp,
+        speed: 300,
+        songStartTime: 0,
+        beatmap: [],
+        waves: [],           
+        blueFlashes: [],     
+        cancelEffects: [],   
+        judgments: [],       // Texts like "PERFECT", "MISS"
+        shakeAmount: 0,
+        targetX: 0,
+        baseX: 0,
+        width: 0,
+        height: 0,
+        centerY: 0
+    };
+
+    function resizeCanvas() {
+        const rect = canvas.parentElement.getBoundingClientRect();
+        canvas.width = rect.width;
+        canvas.height = window.innerHeight - document.getElementById('controls').offsetHeight;
+        
+        state.width = canvas.width;
+        state.height = canvas.height;
+        state.centerY = state.height / 2;
+        state.targetX = state.width * 0.75;
+        state.baseX = state.width - 20;
+    }
+
+    window.addEventListener('resize', resizeCanvas);
+    
+    // --- Parsing Logic ---
+    function generateBeatmap(songData) {
+        const notes = songData.melody.split(',');
+        const beatDuration = 60 / songData.bpm;
+        let currentTime = CONFIG.leadInTime;
+        let map = [];
+        
+        for(let i=0; i<notes.length; i++) {
+            const parts = notes[i].split('-');
+            const pitch = parts[0];
+            const durationBeats = parts.length > 1 ? parseFloat(parts[1]) : 1;
+            
+            if (pitch !== 'p') {
+                map.push({
+                    hitTime: currentTime,
+                    // Alternate types to keep it challenging
+                    type: Math.random() > 0.5 ? 'peak' : 'valley',
+                    freq: PITCH[pitch] || 440
+                });
+            }
+            currentTime += durationBeats * beatDuration;
+        }
+        return map;
+    }
+
+    // --- Game Logic ---
+    function updateHUD() {
+        scoreEl.innerText = state.score;
+        hpContainer.innerHTML = '';
+        for(let i=0; i<CONFIG.maxHp; i++) {
+            hpContainer.innerHTML += `<span class="hp-heart" style="opacity: ${i < state.hp ? '1' : '0.2'}">❤️</span>`;
+        }
+        
+        if (state.combo > 1) {
+            comboEl.classList.add('active');
+            comboValEl.innerText = state.combo;
+        } else {
+            comboEl.classList.remove('active');
+        }
+    }
+
+    function returnToMenu() {
+        document.getElementById('screen-end').classList.add('hidden');
+        document.getElementById('screen-start').classList.remove('hidden');
+    }
+
+    function startGame(songId) {
+        audioCtx.resume();
+        resizeCanvas();
+        document.getElementById('screen-start').classList.add('hidden');
+        document.getElementById('screen-end').classList.add('hidden');
+        
+        const song = SONGS[songId];
+        document.getElementById('hud-song-title').innerText = song.name;
+
+        state = {
+            ...state,
+            active: true,
+            score: 0,
+            combo: 0,
+            hp: CONFIG.maxHp,
+            speed: song.speed,
+            songStartTime: audioCtx.currentTime,
+            beatmap: generateBeatmap(song),
+            waves: [],
+            blueFlashes: [],
+            cancelEffects: [],
+            judgments: [],
+            shakeAmount: 0
+        };
+        
+        updateHUD();
+        lastTime = performance.now();
+        requestAnimationFrame(gameLoop);
+    }
+
+    function endGame(victory) {
+        state.active = false;
+        document.getElementById('final-score').innerText = state.score;
+        document.getElementById('end-title').innerText = victory ? "演奏完成！" : "防线崩溃";
+        document.getElementById('end-title').style.color = victory ? "var(--flat-blue)" : "var(--flat-red)";
+        document.getElementById('screen-end').classList.remove('hidden');
+    }
+
+    function showJudgment(text, x, color) {
+        state.judgments.push({
+            text: text,
+            x: x,
+            y: state.centerY - 60,
+            color: color || '#fff',
+            life: 1.0
+        });
+    }
+
+    // Input Handling
+    function emitBlueWave(type) {
+        if (!state.active) return;
+        event?.preventDefault();
+
+        const currentAudioTime = audioCtx.currentTime - state.songStartTime;
+        let hitWave = null;
+        let minTimeDiff = Infinity;
+
+        // Find closest wave in the hit window
+        for (let i = 0; i < state.waves.length; i++) {
+            const wave = state.waves[i];
+            if(wave.judged) continue;
+            
+            const timeDiff = Math.abs(wave.hitTime - currentAudioTime);
+            if (timeDiff <= CONFIG.hitWindow && timeDiff < minTimeDiff) {
+                hitWave = wave;
+                minTimeDiff = timeDiff;
+            }
+        }
+
+        if (hitWave) {
+            hitWave.judged = true; // Prevent multiple hits on same wave
+
+            if (hitWave.type !== type) {
+                // PERFECT CANCEL
+                hitWave.active = false;
+                
+                state.cancelEffects.push({ x: state.targetX, alpha: 1.0, width: 150 });
+
+                sounds.playNote(hitWave.freq); // Play the melody note!
+
+                const isPerfect = minTimeDiff <= (CONFIG.hitWindow / 2);
+                const pts = isPerfect ? 30 : 10;
+                state.score += pts + (state.combo * 5);
+                state.combo++;
+                
+                showJudgment(isPerfect ? "PERFECT" : "GOOD", state.targetX, isPerfect ? "#40a9ff" : "#69c0ff");
+
+            } else {
+                // WRONG TYPE (Constructive Interference)
+                hitWave.isSuper = true;
+                state.combo = 0;
+                sounds.playError();
+                
+                state.cancelEffects.push({ x: state.targetX, alpha: 0.5, width: 200, isError: true });
+                showJudgment("ERROR", state.targetX, "#ff4d4f");
+            }
+        } else {
+            // Missed! Button pressed with no wave in zone
+            state.combo = 0;
+            state.blueFlashes.push({ x: state.targetX, type: type, alpha: 1.0 });
+        }
+        
+        updateHUD();
+    }
+
+    // Keyboard bindings
+    window.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W') {
+            emitBlueWave('peak');
+            document.getElementById('btn-peak').classList.add('pressed');
+        } else if (e.key === 'ArrowDown' || e.key === 's' || e.key === 'S') {
+            emitBlueWave('valley');
+            document.getElementById('btn-valley').classList.add('pressed');
+        }
+    });
+
+    window.addEventListener('keyup', (e) => {
+        if (e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W') {
+            document.getElementById('btn-peak').classList.remove('pressed');
+        } else if (e.key === 'ArrowDown' || e.key === 's' || e.key === 'S') {
+            document.getElementById('btn-valley').classList.remove('pressed');
+        }
+    });
+
+    // --- Main Game Loop ---
+    let lastTime = 0;
+
+    function gameLoop(time) {
+        if (!state.active) return;
+        
+        const dt = (time - lastTime) / 1000;
+        lastTime = time;
+
+        updateLogic(dt);
+        draw(dt);
+
+        requestAnimationFrame(gameLoop);
+    }
+
+    function updateLogic(dt) {
+        const currentAudioTime = audioCtx.currentTime - state.songStartTime;
+
+        // Rhythm Spawner
+        while (state.beatmap.length > 0) {
+            const nextNote = state.beatmap[0];
+            // Spawn wave beforehand so it travels towards target
+            if (nextNote.hitTime - currentAudioTime <= CONFIG.spawnLeadTime) {
+                state.waves.push({
+                    hitTime: nextNote.hitTime,
+                    type: nextNote.type,
+                    freq: nextNote.freq,
+                    active: true,
+                    isSuper: false,
+                    judged: false
+                });
+                state.beatmap.shift();
+            } else {
+                break;
+            }
+        }
+
+        // Update Waves
+        for (let i = state.waves.length - 1; i >= 0; i--) {
+            const wave = state.waves[i];
+            if (!wave.active) {
+                state.waves.splice(i, 1);
+                continue;
+            }
+
+            // Rhythm absolute positioning
+            wave.x = state.targetX - (wave.hitTime - currentAudioTime) * state.speed;
+
+            // Missed / hit base
+            if (wave.x > state.baseX) {
+                const damage = wave.isSuper ? 2 : 1;
+                state.hp -= damage;
+                state.combo = 0;
+                state.shakeAmount = wave.isSuper ? 20 : 10;
+                sounds.playDamage();
+                
+                if (!wave.judged) showJudgment("MISS", state.baseX, "#666");
+                
+                wave.active = false;
+                state.waves.splice(i, 1);
+                
+                updateHUD();
+                if (state.hp <= 0) endGame(false);
+            }
+        }
+        
+        // Victory Check
+        if (state.beatmap.length === 0 && state.waves.length === 0 && state.active) {
+            endGame(true);
+        }
+
+        // Visual Effects Update
+        updateEffects(state.cancelEffects, dt, 3);
+        updateEffects(state.blueFlashes, dt, 4);
+
+        for (let i = state.judgments.length - 1; i >= 0; i--) {
+            state.judgments[i].y -= dt * 50; // Float up
+            state.judgments[i].life -= dt * 1.5;
+            if (state.judgments[i].life <= 0) state.judgments.splice(i, 1);
+        }
+
+        if (state.shakeAmount > 0) {
+            state.shakeAmount -= dt * 50;
+            if (state.shakeAmount < 0) state.shakeAmount = 0;
+        }
+    }
+
+    function updateEffects(arr, dt, decay) {
+        for (let i = arr.length - 1; i >= 0; i--) {
+            arr[i].alpha -= dt * decay;
+            if (arr[i].alpha <= 0) arr.splice(i, 1);
+        }
+    }
+
+    function draw(dt) {
+        // Flat minimalist background
+        ctx.fillStyle = '#121212';
+        ctx.fillRect(0, 0, state.width, state.height);
+
+        ctx.save();
+        if (state.shakeAmount > 0) {
+            ctx.translate((Math.random() - 0.5) * state.shakeAmount, (Math.random() - 0.5) * state.shakeAmount);
+        }
+
+        // Defense Line
+        ctx.beginPath();
+        ctx.moveTo(state.targetX, 0);
+        ctx.lineTo(state.targetX, state.height);
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.15)';
+        ctx.lineWidth = 2;
+        ctx.setLineDash([10, 10]); // Dashed line for tech feel
+        ctx.stroke();
+        ctx.setLineDash([]); // Reset
+
+        // Hit Window Brackets
+        const hitPixels = CONFIG.hitWindow * state.speed;
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.3)';
+        ctx.lineWidth = 2;
+        const cy = state.centerY;
+        ctx.beginPath();
+        ctx.moveTo(state.targetX - hitPixels, cy - 15);
+        ctx.lineTo(state.targetX - hitPixels, cy + 15);
+        ctx.moveTo(state.targetX + hitPixels, cy - 15);
+        ctx.lineTo(state.targetX + hitPixels, cy + 15);
+        ctx.stroke();
+
+        drawWaveString();
+
+        // Cancel Effects (Flat White Line)
+        for (const effect of state.cancelEffects) {
+            if (effect.isError) continue; 
+            ctx.beginPath();
+            ctx.moveTo(effect.x - effect.width/2, state.centerY);
+            ctx.lineTo(effect.x + effect.width/2, state.centerY);
+            ctx.strokeStyle = `rgba(255, 255, 255, ${effect.alpha})`;
+            ctx.lineWidth = 4;
+            ctx.stroke();
+        }
+
+        // Base Wall
+        ctx.beginPath();
+        ctx.moveTo(state.baseX, 0);
+        ctx.lineTo(state.baseX, state.height);
+        ctx.strokeStyle = `rgba(64, 169, 255, ${0.4 + Math.sin(performance.now()/200)*0.1})`;
+        ctx.lineWidth = 4;
+        ctx.stroke();
+
+        // Judgments Texts
+        ctx.textAlign = 'center';
+        ctx.font = 'bold 20px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+        for (const j of state.judgments) {
+            ctx.fillStyle = j.color;
+            ctx.globalAlpha = Math.min(1, j.life * 2); // Fade out
+            ctx.fillText(j.text, j.x, j.y);
+        }
+        ctx.globalAlpha = 1.0;
+
+        ctx.restore();
+    }
+
+    function drawWaveString() {
+        // Baseline
+        ctx.beginPath();
+        ctx.moveTo(0, state.centerY);
+        ctx.lineTo(state.width, state.centerY);
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.1)';
+        ctx.lineWidth = 1;
+        ctx.stroke();
+
+        // 1. Red Waves
+        for (const wave of state.waves) {
+            drawLocalizedWavePulse(wave.x, wave.type, wave.isSuper ? 2 : 1, wave.isSuper ? '#ff4d4f' : '#ff7875', 1.0);
+        }
+
+        // 2. Blue Flashes (Player Misses)
+        for (const flash of state.blueFlashes) {
+            drawLocalizedWavePulse(flash.x, flash.type, 1, '#40a9ff', flash.alpha);
+        }
+    }
+
+    function drawLocalizedWavePulse(centerX, type, scaleMultiplier, hexColor, alpha) {
+        const renderWidth = 350; 
+        const startX = Math.max(0, centerX - renderWidth);
+        const endX = Math.min(state.width, centerX + renderWidth);
+        
+        if (startX >= endX) return;
+
+        ctx.beginPath();
+        let firstDx = startX - centerX;
+        let firstAmp = (type === 'peak' ? -1 : 1) * CONFIG.amplitude * scaleMultiplier;
+        let firstY = state.centerY + firstAmp * Math.exp(-(firstDx * firstDx) / CONFIG.waveWidth);
+        ctx.moveTo(startX, firstY);
+
+        for (let x = startX + 2; x <= endX; x += 2) {
+            let dx = x - centerX;
+            let amplitude = (type === 'peak' ? -1 : 1) * CONFIG.amplitude * scaleMultiplier;
+            let y = state.centerY + amplitude * Math.exp(-(dx * dx) / CONFIG.waveWidth);
+            
+            let dampening = 1.0;
+            for (const effect of state.cancelEffects) {
+                if (!effect.isError) {
+                    let edx = x - effect.x;
+                    dampening *= (1 - effect.alpha * Math.exp(-(edx * edx) / 1000));
+                }
+            }
+            
+            y = state.centerY + (y - state.centerY) * dampening;
+            ctx.lineTo(x, y);
+        }
+
+        ctx.strokeStyle = hexColor; 
+        ctx.lineWidth = 3;
+        ctx.globalAlpha = alpha;
+        ctx.stroke();
+        ctx.globalAlpha = 1.0;
+    }
+
+</script>
+</body>
+</html>

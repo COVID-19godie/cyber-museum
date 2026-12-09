@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "carnot-heat-engine-cycle",
+  "branch": "physics",
+  "zone": "thermodynamics-statistical",
+  "provenanceType": "authoritative",
+  "year": 1824,
+  "yearLabel": "1824",
+  "title": {
+    "zh": "卡诺热机循环与热力学效率上限",
+    "en": "Carnot Heat Engine Cycle & Thermodynamic Limit"
+  },
+  "subtitle": {
+    "zh": "从工业蒸汽机提炼出的热力学第二定律先声",
+    "en": "Extracting the Fundamental Efficiency Limit of Heat Engines"
+  },
+  "institution": {
+    "name": "École Polytechnique, Paris",
+    "accessionNumber": "CARNOT-1824-PUISSANCE",
+    "country": "France"
+  },
+  "license": "Public Domain",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://gallica.bnf.fr/ark:/12148/bpt6k54745183"
+  },
+  "specs": [
+    { "label": "原著", "value": "Réflexions sur la puissance motrice du feu (1824)" },
+    { "label": "效率上限", "value": "η = 1 - T_c / T_h" }
+  ],
+  "summary": {
+    "zh": "萨迪·卡诺在研究瓦特蒸汽机效率时，抽象出由两个等温过程与两个绝热过程构成的可逆卡诺循环，证明热机最大效率仅取决于高低温热源温度，直接催生热力学第二定律。",
+    "en": "Sadi Carnot's 1824 treatise idealized steam engines into a reversible cycle, proving maximum efficiency depends only on reservoir temperatures and founding thermodynamics."
+  },
+  "lineage": {
+    "follows": ["watt-steam-engine"],
+    "precedes": ["diesel-engine-1897", "boltzmann-statistical-entropy-1877"]
+  },
+  "tags": ["Thermodynamics", "Carnot Cycle", "Entropy", "1824"],
+  "contributors": ["COVID-19godie"]
+}

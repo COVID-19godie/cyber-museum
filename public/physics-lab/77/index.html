@@ -1,0 +1,404 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>泊松亮斑动态扫描仪</title>
+    <style>
+        body { margin: 0; overflow: hidden; background-color: #000; font-family: 'Segoe UI', sans-serif; color: white; touch-action: none; }
+        #canvas-container { width: 100vw; height: 100vh; display: block; }
+        
+        #ui-panel {
+            position: absolute; top: 15px; left: 15px; background: rgba(15, 20, 30, 0.85);
+            padding: 15px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.2);
+            pointer-events: none; backdrop-filter: blur(5px); box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            max-width: 320px; z-index: 10;
+        }
+        h1 { margin: 0 0 8px 0; font-size: 1.1rem; color: #4facfe; }
+        p { margin: 0 0 10px 0; font-size: 0.85rem; line-height: 1.5; color: #ddd; }
+        .highlight { color: #fff; font-weight: bold; background: rgba(79, 172, 254, 0.3); padding: 2px 4px; border-radius: 4px; }
+        
+        #graph-container {
+            position: absolute; bottom: 0; left: 0; width: 100vw; height: 160px;
+            background: linear-gradient(to top, rgba(0,0,0,0.9), rgba(0,0,0,0));
+            z-index: 10; display: flex; flex-direction: column; align-items: center; pointer-events: none;
+        }
+        #graph-title { font-size: 0.85rem; color: #aaa; margin-top: 20px; margin-bottom: 5px; }
+        #graph-canvas { width: 80%; max-width: 800px; height: 110px; }
+
+        @media (max-width: 768px) {
+            #ui-panel { top: 10px; left: 10px; max-width: 55vw; padding: 10px; }
+            h1 { font-size: 0.95rem; } p { font-size: 0.75rem; }
+            #graph-container { height: 130px; }
+            #graph-canvas { width: 95%; height: 90px; }
+            .lil-gui.root { top: 10px !important; right: 10px !important; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="ui-panel">
+        <h1>泊松亮斑 3D 扫描仪</h1>
+        <p>我们把切片换成了<span class="highlight">可移动的屏幕</span>。开启右上角的“自动扫描空间”，或者手动拖拽“投影距离”。</p>
+        <p>★ 仔细看：当屏幕很靠近圆盘时（距离小），中心亮斑极细小；当屏幕后退时，亮斑和条纹在空间中逐渐放大、荡漾开来。</p>
+    </div>
+
+    <div id="graph-container">
+        <div id="graph-title">光强横截面分布曲线 I(r) - 随空间距离实时演化</div>
+        <canvas id="graph-canvas"></canvas>
+    </div>
+
+    <div id="canvas-container"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lil-gui@0.19"></script>
+
+    <script>
+        // --- 1. 物理数学函数 (用于底部2D曲线) ---
+        function j0_js(x) {
+            let ax = Math.abs(x);
+            if (ax < 8.0) {
+                let y = x * x;
+                return 1.0 - 0.2499997*y + 0.01562494*y*y - 0.00043022*y*y*y + 0.00000627*y*y*y*y;
+            } else {
+                let z = 8.0 / ax;
+                let f0 = 0.79788456 - 0.00000077*z - 0.00552740*z*z;
+                let theta0 = ax - 0.78539816 - 0.04166397*z;
+                return Math.sqrt(1.0 / ax) * f0 * Math.cos(theta0);
+            }
+        }
+
+        function smoothstep_js(edge0, edge1, x) {
+            let t = Math.max(0.0, Math.min(1.0, (x - edge0) / (edge1 - edge0)));
+            return t * t * (3.0 - 2.0 * t);
+        }
+
+        function calculateIntensity(r, a, z, lambda_nm) {
+            let lambda = lambda_nm * 0.0005; 
+            // 避免除以 0，限制最小距离
+            let safe_z = Math.max(z, 0.1); 
+            let k = 2.0 * Math.PI / lambda;
+            let transition = 0.05;
+
+            // 中心亮斑区
+            let x = k * a * Math.abs(r) / safe_z;
+            let j = j0_js(x);
+            let I_inside = j * j;
+            I_inside *= smoothstep_js(a, a * 0.5, Math.abs(r)); 
+            I_inside = Math.pow(I_inside, 1.2) * 1.5; 
+
+            // 外部干涉区
+            let d = Math.abs(r) - a;
+            let phase = k * d * d / (2.0 * safe_z);
+            let envelope = 1.0 / (1.0 + 8.0 * d / a); 
+            let I_outside = 1.0 + envelope * Math.sin(phase - Math.PI/4.0);
+
+            let mixFactor = smoothstep_js(a - transition, a + transition, Math.abs(r));
+            return mix_js(I_inside, I_outside, mixFactor);
+        }
+
+        function mix_js(x, y, a) { return x * (1 - a) + y * a; }
+
+        // --- 2. GLSL 着色器 ---
+        const fragmentShader = `
+            uniform float u_diskRadius;
+            uniform float u_distance;
+            uniform float u_wavelength;
+            uniform vec3 u_color;
+            varying vec2 vUv;
+
+            float j0(float x) {
+                float ax = abs(x);
+                if (ax < 8.0) {
+                    float y = x * x;
+                    return 1.0 - 0.2499997*y + 0.01562494*y*y - 0.00043022*y*y*y + 0.00000627*y*y*y*y;
+                } else {
+                    float z = 8.0 / ax;
+                    float f0 = 0.79788456 - 0.00000077*z - 0.00552740*z*z;
+                    float theta0 = ax - 0.78539816 - 0.04166397*z;
+                    return sqrt(1.0 / ax) * f0 * cos(theta0);
+                }
+            }
+
+            void main() {
+                vec2 uv = (vUv - 0.5) * 20.0;
+                float r = length(uv);
+                float a = u_diskRadius;
+                float z = max(u_distance, 0.1); 
+                float lambda = u_wavelength * 0.0005;
+                float k = 2.0 * 3.14159265 / lambda;
+
+                float transition = 0.05;
+
+                float x = k * a * r / z;
+                float j = j0(x);
+                float I_inside = j * j;
+                I_inside *= smoothstep(a, a * 0.5, r); 
+                I_inside = pow(I_inside, 1.2) * 1.5; 
+
+                float d = r - a;
+                float phase = k * d * d / (2.0 * z);
+                float envelope = 1.0 / (1.0 + 8.0 * d / a); 
+                float I_outside = 1.0 + envelope * sin(phase - 3.14159/4.0);
+
+                float mixFactor = smoothstep(a - transition, a + transition, r);
+                float I = mix(I_inside, I_outside, mixFactor);
+
+                vec3 finalColor = u_color * I;
+                finalColor = 1.0 - exp(-finalColor * 2.0); // HDR 曝光
+                finalColor += vec3(0.01); // 屏幕底色微光
+
+                gl_FragColor = vec4(finalColor, 1.0);
+            }
+        `;
+
+        const vertexShader = `
+            varying vec2 vUv;
+            void main() {
+                vUv = uv;
+                gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+            }
+        `;
+
+        function wavelengthToRGB(wavelength) {
+            let r, g, b;
+            if (wavelength >= 380 && wavelength < 440) { r = -(wavelength - 440) / (440 - 380); g = 0.0; b = 1.0; }
+            else if (wavelength >= 440 && wavelength < 490) { r = 0.0; g = (wavelength - 440) / (490 - 440); b = 1.0; }
+            else if (wavelength >= 490 && wavelength < 510) { r = 0.0; g = 1.0; b = -(wavelength - 510) / (510 - 490); }
+            else if (wavelength >= 510 && wavelength < 580) { r = (wavelength - 510) / (580 - 510); g = 1.0; b = 0.0; }
+            else if (wavelength >= 580 && wavelength < 645) { r = 1.0; g = -(wavelength - 645) / (645 - 580); b = 0.0; }
+            else if (wavelength >= 645 && wavelength <= 780) { r = 1.0; g = 0.0; b = 0.0; }
+            else { r = 0.0; g = 0.0; b = 0.0; }
+            
+            let factor = 1.0;
+            if (wavelength >= 380 && wavelength < 420) factor = 0.3 + 0.7 * (wavelength - 380) / (420 - 380);
+            else if (wavelength > 700 && wavelength <= 780) factor = 0.3 + 0.7 * (780 - wavelength) / (780 - 700);
+            return new THREE.Color(r * factor, g * factor, b * factor);
+        }
+
+        // --- 3. 场景初始化 ---
+        window.onload = function() {
+            const graphCanvas = document.getElementById('graph-canvas');
+            const ctx = graphCanvas.getContext('2d');
+            
+            function resizeGraph() {
+                graphCanvas.width = graphCanvas.clientWidth;
+                graphCanvas.height = graphCanvas.clientHeight;
+            }
+            window.addEventListener('resize', resizeGraph);
+            resizeGraph();
+
+            const params = {
+                wavelength: 532,     
+                diskRadius: 2.0,     
+                distance: 20.0,
+                autoScan: false   // 新增：自动扫描开关
+            };
+
+            function drawIntensityGraph() {
+                const w = graphCanvas.width;
+                const h = graphCanvas.height;
+                ctx.clearRect(0, 0, w, h);
+
+                ctx.strokeStyle = "rgba(255,255,255,0.2)";
+                ctx.beginPath(); ctx.moveTo(0, h); ctx.lineTo(w, h); ctx.stroke(); 
+                ctx.beginPath(); ctx.moveTo(w/2, 0); ctx.lineTo(w/2, h); ctx.stroke(); 
+                
+                const a = params.diskRadius;
+                const physicalRange = 10.0; 
+                const pxPerUnit = w / (physicalRange * 2);
+                
+                // 绘制阴影红区
+                ctx.fillStyle = "rgba(255,0,0,0.15)";
+                ctx.fillRect(w/2 - a * pxPerUnit, 0, a * pxPerUnit * 2, h);
+
+                ctx.strokeStyle = "#" + wavelengthToRGB(params.wavelength).getHexString();
+                ctx.lineWidth = 2.5;
+                ctx.beginPath();
+
+                for(let px = 0; px <= w; px++) {
+                    let r = (px - w/2) / pxPerUnit; 
+                    let I = calculateIntensity(r, params.diskRadius, params.distance, params.wavelength);
+                    
+                    let py = h - (I / 2.5) * h; 
+                    if (px === 0) ctx.moveTo(px, py);
+                    else ctx.lineTo(px, py);
+                }
+                ctx.stroke();
+            }
+
+            const container = document.getElementById('canvas-container');
+            const scene = new THREE.Scene();
+            scene.fog = new THREE.FogExp2(0x050510, 0.015);
+
+            const camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 0.1, 1000);
+            camera.position.set(-20, 15, 25);
+
+            const renderer = new THREE.WebGLRenderer({ antialias: true });
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            renderer.setPixelRatio(window.devicePixelRatio);
+            container.appendChild(renderer.domElement);
+
+            const controls = new THREE.OrbitControls(camera, renderer.domElement);
+            controls.target.set(0, 0, 10);
+            controls.enableDamping = true;
+
+            scene.add(new THREE.AmbientLight(0x444444)); 
+            const topLight = new THREE.DirectionalLight(0xffffff, 0.8);
+            topLight.position.set(10, 20, 10);
+            scene.add(topLight);
+
+            const initialColor = wavelengthToRGB(params.wavelength);
+
+            // 发射器
+            const laserBox = new THREE.Mesh(
+                new THREE.BoxGeometry(4, 4, 8),
+                new THREE.MeshStandardMaterial({ color: 0x666666, metalness: 0.8, roughness: 0.2 })
+            );
+            laserBox.position.set(0, 0, -20);
+            scene.add(laserBox);
+            laserBox.add(new THREE.LineSegments(new THREE.EdgesGeometry(laserBox.geometry), new THREE.LineBasicMaterial({ color: 0xaaaaaa })));
+
+            const lensObj = new THREE.Mesh(
+                new THREE.CylinderGeometry(4.8, 2.0, 1, 32),
+                new THREE.MeshStandardMaterial({ color: 0x222222, metalness: 0.9 })
+            );
+            lensObj.rotation.x = Math.PI / 2;
+            lensObj.position.set(0, 0, -15.5);
+            scene.add(lensObj);
+
+            const glowLens = new THREE.Mesh(
+                new THREE.CylinderGeometry(4.5, 4.5, 1.05, 32),
+                new THREE.MeshBasicMaterial({ color: initialColor })
+            );
+            glowLens.rotation.x = Math.PI / 2;
+            glowLens.position.set(0, 0, -15.5);
+            scene.add(glowLens);
+
+            // 发射平行光束实体（只到圆盘处）
+            const beamFrontGeo = new THREE.CylinderGeometry(4.5, 4.5, 15.5, 32, 1, true);
+            const beamFrontMat = new THREE.MeshBasicMaterial({ 
+                color: initialColor, transparent: true, opacity: 0.1, 
+                blending: THREE.AdditiveBlending, side: THREE.DoubleSide, depthWrite: false
+            });
+            const beamFront = new THREE.Mesh(beamFrontGeo, beamFrontMat);
+            beamFront.rotation.x = Math.PI / 2;
+            beamFront.position.set(0, 0, -7.75); 
+            scene.add(beamFront);
+
+            // 障碍圆盘
+            const diskMat = new THREE.MeshStandardMaterial({ color: 0x222233, metalness: 0.5, emissive: 0x111111 });
+            const disk = new THREE.Mesh(new THREE.CylinderGeometry(2, 2, 0.2, 64), diskMat);
+            disk.rotation.x = Math.PI / 2;
+            scene.add(disk);
+            disk.add(new THREE.LineSegments(new THREE.EdgesGeometry(disk.geometry), new THREE.LineBasicMaterial({ color: 0x888888, opacity:0.5 })));
+            
+            const stand = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.15, 10), diskMat);
+            stand.position.set(0, -5, 0);
+            scene.add(stand);
+
+            // 唯一的一块动态主屏幕
+            const screenGeo = new THREE.PlaneGeometry(20, 20, 128, 128);
+            const screenMat = new THREE.ShaderMaterial({
+                vertexShader: vertexShader,
+                fragmentShader: fragmentShader,
+                uniforms: {
+                    u_diskRadius: { value: params.diskRadius },
+                    u_distance: { value: params.distance },
+                    u_wavelength: { value: params.wavelength },
+                    u_color: { value: initialColor }
+                },
+                side: THREE.DoubleSide
+            });
+            const screenObj = new THREE.Mesh(screenGeo, screenMat);
+            screenObj.position.set(0, 0, params.distance);
+            scene.add(screenObj);
+
+            // 屏幕黑板垫底、边框
+            const backBoard = new THREE.Mesh(screenGeo, new THREE.MeshBasicMaterial({color: 0x050505}));
+            backBoard.position.set(0, 0, params.distance + 0.05); // 垫在背面
+            scene.add(backBoard);
+            
+            const border = new THREE.LineSegments(new THREE.EdgesGeometry(screenGeo), new THREE.LineBasicMaterial({ color: 0xffffff, opacity: 0.4 }));
+            border.position.z = params.distance;
+            scene.add(border);
+
+            // 连接圆盘中心和屏幕中心的细线，帮助肉眼追踪
+            const lineMat = new THREE.LineDashedMaterial({ color: 0xffffff, dashSize: 0.5, gapSize: 0.2, opacity: 0.4, transparent: true });
+            const centerLine = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0,0,0), new THREE.Vector3(0,0,50)]), lineMat);
+            centerLine.computeLineDistances();
+            scene.add(centerLine);
+
+            // --- GUI ---
+            const gui = new lil.GUI({ title: '参数调节' });
+            gui.domElement.style.position = 'absolute';
+            gui.domElement.style.top = '15px';
+            gui.domElement.style.right = '15px';
+            
+            gui.add(params, 'autoScan').name('开启自动扫描空间');
+
+            gui.add(params, 'wavelength', 380, 750).name('激光波长 (nm)').onChange(val => {
+                const col = wavelengthToRGB(val);
+                screenMat.uniforms.u_wavelength.value = val;
+                screenMat.uniforms.u_color.value.copy(col);
+                glowLens.material.color.copy(col);
+                beamFrontMat.color.copy(col);
+                drawIntensityGraph();
+            });
+
+            gui.add(params, 'diskRadius', 0.5, 4.0).name('障碍圆盘半径').onChange(val => {
+                screenMat.uniforms.u_diskRadius.value = val;
+                disk.scale.set(val / 2.0, 1, val / 2.0); 
+                drawIntensityGraph();
+            });
+
+            // 提取出滑块控制器以便在自动扫描时更新它的 UI 状态
+            const distController = gui.add(params, 'distance', 0.5, 40.0).name('投影距离').onChange(val => {
+                screenMat.uniforms.u_distance.value = val;
+                screenObj.position.z = val;
+                backBoard.position.z = val + 0.05;
+                border.position.z = val;
+                drawIntensityGraph();
+            });
+
+            drawIntensityGraph();
+
+            window.addEventListener('resize', () => {
+                camera.aspect = window.innerWidth / window.innerHeight;
+                camera.updateProjectionMatrix();
+                renderer.setSize(window.innerWidth, window.innerHeight);
+                drawIntensityGraph();
+            });
+
+            // --- 渲染与动画循环 ---
+            function animate() {
+                requestAnimationFrame(animate);
+                controls.update();
+
+                // 自动扫描逻辑
+                if(params.autoScan) {
+                    let time = Date.now() * 0.0005; // 速度系数
+                    // 用正弦函数让距离在 0.5 到 40.0 之间来回震荡
+                    let autoDist = 20.25 + 19.75 * Math.sin(time); 
+                    
+                    params.distance = autoDist;
+                    distController.updateDisplay(); // 更新右侧菜单滑块 UI
+                    
+                    // 同步物理位置和着色器
+                    screenMat.uniforms.u_distance.value = autoDist;
+                    screenObj.position.z = autoDist;
+                    backBoard.position.z = autoDist + 0.05;
+                    border.position.z = autoDist;
+                    
+                    drawIntensityGraph();
+                }
+
+                renderer.render(scene, camera);
+            }
+            animate();
+        };
+    </script>
+</body>
+</html>

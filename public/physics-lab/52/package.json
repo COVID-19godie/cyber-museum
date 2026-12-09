@@ -1,0 +1,8 @@
+{
+  "name": "electric-circuit-no-ai",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "python serve.py"
+  }
+}

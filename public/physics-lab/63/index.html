@@ -1,0 +1,1597 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>飞机投弹</title>
+    <style>
+        :root {
+            --bg: #d8d8d8;
+            --panel: rgba(255, 255, 255, 0.95);
+            --black: #111;
+            --gray: #6a6a6a;
+            --light: #f8f8f8;
+            --red: #cc1f1f;
+            --flag-yellow: #e0bf34;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(180deg, #efefef 0%, #dbdbdb 55%, #cfcfcf 100%);
+            color: var(--black);
+            font-family: "Courier New", monospace;
+            user-select: none;
+            overflow: hidden;
+        }
+
+        .shell { width: min(96vw, 980px); position: relative; }
+
+        #hudBar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 12px;
+            padding: 12px 16px;
+            border: 3px solid var(--black);
+            background: var(--panel);
+            box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.15);
+        }
+
+        .hudGroup { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+        .metric { display: flex; flex-direction: column; gap: 2px; }
+        .metric strong { font-size: 13px; }
+        .metric span { font-size: 18px; font-weight: 700; }
+
+        button {
+            border: 3px solid var(--black);
+            background: var(--black);
+            color: #fff;
+            padding: 8px 14px;
+            font: inherit;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform 0.08s ease, background 0.08s ease;
+        }
+
+        button:hover,
+        button:focus-visible { background: #333; }
+
+        button:active { transform: translate(2px, 2px); }
+
+        button:disabled {
+            cursor: not-allowed;
+            opacity: 0.45;
+            transform: none;
+        }
+
+        .ghost { background: #fff; color: var(--black); }
+
+        .stage {
+            position: relative;
+            border: 4px solid var(--black);
+            background: #fff;
+            box-shadow: 12px 12px 0 rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+        }
+
+        canvas { display: block; width: 100%; height: auto; background: #fff; }
+
+        .overlay {
+            position: absolute;
+            inset: 0;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.88);
+            padding: 24px;
+        }
+
+        .overlay.visible { display: flex; }
+
+        .panel {
+            width: min(100%, 760px);
+            max-height: 100%;
+            overflow: auto;
+            border: 4px solid var(--black);
+            background: #fff;
+            padding: 24px;
+            box-shadow: 12px 12px 0 rgba(0, 0, 0, 0.18);
+        }
+
+        .panel h1,
+        .panel h2,
+        .panel p { margin-top: 0; }
+
+        .levelGrid {
+            display: grid;
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+            gap: 12px;
+            margin: 20px 0;
+        }
+
+        .levelBtn { min-height: 56px; font-size: 18px; }
+        .levelBtn.locked { background: #bcbcbc; color: #555; }
+
+        .legend,
+        .controls {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 12px;
+        }
+
+        .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+        @media (max-width: 860px) {
+            #hudBar { flex-direction: column; align-items: stretch; }
+            .levelGrid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+        }
+
+        @media (max-width: 560px) {
+            .levelGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .panel, #hudBar { padding: 16px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="shell">
+        <div id="hudBar">
+            <div class="hudGroup">
+                <div class="metric"><strong>STATE</strong><span id="stateLabel">LEVEL SELECT</span></div>
+                <div class="metric"><strong>LEVEL</strong><span id="levelLabel">1 / 20</span></div>
+                <div class="metric"><strong>TIME</strong><span id="timeLabel">60.0</span></div>
+                <div class="metric"><strong>WIND</strong><span id="windLabel">0.00</span></div>
+                <div class="metric"><strong>THROTTLE</strong><span id="throttleLabel">20</span></div>
+                <div class="metric"><strong>ALT</strong><span id="altLabel">0</span></div>
+                <div class="metric"><strong>HP</strong><span id="healthLabel">3 / 3</span></div>
+                <div class="metric"><strong>AMMO</strong><span id="ammoLabel">4</span></div>
+                <div class="metric"><strong>TARGETS</strong><span id="targetsLabel">0</span></div>
+            </div>
+            <div class="hudGroup">
+                <button id="hintBtn" class="ghost" type="button">Hint: OFF</button>
+                <button id="musicBtn" class="ghost" type="button">Music: ON</button>
+                <button id="sfxBtn" class="ghost" type="button">SFX: ON</button>
+                <button id="levelSelectBtn" type="button">Level Select</button>
+            </div>
+        </div>
+
+        <div class="stage">
+            <canvas id="gameCanvas" width="960" height="540"></canvas>
+
+            <div id="levelSelectOverlay" class="overlay visible">
+                <div class="panel">
+                    <h1>飞机投弹</h1>
+                    <p>保留手动飞行与自由投弹的核心玩法，但整体视听和节奏按照原炮击项目重做。前几关用来熟悉油门、升降和抛物线，中后期则需要在山地、防空火力和时间压力之间规划航线。</p>
+                    <div class="controls">
+                        <span>A / D: 调整巡航速度</span>
+                        <span>W / S: 升降</span>
+                        <span>Space: 投弹</span>
+                        <span>H: 打开或关闭预测线</span>
+                        <span>F: 全屏</span>
+                    </div>
+                    <div class="legend">
+                        <span>黑色: 地形与基地</span>
+                        <span>灰色: 飞机与防空单位</span>
+                        <span>黄色: 旗面与雷达识别件</span>
+                        <span>红色: 危险反馈与命中效果</span>
+                    </div>
+                    <div id="levelGrid" class="levelGrid"></div>
+                    <div class="actions">
+                        <button id="startCurrentBtn" type="button">Start Current Level</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="messageOverlay" class="overlay">
+                <div class="panel">
+                    <h2 id="messageTitle">任务完成</h2>
+                    <p id="messageBody">空域已经肃清。</p>
+                    <div class="actions">
+                        <button id="primaryMessageBtn" type="button">Next Level</button>
+                        <button id="secondaryMessageBtn" class="ghost" type="button">Level Select</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const GameState = Object.freeze({
+            LEVEL_SELECT: "LEVEL_SELECT",
+            PLAYING: "PLAYING",
+            LEVEL_CLEARED: "LEVEL_CLEARED",
+            GAME_OVER: "GAME_OVER",
+        });
+
+        const canvas = document.getElementById("gameCanvas");
+        const ctx = canvas.getContext("2d");
+        const stateLabel = document.getElementById("stateLabel");
+        const levelLabel = document.getElementById("levelLabel");
+        const timeLabel = document.getElementById("timeLabel");
+        const windLabel = document.getElementById("windLabel");
+        const throttleLabel = document.getElementById("throttleLabel");
+        const altLabel = document.getElementById("altLabel");
+        const healthLabel = document.getElementById("healthLabel");
+        const ammoLabel = document.getElementById("ammoLabel");
+        const targetsLabel = document.getElementById("targetsLabel");
+        const hintBtn = document.getElementById("hintBtn");
+        const musicBtn = document.getElementById("musicBtn");
+        const sfxBtn = document.getElementById("sfxBtn");
+        const levelSelectBtn = document.getElementById("levelSelectBtn");
+        const levelSelectOverlay = document.getElementById("levelSelectOverlay");
+        const levelGrid = document.getElementById("levelGrid");
+        const startCurrentBtn = document.getElementById("startCurrentBtn");
+        const messageOverlay = document.getElementById("messageOverlay");
+        const messageTitle = document.getElementById("messageTitle");
+        const messageBody = document.getElementById("messageBody");
+        const primaryMessageBtn = document.getElementById("primaryMessageBtn");
+        const secondaryMessageBtn = document.getElementById("secondaryMessageBtn");
+
+        function clamp(value, min, max) { return Math.max(min, Math.min(max, value)); }
+        function lerp(a, b, t) { return a + (b - a) * t; }
+        function smoothstep(t) { return t * t * (3 - 2 * t); }
+
+        function mulberry32(seed) {
+            let t = seed >>> 0;
+            return () => {
+                t += 0x6D2B79F5;
+                let r = Math.imul(t ^ (t >>> 15), 1 | t);
+                r ^= r + Math.imul(r ^ (r >>> 7), 61 | r);
+                return ((r ^ (r >>> 14)) >>> 0) / 4294967296;
+            };
+        }
+
+        function distanceToRect(px, py, rect) {
+            const dx = Math.max(rect.x - px, 0, px - (rect.x + rect.width));
+            const dy = Math.max(rect.y - py, 0, py - (rect.y + rect.height));
+            return Math.hypot(dx, dy);
+        }
+
+        class Particle {
+            constructor(x, y, config = {}) {
+                this.x = x;
+                this.y = y;
+                this.vx = config.vx ?? (Math.random() - 0.5) * 120;
+                this.vy = config.vy ?? (Math.random() - 0.6) * 120;
+                this.size = config.size ?? 4;
+                this.color = config.color ?? "#111";
+                this.life = config.life ?? 0.8;
+                this.gravity = config.gravity ?? 240;
+                this.drag = config.drag ?? 0.985;
+                this.square = config.square ?? true;
+            }
+
+            update(dt) {
+                this.vx *= this.drag;
+                this.vy += this.gravity * dt;
+                this.x += this.vx * dt;
+                this.y += this.vy * dt;
+                this.life -= dt;
+                return this.life > 0;
+            }
+
+            draw(ctx) {
+                if (this.life <= 0) return;
+                ctx.save();
+                ctx.globalAlpha = clamp(this.life * 1.6, 0, 1);
+                ctx.fillStyle = this.color;
+                if (this.square) ctx.fillRect(this.x - this.size / 2, this.y - this.size / 2, this.size, this.size);
+                else {
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.size / 2, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+                ctx.restore();
+            }
+        }
+
+        class FloatingText {
+            constructor(x, y, text, color = "#111") {
+                this.x = x;
+                this.y = y;
+                this.text = text;
+                this.color = color;
+                this.life = 0.8;
+            }
+
+            update(dt) {
+                this.y -= 24 * dt;
+                this.life -= dt;
+                return this.life > 0;
+            }
+
+            draw(ctx) {
+                if (this.life <= 0) return;
+                ctx.save();
+                ctx.globalAlpha = clamp(this.life * 1.25, 0, 1);
+                ctx.fillStyle = this.color;
+                ctx.font = "bold 16px Courier New";
+                ctx.fillText(this.text, this.x, this.y);
+                ctx.restore();
+            }
+        }
+
+        class AudioEngine {
+            constructor() {
+                this.context = null;
+                this.masterGain = null;
+                this.musicGain = null;
+                this.sfxGain = null;
+                this.started = false;
+                this.musicEnabled = true;
+                this.sfxEnabled = true;
+                this.musicClock = 0;
+                this.engineClock = 0;
+                this.menuStep = 0;
+                this.lastRadarPulse = 0;
+            }
+
+            ensureContext() {
+                if (this.context) return true;
+                const AudioCtor = window.AudioContext || window.webkitAudioContext;
+                if (!AudioCtor) return false;
+                try {
+                    this.context = new AudioCtor();
+                } catch {
+                    return false;
+                }
+
+                this.masterGain = this.context.createGain();
+                this.masterGain.gain.value = 0.18;
+                this.masterGain.connect(this.context.destination);
+
+                this.musicGain = this.context.createGain();
+                this.musicGain.gain.value = 0.75;
+                this.musicGain.connect(this.masterGain);
+
+                this.sfxGain = this.context.createGain();
+                this.sfxGain.gain.value = 1.0;
+                this.sfxGain.connect(this.masterGain);
+                return true;
+            }
+
+            async resume() {
+                if (!this.ensureContext()) return;
+                if (this.context.state === "suspended") {
+                    try {
+                        await this.context.resume();
+                    } catch {
+                        return;
+                    }
+                }
+                this.started = true;
+            }
+
+            setMusicEnabled(enabled) {
+                this.musicEnabled = enabled;
+                if (this.musicGain && this.context) this.musicGain.gain.setValueAtTime(enabled ? 0.75 : 0.0001, this.context.currentTime);
+            }
+
+            setSfxEnabled(enabled) {
+                this.sfxEnabled = enabled;
+                if (this.sfxGain && this.context) this.sfxGain.gain.setValueAtTime(enabled ? 1.0 : 0.0001, this.context.currentTime);
+            }
+
+            getBus(channel) {
+                if (!this.context) return null;
+                return channel === "music" ? this.musicGain : this.sfxGain;
+            }
+
+            tone(freq, time, duration, type, volume, channel = "sfx", detune = 0) {
+                if (!this.context) return;
+                const osc = this.context.createOscillator();
+                const gain = this.context.createGain();
+                osc.type = type;
+                osc.frequency.setValueAtTime(freq, time);
+                osc.detune.setValueAtTime(detune, time);
+                gain.gain.setValueAtTime(0.0001, time);
+                gain.gain.exponentialRampToValueAtTime(volume, time + 0.01);
+                gain.gain.exponentialRampToValueAtTime(0.0001, time + duration);
+                osc.connect(gain);
+                gain.connect(this.getBus(channel));
+                osc.start(time);
+                osc.stop(time + duration + 0.03);
+            }
+
+            noise(time, duration, volume, channel = "sfx", highpass = 420) {
+                if (!this.context) return;
+                const buffer = this.context.createBuffer(1, Math.ceil(this.context.sampleRate * duration), this.context.sampleRate);
+                const data = buffer.getChannelData(0);
+                for (let i = 0; i < data.length; i += 1) data[i] = (Math.random() * 2 - 1) * 0.6;
+                const source = this.context.createBufferSource();
+                const filter = this.context.createBiquadFilter();
+                const gain = this.context.createGain();
+                filter.type = "highpass";
+                filter.frequency.setValueAtTime(highpass, time);
+                gain.gain.setValueAtTime(0.0001, time);
+                gain.gain.exponentialRampToValueAtTime(volume, time + 0.01);
+                gain.gain.exponentialRampToValueAtTime(0.0001, time + duration);
+                source.buffer = buffer;
+                source.connect(filter);
+                filter.connect(gain);
+                gain.connect(this.getBus(channel));
+                source.start(time);
+                source.stop(time + duration + 0.03);
+            }
+
+            playDrop() {
+                if (!this.started || !this.sfxEnabled || !this.context) return;
+                const t = this.context.currentTime;
+                this.tone(190, t, 0.09, "square", 0.08);
+                this.tone(140, t + 0.06, 0.12, "triangle", 0.06);
+            }
+
+            playExplosion(strength = 1) {
+                if (!this.started || !this.sfxEnabled || !this.context) return;
+                const t = this.context.currentTime;
+                this.noise(t, 0.12 + strength * 0.06, 0.12 + strength * 0.04);
+                this.tone(90, t, 0.2, "triangle", 0.08 + strength * 0.02);
+            }
+
+            playAAShot() {
+                if (!this.started || !this.sfxEnabled || !this.context) return;
+                const t = this.context.currentTime;
+                this.tone(460, t, 0.07, "square", 0.05);
+                this.tone(270, t + 0.03, 0.08, "square", 0.04);
+            }
+
+            playRadar() {
+                if (!this.started || !this.sfxEnabled || !this.context) return;
+                const t = this.context.currentTime;
+                this.tone(720, t, 0.05, "square", 0.04);
+                this.tone(920, t + 0.05, 0.05, "square", 0.03);
+            }
+
+            playPlayerHit() {
+                if (!this.started || !this.sfxEnabled || !this.context) return;
+                const t = this.context.currentTime;
+                this.noise(t, 0.08, 0.05, "sfx", 1200);
+                this.tone(180, t, 0.13, "sawtooth", 0.06);
+            }
+
+            playCrash() {
+                if (!this.started || !this.sfxEnabled || !this.context) return;
+                const t = this.context.currentTime;
+                this.noise(t, 0.22, 0.1, "sfx", 600);
+                this.tone(130, t, 0.26, "triangle", 0.08);
+            }
+
+            playStateCue(type) {
+                if (!this.started || !this.sfxEnabled || !this.context) return;
+                const t = this.context.currentTime;
+                if (type === "clear") {
+                    this.tone(523.25, t, 0.12, "square", 0.05);
+                    this.tone(659.25, t + 0.08, 0.12, "square", 0.05);
+                    this.tone(783.99, t + 0.16, 0.16, "square", 0.05);
+                } else if (type === "fail") {
+                    this.tone(220, t, 0.18, "sawtooth", 0.05);
+                    this.tone(174.61, t + 0.12, 0.2, "triangle", 0.05);
+                }
+            }
+
+            update(dt, snapshot) {
+                if (!this.started || !this.context || !this.musicEnabled) return;
+                this.musicClock += dt;
+                this.engineClock += dt;
+                const now = this.context.currentTime;
+
+                if (snapshot.state === GameState.LEVEL_SELECT) {
+                    if (this.musicClock >= 0.42) {
+                        this.musicClock = 0;
+                        const notes = [261.63, 329.63, 392.0, 329.63];
+                        const note = notes[this.menuStep % notes.length];
+                        this.menuStep += 1;
+                        this.tone(note, now, 0.12, "square", 0.028, "music");
+                        this.tone(note / 2, now, 0.14, "triangle", 0.02, "music");
+                    }
+                } else if (snapshot.state === GameState.PLAYING) {
+                    const engineGap = clamp(0.42 - snapshot.throttleNorm * 0.22, 0.18, 0.42);
+                    if (this.engineClock >= engineGap) {
+                        this.engineClock = 0;
+                        const baseFreq = 88 + snapshot.throttleNorm * 80;
+                        this.tone(baseFreq, now, 0.11, "sawtooth", 0.03, "music");
+                        this.tone(baseFreq * 2, now + 0.01, 0.08, "square", 0.016, "music", snapshot.wind * 8);
+                    }
+                    if (snapshot.radarActive && now - this.lastRadarPulse > 1.1) {
+                        this.lastRadarPulse = now;
+                        this.tone(510, now, 0.06, "square", 0.015, "music");
+                        this.tone(680, now + 0.06, 0.05, "square", 0.012, "music");
+                    }
+                }
+            }
+        }
+
+        class Target {
+            constructor(game, type, x, width, height) {
+                this.game = game;
+                this.type = type;
+                this.x = x;
+                this.y = 0;
+                this.width = width;
+                this.height = height;
+                this.active = true;
+            }
+
+            getRect() { return { x: this.x, y: this.y, width: this.width, height: this.height }; }
+            getCenter() { return { x: this.x + this.width / 2, y: this.y + this.height / 2 }; }
+
+            damage(source = "blast") {
+                if (!this.active) return false;
+                this.active = false;
+                this.game.onTargetDestroyed(this, source);
+                return true;
+            }
+
+            hitByExplosion(x, y, radius) {
+                if (!this.active) return false;
+                return distanceToRect(x, y, this.getRect()) <= radius;
+            }
+
+            update() {}
+            draw() {}
+        }
+
+        class BaseTarget extends Target {
+            constructor(game, x) {
+                super(game, "base", x, 60, 38);
+                this.syncToTerrain();
+            }
+
+            syncToTerrain() {
+                this.y = this.game.getTerrainHeight(this.x + this.width / 2) - this.height;
+            }
+
+            update() { this.syncToTerrain(); }
+
+            draw(ctx) {
+                if (!this.active) return;
+                const flagX = this.x + 14;
+                ctx.save();
+                ctx.strokeStyle = "#111";
+                ctx.lineWidth = 3;
+                ctx.strokeRect(this.x, this.y, this.width, this.height);
+                ctx.beginPath();
+                ctx.moveTo(this.x, this.y);
+                ctx.lineTo(this.x + this.width, this.y + this.height);
+                ctx.moveTo(this.x + this.width, this.y);
+                ctx.lineTo(this.x, this.y + this.height);
+                ctx.stroke();
+                ctx.beginPath();
+                ctx.moveTo(flagX, this.y);
+                ctx.lineTo(flagX, this.y - 22);
+                ctx.stroke();
+                ctx.fillStyle = "#e0bf34";
+                ctx.fillRect(flagX, this.y - 20, 15, 10);
+                ctx.restore();
+            }
+        }
+
+        class RadarTarget extends Target {
+            constructor(game, x) {
+                super(game, "radar", x, 34, 28);
+                this.pulse = 0;
+                this.syncToTerrain();
+            }
+
+            syncToTerrain() {
+                this.y = this.game.getTerrainHeight(this.x + this.width / 2) - this.height - 2;
+            }
+
+            update(dt) {
+                this.syncToTerrain();
+                this.pulse += dt;
+            }
+
+            draw(ctx) {
+                if (!this.active) return;
+                const cx = this.x + this.width / 2;
+                const cy = this.y + 4;
+                ctx.save();
+                ctx.strokeStyle = "#111";
+                ctx.lineWidth = 3;
+                ctx.beginPath();
+                ctx.moveTo(cx, this.y + this.height);
+                ctx.lineTo(cx, this.y + 8);
+                ctx.stroke();
+                ctx.beginPath();
+                ctx.arc(cx, cy, 13, Math.PI * 1.12, Math.PI * 1.88);
+                ctx.stroke();
+                ctx.fillStyle = "#e0bf34";
+                ctx.fillRect(cx - 4, this.y + 10, 8, 8);
+                ctx.strokeStyle = "rgba(106, 106, 106, 0.42)";
+                ctx.setLineDash([8, 7]);
+                const pulseRadius = 40 + ((this.pulse * 70) % 100);
+                ctx.beginPath();
+                ctx.arc(cx, cy, pulseRadius, 0, Math.PI * 2);
+                ctx.stroke();
+                ctx.restore();
+            }
+        }
+
+        class AAGunTarget extends Target {
+            constructor(game, x, config) {
+                super(game, "aa", x, 42, 24);
+                this.baseCooldown = config.attackInterval;
+                this.cooldown = 0.65;
+                this.shellSpeed = config.shellSpeed;
+                this.range = config.range;
+                this.accuracy = config.accuracy;
+                this.turretAngle = -0.6;
+                this.syncToTerrain();
+            }
+
+            syncToTerrain() {
+                this.y = this.game.getTerrainHeight(this.x + this.width / 2) - this.height - 2;
+            }
+
+            update(dt) {
+                if (!this.active) return;
+                this.syncToTerrain();
+                const plane = this.game.plane;
+                const muzzle = this.getMuzzle();
+                const dx = plane.x - muzzle.x;
+                const dy = plane.y - muzzle.y;
+                const directDistance = Math.hypot(dx, dy);
+                const radarFactor = this.game.getRadarSupportFactor(this.getCenter().x);
+                const aimLead = 0.35 + radarFactor * 0.18;
+                const predictedX = plane.x + plane.vx * aimLead;
+                const predictedY = plane.y + plane.vy * aimLead;
+                this.turretAngle = Math.atan2(predictedY - muzzle.y, predictedX - muzzle.x);
+                this.cooldown -= dt;
+
+                if (directDistance > this.range || this.cooldown > 0 || this.game.state !== GameState.PLAYING) return;
+
+                const error = (Math.random() - 0.5) * this.accuracy * (1 - radarFactor * 0.45);
+                this.game.spawnAAShell(muzzle.x, muzzle.y, this.turretAngle + error, this.shellSpeed * (1 + radarFactor * 0.06));
+                this.cooldown = this.baseCooldown * (1 - radarFactor * 0.2);
+            }
+
+            getMuzzle() {
+                const baseX = this.x + this.width / 2;
+                const baseY = this.y + 4;
+                return { x: baseX + Math.cos(this.turretAngle) * 24, y: baseY + Math.sin(this.turretAngle) * 24 };
+            }
+
+            draw(ctx) {
+                if (!this.active) return;
+                const baseX = this.x + this.width / 2;
+                const baseY = this.y + 6;
+                ctx.save();
+                ctx.fillStyle = "#6a6a6a";
+                ctx.fillRect(this.x, this.y + 8, this.width, this.height - 8);
+                ctx.strokeStyle = "#111";
+                ctx.lineWidth = 3;
+                ctx.strokeRect(this.x, this.y + 8, this.width, this.height - 8);
+                ctx.beginPath();
+                ctx.arc(baseX, baseY, 10, Math.PI, 0);
+                ctx.fillStyle = "#111";
+                ctx.fill();
+                ctx.beginPath();
+                ctx.moveTo(baseX, baseY);
+                ctx.lineTo(baseX + Math.cos(this.turretAngle) * 24, baseY + Math.sin(this.turretAngle) * 24);
+                ctx.lineWidth = 5;
+                ctx.stroke();
+                ctx.fillStyle = "#e0bf34";
+                ctx.fillRect(this.x + 8, this.y + 12, 10, 5);
+                ctx.restore();
+            }
+        }
+
+        class ConvoyTarget extends Target {
+            constructor(game, x, direction, speed) {
+                super(game, "convoy", x, 46, 18);
+                this.direction = direction;
+                this.speed = speed;
+                this.syncToTerrain();
+            }
+
+            syncToTerrain() {
+                this.y = this.game.getTerrainHeight(this.x + this.width / 2) - this.height - 2;
+            }
+
+            update(dt) {
+                if (!this.active) return;
+                const currentY = this.game.getTerrainHeight(this.x + this.width / 2);
+                const nextX = this.x + this.direction * this.speed * dt;
+                const nextCenter = nextX + this.width / 2;
+                const nextY = this.game.getTerrainHeight(nextCenter);
+                const edgeHit = nextX < 180 || nextX + this.width > this.game.width - 22;
+                const cliffHit = Math.abs(nextY - currentY) > 16;
+                if (edgeHit || cliffHit) this.direction *= -1;
+                else this.x = nextX;
+                this.syncToTerrain();
+            }
+
+            draw(ctx) {
+                if (!this.active) return;
+                ctx.save();
+                ctx.fillStyle = "#6a6a6a";
+                ctx.fillRect(this.x, this.y + 6, this.width, this.height - 6);
+                ctx.strokeStyle = "#111";
+                ctx.lineWidth = 3;
+                ctx.strokeRect(this.x, this.y + 6, this.width, this.height - 6);
+                ctx.fillStyle = "#111";
+                ctx.fillRect(this.x + 8, this.y, 16, 12);
+                ctx.fillRect(this.x + 28, this.y + 2, 10, 10);
+                ctx.beginPath();
+                ctx.arc(this.x + 11, this.y + this.height, 6, 0, Math.PI * 2);
+                ctx.arc(this.x + 34, this.y + this.height, 6, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.fillStyle = "#e0bf34";
+                ctx.fillRect(this.x + 18, this.y - 10, 14, 6);
+                ctx.restore();
+            }
+        }
+
+        class Plane {
+            constructor(game) {
+                this.game = game;
+                this.radius = 18;
+                this.reset();
+            }
+
+            reset() {
+                this.x = 90;
+                this.y = 126;
+                this.vx = 24;
+                this.vy = 0;
+                this.targetVx = 24;
+                this.pitch = 0;
+            }
+
+            update(dt) {
+                const input = this.game.inputState;
+                if (input.throttleDown) this.targetVx -= 26 * dt;
+                if (input.throttleUp) this.targetVx += 26 * dt;
+                this.targetVx = clamp(this.targetVx, 0, 78);
+
+                let targetVy = 0;
+                if (input.ascend) targetVy -= 18;
+                if (input.descend) targetVy += 18;
+
+                this.vx += (this.targetVx - this.vx) * Math.min(1, dt * 3.4);
+                this.vy += (targetVy - this.vy) * Math.min(1, dt * 4.2);
+                this.x += this.vx * dt * 5.2;
+                this.y += this.vy * dt * 5.2;
+                this.pitch = Math.atan2(this.vy, Math.max(8, this.vx)) * 0.6;
+
+                if (this.x > this.game.width + 70) this.x = -70;
+                if (this.x < -70) this.x = this.game.width + 70;
+                this.y = Math.max(28, this.y);
+            }
+
+            getHitCircle() {
+                return { x: this.x, y: this.y, radius: this.radius };
+            }
+
+            draw(ctx, flash = 0) {
+                ctx.save();
+                ctx.translate(this.x, this.y);
+                ctx.rotate(this.pitch);
+                if (flash > 0) ctx.globalAlpha = flash > 0.08 && Math.floor(flash * 20) % 2 === 0 ? 0.35 : 1;
+                ctx.fillStyle = "#111";
+                ctx.beginPath();
+                ctx.ellipse(0, 0, 31, 8, 0, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.fillStyle = "#6a6a6a";
+                ctx.fillRect(-8, -5, 18, 26);
+                ctx.fillRect(-24, -14, 12, 13);
+                ctx.fillStyle = "#fff";
+                ctx.beginPath();
+                ctx.arc(16, -3, 3, 0, Math.PI * 2);
+                ctx.fill();
+                if (this.targetVx > 0.5) {
+                    const flameLen = 8 + this.targetVx * 0.42;
+                    ctx.fillStyle = "#cc1f1f";
+                    ctx.beginPath();
+                    ctx.moveTo(-31, 0);
+                    ctx.lineTo(-31 - flameLen, -3);
+                    ctx.lineTo(-31 - flameLen * 0.82, 0);
+                    ctx.lineTo(-31 - flameLen, 3);
+                    ctx.closePath();
+                    ctx.fill();
+                }
+                ctx.restore();
+            }
+        }
+
+        class Bomb {
+            constructor(game, x, y, vx, vy) {
+                this.game = game;
+                this.x = x;
+                this.y = y;
+                this.vx = vx * 5.2;
+                this.vy = vy * 5.2;
+                this.radius = 5;
+                this.explosionRadius = 42;
+                this.active = true;
+                this.trailClock = 0;
+            }
+
+            update(dt) {
+                if (!this.active) return false;
+                this.vx += this.game.wind * 3.8 * dt;
+                this.vy += this.game.gravity * dt;
+                this.x += this.vx * dt;
+                this.y += this.vy * dt;
+                this.trailClock += dt;
+
+                if (this.trailClock >= 0.04) {
+                    this.trailClock = 0;
+                    this.game.particles.push(new Particle(this.x, this.y, {
+                        vx: (Math.random() - 0.5) * 18,
+                        vy: 16 + Math.random() * 30,
+                        size: 3,
+                        color: "rgba(106,106,106,0.85)",
+                        life: 0.36,
+                        gravity: 30,
+                    }));
+                }
+
+                for (const target of this.game.targets) {
+                    if (!target.active) continue;
+                    if (distanceToRect(this.x, this.y, target.getRect()) <= this.radius + 2) {
+                        this.explode();
+                        return false;
+                    }
+                }
+
+                if (this.y >= this.game.getTerrainHeight(this.x) || this.y > this.game.height + 20) {
+                    this.explode();
+                    return false;
+                }
+
+                return true;
+            }
+
+            explode() {
+                if (!this.active) return;
+                this.active = false;
+                this.game.createExplosion(this.x, this.y, this.explosionRadius);
+            }
+
+            draw(ctx) {
+                if (!this.active) return;
+                ctx.save();
+                ctx.translate(this.x, this.y);
+                ctx.rotate(Math.atan2(this.vy, Math.max(12, this.vx)));
+                ctx.fillStyle = "#111";
+                ctx.beginPath();
+                ctx.ellipse(0, 0, 8, 4.4, 0, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.restore();
+            }
+        }
+
+        class AAShell {
+            constructor(game, x, y, angle, speed) {
+                this.game = game;
+                this.x = x;
+                this.y = y;
+                this.vx = Math.cos(angle) * speed;
+                this.vy = Math.sin(angle) * speed;
+                this.active = true;
+                this.life = 4;
+                this.trailClock = 0;
+            }
+
+            update(dt) {
+                if (!this.active) return false;
+                this.vx += this.game.wind * 2.2 * dt;
+                this.x += this.vx * dt;
+                this.y += this.vy * dt;
+                this.life -= dt;
+                this.trailClock += dt;
+
+                if (this.trailClock >= 0.03) {
+                    this.trailClock = 0;
+                    this.game.particles.push(new Particle(this.x, this.y, {
+                        vx: (Math.random() - 0.5) * 10,
+                        vy: (Math.random() - 0.5) * 10,
+                        size: 3,
+                        color: "rgba(204,31,31,0.85)",
+                        life: 0.25,
+                        gravity: 0,
+                        drag: 0.93,
+                    }));
+                }
+
+                const circle = this.game.plane.getHitCircle();
+                if (Math.hypot(this.x - circle.x, this.y - circle.y) <= circle.radius + 4) {
+                    this.active = false;
+                    this.game.damagePlayer(1, "aa");
+                    this.game.createSparkBurst(this.x, this.y, "#cc1f1f", 14);
+                    return false;
+                }
+
+                if (this.life <= 0 || this.x < -40 || this.x > this.game.width + 40 || this.y < -40 || this.y > this.game.height + 40) {
+                    this.active = false;
+                    return false;
+                }
+
+                return true;
+            }
+
+            draw(ctx) {
+                if (!this.active) return;
+                ctx.save();
+                ctx.fillStyle = "#cc1f1f";
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, 3.6, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.restore();
+            }
+        }
+
+        class Game {
+            constructor() {
+                this.width = canvas.width;
+                this.height = canvas.height;
+                this.gravity = 180;
+                this.state = GameState.LEVEL_SELECT;
+                this.levelIndex = 0;
+                this.unlockedLevelCount = 1;
+                this.levels = this.createLevelData();
+                this.terrainHeights = new Float32Array(this.width);
+                this.targets = [];
+                this.bombs = [];
+                this.enemyProjectiles = [];
+                this.particles = [];
+                this.floatingTexts = [];
+                this.trajectoryPoints = [];
+                this.inputState = {
+                    throttleDown: false,
+                    throttleUp: false,
+                    ascend: false,
+                    descend: false,
+                };
+                this.plane = new Plane(this);
+                this.audioEngine = new AudioEngine();
+                this.showHint = false;
+                this.maxPlayerHealth = 3;
+                this.playerHealth = 3;
+                this.invulnerabilityTimer = 0;
+                this.damageFlashTimer = 0;
+                this.timeLeft = 60;
+                this.ammo = 4;
+                this.wind = 0;
+                this.lastFrame = performance.now();
+                this.messageMode = "clear";
+                this.bindEvents();
+                this.buildLevelButtons();
+                this.openLevelSelect();
+                this.loop = this.loop.bind(this);
+                requestAnimationFrame(this.loop);
+            }
+
+            bindEvents() {
+                window.addEventListener("keydown", (event) => {
+                    const key = event.key.toLowerCase();
+                    if (key === "a" || event.key === "ArrowLeft") this.inputState.throttleDown = true;
+                    if (key === "d" || event.key === "ArrowRight") this.inputState.throttleUp = true;
+                    if (key === "w" || event.key === "ArrowUp") this.inputState.ascend = true;
+                    if (key === "s" || event.key === "ArrowDown") this.inputState.descend = true;
+                    if (key === "h") this.toggleHint();
+                    if (key === "f") this.toggleFullscreen();
+                    if (event.code === "Space") {
+                        event.preventDefault();
+                        this.armAudio();
+                        this.dropBomb();
+                    }
+                });
+
+                window.addEventListener("keyup", (event) => {
+                    const key = event.key.toLowerCase();
+                    if (key === "a" || event.key === "ArrowLeft") this.inputState.throttleDown = false;
+                    if (key === "d" || event.key === "ArrowRight") this.inputState.throttleUp = false;
+                    if (key === "w" || event.key === "ArrowUp") this.inputState.ascend = false;
+                    if (key === "s" || event.key === "ArrowDown") this.inputState.descend = false;
+                });
+
+                canvas.addEventListener("pointerdown", () => {
+                    this.armAudio();
+                    if (this.state === GameState.PLAYING) this.dropBomb();
+                });
+
+                hintBtn.addEventListener("click", () => this.toggleHint());
+                musicBtn.addEventListener("click", () => {
+                    this.armAudio();
+                    this.audioEngine.setMusicEnabled(!this.audioEngine.musicEnabled);
+                    this.updateHUD();
+                });
+                sfxBtn.addEventListener("click", () => {
+                    this.armAudio();
+                    this.audioEngine.setSfxEnabled(!this.audioEngine.sfxEnabled);
+                    this.updateHUD();
+                });
+                levelSelectBtn.addEventListener("click", () => this.openLevelSelect());
+                startCurrentBtn.addEventListener("click", () => this.startLevel(this.levelIndex));
+                primaryMessageBtn.addEventListener("click", () => {
+                    if (this.messageMode === "clear") {
+                        const nextLevel = Math.min(this.levelIndex + 1, this.levels.length - 1);
+                        this.startLevel(nextLevel);
+                    } else {
+                        this.startLevel(this.levelIndex);
+                    }
+                });
+                secondaryMessageBtn.addEventListener("click", () => this.openLevelSelect());
+            }
+
+            async armAudio() {
+                await this.audioEngine.resume();
+                this.updateHUD();
+            }
+
+            toggleHint() {
+                this.showHint = !this.showHint;
+                if (this.state === GameState.PLAYING) this.updateTrajectory();
+                this.updateHUD();
+            }
+
+            toggleFullscreen() {
+                if (!document.fullscreenElement) document.documentElement.requestFullscreen?.();
+                else document.exitFullscreen?.();
+            }
+
+            createLevelData() {
+                const baseSlots = [0.35, 0.56, 0.74];
+                const aaSlots = [0.26, 0.5, 0.7];
+                const radarSlots = [0.42, 0.66];
+                const convoySlots = [
+                    { x: 0.3, direction: 1 },
+                    { x: 0.62, direction: -1 },
+                    { x: 0.8, direction: -1 },
+                ];
+
+                const levels = [];
+                for (let index = 0; index < 20; index += 1) {
+                    const stage = index < 4 ? 0 : index < 8 ? 1 : index < 14 ? 2 : 3;
+                    const progress = index / 19;
+                    const ammoBase = stage === 0 ? 4 : stage === 1 ? 5 : stage === 2 ? 5 : 6;
+                    const baseCount = stage === 0 ? 1 : stage === 1 ? (index >= 6 ? 2 : 1) : stage === 2 ? 2 : 2 + (index >= 17 ? 1 : 0);
+                    const aaCount = stage === 0 ? 0 : stage === 1 ? 1 : stage === 2 ? 2 : 2 + (index >= 17 ? 1 : 0);
+                    const radarCount = stage < 2 ? 0 : stage === 2 ? (index >= 10 ? 1 : 0) : 1 + (index >= 18 ? 1 : 0);
+                    const convoyCount = stage === 0 ? 0 : stage === 1 ? 1 + (index >= 7 ? 1 : 0) : stage === 2 ? 1 + (index >= 12 ? 1 : 0) : 2 + (index >= 18 ? 1 : 0);
+
+                    levels.push({
+                        id: index + 1,
+                        name: `L${index + 1}`,
+                        seed: 1000 + index * 23,
+                        timeLimit: stage === 0 ? 65 - index * 3 : stage === 1 ? 56 - (index - 4) * 2 : stage === 2 ? 48 - Math.floor((index - 8) * 1.6) : 38 - Math.floor((index - 14) * 1.2),
+                        ammo: ammoBase,
+                        wind: Number(((stage === 0 ? 0.7 : stage === 1 ? 1.7 : stage === 2 ? 2.6 : 3.6) + progress * 1.8).toFixed(2)),
+                        roughness: 0.12 + stage * 0.08 + progress * 0.08,
+                        peakCount: 3 + stage + (index % 2),
+                        peakHeight: 58 + stage * 36 + progress * 52,
+                        valleyDepth: 22 + stage * 10,
+                        radarCoverage: 140 + stage * 40,
+                        aaConfig: {
+                            attackInterval: clamp(2.45 - progress * 1.2, 0.9, 2.45),
+                            shellSpeed: 150 + stage * 22 + progress * 18,
+                            range: 250 + stage * 40 + progress * 35,
+                            accuracy: 0.32 - progress * 0.13,
+                        },
+                        targets: {
+                            bases: baseSlots.slice(0, baseCount),
+                            aa: aaSlots.slice(0, aaCount),
+                            radars: radarSlots.slice(0, radarCount),
+                            convoys: convoySlots.slice(0, convoyCount).map((slot, slotIndex) => ({
+                                x: slot.x + slotIndex * 0.012,
+                                direction: slot.direction,
+                                speed: 24 + stage * 8 + slotIndex * 3,
+                            })),
+                        },
+                    });
+                }
+                return levels;
+            }
+
+            buildLevelButtons() {
+                levelGrid.innerHTML = "";
+                this.levels.forEach((level, index) => {
+                    const button = document.createElement("button");
+                    button.type = "button";
+                    button.className = "levelBtn";
+                    button.textContent = String(level.id);
+                    button.addEventListener("click", () => {
+                        if (index >= this.unlockedLevelCount) return;
+                        this.levelIndex = index;
+                        this.updateHUD();
+                        this.refreshLevelButtons();
+                    });
+                    levelGrid.appendChild(button);
+                });
+                this.refreshLevelButtons();
+            }
+
+            refreshLevelButtons() {
+                const buttons = levelGrid.querySelectorAll(".levelBtn");
+                buttons.forEach((button, index) => {
+                    const unlocked = index < this.unlockedLevelCount;
+                    button.disabled = !unlocked;
+                    button.classList.toggle("locked", !unlocked);
+                    button.style.outline = index === this.levelIndex ? "3px solid #cc1f1f" : "none";
+                    button.style.outlineOffset = "-3px";
+                });
+            }
+
+            openLevelSelect() {
+                this.state = GameState.LEVEL_SELECT;
+                this.targets = [];
+                this.bombs = [];
+                this.enemyProjectiles = [];
+                this.particles = [];
+                this.floatingTexts = [];
+                this.trajectoryPoints = [];
+                this.plane.reset();
+                this.playerHealth = this.maxPlayerHealth;
+                this.invulnerabilityTimer = 0;
+                this.damageFlashTimer = 0;
+                levelSelectOverlay.classList.add("visible");
+                messageOverlay.classList.remove("visible");
+                this.refreshLevelButtons();
+                this.updateHUD();
+                this.render();
+            }
+
+            startLevel(index) {
+                this.levelIndex = clamp(index, 0, this.levels.length - 1);
+                const level = this.levels[this.levelIndex];
+                this.state = GameState.PLAYING;
+                this.targets = [];
+                this.bombs = [];
+                this.enemyProjectiles = [];
+                this.particles = [];
+                this.floatingTexts = [];
+                this.playerHealth = this.maxPlayerHealth;
+                this.invulnerabilityTimer = 0;
+                this.damageFlashTimer = 0;
+                this.timeLeft = level.timeLimit;
+                this.ammo = level.ammo;
+                this.wind = Math.abs(level.wind) * (this.levelIndex % 2 === 0 ? 1 : -1);
+                this.plane.reset();
+                this.generateTerrain(level);
+                this.spawnTargets(level);
+                this.updateTrajectory();
+                levelSelectOverlay.classList.remove("visible");
+                messageOverlay.classList.remove("visible");
+                this.refreshLevelButtons();
+                this.updateHUD();
+                this.render();
+            }
+
+            generateTerrain(level) {
+                const rng = mulberry32(level.seed);
+                const baseGround = this.height - 52;
+                const safeY = this.height - 64;
+                const points = [{ x: 0, y: baseGround }, { x: 120, y: safeY }];
+                const span = this.width - 180;
+                const spacing = span / (level.peakCount + 1);
+
+                for (let i = 0; i < level.peakCount; i += 1) {
+                    const x = 150 + spacing * i + rng() * spacing * 0.35;
+                    const peakBias = i % 2 === 0 ? 1 : 0.66;
+                    const mountain = level.peakHeight * (0.38 + rng() * 0.62) * peakBias;
+                    const valley = level.valleyDepth * (0.2 + rng() * 0.8);
+                    const y = clamp(baseGround - mountain + valley, 160, baseGround - 20);
+                    points.push({ x, y });
+                }
+
+                points.push({ x: this.width - 70, y: baseGround - 8 });
+                points.push({ x: this.width, y: baseGround });
+                points.sort((a, b) => a.x - b.x);
+
+                for (let x = 0; x < this.width; x += 1) {
+                    let left = points[0];
+                    let right = points[points.length - 1];
+                    for (let i = 0; i < points.length - 1; i += 1) {
+                        if (x >= points[i].x && x <= points[i + 1].x) {
+                            left = points[i];
+                            right = points[i + 1];
+                            break;
+                        }
+                    }
+                    const segmentT = left.x === right.x ? 0 : smoothstep((x - left.x) / (right.x - left.x));
+                    const ridge = lerp(left.y, right.y, segmentT);
+                    const detail = Math.sin(x * 0.03 + level.seed) * level.roughness * 18 + Math.sin(x * 0.07 + level.seed * 0.3) * level.roughness * 8;
+                    const safeLift = x < 170 ? lerp(0, -22, x / 170) : 0;
+                    this.terrainHeights[x] = clamp(ridge + detail + safeLift, 130, this.height - 18);
+                }
+            }
+
+            spawnTargets(level) {
+                const addTarget = (target) => this.targets.push(target);
+                level.targets.bases.forEach((slot) => addTarget(new BaseTarget(this, slot * this.width)));
+                level.targets.aa.forEach((slot) => addTarget(new AAGunTarget(this, slot * this.width, level.aaConfig)));
+                level.targets.radars.forEach((slot) => addTarget(new RadarTarget(this, slot * this.width)));
+                level.targets.convoys.forEach((slot) => addTarget(new ConvoyTarget(this, slot.x * this.width, slot.direction, slot.speed)));
+            }
+
+            getTerrainHeight(x) {
+                const px = clamp(Math.round(x), 0, this.width - 1);
+                return this.terrainHeights[px] || this.height - 30;
+            }
+
+            getAltitude() {
+                return Math.max(0, Math.round(this.getTerrainHeight(this.plane.x) - this.plane.y));
+            }
+
+            getTargetsRemaining() {
+                return this.targets.filter((target) => target.active).length;
+            }
+
+            getActiveRadars() {
+                return this.targets.filter((target) => target.type === "radar" && target.active);
+            }
+
+            getRadarSupportFactor(x) {
+                const level = this.levels[this.levelIndex];
+                const activeRadars = this.getActiveRadars();
+                let support = 0;
+                for (const radar of activeRadars) {
+                    const center = radar.getCenter();
+                    const distance = Math.abs(center.x - x);
+                    if (distance <= level.radarCoverage) support = Math.max(support, 1 - distance / level.radarCoverage);
+                }
+                return support;
+            }
+
+            dropBomb() {
+                if (this.state !== GameState.PLAYING || this.ammo <= 0) return;
+                this.ammo -= 1;
+                this.bombs.push(new Bomb(this, this.plane.x, this.plane.y + 12, this.plane.vx, this.plane.vy));
+                this.audioEngine.playDrop();
+                this.updateHUD();
+            }
+
+            spawnAAShell(x, y, angle, speed) {
+                this.enemyProjectiles.push(new AAShell(this, x, y, angle, speed));
+                this.audioEngine.playAAShot();
+            }
+
+            createSparkBurst(x, y, color, count) {
+                for (let i = 0; i < count; i += 1) {
+                    this.particles.push(new Particle(x, y, {
+                        vx: (Math.random() - 0.5) * 180,
+                        vy: (Math.random() - 0.55) * 180,
+                        size: 3 + Math.random() * 2,
+                        color,
+                        life: 0.35 + Math.random() * 0.35,
+                        gravity: 120,
+                    }));
+                }
+            }
+
+            createExplosion(x, y, radius) {
+                let hitCount = 0;
+                for (const target of this.targets) {
+                    if (!target.active) continue;
+                    if (target.hitByExplosion(x, y, radius)) {
+                        target.damage("blast");
+                        hitCount += 1;
+                    }
+                }
+
+                const particleCount = hitCount > 0 ? 32 : 18;
+                for (let i = 0; i < particleCount; i += 1) {
+                    this.particles.push(new Particle(x, y, {
+                        vx: (Math.random() - 0.5) * (hitCount > 0 ? 200 : 140),
+                        vy: (Math.random() - 0.55) * (hitCount > 0 ? 200 : 150),
+                        size: 4 + Math.random() * 2,
+                        color: hitCount > 0 ? "#cc1f1f" : "#111",
+                        life: 0.45 + Math.random() * 0.35,
+                        gravity: 200,
+                    }));
+                }
+                this.audioEngine.playExplosion(hitCount > 0 ? 1.2 : 0.8);
+                this.checkEndConditions();
+            }
+
+            onTargetDestroyed(target) {
+                const center = target.getCenter();
+                const labelMap = { base: "BASE DOWN", aa: "AA SILENCED", radar: "RADAR OUT", convoy: "CONVOY HIT" };
+                this.createSparkBurst(center.x, center.y, target.type === "radar" ? "#e0bf34" : "#cc1f1f", 18);
+                this.floatingTexts.push(new FloatingText(center.x - 28, center.y - 16, labelMap[target.type] || "TARGET", target.type === "radar" ? "#6a6a6a" : "#111"));
+                if (target.type === "radar") this.audioEngine.playRadar();
+            }
+
+            damagePlayer(amount, reason) {
+                if (this.state !== GameState.PLAYING || this.invulnerabilityTimer > 0) return;
+                this.playerHealth -= amount;
+                this.invulnerabilityTimer = 1.25;
+                this.damageFlashTimer = 1.25;
+                this.audioEngine.playPlayerHit();
+                this.floatingTexts.push(new FloatingText(this.plane.x - 10, this.plane.y - 24, reason === "aa" ? "HIT" : "DAMAGE", "#cc1f1f"));
+                if (this.playerHealth <= 0) this.failLevel("机体被高射炮击穿，投弹任务中止。", false);
+                this.updateHUD();
+            }
+
+            failLevel(message, crashed = false) {
+                if (this.state !== GameState.PLAYING) return;
+                this.state = GameState.GAME_OVER;
+                this.messageMode = "fail";
+                messageTitle.textContent = "任务失败";
+                messageBody.textContent = message;
+                primaryMessageBtn.textContent = "Retry Level";
+                secondaryMessageBtn.textContent = "Level Select";
+                messageOverlay.classList.add("visible");
+                if (crashed) this.audioEngine.playCrash();
+                this.audioEngine.playStateCue("fail");
+                this.updateHUD();
+            }
+
+            clearLevel() {
+                if (this.state !== GameState.PLAYING) return;
+                this.state = GameState.LEVEL_CLEARED;
+                this.messageMode = "clear";
+                if (this.levelIndex === this.unlockedLevelCount - 1 && this.unlockedLevelCount < this.levels.length) this.unlockedLevelCount += 1;
+                this.refreshLevelButtons();
+                messageTitle.textContent = "任务完成";
+                messageBody.textContent = "目标群已全部清除，进入下一空域。";
+                primaryMessageBtn.textContent = this.levelIndex < this.levels.length - 1 ? "Next Level" : "Replay Final";
+                secondaryMessageBtn.textContent = "Level Select";
+                messageOverlay.classList.add("visible");
+                this.audioEngine.playStateCue("clear");
+                this.updateHUD();
+            }
+
+            checkEndConditions() {
+                if (this.state !== GameState.PLAYING) return;
+                if (this.getTargetsRemaining() === 0) {
+                    this.clearLevel();
+                    return;
+                }
+                if (this.ammo <= 0 && this.bombs.length === 0) this.failLevel("弹药耗尽，仍有目标残留。", false);
+            }
+
+            updateTrajectory() {
+                this.trajectoryPoints = [];
+                if (!this.showHint || this.state !== GameState.PLAYING) return;
+
+                let x = this.plane.x;
+                let y = this.plane.y + 12;
+                let vx = this.plane.vx * 5.2;
+                let vy = this.plane.vy * 5.2;
+                for (let i = 0; i < 220; i += 1) {
+                    this.trajectoryPoints.push({ x, y });
+                    vx += this.wind * 3.8 * (1 / 60);
+                    vy += this.gravity * (1 / 60);
+                    x += vx * (1 / 60);
+                    y += vy * (1 / 60);
+                    if (x < -10 || x > this.width + 10 || y >= this.getTerrainHeight(x) || y > this.height + 12) {
+                        this.trajectoryPoints.push({ x, y });
+                        break;
+                    }
+                }
+            }
+
+            update(dt) {
+                if (this.state === GameState.PLAYING) {
+                    this.timeLeft = Math.max(0, this.timeLeft - dt);
+                    if (this.timeLeft <= 0) this.failLevel("时间耗尽，未能完成投弹窗口。", false);
+
+                    this.invulnerabilityTimer = Math.max(0, this.invulnerabilityTimer - dt);
+                    this.damageFlashTimer = Math.max(0, this.damageFlashTimer - dt);
+
+                    this.plane.update(dt);
+                    if (this.plane.y >= this.getTerrainHeight(this.plane.x) - 8 || this.plane.y > this.height - 10) {
+                        this.failLevel("飞机撞入山体，任务终止。", true);
+                    }
+
+                    for (const target of this.targets) target.update(dt);
+                    this.bombs = this.bombs.filter((bomb) => bomb.update(dt));
+                    this.enemyProjectiles = this.enemyProjectiles.filter((projectile) => projectile.update(dt));
+                    this.particles = this.particles.filter((particle) => particle.update(dt));
+                    this.floatingTexts = this.floatingTexts.filter((item) => item.update(dt));
+                    this.updateTrajectory();
+                    this.checkEndConditions();
+                } else {
+                    this.particles = this.particles.filter((particle) => particle.update(dt));
+                    this.floatingTexts = this.floatingTexts.filter((item) => item.update(dt));
+                }
+
+                this.audioEngine.update(dt, {
+                    state: this.state,
+                    throttleNorm: this.plane.targetVx / 78,
+                    wind: this.wind,
+                    radarActive: this.getActiveRadars().length > 0,
+                });
+                this.updateHUD();
+            }
+
+            updateHUD() {
+                stateLabel.textContent = this.state.replace("_", " ");
+                levelLabel.textContent = `${this.levelIndex + 1} / ${this.levels.length}`;
+                timeLabel.textContent = this.timeLeft.toFixed(1);
+                windLabel.textContent = this.wind.toFixed(2);
+                throttleLabel.textContent = Math.round(this.plane.targetVx);
+                altLabel.textContent = String(this.getAltitude());
+                healthLabel.textContent = `${Math.max(0, this.playerHealth)} / ${this.maxPlayerHealth}`;
+                ammoLabel.textContent = String(this.ammo);
+                targetsLabel.textContent = String(this.getTargetsRemaining());
+                hintBtn.textContent = `Hint: ${this.showHint ? "ON" : "OFF"}`;
+                musicBtn.textContent = `Music: ${this.audioEngine.musicEnabled ? "ON" : "OFF"}`;
+                sfxBtn.textContent = `SFX: ${this.audioEngine.sfxEnabled ? "ON" : "OFF"}`;
+                startCurrentBtn.textContent = `Start Level ${this.levelIndex + 1}`;
+            }
+
+            drawBackground(ctx) {
+                const sky = ctx.createLinearGradient(0, 0, 0, this.height);
+                sky.addColorStop(0, "#ffffff");
+                sky.addColorStop(0.65, "#f1f1f1");
+                sky.addColorStop(1, "#dddddd");
+                ctx.fillStyle = sky;
+                ctx.fillRect(0, 0, this.width, this.height);
+
+                ctx.strokeStyle = "rgba(106,106,106,0.18)";
+                ctx.lineWidth = 1;
+                for (let y = 70; y < this.height; y += 80) {
+                    ctx.beginPath();
+                    ctx.moveTo(0, y);
+                    ctx.lineTo(this.width, y);
+                    ctx.stroke();
+                }
+
+                if (this.state === GameState.PLAYING) {
+                    const danger = clamp((150 - this.getAltitude()) / 150, 0, 1);
+                    if (danger > 0) {
+                        ctx.save();
+                        ctx.globalAlpha = danger * 0.12;
+                        ctx.fillStyle = "#cc1f1f";
+                        ctx.fillRect(0, 0, this.width, this.height);
+                        ctx.restore();
+                    }
+                }
+            }
+
+            drawTerrain(ctx) {
+                ctx.save();
+                ctx.fillStyle = "#111";
+                ctx.beginPath();
+                ctx.moveTo(0, this.height);
+                ctx.lineTo(0, this.terrainHeights[0]);
+                for (let x = 1; x < this.width; x += 1) ctx.lineTo(x, this.terrainHeights[x]);
+                ctx.lineTo(this.width, this.height);
+                ctx.closePath();
+                ctx.fill();
+                ctx.restore();
+            }
+
+            drawTrajectory(ctx) {
+                if (!this.showHint || this.trajectoryPoints.length < 2 || this.state !== GameState.PLAYING) return;
+                ctx.save();
+                ctx.setLineDash([6, 7]);
+                ctx.strokeStyle = "rgba(204,31,31,0.65)";
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                ctx.moveTo(this.trajectoryPoints[0].x, this.trajectoryPoints[0].y);
+                for (let i = 1; i < this.trajectoryPoints.length; i += 1) ctx.lineTo(this.trajectoryPoints[i].x, this.trajectoryPoints[i].y);
+                ctx.stroke();
+                ctx.restore();
+            }
+
+            drawStatusBand(ctx) {
+                if (this.state !== GameState.PLAYING) return;
+                const level = this.levels[this.levelIndex];
+                ctx.save();
+                ctx.fillStyle = "rgba(255,255,255,0.9)";
+                ctx.fillRect(320, 14, 320, 48);
+                ctx.strokeStyle = "#111";
+                ctx.lineWidth = 3;
+                ctx.strokeRect(320, 14, 320, 48);
+                ctx.fillStyle = "#111";
+                ctx.font = "bold 15px Courier New";
+                ctx.fillText(`SECTOR ${level.id}`, 338, 34);
+                ctx.fillText(`RADAR ${this.getActiveRadars().length > 0 ? "ACTIVE" : "DOWN"}`, 338, 54);
+                ctx.textAlign = "right";
+                ctx.fillStyle = this.timeLeft < 12 ? "#cc1f1f" : "#111";
+                ctx.fillText(`${this.timeLeft.toFixed(1)}s`, 624, 46);
+                ctx.textAlign = "left";
+                ctx.restore();
+            }
+
+            render() {
+                this.drawBackground(ctx);
+                if (this.state !== GameState.LEVEL_SELECT) {
+                    this.drawTerrain(ctx);
+                    this.drawTrajectory(ctx);
+                    this.targets.forEach((target) => target.draw(ctx));
+                    this.bombs.forEach((bomb) => bomb.draw(ctx));
+                    this.enemyProjectiles.forEach((projectile) => projectile.draw(ctx));
+                    this.plane.draw(ctx, this.damageFlashTimer);
+                    this.particles.forEach((particle) => particle.draw(ctx));
+                    this.floatingTexts.forEach((item) => item.draw(ctx));
+                    this.drawStatusBand(ctx);
+                } else {
+                    ctx.save();
+                    ctx.fillStyle = "#111";
+                    ctx.font = "bold 30px Courier New";
+                    ctx.fillText("SELECT A LEVEL TO BEGIN", 42, 54);
+                    ctx.font = "16px Courier New";
+                    ctx.fillStyle = "#6a6a6a";
+                    ctx.fillText("The remodeled campaign keeps the free-flight bombing core and adds layered anti-air defense.", 42, 84);
+                    ctx.restore();
+                }
+            }
+
+            loop(now) {
+                const dt = Math.min(0.033, (now - this.lastFrame) / 1000 || 0.016);
+                this.lastFrame = now;
+                this.update(dt);
+                this.render();
+                requestAnimationFrame(this.loop);
+            }
+
+            advanceTime(ms) {
+                const step = 1000 / 60;
+                const steps = Math.max(1, Math.round(ms / step));
+                for (let i = 0; i < steps; i += 1) this.update(step / 1000);
+                this.render();
+            }
+
+            getTextState() {
+                return JSON.stringify({
+                    coordinateSystem: "origin top-left, +x right, +y down",
+                    mode: this.state,
+                    level: this.levelIndex + 1,
+                    plane: {
+                        x: Number(this.plane.x.toFixed(2)),
+                        y: Number(this.plane.y.toFixed(2)),
+                        vx: Number(this.plane.vx.toFixed(2)),
+                        vy: Number(this.plane.vy.toFixed(2)),
+                        throttle: Number(this.plane.targetVx.toFixed(2)),
+                        altitude: this.getAltitude(),
+                        hp: this.playerHealth,
+                        invulnerable: this.invulnerabilityTimer > 0,
+                    },
+                    timeLeft: Number(this.timeLeft.toFixed(2)),
+                    ammo: this.ammo,
+                    wind: Number(this.wind.toFixed(2)),
+                    hintEnabled: this.showHint,
+                    activeRadars: this.getActiveRadars().length,
+                    remainingTargets: this.getTargetsRemaining(),
+                    targets: this.targets.filter((target) => target.active).map((target) => ({
+                        type: target.type,
+                        x: Number(target.x.toFixed(2)),
+                        y: Number(target.y.toFixed(2)),
+                        width: target.width,
+                        height: target.height,
+                        radarSupport: target.type === "aa" ? Number(this.getRadarSupportFactor(target.getCenter().x).toFixed(2)) : 0,
+                    })),
+                    bombs: this.bombs.map((bomb) => ({
+                        x: Number(bomb.x.toFixed(2)),
+                        y: Number(bomb.y.toFixed(2)),
+                        vx: Number(bomb.vx.toFixed(2)),
+                        vy: Number(bomb.vy.toFixed(2)),
+                    })),
+                    enemyProjectiles: this.enemyProjectiles.map((projectile) => ({
+                        x: Number(projectile.x.toFixed(2)),
+                        y: Number(projectile.y.toFixed(2)),
+                        vx: Number(projectile.vx.toFixed(2)),
+                        vy: Number(projectile.vy.toFixed(2)),
+                    })),
+                    audio: {
+                        started: this.audioEngine.started,
+                        musicEnabled: this.audioEngine.musicEnabled,
+                        sfxEnabled: this.audioEngine.sfxEnabled,
+                    },
+                });
+            }
+        }
+
+        const game = new Game();
+        window.__planeBombingGame = game;
+        window.render_game_to_text = () => game.getTextState();
+        window.advanceTime = (ms) => { game.advanceTime(ms); };
+    </script>
+</body>
+</html>

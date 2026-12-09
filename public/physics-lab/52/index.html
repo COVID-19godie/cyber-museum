@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#333">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>高中物理电路仿真实验室</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔌</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { overflow: hidden; transition: background 0.3s; }
+        body.dark-mode { background-color: #121212; color: #e0e0e0; }
+        body.dark-mode #toolbar { background-color: #1f1f1f; border-bottom: 1px solid #333; }
+        body.dark-mode button { background-color: #333; color: #e0e0e0; }
+        body.dark-mode button:hover { background-color: #444; }
+        body.dark-mode .divider { background-color: #444; }
+        body.dark-mode .dropdown-content { background-color: #252525; border-color: #444; }
+        body.dark-mode .dropdown-content button { color: #e0e0e0; }
+        body.dark-mode .dropdown-content button:hover { background-color: #333; }
+        body.dark-mode .scope-card { background: rgba(30,30,30,0.9); border-color: #555; }
+        body.dark-mode #properties-panel { background-color: #252525; border-left: 1px solid #444; color: #e0e0e0; }
+        body.dark-mode #properties-panel h3 { color: #fff; border-bottom-color: #555; }
+        body.dark-mode .prop-row label { color: #bbb; }
+        body.dark-mode .prop-row input { background-color: #333; border: 1px solid #555; color: #fff; }
+        body.dark-mode #sim-result-display { background-color: #1a3b5c; border-left-color: #4dabf7; color: #a0cfff !important; }
+        #toolbar {
+            height: 42px;
+            padding: 0 10px;
+        }
+        #toolbar button {
+            margin-right: 4px;
+            padding: 5px 9px;
+            font-size: 12px;
+            touch-action: manipulation;
+        }
+        #toolbar .divider {
+            height: 20px;
+            margin: 0 8px;
+        }
+        #mode-notice {
+            position: fixed;
+            left: 14px;
+            top: 48px;
+            z-index: 1400;
+            max-width: min(500px, calc(100vw - 28px));
+            padding: 8px 11px;
+            border-radius: 8px;
+            background: rgba(255, 249, 219, 0.96);
+            border: 1px solid #f1c40f;
+            color: #7a5d00;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+            font-size: 12px;
+            line-height: 1.35;
+            display: none;
+        }
+        body.dark-mode #mode-notice {
+            background: rgba(69, 55, 11, 0.96);
+            border-color: #c89b00;
+            color: #ffe082;
+        }
+        #scopes-container {
+            position: absolute;
+            right: 14px;
+            top: 48px;
+            width: 300px;
+            bottom: 14px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            gap: 10px;
+            overflow-y: auto;
+            pointer-events: none;
+            z-index: 50;
+            padding-right: 4px;
+        }
+        .scope-card {
+            background: rgba(255,255,255,0.95);
+            border: 1px solid #ccc;
+            border-radius: 7px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            pointer-events: auto;
+            flex-shrink: 0;
+            display: flex;
+            flex-direction: column;
+            height: 198px;
+            transition: all 0.2s;
+        }
+        .scope-card.collapsed { height: auto; }
+        .scope-card.collapsed canvas,
+        .scope-card.collapsed .scope-content { display: none; }
+        .scope-card.vi-card { border: 1px solid #6f42c1; }
+        .scope-card.vi-card .scope-header { background: #2a1a40; color: #d6bcfa; }
+        .scope-header {
+            padding: 7px 10px;
+            background: #222;
+            font-size: 12px;
+            color: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: "Segoe UI", monospace;
+            border-top-left-radius: 7px;
+            border-top-right-radius: 7px;
+            cursor: pointer;
+        }
+        .scope-header:hover { filter: brightness(1.1); }
+        .collapse-btn {
+            background: none;
+            border: none;
+            color: #aaa;
+            cursor: pointer;
+            font-size: 13px;
+            padding: 0 4px;
+            transition: transform 0.2s;
+        }
+        .collapse-btn:hover { color: #fff; }
+        .scope-card.collapsed .collapse-btn { transform: rotate(-90deg); }
+        .scope-tools { display: flex; gap: 5px; }
+        .mini-btn {
+            background: #444;
+            border: 1px solid #666;
+            color: #ddd;
+            font-size: 10px;
+            padding: 2px 5px;
+            cursor: pointer;
+            border-radius: 3px;
+        }
+        .mini-btn:hover { background: #666; }
+        .scope-content {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            overflow: hidden;
+            position: relative;
+        }
+        .val-disp {
+            font-size: 1.25em;
+            font-weight: bold;
+            font-family: "Courier New", monospace;
+            text-shadow: 0 0 5px rgba(0,255,0,0.3);
+        }
+        canvas {
+            display: block;
+            background: #111;
+            width: 100%;
+            height: 100%;
+            border-bottom-left-radius: 8px;
+            border-bottom-right-radius: 8px;
+        }
+        #toolbar button,
+        .folder-icon,
+        .dropdown-content button {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .dropdown-content button {
+            justify-content: flex-start;
+        }
+        .btn-icon,
+        .lucide-icon {
+            width: 14px;
+            height: 14px;
+            flex: 0 0 14px;
+        }
+        #viewport-container {
+            height: calc(100vh - 42px);
+        }
+        #experiment-launcher {
+            left: 16px;
+            bottom: 16px;
+        }
+        .folder-icon {
+            padding: 10px 15px;
+            gap: 6px;
+            font-size: 13px;
+        }
+        .btn-label {
+            white-space: nowrap;
+        }
+        .btn-icon svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+            stroke: currentColor;
+            fill: none;
+            stroke-width: 1.8;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        @media (max-width: 768px) {
+            #scopes-container {
+                right: 10px;
+                top: 10px;
+                bottom: 10px;
+                width: 280px;
+                max-width: min(320px, calc(100vw - 20px));
+            }
+            #toolbar {
+                height: auto;
+                padding: 8px 10px;
+            }
+            #toolbar button {
+                margin-right: 6px;
+                padding: 10px 14px;
+                font-size: 14px;
+            }
+            #toolbar .divider {
+                height: 20px;
+                margin: 0 6px;
+            }
+        }
+    </style>
+    <link rel="modulepreload" href="./src/main.js">
+    <link rel="modulepreload" href="./src/presetExperiments.js">
+    <link rel="modulepreload" href="./src/circuitOcr.js">
+    <link rel="modulepreload" href="./src/examSvgRenderer.js">
+</head>
+<body>
+    <div id="rotate-prompt" class="rotate-prompt" aria-hidden="true">请将设备旋转到横屏后使用</div>
+    <div id="mode-notice" aria-live="polite"></div>
+    <div id="toolbar">
+        <div class="dropdown">
+            <button class="primary menu-trigger">文件</button>
+            <div class="dropdown-content">
+                <button id="btn-save-json">保存场景</button>
+                <button id="btn-save-svg">导出场景 SVG</button>
+                <button id="btn-save-netlist">导出 Netlist</button>
+                <button id="btn-load-json">导入 JSON / SVG</button>
+                <button id="btn-load-image" style="background:#eef7ff; color:#0b63b6; font-weight:700;">图片识别导入</button>
+            </div>
+        </div>
+        <button id="btn-export-img" style="background:#e8f5e9; color:#2e7d32;">导出题图 SVG</button>
+        <button id="btn-dark-mode" style="background:#343a40; color:#ffd43b;">夜间</button>
+        <button id="btn-junior-mode" style="background:#fff4d8; color:#8a5d00;">初中模式</button>
+        <div class="divider"></div>
+        <button id="btn-wire-mode" class="tool-btn">连线</button>
+        <button id="btn-toggle-potentials" style="background:#eef6ff; color:#1d5fa7;">节点电势</button>
+        <button id="btn-rotate" style="background:#fff3cd; color:#856404;">旋转</button>
+        <button id="btn-delete" style="color:red;">删除</button>
+        <button id="btn-clear" style="color:darkred;">清空</button>
+        <button id="btn-undo">撤销</button>
+        <button id="btn-redo">重做</button>
+        <div class="divider"></div>
+        <div class="toolbar-break" aria-hidden="true"></div>
+        <button id="btn-add-battery" class="toolbar-component">电源</button>
+        <button id="btn-add-ac" class="toolbar-component">交流源</button>
+        <button id="btn-add-switch" class="toolbar-component">开关</button>
+        <button id="btn-add-resistor" class="toolbar-component">电阻</button>
+        <button id="btn-add-pot" class="toolbar-component">滑动变阻器</button>
+        <button id="btn-add-bulb" class="toolbar-component">灯泡</button>
+        <button id="btn-add-motor" class="toolbar-component">电动机</button>
+        <button id="btn-add-voltmeter" class="toolbar-component">电压表</button>
+        <button id="btn-add-ammeter" class="toolbar-component">电流表</button>
+        <button id="btn-add-capacitor" class="toolbar-component">电容</button>
+        <button id="btn-add-diode" class="toolbar-component">二极管</button>
+        <button id="btn-add-inductor" class="toolbar-component">电感</button>
+    </div>
+
+    <input type="file" id="file-input" accept=".json,.svg,.png,.jpg,.jpeg,.bmp,.webp" style="display: none;">
+
+    <div id="viewport-container">
+        <div id="scopes-container"></div>
+        <div id="container-2d" class="view-layer active"></div>
+        <div id="properties-panel">
+            <h3>元件属性</h3>
+            <div id="prop-content">
+                <div class="prop-row">
+                    <label>元件 ID</label>
+                    <input type="text" id="prop-id" disabled style="background: #eee;">
+                </div>
+                <div class="prop-row" id="row-common">
+                    <label id="label-value">数值设置</label>
+                    <div style="display: flex; gap: 5px;">
+                        <input type="number" id="prop-value">
+                        <span id="prop-unit" style="line-height: 30px; font-weight: bold; color: #666;"></span>
+                    </div>
+                </div>
+                <div id="battery-specific" style="display:none; background:#f9f9f9; padding:10px; border-radius:4px; border:1px solid #ddd; margin-bottom:15px;">
+                    <div class="prop-row"><label>电动势 (V)</label><input type="number" id="bat-v" step="0.5"></div>
+                    <div class="prop-row"><label>内阻 (Ω)</label><input type="number" id="bat-r" step="0.1"></div>
+                </div>
+                <div class="prop-row" id="row-freq" style="display: none;">
+                    <label>频率 (Hz)</label>
+                    <input type="number" id="prop-freq" value="50">
+                </div>
+                <div id="inductor-specific" style="display:none; background:#f9f9f9; padding:10px; border-radius:4px; border:1px solid #ddd; margin-bottom:15px;">
+                    <div class="prop-row"><label>直流电阻 (Ω)</label><input type="number" id="inductor-r" step="0.1"></div>
+                </div>
+                <div id="motor-specific" style="display:none; background:#f9f9f9; padding:10px; border-radius:4px; border:1px solid #ddd; margin-bottom:15px;">
+                    <div class="prop-row"><label id="motor-v-label">额定电压 (V)</label><input type="number" id="motor-v" step="0.1"></div>
+                    <div class="prop-row"><label>额定电流 (A)</label><input type="number" id="motor-i" step="0.01"></div>
+                    <div class="prop-row"><label id="motor-p-label">额定功率 (W)</label><input type="number" id="motor-p" step="0.1"></div>
+                </div>
+                <div id="meter-specific" style="display:none; background:#f5fbff; padding:10px; border-radius:4px; border:1px solid #cfe6ff; margin-bottom:15px;">
+                    <div class="prop-row"><label id="meter-r-label">内阻 (Ω)</label><input type="number" id="meter-r" step="0.01" min="0"></div>
+                </div>
+                <div id="pot-specific" style="display:none; background:#fff3cd; padding:10px; border-radius:4px; border:1px solid #ffeeba; margin-bottom:15px;">
+                    <div class="prop-row">
+                        <label>滑动位置 (<span id="pot-percent-num">50</span>%)</label>
+                        <input type="range" id="prop-pot-slider" min="0.01" max="100" step="0.01" style="width:100%">
+                    </div>
+                </div>
+                <div id="analysis-tools" style="margin-top: 15px; padding-top: 15px; border-top: 1px dashed #ccc;">
+                    <button id="btn-show-ui-graph" style="width:100%; background: #6f42c1; color: white;">生成 U-I 图像</button>
+                </div>
+                <div style="margin-top: 15px; padding: 10px; background: #eef7ff; border-radius: 4px; border-left: 3px solid #007bff;">
+                    <p id="sim-result-display" style="margin: 0; color: #0056b3; font-weight: bold; font-size: 13px;">等待仿真...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="experiment-launcher">
+        <div class="folder-icon menu-trigger" title="实验库">
+            <span>实验库</span>
+        </div>
+        <div id="experiment-menu" class="dropdown-content side-menu"></div>
+    </div>
+
+    <script>
+    const KONVA_FALLBACKS = [
+        "https://cdn.jsdelivr.net/npm/konva@9.3.20/konva.min.js",
+        "https://unpkg.com/konva@9.3.20/konva.min.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/konva/9.3.20/konva.min.js"
+    ];
+    const LUCIDE_FALLBACKS = [
+        "https://unpkg.com/lucide@0.577.0/dist/umd/lucide.min.js",
+        "https://cdn.jsdelivr.net/npm/lucide@0.577.0/dist/umd/lucide.min.js"
+    ];
+
+    function showStartupError(message) {
+        const panel = document.createElement('div');
+        panel.style.cssText = 'position:fixed;inset:16px auto auto 16px;z-index:99999;max-width:560px;padding:12px 14px;border-radius:10px;background:#2b1111;color:#fff;border:1px solid #a33;font:14px/1.5 sans-serif;white-space:pre-wrap;';
+        panel.textContent = message;
+        document.body.appendChild(panel);
+    }
+
+    function loadScriptSequentially(urls, isReady, label, index = 0) {
+        return new Promise((resolve, reject) => {
+            if (isReady()) {
+                resolve('already-loaded');
+                return;
+            }
+            if (index >= urls.length) {
+                reject(new Error(label + ' all sources failed'));
+                return;
+            }
+            const script = document.createElement('script');
+            script.src = urls[index];
+            script.onload = () => {
+                if (isReady()) {
+                    console.info('[asset-loader] loaded ' + label + ' from', urls[index]);
+                    resolve(urls[index]);
+                    return;
+                }
+                script.remove();
+                loadScriptSequentially(urls, isReady, label, index + 1).then(resolve).catch(reject);
+            };
+            script.onerror = () => {
+                console.warn('[asset-loader] failed ' + label + ' from', urls[index]);
+                script.remove();
+                loadScriptSequentially(urls, isReady, label, index + 1).then(resolve).catch(reject);
+            };
+            document.head.appendChild(script);
+        });
+    }
+
+    function refreshLucideIcons() {
+        if (window.lucide && typeof window.lucide.createIcons === 'function') {
+            window.lucide.createIcons({
+                attrs: {
+                    class: 'lucide-icon',
+                    'stroke-width': 1.8
+                }
+            });
+        }
+    }
+    window.__refreshLucideIcons = refreshLucideIcons;
+
+    (async () => {
+        try {
+            await loadScriptSequentially(KONVA_FALLBACKS, () => typeof window.Konva !== 'undefined', 'Konva');
+        } catch (error) {
+            console.error('[asset-loader] Konva unavailable, app cannot start.', error);
+            showStartupError('Konva 加载失败，页面无法启动。请检查网络后重试。');
+            return;
+        }
+
+        const appScript = document.createElement('script');
+        appScript.type = 'module';
+        appScript.src = './src/main.js';
+        appScript.onerror = () => {
+            showStartupError('主程序加载失败：./src/main.js');
+        };
+        document.body.appendChild(appScript);
+    })();
+    </script>
+</body>
+</html>

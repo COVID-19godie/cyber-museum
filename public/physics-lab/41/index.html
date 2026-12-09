@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>弹簧振子频闪教学演示</title>
+  <style>
+    :root {
+      --bg-1: #f2f7fb;
+      --bg-2: #d7e9f5;
+      --panel: rgba(255, 255, 255, 0.9);
+      --ink: #11334d;
+      --ink-soft: #3c5d74;
+      --accent: #0b84a5;
+      --accent-2: #f07f13;
+      --danger: #c0392b;
+      --trace: #1f6f78;
+      --point: #f4a261;
+      --ideal: #4763b3;
+      --grid: rgba(16, 67, 96, 0.12);
+      --guide: rgba(16, 67, 96, 0.35);
+      --radius: 14px;
+      --shadow: 0 10px 28px rgba(18, 55, 81, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background:
+        radial-gradient(circle at 18% 15%, rgba(235, 247, 255, 0.95), rgba(235, 247, 255, 0) 30%),
+        linear-gradient(135deg, var(--bg-1), var(--bg-2));
+    }
+
+    .app {
+      display: grid;
+      grid-template-columns: minmax(320px, 1fr) minmax(300px, 380px);
+      gap: 14px;
+      height: 100%;
+      min-height: 100dvh;
+      padding:
+        calc(12px + env(safe-area-inset-top))
+        calc(12px + env(safe-area-inset-right))
+        calc(12px + env(safe-area-inset-bottom))
+        calc(12px + env(safe-area-inset-left));
+    }
+
+    .stage-card,
+    .panel {
+      border-radius: var(--radius);
+      background: var(--panel);
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(13, 66, 95, 0.1);
+      backdrop-filter: blur(3px);
+    }
+
+    .stage-card {
+      min-height: 320px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      position: relative;
+      overscroll-behavior: contain;
+    }
+
+    #simCanvas {
+      flex: 1;
+      width: 100%;
+      height: 100%;
+      touch-action: none;
+      cursor: grab;
+      background: linear-gradient(180deg, #ffffff 0%, #f9fcff 100%);
+    }
+
+    #simCanvas.dragging {
+      cursor: grabbing;
+    }
+
+    .canvas-tip {
+      position: absolute;
+      right: 12px;
+      top: 10px;
+      font-size: 12px;
+      color: var(--ink-soft);
+      background: rgba(255, 255, 255, 0.8);
+      border: 1px solid rgba(11, 95, 140, 0.2);
+      border-radius: 20px;
+      padding: 4px 10px;
+      pointer-events: none;
+    }
+
+    .panel {
+      padding: 14px;
+      overflow: auto;
+      overscroll-behavior: contain;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 20px;
+      line-height: 1.25;
+      letter-spacing: 0.3px;
+    }
+
+    .sub {
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    .button-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      border: 0;
+      border-radius: 999px;
+      min-height: 44px;
+      padding: 10px 14px;
+      font-size: 14px;
+      color: #fff;
+      background: var(--accent);
+      cursor: pointer;
+      transition: transform 0.12s ease, filter 0.16s ease;
+    }
+
+    button:hover {
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+    }
+
+    button.active {
+      background: var(--accent-2);
+    }
+
+    button.ghost {
+      background: #67879c;
+    }
+
+    button.danger {
+      background: var(--danger);
+    }
+
+    .group-title {
+      margin-top: 4px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink-soft);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .control {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 6px 12px;
+      align-items: center;
+    }
+
+    .control label {
+      grid-column: 1 / span 1;
+      font-size: 14px;
+    }
+
+    .value {
+      grid-column: 2 / span 1;
+      font-variant-numeric: tabular-nums;
+      font-size: 13px;
+      color: var(--ink-soft);
+    }
+
+    input[type="range"] {
+      grid-column: 1 / span 2;
+      width: 100%;
+      min-height: 34px;
+      accent-color: var(--accent);
+    }
+
+    .amp-presets {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin: -2px 0 4px;
+    }
+
+    .amp-presets button {
+      min-height: 38px;
+      padding: 8px 12px;
+      font-size: 13px;
+      background: #5f8096;
+    }
+
+    .diagram-card {
+      border-radius: 12px;
+      background: rgba(10, 113, 147, 0.06);
+      border: 1px solid rgba(10, 113, 147, 0.12);
+      padding: 9px 10px 10px;
+    }
+
+    .diagram-title {
+      margin: 0 0 8px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #335a74;
+    }
+
+    .diagram-card svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .diagram-note {
+      margin: 8px 0 0;
+      font-size: 12px;
+      color: #4a6d86;
+      line-height: 1.45;
+    }
+
+    .data-chart-card {
+      border-radius: 12px;
+      background: rgba(71, 99, 179, 0.08);
+      border: 1px solid rgba(71, 99, 179, 0.18);
+      padding: 9px 10px 10px;
+    }
+
+    .data-chart-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 8px;
+      color: #2f4f9a;
+      font-size: 12px;
+    }
+
+    .data-chart-head strong {
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    #dataChart {
+      width: 100%;
+      height: 166px;
+      display: block;
+      background: rgba(255, 255, 255, 0.74);
+      border: 1px solid rgba(71, 99, 179, 0.16);
+      border-radius: 8px;
+    }
+
+    .check-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 14px;
+    }
+
+    .check-row label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .equation,
+    .stats {
+      border-radius: 12px;
+      background: rgba(10, 113, 147, 0.08);
+      border: 1px solid rgba(10, 113, 147, 0.16);
+      padding: 10px 11px;
+      font-size: 13px;
+      line-height: 1.55;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stats {
+      background: rgba(240, 127, 19, 0.08);
+      border: 1px solid rgba(240, 127, 19, 0.2);
+    }
+
+    .equation code,
+    .stats code {
+      font-family: "Iosevka Web", "SFMono-Regular", Menlo, Consolas, monospace;
+      font-size: 12px;
+      color: #143d73;
+      background: rgba(255, 255, 255, 0.62);
+      border-radius: 6px;
+      padding: 1px 5px;
+      margin-left: 4px;
+    }
+
+    @media (max-width: 980px) {
+      .app {
+        grid-template-columns: 1fr;
+        grid-template-rows: minmax(300px, 56dvh) auto;
+      }
+      .panel {
+        max-height: 44dvh;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .app {
+        gap: 10px;
+        grid-template-rows: minmax(300px, 58dvh) auto;
+      }
+
+      .stage-card {
+        min-height: 58dvh;
+      }
+
+      .canvas-tip {
+        top: 8px;
+        right: 8px;
+        font-size: 11px;
+        padding: 3px 8px;
+      }
+
+      .panel {
+        max-height: 40dvh;
+        padding: 12px;
+      }
+
+      h1 {
+        font-size: 18px;
+      }
+
+      .sub {
+        font-size: 13px;
+      }
+
+      .button-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .button-row button {
+        width: 100%;
+      }
+
+      .control label {
+        font-size: 13px;
+      }
+
+      .value {
+        font-size: 12px;
+      }
+
+      .equation,
+      .stats {
+        font-size: 12px;
+      }
+
+      .amp-presets {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .amp-presets button {
+        width: 100%;
+        min-height: 36px;
+        font-size: 12px;
+        padding: 7px 10px;
+      }
+
+      .diagram-card {
+        padding: 8px;
+      }
+
+      .diagram-title {
+        font-size: 12px;
+      }
+
+      .diagram-note {
+        font-size: 11px;
+      }
+
+      .data-chart-card {
+        padding: 8px;
+      }
+
+      .data-chart-head {
+        margin-bottom: 6px;
+        font-size: 11px;
+      }
+
+      .data-chart-head strong {
+        font-size: 12px;
+      }
+
+      #dataChart {
+        height: 140px;
+      }
+
+      .check-row {
+        flex-direction: column;
+        gap: 8px;
+      }
+    }
+
+    @media (hover: none) {
+      button:hover {
+        filter: none;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <section class="stage-card">
+      <canvas id="simCanvas"></canvas>
+      <div class="canvas-tip" id="modeTip">模式：手动拖拽底片（向下拉动画布）</div>
+    </section>
+
+    <aside class="panel">
+      <h1>弹簧振子频闪教学演示</h1>
+      <p class="sub" id="infoText">目标：比较“底片非匀速移动”和“底片匀速移动”时得到的振动图像差异。</p>
+      <div class="group-title">图像板块</div>
+      <div class="diagram-card">
+        <p class="diagram-title">实验示意图</p>
+        <svg viewBox="0 0 340 168" role="img" aria-label="振子与底片移动示意图">
+          <defs>
+            <linearGradient id="filmGrad" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0%" stop-color="#f0f8ff" />
+              <stop offset="100%" stop-color="#dceffd" />
+            </linearGradient>
+            <marker id="arrowHead" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+              <path d="M0,0 L8,4 L0,8 Z" fill="#0b84a5" />
+            </marker>
+          </defs>
+
+          <rect x="25" y="18" width="110" height="8" rx="3" fill="#8aa1b2" />
+          <rect x="205" y="18" width="110" height="8" rx="3" fill="#8aa1b2" />
+
+          <path d="M80 26 L80 34 L74 39 L86 44 L74 49 L86 54 L74 59 L86 64 L80 69 L80 78" stroke="#3f6d8b" stroke-width="2" fill="none" />
+          <path d="M260 26 L260 34 L254 39 L266 44 L254 49 L266 54 L254 59 L266 64 L260 69 L260 78" stroke="#3f6d8b" stroke-width="2" fill="none" />
+
+          <circle cx="80" cy="92" r="11" fill="#0b84a5" stroke="#ffffff" stroke-width="2" />
+          <circle cx="260" cy="92" r="11" fill="#f07f13" stroke="#ffffff" stroke-width="2" />
+
+          <line x1="15" y1="118" x2="325" y2="118" stroke="#7b98ac" stroke-dasharray="5 4" />
+          <text x="16" y="112" font-size="11" fill="#4c6b81">平衡位置 O</text>
+
+          <rect x="26" y="126" width="288" height="26" rx="6" fill="url(#filmGrad)" stroke="#94bdd8" />
+          <line x1="170" y1="126" x2="170" y2="152" stroke="#7ca7c4" stroke-dasharray="4 4" />
+
+          <line x1="95" y1="140" x2="147" y2="140" stroke="#0b84a5" stroke-width="2.2" marker-end="url(#arrowHead)" />
+          <text x="42" y="143" font-size="11" fill="#3f6680">手动：v不恒定</text>
+
+          <line x1="193" y1="140" x2="247" y2="140" stroke="#0b84a5" stroke-width="2.2" marker-end="url(#arrowHead)" />
+          <text x="206" y="143" font-size="11" fill="#3f6680">马达：v恒定</text>
+        </svg>
+        <p class="diagram-note">比较同一振子在不同底片速度条件下，频闪点列形成的图像差异。</p>
+      </div>
+
+      <div class="button-row">
+        <button id="btnManual" class="active">手动拖拽</button>
+        <button id="btnMotor">匀速马达</button>
+        <button id="btnPause" class="ghost">暂停</button>
+        <button id="btnStep" class="ghost">单步</button>
+      </div>
+      <div class="button-row">
+        <button id="btnClear" class="ghost">清空轨迹</button>
+        <button id="btnReset" class="danger">恢复默认</button>
+      </div>
+
+      <div class="group-title">模型参数</div>
+
+      <div class="control">
+        <label for="ampRange">振幅 A（像素）</label>
+        <span class="value" id="ampVal"></span>
+        <input id="ampRange" type="range" min="40" max="250" step="1" value="160" />
+      </div>
+      <div class="amp-presets">
+        <button id="btnAmpSmall" type="button">小振幅</button>
+        <button id="btnAmpMedium" class="active" type="button">中振幅</button>
+        <button id="btnAmpLarge" type="button">大振幅</button>
+      </div>
+
+      <div class="control">
+        <label for="periodRange">周期 T（秒）</label>
+        <span class="value" id="periodVal"></span>
+        <input id="periodRange" type="range" min="0.8" max="6" step="0.1" value="2.2" />
+      </div>
+
+      <div class="control">
+        <label for="speedRange">底片速度 v（像素/秒）</label>
+        <span class="value" id="speedVal"></span>
+        <input id="speedRange" type="range" min="20" max="260" step="2" value="120" />
+      </div>
+
+      <div class="control">
+        <label for="strobeRange">频闪间隔 Δt（毫秒）</label>
+        <span class="value" id="strobeVal"></span>
+        <input id="strobeRange" type="range" min="30" max="320" step="5" value="120" />
+      </div>
+
+      <div class="check-row">
+        <label><input id="showGuide" type="checkbox" checked /> 显示网格与振幅边界</label>
+        <label><input id="showIdeal" type="checkbox" checked /> 显示理想匀速参考曲线</label>
+      </div>
+
+      <div class="equation" id="equationBox"></div>
+      <div class="stats" id="statsBox"></div>
+      <div class="data-chart-card">
+        <div class="data-chart-head">
+          <strong>振动数据可视化</strong>
+          <span id="chartMeta">当前 x = 0.0 px</span>
+        </div>
+        <canvas id="dataChart" aria-label="振动位移时间曲线"></canvas>
+      </div>
+    </aside>
+  </div>
+
+  <script>
+    const canvas = document.getElementById("simCanvas");
+    const ctx = canvas.getContext("2d");
+    const dataChart = document.getElementById("dataChart");
+    const chartCtx = dataChart.getContext("2d");
+
+    const modeTip = document.getElementById("modeTip");
+    const infoText = document.getElementById("infoText");
+    const equationBox = document.getElementById("equationBox");
+    const statsBox = document.getElementById("statsBox");
+    const chartMeta = document.getElementById("chartMeta");
+
+    const btnManual = document.getElementById("btnManual");
+    const btnMotor = document.getElementById("btnMotor");
+    const btnPause = document.getElementById("btnPause");
+    const btnStep = document.getElementById("btnStep");
+    const btnClear = document.getElementById("btnClear");
+    const btnReset = document.getElementById("btnReset");
+    const btnAmpSmall = document.getElementById("btnAmpSmall");
+    const btnAmpMedium = document.getElementById("btnAmpMedium");
+    const btnAmpLarge = document.getElementById("btnAmpLarge");
+
+    const ampRange = document.getElementById("ampRange");
+    const periodRange = document.getElementById("periodRange");
+    const speedRange = document.getElementById("speedRange");
+    const strobeRange = document.getElementById("strobeRange");
+
+    const ampVal = document.getElementById("ampVal");
+    const periodVal = document.getElementById("periodVal");
+    const speedVal = document.getElementById("speedVal");
+    const strobeVal = document.getElementById("strobeVal");
+
+    const showGuide = document.getElementById("showGuide");
+    const showIdeal = document.getElementById("showIdeal");
+
+    const defaults = {
+      amplitude: 160,
+      period: 2.2,
+      phase: 0,
+      motorSpeed: 120,
+      strobeMs: 120
+    };
+    const AMP_PRESETS = {
+      small: 80,
+      medium: 160,
+      large: 230
+    };
+    const DATA_WINDOW_SEC = 8;
+
+    const state = {
+      width: 0,
+      height: 0,
+      mode: "manual",
+      running: true,
+      simTime: 0,
+      filmY: 0,
+      amplitude: defaults.amplitude,
+      period: defaults.period,
+      phase: defaults.phase,
+      motorSpeed: defaults.motorSpeed,
+      strobeMs: defaults.strobeMs,
+      strobeAccum: 0,
+      showGuide: true,
+      showIdeal: true
+    };
+
+    const tracePoints = [];
+    const speedSamples = [];
+    const dataSeries = [];
+    let dragging = false;
+    let activePointerId = null;
+    let lastPointerY = 0;
+    let lastFrameTs = performance.now();
+    let lastFilmY = state.filmY;
+
+    function clampAmplitude(value) {
+      const min = Number(ampRange.min);
+      const max = Number(ampRange.max);
+      return Math.min(max, Math.max(min, Math.round(value)));
+    }
+
+    function resetDataSeries() {
+      dataSeries.length = 0;
+      dataSeries.push({
+        t: state.simTime,
+        x: oscillatorXAt(state.simTime) - state.width / 2
+      });
+    }
+
+    function pushDataSample() {
+      const xNow = oscillatorXAt(state.simTime) - state.width / 2;
+      dataSeries.push({ t: state.simTime, x: xNow });
+      const minTime = state.simTime - DATA_WINDOW_SEC;
+      while (dataSeries.length > 0 && dataSeries[0].t < minTime) {
+        dataSeries.shift();
+      }
+    }
+
+    function syncPresetActiveState() {
+      const current = Math.round(state.amplitude);
+      btnAmpSmall.classList.toggle("active", current === AMP_PRESETS.small);
+      btnAmpMedium.classList.toggle("active", current === AMP_PRESETS.medium);
+      btnAmpLarge.classList.toggle("active", current === AMP_PRESETS.large);
+    }
+
+    function setAmplitudePreset(key) {
+      const next = clampAmplitude(AMP_PRESETS[key]);
+      state.amplitude = next;
+      ampRange.value = String(next);
+      refreshValueLabels();
+      syncPresetActiveState();
+    }
+
+    function resizeCanvas() {
+      const rect = canvas.getBoundingClientRect();
+      state.width = Math.max(320, rect.width);
+      state.height = Math.max(240, rect.height);
+      const dprRaw = window.devicePixelRatio || 1;
+      const dpr = state.width <= 700 ? Math.min(2, dprRaw) : Math.min(2.5, dprRaw);
+      canvas.width = Math.floor(state.width * dpr);
+      canvas.height = Math.floor(state.height * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const ampMax = Math.max(80, Math.floor(state.width * 0.42));
+      ampRange.max = String(ampMax);
+      if (state.amplitude > ampMax) {
+        state.amplitude = ampMax;
+        ampRange.value = String(ampMax);
+      }
+      const chartRect = dataChart.getBoundingClientRect();
+      const chartW = Math.max(240, chartRect.width);
+      const chartH = Math.max(120, chartRect.height);
+      const chartDpr = Math.min(2, window.devicePixelRatio || 1);
+      dataChart.width = Math.floor(chartW * chartDpr);
+      dataChart.height = Math.floor(chartH * chartDpr);
+      chartCtx.setTransform(chartDpr, 0, 0, chartDpr, 0, 0);
+      refreshValueLabels();
+      syncPresetActiveState();
+    }
+
+    function setMode(nextMode) {
+      state.mode = nextMode;
+      btnManual.classList.toggle("active", nextMode === "manual");
+      btnMotor.classList.toggle("active", nextMode === "motor");
+      if (nextMode === "manual") {
+        modeTip.textContent = "模式：手动拖拽底片（向下拉动画布）";
+        infoText.textContent = "手动模式下，底片速度不恒定，图像通常不再是标准正弦。";
+      } else {
+        modeTip.textContent = "模式：匀速马达（底片满足 y = vt）";
+        infoText.textContent = "匀速模式下，底片位移与时间成正比，轨迹将更接近理想正弦图像。";
+      }
+    }
+
+    function clearTrace() {
+      tracePoints.length = 0;
+      speedSamples.length = 0;
+      state.filmY = 0;
+      state.simTime = 0;
+      state.strobeAccum = 0;
+      lastFilmY = state.filmY;
+      resetDataSeries();
+    }
+
+    function resetAll() {
+      state.amplitude = defaults.amplitude;
+      state.period = defaults.period;
+      state.phase = defaults.phase;
+      state.motorSpeed = defaults.motorSpeed;
+      state.strobeMs = defaults.strobeMs;
+      ampRange.value = String(defaults.amplitude);
+      periodRange.value = String(defaults.period);
+      speedRange.value = String(defaults.motorSpeed);
+      strobeRange.value = String(defaults.strobeMs);
+      showGuide.checked = true;
+      showIdeal.checked = true;
+      state.showGuide = true;
+      state.showIdeal = true;
+      clearTrace();
+      setMode("manual");
+      state.running = true;
+      btnPause.textContent = "暂停";
+      refreshValueLabels();
+      setAmplitudePreset("medium");
+    }
+
+    function refreshValueLabels() {
+      ampVal.textContent = `${state.amplitude.toFixed(0)} px`;
+      periodVal.textContent = `${state.period.toFixed(2)} s`;
+      speedVal.textContent = `${state.motorSpeed.toFixed(0)} px/s`;
+      strobeVal.textContent = `${state.strobeMs.toFixed(0)} ms`;
+    }
+
+    function omega() {
+      return (2 * Math.PI) / state.period;
+    }
+
+    function oscillatorXAt(timeS) {
+      const centerX = state.width / 2;
+      return centerX + state.amplitude * Math.sin(omega() * timeS + state.phase);
+    }
+
+    function recordStrobePoint() {
+      tracePoints.push({
+        x: oscillatorXAt(state.simTime),
+        filmY: state.filmY,
+        t: state.simTime
+      });
+    }
+
+    function pushSpeedSample(sample) {
+      if (sample < 0) return;
+      speedSamples.push(sample);
+      if (speedSamples.length > 160) speedSamples.shift();
+    }
+
+    function speedStats() {
+      if (speedSamples.length < 6) {
+        return { avg: 0, cv: 0 };
+      }
+      const n = speedSamples.length;
+      const avg = speedSamples.reduce((a, b) => a + b, 0) / n;
+      if (avg < 1e-6) return { avg, cv: 0 };
+      const variance = speedSamples.reduce((acc, v) => acc + (v - avg) * (v - avg), 0) / n;
+      const std = Math.sqrt(variance);
+      return { avg, cv: std / avg };
+    }
+
+    function advance(dt) {
+      if (dt <= 0) return;
+      state.simTime += dt;
+
+      if (state.mode === "motor") {
+        state.filmY += state.motorSpeed * dt;
+      }
+
+      state.strobeAccum += dt;
+      const strobeStep = state.strobeMs / 1000;
+      while (state.strobeAccum >= strobeStep) {
+        state.strobeAccum -= strobeStep;
+        recordStrobePoint();
+      }
+
+      const vNow = (state.filmY - lastFilmY) / dt;
+      pushSpeedSample(vNow);
+      lastFilmY = state.filmY;
+      pushDataSample();
+    }
+
+    function pruneTrace(oscillatorY) {
+      while (tracePoints.length > 0) {
+        const p = tracePoints[0];
+        const drawY = oscillatorY + (state.filmY - p.filmY);
+        if (drawY <= state.height + 60) break;
+        tracePoints.shift();
+      }
+    }
+
+    function drawGrid(oscillatorY) {
+      ctx.save();
+      ctx.strokeStyle = getComputedStyle(document.documentElement).getPropertyValue("--grid").trim();
+      ctx.lineWidth = 1;
+      for (let x = 0; x <= state.width; x += 50) {
+        ctx.beginPath();
+        ctx.moveTo(x + 0.5, 0);
+        ctx.lineTo(x + 0.5, state.height);
+        ctx.stroke();
+      }
+      for (let y = 0; y <= state.height; y += 40) {
+        ctx.beginPath();
+        ctx.moveTo(0, y + 0.5);
+        ctx.lineTo(state.width, y + 0.5);
+        ctx.stroke();
+      }
+      ctx.restore();
+
+      const centerX = state.width / 2;
+      ctx.save();
+      ctx.strokeStyle = getComputedStyle(document.documentElement).getPropertyValue("--guide").trim();
+      ctx.lineWidth = 1.5;
+      ctx.setLineDash([6, 5]);
+      ctx.beginPath();
+      ctx.moveTo(centerX, 0);
+      ctx.lineTo(centerX, state.height);
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.moveTo(centerX - state.amplitude, 0);
+      ctx.lineTo(centerX - state.amplitude, state.height);
+      ctx.moveTo(centerX + state.amplitude, 0);
+      ctx.lineTo(centerX + state.amplitude, state.height);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      ctx.fillStyle = "#2c5672";
+      ctx.font = "12px sans-serif";
+      ctx.fillText("平衡位置 x=0", centerX + 8, 18);
+      ctx.fillText("-A", centerX - state.amplitude + 5, 18);
+      ctx.fillText("+A", centerX + state.amplitude + 5, 18);
+      ctx.fillText("振子轨道", centerX + 8, oscillatorY - 8);
+      ctx.restore();
+    }
+
+    function drawIdealReference(oscillatorY) {
+      if (!state.showIdeal || state.motorSpeed < 5) return;
+
+      ctx.save();
+      ctx.strokeStyle = getComputedStyle(document.documentElement).getPropertyValue("--ideal").trim();
+      ctx.lineWidth = 2;
+      ctx.setLineDash([4, 5]);
+      ctx.beginPath();
+      let first = true;
+      for (let y = oscillatorY; y <= state.height + 1; y += 2) {
+        const lag = (y - oscillatorY) / state.motorSpeed;
+        const tRef = state.simTime - lag;
+        const xRef = oscillatorXAt(tRef);
+        if (first) {
+          ctx.moveTo(xRef, y);
+          first = false;
+        } else {
+          ctx.lineTo(xRef, y);
+        }
+      }
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      ctx.fillStyle = "#3550a0";
+      ctx.font = "12px sans-serif";
+      ctx.fillText("理想匀速参考（虚线）", 12, state.height - 14);
+      ctx.restore();
+    }
+
+    function drawTrace(oscillatorY) {
+      if (tracePoints.length === 0) return;
+
+      const traceColor = getComputedStyle(document.documentElement).getPropertyValue("--trace").trim();
+      const pointColor = getComputedStyle(document.documentElement).getPropertyValue("--point").trim();
+
+      ctx.save();
+      ctx.strokeStyle = traceColor;
+      ctx.lineWidth = 2.2;
+      ctx.beginPath();
+      let started = false;
+      for (const p of tracePoints) {
+        const y = oscillatorY + (state.filmY - p.filmY);
+        if (y < -20 || y > state.height + 20) continue;
+        if (!started) {
+          ctx.moveTo(p.x, y);
+          started = true;
+        } else {
+          ctx.lineTo(p.x, y);
+        }
+      }
+      if (started) ctx.stroke();
+
+      ctx.fillStyle = pointColor;
+      for (const p of tracePoints) {
+        const y = oscillatorY + (state.filmY - p.filmY);
+        if (y < -14 || y > state.height + 14) continue;
+        ctx.beginPath();
+        ctx.arc(p.x, y, 3.4, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.restore();
+    }
+
+    function drawOscillator(oscillatorY) {
+      const centerX = state.width / 2;
+      const x = oscillatorXAt(state.simTime);
+      const railLeft = centerX - state.amplitude - 24;
+      const railRight = centerX + state.amplitude + 24;
+
+      ctx.save();
+      ctx.strokeStyle = "#6f8698";
+      ctx.lineWidth = 4;
+      ctx.beginPath();
+      ctx.moveTo(railLeft, oscillatorY);
+      ctx.lineTo(railRight, oscillatorY);
+      ctx.stroke();
+
+      ctx.strokeStyle = "#3f6d8b";
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      const springStartX = centerX;
+      const springEndX = x;
+      const coils = 10;
+      const springAmp = 6;
+      for (let i = 0; i <= coils; i++) {
+        const t = i / coils;
+        const sx = springStartX + (springEndX - springStartX) * t;
+        const sy = oscillatorY + (i === 0 || i === coils ? 0 : (i % 2 === 0 ? springAmp : -springAmp));
+        if (i === 0) ctx.moveTo(sx, sy);
+        else ctx.lineTo(sx, sy);
+      }
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.arc(x, oscillatorY, 12, 0, Math.PI * 2);
+      ctx.fillStyle = "#0b84a5";
+      ctx.fill();
+      ctx.strokeStyle = "#ffffff";
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    function draw() {
+      ctx.clearRect(0, 0, state.width, state.height);
+      const oscillatorY = Math.max(64, Math.min(95, state.height * 0.24));
+
+      pruneTrace(oscillatorY);
+      if (state.showGuide) drawGrid(oscillatorY);
+      drawIdealReference(oscillatorY);
+      drawTrace(oscillatorY);
+      drawOscillator(oscillatorY);
+
+      updateInfoText();
+      drawDataChart();
+    }
+
+    function drawDataChart() {
+      const w = dataChart.clientWidth;
+      const h = dataChart.clientHeight;
+      chartCtx.clearRect(0, 0, w, h);
+
+      const pad = { left: 36, right: 10, top: 12, bottom: 22 };
+      const plotW = w - pad.left - pad.right;
+      const plotH = h - pad.top - pad.bottom;
+      if (plotW <= 20 || plotH <= 20) return;
+
+      const now = state.simTime;
+      const tStart = now - DATA_WINDOW_SEC;
+      const ampForScale = Math.max(40, state.amplitude * 1.1);
+      const toX = (t) => pad.left + ((t - tStart) / DATA_WINDOW_SEC) * plotW;
+      const toY = (x) => pad.top + plotH * (0.5 - x / (2 * ampForScale));
+
+      chartCtx.save();
+      chartCtx.strokeStyle = "rgba(71, 99, 179, 0.16)";
+      chartCtx.lineWidth = 1;
+      for (let i = 0; i <= DATA_WINDOW_SEC; i += 1) {
+        const gx = pad.left + (i / DATA_WINDOW_SEC) * plotW;
+        chartCtx.beginPath();
+        chartCtx.moveTo(gx + 0.5, pad.top);
+        chartCtx.lineTo(gx + 0.5, pad.top + plotH);
+        chartCtx.stroke();
+      }
+      chartCtx.restore();
+
+      chartCtx.save();
+      chartCtx.strokeStyle = "rgba(47, 79, 154, 0.5)";
+      chartCtx.lineWidth = 1.2;
+      chartCtx.setLineDash([5, 4]);
+      chartCtx.beginPath();
+      chartCtx.moveTo(pad.left, toY(0));
+      chartCtx.lineTo(pad.left + plotW, toY(0));
+      chartCtx.stroke();
+      chartCtx.setLineDash([]);
+      chartCtx.restore();
+
+      chartCtx.save();
+      chartCtx.strokeStyle = "rgba(31, 111, 120, 0.95)";
+      chartCtx.lineWidth = 2;
+      chartCtx.beginPath();
+      let started = false;
+      for (const sample of dataSeries) {
+        if (sample.t < tStart) continue;
+        const px = toX(sample.t);
+        const py = toY(sample.x);
+        if (!started) {
+          chartCtx.moveTo(px, py);
+          started = true;
+        } else {
+          chartCtx.lineTo(px, py);
+        }
+      }
+      if (started) chartCtx.stroke();
+      chartCtx.restore();
+
+      const currentX = oscillatorXAt(state.simTime) - state.width / 2;
+      chartCtx.save();
+      chartCtx.fillStyle = "#304f97";
+      chartCtx.font = "11px sans-serif";
+      chartCtx.fillText("+A", 8, toY(state.amplitude) + 4);
+      chartCtx.fillText("0", 14, toY(0) + 4);
+      chartCtx.fillText("-A", 8, toY(-state.amplitude) + 4);
+      chartCtx.fillText(`t - ${DATA_WINDOW_SEC}s`, pad.left - 2, h - 6);
+      chartCtx.fillText("t", w - 16, h - 6);
+      chartCtx.restore();
+
+      chartMeta.textContent = `当前 x = ${currentX.toFixed(1)} px`;
+    }
+
+    function updateInfoText() {
+      const w = omega();
+      const freq = 1 / state.period;
+      const strobeHz = 1000 / state.strobeMs;
+      const currentX = oscillatorXAt(state.simTime) - state.width / 2;
+      const stat = speedStats();
+      const cvPercent = (stat.cv * 100).toFixed(1);
+      const uniformHint = state.mode === "motor"
+        ? "匀速驱动，图像应接近标准正弦。"
+        : "手动拖拽时速度波动会改变纵向间距。";
+
+      equationBox.innerHTML = [
+        `模型方程<code>x = A·sin(ωt + φ)</code>`,
+        `当前参数<code>A=${state.amplitude.toFixed(0)} px</code><code>T=${state.period.toFixed(2)} s</code><code>ω=${w.toFixed(3)} rad/s</code><code>f=${freq.toFixed(3)} Hz</code>`,
+        `频闪采样<code>Δt=${state.strobeMs.toFixed(0)} ms</code><code>f_s=${strobeHz.toFixed(2)} Hz</code>`
+      ].join("<br>");
+
+      statsBox.innerHTML = [
+        `实时量<code>t=${state.simTime.toFixed(2)} s</code><code>x=${currentX.toFixed(1)} px</code><code>底片位移=${state.filmY.toFixed(1)} px</code>`,
+        `底片速度估计<code>v̄=${stat.avg.toFixed(1)} px/s</code><code>CV=${cvPercent}%</code>`,
+        `教学提示：${uniformHint}`,
+        `已记录频闪点数：<code>${tracePoints.length}</code>`
+      ].join("<br>");
+    }
+
+    function loop(ts) {
+      const dt = Math.min(0.05, Math.max(0, (ts - lastFrameTs) / 1000));
+      lastFrameTs = ts;
+      if (state.running) advance(dt);
+      draw();
+      requestAnimationFrame(loop);
+    }
+
+    function stepOnce() {
+      const step = state.strobeMs / 1000;
+      advance(step);
+      draw();
+    }
+
+    function onPointerDown(event) {
+      if (state.mode !== "manual") return;
+      dragging = true;
+      activePointerId = event.pointerId;
+      lastPointerY = event.clientY;
+      canvas.classList.add("dragging");
+      canvas.setPointerCapture(event.pointerId);
+    }
+
+    function onPointerMove(event) {
+      if (!dragging || state.mode !== "manual") return;
+      if (activePointerId !== event.pointerId) return;
+      const delta = event.clientY - lastPointerY;
+      if (delta > 0) {
+        state.filmY += delta;
+      }
+      lastPointerY = event.clientY;
+    }
+
+    function onPointerUp(event) {
+      if (activePointerId !== event.pointerId) return;
+      dragging = false;
+      activePointerId = null;
+      canvas.classList.remove("dragging");
+    }
+
+    btnManual.addEventListener("click", () => setMode("manual"));
+    btnMotor.addEventListener("click", () => setMode("motor"));
+
+    btnPause.addEventListener("click", () => {
+      state.running = !state.running;
+      btnPause.textContent = state.running ? "暂停" : "继续";
+    });
+
+    btnStep.addEventListener("click", () => {
+      if (state.running) {
+        state.running = false;
+        btnPause.textContent = "继续";
+      }
+      stepOnce();
+    });
+
+    btnClear.addEventListener("click", clearTrace);
+    btnReset.addEventListener("click", resetAll);
+    btnAmpSmall.addEventListener("click", () => setAmplitudePreset("small"));
+    btnAmpMedium.addEventListener("click", () => setAmplitudePreset("medium"));
+    btnAmpLarge.addEventListener("click", () => setAmplitudePreset("large"));
+
+    ampRange.addEventListener("input", () => {
+      state.amplitude = Number(ampRange.value);
+      refreshValueLabels();
+      syncPresetActiveState();
+    });
+    periodRange.addEventListener("input", () => {
+      state.period = Number(periodRange.value);
+      refreshValueLabels();
+    });
+    speedRange.addEventListener("input", () => {
+      state.motorSpeed = Number(speedRange.value);
+      refreshValueLabels();
+    });
+    strobeRange.addEventListener("input", () => {
+      state.strobeMs = Number(strobeRange.value);
+      refreshValueLabels();
+    });
+
+    showGuide.addEventListener("change", () => {
+      state.showGuide = showGuide.checked;
+    });
+    showIdeal.addEventListener("change", () => {
+      state.showIdeal = showIdeal.checked;
+    });
+
+    canvas.addEventListener("pointerdown", onPointerDown);
+    canvas.addEventListener("pointermove", onPointerMove);
+    canvas.addEventListener("pointerup", onPointerUp);
+    canvas.addEventListener("pointercancel", onPointerUp);
+    canvas.addEventListener("pointerleave", onPointerUp);
+
+    window.addEventListener("resize", resizeCanvas);
+
+    resizeCanvas();
+    setAmplitudePreset("medium");
+    resetDataSeries();
+    recordStrobePoint();
+    requestAnimationFrame(loop);
+  </script>
+</body>
+</html>

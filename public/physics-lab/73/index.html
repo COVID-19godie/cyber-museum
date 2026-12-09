@@ -1,0 +1,1365 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>双缝干涉：三维空间粒子与测量仿真</title>
+  
+  <!-- 1. 寮曞叆 Tailwind CSS 寮曟搸鐢ㄤ簬鏍峰紡 -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- 2. 寮曞叆 React 鏍稿績搴?-->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  
+  <!-- 3. 寮曞叆 Babel 鐢ㄤ簬鍦ㄦ祻瑙堝櫒涓紪璇?JSX -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  
+  <!-- 4. 寮曞叆 Three.js 鐢ㄤ簬 3D 娓叉煋 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  
+  <style>
+    /* 闅愯棌婊氬姩鏉¤瑙嗚鏇村共鍑€ */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+  </style>
+</head>
+<body>
+  <!-- React 搴旂敤鎸傝浇鐐?-->
+  <div id="root"></div>
+
+  <!-- 涓氬姟浠ｇ爜 -->
+  <script type="text/babel">
+    const { useState, useEffect, useRef } = React;
+
+    // --- 鍥炬爣缁勪欢 (鏇夸唬 lucide-react) ---
+    const Target = ({ className }) => <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>;
+    const View = ({ className }) => <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>;
+    const BookMarked = ({ className }) => <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/><path d="M9 7h6"/></svg>;
+    const Settings = ({ className }) => <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>;
+    const Maximize = ({ className }) => <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg>;
+    const Calculator = ({ className }) => <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg>;
+
+    // --- 涓荤粍浠?---
+    const DoubleSlitExperiment = () => {
+      const [lambda, setLambda] = useState(632); 
+      const [d, setD] = useState(0.2); 
+      const [L, setL] = useState(1.0); 
+
+      const [crosshairPos, setCrosshairPos] = useState(0); 
+      const [userInput, setUserInput] = useState(''); 
+      const [records, setRecords] = useState([]); 
+      const [alertMsg, setAlertMsg] = useState(''); 
+      const [isWhiteLight, setIsWhiteLight] = useState(false);
+      const [autoFringeRecords, setAutoFringeRecords] = useState([]);
+      const [fitResult, setFitResult] = useState(null);
+      const [scanHalfRange, setScanHalfRange] = useState(3);
+      const [scanSpeedPreset, setScanSpeedPreset] = useState('medium');
+      const [autoScanState, setAutoScanState] = useState({
+        running: false,
+        phase: 'idle',
+        currentTargetIndex: -1,
+        targets: [],
+        speedPreset: 'medium'
+      });
+      
+      const canvasRef = useRef(null);
+      const micrometerRef = useRef(null);
+      const threeContainerRef = useRef(null);
+      const threeState = useRef({}); 
+      const crosshairPosRef = useRef(0);
+      const autoSessionRef = useRef({ id: 0, cancelled: false, frame: null });
+      const alertTimerRef = useRef(null);
+
+      const fieldWidth = 20; 
+
+      const clampCrosshairPos = (value) => Math.max(-fieldWidth / 2, Math.min(fieldWidth / 2, value));
+
+      const setCrosshairPosition = (value) => {
+        const clamped = clampCrosshairPos(value);
+        crosshairPosRef.current = clamped;
+        setCrosshairPos(clamped);
+        return clamped;
+      };
+
+      useEffect(() => {
+        crosshairPosRef.current = crosshairPos;
+      }, [crosshairPos]);
+
+      useEffect(() => {
+        return () => {
+          if (alertTimerRef.current) clearTimeout(alertTimerRef.current);
+          if (autoSessionRef.current.frame) cancelAnimationFrame(autoSessionRef.current.frame);
+          autoSessionRef.current.cancelled = true;
+        };
+      }, []);
+
+      const showAlert = (message, duration = 3000) => {
+        if (alertTimerRef.current) clearTimeout(alertTimerRef.current);
+        setAlertMsg(message);
+        alertTimerRef.current = setTimeout(() => {
+          setAlertMsg('');
+          alertTimerRef.current = null;
+        }, duration);
+      };
+
+      const nmToRGB = (wavelength) => {
+        let r, g, b;
+        if (wavelength >= 380 && wavelength < 440) { r = -(wavelength - 440) / (440 - 380); g = 0; b = 1; }
+        else if (wavelength >= 440 && wavelength < 490) { r = 0; g = (wavelength - 440) / (490 - 440); b = 1; }
+        else if (wavelength >= 490 && wavelength < 510) { r = 0; g = 1; b = -(wavelength - 510) / (510 - 490); }
+        else if (wavelength >= 510 && wavelength < 580) { r = (wavelength - 510) / (580 - 510); g = 1; b = 0; }
+        else if (wavelength >= 580 && wavelength < 645) { r = 1; g = -(wavelength - 645) / (645 - 580); b = 0; }
+        else if (wavelength >= 645 && wavelength <= 780) { r = 1; g = 0; b = 0; }
+        else { r = 0; g = 0; b = 0; }
+        let factor = 1;
+        if (wavelength >= 380 && wavelength < 420) factor = 0.3 + 0.7 * (wavelength - 380) / (420 - 380);
+        else if (wavelength >= 700 && wavelength <= 780) factor = 0.3 + 0.7 * (780 - wavelength) / (780 - 700);
+        return { r: r * 255 * factor, g: g * 255 * factor, b: b * 255 * factor };
+      };
+
+      const getHexColor = (wavelength) => {
+        const rgb = nmToRGB(wavelength);
+        return (Math.round(rgb.r) << 16) | (Math.round(rgb.g) << 8) | Math.round(rgb.b);
+      };
+
+      const getMonochromaticIntensity = (wavelength, physicalX, slitDistance = d, screenDistance = L) => {
+        const lambda_m = wavelength * 1e-9;
+        const d_m = slitDistance * 1e-3;
+        const x_m = physicalX * 1e-3;
+        const a_m = 0.05 * 1e-3;
+
+        const phaseDiff = (Math.PI * d_m * x_m) / (lambda_m * screenDistance);
+        const interference = Math.pow(Math.cos(phaseDiff), 2);
+
+        const alpha = (Math.PI * a_m * x_m) / (lambda_m * screenDistance);
+        const diffraction = alpha === 0 ? 1 : Math.pow(Math.sin(alpha) / alpha, 2);
+
+        return Math.pow(interference * diffraction, 0.8);
+      };
+
+      const getIntegratedWhiteLightRGB = (physicalX, slitDistance = d, screenDistance = L) => {
+        let totalR = 0;
+        let totalG = 0;
+        let totalB = 0;
+        let sampleCount = 0;
+
+        for (let wavelength = 380; wavelength <= 780; wavelength += 20) {
+          const baseColor = nmToRGB(wavelength);
+          const intensity = getMonochromaticIntensity(wavelength, physicalX, slitDistance, screenDistance);
+          totalR += baseColor.r * intensity;
+          totalG += baseColor.g * intensity;
+          totalB += baseColor.b * intensity;
+          sampleCount += 1;
+        }
+
+        const exposureFactor = Math.max(sampleCount * 0.42, 1);
+        const r = Math.min(255, totalR / exposureFactor);
+        const g = Math.min(255, totalG / exposureFactor);
+        const b = Math.min(255, totalB / exposureFactor);
+        const brightness = (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
+
+        return { r, g, b, brightness };
+      };
+
+      const buildIntensityProfile = ({ isWhiteLight: whiteMode, lambda: wavelength, d: slitDistance, L: screenDistance, step }) => {
+        const profile = [];
+        for (let x = -fieldWidth / 2; x <= fieldWidth / 2 + 1e-9; x += step) {
+          const intensity = whiteMode
+            ? getIntegratedWhiteLightRGB(x, slitDistance, screenDistance).brightness
+            : getMonochromaticIntensity(wavelength, x, slitDistance, screenDistance);
+          profile.push({ x: Number(x.toFixed(4)), intensity });
+        }
+        return profile;
+      };
+
+      const smoothProfile = (profile, radius = 2) => {
+        return profile.map((point, index) => {
+          let total = 0;
+          let count = 0;
+          for (let offset = -radius; offset <= radius; offset++) {
+            const sample = profile[index + offset];
+            if (!sample) continue;
+            total += sample.intensity;
+            count += 1;
+          }
+          return { ...point, intensity: total / count };
+        });
+      };
+
+      const detectFringePeaks = (profile, deltaXRef) => {
+        if (profile.length < 5) return [];
+
+        const smoothed = smoothProfile(profile, 2);
+        const maxIntensity = Math.max(...smoothed.map((point) => point.intensity));
+        const minPeakDistance = Math.max(deltaXRef * 0.6, 0.15);
+        const threshold = maxIntensity * 0.15;
+        const candidates = [];
+
+        for (let index = 2; index < smoothed.length - 2; index++) {
+          const current = smoothed[index];
+          if (
+            current.intensity > threshold &&
+            current.intensity >= smoothed[index - 1].intensity &&
+            current.intensity >= smoothed[index - 2].intensity &&
+            current.intensity > smoothed[index + 1].intensity &&
+            current.intensity > smoothed[index + 2].intensity
+          ) {
+            candidates.push(current);
+          }
+        }
+
+        const selected = [];
+        candidates
+          .slice()
+          .sort((a, b) => b.intensity - a.intensity)
+          .forEach((candidate) => {
+            const tooClose = selected.some((peak) => Math.abs(peak.x - candidate.x) < minPeakDistance);
+            if (!tooClose) selected.push(candidate);
+          });
+
+        return selected.sort((a, b) => a.x - b.x);
+      };
+
+      const selectSymmetricTargets = (peaks, requestedPairs) => {
+        if (!peaks.length) return { targets: [], pairCount: 0 };
+
+        const centerPeak = peaks.reduce((best, peak) => {
+          if (Math.abs(peak.x) < Math.abs(best.x)) return peak;
+          if (Math.abs(peak.x) === Math.abs(best.x) && peak.intensity > best.intensity) return peak;
+          return best;
+        }, peaks[0]);
+
+        const left = peaks.filter((peak) => peak.x < centerPeak.x - 1e-6).sort((a, b) => b.x - a.x);
+        const right = peaks.filter((peak) => peak.x > centerPeak.x + 1e-6).sort((a, b) => a.x - b.x);
+        const pairCount = Math.min(requestedPairs, left.length, right.length);
+        const targets = [];
+
+        for (let index = pairCount; index >= 1; index--) {
+          targets.push({ k: -index, approximateX: left[index - 1].x });
+        }
+        targets.push({ k: 0, approximateX: centerPeak.x });
+        for (let index = 1; index <= pairCount; index++) {
+          targets.push({ k: index, approximateX: right[index - 1].x });
+        }
+
+        return { targets, pairCount };
+      };
+
+      const refinePeakPosition = ({ approximateX, isWhiteLight: whiteMode, lambda: wavelength, d: slitDistance, L: screenDistance }) => {
+        let bestX = approximateX;
+        let bestIntensity = -Infinity;
+
+        for (let x = approximateX - 0.15; x <= approximateX + 0.15 + 1e-9; x += 0.002) {
+          const intensity = whiteMode
+            ? getIntegratedWhiteLightRGB(x, slitDistance, screenDistance).brightness
+            : getMonochromaticIntensity(wavelength, x, slitDistance, screenDistance);
+          if (intensity > bestIntensity) {
+            bestIntensity = intensity;
+            bestX = x;
+          }
+        }
+
+        return Number(bestX.toFixed(4));
+      };
+
+      const fitFringeSpacing = (fringeRecords) => {
+        if (fringeRecords.length < 2) return null;
+
+        const count = fringeRecords.length;
+        const sumK = fringeRecords.reduce((total, record) => total + record.k, 0);
+        const sumX = fringeRecords.reduce((total, record) => total + record.x, 0);
+        const sumKK = fringeRecords.reduce((total, record) => total + record.k * record.k, 0);
+        const sumKX = fringeRecords.reduce((total, record) => total + record.k * record.x, 0);
+        const denominator = count * sumKK - sumK * sumK;
+
+        if (denominator === 0) return null;
+
+        const slope = (count * sumKX - sumK * sumX) / denominator;
+        const intercept = (sumX - slope * sumK) / count;
+        const meanX = sumX / count;
+
+        let ssRes = 0;
+        let ssTot = 0;
+        const recordsWithResiduals = fringeRecords.map((record) => {
+          const predicted = intercept + slope * record.k;
+          const residual = record.x - predicted;
+          ssRes += residual * residual;
+          ssTot += (record.x - meanX) * (record.x - meanX);
+          return {
+            ...record,
+            residual: Number(residual.toFixed(4))
+          };
+        });
+
+        const r2 = ssTot === 0 ? 1 : 1 - ssRes / ssTot;
+
+        return {
+          deltaX: Math.abs(slope),
+          x0: intercept,
+          slope,
+          intercept,
+          r2,
+          records: recordsWithResiduals
+        };
+      };
+
+      const speedConfigMap = {
+        slow: { coarseFactor: 220, coarseMin: 320, sweepFactor: 180, sweepMin: 180, settleMs: 140 },
+        medium: { coarseFactor: 150, coarseMin: 220, sweepFactor: 120, sweepMin: 130, settleMs: 90 },
+        fast: { coarseFactor: 90, coarseMin: 140, sweepFactor: 80, sweepMin: 90, settleMs: 60 }
+      };
+
+      const isAutoSessionActive = (sessionId) => !autoSessionRef.current.cancelled && autoSessionRef.current.id === sessionId;
+
+      const animateCrosshairTo = (targetX, duration, sessionId) => {
+        const clampedTarget = clampCrosshairPos(targetX);
+        const startX = crosshairPosRef.current;
+
+        return new Promise((resolve) => {
+          const startTime = performance.now();
+          const tick = (now) => {
+            if (!isAutoSessionActive(sessionId)) {
+              autoSessionRef.current.frame = null;
+              resolve(false);
+              return;
+            }
+
+            const progress = Math.min((now - startTime) / duration, 1);
+            const eased = progress < 0.5
+              ? 2 * progress * progress
+              : 1 - Math.pow(-2 * progress + 2, 2) / 2;
+
+            setCrosshairPosition(startX + (clampedTarget - startX) * eased);
+
+            if (progress < 1) {
+              autoSessionRef.current.frame = requestAnimationFrame(tick);
+            } else {
+              autoSessionRef.current.frame = null;
+              resolve(true);
+            }
+          };
+
+          autoSessionRef.current.frame = requestAnimationFrame(tick);
+        });
+      };
+
+      const waitForAnimation = (ms, sessionId) => {
+        return new Promise((resolve) => {
+          const startTime = performance.now();
+          const tick = (now) => {
+            if (!isAutoSessionActive(sessionId)) {
+              autoSessionRef.current.frame = null;
+              resolve(false);
+              return;
+            }
+            if (now - startTime >= ms) {
+              autoSessionRef.current.frame = null;
+              resolve(true);
+              return;
+            }
+            autoSessionRef.current.frame = requestAnimationFrame(tick);
+          };
+
+          autoSessionRef.current.frame = requestAnimationFrame(tick);
+        });
+      };
+
+      const stopAutoSession = () => {
+        autoSessionRef.current.cancelled = true;
+        if (autoSessionRef.current.frame) {
+          cancelAnimationFrame(autoSessionRef.current.frame);
+          autoSessionRef.current.frame = null;
+        }
+      };
+
+      // ==========================================
+      // 1. Three.js 3D 浠櫒瑙嗗浘涓庝綋绉矑瀛愮郴缁?
+      // ==========================================
+      useEffect(() => {
+        if (!threeContainerRef.current) return;
+        const THREE = window.THREE;
+        if (!THREE) return;
+
+        threeContainerRef.current.innerHTML = '';
+        
+        // 銆愪慨澶嶃€戞彁渚涢粯璁ゅ楂橈紝闃叉 Tailwind CSS CDN 鏈姞杞藉畬鏃堕珮搴︿负0瀵艰嚧鐢诲竷娑堝け
+        let width = threeContainerRef.current.clientWidth || 500;
+        let height = threeContainerRef.current.clientHeight || 320;
+
+        const scene = new THREE.Scene();
+        scene.background = new THREE.Color(0x0a0f1d); 
+
+        const camera = new THREE.PerspectiveCamera(45, width / height, 0.1, 1000);
+        camera.position.set(8, 8, 16);
+        camera.lookAt(0, 0, 0);
+
+        const renderer = new THREE.WebGLRenderer({ antialias: true });
+        renderer.setSize(width, height);
+        threeContainerRef.current.appendChild(renderer.domElement);
+
+        const mainGroup = new THREE.Group();
+        scene.add(mainGroup);
+
+        const benchGeo = new THREE.BoxGeometry(20, 0.5, 2);
+        const benchMat = new THREE.MeshLambertMaterial({ color: 0x334155 });
+        const bench = new THREE.Mesh(benchGeo, benchMat);
+        bench.position.set(-2, -0.25, 0);
+        mainGroup.add(bench);
+
+        const laserGeo = new THREE.BoxGeometry(2, 2, 2);
+        const laserMat = new THREE.MeshLambertMaterial({ color: 0x1e293b });
+        const laser = new THREE.Mesh(laserGeo, laserMat);
+        laser.position.set(-10, 1, 0);
+        mainGroup.add(laser);
+
+        const plateGeo = new THREE.BoxGeometry(0.2, 3, 3);
+        const plateMat = new THREE.MeshLambertMaterial({ color: 0x000000 });
+        const plate = new THREE.Mesh(plateGeo, plateMat);
+        plate.position.set(-7, 1.5, 0);
+        mainGroup.add(plate);
+
+        const screenGroup = new THREE.Group();
+        const screenBaseGeo = new THREE.BoxGeometry(0.5, 4, 4);
+        const screenBaseMat = new THREE.MeshLambertMaterial({ color: 0x94a3b8 });
+        const screenBase = new THREE.Mesh(screenBaseGeo, screenBaseMat);
+        screenBase.position.set(0, 2, 0);
+        screenGroup.add(screenBase);
+        mainGroup.add(screenGroup);
+
+        const beamGeo = new THREE.CylinderGeometry(0.05, 0.05, 3);
+        beamGeo.rotateZ(Math.PI / 2);
+        const beamMat = new THREE.MeshBasicMaterial({ color: isWhiteLight ? 0xffffff : getHexColor(lambda), transparent: true, opacity: 0.8 });
+        const beam = new THREE.Mesh(beamGeo, beamMat);
+        beam.position.set(-8.5, 1.5, 0);
+        mainGroup.add(beam);
+
+        const uniforms = {
+          uTime: { value: 0.0 },
+          uColor: { value: new THREE.Color(getHexColor(lambda)) },
+          uLambda: { value: lambda },
+          uIsWhiteLight: { value: isWhiteLight },
+          uD: { value: d },
+          uL: { value: L }
+        };
+
+        const particleMat = new THREE.ShaderMaterial({
+          uniforms: uniforms,
+          vertexShader: `
+            uniform float uD;
+            uniform float uL;
+            varying float vD1;
+            varying float vD2;
+            varying float vFade;
+
+            void main() {
+              float xDist = position.x * uL * 10.0;
+              float zDist = position.z * 6.0;
+              
+              vec2 s1 = vec2(0.0, uD * 8.0);
+              vec2 s2 = vec2(0.0, -uD * 8.0);
+              vec2 p2d = vec2(xDist, zDist);
+              
+              vD1 = length(p2d - s1);
+              vD2 = length(p2d - s2);
+              vFade = 1.0 - position.x * 0.7; 
+              
+              vec4 mvPosition = modelViewMatrix * vec4(position, 1.0);
+              gl_Position = projectionMatrix * mvPosition;
+              gl_PointSize = 4.0 * (10.0 / -mvPosition.z); 
+            }
+          `,
+          fragmentShader: `
+            uniform vec3 uColor;
+            uniform float uTime;
+            uniform float uLambda;
+            uniform bool uIsWhiteLight;
+            varying float vD1;
+            varying float vD2;
+            varying float vFade;
+
+            vec3 getRGBFromWavelength(float wavelength) {
+              float r = 0.0;
+              float g = 0.0;
+              float b = 0.0;
+
+              if (wavelength >= 380.0 && wavelength < 440.0) {
+                r = -(wavelength - 440.0) / 60.0;
+                b = 1.0;
+              } else if (wavelength < 490.0) {
+                g = (wavelength - 440.0) / 50.0;
+                b = 1.0;
+              } else if (wavelength < 510.0) {
+                g = 1.0;
+                b = -(wavelength - 510.0) / 20.0;
+              } else if (wavelength < 580.0) {
+                r = (wavelength - 510.0) / 70.0;
+                g = 1.0;
+              } else if (wavelength < 645.0) {
+                r = 1.0;
+                g = -(wavelength - 645.0) / 65.0;
+              } else if (wavelength <= 780.0) {
+                r = 1.0;
+              }
+
+              float factor = 1.0;
+              if (wavelength < 420.0) {
+                factor = 0.3 + 0.7 * (wavelength - 380.0) / 40.0;
+              } else if (wavelength > 700.0) {
+                factor = 0.3 + 0.7 * (780.0 - wavelength) / 80.0;
+              }
+
+              return vec3(r, g, b) * factor;
+            }
+
+            float calculateInterference(float wavelength, float d1, float d2, float time) {
+              float lambdaFactor = 760.0 / wavelength;
+              float phase1 = d1 * 12.0 * lambdaFactor - time * 10.0;
+              float phase2 = d2 * 12.0 * lambdaFactor - time * 10.0;
+              float wave1 = sin(phase1);
+              float wave2 = sin(phase2);
+              return pow((wave1 + wave2) * 0.5, 2.0);
+            }
+
+            void main() {
+              vec2 pt = gl_PointCoord - vec2(0.5);
+              if(dot(pt, pt) > 0.25) discard; 
+              float soft = 1.0 - (length(pt) * 2.0); 
+
+              if (uIsWhiteLight) {
+                vec3 accumulatedColor = vec3(0.0);
+                float accumulatedAlpha = 0.0;
+                float sampleCount = 0.0;
+
+                for (float w = 380.0; w <= 780.0; w += 30.0) {
+                  vec3 waveColor = getRGBFromWavelength(w);
+                  float waveInterference = calculateInterference(w, vD1, vD2, uTime);
+                  accumulatedColor += waveColor * waveInterference;
+                  accumulatedAlpha += waveInterference;
+                  sampleCount += 1.0;
+                }
+
+                float exposure = max(sampleCount * 0.45, 1.0);
+                vec3 finalColor = min(accumulatedColor / exposure, vec3(1.0));
+                float finalAlpha = min((accumulatedAlpha / exposure) * vFade * soft * 1.2, 1.0);
+                gl_FragColor = vec4(finalColor, finalAlpha);
+              } else {
+                float interference = calculateInterference(uLambda, vD1, vD2, uTime);
+                float finalAlpha = interference * vFade * soft * 0.4;
+                gl_FragColor = vec4(uColor, finalAlpha);
+              }
+            }
+          `,
+          transparent: true,
+          blending: THREE.AdditiveBlending,
+          depthWrite: false
+        });
+
+        const pCount = 200000;
+        const positions = new Float32Array(pCount * 3);
+        for(let i = 0; i < pCount; i++) {
+            positions[i*3] = Math.random();          
+            positions[i*3+1] = Math.random() - 0.5;  
+            positions[i*3+2] = Math.random() - 0.5;  
+        }
+        const pGeo = new THREE.BufferGeometry();
+        pGeo.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+        
+        const volumeParticles = new THREE.Points(pGeo, particleMat);
+        volumeParticles.position.set(-7, 1.5, 0); 
+        mainGroup.add(volumeParticles);
+
+        const ambientLight = new THREE.AmbientLight(0xffffff, 0.4);
+        scene.add(ambientLight);
+        const dirLight = new THREE.DirectionalLight(0xffffff, 0.8);
+        dirLight.position.set(5, 10, 5);
+        scene.add(dirLight);
+
+        let isDragging = false;
+        let previousMousePosition = { x: 0, y: 0 };
+        renderer.domElement.addEventListener('mousedown', () => isDragging = true);
+        window.addEventListener('mouseup', () => isDragging = false);
+        window.addEventListener('mousemove', (e) => {
+          if (isDragging) {
+            const deltaMove = { x: e.offsetX - previousMousePosition.x, y: e.offsetY - previousMousePosition.y };
+            mainGroup.rotation.y += deltaMove.x * 0.01;
+            mainGroup.rotation.x += deltaMove.y * 0.01;
+          }
+          previousMousePosition = { x: e.offsetX, y: e.offsetY };
+        });
+
+        threeState.current = { scene, camera, renderer, screenGroup, volumeParticles, pGeo, uniforms, beamMat, particleMat };
+
+        // 銆愪慨澶嶃€戠洃鍚鍣ㄧ殑灏哄鍙樺寲锛岄殢鏃剁煫姝ｅ楂?
+        const resizeObserver = new ResizeObserver(entries => {
+          for (let entry of entries) {
+            const { width: newWidth, height: newHeight } = entry.contentRect;
+            if (newWidth > 0 && newHeight > 0) {
+              camera.aspect = newWidth / newHeight;
+              camera.updateProjectionMatrix();
+              renderer.setSize(newWidth, newHeight);
+            }
+          }
+        });
+        resizeObserver.observe(threeContainerRef.current);
+
+        let animationId;
+        const animate = () => {
+          animationId = requestAnimationFrame(animate);
+          uniforms.uTime.value += 0.02; 
+          renderer.render(scene, camera);
+        };
+        animate();
+
+        return () => {
+          cancelAnimationFrame(animationId);
+          resizeObserver.disconnect();
+          if (renderer) renderer.dispose();
+          if (pGeo) pGeo.dispose();
+        };
+      }, []);
+
+      useEffect(() => {
+        if (!threeState.current.screenGroup) return;
+        
+        const baseZ = -7;
+        const visualL = L * 10; 
+        
+        threeState.current.screenGroup.position.set(baseZ + visualL, 0, 0);
+        threeState.current.volumeParticles.scale.set(visualL, 4, 6);
+
+        const THREE = window.THREE;
+        const hexColor = getHexColor(lambda);
+        const beamColor = new THREE.Color(isWhiteLight ? 0xffffff : hexColor);
+        const particleColor = new THREE.Color(hexColor);
+
+        threeState.current.beamMat.color.copy(beamColor);
+        threeState.current.beamMat.needsUpdate = true;
+
+        const particleMat = threeState.current.particleMat;
+        particleMat.uniforms.uColor.value = particleColor;
+        particleMat.uniforms.uLambda.value = lambda;
+        particleMat.uniforms.uIsWhiteLight.value = isWhiteLight;
+        particleMat.uniforms.uD.value = d;
+        particleMat.uniforms.uL.value = L;
+        particleMat.uniformsNeedUpdate = true;
+        particleMat.needsUpdate = true;
+
+        if (threeState.current.renderer && threeState.current.scene && threeState.current.camera) {
+          threeState.current.renderer.render(threeState.current.scene, threeState.current.camera);
+        }
+
+      }, [L, lambda, d, isWhiteLight]);
+
+      useEffect(() => {
+        const canvas = micrometerRef.current;
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+        const width = canvas.width;
+        const height = canvas.height;
+
+        ctx.fillStyle = '#e2e8f0';
+        ctx.fillRect(0, 0, width, height);
+
+        const value = crosshairPos + 10; 
+        const scale = 25; 
+        const offsetX = 30; 
+        const mainAxisY = 80;
+
+        ctx.fillStyle = '#f8fafc';
+        ctx.fillRect(0, 20, offsetX + value * scale, height - 40);
+        
+        ctx.beginPath();
+        ctx.moveTo(0, mainAxisY);
+        ctx.lineTo(offsetX + value * scale, mainAxisY);
+        ctx.strokeStyle = '#334155';
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+
+        ctx.fillStyle = '#0f172a';
+        ctx.font = '13px "Courier New", monospace';
+        ctx.textAlign = 'center';
+        
+        for (let i = 0; i <= 25; i++) {
+          const x = offsetX + i * scale;
+          if (x > offsetX + value * scale) break;
+          ctx.beginPath();
+          ctx.moveTo(x, mainAxisY);
+          ctx.lineTo(x, mainAxisY - 12);
+          ctx.stroke();
+          if (i % 5 === 0) ctx.fillText(i.toString(), x, mainAxisY - 18);
+          
+          const xHalf = x + scale / 2;
+          if (xHalf <= offsetX + value * scale) {
+            ctx.beginPath();
+            ctx.moveTo(xHalf, mainAxisY);
+            ctx.lineTo(xHalf, mainAxisY + 10);
+            ctx.stroke();
+          }
+        }
+
+        const drumX = offsetX + value * scale;
+        const drumGradient = ctx.createLinearGradient(0, 20, 0, height - 20);
+        drumGradient.addColorStop(0, '#94a3b8');
+        drumGradient.addColorStop(0.5, '#cbd5e1');
+        drumGradient.addColorStop(1, '#64748b');
+        ctx.fillStyle = drumGradient;
+        ctx.fillRect(drumX, 20, width - drumX, height - 40);
+        
+        ctx.beginPath();
+        ctx.moveTo(drumX, 20);
+        ctx.lineTo(drumX, height - 20);
+        ctx.strokeStyle = '#1e293b';
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        const drumTick = (value % 0.5) / 0.01; 
+        const tickSpacing = 8; 
+        
+        ctx.textBaseline = 'middle';
+        ctx.textAlign = 'left';
+        
+        for (let i = -12; i <= 12; i++) {
+          let currentTickNum = Math.floor(drumTick) + i;
+          const tickDiff = currentTickNum - drumTick; 
+          const y = mainAxisY + tickDiff * tickSpacing; 
+          if (y < 25 || y > height - 25) continue;
+
+          let displayTick = currentTickNum % 50;
+          if (displayTick < 0) displayTick += 50;
+
+          const isMajor = displayTick % 5 === 0;
+          const tickLength = isMajor ? 25 : 12;
+          
+          ctx.beginPath();
+          ctx.moveTo(drumX, y);
+          ctx.lineTo(drumX + tickLength, y);
+          ctx.lineWidth = isMajor ? 1.5 : 1;
+          ctx.strokeStyle = '#0f172a';
+          ctx.stroke();
+
+          if (isMajor) {
+            ctx.font = 'bold 13px "Courier New", monospace';
+            ctx.fillText(displayTick.toString().padStart(2, '0'), drumX + 32, y);
+          }
+        }
+      }, [crosshairPos]);
+
+      useEffect(() => {
+        const canvas = canvasRef.current;
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+        const width = canvas.width;
+        const height = canvas.height;
+
+        ctx.fillStyle = '#000';
+        ctx.fillRect(0, 0, width, height);
+
+        const imgData = ctx.createImageData(width, height);
+        for (let px = 0; px < width; px++) {
+          const physicalX = ((px / width) - 0.5) * fieldWidth; 
+          const columnColor = isWhiteLight
+            ? getIntegratedWhiteLightRGB(physicalX, d, L)
+            : (() => {
+                const baseColor = nmToRGB(lambda);
+                const intensity = getMonochromaticIntensity(lambda, physicalX, d, L);
+                return {
+                  r: Math.min(255, baseColor.r * intensity),
+                  g: Math.min(255, baseColor.g * intensity),
+                  b: Math.min(255, baseColor.b * intensity)
+                };
+              })();
+
+          for (let py = 0; py < height; py++) {
+            const index = (py * width + px) * 4;
+            imgData.data[index] = columnColor.r;
+            imgData.data[index + 1] = columnColor.g;
+            imgData.data[index + 2] = columnColor.b;
+            imgData.data[index + 3] = 255;
+          }
+        }
+        ctx.putImageData(imgData, 0, 0);
+
+        const crosshairPx = (crosshairPos / fieldWidth + 0.5) * width;
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.8)';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(crosshairPx, 0);
+        ctx.lineTo(crosshairPx, height);
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.moveTo(crosshairPx - 15, height / 2);
+        ctx.lineTo(crosshairPx + 15, height / 2);
+        ctx.stroke();
+
+      }, [lambda, d, L, crosshairPos, isWhiteLight]);
+
+      const handleRecord = () => {
+        const parsed = parseFloat(userInput);
+        if (isNaN(parsed)) {
+          showAlert("请输入有效的数字。");
+          return;
+        }
+        const trueValue = crosshairPos + 10;
+        const error = Math.abs(parsed - trueValue);
+        
+        if (error > 0.05) {
+          showAlert("您的读数偏差较大，请仔细观察主尺和微调鼓轮。", 4000);
+        }
+
+        setRecords(prev => [...prev, { 
+          id: prev.length + 1, 
+          truePos: trueValue,
+          userPos: parsed,
+          error: error
+        }]);
+        setUserInput(''); 
+      };
+
+      const moveCrosshair = (step) => {
+        setCrosshairPosition(crosshairPosRef.current + step);
+      };
+
+      const resetAutoCollection = ({ clearData = true } = {}) => {
+        stopAutoSession();
+        setAutoScanState({
+          running: false,
+          phase: 'idle',
+          currentTargetIndex: -1,
+          targets: [],
+          speedPreset: scanSpeedPreset
+        });
+        if (clearData) {
+          setAutoFringeRecords([]);
+          setFitResult(null);
+        }
+      };
+
+      const performFineFocusAnimation = async (refinedX, sessionId) => {
+        const config = speedConfigMap[scanSpeedPreset] || speedConfigMap.medium;
+        const leftProbe = refinedX - 0.08;
+        const rightProbe = refinedX + 0.06;
+
+        const moveLeft = await animateCrosshairTo(leftProbe, Math.max(config.sweepMin, Math.abs(crosshairPosRef.current - leftProbe) * config.sweepFactor), sessionId);
+        if (!moveLeft) return false;
+        const moveRight = await animateCrosshairTo(rightProbe, Math.max(config.sweepMin, Math.abs(rightProbe - leftProbe) * config.sweepFactor), sessionId);
+        if (!moveRight) return false;
+        const lockOn = await animateCrosshairTo(refinedX, Math.max(config.sweepMin, Math.abs(rightProbe - refinedX) * config.sweepFactor), sessionId);
+        if (!lockOn) return false;
+        return waitForAnimation(config.settleMs, sessionId);
+      };
+
+      const handleAutoCollectToggle = async () => {
+        if (autoScanState.running) {
+          resetAutoCollection();
+          showAlert('自动采集已停止。');
+          return;
+        }
+
+        if (alertTimerRef.current) {
+          clearTimeout(alertTimerRef.current);
+          alertTimerRef.current = null;
+        }
+        setAlertMsg('');
+        setAutoFringeRecords([]);
+        setFitResult(null);
+
+        const referenceLambda = isWhiteLight ? 550 : lambda;
+        const theoreticalDeltaXRef = ((L * (referenceLambda * 1e-9)) / (d * 1e-3)) * 1000;
+        const profile = buildIntensityProfile({ isWhiteLight, lambda, d, L, step: 0.02 });
+        const peaks = detectFringePeaks(profile, theoreticalDeltaXRef);
+        const { targets, pairCount } = selectSymmetricTargets(peaks, scanHalfRange);
+
+        if (!targets.length || pairCount === 0) {
+          showAlert('未找到足够的对称亮纹，请调整参数后重试。');
+          return;
+        }
+
+        if (pairCount < scanHalfRange) {
+          showAlert(`仅找到 ±${pairCount} 级亮纹，已按可用范围自动采集。`, 3600);
+        }
+
+        stopAutoSession();
+        autoSessionRef.current.id += 1;
+        autoSessionRef.current.cancelled = false;
+        const sessionId = autoSessionRef.current.id;
+
+        setAutoScanState({
+          running: true,
+          phase: 'coarse',
+          currentTargetIndex: 0,
+          targets,
+          speedPreset: scanSpeedPreset
+        });
+
+        const collected = [];
+        const config = speedConfigMap[scanSpeedPreset] || speedConfigMap.medium;
+
+        try {
+          for (let index = 0; index < targets.length; index++) {
+            const target = targets[index];
+            setAutoScanState(prev => ({ ...prev, phase: 'coarse', currentTargetIndex: index }));
+
+            const coarseDuration = Math.max(config.coarseMin, Math.abs(crosshairPosRef.current - target.approximateX) * config.coarseFactor);
+            const coarseMoved = await animateCrosshairTo(target.approximateX, coarseDuration, sessionId);
+            if (!coarseMoved) return;
+
+            setAutoScanState(prev => ({ ...prev, phase: 'fine', currentTargetIndex: index }));
+            const refinedX = refinePeakPosition({ approximateX: target.approximateX, isWhiteLight, lambda, d, L });
+            const focused = await performFineFocusAnimation(refinedX, sessionId);
+            if (!focused) return;
+
+            setAutoScanState(prev => ({ ...prev, phase: 'recording', currentTargetIndex: index }));
+            const record = {
+              id: collected.length + 1,
+              k: target.k,
+              x: Number((refinedX + 10).toFixed(3)),
+              source: 'auto',
+              phase: '自动锁定',
+              residual: null
+            };
+            collected.push(record);
+            setAutoFringeRecords(collected.map((item) => ({ ...item })));
+
+            const settled = await waitForAnimation(config.settleMs, sessionId);
+            if (!settled) return;
+          }
+
+          const fit = fitFringeSpacing(collected);
+          if (!fit) {
+            resetAutoCollection();
+            showAlert('自动采集样本不足，未能完成拟合。');
+            return;
+          }
+
+          setAutoFringeRecords(fit.records);
+          setFitResult({
+            deltaX: Number(fit.deltaX.toFixed(3)),
+            x0: Number(fit.x0.toFixed(3)),
+            slope: Number(fit.slope.toFixed(4)),
+            intercept: Number(fit.intercept.toFixed(4)),
+            r2: Number(fit.r2.toFixed(4))
+          });
+          setAutoScanState(prev => ({
+            ...prev,
+            running: false,
+            phase: 'completed',
+            currentTargetIndex: prev.targets.length - 1
+          }));
+          showAlert('自动采集与拟合完成。', 2400);
+        } catch (error) {
+          resetAutoCollection();
+          showAlert('自动采集失败，请重试。');
+        }
+      };
+
+      const handleClearAutoCollection = () => {
+        if (alertTimerRef.current) {
+          clearTimeout(alertTimerRef.current);
+          alertTimerRef.current = null;
+        }
+        resetAutoCollection();
+        setAlertMsg('');
+      };
+
+      useEffect(() => {
+        if (!autoScanState.running && autoFringeRecords.length === 0 && !fitResult) return;
+        resetAutoCollection();
+      }, [lambda, d, L, isWhiteLight]);
+
+      const referenceLambda = isWhiteLight ? 550 : lambda;
+      const theoreticalDeltaX = ((L * (referenceLambda * 1e-9)) / (d * 1e-3)) * 1000; 
+
+      const rgbColor = isWhiteLight ? { r: 255, g: 255, b: 255 } : nmToRGB(lambda);
+      const beamColorStr = `rgb(${Math.round(rgbColor.r)}, ${Math.round(rgbColor.g)}, ${Math.round(rgbColor.b)})`;
+
+      const svg_scale = 6; 
+      const p1_y = 150 - (crosshairPos * svg_scale); 
+      const s1_y = 150 - (d * 60); 
+      const s2_y = 150 + (d * 60);
+      const rayStroke = isWhiteLight ? 'rgba(255,255,255,0.78)' : '#f87171';
+      const rayLabelColor = isWhiteLight ? '#e2e8f0' : '#fca5a5';
+
+      const deltaY_SVG = theoreticalDeltaX * svg_scale;
+      const brightFringes = [];
+      if (!isWhiteLight) {
+        for (let k = 0; k <= 12; k++) {
+          const y1 = 150 - k * deltaY_SVG;
+          const y2 = 150 + k * deltaY_SVG;
+          if (y1 >= 30 && y1 <= 270) brightFringes.push({ k: k, y: y1 });
+          if (k !== 0 && y2 >= 30 && y2 <= 270) brightFringes.push({ k: -k, y: y2 });
+        }
+      }
+
+      let intensityPoints = "";
+      const maxIntensityWidth = 45; 
+      if (!isWhiteLight) {
+        for (let y = 30; y <= 270; y += 1) {
+          const x_physical = (150 - y) / svg_scale;
+          const totalIntensity = getMonochromaticIntensity(lambda, x_physical, d, L);
+          const svgX = 405 + totalIntensity * maxIntensityWidth;
+          intensityPoints += `${svgX},${y} `;
+        }
+      }
+
+      const autoStatusMap = {
+        idle: '未启动',
+        coarse: '粗扫中',
+        fine: '细扫中',
+        recording: '记录中',
+        completed: '拟合完成'
+      };
+      const autoStatusLabel = autoStatusMap[autoScanState.phase] || '未启动';
+      const autoProgressLabel = autoScanState.running && autoScanState.targets.length > 0 && autoScanState.currentTargetIndex >= 0
+        ? `${Math.min(autoScanState.currentTargetIndex + 1, autoScanState.targets.length)}/${autoScanState.targets.length}`
+        : '';
+
+      return (
+        <div className="min-h-screen bg-gray-100 p-4 md:p-6 font-sans text-gray-800">
+          <div className="max-w-[1400px] mx-auto space-y-4">
+            
+            {/* Header */}
+            <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 flex flex-wrap justify-between items-center">
+              <div>
+                <h1 className="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                  <Target className="text-blue-600 w-6 h-6" />
+                  双缝干涉：三维空间粒子与测量仿真
+                </h1>
+                <p className="text-gray-500 mt-1 text-sm">
+                  左侧拖拽可观察真实空间中的 3D 粒子干涉传播，右侧原理图会随千分尺调节实时联动。
+                </p>
+              </div>
+            </div>
+
+            {/* 椤堕儴锛?D 鍔ㄧ敾涓?SVG 鍘熺悊鍥剧粍鍚?*/}
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+              
+              <div className="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden flex flex-col h-[320px]">
+                 <div className="px-4 py-2 border-b bg-gray-50 flex items-center gap-2 text-sm font-semibold text-gray-700">
+                    <View className="w-4 h-4" />
+                    三维粒子系统：真实空间干涉传播（左键拖拽旋转视角）
+                 </div>
+                 <div ref={threeContainerRef} className="w-full h-full cursor-move bg-[#0a0f1d]" />
+              </div>
+
+              <div className="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden flex flex-col h-[320px]">
+                 <div className="px-4 py-2 border-b bg-gray-50 flex items-center gap-2 text-sm font-semibold text-gray-700">
+                    <BookMarked className="w-4 h-4" />
+                    干涉原理图（随千分尺与物理参数实时联动）
+                 </div>
+                 <div className="w-full h-full bg-gradient-to-br from-blue-900 to-slate-900 relative flex items-center justify-center">
+                    <svg viewBox="0 0 500 300" className="w-full h-full drop-shadow-lg font-serif">
+                      <line x1="80" y1="150" x2="400" y2="150" stroke="rgba(255,255,255,0.3)" strokeWidth="1" strokeDasharray="4 4" />
+                      
+                      <path d="M 120 130 Q 140 150 120 170" fill="none" stroke={beamColorStr} strokeOpacity="0.4" strokeWidth="1.5"/>
+                      <path d="M 100 110 Q 130 150 100 190" fill="none" stroke={beamColorStr} strokeOpacity="0.3" strokeWidth="1.5"/>
+                      <path d="M 80 90 Q 120 150 80 210" fill="none" stroke={beamColorStr} strokeOpacity="0.2" strokeWidth="1.5"/>
+
+                      <line x1="160" y1="30" x2="160" y2={s1_y - 2} stroke="white" strokeWidth="3" />
+                      <line x1="160" y1={s1_y + 2} x2="160" y2={s2_y - 2} stroke="white" strokeWidth="3" />
+                      <line x1="160" y1={s2_y + 2} x2="160" y2="270" stroke="white" strokeWidth="3" />
+                      <text x="140" y={s1_y + 5} fill="white" fontSize="14" fontStyle="italic">S1</text>
+                      <text x="140" y={s2_y + 5} fill="white" fontSize="14" fontStyle="italic">S2</text>
+
+                      <line x1="400" y1="30" x2="400" y2="270" stroke="white" strokeWidth="2" />
+                      <text x="410" y="280" fill="white" fontSize="14">屏</text>
+
+                      <line x1="160" y1={s1_y} x2="400" y2={p1_y} stroke={rayStroke} strokeWidth="1.5" />
+                      <line x1="160" y1={s2_y} x2="400" y2={p1_y} stroke={rayStroke} strokeWidth="1.5" />
+                      
+                      <text x="280" y={(s1_y + p1_y)/2 - 10} fill={rayLabelColor} fontSize="14" fontStyle="italic">r1</text>
+                      <text x="280" y={(s2_y + p1_y)/2 + 20} fill={rayLabelColor} fontSize="14" fontStyle="italic">r2</text>
+
+                      {!isWhiteLight && (
+                        <polyline points={intensityPoints} fill="none" stroke={beamColorStr} strokeWidth="2" strokeOpacity="0.8" style={{ filter: `drop-shadow(0px 0px 4px ${beamColorStr})` }} />
+                      )}
+                      
+                      {!isWhiteLight && brightFringes.map(fringe => (
+                        <g key={fringe.k}>
+                          <line x1="392" y1={fringe.y} x2="405" y2={fringe.y} stroke={beamColorStr} strokeOpacity="0.6" strokeWidth="1.5" />
+                          <circle cx="400" cy={fringe.y} r="3" fill={beamColorStr} style={{ filter: `drop-shadow(0px 0px 3px ${beamColorStr})` }} />
+                          <text x="460" y={fringe.y + 4} fill={beamColorStr} fontSize="11" fontStyle="italic" opacity="0.8">k={fringe.k}</text>
+                        </g>
+                      ))}
+
+                      {isWhiteLight && (
+                        <g transform="translate(248, 56)">
+                          <text x="0" y="0" fill="#f8fafc" fontSize="12" textAnchor="middle">白光下不同颜色条纹间距不同</text>
+                          <text x="0" y="18" fill="#cbd5e1" fontSize="11" textAnchor="middle">此处仅示意光路</text>
+                        </g>
+                      )}
+
+                      <circle cx="400" cy="150" r="4" fill="white" />
+                      <text x="380" y="155" fill="white" fontSize="14" fontStyle="italic" fontWeight="bold">P0</text>
+                      
+                      <circle cx="400" cy={p1_y} r="5" fill="#60a5fa" stroke="white" strokeWidth="1.5" />
+                      <text x="380" y={p1_y + 5} fill="#60a5fa" fontSize="14" fontStyle="italic" fontWeight="bold">P1</text>
+
+                      <line x1="160" y1="280" x2="400" y2="280" stroke="#fbbf24" strokeWidth="1" />
+                      <polygon points="160,280 165,277 165,283" fill="#fbbf24" />
+                      <polygon points="400,280 395,277 395,283" fill="#fbbf24" />
+                      <text x="275" y="270" fill="#fbbf24" fontSize="16" fontStyle="italic">l</text>
+
+                      <line x1="130" y1={s1_y} x2="130" y2={s2_y} stroke="#fbbf24" strokeWidth="1" />
+                      <line x1="125" y1={s1_y} x2="135" y2={s1_y} stroke="#fbbf24" strokeWidth="1" />
+                      <line x1="125" y1={s2_y} x2="135" y2={s2_y} stroke="#fbbf24" strokeWidth="1" />
+                      <text x="115" y={155} fill="#fbbf24" fontSize="16" fontStyle="italic">d</text>
+
+                      <line x1="370" y1="150" x2="370" y2={p1_y} stroke="#60a5fa" strokeWidth="1.5" strokeDasharray="3 3" />
+                      <text x="355" y={150 - (crosshairPos*svg_scale)/2 + 5} fill="#60a5fa" fontSize="16" fontStyle="italic">x</text>
+
+                      <g transform="translate(190, 20)">
+                        <text x="0" y="0" fill="white" fontSize="22" fontStyle="italic">λ = </text>
+                        <text x="40" y="-8" fill="white" fontSize="18" fontStyle="italic">d</text>
+                        <line x1="35" y1="0" x2="55" y2="0" stroke="white" strokeWidth="1.5" />
+                        <text x="42" y="16" fill="white" fontSize="18" fontStyle="italic">l</text>
+                        <text x="60" y="0" fill="white" fontSize="20" fontStyle="italic">Δx</text>
+                      </g>
+                    </svg>
+                 </div>
+              </div>
+            </div>
+
+            {/* 搴曢儴鎺у埗鍖猴細浠櫒涓庢祴閲?*/}
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
+              
+              <div className="lg:col-span-3 bg-white p-5 rounded-xl shadow-sm border border-gray-200 space-y-5 h-full">
+                <h2 className="text-md font-semibold flex items-center gap-2 border-b pb-2">
+                  <Settings className="w-4 h-4 text-gray-600" />
+                  调整实验参数
+                </h2>
+                <div className="space-y-4">
+                  <div className="flex items-center justify-between rounded-lg border border-slate-200 bg-slate-50 px-3 py-2">
+                    <div>
+                      <div className="text-sm font-medium text-gray-700">白光模式</div>
+                      <div className="text-xs text-gray-500">380-780 nm 连续光谱叠加</div>
+                    </div>
+                    <button
+                      onClick={() => setIsWhiteLight(prev => !prev)}
+                      className={`px-3 py-1.5 text-sm font-semibold rounded-full transition ${isWhiteLight ? 'bg-slate-900 text-white' : 'bg-white text-slate-700 border border-slate-300 hover:bg-slate-100'}`}
+                    >
+                      {isWhiteLight ? '已开启' : '已关闭'}
+                    </button>
+                  </div>
+                  <div>
+                    <label className="flex justify-between text-sm font-medium text-gray-700 mb-1">
+                      <span>光源波长 (λ)</span>
+                      <span className="text-blue-600">{isWhiteLight ? '白光（380-780 nm）' : `${lambda} nm`}</span>
+                    </label>
+                    <input
+                      type="range"
+                      min="380"
+                      max="780"
+                      step="1"
+                      value={lambda}
+                      onChange={(e) => setLambda(Number(e.target.value))}
+                      disabled={isWhiteLight}
+                      className={`w-full h-2 rounded-lg ${isWhiteLight ? 'cursor-not-allowed opacity-40 bg-gray-200' : 'cursor-pointer'}`}
+                    />
+                  </div>
+                  <div>
+                    <label className="flex justify-between text-sm font-medium text-gray-700 mb-1">
+                      <span>双缝间距 (d)</span>
+                      <span className="text-blue-600">{d.toFixed(2)} mm</span>
+                    </label>
+                    <input type="range" min="0.05" max="0.5" step="0.01" value={d} onChange={(e) => setD(Number(e.target.value))} className="w-full h-2 bg-gray-200 rounded-lg cursor-pointer" />
+                  </div>
+                  <div>
+                    <label className="flex justify-between text-sm font-medium text-gray-700 mb-1">
+                      <span>双缝到屏距离 (L / l)</span>
+                      <span className="text-blue-600">{L.toFixed(2)} m</span>
+                    </label>
+                    <input type="range" min="0.5" max="2.0" step="0.1" value={L} onChange={(e) => setL(Number(e.target.value))} className="w-full h-2 bg-gray-200 rounded-lg cursor-pointer" />
+                  </div>
+                </div>
+                <div className="mt-4 p-3 bg-blue-50 rounded text-sm text-blue-800 border border-blue-100">
+                  <div className="font-semibold mb-1">{isWhiteLight ? '参考条纹间距（550 nm）：' : '理论预测：'}</div>
+                  <div>{isWhiteLight ? '参考条纹间距' : '条纹间距'}: <span className="font-bold">{theoreticalDeltaX.toFixed(3)} mm</span></div>
+                </div>
+              </div>
+
+              <div className="lg:col-span-6 bg-white p-5 rounded-xl shadow-sm border border-gray-200 flex flex-col">
+                <h2 className="text-md font-semibold flex items-center gap-2 border-b pb-2 mb-3">
+                  <Maximize className="w-4 h-4 text-gray-600" />
+                  显微目镜视场与测微读数（移动以对准 P1）
+                </h2>
+                
+                <div className="w-full flex justify-center p-2 bg-gray-900 rounded border-[4px] border-gray-700 relative mb-4">
+                  <canvas 
+                    ref={canvasRef} width={600} height={120} 
+                    className="w-full h-[120px] object-cover"
+                    style={{ imageRendering: 'pixelated' }}
+                  />
+                </div>
+
+                <div className="flex gap-4 items-center bg-gray-50 p-3 rounded border border-gray-200">
+                   <div className="w-1/2 flex justify-center relative bg-gray-200 p-2 rounded shadow-inner">
+                     <div className="absolute top-1 left-2 text-[10px] font-bold text-gray-500 z-10">千分尺</div>
+                     <canvas ref={micrometerRef} width={250} height={100} className="w-full h-[80px]" />
+                   </div>
+                   
+                   <div className="w-1/2 flex flex-col justify-center items-center gap-2">
+                       <div className="text-xs text-gray-500">旋动鼓轮</div>
+                      <div className="grid grid-cols-3 gap-1">
+                        <button onClick={() => moveCrosshair(-0.5)} className="px-1 py-1 bg-white border border-gray-300 hover:bg-gray-100 rounded text-xs">-0.5</button>
+                        <button onClick={() => moveCrosshair(-0.1)} className="px-1 py-1 bg-white border border-gray-300 hover:bg-gray-100 rounded text-xs">-0.1</button>
+                        <button onClick={() => moveCrosshair(-0.01)} className="px-1 py-1 bg-white border border-gray-300 hover:bg-gray-100 rounded text-xs">-0.01</button>
+                        <button onClick={() => moveCrosshair(0.01)} className="px-1 py-1 bg-white border border-gray-300 hover:bg-gray-100 rounded text-xs">+0.01</button>
+                        <button onClick={() => moveCrosshair(0.1)} className="px-1 py-1 bg-white border border-gray-300 hover:bg-gray-100 rounded text-xs">+0.1</button>
+                        <button onClick={() => moveCrosshair(0.5)} className="px-1 py-1 bg-white border border-gray-300 hover:bg-gray-100 rounded text-xs">+0.5</button>
+                      </div>
+                   </div>
+                </div>
+              </div>
+
+              <div className="lg:col-span-3 bg-white p-5 rounded-xl shadow-sm border border-gray-200 flex flex-col h-full border-l-4 border-l-amber-500">
+                 <h2 className="text-md font-semibold mb-3 flex items-center gap-2">
+                  <Calculator className="w-4 h-4 text-amber-600" />
+                  数据记录与核对
+                </h2>
+                
+                <div className="flex flex-col gap-2 bg-amber-50 p-3 rounded-lg border border-amber-200 mb-3">
+                  <label className="text-sm font-medium text-amber-800">输入您的读数:</label>
+                  <div className="flex">
+                    <input 
+                      type="number" step="0.001" value={userInput} onChange={(e) => setUserInput(e.target.value)}
+                      className="w-full px-2 py-1 border border-gray-300 rounded-l focus:outline-none font-mono text-sm"
+                    />
+                    <button onClick={handleRecord} className="px-3 bg-amber-600 hover:bg-amber-700 text-white text-sm font-semibold rounded-r transition">
+                      记录
+                    </button>
+                  </div>
+                  {alertMsg && <div className="text-red-500 text-xs mt-1 animate-pulse">{alertMsg}</div>}
+                </div>
+
+                <div className="flex flex-col gap-2 bg-blue-50 p-3 rounded-lg border border-blue-200 mb-3">
+                  <div className="flex items-center justify-between gap-2">
+                    <label className="text-sm font-medium text-blue-800">自动采集模式</label>
+                    <span className={`text-[11px] px-2 py-0.5 rounded-full font-medium ${autoScanState.running ? 'bg-green-100 text-green-700' : autoScanState.phase === 'completed' ? 'bg-amber-100 text-amber-700' : 'bg-gray-100 text-gray-500'}`}>
+                      {autoStatusLabel}
+                    </span>
+                  </div>
+                  <div className="text-[11px] text-blue-700">
+                    状态：{autoStatusLabel}{autoProgressLabel ? ` (${autoProgressLabel})` : ''}
+                  </div>
+                  <div className="grid grid-cols-2 gap-2">
+                    <div>
+                      <div className="text-[11px] text-blue-700 mb-1">扫描阶数 N</div>
+                      <input
+                        type="number"
+                        min="1"
+                        max="6"
+                        step="1"
+                        value={scanHalfRange}
+                        onChange={(e) => setScanHalfRange(Math.max(1, Math.min(6, Number(e.target.value) || 1)))}
+                        disabled={autoScanState.running}
+                        className="w-full px-2 py-1 border border-blue-200 rounded focus:outline-none font-mono text-sm disabled:bg-gray-100"
+                      />
+                    </div>
+                    <div>
+                      <div className="text-[11px] text-blue-700 mb-1">扫描速度</div>
+                      <select
+                        value={scanSpeedPreset}
+                        onChange={(e) => setScanSpeedPreset(e.target.value)}
+                        disabled={autoScanState.running}
+                        className="w-full px-2 py-1 border border-blue-200 rounded focus:outline-none font-mono text-sm disabled:bg-gray-100"
+                      >
+                        <option value="slow">慢</option>
+                        <option value="medium">中</option>
+                        <option value="fast">快</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div className="flex gap-2">
+                    <button
+                      onClick={handleAutoCollectToggle}
+                      className={`flex-1 px-3 py-1.5 text-sm font-semibold rounded transition text-white ${autoScanState.running ? 'bg-red-500 hover:bg-red-600' : 'bg-blue-600 hover:bg-blue-700'}`}
+                    >
+                      {autoScanState.running ? '停止采集' : '开始自动采集'}
+                    </button>
+                    <button
+                      onClick={handleClearAutoCollection}
+                      className="px-3 py-1.5 bg-white border border-gray-300 hover:bg-gray-100 text-sm font-semibold rounded transition"
+                    >
+                      清空数据
+                    </button>
+                  </div>
+                  <div className="text-[11px] text-blue-700 leading-relaxed">
+                    自动模式会先粗扫再细扫，锁定中心两侧的对称亮纹位置 x_k，并用线性拟合求出 Δx。
+                  </div>
+                </div>
+
+                {fitResult && (
+                  <div className="bg-emerald-50 border border-emerald-200 rounded-lg p-3 mb-3 text-xs text-emerald-800 space-y-1">
+                    <div>拟合 Δx: <span className="font-semibold">{fitResult.deltaX.toFixed(3)} mm</span></div>
+                    <div>中心位置 x0: <span className="font-semibold">{fitResult.x0.toFixed(3)} mm</span></div>
+                    <div>采集点数: <span className="font-semibold">{autoFringeRecords.length}</span></div>
+                    <div>R²: <span className="font-semibold">{fitResult.r2.toFixed(4)}</span></div>
+                  </div>
+                )}
+
+                <div className="bg-slate-50 border border-slate-200 rounded-lg p-3 mb-3">
+                  <div className="text-sm font-medium text-slate-700 mb-2">自动采集结果</div>
+                  <div className="overflow-auto max-h-[160px]">
+                    {autoFringeRecords.length === 0 ? (
+                      <div className="text-xs text-slate-400 text-center py-6">
+                        尚未生成自动采集结果。<br/>启动后会记录对称亮纹的阶次 k 和位置 x_k。
+                      </div>
+                    ) : (
+                      <table className="w-full text-xs text-center">
+                        <thead className="bg-white text-slate-600 sticky top-0">
+                          <tr><th className="py-1">k</th><th className="py-1">x_k / mm</th><th className="py-1">阶段</th><th className="py-1">残差</th></tr>
+                        </thead>
+                        <tbody>
+                          {autoFringeRecords.map((record) => (
+                            <tr key={`auto-${record.id}`} className="border-b border-slate-100">
+                              <td className="py-1 font-mono">{record.k}</td>
+                              <td className="py-1 font-mono">{record.x.toFixed(3)}</td>
+                              <td className="py-1">{record.phase}</td>
+                              <td className="py-1 font-mono">{record.residual === null ? '-' : record.residual.toFixed(4)}</td>
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    )}
+                  </div>
+                </div>
+
+                <div className="flex-grow overflow-auto max-h-[150px]">
+                  {records.length === 0 ? (
+                    <div className="h-full flex items-center justify-center text-gray-400 text-xs text-center px-2">
+                      未记录数据。<br/>移动 P1 对准条纹中心并读数。
+                    </div>
+                  ) : (
+                    <table className="w-full text-xs text-center">
+                      <thead className="bg-gray-100 text-gray-600 sticky top-0">
+                        <tr><th className="py-1">次数</th><th className="py-1">读数</th><th>判定</th></tr>
+                      </thead>
+                      <tbody>
+                        {records.map((rec, idx) => (
+                          <tr key={idx} className="border-b border-gray-50">
+                            <td className="py-1">{idx + 1}</td>
+                            <td className="py-1 font-mono">{rec.userPos.toFixed(3)}</td>
+                            <td className="py-1">{rec.error < 0.05 ? '✓' : '✕'}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  )}
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      );
+    };
+
+    // 娓叉煋搴旂敤鍒伴〉闈?
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<DoubleSlitExperiment />);
+  </script>
+</body>
+</html>

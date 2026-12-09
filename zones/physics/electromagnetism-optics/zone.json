@@ -1,0 +1,13 @@
+{
+  "id": "electromagnetism-optics",
+  "branch": "physics",
+  "order": 3,
+  "name": {
+    "zh": "电磁学与光学",
+    "en": "Electromagnetism & Optics"
+  },
+  "eraSpan": "1600–Present",
+  "targetCount": 250,
+  "recommendedSources": ["Wikidata", "Science Museum UK", "PhET", "ZMG Lab"],
+  "description": "库仑定律、法拉第电磁感应、麦克斯韦方程组、赫兹电磁波、杨氏双缝干涉、薄膜干涉与激光物理"
+}

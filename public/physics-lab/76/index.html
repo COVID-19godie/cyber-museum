@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>单摆与弹簧振子碰撞仿真</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 集成 MathJax 以渲染 LaTeX 公式 -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f3f4f6;
+        }
+        .canvas-container::-webkit-scrollbar {
+            height: 8px;
+        }
+        .canvas-container::-webkit-scrollbar-thumb {
+            background-color: #cbd5e1;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="flex flex-col items-center p-4 md:p-8 min-h-screen">
+
+    <div class="max-w-4xl w-full bg-white rounded-2xl shadow-xl overflow-hidden mb-8">
+        
+        <!-- 头部标题 -->
+        <div class="bg-indigo-600 p-4 text-white">
+            <h1 class="text-xl md:text-2xl font-bold flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                </svg>
+                物理过程仿真：单摆与弹簧振子的弹性碰撞
+            </h1>
+        </div>
+
+        <!-- 题目文本区 -->
+        <div class="p-6 border-b border-gray-100 bg-indigo-50/30">
+            <h2 class="text-lg font-bold text-gray-900 mb-3 flex items-center gap-2">
+                <span class="bg-indigo-600 text-white text-xs px-2 py-1 rounded">题目内容</span>
+            </h2>
+            <p class="text-gray-800 leading-relaxed mb-4">
+                如图甲所示，光滑水平面上有大小相同的小球 $A$ 和 $B$ 靠在一起，小球 $A$ 与轻绳组成单摆，小球 $B$ 与轻弹簧组成的弹簧振子，刚开始小球 $A$ 和 $B$ 均处于静止状态。现将小球 $A$ 向左拉开一个较小角度（小于 $5^\circ$）并于 $t=0$ 时由静止释放，经最低点时与小球 $B$ 发生碰撞，碰撞时间可忽略不计，此后小球 $B$ 运动的 $v-t$ 图像如图乙所示。以最低点为零势能面，小球 $A$ 与 $B$ 第一次碰撞后 $A$ 球速度恰好为零，已知小球 $B$ 的质量为 $m$，重力加速度为 $g$，不计空气阻力，下列说法正确有的有（&nbsp;&nbsp;&nbsp;&nbsp;）
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-gray-700 italic">
+                <div class="p-2 border border-indigo-100 rounded bg-white">A. 弹簧振子的周期等于 $2t_0$</div>
+                <div class="p-2 border border-indigo-100 rounded bg-white">B. 单摆的摆长等于 $\frac{4}{\pi^2} gt_0^2$</div>
+                <div class="p-2 border border-indigo-100 rounded bg-white">C. A 球释放的高度为 $\frac{v_0^2}{2g}$</div>
+                <div class="p-2 border border-indigo-100 rounded bg-white">D. A 球运动的最大速率为 $v_0$</div>
+            </div>
+        </div>
+
+        <!-- 仿真画布区域 -->
+        <div class="canvas-container overflow-x-auto w-full bg-gray-50 border-b border-gray-200 py-4">
+            <div style="width: 700px; margin: 0 auto;">
+                <canvas id="simCanvas" width="700" height="260" class="block"></canvas>
+                <canvas id="graphCanvas" width="700" height="200" class="block bg-white"></canvas>
+            </div>
+        </div>
+
+        <!-- 控制面板 -->
+        <div class="p-4 bg-white flex flex-wrap items-center justify-between gap-4 border-b border-gray-100">
+            <div class="flex gap-3">
+                <button id="playBtn" class="px-5 py-2.5 bg-indigo-600 text-white font-medium rounded-lg shadow-sm hover:bg-indigo-700 active:bg-indigo-800 transition-colors flex items-center gap-2">
+                    <svg id="playIcon" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd" />
+                    </svg>
+                    <span id="playText">播放仿真</span>
+                </button>
+                <button id="resetBtn" class="px-5 py-2.5 bg-gray-200 text-gray-700 font-medium rounded-lg shadow-sm hover:bg-gray-300 active:bg-gray-400 transition-colors flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                    </svg>
+                    重置
+                </button>
+            </div>
+            
+            <div class="flex items-center gap-3 bg-gray-100 px-4 py-2 rounded-lg">
+                <label for="speedSlider" class="text-sm font-medium text-gray-600">仿真速度:</label>
+                <input type="range" id="speedSlider" min="0.1" max="2" step="0.1" value="1" class="w-24 accent-indigo-600">
+                <span id="speedValue" class="text-sm text-gray-500 w-8">1.0x</span>
+            </div>
+        </div>
+
+        <!-- 题目解析 -->
+        <div class="p-6 bg-white text-gray-700 leading-relaxed">
+            <h2 class="text-lg font-bold text-gray-900 mb-3 border-l-4 border-indigo-500 pl-3">题目深度解析 (正确答案：B, C, D)</h2>
+            <div class="space-y-4 text-sm md:text-base">
+                <p>核心物理逻辑：由于 $A$ 与 $B$ 碰撞后 $A$ 速度变为 $0$，根据弹性碰撞规律，说明 $m_A = m_B$，碰撞过程两球完美<strong>交换速度</strong>。</p>
+                <div class="space-y-4">
+                    <div class="p-3 bg-red-50 rounded-lg border-l-4 border-red-400">
+                        <strong class="text-red-700">A. 错误：</strong>
+                        观察 $v-t$ 图像，球 $B$ 的速度从 $v_0$ 减为 $0$ 再变为 $-v_0$（回到平衡位置）用时 $\Delta t = 3t_0 - t_0 = 2t_0$。这对应半个周期 $\frac{T_B}{2}$，因此弹簧振子周期 $T_B = 4t_0$。
+                    </div>
+                    <div class="p-3 bg-green-50 rounded-lg border-l-4 border-green-400">
+                        <strong class="text-green-700">B. 正确：</strong>
+                        $A$ 球从释放到最低点碰撞耗时 $t_0$，对应单摆周期的四分之一，即 $\frac{T_A}{4} = t_0 \Rightarrow T_A = 4t_0$。由单摆周期公式 $T = 2\pi\sqrt{\frac{L}{g}}$ 可得：
+                        $$4t_0 = 2\pi\sqrt{\frac{L}{g}} \Rightarrow 16t_0^2 = 4\pi^2 \frac{L}{g} \Rightarrow L = \frac{4gt_0^2}{\pi^2}$$
+                    </div>
+                    <div class="p-3 bg-green-50 rounded-lg border-l-4 border-green-400">
+                        <strong class="text-green-700">C. 正确：</strong>
+                        $B$ 球碰后的初速度为 $v_0$，即为 $A$ 球到达最低点时的速度。根据机械能守恒：
+                        $$mgh = \frac{1}{2}mv_0^2 \Rightarrow h = \frac{v_0^2}{2g}$$
+                    </div>
+                    <div class="p-3 bg-green-50 rounded-lg border-l-4 border-green-400">
+                        <strong class="text-green-700">D. 正确：</strong>
+                        $A$ 球运动的最大速率发生在最低点，由于碰撞交换速度且 $B$ 的初速度为 $v_0$，故 $A$ 的最大速率即为 $v_0$。
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<script>
+    const simCanvas = document.getElementById('simCanvas');
+    const simCtx = simCanvas.getContext('2d');
+    const graphCanvas = document.getElementById('graphCanvas');
+    const graphCtx = graphCanvas.getContext('2d');
+
+    let isPlaying = false;
+    let t = 0;
+    let lastTime = 0;
+    let speedMultiplier = 1.0;
+
+    const t0 = 1.0;
+    const T = 4 * t0;
+    const omega = 2 * Math.PI / T;
+    const theta_max = 0.25;
+    const L = 140;
+    const R = 15;
+    
+    const Amp_B = L * theta_max;
+    const v0_val = Amp_B * omega;
+
+    const pivotX = 220;
+    const pivotY = 30;
+    // 修正：确保 groundY 的设置使 B 的球心高度与 A 在最低点的高度(pivotY + L)一致
+    // 因为 by = groundY - R, 我们希望 by = pivotY + L, 
+    // 所以 groundY = pivotY + L + R
+    const groundY = pivotY + L + R; 
+    const eqA_X = pivotX;
+    const eqB_X = eqA_X + 2 * R;
+    const wallX = 520;
+
+    const playBtn = document.getElementById('playBtn');
+    const playText = document.getElementById('playText');
+    const playIcon = document.getElementById('playIcon');
+    const speedSlider = document.getElementById('speedSlider');
+    const speedValue = document.getElementById('speedValue');
+
+    function getStates(time) {
+        let theta = 0;
+        let xb = 0;
+        let vb = 0;
+
+        if (time < t0) {
+            theta = -theta_max * Math.cos(omega * time);
+            xb = 0;
+            vb = 0;
+        } else {
+            let time_since_t0 = time - t0;
+            let cycle_time = time_since_t0 % (4 * t0);
+
+            if (cycle_time < 2 * t0) {
+                theta = 0;
+                xb = Amp_B * Math.sin(omega * cycle_time);
+                vb = v0_val * Math.cos(omega * cycle_time); 
+            } else {
+                xb = 0;
+                vb = 0;
+                let time_for_A = cycle_time - 2 * t0;
+                theta = -theta_max * Math.sin(omega * time_for_A);
+            }
+        }
+        return { theta, xb, vb };
+    }
+
+    function drawSim() {
+        simCtx.clearRect(0, 0, simCanvas.width, simCanvas.height);
+        simCtx.lineJoin = 'round';
+        simCtx.lineCap = 'round';
+
+        const { theta, xb } = getStates(t);
+
+        // Ceiling
+        simCtx.strokeStyle = '#9ca3af';
+        simCtx.lineWidth = 1;
+        for(let i = pivotX - 50; i < pivotX + 50; i += 8) {
+            simCtx.beginPath(); simCtx.moveTo(i, pivotY); simCtx.lineTo(i + 8, pivotY - 8); simCtx.stroke();
+        }
+        simCtx.beginPath();
+        simCtx.moveTo(pivotX - 50, pivotY); simCtx.lineTo(pivotX + 50, pivotY);
+        simCtx.lineWidth = 3;
+        simCtx.stroke();
+
+        // Ground
+        simCtx.beginPath();
+        simCtx.moveTo(40, groundY); simCtx.lineTo(600, groundY);
+        simCtx.lineWidth = 2;
+        simCtx.strokeStyle = '#374151';
+        simCtx.stroke();
+
+        // Wall
+        simCtx.beginPath();
+        simCtx.moveTo(wallX, groundY); simCtx.lineTo(wallX, groundY - 60);
+        simCtx.stroke();
+
+        const ax = pivotX + L * Math.sin(theta);
+        const ay = pivotY + L * Math.cos(theta);
+        const bx = eqB_X + xb;
+        const by = groundY - R;
+
+        // String
+        simCtx.beginPath();
+        simCtx.moveTo(pivotX, pivotY);
+        simCtx.lineTo(ax, ay);
+        simCtx.strokeStyle = '#4b5563';
+        simCtx.lineWidth = 1.5;
+        simCtx.stroke();
+
+        // Spring
+        simCtx.beginPath();
+        const sStartX = bx + R;
+        const sEndX = wallX;
+        const coils = 12;
+        const step = (sEndX - sStartX) / (coils + 1);
+        simCtx.moveTo(sStartX, by);
+        for(let i = 1; i <= coils; i++) {
+            simCtx.lineTo(sStartX + i*step, by + (i%2===0 ? 10 : -10));
+        }
+        simCtx.lineTo(sEndX, by);
+        simCtx.strokeStyle = '#94a3b8';
+        simCtx.lineWidth = 2;
+        simCtx.stroke();
+
+        // Ball A
+        simCtx.beginPath(); simCtx.arc(ax, ay, R, 0, 2*Math.PI);
+        simCtx.fillStyle = '#f87171'; simCtx.fill();
+        simCtx.strokeStyle = '#1f2937'; simCtx.lineWidth = 2; simCtx.stroke();
+        simCtx.fillStyle = '#fff'; simCtx.font = 'bold 14px sans-serif'; simCtx.textAlign = 'center'; simCtx.textBaseline = 'middle'; simCtx.fillText('A', ax, ay);
+
+        // Ball B
+        simCtx.beginPath(); simCtx.arc(bx, by, R, 0, 2*Math.PI);
+        simCtx.fillStyle = '#34d399'; simCtx.fill();
+        simCtx.stroke();
+        simCtx.fillStyle = '#fff'; simCtx.fillText('B', bx, by);
+
+        // Time Info
+        simCtx.fillStyle = '#4f46e5'; simCtx.font = 'bold 16px monospace'; simCtx.textAlign = 'left'; simCtx.textBaseline = 'alphabetic';
+        simCtx.fillText(`时间 t = ${(t / t0).toFixed(2)} t₀`, 20, 240);
+    }
+
+    function drawGraph() {
+        graphCtx.clearRect(0, 0, graphCanvas.width, graphCanvas.height);
+        const mx = 60, my = 30, w = graphCanvas.width - mx * 2, h = graphCanvas.height - my * 2;
+        const ox = mx, oy = my + h / 2;
+        const tMax = 8 * t0;
+        const pxT = w / tMax, pxV = (h/2 - 10) / v0_val;
+
+        // Axes
+        graphCtx.strokeStyle = '#1f2937'; graphCtx.lineWidth = 1.5;
+        graphCtx.beginPath(); graphCtx.moveTo(ox-5, oy); graphCtx.lineTo(ox+w+15, oy); graphCtx.stroke();
+        graphCtx.beginPath(); graphCtx.moveTo(ox, oy+h/2+5); graphCtx.lineTo(ox, oy-h/2-10); graphCtx.stroke();
+
+        // Labels
+        graphCtx.font = '12px serif'; graphCtx.fillStyle = '#1f2937'; graphCtx.textAlign = 'right';
+        graphCtx.fillText('v₀', ox-10, oy - v0_val*pxV + 4);
+        graphCtx.fillText('-v₀', ox-10, oy + v0_val*pxV + 4);
+        graphCtx.fillText('O', ox-12, oy+15);
+
+        // 横轴刻度与数值 (1t0 to 8t0)
+        graphCtx.textAlign = 'center';
+        graphCtx.textBaseline = 'top';
+        for (let i = 1; i <= 8; i++) {
+            const tx = ox + i * t0 * pxT;
+            graphCtx.beginPath();
+            graphCtx.moveTo(tx, oy);
+            graphCtx.lineTo(tx, oy + 5);
+            graphCtx.stroke();
+            graphCtx.fillText(`${i}t₀`, tx, oy + 8);
+        }
+
+        // Fixed curves (dashed reference)
+        graphCtx.setLineDash([3, 3]); graphCtx.strokeStyle = '#e5e7eb';
+        for (let n = 0; n < 2; n++) {
+            let sT = t0 + n*4*t0, eT = sT + 2*t0;
+            graphCtx.beginPath();
+            for (let st = sT; st <= eT; st += 0.05) {
+                let v = v0_val * Math.cos(omega * (st - sT));
+                graphCtx.lineTo(ox + st*pxT, oy - v*pxV);
+            }
+            graphCtx.stroke();
+        }
+
+        // Active curves
+        graphCtx.setLineDash([]); graphCtx.strokeStyle = '#dc2626'; graphCtx.lineWidth = 2;
+        for (let n = 0; n < 2; n++) {
+            let sT = t0 + n*4*t0, eT = sT + 2*t0;
+            if (t > sT) {
+                graphCtx.beginPath();
+                for (let st = sT; st <= Math.min(t, eT); st += 0.02) {
+                    let v = v0_val * Math.cos(omega * (st - sT));
+                    if (st === sT) graphCtx.moveTo(ox + st*pxT, oy - v*pxV);
+                    else graphCtx.lineTo(ox + st*pxT, oy - v*pxV);
+                }
+                graphCtx.stroke();
+            }
+        }
+
+        // Current Dot
+        if (t <= tMax) {
+            const { vb } = getStates(t);
+            graphCtx.beginPath(); graphCtx.arc(ox + t*pxT, oy - vb*pxV, 4, 0, 7);
+            graphCtx.fillStyle = '#4f46e5'; graphCtx.fill();
+        }
+
+        // 标注横坐标轴的 't'
+        graphCtx.font = 'italic 14px serif'; graphCtx.textAlign = 'left';
+        graphCtx.fillText('t', ox + w + 20, oy - 10);
+    }
+
+    function loop(timestamp) {
+        if (!lastTime) lastTime = timestamp;
+        const dt = (timestamp - lastTime) / 1000;
+        lastTime = timestamp;
+        if (isPlaying) {
+            t += dt * speedMultiplier;
+            if (t >= 8 * t0) t %= (8 * t0);
+        }
+        drawSim(); drawGraph();
+        requestAnimationFrame(loop);
+    }
+
+    playBtn.onclick = () => {
+        isPlaying = !isPlaying; lastTime = 0;
+        playText.textContent = isPlaying ? '暂停' : '播放仿真';
+        playBtn.classList.toggle('bg-indigo-600'); playBtn.classList.toggle('bg-amber-500');
+    };
+    document.getElementById('resetBtn').onclick = () => { t = 0; if(isPlaying) playBtn.click(); drawSim(); drawGraph(); };
+    speedSlider.oninput = (e) => { speedMultiplier = parseFloat(e.target.value); speedValue.textContent = speedMultiplier.toFixed(1) + 'x'; };
+
+    requestAnimationFrame(loop);
+</script>
+</body>
+</html>

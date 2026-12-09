@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>物理仿真：平抛运动实验</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f9;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            color: #333;
+        }
+        h2 { margin-bottom: 10px; }
+        .container {
+            position: relative;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+            background-color: #fff;
+        }
+        canvas {
+            display: block;
+            background-color: #fff;
+            cursor: crosshair;
+        }
+        .controls {
+            padding: 15px;
+            background: #eef2f3;
+            border-top: 1px solid #ddd;
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .control-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        label { font-weight: bold; font-size: 14px; }
+        input[type="range"] { width: 120px; cursor: pointer; }
+        
+        button {
+            padding: 8px 16px;
+            font-size: 14px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.2s;
+            font-weight: bold;
+            color: white;
+        }
+        .btn-fire { background-color: #e74c3c; }
+        .btn-fire:hover { background-color: #c0392b; }
+        .btn-clear { background-color: #3498db; }
+        .btn-clear:hover { background-color: #2980b9; }
+
+        .data-panel {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            font-family: monospace;
+            font-size: 14px;
+            line-height: 1.6;
+            pointer-events: none; /* 让鼠标可以穿透 */
+        }
+        .legend {
+            font-size: 12px;
+            color: #666;
+            margin-top: 5px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>平抛运动轨迹探究</h2>
+    <div class="legend">提示：改变初速度多次点击“发射”，可对比不同轨迹</div>
+
+    <div class="container">
+        <canvas id="simCanvas" width="800" height="500"></canvas>
+        
+        <div class="data-panel">
+            <div><strong>当前状态:</strong> <span id="statusText">准备</span></div>
+            <div>初速度 $v_0$: <span id="valV0">0</span> m/s</div>
+            <div>时间 $t$: <span id="valT">0.00</span> s</div>
+            <div>水平位移 $x$: <span id="valX">0.00</span> m</div>
+            <div>下落高度 $y$: <span id="valY">0.00</span> m</div>
+        </div>
+
+        <div class="controls">
+            <div class="control-group">
+                <label>初速度 ($v_0$): <span id="dispV0">5.0</span> m/s</label>
+                <input type="range" id="inputV0" min="1" max="20" step="0.5" value="5.0">
+            </div>
+            <div class="control-group">
+                <label>高度 ($H$): <span id="dispH">10.0</span> m</label>
+                <input type="range" id="inputH" min="2" max="15" step="1" value="10.0">
+            </div>
+            <button class="btn-fire" onclick="fireProjectile()">发射小球</button>
+            <button class="btn-clear" onclick="clearTrails()">清除轨迹</button>
+        </div>
+    </div>
+
+<script>
+    const canvas = document.getElementById('simCanvas');
+    const ctx = canvas.getContext('2d');
+    
+    // --- 物理与绘图参数 ---
+    const SCALE = 30; // 1米 = 30像素
+    const G = 9.8;    // 重力加速度
+    const ORIGIN_X = 50; // 抛出点在Canvas上的X坐标
+    let platformHeight = 10; // 物理高度 (m)
+    let ORIGIN_Y = 0; // 抛出点在Canvas上的Y坐标 (将在updateOrigin中计算)
+
+    // --- 状态变量 ---
+    let v0 = 5.0;
+    let ball = null; // 当前运动的小球对象
+    let trails = []; // 存储历史轨迹 [{path:[], v0: number}, ...]
+    let animationId;
+    let isRunning = false;
+
+    // --- DOM 元素引用 ---
+    const ui = {
+        v0: document.getElementById('inputV0'),
+        h: document.getElementById('inputH'),
+        dispV0: document.getElementById('dispV0'),
+        dispH: document.getElementById('dispH'),
+        valV0: document.getElementById('valV0'),
+        valT: document.getElementById('valT'),
+        valX: document.getElementById('valX'),
+        valY: document.getElementById('valY'),
+        status: document.getElementById('statusText')
+    };
+
+    // --- 初始化 ---
+    function init() {
+        updateOrigin();
+        drawScene();
+        
+        // 监听滑块变化
+        ui.v0.addEventListener('input', (e) => {
+            v0 = parseFloat(e.target.value);
+            ui.dispV0.textContent = v0.toFixed(1);
+        });
+        ui.h.addEventListener('input', (e) => {
+            platformHeight = parseFloat(e.target.value);
+            ui.dispH.textContent = platformHeight.toFixed(1);
+            updateOrigin();
+            drawScene(); // 高度改变时重绘背景
+        });
+    }
+
+    function updateOrigin() {
+        // 计算地面在canvas的底部，留出50px边距
+        // ORIGIN_Y 是抛出点的Y坐标
+        const groundY = canvas.height - 30;
+        ORIGIN_Y = groundY - (platformHeight * SCALE);
+    }
+
+    // --- 核心类：小球 ---
+    class Projectile {
+        constructor(v0) {
+            this.v0 = v0;
+            this.t = 0;
+            this.x = 0; // 物理坐标 x
+            this.y = 0; // 物理坐标 y (向下为正)
+            this.path = []; // 记录轨迹点
+            this.active = true;
+        }
+
+        update(dt) {
+            if (!this.active) return;
+
+            this.t += dt;
+            
+            // 平抛运动方程
+            // x = v0 * t
+            // y = 0.5 * g * t^2
+            this.x = this.v0 * this.t;
+            this.y = 0.5 * G * this.t * this.t;
+
+            // 记录轨迹点 (转换为Canvas坐标)
+            this.path.push({
+                cx: ORIGIN_X + this.x * SCALE,
+                cy: ORIGIN_Y + this.y * SCALE
+            });
+
+            // 落地检测
+            if (this.y >= platformHeight) {
+                this.y = platformHeight; // 修正到地面
+                this.x = this.v0 * Math.sqrt(2 * platformHeight / G); // 修正X
+                this.active = false;
+                isRunning = false;
+                ui.status.textContent = "落地";
+                // 将当前轨迹存入历史轨迹库
+                trails.push({ path: this.path, v0: this.v0, color: '#e74c3c' });
+                ball = null; // 清除当前球引用
+            }
+        }
+
+        draw(ctx) {
+            // 计算当前Canvas坐标
+            const cx = ORIGIN_X + this.x * SCALE;
+            const cy = ORIGIN_Y + this.y * SCALE;
+
+            // 画球
+            ctx.beginPath();
+            ctx.arc(cx, cy, 8, 0, Math.PI * 2);
+            ctx.fillStyle = '#e74c3c'; // 红色
+            ctx.fill();
+            ctx.strokeStyle = '#fff';
+            ctx.lineWidth = 2;
+            ctx.stroke();
+
+            // 画当前轨迹
+            if (this.path.length > 1) {
+                ctx.beginPath();
+                ctx.moveTo(this.path[0].cx, this.path[0].cy);
+                for (let p of this.path) {
+                    ctx.lineTo(p.cx, p.cy);
+                }
+                ctx.strokeStyle = '#e74c3c';
+                ctx.lineWidth = 3;
+                ctx.stroke();
+            }
+        }
+    }
+
+    // --- 动画循环 ---
+    function loop() {
+        if (!isRunning && !ball) {
+            // 如果停止了，只重绘场景保持历史轨迹显示
+            return; 
+        }
+
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        
+        drawBackground(); // 画网格和台子
+        drawHistoryTrails(); // 画历史轨迹
+
+        if (ball) {
+            ball.update(0.016); // 假设 60fps, dt ≈ 0.016s
+            ball.draw(ctx);
+            updatePanel(ball);
+        }
+
+        if (isRunning) {
+            animationId = requestAnimationFrame(loop);
+        } else {
+            // 落地后的最后一帧绘制
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            drawBackground();
+            drawHistoryTrails();
+        }
+    }
+
+    function fireProjectile() {
+        // 如果有正在运行的球，先强制结束它
+        if (isRunning) {
+            cancelAnimationFrame(animationId);
+            // 保存旧球的轨迹
+            if(ball) trails.push({ path: ball.path, v0: ball.v0, color: '#bdc3c7' });
+        }
+        
+        // 修正上一次的历史轨迹颜色为灰色（让当前轨迹突出）
+        trails.forEach(t => t.color = '#bdc3c7');
+
+        ball = new Projectile(v0);
+        isRunning = true;
+        ui.status.textContent = "飞行中...";
+        ui.valV0.textContent = v0.toFixed(1);
+        
+        loop();
+    }
+
+    function clearTrails() {
+        trails = [];
+        ball = null;
+        isRunning = false;
+        ui.status.textContent = "已清除";
+        ui.valT.textContent = "0.00";
+        ui.valX.textContent = "0.00";
+        ui.valY.textContent = "0.00";
+        drawScene();
+    }
+
+    // --- 绘图辅助函数 ---
+    function drawScene() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        drawBackground();
+        drawHistoryTrails();
+    }
+
+    function drawBackground() {
+        // 1. 画网格 (1m x 1m)
+        ctx.strokeStyle = '#ecf0f1';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        // 竖线
+        for (let x = ORIGIN_X; x < canvas.width; x += SCALE) {
+            ctx.moveTo(x, 0); ctx.lineTo(x, canvas.height);
+        }
+        // 横线
+        for (let y = ORIGIN_Y; y < canvas.height; y += SCALE) {
+            ctx.moveTo(0, y); ctx.lineTo(canvas.width, y);
+        }
+        ctx.stroke();
+
+        // 2. 画平台 (左侧悬崖)
+        ctx.fillStyle = '#95a5a6';
+        ctx.fillRect(0, ORIGIN_Y, ORIGIN_X, canvas.height - ORIGIN_Y);
+        
+        // 3. 画地面
+        const groundY = canvas.height - 30;
+        ctx.fillStyle = '#2c3e50';
+        ctx.fillRect(0, groundY, canvas.width, 30);
+
+        // 4. 标注文字
+        ctx.fillStyle = '#7f8c8d';
+        ctx.font = '12px Arial';
+        ctx.fillText("0m", ORIGIN_X - 25, ORIGIN_Y + 5);
+        ctx.fillText("抛出点", ORIGIN_X - 45, ORIGIN_Y - 10);
+    }
+
+    function drawHistoryTrails() {
+        trails.forEach(trail => {
+            if (trail.path.length < 2) return;
+            ctx.beginPath();
+            ctx.moveTo(trail.path[0].cx, trail.path[0].cy);
+            for (let p of trail.path) {
+                ctx.lineTo(p.cx, p.cy);
+            }
+            ctx.strokeStyle = trail.color; // 历史轨迹用灰色
+            ctx.lineWidth = 2;
+            ctx.setLineDash([5, 5]); // 虚线
+            ctx.stroke();
+            ctx.setLineDash([]);
+            
+            // 在轨迹末端标记 v0
+            const last = trail.path[trail.path.length-1];
+            ctx.fillStyle = '#999';
+            ctx.fillText(`v0=${trail.v0}`, last.cx + 5, last.cy - 5);
+        });
+    }
+
+    function updatePanel(b) {
+        ui.valT.textContent = b.t.toFixed(2);
+        ui.valX.textContent = b.x.toFixed(2);
+        ui.valY.textContent = b.y.toFixed(2);
+    }
+
+    // 启动
+    init();
+
+</script>
+</body>
+</html>

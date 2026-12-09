@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "newton-principia-laws",
+  "branch": "physics",
+  "zone": "classical-mechanics",
+  "provenanceType": "authoritative",
+  "year": 1687,
+  "yearLabel": "1687",
+  "title": {
+    "zh": "牛顿《原理》与三大运动定律",
+    "en": "Newton's Principia & Three Laws of Motion"
+  },
+  "subtitle": {
+    "zh": "以 F = ma 统一地面抛体与天体轨道的经典力学基石（含互动仿真）",
+    "en": "Unifying Terrestrial Mechanics and Celestial Orbits via F = ma (Interactive)"
+  },
+  "institution": {
+    "name": "Royal Society / Trinity College, Cambridge",
+    "accessionNumber": "RS-PRINCIPIA-1687",
+    "country": "United Kingdom"
+  },
+  "license": "Public Domain / MIT (Lab)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://cudl.lib.cam.ac.uk/view/PR-ADV-B-00039-00001/1",
+    "embedUrl": "https://covid-19godie.github.io/cyber-museum/physics-lab/19/index.html"
+  },
+  "specs": [
+    { "label": "原著", "value": "Philosophiæ Naturalis Principia Mathematica (1687)" },
+    { "label": "核心方程", "value": "F = dp/dt = ma" }
+  ],
+  "summary": {
+    "zh": "艾萨克·牛顿于 1687 年出版《自然哲学的数学原理》，确立惯性定律、加速度定律与作用力反作用力定律，奠定经典物理学大厦，并直接驱动现代航天轨道力学。本展品内嵌可交互牛顿第二定律图像仿真。",
+    "en": "Isaac Newton's 1687 Principia established the three laws of motion and universal gravitation, uniting terrestrial and celestial mechanics. Includes an interactive F = ma simulation."
+  },
+  "lineage": {
+    "follows": ["galileo-projectile-motion-1638", "kepler-planetary-laws-1609"],
+    "precedes": ["newton-universal-gravitation-1687", "newton-leibniz-calculus", "apollo-11-lunar-module"]
+  },
+  "tags": ["Classical Mechanics", "Newton", "Principia", "1687", "Interactive"],
+  "contributors": ["COVID-19godie"]
+}

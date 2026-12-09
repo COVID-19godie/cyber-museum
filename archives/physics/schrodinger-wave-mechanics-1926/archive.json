@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "schrodinger-wave-mechanics-1926",
+  "branch": "physics",
+  "zone": "quantum-atomic",
+  "provenanceType": "authoritative",
+  "year": 1926,
+  "yearLabel": "1926–1927",
+  "title": {
+    "zh": "薛定谔波动力学与海森堡不确定性原理",
+    "en": "Schrödinger Wave Mechanics & Uncertainty Principle"
+  },
+  "subtitle": {
+    "zh": "以波函数 ψ 演化与 Δx·Δp ≥ ħ/2 揭示微观世界的概率本质（含互动仿真）",
+    "en": "Wavefunction Evolution and Δx·Δp ≥ ħ/2 Governing the Quantum Realm (Interactive)"
+  },
+  "institution": {
+    "name": "University of Zurich / University of Göttingen",
+    "accessionNumber": "ANNALEN-1926-SCHRODINGER",
+    "country": "Switzerland / Germany"
+  },
+  "license": "Public Domain / MIT (Lab)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://en.wikipedia.org/wiki/Schr%C3%B6dinger_equation",
+    "embedUrl": "https://covid-19godie.github.io/cyber-museum/physics-lab/80/index.html"
+  },
+  "specs": [
+    { "label": "核心方程", "value": "iħ ∂ψ/∂t = Ĥψ" },
+    { "label": "不确定性", "value": "Δx · Δp ≥ ħ / 2" }
+  ],
+  "summary": {
+    "zh": "1926 年薛定谔建立量子力学波动方程，次年海森堡提出位置与动量不可同时精确测量的不确定性原理。本展品内嵌「当单缝衍射遇见不确定性原理」交互仿真，直观呈现傅里叶共轭关系。",
+    "en": "Schrödinger's 1926 wave equation and Heisenberg's 1927 uncertainty principle defined quantum mechanics. Includes an interactive single-slit diffraction & uncertainty simulation."
+  },
+  "lineage": {
+    "follows": ["planck-blackbody-1900", "einstein-photoelectric-1905", "lagrangian-analytical-mechanics"],
+    "precedes": ["double-slit-quantum-interference", "bell-transistor-1947", "mri-scanner-1977"]
+  },
+  "tags": ["Quantum Mechanics", "Schrodinger", "Uncertainty Principle", "1926", "Interactive"],
+  "contributors": ["COVID-19godie"]
+}

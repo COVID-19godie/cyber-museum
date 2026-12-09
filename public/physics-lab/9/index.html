@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI时代，物理还能这么玩？| 互动实验手册</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-orb orb-a" aria-hidden="true"></div>
+  <div class="bg-orb orb-b" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="hero reveal">
+    <p class="eyebrow">Physics x CS x AI</p>
+    <h1>AI时代，物理还能这么玩？<br />你的第一本互动实验手册</h1>
+    <p class="lead">
+      嘿，小伙伴！这不是枯燥的课本，而是一场会动的探索之旅。
+      我们会一起动手，把脑海里的“物理直觉”变成电脑屏幕上的“神奇魔法”。准备好解锁新技能了吗？
+    </p>
+    <div class="progress-wrap">
+      <div class="progress-meta">
+        <span id="progress-text">0 / 6 章实验已完成</span>
+        <span id="current-label">当前：-</span>
+      </div>
+      <div class="progress-track">
+        <div id="progress-bar" class="progress-bar"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <nav id="chapter-nav" class="chapter-nav reveal" aria-label="章节导航"></nav>
+
+    <section class="main-stage">
+      <article class="story-card reveal">
+        <h2 id="chapter-title"></h2>
+        <p id="chapter-summary" class="chapter-summary"></p>
+        <p id="story-intro"></p>
+        <h3>为什么这件事重要</h3>
+        <p id="why-matters"></p>
+        <h3>公式和代码怎么对应</h3>
+        <p id="code-bridge"></p>
+        <h3>你会用到的物理直觉</h3>
+        <ul id="concept-list" class="concept-list"></ul>
+        <h3>建议你这样观察</h3>
+        <ul id="observe-list" class="concept-list"></ul>
+        <div class="task-box">
+          <strong>本章实验建议：</strong>
+          <span id="task-prompt"></span>
+        </div>
+      </article>
+
+      <section class="lab-card reveal">
+        <div class="lab-head">
+          <h3>实验画布</h3>
+          <p id="status-text"></p>
+        </div>
+        <canvas id="lab-canvas" width="960" height="560" aria-label="可视化实验画布"></canvas>
+        <div id="metric-row" class="metric-row"></div>
+      </section>
+
+      <section class="controls-card reveal">
+        <h3>参数调节</h3>
+        <div id="param-controls" class="param-grid"></div>
+      </section>
+
+      <section class="code-card reveal">
+        <div class="code-head">
+          <h3>代码实验区</h3>
+          <div class="code-actions">
+            <button id="run-btn" type="button">运行代码</button>
+            <button id="reset-btn" type="button" class="ghost">恢复默认</button>
+          </div>
+        </div>
+        <textarea id="code-editor" spellcheck="false" aria-label="代码编辑器"></textarea>
+        <p class="hint">
+          可用 API:
+          <code>api.plot(data)</code>
+          <code>api.drawVector(v)</code>
+          <code>api.setMetric(name,val)</code>
+          <code>api.setText(msg)</code>
+          <code>api.random(seed)</code>
+        </p>
+        <pre id="error-box" class="error-box" hidden></pre>
+      </section>
+    </section>
+  </main>
+
+  <iframe
+    id="runner-frame"
+    title="sandbox runner"
+    sandbox="allow-scripts"
+    src="./runner/sandbox-host.html"
+    hidden
+  ></iframe>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

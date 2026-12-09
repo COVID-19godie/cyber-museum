@@ -1,0 +1,213 @@
+{
+  "components": [
+    {
+      "id": "comp_1",
+      "type": "ac_source",
+      "x": 200,
+      "y": 360,
+      "properties": {
+        "value": 8,
+        "unit": "V",
+        "freq": 50,
+        "rotation": 0
+      },
+      "simData": {
+        "v": 3.177183125071184,
+        "i": -0.06374919506704527
+      },
+      "simState": {
+        "v": 3.177183125071184,
+        "i": -0.06374919506704527,
+        "omega": 0,
+        "R": 0,
+        "isOn": false
+      }
+    },
+    {
+      "id": "comp_2",
+      "type": "ammeter",
+      "x": 360,
+      "y": 240,
+      "properties": {
+        "value": 0,
+        "unit": "A",
+        "rotation": 0
+      },
+      "simData": {
+        "v": 0,
+        "i": 0.06374919188986214
+      },
+      "simState": {
+        "v": 0,
+        "i": 0.06374919188986214,
+        "omega": 0,
+        "R": 0,
+        "isOn": false
+      }
+    },
+    {
+      "id": "comp_3",
+      "type": "resistor",
+      "x": 520,
+      "y": 240,
+      "properties": {
+        "value": 10,
+        "unit": "Ω",
+        "rotation": 0
+      },
+      "simData": {
+        "v": 0.6374918871267905,
+        "i": 0.06374918871267905
+      },
+      "simState": {
+        "v": 0.6374918871267905,
+        "i": 0.06374918871267905,
+        "omega": 0,
+        "R": 0,
+        "isOn": false
+      }
+    },
+    {
+      "id": "comp_4",
+      "type": "inductor",
+      "x": 680,
+      "y": 240,
+      "properties": {
+        "value": 50,
+        "unit": "mH",
+        "resistance": 1,
+        "rotation": 0
+      },
+      "simData": {
+        "v": 1.1084007944655934,
+        "i": 0.0637491861729878
+      },
+      "simState": {
+        "v": 1.1084007944655934,
+        "i": 0.0637491861729878,
+        "omega": 0,
+        "R": 0,
+        "isOn": false
+      },
+      "simParams": {
+        "G": 0.14236706689537146,
+        "Jeq": -0.09405058387957821
+      }
+    },
+    {
+      "id": "comp_5",
+      "type": "capacitor",
+      "x": 840,
+      "y": 240,
+      "properties": {
+        "value": 100,
+        "unit": "μF",
+        "rotation": 0
+      },
+      "simData": {
+        "v": 1.4312904434788,
+        "i": 0.06374918474169732
+      },
+      "simState": {
+        "v": 1.4312904434788,
+        "i": 0.06374918474169732,
+        "omega": 0,
+        "R": 0,
+        "isOn": false
+      },
+      "simParams": {
+        "G": 0.012048192771084073,
+        "Jeq": 0.04650472156725432
+      }
+    },
+    {
+      "id": "comp_6",
+      "type": "voltmeter",
+      "x": 840,
+      "y": 120,
+      "properties": {
+        "value": 0,
+        "unit": "V",
+        "rotation": 0
+      },
+      "simData": {
+        "v": 1.4312904434788,
+        "i": 0
+      },
+      "simState": {
+        "v": 1.4312904434788,
+        "i": 0,
+        "omega": 0,
+        "R": 0,
+        "isOn": false
+      }
+    }
+  ],
+  "wires": [
+    {
+      "id": "wire_7",
+      "points": [
+        160,
+        360,
+        320,
+        240
+      ]
+    },
+    {
+      "id": "wire_8",
+      "points": [
+        400,
+        240,
+        480,
+        240
+      ]
+    },
+    {
+      "id": "wire_9",
+      "points": [
+        560,
+        240,
+        640,
+        240
+      ]
+    },
+    {
+      "id": "wire_10",
+      "points": [
+        720,
+        240,
+        800,
+        240
+      ]
+    },
+    {
+      "id": "wire_11",
+      "points": [
+        880,
+        240,
+        240,
+        360
+      ]
+    },
+    {
+      "id": "wire_12",
+      "points": [
+        800,
+        120,
+        800,
+        240
+      ]
+    },
+    {
+      "id": "wire_13",
+      "points": [
+        880,
+        120,
+        880,
+        240
+      ]
+    }
+  ],
+  "nextId": 14,
+  "experimentMode": "junior_ideal"
+}

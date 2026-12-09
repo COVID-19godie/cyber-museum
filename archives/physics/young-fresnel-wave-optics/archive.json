@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "young-fresnel-wave-optics",
+  "branch": "physics",
+  "zone": "electromagnetism-optics",
+  "provenanceType": "authoritative",
+  "year": 1818,
+  "yearLabel": "1801–1818",
+  "title": {
+    "zh": "波动光学：双缝干涉与泊松亮斑",
+    "en": "Wave Optics: Interference & Arago–Poisson Spot"
+  },
+  "subtitle": {
+    "zh": "圆盘阴影中心出现的亮斑，一锤定音确立光的波动本质（含互动仿真）",
+    "en": "Diffraction at a Circular Obstacle Confirming the Wave Nature of Light (Interactive)"
+  },
+  "institution": {
+    "name": "Académie des Sciences, Paris",
+    "accessionNumber": "ACAD-FRESNEL-1818",
+    "country": "France"
+  },
+  "license": "Public Domain / MIT (Lab)",
+  "mediaLayer": "embed-interactive",
+  "links": {
+    "officialPage": "https://en.wikipedia.org/wiki/Arago_spot",
+    "embedUrl": "https://covid-19godie.github.io/cyber-museum/physics-lab/77/index.html"
+  },
+  "specs": [
+    { "label": "关键实验", "value": "杨氏双缝干涉 (1801) / 阿拉戈-泊松亮斑 (1818)" },
+    { "label": "物理机制", "value": "惠更斯-菲涅尔次波相干叠加" }
+  ],
+  "summary": {
+    "zh": "1818 年泊松试图用菲涅尔波动理论推导出「圆盘阴影中心应有亮斑」的荒谬结论以反驳波动说，不料阿拉戈当场实验验证了亮斑的存在。内嵌泊松亮斑动态扫描仿真。",
+    "en": "Poisson predicted a bright spot at the center of a circular shadow to refute Fresnel's wave theory, only for Arago to observe it experimentally. Includes an interactive Poisson spot scanner."
+  },
+  "lineage": {
+    "follows": ["snell-refraction-prism-1621", "young-double-slit-1801"],
+    "precedes": ["maxwell-electromagnetic-equations", "double-slit-quantum-interference"]
+  },
+  "tags": ["Wave Optics", "Diffraction", "Poisson Spot", "1818", "Interactive"],
+  "contributors": ["COVID-19godie"]
+}

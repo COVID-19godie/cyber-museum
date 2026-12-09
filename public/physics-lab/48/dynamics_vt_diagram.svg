@@ -1,0 +1,78 @@
+﻿<svg width="1200" height="520" viewBox="0 0 1200 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="v-t图像中斜率与面积的物理意义">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#111"/>
+    </marker>
+    <style>
+      .title { font: 700 30px "Noto Serif SC","Source Han Serif SC",serif; fill:#111; }
+      .label { font: 600 21px "Noto Serif SC","Source Han Serif SC",serif; fill:#111; }
+      .small { font: 500 18px "Noto Serif SC","Source Han Serif SC",serif; fill:#222; }
+      .tiny { font: 500 16px "Noto Serif SC","Source Han Serif SC",serif; fill:#333; }
+      .axis { stroke:#111; stroke-width:2.6; }
+      .grid { stroke:#d9d9d9; stroke-width:1; }
+      .curve { stroke:#111; stroke-width:3; fill:none; }
+      .tangent { stroke:#111; stroke-width:2.2; stroke-dasharray:7 6; }
+      .help { stroke:#666; stroke-width:1.6; stroke-dasharray:5 5; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="520" fill="#fff"/>
+  <text x="30" y="46" class="title">动力学 v-t 图像：斜率是导数（加速度），面积是积分（位移）</text>
+
+  <!-- plot area -->
+  <rect x="70" y="80" width="780" height="380" fill="#fcfcfc" stroke="#d0d0d0" stroke-width="2"/>
+
+  <!-- grid -->
+  <g>
+    <line x1="130" y1="110" x2="130" y2="430" class="grid"/>
+    <line x1="230" y1="110" x2="230" y2="430" class="grid"/>
+    <line x1="330" y1="110" x2="330" y2="430" class="grid"/>
+    <line x1="430" y1="110" x2="430" y2="430" class="grid"/>
+    <line x1="530" y1="110" x2="530" y2="430" class="grid"/>
+    <line x1="630" y1="110" x2="630" y2="430" class="grid"/>
+    <line x1="730" y1="110" x2="730" y2="430" class="grid"/>
+
+    <line x1="100" y1="130" x2="820" y2="130" class="grid"/>
+    <line x1="100" y1="190" x2="820" y2="190" class="grid"/>
+    <line x1="100" y1="250" x2="820" y2="250" class="grid"/>
+    <line x1="100" y1="310" x2="820" y2="310" class="grid"/>
+    <line x1="100" y1="370" x2="820" y2="370" class="grid"/>
+  </g>
+
+  <!-- axes -->
+  <line x1="100" y1="430" x2="830" y2="430" class="axis" marker-end="url(#arr)"/>
+  <line x1="100" y1="430" x2="100" y2="100" class="axis" marker-end="url(#arr)"/>
+  <text x="840" y="438" class="label">t</text>
+  <text x="88" y="96" class="label">v</text>
+
+  <!-- curve -->
+  <path d="M100 390 C180 330 220 255 300 230 C360 212 420 230 490 250 C580 278 640 250 700 195 C740 160 780 130 820 118" class="curve"/>
+
+  <!-- area under curve from t1 to t2 -->
+  <path d="M220 430 L220 286 C255 250 286 236 320 229 C365 221 405 233 450 245 C505 260 545 270 600 255 C630 246 662 226 700 195 L700 430 Z"
+        fill="rgba(0,0,0,0.12)" stroke="none"/>
+  <line x1="220" y1="430" x2="220" y2="286" class="help"/>
+  <line x1="700" y1="430" x2="700" y2="195" class="help"/>
+  <text x="205" y="454" class="small">t₁</text>
+  <text x="688" y="454" class="small">t₂</text>
+
+  <!-- tangent at t0 -->
+  <circle cx="470" cy="244" r="5.5" fill="#111"/>
+  <line x1="360" y1="300" x2="600" y2="170" class="tangent"/>
+  <text x="610" y="174" class="small">切线斜率 = a(t₀)=dv/dt</text>
+  <line x1="470" y1="244" x2="470" y2="430" class="help"/>
+  <text x="455" y="454" class="small">t₀</text>
+
+  <!-- right note panel -->
+  <rect x="870" y="80" width="300" height="380" fill="#fcfcfc" stroke="#d0d0d0" stroke-width="2"/>
+  <text x="890" y="116" class="label">读图结论</text>
+  <text x="890" y="154" class="small">1) 斜率对应瞬时加速度</text>
+  <text x="890" y="186" class="small">a(t)=dv/dt</text>
+  <text x="890" y="232" class="small">2) 面积对应区间位移</text>
+  <text x="890" y="264" class="small">Δx=∫[t₁,t₂] v(t)dt</text>
+  <text x="890" y="310" class="small">3) 曲线越弯，说明 a(t)</text>
+  <text x="910" y="336" class="small">随时间变化越明显</text>
+  <text x="890" y="390" class="tiny">用于非匀变速运动建模</text>
+
+  <text x="70" y="493" class="tiny">注：图中阴影面积为“带符号位移”；若求路程需按绝对值分段累加。</text>
+</svg>

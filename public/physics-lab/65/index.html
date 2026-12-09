@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>轨道漫游：登月计划</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #050508; /* 更深的宇宙背景 */
+            color: #fff;
+            font-family: 'Courier New', Courier, monospace;
+            user-select: none;
+            touch-action: none; /* 阻止移动端默认滚动 */
+        }
+        canvas {
+            display: block;
+        }
+        #ui-layer {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .panel {
+            pointer-events: auto;
+            background: rgba(15, 15, 20, 0.85);
+            border: 1px solid #334;
+            padding: 15px 20px;
+            border-radius: 8px;
+            backdrop-filter: blur(8px);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+        }
+        button {
+            background: #e2e8f0;
+            color: #0f172a;
+            border: none;
+            padding: 8px 16px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: all 0.2s;
+        }
+        button:hover { background: #fff; transform: translateY(-1px); }
+        button:active { transform: scale(0.95); }
+        
+        .fuel-bar-container {
+            width: 100%; height: 8px; background: #333; border-radius: 4px; margin-top: 8px; overflow: hidden;
+        }
+        #fuel-bar {
+            height: 100%; background: #10b981; width: 100%; transition: width 0.1s, background-color 0.3s;
+        }
+    </style>
+</head>
+<body>
+
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="ui-layer">
+        <div class="flex justify-between items-start">
+            <div class="panel w-64">
+                <h1 class="text-xl font-bold tracking-widest mb-1 text-blue-100">轨道漫游</h1>
+                <p class="text-xs text-blue-400">APOLLO TRANSFER</p>
+                <div class="mt-4 text-sm space-y-2">
+                    <p>阶段: <span id="level-text" class="font-bold text-white">1</span> / 3</p>
+                    <p>目标: <span id="objective-text" class="text-yellow-300 text-xs">到达 L2 拉格朗日点</span></p>
+                    <p>状态: <span id="status-text" class="text-gray-300">稳定飞行中</span></p>
+                    <div>
+                        <p class="text-xs text-gray-400">推进剂剩余量 (∆v)</p>
+                        <div class="fuel-bar-container">
+                            <div id="fuel-bar"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="panel flex gap-2">
+                <button onclick="resetLevel()">重启任务 (R)</button>
+            </div>
+        </div>
+
+        <div class="panel self-start pointer-events-none">
+            <h2 class="text-sm font-bold text-gray-300 mb-2">航天器操控</h2>
+            <ul class="text-xs text-gray-400 space-y-1">
+                <li><span class="text-white">● A / D 键</span>：旋转航天器调整姿态</li>
+                <li><span class="text-white">● W 键</span>：主引擎点火变轨</li>
+                <li><span class="text-blue-300">提示：</span>预测线为引擎关闭时的滑行轨道</li>
+                <li><span class="text-blue-300">提示：</span>在近地点点火可最高效抬升远地点</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 弹窗 -->
+    <div id="modal" class="absolute inset-0 flex items-center justify-center bg-black bg-opacity-80 hidden z-50 transition-opacity">
+        <div class="panel text-center max-w-md w-full border-2 border-blue-500/30">
+            <h2 id="modal-title" class="text-3xl font-bold mb-4"></h2>
+            <p id="modal-desc" class="text-gray-300 mb-6 text-sm leading-relaxed"></p>
+            <button id="modal-btn" class="w-full py-3 text-lg bg-blue-600 text-white hover:bg-blue-500 hover:text-white border-0"></button>
+        </div>
+    </div>
+
+<script>
+    const canvas = document.getElementById('gameCanvas');
+    const ctx = canvas.getContext('2d');
+    
+    let width, height;
+    
+    // 物理系统常量
+    const G = 20; // 引力常数
+    const DT = 0.05; // 物理步长
+    const PREDICT_STEPS = 800; // 预测步数 (显示自由落体轨迹)
+    
+    // 摄像机/视图
+    let camera = { x: 0, y: 0, zoom: 1 };
+    
+    // 游戏状态
+    let state = 'playing'; // playing, success, failed
+    let currentLevel = 1;
+    let timer = 0; // 用于持续性目标检测
+    
+    // 输入控制
+    let keys = { w: false, a: false, d: false };
+    let isThrusting = false;
+
+    // --- 实体类 ---
+    class CelestialBody {
+        constructor(id, radius, mass, type, orbitCenter = null, orbitRadius = 0, orbitSpeed = 0, initialAngle = 0) {
+            this.id = id;
+            this.radius = radius;
+            this.mass = mass;
+            this.type = type; // 'earth', 'moon'
+            this.orbitCenter = orbitCenter;
+            this.orbitRadius = orbitRadius;
+            this.orbitSpeed = orbitSpeed;
+            this.angle = initialAngle;
+            this.x = 0;
+            this.y = 0;
+            this.updatePosition(0);
+        }
+
+        updatePosition(dt) {
+            if (this.orbitCenter) {
+                this.angle += this.orbitSpeed * dt;
+                this.x = this.orbitCenter.x + Math.cos(this.angle) * this.orbitRadius;
+                this.y = this.orbitCenter.y + Math.sin(this.angle) * this.orbitRadius;
+            }
+        }
+
+        draw(ctx) {
+            ctx.save();
+            ctx.translate(this.x, this.y);
+            
+            if (this.type === 'earth') {
+                // 卡通地球
+                // 大气层光晕
+                let grad = ctx.createRadialGradient(0, 0, this.radius, 0, 0, this.radius * 1.3);
+                grad.addColorStop(0, 'rgba(100, 180, 255, 0.4)');
+                grad.addColorStop(1, 'rgba(100, 180, 255, 0)');
+                ctx.fillStyle = grad;
+                ctx.beginPath(); ctx.arc(0, 0, this.radius * 1.3, 0, Math.PI * 2); ctx.fill();
+                
+                // 海洋
+                ctx.fillStyle = '#2b6cb0'; // 深蓝
+                ctx.beginPath(); ctx.arc(0, 0, this.radius, 0, Math.PI * 2); ctx.fill();
+                
+                // 陆地色块 (卡通简化)
+                ctx.fillStyle = '#48bb78'; // 绿
+                ctx.beginPath(); ctx.arc(-this.radius*0.3, -this.radius*0.2, this.radius*0.5, 0, Math.PI * 2); ctx.fill();
+                ctx.beginPath(); ctx.arc(this.radius*0.4, this.radius*0.3, this.radius*0.4, 0, Math.PI * 2); ctx.fill();
+                ctx.fillStyle = '#f6e05e'; // 沙漠
+                ctx.beginPath(); ctx.arc(this.radius*0.1, -this.radius*0.4, this.radius*0.3, 0, Math.PI * 2); ctx.fill();
+                
+                // 极地冰帽
+                ctx.fillStyle = '#fff';
+                ctx.beginPath(); ctx.arc(0, -this.radius*0.8, this.radius*0.3, 0, Math.PI * 2); ctx.fill();
+                ctx.beginPath(); ctx.arc(0, this.radius*0.8, this.radius*0.3, 0, Math.PI * 2); ctx.fill();
+            } 
+            else if (this.type === 'moon') {
+                // 卡通月球
+                ctx.fillStyle = '#a0aec0'; // 灰白
+                ctx.beginPath(); ctx.arc(0, 0, this.radius, 0, Math.PI * 2); ctx.fill();
+                
+                // 环形山
+                ctx.fillStyle = '#718096'; // 深灰
+                ctx.beginPath(); ctx.arc(-this.radius*0.3, -this.radius*0.3, this.radius*0.2, 0, Math.PI * 2); ctx.fill();
+                ctx.beginPath(); ctx.arc(this.radius*0.4, -this.radius*0.1, this.radius*0.15, 0, Math.PI * 2); ctx.fill();
+                ctx.beginPath(); ctx.arc(this.radius*0.1, this.radius*0.4, this.radius*0.25, 0, Math.PI * 2); ctx.fill();
+                
+                // 为第三关高亮月背（背对地球的一面）
+                if (currentLevel === 3) {
+                    let toEarthAngle = Math.atan2(earth.y - this.y, earth.x - this.x);
+                    ctx.rotate(toEarthAngle + Math.PI); // 转向背对地球
+                    ctx.beginPath();
+                    ctx.arc(0, 0, this.radius + 3, -Math.PI/3, Math.PI/3);
+                    ctx.strokeStyle = 'rgba(72, 187, 120, 0.8)'; // 绿色着陆区高亮
+                    ctx.lineWidth = 4;
+                    ctx.stroke();
+                }
+            }
+            
+            ctx.restore();
+            
+            // 绘制轨道线
+            if (this.orbitCenter) {
+                ctx.beginPath();
+                ctx.arc(this.orbitCenter.x, this.orbitCenter.y, this.orbitRadius, 0, Math.PI * 2);
+                ctx.strokeStyle = 'rgba(255, 255, 255, 0.05)';
+                ctx.setLineDash([5, 15]);
+                ctx.lineWidth = 2;
+                ctx.stroke();
+                ctx.setLineDash([]);
+            }
+        }
+    }
+
+    class Ship {
+        constructor(x, y, vx, vy) {
+            this.x = x;
+            this.y = y;
+            this.vx = vx;
+            this.vy = vy;
+            this.angle = Math.atan2(vy, vx); // 默认朝向飞行方向
+            this.turnSpeed = 3.0; // 旋转速度
+            this.thrustPower = 8.0;
+            this.maxFuel = 1000;
+            this.fuel = this.maxFuel;
+            this.particles = [];
+        }
+
+        update(dt) {
+            // 姿态调整 (WASD)
+            if (keys.a) this.angle -= this.turnSpeed * dt;
+            if (keys.d) this.angle += this.turnSpeed * dt;
+
+            // 引擎点火
+            isThrusting = keys.w;
+            if (isThrusting && this.fuel > 0 && state === 'playing') {
+                let ax = Math.cos(this.angle) * this.thrustPower;
+                let ay = Math.sin(this.angle) * this.thrustPower;
+                this.vx += ax * dt;
+                this.vy += ay * dt;
+                this.fuel -= 1.5;
+                
+                // 尾焰粒子
+                if (Math.random() > 0.3) {
+                    this.particles.push({
+                        x: this.x - Math.cos(this.angle) * 8,
+                        y: this.y - Math.sin(this.angle) * 8,
+                        vx: this.vx - Math.cos(this.angle) * 20 + (Math.random()-0.5)*5,
+                        vy: this.vy - Math.sin(this.angle) * 20 + (Math.random()-0.5)*5,
+                        life: 1.0
+                    });
+                }
+            }
+
+            // 粒子更新
+            for (let i = this.particles.length - 1; i >= 0; i--) {
+                let p = this.particles[i];
+                p.x += p.vx * dt;
+                p.y += p.vy * dt;
+                p.life -= dt * 2;
+                if (p.life <= 0) this.particles.splice(i, 1);
+            }
+        }
+
+        draw(ctx) {
+            ctx.save();
+            ctx.translate(this.x, this.y);
+            ctx.rotate(this.angle);
+
+            // 画卫星/飞船主体
+            ctx.fillStyle = '#fff';
+            ctx.beginPath();
+            ctx.moveTo(8, 0); // 机头
+            ctx.lineTo(-6, -5); // 左翼
+            ctx.lineTo(-4, 0); // 尾部
+            ctx.lineTo(-6, 5); // 右翼
+            ctx.closePath();
+            ctx.fill();
+
+            // 太阳能板
+            ctx.fillStyle = '#3b82f6';
+            ctx.fillRect(-2, -12, 4, 7);
+            ctx.fillRect(-2, 5, 4, 7);
+            ctx.restore();
+
+            // 绘制粒子
+            this.particles.forEach(p => {
+                ctx.fillStyle = `rgba(255, ${150 + p.life*100}, 50, ${p.life})`;
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, 2 * p.life, 0, Math.PI * 2);
+                ctx.fill();
+            });
+        }
+    }
+
+    // 宇宙体系实例
+    let earth, moon, ship;
+    let trail = [];
+    let l2Point = {x:0, y:0}; // 动态更新的 L2 点
+
+    function resize() {
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = width;
+        canvas.height = height;
+    }
+    window.addEventListener('resize', resize);
+    resize();
+
+    // --- 物理计算 (RK4) ---
+    function getGravity(pos, celestialBodies) {
+        let ax = 0, ay = 0;
+        for (let b of celestialBodies) {
+            let dx = b.x - pos.x;
+            let dy = b.y - pos.y;
+            let distSq = dx * dx + dy * dy;
+            let dist = Math.sqrt(distSq);
+            
+            if (distSq < 1) distSq = 1; // 避免奇点
+
+            let force = (G * b.mass) / distSq;
+            ax += force * (dx / dist);
+            ay += force * (dy / dist);
+        }
+        return { x: ax, y: ay };
+    }
+
+    function rk4StepCoast(targetShip, celestialBodies, dt) {
+        let a1 = getGravity({ x: targetShip.x, y: targetShip.y }, celestialBodies);
+        let k1_x = targetShip.vx, k1_y = targetShip.vy;
+        let k1_vx = a1.x, k1_vy = a1.y;
+
+        let x2 = targetShip.x + k1_x * dt * 0.5; let y2 = targetShip.y + k1_y * dt * 0.5;
+        let a2 = getGravity({ x: x2, y: y2 }, celestialBodies);
+        let k2_x = targetShip.vx + k1_vx * dt * 0.5; let k2_y = targetShip.vy + k1_vy * dt * 0.5;
+        let k2_vx = a2.x, k2_vy = a2.y;
+
+        let x3 = targetShip.x + k2_x * dt * 0.5; let y3 = targetShip.y + k2_y * dt * 0.5;
+        let a3 = getGravity({ x: x3, y: y3 }, celestialBodies);
+        let k3_x = targetShip.vx + k2_vx * dt * 0.5; let k3_y = targetShip.vy + k2_vy * dt * 0.5;
+        let k3_vx = a3.x, k3_vy = a3.y;
+
+        let x4 = targetShip.x + k3_x * dt; let y4 = targetShip.y + k3_y * dt;
+        let a4 = getGravity({ x: x4, y: y4 }, celestialBodies);
+        let k4_x = targetShip.vx + k3_vx * dt; let k4_y = targetShip.vy + k3_vy * dt;
+        let k4_vx = a4.x, k4_vy = a4.y;
+
+        targetShip.x += (dt / 6.0) * (k1_x + 2 * k2_x + 2 * k3_x + k4_x);
+        targetShip.y += (dt / 6.0) * (k1_y + 2 * k2_y + 2 * k3_y + k4_y);
+        targetShip.vx += (dt / 6.0) * (k1_vx + 2 * k2_vx + 2 * k3_vx + k4_vx);
+        targetShip.vy += (dt / 6.0) * (k1_vy + 2 * k2_vy + 2 * k3_vy + k4_vy);
+    }
+
+    // 计算环绕某天体的速度 (圆轨道)
+    function getOrbitalVelocity(body, distance) {
+        return Math.sqrt(G * body.mass / distance);
+    }
+
+    // 辅助距离函数
+    function distanceSq(p1, p2) { return (p1.x - p2.x)**2 + (p1.y - p2.y)**2; }
+    function distance(p1, p2) { return Math.sqrt(distanceSq(p1, p2)); }
+
+    // --- 关卡系统 ---
+    const Levels = {
+        1: () => {
+            // 目标：放置 L2 中继
+            document.getElementById('objective-text').innerText = "变轨前往月球背后的 L2 点区域并停留";
+            
+            earth = new CelestialBody('earth', 50, 8000, 'earth');
+            // 月球参数: 距离 450, 质量 1000. 轨道速度 v = sqrt(G*M/r) = sqrt(20*8000/450) ≈ 18.85
+            let moonSpeed = Math.sqrt(G * 8000 / 450);
+            // 角速度 ω = v/r
+            moon = new CelestialBody('moon', 20, 1000, 'moon', earth, 450, moonSpeed / 450, 0);
+            
+            // 飞船初始在近地轨道 LEO (高度100)
+            let leoR = 100;
+            let leoV = getOrbitalVelocity(earth, leoR);
+            ship = new Ship(earth.x - leoR, earth.y, 0, -leoV);
+            
+            camera.zoom = 0.8;
+        },
+        2: () => {
+            // 目标：月球轨道捕捉
+            document.getElementById('objective-text').innerText = "在近月点反向点火减速，进入稳定环月轨道 (保持5秒)";
+            
+            earth = new CelestialBody('earth', 50, 8000, 'earth');
+            let moonSpeed = Math.sqrt(G * 8000 / 450);
+            moon = new CelestialBody('moon', 20, 1000, 'moon', earth, 450, moonSpeed / 450, Math.PI / 4);
+            
+            // 飞船在转移轨道上，即将飞掠月球
+            ship = new Ship(moon.x - 80, moon.y - 120, 15, 10);
+            ship.fuel = 600;
+            
+            camera.zoom = 1.0;
+        },
+        3: () => {
+            // 目标：月背登陆
+            document.getElementById('objective-text').innerText = "降轨！在带绿色高亮的月背区域软着陆 (速度 < 10)";
+            
+            earth = new CelestialBody('earth', 50, 8000, 'earth');
+            let moonSpeed = Math.sqrt(G * 8000 / 450);
+            moon = new CelestialBody('moon', 20, 1000, 'moon', earth, 450, moonSpeed / 450, 0);
+            
+            // 飞船在环月圆轨道 (高度 60)
+            let orbitR = 60;
+            let vOrbit = getOrbitalVelocity(moon, orbitR);
+            // 叠加月球本身的公转速度
+            let moonVx = -Math.sin(moon.angle) * moonSpeed;
+            let moonVy = Math.cos(moon.angle) * moonSpeed;
+            
+            ship = new Ship(moon.x, moon.y - orbitR, moonVx + vOrbit, moonVy);
+            ship.fuel = 400;
+            
+            camera.zoom = 1.5;
+        }
+    };
+
+    function loadLevel(n) {
+        if (!Levels[n]) {
+            showModal("任务圆满结束", "恭喜，你已完成从地球发射到月背登陆的全过程！", "重新体验", false, () => loadLevel(1));
+            return;
+        }
+        currentLevel = n;
+        state = 'playing';
+        trail = [];
+        timer = 0;
+        isThrusting = false;
+        document.getElementById('level-text').innerText = currentLevel;
+        hideModal();
+        Levels[n]();
+        updateUI('稳定飞行中', '#cbd5e1');
+    }
+
+    function resetLevel() {
+        loadLevel(currentLevel);
+    }
+
+    // --- 输入处理 ---
+    window.addEventListener('keydown', (e) => {
+        let k = e.key.toLowerCase();
+        if (k === 'w' || e.key === 'ArrowUp') keys.w = true;
+        if (k === 'a' || e.key === 'ArrowLeft') keys.a = true;
+        if (k === 'd' || e.key === 'ArrowRight') keys.d = true;
+        if (k === 'r') resetLevel();
+    });
+
+    window.addEventListener('keyup', (e) => {
+        let k = e.key.toLowerCase();
+        if (k === 'w' || e.key === 'ArrowUp') keys.w = false;
+        if (k === 'a' || e.key === 'ArrowLeft') keys.a = false;
+        if (k === 'd' || e.key === 'ArrowRight') keys.d = false;
+    });
+
+    // --- 游戏主循环 ---
+    function updateUI(text, color) {
+        let el = document.getElementById('status-text');
+        el.innerText = text;
+        el.style.color = color;
+        
+        if (!ship) return;
+        
+        let fuelBar = document.getElementById('fuel-bar');
+        let fuelPercent = Math.max(0, ship.fuel / ship.maxFuel * 100);
+        fuelBar.style.width = fuelPercent + '%';
+        if(fuelPercent < 20) fuelBar.style.backgroundColor = '#ef4444';
+        else fuelBar.style.backgroundColor = '#10b981';
+    }
+
+    function showModal(title, desc, btnText, isSuccess, callback) {
+        state = isSuccess ? 'success' : 'failed';
+        keys = { w: false, a: false, d: false };
+        isThrusting = false;
+        const modal = document.getElementById('modal');
+        modal.classList.remove('hidden');
+        document.getElementById('modal-title').innerText = title;
+        document.getElementById('modal-title').className = `text-3xl font-bold mb-4 ${isSuccess ? 'text-green-400' : 'text-red-400'}`;
+        document.getElementById('modal-desc').innerText = desc;
+        
+        let btn = document.getElementById('modal-btn');
+        btn.innerText = btnText;
+        btn.onclick = callback;
+    }
+    function hideModal() { document.getElementById('modal').classList.add('hidden'); }
+
+    // 绘制预测虚线
+    function drawPrediction() {
+        if (state !== 'playing') return;
+
+        let simShip = { x: ship.x, y: ship.y, vx: ship.vx, vy: ship.vy };
+        let simMoon = new CelestialBody('moon', moon.radius, moon.mass, 'moon', earth, moon.orbitRadius, moon.orbitSpeed, moon.angle);
+        
+        ctx.beginPath();
+        ctx.moveTo(simShip.x, simShip.y);
+
+        for (let i = 0; i < PREDICT_STEPS; i++) {
+            simMoon.updatePosition(DT);
+            rk4StepCoast(simShip, [earth, simMoon], DT);
+
+            // 如果撞击，停止预测
+            if (distanceSq(simShip, earth) < earth.radius**2 || distanceSq(simShip, simMoon) < simMoon.radius**2) {
+                ctx.lineTo(simShip.x, simShip.y);
+                break;
+            }
+
+            if (i % 8 === 0) {
+                ctx.lineTo(simShip.x, simShip.y);
+            }
+        }
+
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.3)';
+        ctx.lineWidth = 1.5;
+        ctx.setLineDash([4, 6]);
+        ctx.stroke();
+        ctx.setLineDash([]);
+    }
+
+    // 逻辑验证与状态机
+    function checkObjectives() {
+        if (state !== 'playing') return;
+
+        // 计算基础距离
+        let dEarth = distance(ship, earth);
+        let dMoon = distance(ship, moon);
+
+        // 碰撞检测
+        if (dEarth < earth.radius) {
+            showModal('坠毁', '卫星坠入地球大气层焚毁。', '重新尝试', false, resetLevel);
+            return;
+        }
+
+        if (dMoon < moon.radius) {
+            // 第3关允许登月，其他关卡坠毁
+            if (currentLevel === 3) {
+                // 计算相对月面的撞击速度
+                let moonVx = -Math.sin(moon.angle) * moon.orbitSpeed * moon.orbitRadius;
+                let moonVy = Math.cos(moon.angle) * moon.orbitSpeed * moon.orbitRadius;
+                let relVx = ship.vx - moonVx;
+                let relVy = ship.vy - moonVy;
+                let impactSpeed = Math.sqrt(relVx*relVx + relVy*relVy);
+
+                // 判断是否在月背 (飞船到月球的向量，与地月向量的方向一致)
+                let vecEarthMoon = { x: moon.x - earth.x, y: moon.y - earth.y };
+                let vecMoonShip = { x: ship.x - moon.x, y: ship.y - moon.y };
+                let dotProduct = vecEarthMoon.x * vecMoonShip.x + vecEarthMoon.y * vecMoonShip.y;
+
+                if (impactSpeed > 10) {
+                    showModal('硬着陆', `撞击速度过快 (${impactSpeed.toFixed(1)} > 10)，探测器粉碎。注意使用引擎减速！`, '重新降落', false, resetLevel);
+                } else if (dotProduct < 0) {
+                    showModal('偏离着陆区', '成功软着陆！但是你降落在了月球正面，不符合月背探测要求。', '重新规划轨道', false, resetLevel);
+                } else {
+                    showModal('月背登陆成功', '完美的动力下降！探测器成功在月球背面展开！', '任务全通关！', true, () => loadLevel(4)); // 4 不存在，会触发通关提示
+                }
+            } else {
+                showModal('坠毁', '计算失误，探测器撞击月面坠毁。', '重新尝试', false, resetLevel);
+            }
+            return;
+        }
+
+        // 迷失太空
+        if (dEarth > 1500) {
+            showModal('迷失深空', '探测器已脱离地月系雷达范围，成为流浪废铁。', '重新发射', false, resetLevel);
+            return;
+        }
+
+        // 关卡特定目标
+        if (currentLevel === 1) {
+            // L2 点大概在月球外侧，距离约为地月距离的 15% 处
+            let l2DistFromMoon = 450 * Math.pow(moon.mass / (3 * earth.mass), 1/3); // 希尔球半径近似
+            let dirX = (moon.x - earth.x) / 450;
+            let dirY = (moon.y - earth.y) / 450;
+            l2Point.x = moon.x + dirX * l2DistFromMoon * 1.5; // 为游戏性调整比例
+            l2Point.y = moon.y + dirY * l2DistFromMoon * 1.5;
+
+            let dL2 = distance(ship, l2Point);
+            
+            if (dL2 < 40) {
+                timer += DT;
+                updateUI(`正在部署 L2 中继... (${(2 - timer).toFixed(1)}s)`, '#fbbf24');
+                if (timer > 2) {
+                    showModal('部署成功', 'L2 通信中继卫星已就位，为月背登陆提供信号支持！', '进入下一阶段', true, () => loadLevel(2));
+                }
+            } else {
+                timer = 0;
+            }
+        } 
+        else if (currentLevel === 2) {
+            // 月球捕捉：保持在距离月球 25~80 的范围内5秒钟
+            if (dMoon < 80 && dMoon > moon.radius + 5) {
+                // 检查轨道能量是否为负 (确保被引力捕获而不是飞掠)
+                let moonVx = -Math.sin(moon.angle) * moon.orbitSpeed * moon.orbitRadius;
+                let moonVy = Math.cos(moon.angle) * moon.orbitSpeed * moon.orbitRadius;
+                let relVx = ship.vx - moonVx;
+                let relVy = ship.vy - moonVy;
+                let specificEnergy = 0.5 * (relVx*relVx + relVy*relVy) - (G * moon.mass / dMoon);
+
+                if (specificEnergy < 0) {
+                    timer += DT;
+                    updateUI(`环月轨道确认中... (${(4 - timer).toFixed(1)}s)`, '#fbbf24');
+                    if (timer > 4) {
+                        showModal('入轨成功', '精妙的减速机动！卫星已成功被月球引力场捕获。', '准备登陆阶段', true, () => loadLevel(3));
+                    }
+                } else {
+                    timer = 0;
+                    updateUI('正在飞越 (速度过快未被捕获)', '#94a3b8');
+                }
+            } else {
+                timer = 0;
+            }
+        }
+    }
+
+    function gameLoop() {
+        // 动态摄像机追踪飞船
+        if (state === 'playing') {
+            camera.x += (ship.x - camera.x) * 0.1;
+            camera.y += (ship.y - camera.y) * 0.1;
+        }
+
+        ctx.fillStyle = '#050508';
+        ctx.fillRect(0, 0, width, height);
+
+        ctx.save();
+        ctx.translate(width/2, height/2);
+        ctx.scale(camera.zoom, camera.zoom);
+        ctx.translate(-camera.x, -camera.y);
+
+        // 更新逻辑
+        if (state === 'playing') {
+            earth.updatePosition(DT);
+            moon.updatePosition(DT);
+            
+            // 记录轨迹
+            trail.push({x: ship.x, y: ship.y});
+            if (trail.length > 300) trail.shift();
+
+            // 物理步进
+            ship.update(DT);
+            rk4StepCoast(ship, [earth, moon], DT);
+            
+            checkObjectives();
+            if (isThrusting && ship.fuel > 0) updateUI('引擎启动 - 燃烧中', '#f87171');
+            else if (state === 'playing' && timer === 0) updateUI('滑行中', '#cbd5e1');
+        }
+
+        // 绘制 L2 区域 (关卡 1)
+        if (currentLevel === 1) {
+            ctx.beginPath();
+            ctx.arc(l2Point.x, l2Point.y, 40, 0, Math.PI * 2);
+            ctx.strokeStyle = 'rgba(251, 191, 36, 0.4)'; // 琥珀色
+            ctx.lineWidth = 2;
+            ctx.setLineDash([10, 10]);
+            ctx.stroke();
+            ctx.setLineDash([]);
+            ctx.fillStyle = 'rgba(251, 191, 36, 0.8)';
+            ctx.font = '12px Arial';
+            ctx.textAlign = 'center';
+            ctx.fillText("L2", l2Point.x, l2Point.y + 4);
+        }
+
+        // 绘制实际飞行轨迹
+        if (trail.length > 1) {
+            ctx.beginPath();
+            ctx.moveTo(trail[0].x, trail[0].y);
+            for (let i = 1; i < trail.length; i++) ctx.lineTo(trail[i].x, trail[i].y);
+            ctx.strokeStyle = 'rgba(100, 200, 255, 0.5)'; // 飞过的轨迹呈蓝色
+            ctx.lineWidth = 2;
+            ctx.stroke();
+        }
+
+        // 绘制天体、飞船与预测线
+        earth.draw(ctx);
+        moon.draw(ctx);
+        drawPrediction();
+        ship.draw(ctx);
+
+        ctx.restore();
+        requestAnimationFrame(gameLoop);
+    }
+
+    // 启动游戏
+    loadLevel(1);
+    gameLoop();
+
+</script>
+</body>
+</html>

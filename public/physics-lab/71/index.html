@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>插针法测定玻璃折射率 - 3D仿真实验</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <style>
+        body { margin: 0; overflow: hidden; background-color: #f1f5f9; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        #canvas-container { width: 100vw; height: 100vh; position: absolute; top: 0; left: 0; z-index: 1; }
+        #ui-layer { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 10; pointer-events: none; }
+        .pointer-events-auto { pointer-events: auto; }
+        
+        /* 鼠标状态 */
+        .cursor-pencil { cursor: crosshair !important; }
+        .cursor-pin { cursor: crosshair !important; }
+        .cursor-grab { cursor: grab !important; }
+        .cursor-grabbing { cursor: grabbing !important; }
+
+        /* 美化滑块 */
+        input[type=range] { -webkit-appearance: none; width: 100%; background: transparent; }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none; height: 24px; width: 24px; border-radius: 50%;
+            background: #2563eb; cursor: pointer; margin-top: -10px; box-shadow: 0 2px 5px rgba(0,0,0,0.3); border: 2px solid #fff;
+        }
+        input[type=range]::-webkit-slider-runnable-track { width: 100%; height: 6px; cursor: pointer; background: #cbd5e1; border-radius: 3px; }
+    </style>
+</head>
+<body>
+
+    <div id="canvas-container"></div>
+
+    <div id="ui-layer" class="flex flex-col justify-between p-4 md:p-6">
+        <!-- 头部信息面板 -->
+        <header class="bg-white/95 backdrop-blur shadow-lg rounded-xl p-4 md:p-5 border border-slate-200 pointer-events-auto max-w-3xl mx-auto w-full">
+            <div class="flex items-center justify-between mb-2">
+                <h1 class="text-xl font-bold text-slate-800 flex items-center gap-2">
+                    <i class="fa-solid fa-layer-group text-blue-500"></i>
+                    测定玻璃的折射率 (完整物理模拟版)
+                </h1>
+                <span class="bg-indigo-50 text-indigo-700 border border-indigo-200 text-xs font-bold px-3 py-1 rounded-full">真实折射率: n=1.50</span>
+            </div>
+            
+            <!-- 步骤指示器 -->
+            <div class="flex items-center text-sm font-medium text-slate-500 mt-5 relative">
+                <div class="absolute left-0 top-1/2 -translate-y-1/2 w-full h-1 bg-slate-200 -z-10 rounded"></div>
+                <div id="progress-bar" class="absolute left-0 top-1/2 -translate-y-1/2 h-1 bg-blue-500 -z-10 rounded transition-all duration-500" style="width: 0%;"></div>
+                
+                <div class="flex-1 flex flex-col items-center step-indicator active" data-step="0">
+                    <div class="w-8 h-8 rounded-full bg-blue-500 text-white flex items-center justify-center border-4 border-white shadow-sm mb-1 font-bold">1</div>
+                    <span class="text-xs text-blue-600 font-bold">描绘边界</span>
+                </div>
+                <div class="flex-1 flex flex-col items-center step-indicator" data-step="1">
+                    <div class="w-8 h-8 rounded-full bg-slate-200 text-slate-600 flex items-center justify-center border-4 border-white shadow-sm mb-1 font-bold">2</div>
+                    <span class="text-xs">定入射线</span>
+                </div>
+                <div class="flex-1 flex flex-col items-center step-indicator" data-step="2">
+                    <div class="w-8 h-8 rounded-full bg-slate-200 text-slate-600 flex items-center justify-center border-4 border-white shadow-sm mb-1 font-bold">3</div>
+                    <span class="text-xs">消除视差</span>
+                </div>
+                <div class="flex-1 flex flex-col items-center step-indicator" data-step="3">
+                    <div class="w-8 h-8 rounded-full bg-slate-200 text-slate-600 flex items-center justify-center border-4 border-white shadow-sm mb-1 font-bold">4</div>
+                    <span class="text-xs">连线作图</span>
+                </div>
+                <div class="flex-1 flex flex-col items-center step-indicator" data-step="4">
+                    <div class="w-8 h-8 rounded-full bg-slate-200 text-slate-600 flex items-center justify-center border-4 border-white shadow-sm mb-1 font-bold">5</div>
+                    <span class="text-xs">量角计算</span>
+                </div>
+            </div>
+
+            <div class="mt-4 p-3 bg-blue-50/80 rounded-lg border border-blue-100 flex items-start gap-3">
+                <i class="fa-solid fa-chalkboard-user text-blue-500 mt-0.5"></i>
+                <div id="instruction-text" class="text-sm text-slate-700 leading-relaxed">
+                    <strong class="text-slate-900">第1步：放置玻璃砖与描边。</strong>拖动浅蓝色玻璃砖至合适位置。确定后，请在白纸上点击玻璃砖的<strong class="text-blue-600">上边缘</strong>和<strong class="text-blue-600">下边缘</strong>，用铅笔描绘出平行界面 <strong>a</strong> 和 <strong>a'</strong>。
+                </div>
+            </div>
+        </header>
+
+        <!-- 底部控制面板 -->
+        <div class="flex justify-between items-end w-full max-w-7xl mx-auto pointer-events-none mt-auto">
+            
+            <!-- 视角控制 -->
+            <div id="view-controls" class="bg-white/90 backdrop-blur shadow-lg rounded-xl p-3 border border-slate-200 pointer-events-auto flex flex-col gap-2">
+                <div class="text-xs font-bold text-slate-400 mb-1 text-center">观察视角</div>
+                <button id="btn-view-top" class="px-4 py-2 bg-slate-50 hover:bg-slate-100 text-slate-700 border border-slate-200 rounded text-sm transition-colors flex items-center gap-2"><i class="fa-solid fa-arrow-down"></i> 正上方俯视</button>
+                <button id="btn-view-iso" class="px-4 py-2 bg-slate-50 hover:bg-slate-100 text-slate-700 border border-slate-200 rounded text-sm transition-colors flex items-center gap-2"><i class="fa-solid fa-cube"></i> 3D自由视角</button>
+            </div>
+
+            <!-- 视线调整面板 (步骤3专用) -->
+            <div id="eye-view-panel" class="bg-white/95 backdrop-blur shadow-2xl rounded-xl p-6 border-2 border-blue-200 pointer-events-auto w-full max-w-md hidden mx-auto mb-4 absolute bottom-8 left-1/2 -translate-x-1/2 transform transition-all">
+                <h3 class="font-bold text-slate-800 mb-2 border-b border-slate-100 pb-3 flex items-center justify-center gap-2 text-lg">
+                    <i class="fa-solid fa-eye text-blue-500"></i> 移动头部，消除视差
+                </h3>
+                <p class="text-sm text-slate-600 mb-5 text-center bg-slate-50 p-2 rounded">透过玻璃砖，你会看到 P1、P2 发生了错位。<br>左右滑动下方滑块模拟移动视线，直到 <strong>P2 完全挡住 P1</strong>。</p>
+                
+                <div class="px-2 mb-6">
+                    <input type="range" id="eye-slider" min="-4" max="4" step="0.05" value="2.5" class="w-full">
+                </div>
+                
+                <button id="btn-place-pin" class="w-full py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-bold transition-all shadow-md flex justify-center items-center gap-2 text-lg">
+                    <i class="fa-solid fa-thumbtack"></i> 视线已对齐，在此插针
+                </button>
+            </div>
+
+            <!-- 测量输入面板 (步骤5专用) -->
+            <div id="measure-panel" class="bg-white/95 backdrop-blur shadow-xl rounded-xl p-5 border border-slate-200 pointer-events-auto w-80 hidden">
+                <h3 class="font-bold text-slate-800 mb-3 border-b pb-2"><i class="fa-solid fa-calculator text-emerald-500 mr-2"></i>实验数据记录</h3>
+                <div class="space-y-3 mb-4">
+                    <div class="flex items-center justify-between">
+                        <label class="text-sm text-slate-600">入射角 θ₁ (度):</label>
+                        <input type="number" id="input-theta1" class="w-20 px-2 py-1 border border-slate-300 rounded text-sm text-center focus:outline-none focus:border-blue-500 font-mono" placeholder="0.0">
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <label class="text-sm text-slate-600">折射角 θ₂ (度):</label>
+                        <input type="number" id="input-theta2" class="w-20 px-2 py-1 border border-slate-300 rounded text-sm text-center focus:outline-none focus:border-blue-500 font-mono" placeholder="0.0">
+                    </div>
+                </div>
+                <button id="btn-calculate" class="w-full py-2 bg-emerald-500 hover:bg-emerald-600 text-white rounded font-medium transition-colors mb-3">计算折射率 n = sinθ₁/sinθ₂</button>
+                <div id="result-display" class="text-center p-3 bg-slate-50 rounded border border-slate-100 hidden">
+                    <div class="text-xs text-slate-500">计算得出的折射率为：</div>
+                    <div class="text-3xl font-mono font-bold text-slate-800 mt-1" id="result-n">--</div>
+                    <div class="text-sm font-bold mt-2" id="result-feedback"></div>
+                </div>
+            </div>
+
+            <!-- 动作按钮 -->
+            <div id="action-panel" class="pointer-events-auto flex flex-col gap-3">
+                <button id="btn-next" class="px-8 py-4 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl shadow-lg transition-all transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100 flex items-center justify-center gap-2 w-full text-lg" disabled>
+                    下一步 <i class="fa-solid fa-arrow-right"></i>
+                </button>
+                
+                <div id="protractor-controls" class="bg-white/90 backdrop-blur shadow-lg rounded-xl p-4 border border-slate-200 hidden flex-col gap-2">
+                    <div class="text-xs font-bold text-slate-400 mb-1 text-center">量角器工具栏</div>
+                    <div class="flex flex-col gap-1 mb-2">
+                        <div class="text-[10px] text-slate-500 flex items-center gap-2"><i class="fa-solid fa-arrows-up-down-left-right text-blue-500"></i> 拖拽中心平移</div>
+                        <div class="text-[10px] text-slate-500 flex items-center gap-2"><i class="fa-solid fa-rotate text-emerald-500"></i> 拖拽边缘旋转</div>
+                    </div>
+                    <button id="btn-flip-protractor" class="w-full py-2 bg-indigo-50 hover:bg-indigo-100 text-indigo-600 border border-indigo-200 rounded text-xs font-bold transition-colors flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-arrows-left-right"></i> 左右翻转刻度
+                    </button>
+                    <button id="btn-reset-exp" class="mt-2 w-full py-2 bg-rose-50 hover:bg-rose-100 text-rose-600 border border-rose-200 rounded text-xs font-bold transition-colors">
+                        <i class="fa-solid fa-rotate-right"></i> 重新开始实验
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ==========================================
+        // 全局变量与核心状态
+        // ==========================================
+        let scene, camera, renderer, controls;
+        let raycaster, mouse;
+        
+        let boardPlane, paperPlane, glassBlock;
+        let pins = []; // 真实的针 P1, P2, P3, P4
+        let virtualPins = []; // 物理计算出的虚像针
+        let linesGroup = new THREE.Group();
+        let boundaryGroup = new THREE.Group(); 
+        let textGroup = new THREE.Group();
+        let protractorMesh = null;
+        
+        const GLASS_N = 1.50; 
+        const GLASS_WIDTH = 14;
+        const GLASS_DEPTH = 6;
+        const GLASS_HEIGHT = 1.2;
+        const PAPER_Y = 0.01;
+        const LINE_Y = 0.02; 
+        
+        // 记录光路关键点
+        let mathPoints = { p1: null, p2: null, inPoint: null, outPoint: null, p3: null, p4: null };
+
+        let currentStep = 0;
+        let pinCount = 0; 
+        let tracedTop = false, tracedBottom = false;
+
+        // 交互状态
+        let isDraggingGlass = false;
+        let dragOffset = new THREE.Vector2();
+        let isDraggingProtractor = false, dragMode = ''; 
+        let previousMousePos = new THREE.Vector2(), grabAngleOffset = 0, initialRotationY = 0;
+        let protractorFlipped = false;
+
+        // 视察模拟状态
+        let isEyeViewMode = false;
+        let currentEyeOffset = 2.5;
+
+        // DOM 元素
+        const el = {
+            canvas: document.getElementById('canvas-container'),
+            instruction: document.getElementById('instruction-text'),
+            btnNext: document.getElementById('btn-next'),
+            progressBar: document.getElementById('progress-bar'),
+            indicators: document.querySelectorAll('.step-indicator'),
+            eyePanel: document.getElementById('eye-view-panel'),
+            eyeSlider: document.getElementById('eye-slider'),
+            btnPlacePin: document.getElementById('btn-place-pin'),
+            measurePanel: document.getElementById('measure-panel'),
+            actionPanel: document.getElementById('action-panel'),
+            viewControls: document.getElementById('view-controls'),
+            protractorControls: document.getElementById('protractor-controls')
+        };
+
+        // ==========================================
+        // 核心初始化
+        // ==========================================
+        function init() {
+            scene = new THREE.Scene();
+            scene.background = new THREE.Color(0xf8fafc); 
+            camera = new THREE.PerspectiveCamera(40, window.innerWidth / window.innerHeight, 0.1, 1000);
+            
+            renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+            renderer.shadowMap.enabled = true;
+            el.canvas.appendChild(renderer.domElement);
+
+            controls = new THREE.OrbitControls(camera, renderer.domElement);
+            controls.enableDamping = true;
+            controls.dampingFactor = 0.05;
+            controls.maxPolarAngle = Math.PI / 2 - 0.05; 
+            setCameraTopView(); 
+
+            const ambientLight = new THREE.AmbientLight(0xffffff, 0.7);
+            scene.add(ambientLight);
+            const dirLight = new THREE.DirectionalLight(0xffffff, 0.6);
+            dirLight.position.set(5, 15, 8);
+            dirLight.castShadow = true;
+            scene.add(dirLight);
+
+            createEnvironment();
+            scene.add(linesGroup);
+            scene.add(boundaryGroup);
+            scene.add(textGroup);
+
+            raycaster = new THREE.Raycaster();
+            mouse = new THREE.Vector2();
+            window.addEventListener('resize', onWindowResize);
+            renderer.domElement.addEventListener('pointerdown', onPointerDown);
+            renderer.domElement.addEventListener('pointermove', onPointerMove);
+            renderer.domElement.addEventListener('pointerup', onPointerUp);
+
+            document.getElementById('btn-view-top').addEventListener('click', () => { if(!isEyeViewMode) setCameraTopView(); });
+            document.getElementById('btn-view-iso').addEventListener('click', () => { if(!isEyeViewMode) setCameraIsoView(); });
+            el.btnNext.addEventListener('click', nextStep);
+            document.getElementById('btn-calculate').addEventListener('click', calculateResult);
+            document.getElementById('btn-reset-exp').addEventListener('click', () => location.reload());
+            document.getElementById('btn-flip-protractor').addEventListener('click', flipProtractor);
+            
+            el.eyeSlider.addEventListener('input', (e) => {
+                currentEyeOffset = parseFloat(e.target.value);
+                updateEyeCamera();
+            });
+            el.btnPlacePin.addEventListener('click', placePinInEyeView);
+
+            updateCursor();
+            animate();
+        }
+
+        function createEnvironment() {
+            const board = new THREE.Mesh(new THREE.BoxGeometry(26, 0.6, 32), new THREE.MeshLambertMaterial({ color: 0xd2b48c }));
+            board.position.y = -0.3; board.receiveShadow = true; scene.add(board);
+            paperPlane = new THREE.Mesh(new THREE.PlaneGeometry(20, 26), new THREE.MeshLambertMaterial({ color: 0xffffff }));
+            paperPlane.rotation.x = -Math.PI / 2; paperPlane.position.y = PAPER_Y; paperPlane.receiveShadow = true; scene.add(paperPlane);
+            const glassGeo = new THREE.BoxGeometry(GLASS_WIDTH, GLASS_HEIGHT, GLASS_DEPTH);
+            const glassMat = new THREE.MeshPhongMaterial({ color: 0x87cefa, transparent: true, opacity: 0.45, shininess: 100, specular: 0xffffff, depthWrite: false });
+            glassBlock = new THREE.Mesh(glassGeo, glassMat); glassBlock.position.y = GLASS_HEIGHT / 2 + PAPER_Y; scene.add(glassBlock);
+            const edgesGeo = new THREE.EdgesGeometry(glassGeo); const glassEdges = new THREE.LineSegments(edgesGeo, new THREE.LineBasicMaterial({ color: 0xffffff, linewidth: 2 }));
+            glassBlock.add(glassEdges);
+        }
+
+        function createPin(colorStr, labelStr, isVirtual = false) {
+            const group = new THREE.Group(); const opacity = isVirtual ? 0.4 : 1.0;
+            const cyl = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.01, 1.2, 8), new THREE.MeshLambertMaterial({ color: 0x94a3b8, transparent: isVirtual, opacity: opacity }));
+            cyl.position.y = 0.6; if(!isVirtual) cyl.castShadow = true;
+            const sph = new THREE.Mesh(new THREE.SphereGeometry(0.12, 16, 16), new THREE.MeshLambertMaterial({ color: new THREE.Color(colorStr), transparent: isVirtual, opacity: opacity }));
+            sph.position.y = 1.2; if(!isVirtual) sph.castShadow = true;
+            group.add(cyl); group.add(sph);
+            const canvas = document.createElement('canvas'); canvas.width = 128; canvas.height = 64; const ctx = canvas.getContext('2d');
+            ctx.fillStyle = colorStr; ctx.font = `bold 42px sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(labelStr + (isVirtual ? "'" : ""), 64, 32);
+            const sprite = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(canvas), transparent: true, opacity: opacity, depthTest: !isVirtual }));
+            sprite.scale.set(1.5, 0.75, 1); sprite.position.y = 1.7; group.add(sprite);
+            return group;
+        }
+
+        function drawBoundaryLine(zPos, label1, label2) {
+            const lineLen = GLASS_WIDTH / 2 + 1.5; const cx = glassBlock.position.x;
+            const geo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(cx - lineLen, LINE_Y, zPos), new THREE.Vector3(cx + lineLen, LINE_Y, zPos)]);
+            boundaryGroup.add(new THREE.Line(geo, new THREE.LineBasicMaterial({ color: 0x334155, linewidth: 2 })));
+            const createText = (t, x) => {
+                const cvs = document.createElement('canvas'); cvs.width = 64; cvs.height = 64; const ctx = cvs.getContext('2d'); ctx.fillStyle = '#334155'; ctx.font = 'bold 40px sans-serif'; ctx.fillText(t, 10, 45);
+                const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(cvs) })); sp.scale.set(1, 1, 1); sp.position.set(x, LINE_Y, zPos); boundaryGroup.add(sp);
+            };
+            createText(label1, cx - lineLen - 0.5); createText(label2, cx + lineLen + 0.5);
+        }
+
+        function calculateRefractionAndVirtualImages() {
+            if (!mathPoints.p1 || !mathPoints.p2) return;
+            const topZ = glassBlock.position.z - GLASS_DEPTH / 2; const bottomZ = glassBlock.position.z + GLASS_DEPTH / 2;
+            const vIn = new THREE.Vector2(mathPoints.p2.x - mathPoints.p1.x, mathPoints.p2.z - mathPoints.p1.z).normalize();
+            const t1 = (topZ - mathPoints.p1.z) / vIn.y; mathPoints.inPoint = new THREE.Vector3(mathPoints.p1.x + vIn.x * t1, LINE_Y, topZ);
+            const sinTheta1 = vIn.x; const sinTheta2 = sinTheta1 / GLASS_N; const cosTheta2 = Math.sqrt(1 - sinTheta2 * sinTheta2); const vRef = new THREE.Vector2(sinTheta2, Math.abs(cosTheta2)).normalize();
+            const t2 = (bottomZ - topZ) / vRef.y; mathPoints.outPoint = new THREE.Vector3(mathPoints.inPoint.x + vRef.x * t2, LINE_Y, bottomZ);
+            const t3 = (topZ - bottomZ) / vIn.y; const virtualInPointX = mathPoints.outPoint.x + vIn.x * t3; const shiftX = virtualInPointX - mathPoints.inPoint.x;
+            mathPoints.virtualP1 = new THREE.Vector3(mathPoints.p1.x + shiftX, PAPER_Y, mathPoints.p1.z); mathPoints.virtualP2 = new THREE.Vector3(mathPoints.p2.x + shiftX, PAPER_Y, mathPoints.p2.z);
+            const vOut = vIn.clone(); mathPoints.theoryP3 = new THREE.Vector3(mathPoints.outPoint.x + vOut.x * 2.5, PAPER_Y, mathPoints.outPoint.z + vOut.y * 2.5); mathPoints.theoryP4 = new THREE.Vector3(mathPoints.outPoint.x + vOut.x * 6.0, PAPER_Y, mathPoints.outPoint.z + vOut.y * 6.0);
+        }
+
+        function nextStep() {
+            currentStep++; el.btnNext.disabled = true;
+            el.progressBar.style.width = `${(currentStep / 4) * 100}%`;
+            el.indicators.forEach((ind, i) => {
+                const circle = ind.querySelector('div'), text = ind.querySelector('span');
+                if (i <= currentStep) { ind.classList.add('active'); circle.className = "w-8 h-8 rounded-full bg-blue-500 text-white flex items-center justify-center border-4 border-white shadow-sm mb-1 font-bold"; text.classList.add('text-blue-600', 'font-bold'); } 
+                else { ind.classList.remove('active'); circle.className = "w-8 h-8 rounded-full bg-slate-200 text-slate-600 flex items-center justify-center border-4 border-white shadow-sm mb-1 font-bold"; text.classList.remove('text-blue-600', 'font-bold'); }
+            });
+            updateCursor();
+            if (currentStep === 1) el.instruction.innerHTML = "画一条代表入射光线的斜线，并插下 <strong>P1</strong> 和 <strong>P2</strong>。（请在玻璃砖上方区域点击两次）";
+            else if (currentStep === 2) {
+                isEyeViewMode = true; controls.enabled = false; el.viewControls.classList.add('hidden'); el.actionPanel.classList.add('hidden'); el.eyePanel.classList.remove('hidden');
+                el.instruction.innerHTML = "透过玻璃砖，左右滑动下方滑块模拟移动视角，直到 <strong>P2 完全挡住 P1</strong> 的虚像。";
+                pins.forEach(p => p.visible = false);
+                const vp1 = createPin('#ef4444', 'P1', true); vp1.position.copy(mathPoints.virtualP1);
+                const vp2 = createPin('#f97316', 'P2', true); vp2.position.copy(mathPoints.virtualP2);
+                scene.add(vp1); scene.add(vp2); virtualPins.push(vp1, vp2);
+                el.eyeSlider.value = currentEyeOffset; updateEyeCamera();
+            } 
+            else if (currentStep === 3) {
+                isEyeViewMode = false; controls.enabled = true; el.viewControls.classList.remove('hidden'); el.eyePanel.classList.add('hidden'); el.actionPanel.classList.remove('hidden');
+                el.instruction.innerHTML = "移去器材。连接 P3、P4 交界面于 <strong>O'</strong>。连接 <strong>O</strong> 和 <strong>O'</strong> 画出折射线。";
+                setCameraTopView(); glassBlock.visible = false; pins.forEach(p => p.visible = false); virtualPins.forEach(p => p.visible = false);
+                drawFinalDiagram(); setTimeout(() => { el.btnNext.disabled = false; el.btnNext.click(); }, 2500);
+            } 
+            else if (currentStep === 4) {
+                el.instruction.innerHTML = "作过 O 点的法线。拖动 <strong>量角器</strong> 测量入射角 <strong class='text-red-600'>θ₁</strong> 和折射角 <strong class='text-blue-600'>θ₂</strong>。";
+                el.actionPanel.classList.add('hidden'); el.measurePanel.classList.remove('hidden'); el.protractorControls.classList.remove('hidden'); el.protractorControls.classList.add('flex');
+                setCameraTopView(); createProtractor(); 
+            }
+        }
+
+        function onPointerDown(event) {
+            if (isEyeViewMode) return; 
+            mouse.x = (event.clientX / window.innerWidth) * 2 - 1; mouse.y = -(event.clientY / window.innerHeight) * 2 + 1;
+            raycaster.setFromCamera(mouse, camera);
+
+            if (currentStep === 4 && protractorMesh) {
+                const intersects = raycaster.intersectObject(protractorMesh);
+                if (intersects.length > 0) {
+                    controls.enabled = false; isDraggingProtractor = true;
+                    // 约定：中心 2.5 单位内为平移，外围为旋转
+                    if (intersects[0].point.distanceTo(protractorMesh.position) < 2.5) dragMode = 'translate';
+                    else {
+                        dragMode = 'rotate';
+                        // 计算抓取时刻的角度，XZ平面（即纸面）
+                        grabAngleOffset = Math.atan2(intersects[0].point.z - protractorMesh.position.z, intersects[0].point.x - protractorMesh.position.x);
+                        initialRotationY = protractorMesh.rotation.y;
+                    }
+                    previousMousePos.set(intersects[0].point.x, intersects[0].point.z);
+                    return;
+                }
+            }
+            if (currentStep === 0) {
+                const glassIntersects = raycaster.intersectObject(glassBlock);
+                if (glassIntersects.length > 0) { isDraggingGlass = true; controls.enabled = false; dragOffset.set(glassBlock.position.x - glassIntersects[0].point.x, glassBlock.position.z - glassIntersects[0].point.z); return; }
+            }
+            const intersects = raycaster.intersectObject(paperPlane);
+            if (intersects.length > 0) {
+                const pt = intersects[0].point;
+                if (currentStep === 0) {
+                    const topZ = glassBlock.position.z - GLASS_DEPTH/2; const botZ = glassBlock.position.z + GLASS_DEPTH/2; 
+                    if (!tracedTop && Math.abs(pt.z - topZ) < 1.0) { drawBoundaryLine(topZ, 'a', "a'"); tracedTop = true; showToast("已描绘上界面 a", "success"); } 
+                    else if (!tracedBottom && Math.abs(pt.z - botZ) < 1.0) { drawBoundaryLine(botZ, 'b', "b'"); tracedBottom = true; showToast("已描绘下界面 b", "success"); }
+                    if (tracedTop && tracedBottom) { el.btnNext.disabled = false; el.instruction.innerHTML = "边界描绘完成，请点击【下一步】。"; }
+                }
+                else if (currentStep === 1) {
+                    const topZ = glassBlock.position.z - GLASS_DEPTH/2; if (pt.z > topZ - 0.5) return showToast("请在玻璃砖上方区域点击放置大头针", "error");
+                    if (pinCount === 0) { const pin = createPin('#ef4444', 'P1'); pin.position.set(pt.x, PAPER_Y, pt.z); scene.add(pin); pins.push(pin); mathPoints.p1 = pt.clone(); pinCount++; el.instruction.innerHTML = "已固定 P1，请放置 <strong>P2</strong>。"; } 
+                    else if (pinCount === 1) {
+                        if (pt.distanceTo(mathPoints.p1) < 2.0) return showToast("P2 离 P1 太近，请拉开距离！", "error");
+                        const pin = createPin('#f97316', 'P2'); pin.position.set(pt.x, PAPER_Y, pt.z); scene.add(pin); pins.push(pin); mathPoints.p2 = pt.clone(); pinCount++;
+                        calculateRefractionAndVirtualImages();
+                        linesGroup.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(mathPoints.p1.x - (mathPoints.inPoint.x - mathPoints.p1.x)*0.5, LINE_Y, mathPoints.p1.z - (mathPoints.inPoint.z - mathPoints.p1.z)*0.5), mathPoints.inPoint]), new THREE.LineBasicMaterial({ color: 0xef4444, linewidth: 2 })));
+                        el.btnNext.disabled = false; el.instruction.innerHTML = "入射线确定。请点击【下一步】观察折射。";
+                    }
+                } 
+            }
+        }
+
+        function onPointerMove(event) {
+            mouse.x = (event.clientX / window.innerWidth) * 2 - 1; mouse.y = -(event.clientY / window.innerHeight) * 2 + 1;
+            raycaster.setFromCamera(mouse, camera);
+
+            if (isDraggingGlass) {
+                const target = new THREE.Vector3(); raycaster.ray.intersectPlane(new THREE.Plane(new THREE.Vector3(0, 1, 0), 0), target);
+                if (target) { glassBlock.position.x = target.x + dragOffset.x; glassBlock.position.z = target.z + dragOffset.y; }
+                el.canvas.className = 'cursor-grabbing'; return;
+            }
+            if (currentStep === 0) el.canvas.className = raycaster.intersectObject(glassBlock).length > 0 ? 'cursor-grab' : 'cursor-pencil';
+            if (!isDraggingProtractor) return;
+
+            // 测量阶段操作
+            const target = new THREE.Vector3();
+            // 在 Z=0.5 纸面平面进行射线碰撞，以获取精确位置
+            raycaster.ray.intersectPlane(new THREE.Plane(new THREE.Vector3(0, 1, 0), -0.5), target);
+            if (target) {
+                if (dragMode === 'translate') {
+                    protractorMesh.position.x = target.x;
+                    protractorMesh.position.z = target.z;
+                } else if (dragMode === 'rotate') {
+                    // 【核心逻辑】：锁定 xy 平面旋转（即 3D 里的 XZ 平面）
+                    // 确保旋转只改变 rotation.y，绝不改变 rotation.x 和 rotation.z
+                    const angle = Math.atan2(target.z - protractorMesh.position.z, target.x - protractorMesh.position.x);
+                    protractorMesh.rotation.y = initialRotationY - (angle - grabAngleOffset);
+                    
+                    // 强制重置倾斜（防御性锁定）
+                    protractorMesh.rotation.x = -Math.PI / 2;
+                    protractorMesh.rotation.z = 0;
+                }
+            }
+        }
+
+        function onPointerUp() {
+            if (isDraggingGlass) { isDraggingGlass = false; controls.enabled = true; while(boundaryGroup.children.length > 0) boundaryGroup.remove(boundaryGroup.children[0]); tracedTop = false; tracedBottom = false; el.btnNext.disabled = true; showToast("玻璃砖已移动，请重新描边", "warning"); updateCursor(); return; }
+            isDraggingProtractor = false; if(!isEyeViewMode) controls.enabled = true; 
+        }
+
+        function flipProtractor() {
+            protractorFlipped = !protractorFlipped;
+            if (protractorMesh) {
+                // 通过 scale.x 的正负来实现左右翻转
+                protractorMesh.scale.x = protractorFlipped ? -1 : 1;
+                showToast(protractorFlipped ? "刻度已水平翻转" : "刻度已恢复默认", "info");
+            }
+        }
+
+        function updateEyeCamera() {
+            if (!mathPoints.outPoint || !isEyeViewMode) return;
+            const vOut = new THREE.Vector2(mathPoints.theoryP3.x - mathPoints.outPoint.x, mathPoints.theoryP3.z - mathPoints.outPoint.z).normalize();
+            const perp = new THREE.Vector2(-vOut.y, vOut.x);
+            const camY = 0.6; const baseEyeX = mathPoints.outPoint.x + vOut.x * 20; const baseEyeZ = mathPoints.outPoint.z + vOut.y * 20;
+            camera.position.set(baseEyeX + perp.x * currentEyeOffset, camY, baseEyeZ + perp.y * currentEyeOffset);
+            camera.lookAt(mathPoints.outPoint.x + perp.x * currentEyeOffset, camY, mathPoints.outPoint.z + perp.y * currentEyeOffset);
+        }
+
+        function placePinInEyeView() {
+            if (Math.abs(currentEyeOffset) > 0.15) return showToast("视差仍然存在！请微调滑块！", "error");
+            if (pinCount === 2) { const pin = createPin('#10b981', 'P3'); pin.position.copy(mathPoints.theoryP3); scene.add(pin); pins.push(pin); pinCount++; showToast("视差消除！已插针 P3。", "success"); el.btnPlacePin.innerHTML = '<i class="fa-solid fa-thumbtack"></i> 插针 P4'; el.btnPlacePin.className = "w-full py-3 bg-emerald-600 text-white rounded-lg font-bold shadow-md text-lg"; } 
+            else if (pinCount === 3) { const pin = createPin('#3b82f6', 'P4'); pin.position.copy(mathPoints.theoryP4); scene.add(pin); pins.push(pin); pinCount++; showToast("插针 P4 完成！", "success"); el.btnNext.disabled = false; el.btnPlacePin.disabled = true; el.btnPlacePin.innerHTML = '<i class="fa-solid fa-check"></i> 操作完成'; el.actionPanel.classList.remove('hidden'); }
+        }
+
+        function drawFinalDiagram() {
+            while(linesGroup.children.length > 0) linesGroup.remove(linesGroup.children[0]); while(textGroup.children.length > 0) textGroup.remove(textGroup.children[0]);
+            const solidRed = new THREE.LineBasicMaterial({ color: 0xef4444, linewidth: 3 }); const solidBlue = new THREE.LineBasicMaterial({ color: 0x3b82f6, linewidth: 3 });
+            const addLabel = (t, x, z, col) => { const cvs = document.createElement('canvas'); cvs.width = 64; cvs.height = 64; const ctx = cvs.getContext('2d'); ctx.fillStyle = col; ctx.font = 'bold 44px sans-serif'; ctx.fillText(t, 10, 40); const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(cvs), depthTest: false })); sp.position.set(x, LINE_Y, z); sp.scale.set(1.5,1.5,1); textGroup.add(sp); };
+            linesGroup.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(mathPoints.p1.x - (mathPoints.inPoint.x - mathPoints.p1.x)*0.5, LINE_Y, mathPoints.p1.z - (mathPoints.inPoint.z - mathPoints.p1.z)*0.5), mathPoints.inPoint]), solidRed));
+            addLabel('O', mathPoints.inPoint.x - 0.6, mathPoints.inPoint.z - 0.4, '#ef4444');
+            linesGroup.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([mathPoints.inPoint, mathPoints.outPoint]), solidBlue));
+            const vOut = new THREE.Vector2(mathPoints.theoryP4.x - mathPoints.theoryP3.x, mathPoints.theoryP4.z - mathPoints.theoryP3.z).normalize();
+            linesGroup.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([mathPoints.outPoint, new THREE.Vector3(mathPoints.outPoint.x + vOut.x * 6, LINE_Y, mathPoints.outPoint.z + vOut.y * 6)]), solidRed));
+            addLabel("O'", mathPoints.outPoint.x + 0.6, mathPoints.outPoint.z + 0.5, '#ef4444');
+            const line = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(mathPoints.inPoint.x, LINE_Y, mathPoints.inPoint.z - 4), new THREE.Vector3(mathPoints.inPoint.x, LINE_Y, mathPoints.inPoint.z + 4)]), new THREE.LineDashedMaterial({ color: 0x64748b, dashSize: 0.3, gapSize: 0.2 }));
+            line.computeLineDistances(); linesGroup.add(line);
+        }
+
+        // 彻底重写量角器：改为物理光学专用的 360度 全圆量角器 (0-90-0-90 布局)
+        function createProtractor() {
+            const canvas = document.createElement('canvas'); canvas.width = 1024; canvas.height = 1024; const ctx = canvas.getContext('2d'); const center = 512, radius = 480;
+            ctx.clearRect(0, 0, 1024, 1024);
+            
+            // 全圆半透明背景，方便看清底下的光路
+            ctx.beginPath(); ctx.arc(center, center, radius, 0, Math.PI * 2); 
+            ctx.fillStyle = 'rgba(255, 255, 255, 0.7)'; ctx.fill(); 
+            ctx.strokeStyle = '#1e293b'; ctx.lineWidth = 4; ctx.stroke();
+            
+            // 内部辅助圆
+            ctx.beginPath(); ctx.arc(center, center, radius - 70, 0, Math.PI * 2); 
+            ctx.strokeStyle = 'rgba(30, 41, 59, 0.15)'; ctx.lineWidth = 2; ctx.stroke();
+
+            // 光学专用十字大交叉线
+            // 水平蓝线 (用于对齐玻璃砖界面 a-a' / b-b')
+            ctx.beginPath(); ctx.moveTo(center - radius, center); ctx.lineTo(center + radius, center); 
+            ctx.strokeStyle = '#3b82f6'; ctx.lineWidth = 2; ctx.stroke();
+            // 垂直红线 (用于对齐法线 N-N')
+            ctx.beginPath(); ctx.moveTo(center, center - radius); ctx.lineTo(center, center + radius); 
+            ctx.strokeStyle = '#ef4444'; ctx.lineWidth = 2; ctx.stroke();
+            
+            // 中心原点黑点
+            ctx.beginPath(); ctx.arc(center, center, 6, 0, Math.PI * 2); ctx.fillStyle = '#1e293b'; ctx.fill();
+
+            ctx.translate(center, center); ctx.textBaseline = 'middle'; ctx.textAlign = 'center';
+            
+            // 绘制 0-360 全圆刻度，并映射为物理读数 0-90-0-90
+            for (let i = 0; i < 360; i++) {
+                ctx.save(); 
+                ctx.rotate((i - 90) * Math.PI / 180); // 让 i=0 指向正上方
+                ctx.beginPath();
+                
+                if (i % 10 === 0) { 
+                    ctx.moveTo(radius - 40, 0); ctx.lineTo(radius, 0); 
+                    ctx.lineWidth = 3; ctx.strokeStyle = '#000'; 
+                    
+                    // 光学读数逻辑转换
+                    let labelVal = 0;
+                    if (i <= 90) labelVal = i;
+                    else if (i <= 180) labelVal = 180 - i;
+                    else if (i <= 270) labelVal = i - 180;
+                    else labelVal = 360 - i;
+
+                    ctx.translate(radius - 60, 0); 
+                    ctx.rotate(-(i - 90) * Math.PI / 180); // 确保文字永远正立不倒转
+                    
+                    // 把 0度 和 90度 标红加粗提示
+                    ctx.fillStyle = (labelVal === 0 || labelVal === 90) ? '#ef4444' : '#0f172a'; 
+                    ctx.font = (labelVal === 0 || labelVal === 90) ? 'bold 28px Arial' : 'bold 24px Arial'; 
+                    ctx.fillText(labelVal.toString(), 0, 0); 
+                }
+                else if (i % 5 === 0) { ctx.moveTo(radius - 25, 0); ctx.lineTo(radius, 0); ctx.lineWidth = 2; ctx.strokeStyle = '#334155'; }
+                else { ctx.moveTo(radius - 15, 0); ctx.lineTo(radius, 0); ctx.lineWidth = 1; ctx.strokeStyle = '#64748b'; }
+                ctx.stroke(); ctx.restore();
+            }
+            
+            protractorMesh = new THREE.Mesh(new THREE.PlaneGeometry(16, 16), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(canvas), transparent: true, side: THREE.DoubleSide, depthTest: false }));
+            protractorMesh.rotation.x = -Math.PI / 2; protractorMesh.position.set(0, 0.5, 0); protractorMesh.renderOrder = 999; scene.add(protractorMesh);
+        }
+
+        function setCameraTopView() { camera.position.set(0, 26, 0); camera.lookAt(0, 0, 0); controls.target.set(0,0,0); controls.update(); }
+        function setCameraIsoView() { camera.position.set(16, 18, 16); camera.lookAt(0, 0, 0); controls.target.set(0,0,0); controls.update(); }
+        function updateCursor() { el.canvas.className = currentStep === 0 ? 'cursor-pencil' : (currentStep === 1 ? 'cursor-pin' : ''); }
+        function showToast(msg, type='info') { const old = el.instruction.innerHTML; el.instruction.innerHTML = `<span class="${type==='error'?'text-red-600':(type==='success'?'text-emerald-600':'text-blue-600')} font-bold animate-pulse text-base">${msg}</span>`; setTimeout(() => { if (el.instruction.innerHTML.includes(msg)) el.instruction.innerHTML = old; }, 3000); }
+        function calculateResult() { const t1 = parseFloat(document.getElementById('input-theta1').value), t2 = parseFloat(document.getElementById('input-theta2').value); if (isNaN(t1)||isNaN(t2)||t2===0) return alert("请输入有效角度！"); const n = Math.sin(t1*Math.PI/180)/Math.sin(t2*Math.PI/180); document.getElementById('result-display').classList.remove('hidden'); document.getElementById('result-n').innerText = n.toFixed(3); const fb = document.getElementById('result-feedback'); if (Math.abs(n-1.5)/1.5<0.05) { fb.innerHTML = "实验成功！计算结果极贴近真实值 1.50"; fb.className="text-sm mt-2 text-emerald-600 font-bold"; } else { fb.innerHTML = "存在误差。请确认读取的是法线夹角。"; fb.className="text-sm mt-2 text-orange-500 font-bold"; } }
+        function onWindowResize() { camera.aspect = window.innerWidth / window.innerHeight; camera.updateProjectionMatrix(); renderer.setSize(window.innerWidth, window.innerHeight); }
+        function animate() { requestAnimationFrame(animate); if (!isEyeViewMode) controls.update(); renderer.render(scene, camera); }
+        init();
+    </script>
+</body>
+</html>

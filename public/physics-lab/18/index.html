@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>动态受力分析：狗拉雪橇 (动画版)</title>
+    <style>
+        body {
+            font-family: 'PingFang SC', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: #eef2f3;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        .container {
+            background: white;
+            padding: 25px;
+            border-radius: 18px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+            text-align: center;
+            width: 90%;
+            max-width: 800px;
+        }
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+        .view-switcher {
+            margin-bottom: 20px;
+            background: #f0f4f8;
+            border-radius: 10px;
+            padding: 5px;
+            display: inline-flex;
+            box-shadow: inset 0 2px 5px rgba(0,0,0,0.08);
+        }
+        .btn-view {
+            padding: 10px 25px;
+            cursor: pointer;
+            border: none;
+            border-radius: 8px;
+            background: transparent;
+            color: #555;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            outline: none;
+        }
+        .btn-view:hover {
+            background: #e0e6ec;
+        }
+        .btn-view.btn-active {
+            background: #3498db;
+            color: white;
+            box-shadow: 0 4px 10px rgba(52, 152, 219, 0.3);
+        }
+        canvas {
+            background: linear-gradient(to bottom, #aee2ff 0%, #d8f0ff 50%, #f0f4f8 100%); /* 天空到雪地背景 */
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+        }
+        .ui-panel {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        .control-group {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            flex-basis: 180px; /* 控制组宽度 */
+        }
+        label {
+            font-size: 15px;
+            margin-bottom: 8px;
+            color: #444;
+            font-weight: 500;
+        }
+        input[type="range"] {
+            width: 100%;
+            -webkit-appearance: none;
+            height: 8px;
+            background: #d3d3d3;
+            outline: none;
+            opacity: 0.7;
+            transition: opacity .2s;
+            border-radius: 5px;
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: #3498db;
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        input[type="range"]::-moz-range-thumb {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: #3498db;
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        .stat {
+            font-family: 'Roboto Mono', monospace;
+            font-weight: 700;
+            color: #e67e22;
+            font-size: 1.1em;
+            margin-left: 8px;
+        }
+        .info-text {
+            font-size: 13px;
+            color: #7f8c8d;
+            max-width: 250px;
+            line-height: 1.6;
+            text-align: left;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>🐕 狗拉雪橇：力的合成 (动画模拟)</h2>
+        <div class="view-switcher">
+            <button id="topViewBtn" class="btn-view btn-active">俯视图 (受力分析)</button>
+            <button id="sideViewBtn" class="btn-view">侧视图 (情景动画)</button>
+        </div>
+
+        <canvas id="sledCanvas" width="700" height="450"></canvas>
+
+        <div class="ui-panel">
+            <div class="control-group">
+                <label>左侧哈士奇角度 (θ1): <span id="v1" class="stat">30°</span></label>
+                <input type="range" id="a1" min="10" max="80" value="30">
+            </div>
+            <div class="control-group">
+                <label>右侧哈士奇角度 (θ2): <span id="v2" class="stat">30°</span></label>
+                <input type="range" id="a2" min="10" max="80" value="30">
+            </div>
+            <div class="info-text">
+                <p><strong>物理洞察：</strong>为了保持雪橇匀速前进，当两只狗拉车的夹角越大时，每只狗需要付出的拉力就越大。</p>
+                <p>在侧视图中，狗会跑动，雪橇在雪地中滑行！</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const canvas = document.getElementById('sledCanvas');
+        const ctx = canvas.getContext('2d');
+        const a1Input = document.getElementById('a1');
+        const a2Input = document.getElementById('a2');
+        const v1Disp = document.getElementById('v1');
+        const v2Disp = document.getElementById('v2');
+        
+        let currentView = 'top'; // 'top' or 'side'
+        let animationFrameId;
+        let animationTime = 0; // 用于控制动画帧
+        let snowOffset = 0; // 用于控制雪地背景滚动
+
+        // --- 绘图辅助函数 ---
+        function drawArrow(x1, y1, x2, y2, color, label) {
+            const headlen = 12;
+            const dx = x2 - x1;
+            const dy = y2 - y1;
+            const angle = Math.atan2(dy, dx);
+            ctx.strokeStyle = color;
+            ctx.fillStyle = color;
+            ctx.lineWidth = 3;
+            ctx.beginPath();
+            ctx.moveTo(x1, y1);
+            ctx.lineTo(x2, y2);
+            ctx.stroke();
+            ctx.beginPath();
+            ctx.moveTo(x2, y2);
+            ctx.lineTo(x2 - headlen * Math.cos(angle - Math.PI / 6), y2 - headlen * Math.sin(angle - Math.PI / 6));
+            ctx.lineTo(x2 - headlen * Math.cos(angle + Math.PI / 6), y2 - headlen * Math.sin(angle + Math.PI / 6));
+            ctx.closePath();
+            ctx.fill();
+            ctx.font = "bold 16px Arial";
+            ctx.fillText(label, x2 + (dx > 0 ? 10 : -30), y2 - 10);
+        }
+
+        // 绘制哈士奇 (带简单跑动动画)
+        function drawDog(x, y, color, isRightFacing, animPhase) {
+            ctx.save();
+            ctx.translate(x, y);
+            if (!isRightFacing) ctx.scale(-1, 1); // 左右翻转
+
+            const legPhase1 = Math.sin(animPhase * 0.2) * 10; // 前后腿交替
+            const legPhase2 = Math.sin(animPhase * 0.2 + Math.PI) * 10; // 反相
+
+            // 身体
+            ctx.fillStyle = "#95a5a6";
+            ctx.beginPath();
+            ctx.ellipse(0, -10, 35, 15, 0, 0, Math.PI * 2);
+            ctx.fill();
+
+            // 头部
+            ctx.fillStyle = "#7f8c8d";
+            ctx.beginPath();
+            ctx.arc(30, -25, 18, 0, Math.PI * 2);
+            ctx.fill();
+            // 眼睛
+            ctx.fillStyle = "black";
+            ctx.beginPath();
+            ctx.arc(35, -28, 3, 0, Math.PI * 2);
+            ctx.fill();
+            // 鼻子
+            ctx.beginPath();
+            ctx.arc(45, -20, 4, 0, Math.PI * 2);
+            ctx.fill();
+
+            // 腿1 (前)
+            ctx.fillStyle = "#666";
+            ctx.fillRect(-25 + legPhase1, 0, 10, 30);
+            ctx.fillRect(15 + legPhase2, 0, 10, 30);
+            // 腿2 (后)
+            ctx.fillRect(-15 - legPhase2, 0, 10, 30);
+            ctx.fillRect(25 - legPhase1, 0, 10, 30);
+
+            // 尾巴
+            ctx.strokeStyle = "#7f8c8d";
+            ctx.lineWidth = 5;
+            ctx.beginPath();
+            ctx.moveTo(-35, -15);
+            ctx.quadraticCurveTo(-45, -30, -50, -10);
+            ctx.stroke();
+
+            ctx.restore();
+        }
+
+        // 绘制雪橇
+        function drawSled(x, y) {
+            ctx.fillStyle = "#8e44ad"; // 紫色雪橇
+            ctx.beginPath();
+            ctx.moveTo(x - 50, y + 10);
+            ctx.lineTo(x + 50, y + 10);
+            ctx.lineTo(x + 40, y - 10);
+            ctx.lineTo(x - 40, y - 10);
+            ctx.closePath();
+            ctx.fill();
+
+            ctx.strokeStyle = "#2c3e50"; // 滑板
+            ctx.lineWidth = 5;
+            ctx.beginPath();
+            ctx.moveTo(x - 60, y + 15);
+            ctx.quadraticCurveTo(x - 50, y + 30, x - 40, y + 25);
+            ctx.lineTo(x + 40, y + 25);
+            ctx.quadraticCurveTo(x + 50, y + 30, x + 60, y + 15);
+            ctx.stroke();
+        }
+
+        // 绘制雪地背景
+        function drawSnowBackground() {
+            ctx.fillStyle = "#f8f9fa"; // 雪地颜色
+            ctx.fillRect(0, canvas.height - 100, canvas.width, 100);
+
+            // 绘制雪地纹理（滚动效果）
+            ctx.fillStyle = "rgba(200, 200, 200, 0.3)";
+            for (let i = 0; i < 15; i++) {
+                ctx.beginPath();
+                const x = (i * 80 + snowOffset) % (canvas.width + 80) - 40;
+                const y = canvas.height - 80 + Math.sin(x * 0.05 + snowOffset * 0.01) * 10;
+                ctx.arc(x, y, 15 + Math.random() * 5, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        function render() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            const th1 = a1Input.value * Math.PI / 180;
+            const th2 = a2Input.value * Math.PI / 180;
+            v1Disp.innerText = a1Input.value + "°";
+            v2Disp.innerText = a2Input.value + "°";
+
+            const origin = { x: 350, y: 300 }; // 受力结点（雪橇挂点）
+            const forwardForce = 120; // 预设前进所需的合力
+
+            // 物理计算：分力大小（根据正弦定理）
+            const f1Mag = (forwardForce * Math.sin(th2)) / Math.sin(th1 + th2);
+            const f2Mag = (forwardForce * Math.sin(th1)) / Math.sin(th1 + th2);
+
+            if (currentView === 'top') {
+                // --- 俯视图绘制 ---
+                // 背景：雪地
+                ctx.fillStyle = "#e0f2f7";
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+                ctx.strokeStyle = "#b3e0ed";
+                ctx.lineWidth = 1;
+                for(let i = 0; i < canvas.width; i+=50) {
+                    ctx.beginPath(); ctx.moveTo(i, 0); ctx.lineTo(i-canvas.height/2, canvas.height); ctx.stroke();
+                }
+
+                // 1. 垂直辅助线 (前进方向)
+                ctx.setLineDash([5, 5]);
+                ctx.strokeStyle = "#bdc3c7";
+                ctx.lineWidth = 1;
+                ctx.beginPath(); ctx.moveTo(origin.x, 50); ctx.lineTo(origin.x, origin.y + 100); ctx.stroke();
+                ctx.setLineDash([]);
+
+                // 2. 绘制雪橇
+                drawSled(origin.x, origin.y + 20);
+
+                // 3. 绘制分力箭头 (狗的拉力)
+                // 力的长度与fMag成正比，这里乘以一个比例因子让其在画布上合适
+                const scaleFactor = 1.5; 
+                const f1End = { x: origin.x - f1Mag * scaleFactor * Math.sin(th1), y: origin.y - f1Mag * scaleFactor * Math.cos(th1) };
+                const f2End = { x: origin.x + f2Mag * scaleFactor * Math.sin(th2), y: origin.y - f2Mag * scaleFactor * Math.cos(th2) };
+                
+                drawArrow(origin.x, origin.y, f1End.x, f1End.y, "#3498db", "F1 (左狗)");
+                drawArrow(origin.x, origin.y, f2End.x, f2End.y, "#e67e22", "F2 (右狗)");
+
+                // 4. 合力箭头
+                drawArrow(origin.x, origin.y, origin.x, origin.y - forwardForce * scaleFactor, "#e74c3c", "F合 (雪橇)");
+
+                // 5. 角度标注
+                ctx.strokeStyle = "#999";
+                ctx.lineWidth = 1;
+                ctx.beginPath(); ctx.arc(origin.x, origin.y, 50, -Math.PI/2 - th1, -Math.PI/2); ctx.stroke();
+                ctx.beginPath(); ctx.arc(origin.x, origin.y, 60, -Math.PI/2, -Math.PI/2 + th2); ctx.stroke();
+                ctx.font = "14px Arial";
+                ctx.fillStyle = "#555";
+                ctx.fillText(a1Input.value + "°", origin.x - 40, origin.y - 70);
+                ctx.fillText(a2Input.value + "°", origin.x + 30, origin.y - 80);
+
+                // 绘制结点
+                ctx.fillStyle = "#2c3e50";
+                ctx.beginPath();
+                ctx.arc(origin.x, origin.y, 6, 0, Math.PI * 2);
+                ctx.fill();
+
+            } else {
+                // --- 侧视图绘制 (带动画) ---
+                drawSnowBackground(); // 滚动雪地背景
+                
+                // 绘制雪橇
+                const sledX = canvas.width / 2 - 150;
+                const sledY = canvas.height - 100;
+                drawSled(sledX, sledY);
+                
+                // 绘制狗，根据夹角调整它们的位置（模拟透视和拉力方向）
+                // 角度越大，狗在y轴上分散越大，同时它们为了拉动雪橇，会“前倾”更多
+                const maxSpreadY = 80;
+                const normalizedAngle = (parseFloat(a1Input.value) + parseFloat(a2Input.value)) / (80 + 80); // 归一化角度
+                const dogSpreadY = maxSpreadY * normalizedAngle * 0.8;
+
+                const dog1X = sledX + 150;
+                const dog2X = sledX + 250; 
+                
+                // 左狗 (视角上靠上，模拟更远的狗，因此y值更小)
+                drawDog(dog1X, sledY + 20 - dogSpreadY, "#3498db", true, animationTime);
+                // 右狗 (视角上靠下)
+                drawDog(dog2X, sledY + 20 + dogSpreadY, "#e67e22", true, animationTime + Math.PI); // 相位错开实现交替跑动
+
+                // 绳子
+                ctx.strokeStyle = "#7f8c8d";
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                ctx.moveTo(sledX + 20, sledY);
+                ctx.lineTo(dog1X - 30, sledY + 20 - dogSpreadY -10);
+                ctx.stroke();
+
+                ctx.beginPath();
+                ctx.moveTo(sledX + 20, sledY);
+                ctx.lineTo(dog2X - 30, sledY + 20 + dogSpreadY -10);
+                ctx.stroke();
+
+                // 前进方向箭头
+                drawArrow(sledX + 100, sledY - 30, sledX + 200, sledY - 30, "#e74c3c", "前进");
+            }
+        }
+
+        // --- 动画循环 ---
+        function animate(timestamp) {
+            if (currentView === 'side') {
+                animationTime = timestamp / 100; // 控制动画速度
+                snowOffset = (snowOffset + 1) % canvas.width; // 滚动速度
+            }
+            render();
+            animationFrameId = requestAnimationFrame(animate);
+        }
+
+        function stopAnimation() {
+            if (animationFrameId) {
+                cancelAnimationFrame(animationFrameId);
+                animationFrameId = null;
+            }
+        }
+
+        // --- 事件监听 ---
+        [a1Input, a2Input].forEach(el => el.addEventListener('input', () => {
+            render(); // 角度变化立即渲染
+        }));
+
+        document.getElementById('topViewBtn').onclick = (e) => {
+            stopAnimation(); // 停止动画
+            currentView = 'top';
+            document.querySelectorAll('.btn-view').forEach(b => b.classList.remove('btn-active'));
+            e.target.classList.add('btn-active');
+            render();
+        };
+
+        document.getElementById('sideViewBtn').onclick = (e) => {
+            currentView = 'side';
+            document.querySelectorAll('.btn-view').forEach(b => b.classList.remove('btn-active'));
+            e.target.classList.add('btn-active');
+            // 启动动画循环
+            if (!animationFrameId) {
+                animate(performance.now());
+            }
+        };
+
+        // 初始渲染
+        render();
+    </script>
+</body>
+</html>

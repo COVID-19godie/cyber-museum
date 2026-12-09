@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>类单摆物理仿真 (Rod-String Pendulum)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <style>
+        body { margin: 0; overflow: hidden; background-color: #111827; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        #canvas-container { width: 100vw; height: 100vh; display: block; }
+        
+        .glass-panel {
+            background: rgba(17, 24, 39, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        input[type=range] { -webkit-appearance: none; width: 100%; background: transparent; }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none; height: 16px; width: 16px; border-radius: 50%;
+            background: #3b82f6; cursor: pointer; margin-top: -6px; box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%; height: 4px; cursor: pointer; background: #475569; border-radius: 2px;
+        }
+
+        .custom-checkbox {
+            appearance: none; background-color: #374151; margin: 0; font: inherit; color: currentColor;
+            width: 1.15em; height: 1.15em; border: 1px solid #4b5563; border-radius: 0.15em; display: grid; place-content: center; cursor: pointer;
+        }
+        .custom-checkbox::before {
+            content: ""; width: 0.65em; height: 0.65em; transform: scale(0); transition: 120ms transform ease-in-out;
+            box-shadow: inset 1em 1em #3b82f6; transform-origin: center; clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+        }
+        .custom-checkbox:checked::before { transform: scale(1); }
+    </style>
+</head>
+<body>
+
+<div id="canvas-container"></div>
+
+<!-- 新增：左侧题目面板 -->
+<div id="problem-panel" class="absolute top-4 left-4 w-80 md:w-96 glass-panel text-white p-5 rounded-xl shadow-2xl z-10 flex flex-col gap-3 max-h-[95vh] overflow-y-auto transition-opacity duration-300">
+    <div class="flex justify-between items-center border-b border-gray-600 pb-2">
+        <h2 class="text-xl font-bold text-blue-400">题目描述</h2>
+        <button id="btn-hide-problem" class="text-gray-400 hover:text-white text-sm bg-gray-800 px-2 py-1 rounded">隐藏</button>
+    </div>
+    <div class="text-sm text-gray-200 leading-relaxed space-y-3">
+        <p>12. 在研究单摆运动问题中，某同学受到伽利略研究自由落体运动时用斜面来“冲淡”重力作用的启发，设置了一个如图（请参考右侧3D仿真）所示的“杆线摆”装置：</p>
+        <p>长为 <i class="font-serif italic text-blue-300">l</i> 的轻质细线一端系于铁架台支柱上 <i class="font-serif italic text-blue-300">O</i> 点，另一端系一质量为 <i class="font-serif italic text-blue-300">m</i> 的小球，再用长为 <i class="font-serif italic text-blue-300">L</i> 的轻杆一端顶住小球，另一端垂直顶在铁架台支柱上，同时将铁架台侧倾一定角度 <i class="font-serif italic text-blue-300">&theta;</i>，轻推小球，小球便可以在倾角为 <i class="font-serif italic text-blue-300">&theta;</i> 的平面上来回摆动，形成“类单摆”。不计机械能损耗，重力加速度为 <i class="font-serif italic text-blue-300">g</i>。</p>
+        <div class="bg-gray-800 bg-opacity-60 p-3 rounded border border-gray-600 space-y-3 mt-2">
+            <p>(1) 小球静止于最低点时细线与轻杆对小球的作用力的合力大小为 <span class="text-green-400 font-bold border-b border-green-400 pb-0.5 px-1">mg</span>。</p>
+            <p>(2) 小球在小角度摆动过程中，当偏离最低点的距离为 <i class="font-serif italic text-blue-300">x</i> 时，其回复力大小为 <span class="text-green-400 font-bold border-b border-green-400 pb-0.5 px-1">mgx&middot;sin&theta; / L</span>。此杆线摆相当于摆长为 <span class="text-green-400 font-bold border-b border-green-400 pb-0.5 px-1">L</span>，重力加速度为 <span class="text-green-400 font-bold border-b border-green-400 pb-0.5 px-1">g&middot;sin&theta;</span> 的单摆。与正常单摆类比，可得到此杆线摆做简谐运动时周期为 <span class="text-green-400 font-bold border-b border-green-400 pb-0.5 px-1 whitespace-nowrap">2&pi;&radic;(L / g&middot;sin&theta;)</span>。</p>
+        </div>
+    </div>
+</div>
+
+<!-- 新增：显示题目按钮（默认隐藏） -->
+<button id="btn-show-problem" class="hidden absolute top-4 left-4 glass-panel text-white px-4 py-2 rounded-lg shadow-xl z-10 hover:bg-gray-700 transition duration-200 font-semibold border border-gray-600">
+    显示题目描述
+</button>
+
+<!-- 浮动控制面板 -->
+<div class="absolute top-4 right-4 w-80 glass-panel text-white p-5 rounded-xl shadow-2xl z-10 flex flex-col gap-4">
+    <div>
+        <h1 class="text-xl font-bold text-blue-400 mb-1">类单摆物理仿真</h1>
+        <p class="text-xs text-gray-400">修正版：严谨的矢量合成与辅助线</p>
+    </div>
+
+    <div class="space-y-3">
+        <div>
+            <div class="flex justify-between text-sm mb-1">
+                <label>支柱侧倾角 θ (°)</label>
+                <span id="val-theta" class="font-mono text-blue-300">30.0</span>
+            </div>
+            <input type="range" id="slider-theta" min="5" max="85" step="0.5" value="30">
+        </div>
+        <div>
+            <div class="flex justify-between text-sm mb-1">
+                <label>轻杆长度 L (m)</label>
+                <span id="val-length" class="font-mono text-blue-300">1.0</span>
+            </div>
+            <input type="range" id="slider-length" min="0.5" max="2.0" step="0.1" value="1.0">
+        </div>
+        <div>
+            <div class="flex justify-between text-sm mb-1">
+                <label>初始偏角 α (°)</label>
+                <span id="val-alpha" class="font-mono text-blue-300">20.0</span>
+            </div>
+            <input type="range" id="slider-alpha" min="5" max="45" step="1" value="20">
+        </div>
+    </div>
+
+    <div class="flex items-center gap-2 mt-1 bg-gray-800 bg-opacity-60 p-2 rounded-lg border border-gray-600">
+        <input type="checkbox" id="cb-forces" class="custom-checkbox" checked>
+        <label for="cb-forces" class="text-sm font-semibold cursor-pointer text-blue-200">显示实时受力分析</label>
+    </div>
+
+    <!-- 修正后的力学图例 -->
+    <div id="force-legend" class="text-xs space-y-1.5 bg-black bg-opacity-40 p-3 rounded border border-gray-700">
+        <div class="font-semibold text-gray-300 mb-1 border-b border-gray-600 pb-1">真实受力 (隔离体法)：</div>
+        <div class="flex items-center gap-2"><span class="w-3 h-3 rounded bg-red-500"></span> 重力 G (恒定向下)</div>
+        <div class="flex items-center gap-2"><span class="w-3 h-3 rounded bg-blue-500"></span> 细线拉力 T (沿线向支点)</div>
+        <div class="flex items-center gap-2"><span class="w-3 h-3 rounded bg-green-500"></span> 轻杆弹力 N (沿杆动态变化)</div>
+        
+        <div class="font-semibold text-gray-300 mt-2 mb-1 border-b border-gray-600 pb-1">运动学结果：</div>
+        <div class="flex items-center gap-2"><span class="w-3 h-3 rounded bg-fuchsia-500"></span> <b>合外力 F_net</b> (提供回复力与向心力)</div>
+        <div class="flex items-center gap-2"><span class="w-3 h-3 rounded bg-orange-500"></span> <b>回复力 F_restore</b> (沿轨迹切向)</div>
+        <div class="flex items-center gap-2"><span class="w-4 h-1 bg-green-400"></span> 运动轨迹与平衡位置</div>
+    </div>
+
+    <div class="flex gap-2 mt-1">
+        <button id="btn-toggle" class="flex-1 bg-blue-600 hover:bg-blue-500 text-white py-2 rounded-lg font-semibold transition duration-200">
+            暂停
+        </button>
+        <button id="btn-reset" class="flex-1 bg-gray-600 hover:bg-gray-500 text-white py-2 rounded-lg font-semibold transition duration-200">
+            重置
+        </button>
+    </div>
+</div>
+
+<script>
+window.onload = function() {
+    // === 新增：UI 面板切换逻辑 ===
+    const panelProblem = document.getElementById('problem-panel');
+    const btnHideProblem = document.getElementById('btn-hide-problem');
+    const btnShowProblem = document.getElementById('btn-show-problem');
+
+    btnHideProblem.addEventListener('click', () => {
+        panelProblem.classList.add('hidden');
+        btnShowProblem.classList.remove('hidden');
+    });
+
+    btnShowProblem.addEventListener('click', () => {
+        panelProblem.classList.remove('hidden');
+        btnShowProblem.classList.add('hidden');
+    });
+
+    // === 物理参数 ===
+    const G = 9.8; 
+    let thetaDeg = 30; 
+    let L = 10; 
+    let initAlphaDeg = 20; 
+    
+    let phi = initAlphaDeg * Math.PI / 180; 
+    let omega = 0; 
+    let isPlaying = true;
+    let showForces = true;
+    let lastTime = performance.now();
+
+    // === Three.js 初始化 ===
+    const container = document.getElementById('canvas-container');
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.Fog(0x111827, 20, 120);
+
+    const camera = new THREE.PerspectiveCamera(40, window.innerWidth / window.innerHeight, 0.1, 1000);
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(window.devicePixelRatio);
+    renderer.shadowMap.enabled = true;
+    container.appendChild(renderer.domElement);
+
+    const ambientLight = new THREE.AmbientLight(0xffffff, 0.5);
+    scene.add(ambientLight);
+    const dirLight = new THREE.DirectionalLight(0xffffff, 0.9);
+    dirLight.position.set(20, 50, 20);
+    dirLight.castShadow = true;
+    scene.add(dirLight);
+
+    // === 场景物体 ===
+    const gridHelper = new THREE.GridHelper(60, 60, 0x374151, 0x1f2937);
+    scene.add(gridHelper);
+
+    const pillarHeight = 28;
+    const pillarGeo = new THREE.CylinderGeometry(0.3, 0.3, pillarHeight, 16);
+    pillarGeo.translate(0, pillarHeight/2, 0); 
+    const pillarMat = new THREE.MeshStandardMaterial({ color: 0x9ca3af, metalness: 0.6 });
+    const pillar = new THREE.Mesh(pillarGeo, pillarMat);
+    scene.add(pillar);
+
+    // 小球 (半透明以便观察内部箭头起点)
+    const ballGeo = new THREE.SphereGeometry(1.2, 32, 32);
+    const ballMat = new THREE.MeshStandardMaterial({ color: 0xe5e7eb, transparent: true, opacity: 0.6, roughness: 0.2 });
+    const ball = new THREE.Mesh(ballGeo, ballMat);
+    scene.add(ball);
+
+    // 杆与线
+    const rodGeo = new THREE.CylinderGeometry(0.15, 0.15, 1, 8);
+    const rodMat = new THREE.MeshStandardMaterial({ color: 0xeab308 }); 
+    const rod = new THREE.Mesh(rodGeo, rodMat);
+    scene.add(rod);
+
+    const stringMat = new THREE.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.7 });
+    const stringGeo = new THREE.BufferGeometry();
+    const stringLine = new THREE.Line(stringGeo, stringMat);
+    scene.add(stringLine);
+
+    // 摆动平面指示器
+    const planeGeo = new THREE.CircleGeometry(L * 1.25, 64);
+    const planeMat = new THREE.MeshBasicMaterial({ color: 0x3b82f6, transparent: true, opacity: 0.1, side: THREE.DoubleSide, depthWrite: false });
+    const swingPlane = new THREE.Mesh(planeGeo, planeMat);
+    scene.add(swingPlane);
+
+    // === 还原考题原图的参考辅助线 ===
+    const refLinesGroup = new THREE.Group();
+    const dashMat = new THREE.LineDashedMaterial({ color: 0x9ca3af, dashSize: 0.8, gapSize: 0.4 });
+    // 竖直虚线
+    const vertGeo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0, -5, 0), new THREE.Vector3(0, 25, 0)]);
+    const vertLine = new THREE.Line(vertGeo, dashMat);
+    vertLine.computeLineDistances();
+    // 水平虚线
+    const horizGeo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(-10, 0, 0), new THREE.Vector3(10, 0, 0)]);
+    const horizLine = new THREE.Line(horizGeo, dashMat);
+    horizLine.computeLineDistances();
+    refLinesGroup.add(vertLine);
+    refLinesGroup.add(horizLine);
+    scene.add(refLinesGroup);
+
+    // 平衡位置虚影
+    const ghostBallMat = new THREE.MeshBasicMaterial({ color: 0x4ade80, transparent: true, opacity: 0.2, wireframe: true });
+    const ghostBall = new THREE.Mesh(ballGeo, ghostBallMat);
+    scene.add(ghostBall);
+
+    // 运动轨迹线
+    const trajMat = new THREE.LineBasicMaterial({ color: 0x4ade80, transparent: true, opacity: 0.6 });
+    const trajGeo = new THREE.BufferGeometry();
+    const trajLine = new THREE.Line(trajGeo, trajMat);
+    scene.add(trajLine);
+
+    // === 受力分析箭头组 ===
+    const forceGroup = new THREE.Group();
+    // 调整了初始化时的箭头头部大小 (headLength: 0.8, headWidth: 0.4)
+    const arrowGravity = new THREE.ArrowHelper(new THREE.Vector3(0,-1,0), new THREE.Vector3(), 5, 0xef4444, 0.8, 0.4); 
+    const arrowTension = new THREE.ArrowHelper(new THREE.Vector3(0,1,0), new THREE.Vector3(), 5, 0x3b82f6, 0.8, 0.4); 
+    const arrowRod = new THREE.ArrowHelper(new THREE.Vector3(1,0,0), new THREE.Vector3(), 5, 0x10b981, 0.8, 0.4);     
+    // 合力与回复力稍微粗一点点 (headLength: 1.0, headWidth: 0.5)
+    const arrowNet = new THREE.ArrowHelper(new THREE.Vector3(), new THREE.Vector3(), 5, 0xd946ef, 1.0, 0.5); 
+    const arrowRestore = new THREE.ArrowHelper(new THREE.Vector3(), new THREE.Vector3(), 5, 0xf97316, 1.0, 0.5); 
+    
+    forceGroup.add(arrowGravity);
+    forceGroup.add(arrowTension);
+    forceGroup.add(arrowRod);
+    forceGroup.add(arrowNet);
+    forceGroup.add(arrowRestore);
+    scene.add(forceGroup);
+
+    // === 摄像机控制 ===
+    let isDragging = false;
+    let camAngleX = Math.PI / 6; // 初始视角更接近考题正视图
+    let camAngleY = Math.PI / 2.5;
+    let camRadius = 45;
+    let prevMouse = { x: 0, y: 0 };
+
+    function updateCamera() {
+        camAngleY = Math.max(0.1, Math.min(Math.PI / 2 - 0.05, camAngleY));
+        camera.position.x = camRadius * Math.sin(camAngleY) * Math.sin(camAngleX);
+        camera.position.z = camRadius * Math.sin(camAngleY) * Math.cos(camAngleX);
+        camera.position.y = camRadius * Math.cos(camAngleY) + 10;
+        camera.lookAt(0, 10, 0);
+    }
+    updateCamera();
+
+    renderer.domElement.addEventListener('mousedown', (e) => { isDragging = true; prevMouse = { x: e.offsetX, y: e.offsetY }; });
+    renderer.domElement.addEventListener('mousemove', (e) => {
+        if (isDragging) {
+            camAngleX -= (e.offsetX - prevMouse.x) * 0.01;
+            camAngleY -= (e.offsetY - prevMouse.y) * 0.01;
+            updateCamera();
+            prevMouse = { x: e.offsetX, y: e.offsetY };
+        }
+    });
+    renderer.domElement.addEventListener('mouseup', () => isDragging = false);
+    renderer.domElement.addEventListener('mouseleave', () => isDragging = false);
+    renderer.domElement.addEventListener('wheel', (e) => {
+        camRadius += e.deltaY * 0.05;
+        camRadius = Math.max(20, Math.min(80, camRadius));
+        updateCamera();
+    });
+
+    function updateCylinderBetweenPoints(cylinder, pt1, pt2) {
+        const distance = pt1.distanceTo(pt2);
+        cylinder.scale.set(1, distance, 1);
+        cylinder.position.copy(pt2.clone().add(pt1).divideScalar(2));
+        cylinder.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), pt2.clone().sub(pt1).normalize());
+    }
+
+    // === 核心：更新模型与矢量计算 ===
+    function updateModel() {
+        const thetaRad = thetaDeg * Math.PI / 180;
+        pillar.rotation.z = -thetaRad; 
+        const u = new THREE.Vector3(Math.sin(thetaRad), Math.cos(thetaRad), 0); // 支柱方向
+
+        const attachHeight = 12; 
+        const topHeight = 25;    
+        const C = u.clone().multiplyScalar(attachHeight); 
+        const O = u.clone().multiplyScalar(topHeight);    
+        
+        // 放置辅助线到 C 点
+        refLinesGroup.position.copy(C);
+
+        const g_vec = new THREE.Vector3(0, -1, 0);
+        const g_proj = g_vec.clone().sub(u.clone().multiplyScalar(g_vec.dot(u)));
+        let v2 = g_proj.clone().normalize(); // 斜面向下
+        if (v2.lengthSq() < 0.001) v2 = new THREE.Vector3(1, 0, 0); 
+        const v1 = new THREE.Vector3().crossVectors(u, v2).normalize(); // 水平切向
+
+        // 更新平衡位置虚影
+        ghostBall.position.copy(C.clone().add(v2.clone().multiplyScalar(L)));
+
+        // 更新运动轨迹弧线
+        const trajPoints = [];
+        const maxPhi = initAlphaDeg * Math.PI / 180;
+        const segments = 40;
+        for(let i = 0; i <= segments; i++) {
+            const angle = -maxPhi + (2 * maxPhi * i / segments);
+            const r_traj = v2.clone().multiplyScalar(L * Math.cos(angle)).add(v1.clone().multiplyScalar(L * Math.sin(angle)));
+            trajPoints.push(C.clone().add(r_traj));
+        }
+        trajGeo.setFromPoints(trajPoints);
+
+        // 当前小球位置 P
+        const r_vec = v2.clone().multiplyScalar(L * Math.cos(phi)).add(v1.clone().multiplyScalar(L * Math.sin(phi)));
+        const P = C.clone().add(r_vec);
+        ball.position.copy(P);
+
+        updateCylinderBetweenPoints(rod, C, P);
+        stringGeo.setFromPoints([O, P]);
+
+        swingPlane.position.copy(C);
+        swingPlane.quaternion.setFromUnitVectors(new THREE.Vector3(0, 0, 1), u);
+
+        // --- 严谨的纯矢量受力分析 ---
+        if (showForces) {
+            const W_vis = 8; // 将重力箭头基准长度从 12 缩小到 8
+            const vec_G = new THREE.Vector3(0, -W_vis, 0); // 真实的重力矢量
+            
+            // 力的方向单位向量
+            const dir_T = O.clone().sub(P).normalize(); // 拉力方向
+            const dir_N = P.clone().sub(C).normalize(); // 杆弹力法向 (向外为正)
+
+            // 根据物理约束求解拉力 T 和弹力 N 的大小
+            // 约束1：合力在支柱方向(u)的分量必须为0，小球才能保持在圆周平面内
+            // vec_G·u + T_mag*(dir_T·u) + N_mag*(dir_N·u) = 0
+            // 因为 dir_N 垂直于 u，所以 dir_N·u = 0
+            const dot_Tu = dir_T.dot(u);
+            const T_mag = Math.abs(vec_G.dot(u) / (Math.abs(dot_Tu) < 0.0001 ? 1 : dot_Tu));
+
+            // 约束2：合力在法向(dir_N)的分量必须提供向心力 (-m*v^2/R)
+            const m_vis = W_vis / G; 
+            const F_centripetal = m_vis * omega * omega * L; 
+            // vec_G·dir_N + T_mag*(dir_T·dir_N) + N_mag = -F_centripetal
+            const N_mag = -F_centripetal - vec_G.dot(dir_N) - T_mag * dir_T.dot(dir_N);
+
+            // 构造真实的受力矢量
+            const vec_T = dir_T.clone().multiplyScalar(T_mag);
+            const vec_N = dir_N.clone().multiplyScalar(N_mag);
+
+            // 计算合外力矢量
+            const vec_Net = new THREE.Vector3().add(vec_G).add(vec_T).add(vec_N);
+
+            // 更新箭头渲染 (同时调整动态更新时的箭头头部尺寸)
+            arrowGravity.position.copy(P);
+            arrowGravity.setDirection(new THREE.Vector3(0, -1, 0));
+            arrowGravity.setLength(W_vis, 0.8, 0.4);
+
+            arrowTension.position.copy(P);
+            arrowTension.setDirection(dir_T);
+            arrowTension.setLength(T_mag, 0.8, 0.4);
+
+            arrowRod.position.copy(P);
+            if (N_mag >= 0) {
+                arrowRod.setDirection(dir_N);
+                arrowRod.setLength(N_mag, 0.8, 0.4);
+            } else {
+                arrowRod.setDirection(dir_N.clone().negate());
+                arrowRod.setLength(-N_mag, 0.8, 0.4);
+            }
+
+            arrowNet.position.copy(P);
+            if (vec_Net.length() > 0.1) {
+                arrowNet.setDirection(vec_Net.clone().normalize());
+                arrowNet.setLength(vec_Net.length(), 1.0, 0.5);
+            } else {
+                arrowNet.setLength(0.01, 0, 0); // 极小值避免报错
+            }
+
+            // --- 新增：计算并显示切向回复力 ---
+            // 1. 计算轨迹在当前位置的切线方向
+            const dir_tangent = v1.clone().multiplyScalar(Math.cos(phi)).sub(v2.clone().multiplyScalar(Math.sin(phi))).normalize();
+            // 2. 回复力即为合外力在切线方向的投影
+            const restore_mag = vec_Net.dot(dir_tangent);
+            const vec_Restore = dir_tangent.clone().multiplyScalar(restore_mag);
+
+            arrowRestore.position.copy(P);
+            if (vec_Restore.length() > 0.1) {
+                arrowRestore.setDirection(vec_Restore.clone().normalize());
+                arrowRestore.setLength(vec_Restore.length(), 1.0, 0.5);
+            } else {
+                arrowRestore.setLength(0.01, 0, 0);
+            }
+        }
+    }
+
+    function animate() {
+        requestAnimationFrame(animate);
+        
+        const now = performance.now();
+        let dt = (now - lastTime) / 1000;
+        lastTime = now;
+        if(dt > 0.1) dt = 0.1; 
+
+        if (isPlaying) {
+            const thetaRad = thetaDeg * Math.PI / 180;
+            const g_eff = G * Math.sin(thetaRad);
+            const realL = L / 10; 
+            
+            const a = - (g_eff / realL) * Math.sin(phi);
+            omega += a * dt;
+            phi += omega * dt;
+        }
+
+        updateModel();
+        renderer.render(scene, camera);
+    }
+
+    // === UI 事件 ===
+    const cbForces = document.getElementById('cb-forces');
+    const forceLegend = document.getElementById('force-legend');
+    
+    cbForces.addEventListener('change', (e) => {
+        showForces = e.target.checked;
+        forceGroup.visible = showForces;
+        forceLegend.style.opacity = showForces ? '1' : '0.3';
+        ball.material.opacity = showForces ? 0.6 : 1.0;
+        if (!isPlaying) updateModel(); 
+    });
+
+    const s_theta = document.getElementById('slider-theta');
+    const s_length = document.getElementById('slider-length');
+    const s_alpha = document.getElementById('slider-alpha');
+    const btnToggle = document.getElementById('btn-toggle');
+    const btnReset = document.getElementById('btn-reset');
+
+    function resetSimulation() {
+        thetaDeg = parseFloat(s_theta.value);
+        L = parseFloat(s_length.value) * 10; 
+        initAlphaDeg = parseFloat(s_alpha.value);
+        
+        phi = initAlphaDeg * Math.PI / 180;
+        omega = 0;
+        
+        document.getElementById('val-theta').innerText = thetaDeg.toFixed(1);
+        document.getElementById('val-length').innerText = (L/10).toFixed(1);
+        document.getElementById('val-alpha').innerText = initAlphaDeg.toFixed(1);
+        
+        updateModel();
+    }
+
+    s_theta.addEventListener('input', resetSimulation);
+    s_length.addEventListener('input', resetSimulation);
+    s_alpha.addEventListener('input', resetSimulation);
+    btnReset.addEventListener('click', resetSimulation);
+    
+    btnToggle.addEventListener('click', () => {
+        isPlaying = !isPlaying;
+        btnToggle.innerText = isPlaying ? "暂停" : "继续";
+        btnToggle.className = isPlaying 
+            ? "flex-1 bg-blue-600 hover:bg-blue-500 text-white py-2 rounded-lg font-semibold" 
+            : "flex-1 bg-green-600 hover:bg-green-500 text-white py-2 rounded-lg font-semibold";
+    });
+
+    window.addEventListener('resize', () => {
+        camera.aspect = window.innerWidth / window.innerHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+
+    resetSimulation();
+    animate();
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<svg width="900" height="620" viewBox="0 0 900 620" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow-black" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#111"/>
+    </marker>
+    <marker id="arrow-blue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#1565c0"/>
+    </marker>
+    <marker id="arrow-red" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#c62828"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/>
+    </marker>
+    <style>
+      .label { font: 26px "Noto Serif SC", "Source Han Serif SC", serif; fill: #111; }
+      .small { font: 22px "Noto Serif SC", "Source Han Serif SC", serif; fill: #111; }
+      .math { font: 26px "Times New Roman", serif; fill: #111; font-style: italic; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="900" height="620" fill="#fff"/>
+  <text x="40" y="55" class="label">单摆受力分析图（含摆角 θ）</text>
+
+  <!-- Pivot and support -->
+  <line x1="120" y1="90" x2="520" y2="90" stroke="#111" stroke-width="6"/>
+  <circle cx="320" cy="90" r="8" fill="#111"/>
+  <text x="338" y="99" class="small">O</text>
+
+  <!-- Equilibrium line -->
+  <line x1="320" y1="90" x2="320" y2="470" stroke="#666" stroke-width="2.5" stroke-dasharray="10 10"/>
+  <text x="336" y="300" class="small">平衡位置</text>
+
+  <!-- String and bob at angle -->
+  <line x1="320" y1="90" x2="470" y2="420" stroke="#111" stroke-width="4"/>
+  <circle cx="470" cy="420" r="28" fill="#f5f5f5" stroke="#111" stroke-width="4"/>
+  <text x="460" y="428" class="small">m</text>
+
+  <!-- Angle arc theta -->
+  <path d="M320 170 A80 80 0 0 1 358 160" fill="none" stroke="#111" stroke-width="3"/>
+  <text x="355" y="185" class="math">θ</text>
+
+  <!-- Tension T (toward pivot along string) -->
+  <line x1="470" y1="420" x2="360" y2="178" stroke="#1565c0" stroke-width="4" marker-end="url(#arrow-blue)"/>
+  <text x="372" y="250" class="small" fill="#1565c0">T</text>
+
+  <!-- Gravity mg (downward) -->
+  <line x1="470" y1="420" x2="470" y2="535" stroke="#c62828" stroke-width="4" marker-end="url(#arrow-red)"/>
+  <text x="486" y="500" class="small" fill="#c62828">mg</text>
+
+  <!-- Tangential restoring force Ft -->
+  <line x1="470" y1="420" x2="405" y2="450" stroke="#2e7d32" stroke-width="4" marker-end="url(#arrow-green)"/>
+  <text x="376" y="480" class="small" fill="#2e7d32">F<tspan baseline-shift="sub" font-size="16">t</tspan> = mg sinθ</text>
+
+  <!-- Component hint -->
+  <line x1="470" y1="420" x2="430" y2="330" stroke="#999" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="438" y="332" class="small" fill="#666">mg cosθ（径向分量）</text>
+
+  <!-- Formula area -->
+  <rect x="545" y="120" width="320" height="340" rx="14" ry="14" fill="#fafafa" stroke="#d0d0d0" stroke-width="2"/>
+  <text x="570" y="170" class="small">切向回复力：</text>
+  <text x="570" y="210" class="math">F<tspan baseline-shift="sub" font-size="18">t</tspan> = -mg sinθ</text>
+  <text x="570" y="265" class="small">小角近似：</text>
+  <text x="570" y="305" class="math">sinθ ≈ θ</text>
+  <text x="570" y="360" class="small">线性化后：</text>
+  <text x="570" y="400" class="math">F<tspan baseline-shift="sub" font-size="18">t</tspan> ≈ -mgθ</text>
+
+  <text x="40" y="585" class="small" fill="#444">
+    注：负号表示回复力始终指向平衡位置。
+  </text>
+</svg>

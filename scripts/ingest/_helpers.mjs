@@ -27,6 +27,7 @@ export const BRANCH_META = {
   instruments: { labelZh: '精密科学仪器', tag: 'Instruments', archivePrefix: '科学仪器档案' },
   bioscience: { labelZh: '生命科学与博物', tag: 'Bioscience', archivePrefix: '生命科学档案' },
   algorithms: { labelZh: '数学与算法演进', tag: 'Algorithms', archivePrefix: '算法演进档案' },
+  physics: { labelZh: '物理学定律与实验', tag: 'Physics', archivePrefix: '物理档案' },
 };
 
 export function getBranchMeta(branch) {

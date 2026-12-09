@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>牛顿第三定律 - 完美对称挂钩演示</title>
+    <style>
+        /* 页面基础样式 */
+        body {
+            font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            user-select: none; /* 防止拖动时选中文本 */
+        }
+
+        h2 { color: #333; margin-bottom: 10px; }
+        p.hint { color: #666; margin-bottom: 40px; font-size: 14px; background: #fff; padding: 5px 15px; border-radius: 15px; }
+
+        /* 实验台容器 */
+        #stage {
+            position: relative;
+            width: 1000px;
+            height: 250px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: center; /* 初始居中 */
+            align-items: center;
+            overflow: hidden;
+        }
+
+        /* 标尺背景线 */
+        .grid-line {
+            position: absolute;
+            top: 0; bottom: 0; width: 1px;
+            background: #f0f0f0;
+            z-index: 0;
+        }
+
+        /* --- 测力计组件容器 --- */
+        /* 这是一个包装器，包含：拉环-壳体-挂钩 */
+        .dynamometer-wrapper {
+            position: absolute; /* 绝对定位，由JS控制位置 */
+            display: flex;
+            align-items: center;
+            height: 100px;
+            z-index: 10;
+            transition: transform 0.05s linear; /* 简单的平滑 */
+        }
+
+        /* --- 1. 拉环 (最外侧) --- */
+        .ring {
+            width: 40px;
+            height: 40px;
+            border: 4px solid #555;
+            border-radius: 50%;
+            background: #fff;
+            cursor: ew-resize; /* 左右拖动光标 */
+            flex-shrink: 0;
+            z-index: 20;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            color: #999;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .ring:active { background: #eef; border-color: #007bff; color: #007bff; }
+
+        /* --- 2. 测力计壳体 (中间) --- */
+        .body {
+            position: relative;
+            width: 240px;
+            height: 70px;
+            background: linear-gradient(to bottom, #f9f9f9, #e6e6e6);
+            border: 2px solid #666;
+            border-radius: 4px;
+            margin: 0 5px; /* 与拉环和挂钩的间距 */
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+        }
+
+        /* 刻度槽 */
+        .scale-slot {
+            position: relative;
+            width: 200px; /* 内部槽宽 */
+            height: 20px;
+            background: #333;
+            margin: 0 auto;
+            border-radius: 2px;
+        }
+
+        /* 指针 */
+        .pointer {
+            position: absolute;
+            top: -5px;
+            width: 4px;
+            height: 30px;
+            background: #e74c3c;
+            box-shadow: 0 0 3px rgba(231, 76, 60, 0.8);
+            z-index: 5;
+        }
+
+        /* 读数显示 */
+        .readout {
+            position: absolute;
+            top: -35px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-weight: bold;
+            font-size: 18px;
+            color: #e74c3c;
+        }
+
+        /* --- 3. 挂钩系统 (最内侧) --- */
+        /* 挂钩杆：可伸缩的部分 */
+        .hook-rod {
+            height: 6px;
+            background: #888;
+            flex-shrink: 0;
+            width: 20px; /* 初始长度，JS会动态改变这个值 */
+            position: relative;
+        }
+
+        /* 钩头：固定的C形 */
+        .hook-head {
+            position: absolute;
+            width: 16px;
+            height: 24px;
+            border: 4px solid #666;
+            box-sizing: border-box;
+            background: transparent;
+        }
+
+        /* === 左侧测力计特定样式 === */
+        /* 正常排列：拉环 -> 壳体 -> 挂钩 */
+        #scale-left {
+            flex-direction: row; 
+        }
+        /* 左测力计的刻度：0在右边（靠近挂钩），10在左边 */
+        #scale-left .scale-slot {
+            /* 刻度线JS生成 */
+        }
+        /* 左挂钩头：开口向下，像个 C */
+        #scale-left .hook-head {
+            right: -12px; /* 接在杆子末端 */
+            top: -12px;   /* 向上偏一点 */
+            border-bottom: none; /* 开口 */
+            border-radius: 12px 12px 0 0; /* 拱形 */
+            transform: rotate(90deg); /* 旋转成 C 形扣住对方 */
+        }
+        #scale-left .pointer {
+            right: 0; /* 初始在右边 (0刻度) */
+        }
+
+        /* === 右侧测力计特定样式 (关键：镜像对称) === */
+        /* 反向排列：挂钩 <- 壳体 <- 拉环 */
+        /* 使用 row-reverse 让HTML结构和左边一样，但显示相反 */
+        #scale-right {
+            flex-direction: row-reverse; 
+        }
+        /* 右挂钩头：开口向上，扣住左边的 */
+        #scale-right .hook-head {
+            left: -12px; /* 接在杆子末端 */
+            top: -6px;   /* 向下偏一点，为了视觉错位咬合 */
+            border-top: none; 
+            border-radius: 0 0 12px 12px; /* U形 */
+            transform: rotate(90deg);
+        }
+        #scale-right .pointer {
+            left: 0; /* 初始在左边 (0刻度) */
+        }
+
+        /* 刻度线通用 */
+        .tick { position: absolute; width: 1px; height: 10px; background: #bbb; top: 0; }
+        .tick.long { height: 18px; background: #fff; }
+
+    </style>
+</head>
+<body>
+
+    <h2>牛顿第三定律：互锁挂钩演示</h2>
+    <p class="hint">🎯 拖动左右两端的拉环。中间的钩子会相互咬合，示数始终相等。</p>
+
+    <div id="stage">
+        <script>for(let i=1;i<20;i++) document.write(`<div class="grid-line" style="left:${i*50}px"></div>`)</script>
+
+        <div id="scale-left" class="dynamometer-wrapper">
+            <div class="ring" id="ring-left">拉</div>
+            <div class="body">
+                <div class="readout" id="val-left">0.0N</div>
+                <div class="scale-slot" id="slot-left">
+                    <div class="pointer" id="ptr-left"></div>
+                </div>
+            </div>
+            <div class="hook-rod" id="rod-left">
+                <div class="hook-head"></div>
+            </div>
+        </div>
+
+        <div id="scale-right" class="dynamometer-wrapper">
+            <div class="ring" id="ring-right">拉</div>
+            <div class="body">
+                <div class="readout" id="val-right">0.0N</div>
+                <div class="scale-slot" id="slot-right">
+                    <div class="pointer" id="ptr-right"></div>
+                </div>
+            </div>
+            <div class="hook-rod" id="rod-right">
+                <div class="hook-head"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // === 配置常量 ===
+        const MAX_FORCE = 10.0;
+        const PIXELS_PER_N = 20; // 20px 代表 1N
+        const SLOT_WIDTH = 200;  // 刻度槽长度
+        
+        // 组件固有宽度 (不含伸长的杆)
+        // 拉环(40+边框4+margin) + 壳体(240+边框4+margin) ≈ 300px
+        const FIXED_WIDTH = 48 + 254; 
+        const MIN_ROD_LEN = 20; // 挂钩杆的最短长度
+        
+        // 两个拉环中心点之间的"零力距离"
+        // 当力为0时，左右两套组件紧紧挨着
+        // 左组件长 + 右组件长 + 两个杆长
+        // 这里我们简化计算：只要设定一个最小间距，小于这个间距就算0N
+        const MIN_DISTANCE = 650; 
+
+        // === DOM 元素 ===
+        const scaleLeft = document.getElementById('scale-left');
+        const scaleRight = document.getElementById('scale-right');
+        const ptrLeft = document.getElementById('ptr-left');
+        const ptrRight = document.getElementById('ptr-right');
+        const rodLeft = document.getElementById('rod-left');
+        const rodRight = document.getElementById('rod-right');
+        const valLeft = document.getElementById('val-left');
+        const valRight = document.getElementById('val-right');
+        const stage = document.getElementById('stage');
+
+        // === 状态 ===
+        // 初始居中
+        const stageCenter = 500;
+        let leftRingX = stageCenter - (MIN_DISTANCE / 2);
+        let rightRingX = stageCenter + (MIN_DISTANCE / 2);
+
+        // === 1. 初始化刻度线 ===
+        function createTicks(container, isLeftScale) {
+            for(let i=0; i<=MAX_FORCE; i++) {
+                let x = i * PIXELS_PER_N;
+                let tick = document.createElement('div');
+                tick.className = `tick ${i%1===0?'long':''}`;
+                
+                // 关键：决定0刻度在哪里
+                // 左表：挂钩在右，受力时杆变长，指针相对于壳向右移。
+                // 但我们的指针是绝对定位的。
+                // 简化模型：
+                // 左表：0刻度在最右侧(靠近挂钩)。受力时，指针向左移(相对于槽)。
+                // 不，真实模型是：壳被拉走，弹簧拉长，指针连着挂钩留在原地。
+                // 所以相对于壳，指针是向挂钩方向移动。
+                
+                if(isLeftScale) {
+                    // 左表：0在右边
+                    tick.style.right = x + 'px';
+                } else {
+                    // 右表：0在左边
+                    tick.style.left = x + 'px';
+                }
+                container.appendChild(tick);
+            }
+        }
+        createTicks(document.getElementById('slot-left'), true);
+        createTicks(document.getElementById('slot-right'), false);
+
+        // === 2. 物理引擎 ===
+        function updatePhysics() {
+            // 计算当前距离
+            let currentDist = rightRingX - leftRingX;
+            
+            // 距离限制
+            if(currentDist < MIN_DISTANCE) currentDist = MIN_DISTANCE;
+
+            // 计算力
+            let totalExtension = currentDist - MIN_DISTANCE;
+            let force = totalExtension / (PIXELS_PER_N * 2); // 两个弹簧分担
+            if(force > MAX_FORCE) {
+                force = MAX_FORCE;
+                // 限制最大视觉距离，防止拉出屏幕太远
+                totalExtension = MAX_FORCE * PIXELS_PER_N * 2;
+                // 修正 currentDist 以配合最大力
+                // 但为了手感，允许拉远，只锁读数也可以。这里我们锁一下视觉。
+                currentDist = MIN_DISTANCE + totalExtension;
+                // 这里的逻辑有点复杂，为了简单，我们只锁读数
+            }
+
+            // 更新读数
+            valLeft.innerText = force.toFixed(1) + ' N';
+            valRight.innerText = force.toFixed(1) + ' N';
+
+            // --- 视觉更新 ---
+            
+            // 1. 定位整个测力计组件
+            // 左组件的 left = 左环位置
+            scaleLeft.style.left = (leftRingX - 20) + 'px'; // -20是拉环半径补偿
+            
+            // 右组件的 left = 右环位置 - 组件总宽？
+            // 不，因为我们用了 row-reverse，右组件的坐标系比较特别
+            // 我们直接控制 wrapper 的位置。
+            // 右环位置 rightRingX。组件总宽是不定的（因为杆在变长）。
+            // 计算中心点：
+            let centerX = leftRingX + (currentDist / 2);
+            
+            // 单个杆的伸长量
+            let singleExtension = totalExtension / 2;
+            let rodLength = MIN_ROD_LEN + singleExtension;
+
+            // 设置杆长
+            rodLeft.style.width = rodLength + 'px';
+            rodRight.style.width = rodLength + 'px';
+
+            // 重新计算定位：
+            // 左组件位置不用动，flex布局会自动把变长的杆顶向中间。
+            // 唯一需要注意的是指针。
+            
+            // 指针移动逻辑：
+            // 左表：指针向右移 (离0刻度越远)
+            // 0刻度在右边。指针初始在右边。受力时，指针向左移（相对于槽）？
+            // 让我们看CSS：
+            // 左表 0刻度设在 style.right=0。
+            // 初始指针 right=0。
+            // 受力 force -> extension。
+            // 指针应该向左跑？ 
+            // 真实物理：挂钩被拉出，指针连着挂钩。壳被拉走。指针相对于壳向“挂钩端”移动。
+            // 所以指针 right 应该增加？不，是指针离壳底越来越远。
+            // 修正：指针 right = extension。
+            ptrLeft.style.right = (singleExtension) + 'px';
+
+            // 右表：镜像同理
+            // 0刻度在左边 (style.left=0). 
+            // 指针 left = extension.
+            ptrRight.style.left = (singleExtension) + 'px';
+
+
+            // 右组件定位：
+            // 因为是 absolute，且内部是 row-reverse (拉环在最右)。
+            // 所以 wrapper 的 left 应该是：右拉环位置 - (拉环宽 + 壳宽 + 杆宽)
+            // 稍微有点麻烦，不如直接定位右拉环的位置？
+            // 更简单的方法：
+            // 左组件 right edge = center point.
+            // 右组件 left edge = center point.
+            // 左组件 width = auto (flex).
+            // 我们手动计算右组件的 style.left
+            
+            // 组件实际宽度 = 40(环) + 250(壳) + rodLength
+            let componentWidth = 44 + 254 + rodLength; 
+            
+            // 修正：scaleLeft 的 left 已经在上面设了。
+            // scaleRight 的 left：
+            scaleRight.style.left = (rightRingX - componentWidth + 20) + 'px'; 
+        }
+
+
+        // === 3. 拖拽交互 ===
+        let dragTarget = null;
+        let startX = 0;
+        let startRingX = 0;
+
+        function startDrag(e, type) {
+            dragTarget = type;
+            startX = e.clientX;
+            startRingX = (type === 'left') ? leftRingX : rightRingX;
+            document.body.style.cursor = 'ew-resize';
+        }
+
+        document.getElementById('ring-left').addEventListener('mousedown', (e) => startDrag(e, 'left'));
+        document.getElementById('ring-right').addEventListener('mousedown', (e) => startDrag(e, 'right'));
+
+        document.addEventListener('mousemove', (e) => {
+            if(!dragTarget) return;
+            
+            let delta = e.clientX - startX;
+            let newPos = startRingX + delta;
+            
+            if(dragTarget === 'left') {
+                // 限制不能超过右边
+                if(newPos > rightRingX - MIN_DISTANCE) newPos = rightRingX - MIN_DISTANCE;
+                if(newPos < 20) newPos = 20;
+                leftRingX = newPos;
+            } else {
+                // 限制不能超过左边
+                if(newPos < leftRingX + MIN_DISTANCE) newPos = leftRingX + MIN_DISTANCE;
+                if(newPos > 980) newPos = 980;
+                rightRingX = newPos;
+            }
+            updatePhysics();
+        });
+
+        document.addEventListener('mouseup', () => {
+            dragTarget = null;
+            document.body.style.cursor = 'default';
+        });
+
+        // 初始化一次
+        updatePhysics();
+
+    </script>
+</body>
+</html>

@@ -303,6 +303,47 @@ export const BRANCH_TIMELINES: Record<string, BranchEraSlice[]> = {
       narrative: 'MoE 混合专家、长上下文与 DeepSeek-R1 纯强化学习驱动的自发思维链涌现，开启开源推理大模型纪元。',
     },
   ],
+
+  physics: [
+    {
+      id: 'phys-ancient-1687',
+      label: '古典自然哲学与牛顿力学体系',
+      spanLabel: '古代 – 1799',
+      maxYear: 1799,
+      narrative: '阿基米德杠杆浮力、伽利略斜面自由落体与牛顿《自然哲学的数学原理》，确立经典力学与万有引力定律。',
+    },
+    {
+      id: 'phys-1800-1899',
+      label: '热力学、电磁统一与统计物理',
+      spanLabel: '1800 – 1899',
+      minYear: 1800,
+      maxYear: 1899,
+      narrative: '卡诺循环与热力学定律、法拉第电磁感应、麦克斯韦方程组统一光电磁，玻尔兹曼建立统计熵基石。',
+    },
+    {
+      id: 'phys-1900-1945',
+      label: '相对论与量子力学革命',
+      spanLabel: '1900 – 1945',
+      minYear: 1900,
+      maxYear: 1945,
+      narrative: '普朗克能量子、爱因斯坦狭义/广义相对论、玻尔原子、海森堡与薛定谔量子力学重构人类时空与微观认知。',
+    },
+    {
+      id: 'phys-1946-1999',
+      label: '标准模型、凝聚态与量子信息萌芽',
+      spanLabel: '1946 – 1999',
+      minYear: 1946,
+      maxYear: 1999,
+      narrative: 'BCS 超导理论、贝尔不等式检验量子纠缠、夸克与电弱统一标准模型，物理学走向高精度实验与器件革命。',
+    },
+    {
+      id: 'phys-2000-plus',
+      label: '希格斯、引力波与拓扑量子前沿',
+      spanLabel: '2000 – 至今',
+      minYear: 2000,
+      narrative: '希格斯玻色子发现、LIGO 首次直接探测引力波、高温超导与量子纠错，继续追问暗物质与万物理论。',
+    },
+  ],
 };
 
 export interface AlgorithmDomainTimeline {

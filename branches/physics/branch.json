@@ -1,0 +1,14 @@
+{
+  "id": "physics",
+  "code": "PHYS",
+  "order": 7,
+  "accent": "#0284c7",
+  "name": {
+    "zh": "物理学定律与实验",
+    "en": "Physics & Fundamental Laws"
+  },
+  "tagline": {
+    "zh": "从阿基米德浮力、牛顿力学、麦克斯韦方程、相对论与量子力学，到双缝干涉、LIGO 引力波与标准模型",
+    "en": "From Archimedes, Newton, Maxwell, Relativity & Quantum Mechanics to Double-Slit, LIGO & Standard Model"
+  }
+}

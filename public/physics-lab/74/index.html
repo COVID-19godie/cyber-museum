@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>应用一：检查表面的平整程度 - 3D仿真实验</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- 引入 OrbitControls -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <style>
+        body { margin: 0; overflow: hidden; background-color: #f3f4f6; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        #app-container { display: flex; height: 100vh; flex-direction: column; }
+        #header { background: white; padding: 1rem 2rem; box-shadow: 0 2px 4px rgba(0,0,0,0.1); z-index: 10; }
+        #main-content { display: flex; flex: 1; overflow: hidden; }
+        #view-3d-container { flex: 1; position: relative; border-right: 2px solid #e5e7eb; }
+        #view-2d-container { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #ffffff; position: relative; }
+        canvas { display: block; }
+        #pattern-canvas { border-radius: 50%; box-shadow: 0 10px 25px rgba(0,0,0,0.1); border: 2px solid #ef4444; width: 400px; height: 400px; }
+        .control-panel { position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); background: rgba(255, 255, 255, 0.95); padding: 1.5rem; border-radius: 1rem; box-shadow: 0 10px 25px rgba(0,0,0,0.2); width: 90%; max-width: 800px; display: flex; gap: 2rem; align-items: center; z-index: 20; backdrop-filter: blur(5px); }
+        .control-group { flex: 1; display: flex; flex-direction: column; gap: 0.5rem; }
+        .label-text { font-size: 0.875rem; font-weight: 600; color: #374151; }
+        input[type="range"] { width: 100%; accent-color: #ef4444; }
+        
+        /* 响应式调整 */
+        @media (max-width: 768px) {
+            #main-content { flex-direction: column; }
+            #view-3d-container { height: 50vh; border-right: none; border-bottom: 2px solid #e5e7eb; }
+            #pattern-canvas { width: 250px; height: 250px; }
+            .control-panel { flex-direction: column; bottom: 10px; padding: 1rem; gap: 1rem; width: 95%; height: 30vh; overflow-y: auto;}
+        }
+
+        .annotation { position: absolute; background: rgba(255,255,255,0.8); padding: 4px 8px; border-radius: 4px; font-size: 12px; font-weight: bold; pointer-events: none; }
+    </style>
+</head>
+<body>
+
+<div id="app-container">
+    <div id="header">
+        <h1 class="text-2xl font-bold text-gray-800">应用一：检查表面的平整程度 <span class="text-sm font-normal text-gray-500 ml-2">薄膜干涉与光线追踪仿真</span></h1>
+        <p class="text-gray-600 text-sm mt-1" id="dynamic-desc">如果被检表面是平的，产生的干涉条纹就是平行的。调节下方控件观察不同表面形貌带来的干涉条纹变化。</p>
+    </div>
+
+    <div id="main-content">
+        <!-- 左侧 3D 视图 -->
+        <div id="view-3d-container">
+            <div class="absolute top-4 left-4 bg-white/80 px-3 py-1 rounded shadow text-sm font-bold z-10">3D光路与物理结构图 (可拖拽旋转)</div>
+            <div id="canvas-3d"></div>
+            <!-- 3D视图标注 -->
+            <div id="label-light" class="annotation text-red-600 border border-red-200">单色光</div>
+            <div id="label-top" class="annotation text-gray-700">标准样板</div>
+            <div id="label-spacer" class="annotation text-green-700 border border-green-200" style="background: rgba(220,252,231,0.9)">薄片</div>
+            <div id="label-bottom" class="annotation text-blue-700 border border-blue-200">被检测平面</div>
+        </div>
+
+        <!-- 右侧 2D 视图 -->
+        <div id="view-2d-container">
+            <div class="absolute top-4 left-4 bg-white/80 px-3 py-1 rounded shadow text-sm font-bold z-10">显微镜观测视图 (干涉条纹)</div>
+            <canvas id="pattern-canvas" width="500" height="500"></canvas>
+            <div class="mt-6 text-center text-gray-700">
+                <p class="font-bold text-lg" id="result-text">当前表面：绝对平整</p>
+                <p class="text-sm mt-1">等厚干涉：条纹反映了空气层的厚度分布</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 控制面板 -->
+    <div class="control-panel">
+        <div class="control-group">
+            <label class="label-text">被测表面状态 (被检测平面)</label>
+            <div class="flex gap-4 mt-1">
+                <label class="flex items-center gap-1 cursor-pointer">
+                    <input type="radio" name="surfaceType" value="flat" checked onchange="updateSimulation()"> 平整 (图甲/乙)
+                </label>
+                <label class="flex items-center gap-1 cursor-pointer">
+                    <input type="radio" name="surfaceType" value="bump" onchange="updateSimulation()"> 局部凸起 (图丙)
+                </label>
+                <label class="flex items-center gap-1 cursor-pointer">
+                    <input type="radio" name="surfaceType" value="dent" onchange="updateSimulation()"> 局部凹陷
+                </label>
+            </div>
+        </div>
+
+        <div class="control-group">
+            <label class="label-text">薄片厚度 (调整空气楔角)</label>
+            <div class="flex items-center gap-2">
+                <span class="text-xs text-gray-500">薄</span>
+                <input type="range" id="wedge-angle" min="1" max="20" value="8" oninput="updateSimulation()">
+                <span class="text-xs text-gray-500">厚</span>
+            </div>
+        </div>
+
+        <div class="control-group">
+            <label class="label-text">光源波长 (颜色)</label>
+            <div class="flex items-center gap-2">
+                <span class="text-xs text-blue-500">400nm</span>
+                <input type="range" id="wavelength" min="400" max="700" value="650" oninput="updateSimulation()" style="background: linear-gradient(to right, blue, green, red);">
+                <span class="text-xs text-red-500">700nm</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // --- 物理参数配置 ---
+    const config = {
+        lambda: 650e-9, // 波长 (米)，默认红光 650nm
+        length: 0.05,   // 样板长度 (米), 5cm
+        wedgeHeight: 8 * 1e-6, // 右侧薄片引起的空气层高度变化 (米)
+        defectHeightMax: 0.4 * 1e-6, // 缺陷最大高度 (米) - 大约半个波长，导致明显的条纹弯曲
+        defectRadius: 0.01, // 缺陷半径 (米)
+        surfaceType: 'flat', // 'flat', 'bump', 'dent'
+        // 3D 渲染缩放比例（为了肉眼可见，高度方向进行夸张）
+        scale3D: { x: 100, y: 1000000, z: 100 } 
+    };
+
+    // --- 2D 视图逻辑 (干涉条纹计算) ---
+    const canvas2D = document.getElementById('pattern-canvas');
+    const ctx = canvas2D.getContext('2d');
+    const width = canvas2D.width;
+    const height = canvas2D.height;
+    const imageData = ctx.createImageData(width, height);
+
+    // 将波长转换为RGB颜色，用于条纹渲染
+    function wavelengthToRGB(wavelengthNm) {
+        let r, g, b;
+        if (wavelengthNm >= 380 && wavelengthNm < 440) { r = -(wavelengthNm - 440) / (440 - 380); g = 0.0; b = 1.0; }
+        else if (wavelengthNm >= 440 && wavelengthNm < 490) { r = 0.0; g = (wavelengthNm - 440) / (490 - 440); b = 1.0; }
+        else if (wavelengthNm >= 490 && wavelengthNm < 510) { r = 0.0; g = 1.0; b = -(wavelengthNm - 510) / (510 - 490); }
+        else if (wavelengthNm >= 510 && wavelengthNm < 580) { r = (wavelengthNm - 510) / (580 - 510); g = 1.0; b = 0.0; }
+        else if (wavelengthNm >= 580 && wavelengthNm < 645) { r = 1.0; g = -(wavelengthNm - 645) / (645 - 580); b = 0.0; }
+        else if (wavelengthNm >= 645 && wavelengthNm <= 780) { r = 1.0; g = 0.0; b = 0.0; }
+        else { r = 0.0; g = 0.0; b = 0.0; }
+        return { r: r * 255, g: g * 255, b: b * 255 };
+    }
+
+    // 计算被测表面在某一点的高度偏移
+    function getDefectOffset(x, y) {
+        if (config.surfaceType === 'flat') return 0;
+        
+        // 物理坐标转换 (以中心为原点)
+        let cx = config.length / 2;
+        let cy = config.length / 2;
+        let px = (x / width) * config.length;
+        let py = (y / height) * config.length;
+        
+        let r = Math.sqrt((px - cx)**2 + (py - cy)**2);
+        if (r > config.defectRadius) return 0;
+        
+        // 使用余弦钟形曲线平滑过渡
+        let shape = (Math.cos(r * Math.PI / config.defectRadius) + 1) / 2;
+        let offset = shape * config.defectHeightMax;
+        
+        return config.surfaceType === 'bump' ? offset : -offset;
+    }
+
+    function renderInterferencePattern() {
+        const baseRGB = wavelengthToRGB(config.lambda * 1e9);
+        const theta = config.wedgeHeight / config.length; // 空气楔角
+        
+        for (let y = 0; y < height; y++) {
+            for (let x = 0; x < width; x++) {
+                // 物理X坐标 (空气薄层厚度方向)
+                let px = (x / width) * config.length;
+                
+                // 1. 基准空气层厚度 (线性增加，薄片在右侧)
+                let d_base = px * theta;
+                
+                // 2. 考虑表面缺陷后的实际空气层厚度
+                // 凸起时(offset>0)，空气层变薄；凹陷时(offset<0)，空气层变厚
+                let defect = getDefectOffset(x, y);
+                let d = d_base - defect; 
+                
+                if (d < 0) d = 0;
+
+                // 3. 计算光程差与相位差 (考虑半波损失)
+                // 底部反射从光疏(空气)到光密(玻璃)，有半波损失 (相差π)
+                let deltaPhase = (4 * Math.PI * d) / config.lambda + Math.PI;
+                
+                // 4. 计算干涉强度 (0 到 1)
+                // I = 2I0 * (1 + cos(deltaPhase)) -> 归一化为 (1+cos)/2
+                let intensity = (Math.cos(deltaPhase) + 1) / 2;
+                
+                // 映射为图像颜色：明条纹亮色，暗条纹背景色
+                // 为了清晰模拟图示（白底红线），我们反转它：强干涉处为红，弱为白
+                // 让线条细锐一点，使用幂次
+                let sharpness = Math.pow(intensity, 1.5);
+                
+                let index = (y * width + x) * 4;
+                imageData.data[index + 0] = 255; // R
+                imageData.data[index + 1] = 255 * (1 - sharpness) + baseRGB.g * sharpness * 0.1; // G
+                imageData.data[index + 2] = 255 * (1 - sharpness) + baseRGB.b * sharpness * 0.1; // B
+                imageData.data[index + 3] = 255; // Alpha
+            }
+        }
+        ctx.putImageData(imageData, 0, 0);
+    }
+
+
+    // --- 3D 视图逻辑 (Three.js 光路仿真) ---
+    const container3D = document.getElementById('view-3d-container');
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color('#f3f4f6');
+    
+    const camera = new THREE.PerspectiveCamera(45, container3D.clientWidth / container3D.clientHeight, 0.1, 1000);
+    camera.position.set(0, 5, 8);
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+    renderer.setSize(container3D.clientWidth, container3D.clientHeight);
+    container3D.appendChild(renderer.domElement);
+
+    const controls = new THREE.OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.target.set(0, 0, 0);
+
+    // 光照
+    const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+    scene.add(ambientLight);
+    const dirLight = new THREE.DirectionalLight(0xffffff, 0.5);
+    dirLight.position.set(5, 10, 5);
+    scene.add(dirLight);
+
+    // 材质
+    const glassMaterial = new THREE.MeshPhysicalMaterial({
+        color: 0xffffff, transmission: 0.9, opacity: 1, metalness: 0, roughness: 0.1, ior: 1.5, side: THREE.DoubleSide
+    });
+    const bottomMaterial = new THREE.MeshStandardMaterial({
+        color: 0xdddddd, metalness: 0.5, roughness: 0.2, side: THREE.DoubleSide
+    });
+    const spacerMaterial = new THREE.MeshBasicMaterial({ color: 0x22c55e }); // 绿色薄片
+
+    // 模型组
+    const setupGroup = new THREE.Group();
+    scene.add(setupGroup);
+
+    // 被检测平面 (底部)
+    const baseGeometry = new THREE.PlaneGeometry(6, 6, 128, 128); // 高细分以便变形
+    baseGeometry.rotateX(-Math.PI / 2);
+    const bottomPlate = new THREE.Mesh(baseGeometry, bottomMaterial);
+    bottomPlate.position.y = -0.5;
+    setupGroup.add(bottomPlate);
+
+    // 标准样板 (顶部)
+    const topGeometry = new THREE.BoxGeometry(6, 0.2, 6);
+    const topPlate = new THREE.Mesh(topGeometry, glassMaterial);
+    // 旋转支点移到左侧边缘
+    topGeometry.translate(0, 0.1, 0); 
+    const topPivot = new THREE.Group();
+    topPivot.position.set(-3, -0.5, 0); // 左侧边缘，正好在底板上方
+    topPlate.position.set(3, 0, 0); // 相对支点偏移回来
+    topPivot.add(topPlate);
+    setupGroup.add(topPivot);
+
+    // 薄片 (Spacer)
+    const spacerMesh = new THREE.Mesh(new THREE.BoxGeometry(0.5, 1, 6), spacerMaterial);
+    spacerMesh.position.set(2.75, -0.5, 0); // 放在右侧
+    setupGroup.add(spacerMesh);
+
+    // 光线追踪动画对象
+    let rayLines = [];
+    const rayGroup = new THREE.Group();
+    setupGroup.add(rayGroup);
+
+    // 构建光线
+    function buildRays(baseRGB) {
+        // 清除旧光线
+        while(rayGroup.children.length > 0){ 
+            rayGroup.remove(rayGroup.children[0]); 
+        }
+        rayLines = [];
+
+        const rayColor = new THREE.Color(`rgb(${Math.round(baseRGB.r)}, ${Math.round(baseRGB.g)}, ${Math.round(baseRGB.b)})`);
+        // 入射光用虚线
+        const materialDashed = new THREE.LineDashedMaterial({ color: rayColor, dashSize: 0.1, gapSize: 0.1 });
+        // 缝隙内光路微弱透明
+        const materialFaint = new THREE.LineBasicMaterial({ color: rayColor, transparent: true, opacity: 0.3 });
+
+        // 增加采样光线数量，以展示出完整的明暗周期交替
+        const numRays = 8;
+        for (let i = 0; i < numRays; i++) {
+            // 将 x 坐标均匀分布在 -2.5 到 2.5 之间
+            const x = -2.5 + i * (5.0 / (numRays - 1));
+            
+            // --- 1. 计算该位置真实的物理光程差和干涉强度 ---
+            // 将 3D 坐标映射回物理及 2D 坐标系
+            let normalizedX = (x + 3) / 6;
+            let px = normalizedX * config.length;
+            let theta = config.wedgeHeight / config.length;
+            let d_base = px * theta;
+
+            let imgX = normalizedX * width;
+            let imgY = height / 2;
+            let defect = getDefectOffset(imgX, imgY);
+            let d = d_base - defect;
+            if (d < 0) d = 0;
+
+            // 相位差 = 路径差引起的相位 + 底面反射的半波损失(π)
+            let deltaPhase = (4 * Math.PI * d) / config.lambda + Math.PI;
+            // 干涉强度 (归一化为 0 到 1)
+            let intensity = (Math.cos(deltaPhase) + 1) / 2;
+
+            // --- 2. 绘制光路及干涉波浪 ---
+            let y_start1 = topPivot.position.y + 0.1 + (x+3)*Math.tan(topPivot.rotation.z); // 顶板下表面
+            let bottomY = -0.5 + get3DDefectHeight(x, 0); // 底板上表面
+
+            // 2.1 入射光 (向下直线)
+            const inGeo = new THREE.BufferGeometry().setFromPoints([
+                new THREE.Vector3(x - 0.08, 4.5, 0),
+                new THREE.Vector3(x - 0.08, y_start1, 0)
+            ]);
+            const inLine = new THREE.Line(inGeo, materialDashed);
+            inLine.computeLineDistances();
+            rayGroup.add(inLine);
+
+            const inArrow = new THREE.Mesh(new THREE.ConeGeometry(0.06, 0.15, 8), new THREE.MeshBasicMaterial({color: rayColor}));
+            inArrow.position.set(x - 0.08, 3.0, 0);
+            inArrow.rotation.z = Math.PI; // 箭头向下
+            rayGroup.add(inArrow);
+
+            // 2.2 空气层内的反射光路 (微弱直线)
+            const gapGeo = new THREE.BufferGeometry().setFromPoints([
+                new THREE.Vector3(x - 0.08, y_start1, 0),
+                new THREE.Vector3(x, bottomY, 0), 
+                new THREE.Vector3(x + 0.08, y_start1, 0) 
+            ]);
+            const gapLine = new THREE.Line(gapGeo, materialFaint);
+            rayGroup.add(gapLine);
+
+            // 2.3 干涉后的出射光波 (核心：用正弦波浪的振幅表现干涉)
+            // 根据波的叠加原理 A_result = 2A * cos(Δφ/2)
+            let maxAmplitude = 0.18;
+            let waveAmplitude = maxAmplitude * Math.cos(deltaPhase / 2); 
+            let k_vis = 2 * Math.PI / 0.8; // 视觉上的空间频率
+
+            let wavePts = [];
+            for (let y = y_start1; y <= 4.0; y += 0.02) {
+                let waveX = x + 0.08 + waveAmplitude * Math.sin(k_vis * (y - y_start1));
+                wavePts.push(new THREE.Vector3(waveX, y, 0));
+            }
+            const waveGeo = new THREE.BufferGeometry().setFromPoints(wavePts);
+            // 振幅越大（相长干涉），线条越亮越清晰
+            const waveMat = new THREE.LineBasicMaterial({
+                color: rayColor,
+                transparent: true,
+                opacity: 0.2 + 0.8 * intensity 
+            });
+            const waveLine = new THREE.Line(waveGeo, waveMat);
+            rayGroup.add(waveLine);
+
+            const outArrow = new THREE.Mesh(new THREE.ConeGeometry(0.06, 0.15, 8), new THREE.MeshBasicMaterial({color: rayColor, transparent: true, opacity: 0.2 + 0.8 * intensity}));
+            outArrow.position.set(x + 0.08, 3.5, 0);
+            rayGroup.add(outArrow);
+
+            // 2.4 顶部强度指示器 (模拟观测切面)
+            // 外圈始终存在，表示观测位置
+            const ringGeo = new THREE.RingGeometry(0.14, 0.16, 16);
+            const ringMat = new THREE.MeshBasicMaterial({color: rayColor, transparent: true, opacity: 0.3, side: THREE.DoubleSide});
+            const ring = new THREE.Mesh(ringGeo, ringMat);
+            ring.position.set(x + 0.08, 4.3, 0);
+            rayGroup.add(ring);
+
+            // 内圈实心：透明度完全由计算出的干涉强度(intensity)决定
+            const fillGeo = new THREE.CircleGeometry(0.14, 16);
+            const fillMat = new THREE.MeshBasicMaterial({color: rayColor, transparent: true, opacity: intensity, side: THREE.DoubleSide});
+            const fill = new THREE.Mesh(fillGeo, fillMat);
+            fill.position.set(x + 0.08, 4.3, 0);
+            rayGroup.add(fill);
+        }
+
+        // --- 3. 动态添加界面上的图例提示 (仅执行一次) ---
+        if(!document.getElementById('interference-tip')) {
+            const tip = document.createElement('div');
+            tip.id = 'interference-tip';
+            tip.className = 'absolute top-12 left-4 bg-white/95 p-3 rounded shadow text-xs text-gray-700 pointer-events-none z-10 border border-blue-100';
+            tip.innerHTML = `
+                <div class="font-bold mb-1 text-blue-600 flex items-center gap-1">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    如何观察 3D 干涉？
+                </div>
+                <ul class="list-disc pl-4 space-y-1 mt-1">
+                    <li><b>波浪振幅：</b>出射波振幅巨大，代表<b class="text-red-500">相长干涉</b>(亮)</li>
+                    <li><b>波浪平坦：</b>变成一条直线，代表<b class="text-gray-500">相消干涉</b>(暗)</li>
+                    <li><b>顶部圆盘：</b>被填满的代表显微镜下的明条纹</li>
+                </ul>
+            `;
+            document.getElementById('view-3d-container').appendChild(tip);
+        }
+    }
+
+    // 获取3D空间中的缺陷高度 (为了视觉效果放大)
+    function get3DDefectHeight(x, z) {
+        if (config.surfaceType === 'flat') return 0;
+        
+        // 将3D坐标 (-3 到 3) 映射到 物理坐标计算公式中
+        let r = Math.sqrt(x*x + z*z);
+        let visualRadius = 1.5; // 3D中的缺陷半径
+        if (r > visualRadius) return 0;
+        
+        let shape = (Math.cos(r * Math.PI / visualRadius) + 1) / 2;
+        let offset = shape * 0.4; // 3D视觉高度偏移量
+        
+        return config.surfaceType === 'bump' ? offset : -offset;
+    }
+
+    // 更新3D底板顶点
+    function update3DBottomPlate() {
+        const positions = baseGeometry.attributes.position;
+        for (let i = 0; i < positions.count; i++) {
+            const x = positions.getX(i);
+            const y = positions.getY(i); // 由于之前rotateX了，原生的Y其实是现在的Z方向的坐标，原生的X还是X
+            // 在平面网格中，X对应X，Y对应Z方向(因为旋转)
+            const heightZ = get3DDefectHeight(x, y); 
+            positions.setZ(i, heightZ); // Z方向是垂直表面的法向
+        }
+        baseGeometry.computeVertexNormals();
+        baseGeometry.attributes.position.needsUpdate = true;
+    }
+
+    // 更新 3D 视图布局
+    function update3DLayout() {
+        // 1. 设置顶板角度 (放大视觉效果)
+        // 实际角度极小，这里为了视觉设为1到5度左右
+        const visualAngle = (config.wedgeHeight / (20 * 1e-6)) * 0.05; 
+        topPivot.rotation.z = visualAngle;
+
+        // 2. 调整薄片的高度和位置
+        const h = 6 * Math.tan(visualAngle); // 根据顶板抬起的高度计算薄片视觉高度
+        spacerMesh.scale.set(1, h, 1);
+        spacerMesh.position.y = -0.5 + h / 2;
+
+        // 3. 更新表面形状
+        update3DBottomPlate();
+
+        // 4. 更新光线
+        const baseRGB = wavelengthToRGB(config.lambda * 1e9);
+        buildRays(baseRGB);
+    }
+
+    // 更新标注位置
+    function updateLabels() {
+        const posLight = new THREE.Vector3(-1, 3.5, 0).project(camera);
+        const posTop = new THREE.Vector3(1, topPivot.position.y + 0.3, 0).project(camera);
+        const posSpacer = new THREE.Vector3(3.2, -0.2, 0).project(camera);
+        const posBottom = new THREE.Vector3(1, -0.8, 0).project(camera);
+
+        const w = container3D.clientWidth;
+        const h = container3D.clientHeight;
+
+        document.getElementById('label-light').style.left = `${(posLight.x * .5 + .5) * w}px`;
+        document.getElementById('label-light').style.top = `${-(posLight.y * .5 - .5) * h}px`;
+
+        document.getElementById('label-top').style.left = `${(posTop.x * .5 + .5) * w}px`;
+        document.getElementById('label-top').style.top = `${-(posTop.y * .5 - .5) * h}px`;
+
+        document.getElementById('label-spacer').style.left = `${(posSpacer.x * .5 + .5) * w}px`;
+        document.getElementById('label-spacer').style.top = `${-(posSpacer.y * .5 - .5) * h}px`;
+
+        document.getElementById('label-bottom').style.left = `${(posBottom.x * .5 + .5) * w}px`;
+        document.getElementById('label-bottom').style.top = `${-(posBottom.y * .5 - .5) * h}px`;
+    }
+
+    // 窗口尺寸变化处理
+    window.addEventListener('resize', () => {
+        camera.aspect = container3D.clientWidth / container3D.clientHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(container3D.clientWidth, container3D.clientHeight);
+    });
+
+    // 动画循环
+    function animate() {
+        requestAnimationFrame(animate);
+        controls.update();
+        renderer.render(scene, camera);
+        updateLabels();
+    }
+
+    // --- 主控逻辑 ---
+    function updateSimulation() {
+        // 读取UI输入
+        const surfaceTypeNodes = document.getElementsByName('surfaceType');
+        for (let i = 0; i < surfaceTypeNodes.length; i++) {
+            if (surfaceTypeNodes[i].checked) {
+                config.surfaceType = surfaceTypeNodes[i].value;
+                break;
+            }
+        }
+        
+        config.wedgeHeight = parseFloat(document.getElementById('wedge-angle').value) * 1e-6;
+        config.lambda = parseFloat(document.getElementById('wavelength').value) * 1e-9;
+
+        // 更新文本描述
+        const resultText = document.getElementById('result-text');
+        const descText = document.getElementById('dynamic-desc');
+        if (config.surfaceType === 'flat') {
+            resultText.innerHTML = "当前表面：<span class='text-green-600'>绝对平整</span> (条纹平行)";
+            descText.innerText = "如果被检表面是平的，产生的干涉条纹就是平行的直条纹，如图甲/乙所示。空气层厚度呈线性变化。";
+        } else if (config.surfaceType === 'bump') {
+            resultText.innerHTML = "当前表面：<span class='text-red-600'>局部凸起</span> (条纹向楔角较厚方向弯曲)";
+            descText.innerText = "当表面有凸起时，该处的空气层厚度减小。干涉条纹（等厚线）为了维持相同的厚度条件，会向原本空气层较厚的方向（向右）发生弯曲，如图丙所示。";
+        } else {
+            resultText.innerHTML = "当前表面：<span class='text-blue-600'>局部凹陷</span> (条纹向楔角较薄方向弯曲)";
+            descText.innerText = "当表面有凹陷时，该处的空气层厚度增加。干涉条纹（等厚线）为了维持相同的厚度条件，会向原本空气层较薄的方向（向左）发生弯曲。";
+        }
+
+        // 重新渲染 2D 视图
+        renderInterferencePattern();
+        
+        // 更新 3D 视图
+        update3DLayout();
+    }
+
+    // 初始化运行
+    updateSimulation();
+    animate();
+
+</script>
+</body>
+</html>

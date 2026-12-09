@@ -1,0 +1,23 @@
+{
+  "$schema": "../schemas/claim.schema.json",
+  "id": "physics-thermodynamics-statistical",
+  "branch": "physics",
+  "zone": "thermodynamics-statistical",
+  "source": "Wikidata SPARQL + Science Museum UK + PhET",
+  "scope": "热力学与统计物理（1824–至今）：卡诺循环、热力学四大定律、焦耳热功当量、麦克斯韦-玻尔兹曼分布与相变临界现象",
+  "status": "open",
+  "assignee": "unassigned",
+  "assigneeType": "unassigned",
+  "targetItems": 60,
+  "ingestedItems": 2,
+  "updatedAt": "2026-12-09",
+  "expiresAt": "2027-01-31",
+  "rewardXpEstimate": 280,
+  "acceptanceCriteria": [
+    "仅收录权威开放元数据与实测 HTTPS 200 互动资源，禁止商业版权图库",
+    "与 industrial（瓦特蒸汽机、狄塞尔内燃机）及 algorithms（香农信息熵）建立 lineage 跨分支联动",
+    "若撰写自定义互动物理仿真（widget.tsx），仅限 Google/OpenAI/Anthropic 旗舰模型参与且必须经过人工审核（禁止自动合并）",
+    "通过 npm run validate:archives && npm run build"
+  ],
+  "notes": "物理分支开放众包任务（热力学与统计物理展区）：已有 2 件种子展品，欢迎认领扩展。"
+}

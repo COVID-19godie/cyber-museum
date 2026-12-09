@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>高中物理仿真：空气阻力与收尾速度</title>
+    <style>
+        body { font-family: "Microsoft YaHei", sans-serif; background: #f4f7f6; display: flex; flex-direction: column; align-items: center; padding: 20px; }
+        .container { display: flex; gap: 20px; background: white; padding: 20px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        canvas { border: 1px solid #ccc; border-radius: 4px; background: #fafafa; }
+        .controls { margin-top: 20px; text-align: center; line-height: 2; }
+        .data-panel { font-weight: bold; color: #333; margin-bottom: 10px; }
+        button { padding: 8px 20px; cursor: pointer; background: #2196F3; color: white; border: none; border-radius: 4px; }
+        button:hover { background: #1976D2; }
+    </style>
+</head>
+<body>
+
+    <h2>探究空气阻力：气球下落受力与 $v-t$ 图象</h2>
+    
+    <div class="data-panel">
+        状态：<span id="status" style="color:red">准备释放</span> | 
+        速度 $v$：<span id="speedDisplay">0.00</span> m/s | 
+        阻力 $f$：<span id="dragDisplay">0.00</span> N
+    </div>
+
+    <div class="container">
+        <canvas id="simCanvas" width="300" height="500"></canvas>
+        <canvas id="chartCanvas" width="400" height="500"></canvas>
+    </div>
+
+    <div class="controls">
+        <label>调整气球总重 (mg)：</label>
+        <input type="range" id="weightSlider" min="15" max="50" value="25">
+        <button onclick="resetSim()">重新释放实验</button>
+        <br>
+        <small style="color: #666;">（注：蓝色箭头为浮力，已按教学需求放大显示倍率）</small>
+    </div>
+
+<script>
+    const simCanvas = document.getElementById('simCanvas');
+    const simCtx = simCanvas.getContext('2d');
+    const chartCanvas = document.getElementById('chartCanvas');
+    const chartCtx = chartCanvas.getContext('2d');
+
+    // 物理参数
+    let mg = 25;           // 重力 (可调)
+    const buoyancy = 12;   // 浮力 (固定，设大一点方便观察)
+    const k = 0.4;         // 阻力系数 f = kv^2
+    
+    let y = 50;            // 坐标
+    let v = 0;             // 速度
+    let time = 0;          // 仿真时间
+    let history = [];      // 存储速度历史用于绘图
+    let isRunning = true;
+
+    function drawArrow(ctx, x, y, len, color, label, isUp) {
+        if (Math.abs(len) < 1) return;
+        ctx.beginPath();
+        ctx.strokeStyle = color;
+        ctx.lineWidth = 3;
+        ctx.moveTo(x, y);
+        let endY = isUp ? y - len : y + len;
+        ctx.lineTo(x, endY);
+        // 箭头
+        let head = isUp ? -5 : 5;
+        ctx.lineTo(x - 5, endY - head);
+        ctx.moveTo(x, endY);
+        ctx.lineTo(x + 5, endY - head);
+        ctx.stroke();
+        // 标注
+        ctx.fillStyle = color;
+        ctx.font = "14px Arial";
+        ctx.fillText(label, x + 12, (y + endY) / 2);
+    }
+
+    function drawChart() {
+        chartCtx.clearRect(0, 0, chartCanvas.width, chartCanvas.height);
+        // 画坐标轴
+        chartCtx.beginPath();
+        chartCtx.strokeStyle = "#000";
+        chartCtx.moveTo(40, 40); chartCtx.lineTo(40, 460); // v轴
+        chartCtx.lineTo(380, 460); // t轴
+        chartCtx.stroke();
+        chartCtx.fillText("v (m/s)", 10, 30);
+        chartCtx.fillText("t (s)", 370, 480);
+
+        // 画速度曲线
+        chartCtx.beginPath();
+        chartCtx.strokeStyle = "#E91E63";
+        chartCtx.lineWidth = 2;
+        for(let i=0; i<history.length; i++) {
+            let px = 40 + i * 1.5;
+            let py = 460 - history[i] * 15;
+            if(i === 0) chartCtx.moveTo(px, py);
+            else chartCtx.lineTo(px, py);
+        }
+        chartCtx.stroke();
+    }
+
+    function update() {
+        if (!isRunning) return;
+
+        mg = parseFloat(document.getElementById('weightSlider').value);
+        
+        // 物理引擎：a = (G - F浮 - f) / m (这里假设m=1简化讨论)
+        let drag = k * v * v;
+        let forceNet = mg - buoyancy - drag;
+        let acc = forceNet / (mg/9.8); // 简化质量计算
+
+        v += acc * 0.1;
+        y += v * 0.5;
+        time += 0.1;
+        
+        if (v > 0) history.push(v);
+        if (history.length > 220) history.shift(); // 滚动图象
+
+        // 触底停止
+        if (y > 450) { y = 450; isRunning = false; }
+
+        // 渲染仿真
+        simCtx.clearRect(0, 0, simCanvas.width, simCanvas.height);
+        
+        // 气球主体
+        simCtx.beginPath();
+        simCtx.arc(150, y, 25, 0, Math.PI * 2);
+        simCtx.fillStyle = "#FFC107";
+        simCtx.fill();
+        simCtx.strokeStyle = "#333";
+        simCtx.stroke();
+
+        // 绘制三个力
+        drawArrow(simCtx, 150, y, mg * 3, "red", "G", false);           // 重力
+        drawArrow(simCtx, 140, y, buoyancy * 6, "blue", "F浮", true);  // 浮力 (放大6倍方便观察)
+        drawArrow(simCtx, 160, y, drag * 3, "green", "f", true);       // 阻力
+
+        // 更新面板
+        document.getElementById('speedDisplay').innerText = v.toFixed(2);
+        document.getElementById('dragDisplay').innerText = drag.toFixed(2);
+        document.getElementById('status').innerText = acc < 0.1 ? "达到平衡（匀速）" : "加速中（a逐渐减小）";
+
+        drawChart();
+        requestAnimationFrame(update);
+    }
+
+    function resetSim() {
+        y = 50; v = 0; time = 0; history = []; isRunning = true;
+        update();
+    }
+
+    update();
+</script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>单棒切割 - 帮助文档</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.8; padding: 20px; max-width: 800px; margin: 0 auto; background: #f5f5f5; }
+        h1 { color: #2c3e50; border-bottom: 3px solid #3498db; padding-bottom: 10px; margin-bottom: 20px; }
+        h2 { color: #3498db; margin: 25px 0 15px; }
+        p { margin-bottom: 15px; text-align: justify; }
+        .section { background: white; padding: 20px; border-radius: 8px; margin-bottom: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .formula { background: #ecf0f1; padding: 15px; border-left: 4px solid #3498db; margin: 15px 0; font-family: 'Times New Roman', serif; font-size: 1.1em; }
+        ul { margin-left: 25px; margin-bottom: 15px; }
+        li { margin-bottom: 8px; }
+        .back-link { display: inline-block; margin-bottom: 20px; color: #3498db; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+    </style>
+
+    <!-- Font Awesome 本地库 -->
+    <link rel="stylesheet" href="./local_libs/font-awesome@4.7.0/css/font-awesome.min.css" />
+
+    <!-- KaTeX 数学公式 本地库 -->
+    <link rel="stylesheet" href="./local_libs/KaTeX@0.16.8/dist/katex.min.css" />
+
+    <!-- Remix Icon 本地库 -->
+    <link href="./local_libs/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+<body>
+    <a href="../../index.html" class="back-link">← 返回首页</a>
+    
+    <h1>单棒切割问题（Moving Rod Problem 1）</h1>
+    
+    <div class="section">
+        <h2>实验简介</h2>
+        <p>单棒切割是电磁感应中的经典模型，演示导体棒在磁场中运动时产生的感应电动势及相关的电磁学问题。本仿真帮助理解动生电动势的产生机制和计算方法。</p>
+    </div>
+    
+    <div class="section">
+        <h2>物理原理</h2>
+        <p>动生电动势公式：</p>
+        <div class="formula">E = BLv·sinθ</div>
+        <p>其中：</p>
+        <ul>
+            <li><strong>B</strong>：磁感应强度</li>
+            <li><strong>L</strong>：导体棒的有效长度</li>
+            <li><strong>v</strong>：导体棒的运动速度</li>
+            <li><strong>θ</strong>：速度方向与磁感线的夹角</li>
+        </ul>
+        <p>当导体棒垂直于磁场方向匀速运动时：</p>
+        <div class="formula">E = BLv</div>
+    </div>
+    
+    <div class="section">
+        <h2>电路分析</h2>
+        <ul>
+            <li><strong>感应电流方向</strong>：由右手定则判断</li>
+            <li><strong>安培力</strong>：F = BIL，方向与运动方向相反</li>
+            <li><strong>能量转化</strong>：外力做功转化为电能</li>
+        </ul>
+    </div>
+    
+    <div class="section">
+        <h2>操作说明</h2>
+        <ul>
+            <li><strong>调节磁场强度</strong>：设置磁感应强度B的大小</li>
+            <li><strong>调节棒的长度</strong>：改变导体棒的有效切割长度</li>
+            <li><strong>设置运动速度</strong>：调整导体棒的匀速运动速度</li>
+            <li><strong>观察参数</strong>：实时显示电动势、电流等数值</li>
+        </ul>
+    </div>
+    
+    <div class="section">
+        <h2>观察要点</h2>
+        <ul>
+            <li>观察电动势与速度、磁场强度的关系</li>
+            <li>分析安培力对运动的阻碍作用</li>
+            <li>理解电磁感应中的能量守恒</li>
+        </ul>
+    </div>
+
+<script src="./local_libs/KaTeX@0.16.8/katex.min.js"></script>
+
+<!-- MathJax 数学公式 本地库 -->
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['\(', '\)']] },
+  svg: { fontCache: 'global' }
+};
+</script>
+<script src="./local_libs/mathjax@3.2.2/tex-mml-chtml.js"></script>
+</body>
+</html>

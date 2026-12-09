@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>小船过河题目生成器</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111827;
+      --accent: #38bdf8;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --ok: #34d399;
+      --warn: #fbbf24;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: linear-gradient(180deg, #020617, var(--bg));
+      color: var(--text);
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+    .app {
+      width: min(900px, 100%);
+      background: rgba(17, 24, 39, 0.94);
+      border: 1px solid #1f2937;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 24px 60px rgba(0,0,0,.35);
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    p { margin: 6px 0; color: var(--muted); }
+    .controls { display: flex; gap: 12px; flex-wrap: wrap; margin: 18px 0; }
+    button, select {
+      border: 1px solid #334155;
+      background: #0b1220;
+      color: var(--text);
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 14px;
+    }
+    button {
+      cursor: pointer;
+      background: linear-gradient(135deg, #0369a1, #0ea5e9);
+      border: 0;
+      font-weight: 700;
+    }
+    .card {
+      border: 1px solid #273449;
+      border-radius: 12px;
+      padding: 16px;
+      background: #0a1324;
+      margin: 14px 0;
+    }
+    .title { color: var(--accent); font-weight: 700; margin-bottom: 8px; }
+    .warn { color: var(--warn); }
+    code {
+      background: #0b1220;
+      border: 1px solid #273449;
+      border-radius: 6px;
+      padding: 2px 6px;
+    }
+  </style>
+</head>
+<body>
+  <main class="app">
+    <h1>小船过河题目生成器</h1>
+    <p>保留给游戏里的知识卡和关卡参数生成使用。</p>
+
+    <div class="controls">
+      <label>
+        难度：
+        <select id="difficulty">
+          <option value="easy">简单</option>
+          <option value="medium" selected>中等</option>
+          <option value="hard">困难</option>
+        </select>
+      </label>
+      <button id="generateBtn">生成新题目</button>
+    </div>
+
+    <section class="card">
+      <div class="title">题干</div>
+      <div id="question"></div>
+    </section>
+
+    <section class="card">
+      <div class="title">解答 A：最短时间过河</div>
+      <div id="ansA"></div>
+    </section>
+
+    <section class="card">
+      <div class="title">解答 B：恰好到达正对岸点</div>
+      <div id="ansB"></div>
+    </section>
+  </main>
+
+  <script>
+    const difficultyRanges = {
+      easy:   { width: [80, 150], boat: [3, 6], river: [1, 2.5] },
+      medium: { width: [120, 260], boat: [4, 9], river: [1.5, 4] },
+      hard:   { width: [200, 420], boat: [4, 11], river: [2, 6] }
+    };
+
+    function rand(min, max) {
+      return Math.random() * (max - min) + min;
+    }
+
+    function fixed(n) {
+      return Number(n).toFixed(2);
+    }
+
+    function generateProblem(level) {
+      const range = difficultyRanges[level];
+      const d = rand(...range.width);
+      const vb = rand(...range.boat);
+      const vr = rand(...range.river);
+      const timeShortest = d / vb;
+      const drift = vr * timeShortest;
+      const feasible = vb > vr;
+      let angle = null;
+      let timeTarget = null;
+      let crossComp = null;
+
+      if (feasible) {
+        angle = Math.asin(vr / vb) * 180 / Math.PI;
+        crossComp = Math.sqrt(vb * vb - vr * vr);
+        timeTarget = d / crossComp;
+      }
+
+      return { d, vb, vr, timeShortest, drift, feasible, angle, timeTarget, crossComp };
+    }
+
+    function render(problem) {
+      const { d, vb, vr, timeShortest, drift, feasible, angle, timeTarget, crossComp } = problem;
+
+      document.getElementById('question').innerHTML = `
+        一条河宽 <code>${fixed(d)} m</code>，水流速度为 <code>${fixed(vr)} m/s</code>（沿河向下游）。
+        小船在静水中的速度为 <code>${fixed(vb)} m/s</code>。
+        求：<br>
+        1) 船以最短时间过河时，需要多久？会被冲下游多远？<br>
+        2) 若要求船恰好到达正对岸点，船头应朝上游偏多少角？过河时间多久？
+      `;
+
+      document.getElementById('ansA').innerHTML = `
+        最短时间策略：船头垂直河岸。<br>
+        过河时间 <code>t = d / v船 = ${fixed(d)} / ${fixed(vb)} = ${fixed(timeShortest)} s</code><br>
+        下游位移 <code>x = v水 · t = ${fixed(vr)} × ${fixed(timeShortest)} = ${fixed(drift)} m</code>
+      `;
+
+      document.getElementById('ansB').innerHTML = feasible
+        ? `
+          可行（因为 <code>v船 > v水</code>）。<br>
+          抵消水流条件：<code>v船 · sinθ = v水</code><br>
+          船头上游偏角 <code>θ = arcsin(v水 / v船) = ${fixed(angle)}°</code><br>
+          垂直河岸分速度 <code>vy = √(v船² - v水²) = ${fixed(crossComp)} m/s</code><br>
+          过河时间 <code>t = d / vy = ${fixed(timeTarget)} s</code>
+        `
+        : `
+          <span class="warn">不可行：</span>当前参数下 <code>v船 ≤ v水</code>，船无法抵消水流到达正对岸点。
+        `;
+    }
+
+    function regenerate() {
+      const level = document.getElementById('difficulty').value;
+      render(generateProblem(level));
+    }
+
+    document.getElementById('generateBtn').addEventListener('click', regenerate);
+    regenerate();
+  </script>
+</body>
+</html>

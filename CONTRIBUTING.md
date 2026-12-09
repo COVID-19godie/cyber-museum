@@ -4,15 +4,17 @@
 
 ---
 
-## 一、矩阵式团队分工（5 大科技分支 × 2 类核心角色）
+## 一、矩阵式团队分工（7 大科技分支 × 2 类核心角色）
 
 | 科技分支 (`branch`) | 策展档案员赛道（零代码） | 媒介交互工程师赛道（代码） |
 |---|---|---|
 | `aerospace` 航空航天与深空 | 采集 NASA / Smithsonian 馆藏与演进故事 | 检索并验证 NASA 3D `.glb` 与 NASA Eyes 可嵌入链接 |
-| `computing` 计算史与数学算法 | 采集 CHM / Bletchley Park 档案与因果链 | 搜集并验证开源模拟器（Virtual AGC、Internet Archive 等） |
-| `instruments` 科学仪器与物理 | 采集 Science Museum UK / CERN 仪器档案 | 搜集并验证 PhET、Virtual Astrolabe 等权威互动仿真 |
+| `computing` 计算史与密码机 | 采集 CHM / Bletchley Park 档案与因果链 | 搜集并验证开源模拟器（Virtual AGC、Internet Archive 等） |
+| `instruments` 科学仪器与观测 | 采集 Science Museum UK / CERN 仪器档案 | 搜集并验证 Virtual Astrolabe、光学天文等权威互动 |
 | `industrial` 工业机械与通信 | 采集蒸汽机、钟表、电报电话权威链接 | 搜集并验证波谱、机械与通信领域现成开源交互资源 |
-| `bioscience` 生物医药与地学 | 采集自然史、医学史、深海与地球科学标本 | 搜集并验证 Mol* / RCSB PDB、PhET 生物物理等现成交互 |
+| `bioscience` 生物医药与地学 | 采集自然史、医学史、深海与地球科学标本 | 搜集并验证 Mol* / RCSB PDB、生物物理等现成交互 |
+| `algorithms` 数学与算法 | 采集微积分、经典算法、密码学与 AI 推理史 | 搜集或以旗舰模型构建算法可视化与交互实验 |
+| `physics` 物理学定律与实验 | 采集经典力学、热学、电磁光、相对论与量子/粒子文献 | 优先复用 `public/physics-lab/` 与 PhET；自研 `widget.tsx` 仅限旗舰模型且须人工审核 |
 
 > **核心原则**：
 > 1. **现成高质量资源优先**：`model3d` / `embedUrl` 一律优先搜集权威或开源现成仿真（NASA 3D、NASA Eyes、PhET、Mol\*、Moonjs、Virtual Astrolabe 等）。

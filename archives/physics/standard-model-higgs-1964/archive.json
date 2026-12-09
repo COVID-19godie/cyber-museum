@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "standard-model-higgs-1964",
+  "branch": "physics",
+  "zone": "particle-astrophysics",
+  "provenanceType": "authoritative",
+  "year": 1964,
+  "yearLabel": "1964–2012",
+  "title": {
+    "zh": "粒子物理标准模型与希格斯机制",
+    "en": "Standard Model of Particle Physics & Higgs Mechanism"
+  },
+  "subtitle": {
+    "zh": "以 SU(3)×SU(2)×U(1) 规范对称性统一强、弱与电磁三种基本相互作用",
+    "en": "Unifying Strong, Weak, and Electromagnetic Forces via Gauge Symmetry"
+  },
+  "institution": {
+    "name": "CERN / University of Edinburgh",
+    "accessionNumber": "CERN-SM-HIGGS-1964",
+    "country": "Switzerland / UK"
+  },
+  "license": "CC-BY-4.0 / CERN Open Data",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://home.cern/science/physics/standard-model"
+  },
+  "specs": [
+    { "label": "规范群", "value": "SU(3)_C × SU(2)_L × U(1)_Y" },
+    { "label": "里程碑", "value": "1964 希格斯机制提出 → 2012 CERN LHC 发现希格斯玻色子" }
+  ],
+  "summary": {
+    "zh": "粒子物理标准模型将构成物质的基本费米子（夸克与轻子）和传递相互作用的规范玻色子纳入统一框架，并通过 1964 年提出的希格斯自发对称性破缺机制赋予基本粒子质量，最终于 2012 年在 CERN 大型强子对撞机获得实验证实。",
+    "en": "The Standard Model unifies quarks, leptons, and gauge bosons under SU(3)×SU(2)×U(1) symmetry, with the 1964 Higgs mechanism confirmed at CERN LHC in 2012."
+  },
+  "lineage": {
+    "follows": ["curie-radium-apparatus", "schrodinger-wave-mechanics-1926"],
+    "precedes": ["cern-lhc", "chandra-xray"]
+  },
+  "tags": ["Particle Physics", "Standard Model", "Higgs Boson", "CERN", "1964"],
+  "contributors": ["COVID-19godie"]
+}

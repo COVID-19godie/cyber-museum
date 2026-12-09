@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>电路实验室帮助</title>
+    <link rel="stylesheet" href="https://cdn.staticfile.net/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+            line-height: 1.8;
+            padding: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            background: #0f1115;
+            color: #e0e0e0;
+        }
+        h1 {
+            color: #3b82f6;
+            border-bottom: 3px solid #3b82f6;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: #3b82f6;
+            margin: 24px 0 12px;
+            font-size: 1.25rem;
+        }
+        p { margin-bottom: 14px; }
+        ul { margin: 0 0 14px 24px; }
+        li { margin-bottom: 8px; }
+        .section {
+            background: #181b21;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 18px;
+            border: 1px solid #2d3340;
+        }
+        .formula {
+            background: #22262e;
+            padding: 14px;
+            border-left: 4px solid #3b82f6;
+            margin: 12px 0;
+            font-family: "Courier New", monospace;
+            border-radius: 6px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 20px;
+            color: #3b82f6;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .back-link:hover { text-decoration: underline; }
+        .warning {
+            background: rgba(234, 179, 8, 0.15);
+            border-left: 4px solid #eab308;
+            padding: 14px;
+            border-radius: 8px;
+            margin-top: 16px;
+        }
+        .tip {
+            background: rgba(59, 130, 246, 0.1);
+            border-left: 3px solid #3b82f6;
+            padding: 12px;
+            border-radius: 8px;
+            margin: 12px 0;
+        }
+    </style>
+</head>
+<body>
+    <a href="./index.html" class="back-link"><i class="fa fa-arrow-left"></i> 返回首页</a>
+    <h1><i class="fa fa-plug"></i> 电路实验室帮助</h1>
+
+    <div class="section">
+        <h2><i class="fa fa-info-circle"></i> 这是什么</h2>
+        <p>这是一个面向高中物理教学的 2D 电路仿真实验页面。你可以拖入元件、连接导线、修改参数，并观察电压、电流和 U-I 图像。</p>
+        <p>适合演示串联、并联、交流电路、RC/LC 基础现象和常见测量实验。</p>
+    </div>
+
+    <div class="section">
+        <h2><i class="fa fa-wrench"></i> 可用元件</h2>
+        <ul>
+            <li>电源：电池、交流源</li>
+            <li>负载：电阻、滑动变阻器、灯泡、电动机</li>
+            <li>储能元件：电容、电感</li>
+            <li>控制元件：开关、二极管</li>
+            <li>测量元件：电压表、电流表</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2><i class="fa fa-calculator"></i> 核心原理</h2>
+        <p>仿真以基础电路定律为核心，包括：</p>
+        <div class="formula">欧姆定律：U = I × R</div>
+        <div class="formula">基尔霍夫电流定律（KCL）：流入节点的电流和等于流出节点的电流和</div>
+        <div class="formula">基尔霍夫电压定律（KVL）：任意闭合回路中的电压代数和为零</div>
+        <div class="tip">如果只是做基础实验，先理解欧姆定律和串并联关系就足够了。</div>
+    </div>
+
+    <div class="section">
+        <h2><i class="fa fa-hand-pointer-o"></i> 如何操作</h2>
+        <ul>
+            <li>点击顶部元件按钮，将元件添加到工作区。</li>
+            <li>点击“连线”进入布线模式，再点击两个端点完成导线连接。</li>
+            <li>选中元件后，右侧属性面板会显示可调参数。</li>
+            <li>使用“旋转”“删除”“清空”“撤销”“重做”管理当前场景。</li>
+            <li>选中电压表、电流表或其他元件后，可生成对应示波图或 U-I 图像。</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2><i class="fa fa-lightbulb-o"></i> 推荐实验</h2>
+        <ul>
+            <li>串联电路：观察总电阻和分压关系。</li>
+            <li>并联电路：观察支路电流分配。</li>
+            <li>滑动变阻器调光：改变灯泡亮度。</li>
+            <li>RC 电路：观察充放电过程。</li>
+            <li>LC 电路：观察频率变化和响应。</li>
+        </ul>
+    </div>
+
+    <div class="warning">
+        <i class="fa fa-exclamation-triangle"></i>
+        这是教学仿真工具，不代表真实电路的全部细节。请勿将页面中的参数和操作直接用于高压或危险实验。
+    </div>
+</body>
+</html>

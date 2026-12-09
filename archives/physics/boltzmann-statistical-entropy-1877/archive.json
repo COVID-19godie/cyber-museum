@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "boltzmann-statistical-entropy-1877",
+  "branch": "physics",
+  "zone": "thermodynamics-statistical",
+  "provenanceType": "authoritative",
+  "year": 1877,
+  "yearLabel": "1877",
+  "title": {
+    "zh": "玻尔兹曼统计熵公式 S = k ln W",
+    "en": "Boltzmann's Statistical Entropy Formula"
+  },
+  "subtitle": {
+    "zh": "将宏观不可逆时间之箭还原为微观原子概率分布",
+    "en": "Bridging Microscopic Atomic States and Macroscopic Irreversibility"
+  },
+  "institution": {
+    "name": "University of Vienna / Zentralfriedhof",
+    "accessionNumber": "WIEN-BOLTZMANN-1877",
+    "country": "Austria"
+  },
+  "license": "Public Domain",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://en.wikipedia.org/wiki/Boltzmann%27s_entropy_formula"
+  },
+  "specs": [
+    { "label": "核心公式", "value": "S = k_B ln W" },
+    { "label": "学科桥梁", "value": "统计力学 → 量子辐射 → 信息论" }
+  ],
+  "summary": {
+    "zh": "路德维希·玻尔兹曼于 1877 年提出熵与微观状态数 W 的对数关系 S = k ln W，用原子统计解释热力学不可逆性，不仅启发普朗克提出能量子假说，更成为香农信息熵的直接数学原型。",
+    "en": "Ludwig Boltzmann's 1877 statistical relation S = k ln W explained macroscopic irreversibility via microstates, inspiring Planck's quantum hypothesis and Shannon's information entropy."
+  },
+  "lineage": {
+    "follows": ["carnot-heat-engine-cycle"],
+    "precedes": ["shannon-information-theory", "planck-blackbody-1900"]
+  },
+  "tags": ["Statistical Physics", "Boltzmann", "Entropy", "1877"],
+  "contributors": ["COVID-19godie"]
+}

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>二维电动力学 - 帮助文档</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.8; padding: 20px; max-width: 800px; margin: 0 auto; background: #f5f5f5; }
+        h1 { color: #2c3e50; border-bottom: 3px solid #3498db; padding-bottom: 10px; margin-bottom: 20px; }
+        h2 { color: #3498db; margin: 25px 0 15px; }
+        p { margin-bottom: 15px; text-align: justify; }
+        .section { background: white; padding: 20px; border-radius: 8px; margin-bottom: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .formula { background: #ecf0f1; padding: 15px; border-left: 4px solid #3498db; margin: 15px 0; font-family: 'Times New Roman', serif; font-size: 1.1em; }
+        ul { margin-left: 25px; margin-bottom: 15px; }
+        li { margin-bottom: 8px; }
+        .back-link { display: inline-block; margin-bottom: 20px; color: #3498db; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+    </style>
+
+<!-- Font Awesome 多源CDN -->
+<!-- Font Awesome 多源CDN -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" onerror="this.style.display='none'; document.getElementById('fa-bootcdn').style.display='inline-block'">
+<link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" id="fa-bootcdn" style="display:none" onerror="this.style.display='none'; document.getElementById('fa-bytedance').style.display='inline-block'">
+<link rel="stylesheet" href="https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-M/font-awesome/4.7.0/css/font-awesome.min.css" id="fa-bytedance" style="display:none" onerror="this.style.display='none'; document.getElementById('fa-tencent').style.display='inline-block'">
+<link rel="stylesheet" href="https://mirrors.cloud.tencent.com/font-awesome/4.7.0/css/font-awesome.min.css" id="fa-tencent" style="display:none">
+<link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" id="fa-bootcdn" style="display:none" onerror="this.style.display='none'; document.getElementById('fa-bytedance').style.display='inline-block'">
+<link rel="stylesheet" href="https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-M/font-awesome/4.7.0/css/font-awesome.min.css" id="fa-bytedance" style="display:none" onerror="this.style.display='none'; document.getElementById('fa-tencent').style.display='inline-block'">
+<link rel="stylesheet" href="https://mirrors.cloud.tencent.com/font-awesome/4.7.0/css/font-awesome.min.css" id="fa-tencent" style="display:none">
+
+<!-- KaTeX 数学公式 多源CDN -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css" onerror="this.style.display='none'; document.getElementById('katex-bootcdn').style.display='inline-block'">
+<link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/KaTeX/0.16.8/katex.min.css" id="katex-bootcdn" style="display:none" onerror="this.style.display='none'; document.getElementById('katex-bytedance').style.display='inline-block'">
+<link rel="stylesheet" href="https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-M/KaTeX/0.16.8/katex.min.css" id="katex-bytedance" style="display:none" onerror="this.style.display='none'; document.getElementById('katex-tencent').style.display='inline-block'">
+<link rel="stylesheet" href="https://mirrors.cloud.tencent.com/KaTeX/0.16.8/katex.min.css" id="katex-tencent" style="display:none">
+
+<!-- Remix Icon 多源CDN -->
+<!-- Remix Icon 多源CDN -->
+<link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" onerror="this.style.display='none'; document.getElementById('ri-bootcdn').style.display='inline-block'">
+<link href="https://cdn.bootcdn.net/ajax/libs/remixicon/4.5.0/fonts/remixicon.css" rel="stylesheet" id="ri-bootcdn" style="display:none" onerror="this.style.display='none'; document.getElementById('ri-bytedance').style.display='inline-block'">
+<link href="https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-M/remixicon/4.5.0/fonts/remixicon.css" rel="stylesheet" id="ri-bytedance" style="display:none" onerror="this.style.display='none'; document.getElementById('ri-tencent').style.display='inline-block'">
+<link href="https://mirrors.cloud.tencent.com/remixicon/4.5.0/fonts/remixicon.css" rel="stylesheet" id="ri-tencent" style="display:none">
+<link href="https://cdn.bootcdn.net/ajax/libs/remixicon/4.5.0/fonts/remixicon.css" rel="stylesheet" id="ri-bootcdn" style="display:none" onerror="this.style.display='none'; document.getElementById('ri-bytedance').style.display='inline-block'">
+<link href="https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-M/remixicon/4.5.0/fonts/remixicon.css" rel="stylesheet" id="ri-bytedance" style="display:none" onerror="this.style.display='none'; document.getElementById('ri-tencent').style.display='inline-block'">
+<link href="https://mirrors.cloud.tencent.com/remixicon/4.5.0/fonts/remixicon.css" rel="stylesheet" id="ri-tencent" style="display:none">
+</head>
+<body>
+    <a href="../../index.html" class="back-link">← 返回首页</a>
+    
+    <h1>二维电动力学（2D Electrodynamics）</h1>
+    
+    <div class="section">
+        <h2>实验简介</h2>
+        <p>本仿真演示二维空间中的电磁场动态变化，包括带电粒子的运动轨迹、电磁波的传播以及电场与磁场的相互作用。适用于学习麦克斯韦方程组的物理图像。</p>
+    </div>
+    
+    <div class="section">
+        <h2>物理原理</h2>
+        <p>洛伦兹力公式：</p>
+        <div class="formula">F = q(E + v×B)</div>
+        <p>麦克斯韦方程组（二维形式）：</p>
+        <ul>
+            <li><strong>高斯定律</strong>：∇·E = ρ/ε₀</li>
+            <li><strong>高斯磁定律</strong>：∇·B = 0</li>
+            <li><strong>法拉第定律</strong>：∇×E = -∂B/∂t</li>
+            <li><strong>安培-麦克斯韦定律</strong>：∇×B = μ₀J + μ₀ε₀∂E/∂t</li>
+        </ul>
+    </div>
+    
+    <div class="section">
+        <h2>演示内容</h2>
+        <ul>
+            <li><strong>带电粒子运动</strong>：在复合场中的螺旋运动</li>
+            <li><strong>电磁波传播</strong>：横波特性的可视化</li>
+            <li><strong>电磁感应</strong>：变化的磁场产生电场</li>
+        </ul>
+    </div>
+    
+    <div class="section">
+        <h2>操作说明</h2>
+        <ul>
+            <li><strong>设置电场</strong>：添加和调整电场源</li>
+            <li><strong>设置磁场</strong>：添加和调整磁场源</li>
+            <li><strong>发射粒子</strong>：观察带电粒子的运动轨迹</li>
+            <li><strong>调节参数</strong>：改变场强大小和粒子初始条件</li>
+        </ul>
+    </div>
+    
+    <div class="section">
+        <h2>观察要点</h2>
+        <ul>
+            <li>观察速度垂直于磁场时的圆周运动</li>
+            <li>观察电场与磁场同时存在时的螺旋运动</li>
+            <li>理解电磁波的电场磁场相互激发关系</li>
+        </ul>
+    </div>
+
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js" onerror="loadKatexFromBootCDN()"></script>
+<script>
+function loadKatexFromBootCDN() {
+    var script = document.createElement('script');
+    script.src = 'https://cdn.bootcdn.net/ajax/libs/KaTeX/0.16.8/katex.min.js';
+    script.onerror = loadKatexFromByteDance;
+    document.head.appendChild(script);
+}
+function loadKatexFromByteDance() {
+    var script = document.createElement('script');
+    script.src = 'https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-M/KaTeX/0.16.8/katex.min.js';
+    script.onerror = loadKatexFromTencent;
+    document.head.appendChild(script);
+}
+function loadKatexFromTencent() {
+    var script = document.createElement('script');
+    script.src = 'https://mirrors.cloud.tencent.com/KaTeX/0.16.8/katex.min.js';
+    document.head.appendChild(script);
+}
+</script>
+<script>
+function loadKatexFromBootCDN() {
+    var script = document.createElement('script');
+    script.src = 'https://cdn.bootcdn.net/ajax/libs/KaTeX/0.16.8/katex.min.js';
+    script.onerror = loadKatexFromByteDance;
+    document.head.appendChild(script);
+}
+function loadKatexFromByteDance() {
+    var script = document.createElement('script');
+    script.src = 'https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-M/KaTeX/0.16.8/katex.min.js';
+    script.onerror = loadKatexFromTencent;
+    document.head.appendChild(script);
+}
+function loadKatexFromTencent() {
+    var script = document.createElement('script');
+    script.src = 'https://mirrors.cloud.tencent.com/KaTeX/0.16.8/katex.min.js';
+    document.head.appendChild(script);
+}
+</script>
+
+<!-- MathJax 数学公式 多源CDN -->
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['\(', '\)']] },
+  svg: { fontCache: 'global' }
+};
+</script>
+<!-- MathJax 数学公式 多源CDN -->
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['\(', '\)']] },
+  svg: { fontCache: 'global' }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" onerror="loadMathJaxFromBootCDN()"></script>
+<script>
+function loadMathJaxFromBootCDN() {
+  var script = document.createElement('script');
+  script.src = 'https://cdn.bootcdn.net/ajax/libs/mathjax/3.2.0/es5/tex-svg.js';
+  script.onerror = loadMathJaxFromByteDance;
+  document.head.appendChild(script);
+}
+function loadMathJaxFromByteDance() {
+  var script = document.createElement('script');
+  script.src = 'https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-M/mathjax/3.2.0/es5/tex-svg.js';
+  script.onerror = loadMathJaxFromTencent;
+  document.head.appendChild(script);
+}
+function loadMathJaxFromTencent() {
+  var script = document.createElement('script');
+  script.src = 'https://mirrors.cloud.tencent.com/mathjax/3.2.0/es5/tex-svg.js';
+  document.head.appendChild(script);
+}
+</script>
+<script>
+function loadMathJaxFromBootCDN() {
+  var script = document.createElement('script');
+  script.src = 'https://cdn.bootcdn.net/ajax/libs/mathjax/3.2.0/es5/tex-svg.js';
+  script.onerror = loadMathJaxFromByteDance;
+  document.head.appendChild(script);
+}
+function loadMathJaxFromByteDance() {
+  var script = document.createElement('script');
+  script.src = 'https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-M/mathjax/3.2.0/es5/tex-svg.js';
+  script.onerror = loadMathJaxFromTencent;
+  document.head.appendChild(script);
+}
+function loadMathJaxFromTencent() {
+  var script = document.createElement('script');
+  script.src = 'https://mirrors.cloud.tencent.com/mathjax/3.2.0/es5/tex-svg.js';
+  document.head.appendChild(script);
+}
+</script>
+</body>
+</html>

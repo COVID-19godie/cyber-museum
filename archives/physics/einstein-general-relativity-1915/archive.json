@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/archive.schema.json",
+  "id": "einstein-general-relativity-1915",
+  "branch": "physics",
+  "zone": "relativity-spacetime",
+  "provenanceType": "authoritative",
+  "year": 1915,
+  "yearLabel": "1915",
+  "title": {
+    "zh": "广义相对论与爱因斯坦引力场方程",
+    "en": "General Relativity & Einstein Field Equations"
+  },
+  "subtitle": {
+    "zh": "物质告诉时空如何弯曲，时空告诉物质如何运动",
+    "en": "Spacetime Curvature Governing Gravity, Black Holes & Cosmology"
+  },
+  "institution": {
+    "name": "Prussian Academy of Sciences, Berlin",
+    "accessionNumber": "PAW-1915-GR",
+    "country": "Germany"
+  },
+  "license": "Public Domain",
+  "mediaLayer": "external-dossier",
+  "links": {
+    "officialPage": "https://einsteinpapers.press.princeton.edu/vol6-doc/"
+  },
+  "specs": [
+    { "label": "核心方程", "value": "G_μν + Λg_μν = (8πG/c⁴) T_μν" },
+    { "label": "关键验证", "value": "1919 爱丁顿日食星光偏折 / 2015 LIGO 引力波" }
+  ],
+  "summary": {
+    "zh": "1915 年 11 月爱因斯坦向普鲁士科学院提交广义相对论场方程，将引力几何化为四维黎曼时空的曲率，成功解释水星近日点进动并预言引力红移、黑洞与引力波，也是现代 GPS 卫星授时校正的物理基础。",
+    "en": "Einstein's 1915 field equations geometrized gravity as curved four-dimensional spacetime, predicting gravitational lensing, black holes, gravitational waves, and GPS relativistic time corrections."
+  },
+  "lineage": {
+    "follows": ["newton-universal-gravitation-1687", "einstein-special-relativity-1905"],
+    "precedes": ["ligo-gravitational-waves-2015", "apollo-11-lunar-module", "wmap-cosmic-microwave"]
+  },
+  "tags": ["General Relativity", "Gravity", "Spacetime", "1915"],
+  "contributors": ["COVID-19godie"]
+}
