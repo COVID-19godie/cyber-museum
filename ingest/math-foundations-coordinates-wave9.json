@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "wd-q926547",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": -1850,
+    "yearLabel": "1850 BCE",
+    "title": {
+      "zh": "莫斯科纸草书：截头金字塔体积",
+      "en": "Moscow Mathematical Papyrus"
+    },
+    "subtitle": {
+      "zh": "ancient Egyptian mathematical manuscript（Wikidata Q926547）",
+      "en": "ancient Egyptian mathematical manuscript"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q926547",
+    "wikidataQid": "Q926547",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Papyrus%20moscow%204676-problem%2014%20part%201.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q926547",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "古埃及第 14 号问题求截头金字塔体积，给出的公式与今日截锥体积一致，是埃及几何达到相当抽象程度的证据。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q192089",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": -650,
+    "yearLabel": "650 BCE",
+    "title": {
+      "zh": "幻方：从洛书九宫到组合设计",
+      "en": "magic square"
+    },
+    "subtitle": {
+      "zh": "sums of each row, column, and main diagonals are equal（Wikidata Q192089）",
+      "en": "sums of each row, column, and main diagonals are equal"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q192089",
+    "wikidataQid": "Q192089",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht%20D%C3%BCrer%20-%20Melencolia%20I%20%28detail%29.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q192089",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "洛书九宫被视为最早的 3 阶幻方，纵横斜之和相等；后世发展为组合设计，并在伊斯兰数学中形成「瓦夫克」传统。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q36303",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": -600,
+    "yearLabel": "600 BCE",
+    "title": {
+      "zh": "泰勒斯与几何证明的开端",
+      "en": "Thales"
+    },
+    "subtitle": {
+      "zh": "古希腊数学家、天文学家（Wikidata Q36303）",
+      "en": "ancient Greek philosopher and mathematician"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q36303",
+    "wikidataQid": "Q36303",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Illustrerad%20Verldshistoria%20band%20I%20Ill%20107.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q36303",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "传说最早引入几何命题的证明与相似三角形测距，把埃及的经验几何带进希腊的论证传统。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q10261",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": -570,
+    "yearLabel": "570 BCE",
+    "title": {
+      "zh": "毕达哥拉斯：以数解释宇宙",
+      "en": "Pythagoras"
+    },
+    "subtitle": {
+      "zh": "古希臘哲學家、數學家（Wikidata Q10261）",
+      "en": "Greek philosopher and mathematician (c. 570 – c. 495 BC)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q10261",
+    "wikidataQid": "Q10261",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kapitolinischer%20Pythagoras.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q10261",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "学派发现弦长比与音程对应，系统研究整数比与形数，把「数」置于宇宙解释的中心。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q607728",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": -450,
+    "yearLabel": "450 BCE",
+    "title": {
+      "zh": "无理数的发现与第一次数学危机",
+      "en": "irrational number"
+    },
+    "subtitle": {
+      "zh": "不能表示為整數的比率的實數（Wikidata Q607728）",
+      "en": "real number that cannot be expressed as a ratio of integers"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q607728",
+    "wikidataQid": "Q607728",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Irrational%20numbers-7.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q607728",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "毕达哥拉斯学派发现正方形对角线与边不可公度，打破「万物皆整数比」的信念，迫使希腊数学重建比例理论。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q230848",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": -300,
+    "yearLabel": "300 BCE",
+    "title": {
+      "zh": "欧几里得算法（辗转相除法）",
+      "en": "Euclidean algorithm"
+    },
+    "subtitle": {
+      "zh": "algorithm for computing greatest common divisors（Wikidata Q230848）",
+      "en": "algorithm for computing greatest common divisors"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q230848",
+    "wikidataQid": "Q230848",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Euclidean%20algorithm%20252%20105%20animation%20flipped.gif",
+    "officialPage": "https://www.wikidata.org/wiki/Q230848",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "《几何原本》卷七以取余迭代求最大公约数，是持续运行两千三百年、至今仍在每台计算机里执行的最古老算法。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q41690",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": -300,
+    "yearLabel": "300 BCE",
+    "title": {
+      "zh": "黄金比与中外比",
+      "en": "golden ratio"
+    },
+    "subtitle": {
+      "zh": "ratio between two quantities whose sum is at the same ratio to the larger one（Wikidata Q41690）",
+      "en": "ratio between two quantities whose sum is at the same ratio to the larger one"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q41690",
+    "wikidataQid": "Q41690",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q41690",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "线段被分为中外比，比值约 1.618；欧几里得首次给出定义，后世将其与正五边形、斐波那契数列相连。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q17736",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": -300,
+    "yearLabel": "300 BCE",
+    "title": {
+      "zh": "公理：演绎数学的起点",
+      "en": "axiom"
+    },
+    "subtitle": {
+      "zh": "看作真实的命题（Wikidata Q17736）",
+      "en": "statement of a theory that is taken to be true"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q17736",
+    "wikidataQid": "Q17736",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q17736",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "欧几里得把不证自明的前提列为公设与公理，由此演绎出全部命题，奠定公理化数学的范式。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q8747",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": -300,
+    "yearLabel": "300 BCE",
+    "title": {
+      "zh": "欧几里得与《几何原本》",
+      "en": "Euclid"
+    },
+    "subtitle": {
+      "zh": "古希腊数学家（Wikidata Q8747）",
+      "en": "ancient Greek mathematician (fl. 300 BC)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q8747",
+    "wikidataQid": "Q8747",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Euklid2.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q8747",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以五条公设演绎四百余命题，把几何变成公理系统；《几何原本》是仅次于《圣经》的传抄量最大的西方典籍。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q8739",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": -287,
+    "yearLabel": "287 BCE",
+    "title": {
+      "zh": "阿基米德：穷竭法与 π 的夹逼",
+      "en": "Archimedes"
+    },
+    "subtitle": {
+      "zh": "古希腊数学家、物理学家、工程师、发明家、天文学家（Wikidata Q8739）",
+      "en": "Greek mathematician and physicist (c. 287 – c. 212 BC)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q8739",
+    "wikidataQid": "Q8739",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato%20de%20un%20erudito%20%28%C2%BFArqu%C3%ADmedes%3F%29%2C%20por%20Domenico%20Fetti.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q8739",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以穷竭法求抛物线弓形面积与球体积，用 96 边形夹逼给出 π 的上下界，并以力学方法启发几何发现。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q180109",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": -240,
+    "yearLabel": "240 BCE",
+    "title": {
+      "zh": "阿波罗尼奥斯《圆锥曲线论》",
+      "en": "Apollonius of Perga"
+    },
+    "subtitle": {
+      "zh": "以其關於圓錐曲線的著作而聞名的古希臘幾何學家和天文學家（Wikidata Q180109）",
+      "en": "ancient Greek geometer and astronomer noted for his writings on conic sections"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q180109",
+    "wikidataQid": "Q180109",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Apollonii%20Pergei%20Opera%201537%20detail.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q180109",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以纯几何方式定义椭圆、抛物线、双曲线并给出焦点性质，奠定了解析几何出现之前完整的曲线理论。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q198052",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": -100,
+    "yearLabel": "100 BCE",
+    "title": {
+      "zh": "《周髀算经》：勾股定理与盖天说",
+      "en": "Zhoubi Suanjing"
+    },
+    "subtitle": {
+      "zh": "ancient Chinese treatise on mathematics related to astronomy and astrology（Wikidata Q198052）",
+      "en": "ancient Chinese treatise on mathematics related to astronomy and astrology"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q198052",
+    "wikidataQid": "Q198052",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chinese%20pythagoras.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q198052",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "中国现存最早的数学与天文著作之一，记载「勾三股四弦五」与商高定理，并用圭表测影推算日高与天径。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q161853",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 60,
+    "yearLabel": "60",
+    "title": {
+      "zh": "海伦公式与《度量论》",
+      "en": "Hero of Alexandria"
+    },
+    "subtitle": {
+      "zh": "古希腊数学家、工程师（Wikidata Q161853）",
+      "en": "ancient Greek mathematician and engineer"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q161853",
+    "wikidataQid": "Q161853",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hero%20of%20Alexandria.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q161853",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以三边求三角形面积的海伦公式，与自动机械、蒸汽装置的设计一道，展示希腊化时期几何与工程的结合。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q451572",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 100,
+    "yearLabel": "100",
+    "title": {
+      "zh": "梅涅劳斯定理与球面三角",
+      "en": "Menelaus of Alexandria"
+    },
+    "subtitle": {
+      "zh": "Greek mathematician and astronomer（Wikidata Q451572）",
+      "en": "Greek mathematician and astronomer"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q451572",
+    "wikidataQid": "Q451572",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q451572",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "《球面学》给出球面三角形的梅涅劳斯定理，成为天文学与球面三角学的基础工具。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q34943",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 150,
+    "yearLabel": "150",
+    "title": {
+      "zh": "托勒密与弦表",
+      "en": "Ptolemy"
+    },
+    "subtitle": {
+      "zh": "希臘埃及作家和亞歷山大的天文學家（Wikidata Q34943）",
+      "en": "2nd-century Roman mathematician, astronomer, geographer"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q34943",
+    "wikidataQid": "Q34943",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/PSM%20V78%20D326%20Ptolemy.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q34943",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以本轮均轮模型统一行星运动，其弦表是天文学史上最早的三角函数表，精度达半度。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q155952",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 150,
+    "yearLabel": "150",
+    "title": {
+      "zh": "《天文学大成》",
+      "en": "Almagest"
+    },
+    "subtitle": {
+      "zh": "托勒密天文学著作（Wikidata Q155952）",
+      "en": "astronomical treatise by Claudius Ptolemy"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q155952",
+    "wikidataQid": "Q155952",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Almageste%20de%20Ptol%C3%A9m%C3%A9e%20-%20BNF%20Lat16200%20f1.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q155952",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "托勒密的天文巨著，含 1022 颗恒星表与球面三角方法，经阿拉伯译本统治天文学一千四百年。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q178217",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 250,
+    "yearLabel": "250",
+    "title": {
+      "zh": "丢番图与不定方程",
+      "en": "Diophantus of Alexandria"
+    },
+    "subtitle": {
+      "zh": "古希腊数学家（Wikidata Q178217）",
+      "en": "3rd century Alexandrian Greek mathematician"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q178217",
+    "wikidataQid": "Q178217",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%CE%94%CE%B9%CF%8C%CF%86%CE%B1%CE%BD%CF%84%CE%BF%CF%82%20-%20Diophantos%20-%20%D0%94%D0%98%D0%9E%D0%A4%D0%90%D0%9D%D0%A2.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q178217",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "《算术》以符号缩写处理不定方程，首次系统求整数解，「丢番图方程」由此得名。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q7762765",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 263,
+    "yearLabel": "263",
+    "title": {
+      "zh": "《海岛算经》：重差术测量",
+      "en": "The Sea Island Mathematical Manual"
+    },
+    "subtitle": {
+      "zh": "文献（Wikidata Q7762765）",
+      "en": "ancient Chinese treatise on surveying"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q7762765",
+    "wikidataQid": "Q7762765",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q7762765",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "刘徽以重差术测海岛高远，仅用标杆与两次观测把不可及的距离化为可算的比，标志中国测量几何的成熟。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q211783",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 340,
+    "yearLabel": "340",
+    "title": {
+      "zh": "帕普斯《数学汇编》",
+      "en": "Pappus of Alexandria"
+    },
+    "subtitle": {
+      "zh": "古希腊亚历山大学派晚期数学家和天文学家（约290～约350）（Wikidata Q211783）",
+      "en": "4th century Greek mathematician"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q211783",
+    "wikidataQid": "Q211783",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q211783",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "保存大量希腊失传著作，提出帕普斯定理与射影几何的早期思想，是研究希腊数学史的核心文献。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q13891793",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 400,
+    "yearLabel": "400",
+    "title": {
+      "zh": "《孙子算经》与物不知数问题",
+      "en": "The Mathematical Classic of Sun Zi"
+    },
+    "subtitle": {
+      "zh": "Chinese mathematical treatise（Wikidata Q13891793）",
+      "en": "Chinese mathematical treatise"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q13891793",
+    "wikidataQid": "Q13891793",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q13891793",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "提出「物不知数」问题并给出解法，是孙子定理（中国剩余定理）最早的完整表述，也记录了筹算乘除的步骤。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q11359",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 499,
+    "yearLabel": "499",
+    "title": {
+      "zh": "阿耶波多与正弦概念的起源",
+      "en": "Aryabhata"
+    },
+    "subtitle": {
+      "zh": "印度数学家（Wikidata Q11359）",
+      "en": "Pioneer astronomer who formulated zero, quadratic rules, and earth's rotation."
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q11359",
+    "wikidataQid": "Q11359",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2064%20aryabhata-crp.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q11359",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "《阿耶波多历数书》用 3.1416 近似圆周率，引入正弦（jya）概念与历法计算，经阿拉伯传入欧洲。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q3518429",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 499,
+    "yearLabel": "499",
+    "title": {
+      "zh": "《阿耶波多历数书》",
+      "en": "Aryabhatiya"
+    },
+    "subtitle": {
+      "zh": "Sanskrit astronomical treatise by the 5th century Indian mathematician Aryabhata（Wikidata Q3518429）",
+      "en": "Sanskrit astronomical treatise by the 5th century Indian mathematician Aryabhata"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q3518429",
+    "wikidataQid": "Q3518429",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Description%20of%20Kuttaka%20in%20Aryabhatiya.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q3518429",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "四章 121 节的韵文算书，涵盖算术、三角、球面几何与日食算法，是印度数学的起点文本。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q202943",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 628,
+    "yearLabel": "628",
+    "title": {
+      "zh": "婆罗摩笈多与零的运算",
+      "en": "Brahmagupta"
+    },
+    "subtitle": {
+      "zh": "古印度数学家、天文学家（598—668）（Wikidata Q202943）",
+      "en": "Indian mathematician and astronomer (c. 598 – c. 668 CE)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q202943",
+    "wikidataQid": "Q202943",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hindu%20astronomer%2C%2019th-century%20illustration.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q202943",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "《梵明满手册》首度把零作为数参与运算，给出正负号法则与二次方程通解，是印度代数的高峰。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q9038",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 820,
+    "yearLabel": "820",
+    "title": {
+      "zh": "花拉子米《代数学》",
+      "en": "Muḥammad ibn Musa al-Khwarizmi"
+    },
+    "subtitle": {
+      "zh": "波斯數學家、天文學家及地理學家（Wikidata Q9038）",
+      "en": "9th-century Persian mathematician and astronomer"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q9038",
+    "wikidataQid": "Q9038",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Madrid%20-%20Ciudad%20Universitaria%2C%20Monumento%20a%20Muhammad%20al-Juarismi%20%28cropped%29.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q9038",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "确立「还原与对消」的方程解法，「algorithm」一词即由其拉丁化名字演化而来，代数由此成为独立学科。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q250568",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 850,
+    "yearLabel": "850",
+    "title": {
+      "zh": "萨比特·伊本·库拉与希腊数学的传承",
+      "en": "Thabit ibn Qurra"
+    },
+    "subtitle": {
+      "zh": "Mesopotamian astronomer and mathematician（Wikidata Q250568）",
+      "en": "Mesopotamian astronomer and mathematician"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q250568",
+    "wikidataQid": "Q250568",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q250568",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "翻译并修订希腊数学，提出亲和数定理与无穷求积方法，是连接希腊与伊斯兰数学的关键人物。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q11104",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1021,
+    "yearLabel": "1021",
+    "title": {
+      "zh": "伊本·海赛姆《光学》与阿尔哈曾问题",
+      "en": "Ibn al-Haytham"
+    },
+    "subtitle": {
+      "zh": "Arab physicist, mathematician and astronomer (c. 965 – c. 1040)（Wikidata Q11104）",
+      "en": "Arab physicist, mathematician and astronomer (c. 965 – c. 1040)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q11104",
+    "wikidataQid": "Q11104",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ibn%20Al-Haytham%20portrait.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q11104",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以实验与几何反驳欧几里得的视觉理论，并计算抛物面反射，导出需要解四次方程的「阿尔哈曾问题」。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q35900",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1070,
+    "yearLabel": "1070",
+    "title": {
+      "zh": "奥马尔·海亚姆与三次方程的几何解",
+      "en": "Omar Khayyam"
+    },
+    "subtitle": {
+      "zh": "波斯诗人（1048—1131）（Wikidata Q35900）",
+      "en": "Persian mathematician and poet (1048–1131)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q35900",
+    "wikidataQid": "Q35900",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Omar%20Khayyam2.JPG",
+    "officialPage": "https://www.wikidata.org/wiki/Q35900",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "《代数问题的论证》以圆锥曲线交点几何求解三次方程，并系统整理四则与比例理论。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q12806",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1200,
+    "yearLabel": "1200",
+    "title": {
+      "zh": "算盘：珠算的物质载体",
+      "en": "abacus"
+    },
+    "subtitle": {
+      "zh": "世界各國的算盤（Wikidata Q12806）",
+      "en": "calculating tool"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q12806",
+    "wikidataQid": "Q12806",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/RomanAbacusRecon.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q12806",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "宋元以降取代筹算成为商业与赋税核算的主干工具，口诀化算法随珠子拨动进入日常计算。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q8763",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1202,
+    "yearLabel": "1202",
+    "title": {
+      "zh": "斐波那契与印度-阿拉伯数字入欧",
+      "en": "Fibonacci"
+    },
+    "subtitle": {
+      "zh": "意大利数学家和作家（Wikidata Q8763）",
+      "en": "Italian mathematician (c. 1170–c. 1240/50)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q8763",
+    "wikidataQid": "Q8763",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fibonacci5.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q8763",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "《计算之书》把印度-阿拉伯数字与零引入欧洲，并以兔子问题给出斐波那契数列。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q193878",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1247,
+    "yearLabel": "1247",
+    "title": {
+      "zh": "中国剩余定理（大衍求一术）",
+      "en": "Chinese remainder theorem"
+    },
+    "subtitle": {
+      "zh": "求解同時同餘的定理（Wikidata Q193878）",
+      "en": "theorem for solving simultaneous congruences"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q193878",
+    "wikidataQid": "Q193878",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q193878",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "秦九韶给出同余方程组的一般解法，比欧洲高斯的同类工作早五百余年，今用于密码学与并行计算。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q716964",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1248,
+    "yearLabel": "1248",
+    "title": {
+      "zh": "李冶《测圆海镜》与天元术",
+      "en": "Li Ye"
+    },
+    "subtitle": {
+      "zh": "中国元代数学家（1192－1279）（Wikidata Q716964）",
+      "en": "Chinese scientist and writer (1192–1279)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q716964",
+    "wikidataQid": "Q716964",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q716964",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以「天元术」设未知数列方程解勾股容圆问题，是符号代数的中国形态，比欧洲的符号化早数百年。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q302835",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1256,
+    "yearLabel": "1256",
+    "title": {
+      "zh": "纳西尔丁·图西：三角学独立成科",
+      "en": "Nasir al-Din al-Tusi"
+    },
+    "subtitle": {
+      "zh": "Persian astronomer (1201–1274)（Wikidata Q302835）",
+      "en": "Persian astronomer (1201–1274)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q302835",
+    "wikidataQid": "Q302835",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nasir%20al-Din%20Tusi.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q302835",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "《论完全四边形》首次把三角学从天文工具提升为独立学科，给出平面与球面三角的系统公式。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q574521",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1275,
+    "yearLabel": "1275",
+    "title": {
+      "zh": "杨辉三角与《详解九章算法》",
+      "en": "Yang Hui"
+    },
+    "subtitle": {
+      "zh": "南宋數學家（Wikidata Q574521）",
+      "en": "Chinese mathematician"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q574521",
+    "wikidataQid": "Q574521",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yanghui%20magic%20square.GIF",
+    "officialPage": "https://www.wikidata.org/wiki/Q574521",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "《详解九章算法》载「开方作法本源」图（杨辉三角），并保存大量早期算题与捷算口诀。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q198126",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1303,
+    "yearLabel": "1303",
+    "title": {
+      "zh": "朱世杰《四元玉鉴》与四元术",
+      "en": "Zhu Shijie"
+    },
+    "subtitle": {
+      "zh": "mathematician of Yuan dynasty (during the reign of Temür Khan), inventor of Chinese quaternion, Si yuan shu (四元術) and stacking technique Duo ji shu (垛積術)（Wikidata Q198126）",
+      "en": "mathematician of Yuan dynasty (during the reign of Temür Khan), inventor of Chinese quaternion, Si yuan shu (四元術) and stacking technique Duo ji shu (垛積術)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q198126",
+    "wikidataQid": "Q198126",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/SIYUAN%20YUJIAN%20PDF-036-036.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q198126",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把天元术推至四元高次方程组，并系统研究垛积与招差，被后世视为宋元数学的最高峰。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q115590",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1400,
+    "yearLabel": "1400",
+    "title": {
+      "zh": "马达瓦与无穷级数",
+      "en": "Madhava of Sangamagrama"
+    },
+    "subtitle": {
+      "zh": "Indian mathematician and astronomer (c.1340-c.1425)（Wikidata Q115590）",
+      "en": "Indian mathematician and astronomer (c.1340-c.1425)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q115590",
+    "wikidataQid": "Q115590",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q115590",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "喀拉拉学派创始人，以无穷级数展开 π、正弦与余弦，被视为微积分思想的印度先声。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q1765138",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1400,
+    "yearLabel": "1400",
+    "title": {
+      "zh": "喀拉拉学派：无穷级数的印度传统",
+      "en": "Kerala school of astronomy and mathematics"
+    },
+    "subtitle": {
+      "zh": "hindu, astronomy, mathematics, science school in India（Wikidata Q1765138）",
+      "en": "hindu, astronomy, mathematics, science school in India"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1765138",
+    "wikidataQid": "Q1765138",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1765138",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "14–16 世纪印度西南部的数学天文流派，用无穷级数与迭代逼近处理圆周与三角，早于欧洲同类工作约两百年。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q115466",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1424,
+    "yearLabel": "1424",
+    "title": {
+      "zh": "卡西与 16 位小数的 π",
+      "en": "Jamshid al-Kashi"
+    },
+    "subtitle": {
+      "zh": "波斯天文学家、数学家（1380年—1429年）（Wikidata Q115466）",
+      "en": "Persian astronomer and mathematician"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q115466",
+    "wikidataQid": "Q115466",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jamshid%20bin%20Mas%27ud%20bin%20Mahmud%20al-Tabib%20al-Kashi%2C%20known%20as%20Ghiyath%20%28d.%201429%29%3B%20Miftah%20al-Hisab%20signed%20ibn%20Muhammad%20Mu%27min%20Taj%20al-Din%20al-Shirazi%2C%20Iran%2C%20dated%2031%20May%201656.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q115466",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "《圆周论》以 2 的 28 次方边多边形算出 16 位小数 π，并发明便于天文计算的十进制分数记法。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q486088",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1437,
+    "yearLabel": "1437",
+    "title": {
+      "zh": "乌鲁伯格星表与撒马尔罕天文台",
+      "en": "Ulugh Beg"
+    },
+    "subtitle": {
+      "zh": "Timurid sultan, astronomer and mathematician (1394–1449)（Wikidata Q486088）",
+      "en": "Timurid sultan, astronomer and mathematician (1394–1449)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q486088",
+    "wikidataQid": "Q486088",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ulugh%20Beg%2C%20Timurid%20painting%201425-50.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q486088",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "主持编制《苏丹星表》，收录 1018 颗恒星，其三角函数表精确到 8 位小数，是帖木儿时代的天文巅峰。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q201543",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1545,
+    "yearLabel": "1545",
+    "title": {
+      "zh": "塔尔塔利亚与三次方程口诀",
+      "en": "Niccolò Tartaglia"
+    },
+    "subtitle": {
+      "zh": "Italian mathematician (1499–1557)（Wikidata Q201543）",
+      "en": "Italian mathematician (1499–1557)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q201543",
+    "wikidataQid": "Q201543",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret%20van%20Niccolo%20Tartaglia%20Nicolavs%20Tartaglia%20Brixianvs%20%28titel%20op%20object%29%20Portretten%20van%20beroemde%20Europese%20geleerden%20%28serietitel%29%20Virorum%20doctorum%20de%20Disciplinis%20benemerentium%20effigies%20%28serietitel%29%2C%20RP-P-1909-4459.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q201543",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "独立发现三次方程解法，把韵文口诀传予卡尔达诺，同时以弹道学与《数论通论》闻名。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q184530",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1545,
+    "yearLabel": "1545",
+    "title": {
+      "zh": "卡尔达诺《大术》与虚根的承认",
+      "en": "Gerolamo Cardano"
+    },
+    "subtitle": {
+      "zh": "意大利数学家、医生、占星学家（1501－1576）（Wikidata Q184530）",
+      "en": "Italian Renaissance mathematician, physician, astrologer (1501-1576)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q184530",
+    "wikidataQid": "Q184530",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Girolamo%20Cardano.%20Stipple%20engraving%20by%20R.%20Cooper.%20Wellcome%20V0001004.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q184530",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "《大术》公开三次与四次方程求根公式，首次承认负根与虚根，并系统讨论骰子问题中的概率。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q318192",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1557,
+    "yearLabel": "1557",
+    "title": {
+      "zh": "雷科德与等号的发明",
+      "en": "Robert Recorde"
+    },
+    "subtitle": {
+      "zh": "Welsh mathematician and inventor of the symbol '='（Wikidata Q318192）",
+      "en": "Welsh mathematician and inventor of the symbol '='"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q318192",
+    "wikidataQid": "Q318192",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Recorde%20%28uncropped%29.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q318192",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "《砺智石》首创以两条平行线「=」表示相等，理由是「再无两物比这更相等」，该记号沿用至今。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q358547",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1572,
+    "yearLabel": "1572",
+    "title": {
+      "zh": "邦贝利与虚数运算规则",
+      "en": "Rafael Bombelli"
+    },
+    "subtitle": {
+      "zh": "Italian mathematician（Wikidata Q358547）",
+      "en": "Italian mathematician"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q358547",
+    "wikidataQid": "Q358547",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bombelli%20-%20Algebra%2C%201572%20-%2056656.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q358547",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "《代数》以「più di meno」记号给出虚数乘法规则，使不可约三次方程的实根终于可以算出。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q23696",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1585,
+    "yearLabel": "1585",
+    "title": {
+      "zh": "斯蒂文《十进小数》",
+      "en": "Simon Stevin"
+    },
+    "subtitle": {
+      "zh": "荷兰数学家（1548－1620）（Wikidata Q23696）",
+      "en": "Flemish mathematician, physicist and engineer (1548–1620)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q23696",
+    "wikidataQid": "Q23696",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Simon-stevin.jpeg",
+    "officialPage": "https://www.wikidata.org/wiki/Q23696",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "主张以十进制小数取代分数与六十进制，并给出小数运算规则，推动度量与计算的统一。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q188623",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1591,
+    "yearLabel": "1591",
+    "title": {
+      "zh": "韦达与符号代数的诞生",
+      "en": "François Viète"
+    },
+    "subtitle": {
+      "zh": "French mathematician and calendar reformer (1540-1603)（Wikidata Q188623）",
+      "en": "French mathematician and calendar reformer (1540-1603)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q188623",
+    "wikidataQid": "Q188623",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Francois%20Viete.jpeg",
+    "officialPage": "https://www.wikidata.org/wiki/Q188623",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "《分析术引论》首创以字母表示已知量与未知量，把方程化为符号运算，并给出根与系数的韦达定理。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q159592",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1614,
+    "yearLabel": "1614",
+    "title": {
+      "zh": "纳皮尔与对数的发明",
+      "en": "John Napier"
+    },
+    "subtitle": {
+      "zh": "Scottish mathematician, physicist, and astronomer (1550–1617)（Wikidata Q159592）",
+      "en": "Scottish mathematician, physicist, and astronomer (1550–1617)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q159592",
+    "wikidataQid": "Q159592",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Napier.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q159592",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "《奇妙的对数定律说明书》以运动学构造对数，把乘法化为加法，直接催生计算尺与天文计算的效率革命。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q335086",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1617,
+    "yearLabel": "1617",
+    "title": {
+      "zh": "布里格斯与常用对数表",
+      "en": "Henry Briggs"
+    },
+    "subtitle": {
+      "zh": "British mathematician（Wikidata Q335086）",
+      "en": "British mathematician"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q335086",
+    "wikidataQid": "Q335086",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q335086",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把纳皮尔对数改为以 10 为底的常用对数，编制 14 位对数表，使对数成为可日常查用的计算工具。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q214544",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1635,
+    "yearLabel": "1635",
+    "title": {
+      "zh": "卡瓦列里与不可分量原理",
+      "en": "Bonaventura Cavalieri"
+    },
+    "subtitle": {
+      "zh": "意大利数学家、天文学家（1598—1647）（Wikidata Q214544）",
+      "en": "Italian mathematician and astronomer (1598–1647)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q214544",
+    "wikidataQid": "Q214544",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bonaventura%20Cavalieri.%20Fusinati%20sculp%20%28cropped%29.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q214544",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "《不可分量几何》以「不可分量」求和求积，给出卡瓦列里原理，是积分学出现前最接近求积公式的方法。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q152817",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1639,
+    "yearLabel": "1639",
+    "title": {
+      "zh": "德萨格与射影几何的奠基",
+      "en": "Gérard Desargues"
+    },
+    "subtitle": {
+      "zh": "French mathematician and engineer（Wikidata Q152817）",
+      "en": "French mathematician and engineer"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q152817",
+    "wikidataQid": "Q152817",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Girard%20Desargues%20by%20Th%C3%A9obald%20Chartran%20%28c.%201855%29%20%28cropped%29.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q152817",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以无穷远点与透视投影研究圆锥曲线，提出德萨格定理，把透视绘画的经验提升为射影几何的公理。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q268132",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1796,
+    "yearLabel": "1796",
+    "title": {
+      "zh": "可作图多边形与高斯 17 边形",
+      "en": "Constructible polygon"
+    },
+    "subtitle": {
+      "zh": "可以用尺规作图的方式作出的正多边形（Wikidata Q268132）",
+      "en": "regular polygon that can be constructed with compass and straightedge"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q268132",
+    "wikidataQid": "Q268132",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/HeptadecagonConstructionAni.gif",
+    "officialPage": "https://www.wikidata.org/wiki/Q268132",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "高斯证明正 n 边形可尺规作图当且仅当 n 的奇素因子为互异费马素数，一举解决两千年未决的作图难题。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  },
+  {
+    "id": "wd-q670235",
+    "branch": "algorithms",
+    "zone": "math-foundations-coordinates",
+    "provenanceType": "authoritative",
+    "year": 1801,
+    "yearLabel": "1801",
+    "title": {
+      "zh": "算术基本定理：素因子分解唯一",
+      "en": "Fundamental theorem of arithmetic"
+    },
+    "subtitle": {
+      "zh": "关于数字的素因数分解的定理（Wikidata Q670235）",
+      "en": "theorem about prime factorization of a number"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q670235",
+    "wikidataQid": "Q670235",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q670235",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "每个大于 1 的整数可唯一分解为素数乘积；高斯在《算术研究》中给出首个完整证明。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "数学基石"
+    ]
+  }
+]

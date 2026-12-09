@@ -1,0 +1,23 @@
+{
+  "$schema": "../schemas/claim.schema.json",
+  "id": "algo-math-wave9",
+  "branch": "algorithms",
+  "zone": "math-foundations-coordinates",
+  "source": "Wikidata SPARQL + Wikimedia Commons 公开元数据",
+  "scope": "数学底座三展区 wave9 补库：古典数学与坐标系（数学家、算书、记号与数论概念）、向量与线性代数（Grassmann 之后的向量空间、矩阵分解与谱理论）、微积分与最优化（严格分析、概率统计与一阶/二阶优化方法）",
+  "status": "completed",
+  "assignee": "scripts/ingest/seed-wave.mjs + workbuddy-agent 种子编排",
+  "assigneeType": "agent",
+  "targetItems": 153,
+  "ingestedItems": 149,
+  "updatedAt": "2026-12-09",
+  "expiresAt": "2026-12-23",
+  "rewardXpEstimate": 360,
+  "acceptanceCriteria": [
+    "三个数学展区合计 153 件净新增（math-foundations-coordinates 50 / vectors-linear-algebra 53 / calculus-optimization 50）",
+    "每条含准确年份、中英双标题、中文展签 summaryZh 与有效 officialPage",
+    "仅收录 CC0 / Public Domain / CC BY-SA 的 Wikidata 公开元数据，QID 经英文标签强制校验（≥0.9），错配一律不落库",
+    "通过 npm run validate:archives && npm run build"
+  ],
+  "notes": "数学底座 wave9 完成：153 条种子经英文标签强制校验全部通过（29 条歧义项人工钉死 QID，如 Euclid→Q8747、Archimedes→Q8739、axiom→Q17736、trace→Q321102），落库 149 件净新增（foundations 50 / vectors 52 / calculus 47），4 条（压缩感知、傅里叶变换、贝尔曼方程、粒子滤波）与既有馆藏 QID 重复自动跳过。全馆展品 22589 → 22738。种子与可复现流程见 scripts/ingest/seeds/math-wave9.seed.json 与 scripts/ingest/seed-wave.mjs。"
+}

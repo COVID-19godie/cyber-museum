@@ -1,0 +1,1510 @@
+[
+  {
+    "id": "wd-q11203",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1801,
+    "yearLabel": "1801",
+    "title": {
+      "zh": "线性方程组：向量代数的日常入口",
+      "en": "system of linear equations"
+    },
+    "subtitle": {
+      "zh": "各个方程关于未知量均为一次的方程组（Wikidata Q11203）",
+      "en": "collection of linear equations involving the same set of variables"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q11203",
+    "wikidataQid": "Q11203",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Secretsharing%203-point.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q11203",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "同一组未知量的若干线性方程构成求解问题，高斯消元把其解集化为矩阵的秩与零空间，是线性代数最初的动机。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q124743",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1817,
+    "yearLabel": "1817",
+    "title": {
+      "zh": "朗斯基行列式",
+      "en": "Wronskian"
+    },
+    "subtitle": {
+      "zh": "determinant of the matrix of first derivatives of a set of functions（Wikidata Q124743）",
+      "en": "determinant of the matrix of first derivatives of a set of functions"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q124743",
+    "wikidataQid": "Q124743",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q124743",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "由函数及其导数构成的行列式，非零即函数线性无关，是判定线性微分方程解空间维数的工具。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q506041",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1841,
+    "yearLabel": "1841",
+    "title": {
+      "zh": "雅可比矩阵与局部线性化",
+      "en": "Jacobian matrix"
+    },
+    "subtitle": {
+      "zh": "the matrix of all first-order partial derivatives of a vector-valued function（Wikidata Q506041）",
+      "en": "the matrix of all first-order partial derivatives of a vector-valued function"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q506041",
+    "wikidataQid": "Q506041",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q506041",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "多元映射的偏导矩阵，其行列式给出局部体积伸缩率，是隐函数定理与变量代换公式的核心。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q77219",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1844,
+    "yearLabel": "1844",
+    "title": {
+      "zh": "格拉斯曼《线性扩张论》",
+      "en": "Hermann Grassmann"
+    },
+    "subtitle": {
+      "zh": "德国数学家、语言学家和社会活动家（1809～1877）（Wikidata Q77219）",
+      "en": "German polymath, linguist and mathematician (1809–1877)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q77219",
+    "wikidataQid": "Q77219",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Gra%C3%9Fmann.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q77219",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以抽象向量与外在积构造 n 维空间，被视为线性代数与张量代数的源头，生前却几乎无人理解。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q1196652",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1844,
+    "yearLabel": "1844",
+    "title": {
+      "zh": "外代数与反对称积",
+      "en": "exterior algebra"
+    },
+    "subtitle": {
+      "zh": "algebraic construction used in Euclidean geometry（Wikidata Q1196652）",
+      "en": "algebraic construction used in Euclidean geometry"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1196652",
+    "wikidataQid": "Q1196652",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1196652",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "格拉斯曼以反对称积构造的代数，使有向面积与体积可以相乘，是行列式与微分形式的统一语言。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q620495",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1844,
+    "yearLabel": "1844",
+    "title": {
+      "zh": "海森矩阵与二阶曲率",
+      "en": "Hessian matrix"
+    },
+    "subtitle": {
+      "zh": "matrix of second derivatives（Wikidata Q620495）",
+      "en": "matrix of second derivatives"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q620495",
+    "wikidataQid": "Q620495",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q620495",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "二阶偏导构成的对称矩阵，其正定性判定极值类型，也是牛顿法与信赖域方法的曲率信息来源。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q1677726",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1846,
+    "yearLabel": "1846",
+    "title": {
+      "zh": "雅可比特征值算法",
+      "en": "Jacobi eigenvalue algorithm"
+    },
+    "subtitle": {
+      "zh": "iterative method for computing eigenvalues and eigenvectors of a real symmetric matrix（Wikidata Q1677726）",
+      "en": "iterative method for computing eigenvalues and eigenvectors of a real symmetric matrix"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1677726",
+    "wikidataQid": "Q1677726",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1677726",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以一系列平面旋转逐步消去非对角元，使对称矩阵收敛到对角形，是最早实用的特征值算法。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q772067",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1847,
+    "yearLabel": "1847",
+    "title": {
+      "zh": "拉普拉斯矩阵与图分割",
+      "en": "Laplacian matrix"
+    },
+    "subtitle": {
+      "zh": "matrix representation of a graph（Wikidata Q772067）",
+      "en": "matrix representation of a graph"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q772067",
+    "wikidataQid": "Q772067",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q772067",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "度矩阵减邻接矩阵，其零空间维数等于连通分量数，特征值刻画割的大小，是谱聚类与图分割的算子。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q310781",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1850,
+    "yearLabel": "1850",
+    "title": {
+      "zh": "西尔维斯特与不变量理论",
+      "en": "James Joseph Sylvester"
+    },
+    "subtitle": {
+      "zh": "英國數學家（1814-1897）（Wikidata Q310781）",
+      "en": "English mathematician (1814-1897)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q310781",
+    "wikidataQid": "Q310781",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Joseph%20Sylvester.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q310781",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "引入「matrix」「discriminant」「graph」等术语，与凯莱共创不变量理论，并研究二次型的惯性律。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q159430",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1858,
+    "yearLabel": "1858",
+    "title": {
+      "zh": "凯莱与矩阵作为独立代数对象",
+      "en": "Arthur Cayley"
+    },
+    "subtitle": {
+      "zh": "英国数学家（1821—1895）（Wikidata Q159430）",
+      "en": "English mathematician (1821-1895)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q159430",
+    "wikidataQid": "Q159430",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur%20Cayley.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q159430",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "《矩阵理论回忆录》定义矩阵乘法与逆，把矩阵从方程组的附属记号提升为可独立运算的代数对象。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q321102",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1858,
+    "yearLabel": "1858",
+    "title": {
+      "zh": "迹：相似变换下的不变量",
+      "en": "trace"
+    },
+    "subtitle": {
+      "zh": "sum of the elements of the main diagonal of a square matrix（Wikidata Q321102）",
+      "en": "sum of the elements of the main diagonal of a square matrix"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q321102",
+    "wikidataQid": "Q321102",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q321102",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "矩阵对角元之和，等于特征值之和，且在相似变换下不变，是表示论与环论中的基本不变量。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q242188",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1858,
+    "yearLabel": "1858",
+    "title": {
+      "zh": "可逆矩阵与唯一可解性",
+      "en": "invertible matrix"
+    },
+    "subtitle": {
+      "zh": "存在逆矩阵的矩阵（Wikidata Q242188）",
+      "en": "square matrix with non-zero determinant"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q242188",
+    "wikidataQid": "Q242188",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q242188",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "存在双边逆的方阵，等价于行列式非零、满秩、核为零，是线性方程组有唯一解的判据。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q333871",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1858,
+    "yearLabel": "1858",
+    "title": {
+      "zh": "正交矩阵：旋转与反射的矩阵表达",
+      "en": "orthogonal matrix"
+    },
+    "subtitle": {
+      "zh": "real square matrix whose columns and rows are orthogonal unit vectors（Wikidata Q333871）",
+      "en": "real square matrix whose columns and rows are orthogonal unit vectors"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q333871",
+    "wikidataQid": "Q333871",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q333871",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "满足 QᵀQ=I 的实方阵，保持长度与夹角，其行列式为 ±1，对应刚体运动中的旋转与镜射。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q339011",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1858,
+    "yearLabel": "1858",
+    "title": {
+      "zh": "对称矩阵与正交对角化",
+      "en": "symmetric matrix"
+    },
+    "subtitle": {
+      "zh": "matrix equal to its transpose（Wikidata Q339011）",
+      "en": "matrix equal to its transpose"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q339011",
+    "wikidataQid": "Q339011",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q339011",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "转置等于自身的实方阵，必可被正交矩阵对角化且特征值为实，对应二次型的主轴分解。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q1052034",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1858,
+    "yearLabel": "1858",
+    "title": {
+      "zh": "正定矩阵与凸性判据",
+      "en": "positive-definite matrix"
+    },
+    "subtitle": {
+      "zh": "algebra concept（Wikidata Q1052034）",
+      "en": "algebra concept"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1052034",
+    "wikidataQid": "Q1052034",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1052034",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "对所有非零向量二次型取正值，等价于全部特征值为正，是凸优化与最小二乘问题良定的条件。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q332791",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1858,
+    "yearLabel": "1858",
+    "title": {
+      "zh": "对角矩阵",
+      "en": "diagonal matrix"
+    },
+    "subtitle": {
+      "zh": "一个主对角线之外的元素皆为0的矩阵（Wikidata Q332791）",
+      "en": "matrix whose only nonzero elements are on its main diagonal"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q332791",
+    "wikidataQid": "Q332791",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q332791",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "非对角元全为零的方阵，乘法退化为数乘，是矩阵分类与快速计算追求的目标形态。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q193794",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1858,
+    "yearLabel": "1858",
+    "title": {
+      "zh": "单位矩阵",
+      "en": "identity matrix"
+    },
+    "subtitle": {
+      "zh": "主对角线元素为1，其余元素为0的方阵（Wikidata Q193794）",
+      "en": "square matrix with ones on the main diagonal and zeros elsewhere"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q193794",
+    "wikidataQid": "Q193794",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q193794",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "对角元全为 1 的方阵，是矩阵乘法的单位元，记作 I，任何矩阵与之相乘保持不变。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q506265",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1858,
+    "yearLabel": "1858",
+    "title": {
+      "zh": "三角矩阵与消元过程",
+      "en": "triangular matrix"
+    },
+    "subtitle": {
+      "zh": "special kind of square matrix（Wikidata Q506265）",
+      "en": "special kind of square matrix"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q506265",
+    "wikidataQid": "Q506265",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q506265",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "对角线下（或上）元素全为零的矩阵，行列式等于对角元之积，是高斯消元与 LU 分解的产物。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q736753",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1858,
+    "yearLabel": "1858",
+    "title": {
+      "zh": "二次型与惯性律",
+      "en": "quadratic form"
+    },
+    "subtitle": {
+      "zh": "homogeneous polynomial of degree two in a number of variables（Wikidata Q736753）",
+      "en": "homogeneous polynomial of degree two in a number of variables"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q736753",
+    "wikidataQid": "Q736753",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q736753",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "由对称矩阵定义的二次齐次多项式，其正负惯性由西尔维斯特惯性律决定，是度量与能量的代数表达。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q837924",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1858,
+    "yearLabel": "1858",
+    "title": {
+      "zh": "双线性型",
+      "en": "bilinear form"
+    },
+    "subtitle": {
+      "zh": "linear functional on tensor product square of a vector space（Wikidata Q837924）",
+      "en": "linear functional on tensor product square of a vector space"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q837924",
+    "wikidataQid": "Q837924",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q837924",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "对两个变量分别线性的函数，内积与辛形式皆属此类，其矩阵表示决定了空间的配对结构。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q849705",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1858,
+    "yearLabel": "1858",
+    "title": {
+      "zh": "特征多项式与谱",
+      "en": "characteristic polynomial"
+    },
+    "subtitle": {
+      "zh": "根為給定矩陣特徵值的多項式（Wikidata Q849705）",
+      "en": "polynomial with roots that are the eigenvalues of a given matrix"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q849705",
+    "wikidataQid": "Q849705",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q849705",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "det(λI−A) 展开得到的多项式，其根即特征值，系数给出迹与行列式，是矩阵谱分析的入口。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q310755",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1870,
+    "yearLabel": "1870",
+    "title": {
+      "zh": "若尔当与若尔当标准形",
+      "en": "Camille Jordan"
+    },
+    "subtitle": {
+      "zh": "法国数学家（1838—1922）（Wikidata Q310755）",
+      "en": "French mathematician (1838-1922)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q310755",
+    "wikidataQid": "Q310755",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Jordan%204.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q310755",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "证明复矩阵必可化为若尔当标准形，并系统研究置换群，使群论成为独立学科。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q189569",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1870,
+    "yearLabel": "1870",
+    "title": {
+      "zh": "基：把向量化为坐标",
+      "en": "basis"
+    },
+    "subtitle": {
+      "zh": "张成整个向量空间的线性独立向量集（Wikidata Q189569）",
+      "en": "subset of a vector space that allows defining coordinates"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q189569",
+    "wikidataQid": "Q189569",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q189569",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "线性无关且张成全空间的一组向量；选定基后抽象向量变成坐标列，线性代数的一切计算由此展开。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q27670",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1870,
+    "yearLabel": "1870",
+    "title": {
+      "zh": "线性无关",
+      "en": "linear independence"
+    },
+    "subtitle": {
+      "zh": "property of a set of vectors of a vector space（Wikidata Q27670）",
+      "en": "property of a set of vectors of a vector space"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q27670",
+    "wikidataQid": "Q27670",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q27670",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "不存在非平凡线性组合为零的向量组，它排除冗余，是维数与基概念得以成立的前提。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q1767080",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1870,
+    "yearLabel": "1870",
+    "title": {
+      "zh": "可对角化矩阵",
+      "en": "diagonalizable matrix"
+    },
+    "subtitle": {
+      "zh": "matrix similar to a diagonal matrix（Wikidata Q1767080）",
+      "en": "matrix similar to a diagonal matrix"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1767080",
+    "wikidataQid": "Q1767080",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1767080",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "相似于对角阵的矩阵，条件是存在一组特征向量基，使矩阵幂与矩阵函数化为逐元素运算。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q1163608",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1870,
+    "yearLabel": "1870",
+    "title": {
+      "zh": "最小多项式",
+      "en": "minimal polynomial"
+    },
+    "subtitle": {
+      "zh": "minimal polynomial of a matrix（Wikidata Q1163608）",
+      "en": "minimal polynomial of a matrix"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1163608",
+    "wikidataQid": "Q1163608",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1163608",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "使 p(A)=0 的次数最低的首一多项式，其次数决定最小多项式与可对角化判定，是若尔当形的分类依据。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q622679",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1874,
+    "yearLabel": "1874",
+    "title": {
+      "zh": "李群",
+      "en": "Lie group"
+    },
+    "subtitle": {
+      "zh": "由挪威数学家M.S.李创立的一类群，为具群结构的光滑流形（Wikidata Q622679）",
+      "en": "group that is also a smooth manifold with group operations that are smooth"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q622679",
+    "wikidataQid": "Q622679",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Quaternions%20SO%283%29%20cube.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q622679",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "同时是群与光滑流形的对象，切空间给出李代数，是几何、机器人学与粒子物理中对称性的语言。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q57228",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1878,
+    "yearLabel": "1878",
+    "title": {
+      "zh": "弗罗贝尼乌斯与矩阵相似分类",
+      "en": "Ferdinand Georg Frobenius"
+    },
+    "subtitle": {
+      "zh": "German mathematician (1849–1917)（Wikidata Q57228）",
+      "en": "German mathematician (1849–1917)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q57228",
+    "wikidataQid": "Q57228",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/GeorgFrobenius%20%28cropped%29.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q57228",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "完成矩阵相似的标准形分类，证明佩伦-弗罗贝尼乌斯定理，并创立有限群的表示论。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q727035",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1878,
+    "yearLabel": "1878",
+    "title": {
+      "zh": "邻接矩阵：把图变成矩阵",
+      "en": "adjacency matrix"
+    },
+    "subtitle": {
+      "zh": "square matrix used to represent a graph or network（Wikidata Q727035）",
+      "en": "square matrix used to represent a graph or network"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q727035",
+    "wikidataQid": "Q727035",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%87%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%9F.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q727035",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以元素记录顶点间是否有边的方阵，把路径计数化为矩阵幂，是谱图理论与网络分析的数据形态。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q1409400",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1879,
+    "yearLabel": "1879",
+    "title": {
+      "zh": "格拉姆矩阵",
+      "en": "Gramian matrix"
+    },
+    "subtitle": {
+      "zh": "matrix of inner products of a set of vectors（Wikidata Q1409400）",
+      "en": "matrix of inner products of a set of vectors"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1409400",
+    "wikidataQid": "Q1409400",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1409400",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "由向量两两内积构成的矩阵，半正定且秩等于向量组的秩，是核方法与最小二乘的枢纽对象。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q76410",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1880,
+    "yearLabel": "1880",
+    "title": {
+      "zh": "克罗内克与克罗内克积",
+      "en": "Leopold Kronecker"
+    },
+    "subtitle": {
+      "zh": "德國數學家（1823—1891）（Wikidata Q76410）",
+      "en": "German mathematician who worked on number theory and algebra (1823–1891)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q76410",
+    "wikidataQid": "Q76410",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Leopold%20Kronecker%201865.jpg",
+    "officialPage": "https://www.wikidata.org/wiki/Q76410",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "以「上帝创造整数」著称，研究椭圆函数与代数数论，其名字留在克罗内克积与克罗内克 δ 记号上。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q849428",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1885,
+    "yearLabel": "1885",
+    "title": {
+      "zh": "托普利茨矩阵与卷积结构",
+      "en": "Toeplitz matrix"
+    },
+    "subtitle": {
+      "zh": "structured matrix with equal values along diagonals（Wikidata Q849428）",
+      "en": "structured matrix with equal values along diagonals"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q849428",
+    "wikidataQid": "Q849428",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q849428",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "各条对角线元素相同的矩阵，出现在卷积、信号处理与时间序列中，可用快速算法求逆。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q245457",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1885,
+    "yearLabel": "1885",
+    "title": {
+      "zh": "循环矩阵与傅里叶对角化",
+      "en": "circulant matrix"
+    },
+    "subtitle": {
+      "zh": "matrix in which each row is rotated one position to the right from the previous row（Wikidata Q245457）",
+      "en": "matrix in which each row is rotated one position to the right from the previous row"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q245457",
+    "wikidataQid": "Q245457",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q245457",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "每行由前一行循环右移得到的矩阵，可被离散傅里叶变换对角化，是循环卷积算子的矩阵形式。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q4440864",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1888,
+    "yearLabel": "1888",
+    "title": {
+      "zh": "维数：几何直觉的代数化",
+      "en": "dimension"
+    },
+    "subtitle": {
+      "zh": "指定數學空間中任何點所需的最小獨立坐標數（Wikidata Q4440864）",
+      "en": "maximum number of independent directions within a mathematical space"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q4440864",
+    "wikidataQid": "Q4440864",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dimension%20levels.svg",
+    "officialPage": "https://www.wikidata.org/wiki/Q4440864",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "基所含向量个数，由交换引理保证与基的选择无关，把「几维」变成可证明的不变量。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q207643",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1888,
+    "yearLabel": "1888",
+    "title": {
+      "zh": "线性映射与矩阵表示",
+      "en": "linear map"
+    },
+    "subtitle": {
+      "zh": "保留加法和標量乘法運算的映射（Wikidata Q207643）",
+      "en": "mapping that preserves the operations of addition and scalar multiplication"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q207643",
+    "wikidataQid": "Q207643",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q207643",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "保持加法与数乘的映射，选定基后可用矩阵表示；它串联起线性方程组、坐标变换与算子理论。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q2914509",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1888,
+    "yearLabel": "1888",
+    "title": {
+      "zh": "核与像",
+      "en": "kernel"
+    },
+    "subtitle": {
+      "zh": "inverse image of zero under a linear map（Wikidata Q2914509）",
+      "en": "inverse image of zero under a linear map"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q2914509",
+    "wikidataQid": "Q2914509",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q2914509",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "被线性映射映为零的向量集合；核与像的维数关系给出秩-零化度定理，量化方程解的自由度。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q303402",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1888,
+    "yearLabel": "1888",
+    "title": {
+      "zh": "秩-零化度定理",
+      "en": "rank–nullity theorem"
+    },
+    "subtitle": {
+      "zh": "theorem（Wikidata Q303402）",
+      "en": "theorem"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q303402",
+    "wikidataQid": "Q303402",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q303402",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "定义域维数等于核维数加像维数，把「约束个数」与「解的自由度」写成一条恒等式。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q664495",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1890,
+    "yearLabel": "1890",
+    "title": {
+      "zh": "李代数：连续对称的无穷小版本",
+      "en": "Lie algebra"
+    },
+    "subtitle": {
+      "zh": "一个代数结构（Wikidata Q664495）",
+      "en": "vector space with an alternating binary operation satisfying the Jacobi identity."
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q664495",
+    "wikidataQid": "Q664495",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q664495",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "带反对称括号且满足雅可比恒等式的向量空间，其指数映射生成李群，是刻画连续对称的标准工具。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q1055807",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1897,
+    "yearLabel": "1897",
+    "title": {
+      "zh": "群表示：把群元素变成矩阵",
+      "en": "group representation"
+    },
+    "subtitle": {
+      "zh": "group homomorphism into the general linear group over a vector space（Wikidata Q1055807）",
+      "en": "group homomorphism into the general linear group over a vector space"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1055807",
+    "wikidataQid": "Q1055807",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1055807",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把抽象群元素映为可逆矩阵，使群作用化为线性变换；弗罗贝尼乌斯与舒尔由此开创表示论。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q1047080",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1899,
+    "yearLabel": "1899",
+    "title": {
+      "zh": "微分形式与外微分",
+      "en": "differential form"
+    },
+    "subtitle": {
+      "zh": "totally antisymmetric tensor field; section of exterior powers of the cotangent bundle（Wikidata Q1047080）",
+      "en": "totally antisymmetric tensor field; section of exterior powers of the cotangent bundle"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1047080",
+    "wikidataQid": "Q1047080",
+    "mediaLayer": "native-image",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Differential%20Form%201.png",
+    "officialPage": "https://www.wikidata.org/wiki/Q1047080",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "流形上的反对称张量场，外微分 d 与斯托克斯定理把微积分基本定理推广到任意维与任意流形。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q727103",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1900,
+    "yearLabel": "1900",
+    "title": {
+      "zh": "酉矩阵与量子演化",
+      "en": "unitary matrix"
+    },
+    "subtitle": {
+      "zh": "complex square matrix whose inverse equals its conjugate transpose（Wikidata Q727103）",
+      "en": "complex square matrix whose inverse equals its conjugate transpose"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q727103",
+    "wikidataQid": "Q727103",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q727103",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "满足 U†U=I 的复方阵，保持内积与概率守恒，是量子力学中时间演化算子的标准形式。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q1622692",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1900,
+    "yearLabel": "1900",
+    "title": {
+      "zh": "霍奇星算子",
+      "en": "Hodge star operator"
+    },
+    "subtitle": {
+      "zh": "linear map from p-forms on an n-dimensional manifold to (n−p)-forms（Wikidata Q1622692）",
+      "en": "linear map from p-forms on an n-dimensional manifold to (n−p)-forms"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1622692",
+    "wikidataQid": "Q1622692",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1622692",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "在定向内积空间上把 k 形式映为 n−k 形式，使散度、旋度与拉普拉斯算子获得统一的外形式表述。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q939253",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1900,
+    "yearLabel": "1900",
+    "title": {
+      "zh": "矩阵范数与误差放大",
+      "en": "matrix norm"
+    },
+    "subtitle": {
+      "zh": "norm on a vector space of matrices（Wikidata Q939253）",
+      "en": "norm on a vector space of matrices"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q939253",
+    "wikidataQid": "Q939253",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q939253",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "度量矩阵「大小」的次可加函数，诱导范数等于最大奇异值，控制误差放大与迭代算法的收敛速度。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q176583",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1906,
+    "yearLabel": "1906",
+    "title": {
+      "zh": "随机矩阵（转移矩阵）",
+      "en": "stochastic matrix"
+    },
+    "subtitle": {
+      "zh": "matrix used to describe the transitions of a Markov chain（Wikidata Q176583）",
+      "en": "matrix used to describe the transitions of a Markov chain"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q176583",
+    "wikidataQid": "Q176583",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q176583",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "行和为 1 的非负矩阵，是马尔可夫链的转移算子；佩伦-弗罗贝尼乌斯定理保证平稳分布存在。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q515375",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1910,
+    "yearLabel": "1910",
+    "title": {
+      "zh": "乔莱斯基分解",
+      "en": "Cholesky decomposition"
+    },
+    "subtitle": {
+      "zh": "matrix decomposition（Wikidata Q515375）",
+      "en": "matrix decomposition"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q515375",
+    "wikidataQid": "Q515375",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q515375",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "把正定矩阵分解为下三角与其转置之积，是求解正规方程、采样高斯过程与蒙特卡洛的高效途径。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q1147936",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1910,
+    "yearLabel": "1910",
+    "title": {
+      "zh": "条件数：数值稳定性的首要指标",
+      "en": "condition number"
+    },
+    "subtitle": {
+      "zh": "function K of the input x of a well-posed problem which describes how much its variation influences the variation of the output g(x)（Wikidata Q1147936）",
+      "en": "function K of the input x of a well-posed problem which describes how much its variation influences the variation of the output g(x)"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1147936",
+    "wikidataQid": "Q1147936",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1147936",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "最大与最小奇异值之比，衡量线性方程组解对输入扰动的敏感度，决定计算误差能被放大多少倍。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q176604",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1928,
+    "yearLabel": "1928",
+    "title": {
+      "zh": "随机矩阵与维什克半圆律",
+      "en": "random matrix"
+    },
+    "subtitle": {
+      "zh": "matrix-valued random variable（Wikidata Q176604）",
+      "en": "matrix-valued random variable"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q176604",
+    "wikidataQid": "Q176604",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q176604",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "元素按概率分布抽取的矩阵，其极限谱分布由半圆律与 Tracy-Widom 律描述，用于统计物理与深度学习理论。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q1050404",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1950,
+    "yearLabel": "1950",
+    "title": {
+      "zh": "稀疏矩阵与压缩存储",
+      "en": "sparse matrix"
+    },
+    "subtitle": {
+      "zh": "matrix in which most of the elements are zero（Wikidata Q1050404）",
+      "en": "matrix in which most of the elements are zero"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1050404",
+    "wikidataQid": "Q1050404",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1050404",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "非零元远少于总元素数的矩阵，用压缩存储与迭代解法处理，是有限元、图计算与推荐系统的日常数据形态。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q3180727",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1950,
+    "yearLabel": "1950",
+    "title": {
+      "zh": "谱图理论",
+      "en": "spectral graph theory"
+    },
+    "subtitle": {
+      "zh": "數學分支，研究圖的性質如何反映在相關矩陣的譜上（Wikidata Q3180727）",
+      "en": "the study of the properties of a graph in relationship to matrices associated with the graph"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q3180727",
+    "wikidataQid": "Q3180727",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q3180727",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用邻接或拉普拉斯矩阵的特征值研究连通性、割与随机游走，把组合难题化为线性代数。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q304490",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1958,
+    "yearLabel": "1958",
+    "title": {
+      "zh": "豪斯霍尔德变换",
+      "en": "Householder transformation"
+    },
+    "subtitle": {
+      "zh": "linear transformation that describes a reflection about a plane or hyperplane containing the origin（Wikidata Q304490）",
+      "en": "linear transformation that describes a reflection about a plane or hyperplane containing the origin"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q304490",
+    "wikidataQid": "Q304490",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q304490",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "用一次反射把向量除首个分量外全部消零，是 QR 分解与特征值计算中最稳定的正交变换。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q1367799",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1958,
+    "yearLabel": "1958",
+    "title": {
+      "zh": "吉文斯旋转",
+      "en": "Givens rotation"
+    },
+    "subtitle": {
+      "zh": "rotation in the plane spanned by two coordinates axes（Wikidata Q1367799）",
+      "en": "rotation in the plane spanned by two coordinates axes"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q1367799",
+    "wikidataQid": "Q1367799",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q1367799",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "坐标平面内的二维旋转，用于选择性消零与稀疏 QR，是数值线性代数的基本积木。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  },
+  {
+    "id": "wd-q6268577",
+    "branch": "algorithms",
+    "zone": "vectors-linear-algebra",
+    "provenanceType": "authoritative",
+    "year": 1984,
+    "yearLabel": "1984",
+    "title": {
+      "zh": "约翰逊-林登斯特劳斯引理",
+      "en": "Johnson–Lindenstrauss lemma"
+    },
+    "subtitle": {
+      "zh": "Mathematical result（Wikidata Q6268577）",
+      "en": "Mathematical result"
+    },
+    "institutionName": "Wikidata / Wikimedia Commons",
+    "accessionNumber": "Q6268577",
+    "wikidataQid": "Q6268577",
+    "mediaLayer": "external-dossier",
+    "image": null,
+    "officialPage": "https://www.wikidata.org/wiki/Q6268577",
+    "license": "CC0 (Wikidata) / CC BY-SA (Wikimedia Commons)",
+    "summaryZh": "高维点集可经随机线性映射嵌入低维而近似保持所有两两距离，为降维与随机投影提供理论保证。",
+    "tags": [
+      "Wikidata",
+      "Mathematics",
+      "线性代数"
+    ]
+  }
+]
